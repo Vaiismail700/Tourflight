@@ -334,6 +334,45 @@ html[dir="rtl"] .addots{right:auto;left:12px}
 .email-support:focus-visible { outline: 3px solid #ffb020; outline-offset: 2px; }
 footer { padding-bottom: max(72px, calc(env(safe-area-inset-bottom) + 58px)); }
 </style>
+ section[aria-labelledby="popular-flight-routes"] {
+  max-width: 1120px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+#popular-flight-routes {
+  margin: 0 0 12px;
+  font-size: 1.25rem;
+}
+
+section[aria-labelledby="popular-flight-routes"] ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+section[aria-labelledby="popular-flight-routes"] a,
+section[aria-labelledby="popular-flight-routes"] a:visited {
+  color: var(--ink, inherit);
+  font-weight: 600;
+}
+
+section[aria-labelledby="popular-flight-routes"] li a {
+  display: block;
+  padding: 12px 14px;
+  border: 1px solid var(--line, #64748b);
+  border-radius: 10px;
+  background: var(--card, transparent);
+  text-decoration: none;
+}
+
+section[aria-labelledby="popular-flight-routes"] a:hover,
+section[aria-labelledby="popular-flight-routes"] a:focus-visible {
+  text-decoration: underline;
+}
 </head><body>
 <header><div class="w hr"><img src="/logo.png" alt="Tourflight" onerror="this.style.display='none'"><div><h1 data-i18n="h1">Explore · Compare · Fly</h1><div data-i18n="sub">Find the lowest fares from recent traveller searches.</div></div><div class="hctrl"><div class="langdd" id="langdd"><button type="button" class="langbtn" id="langbtn" aria-haspopup="listbox" aria-expanded="false" aria-label="Select language"><span id="langcur">🌐 English</span><span aria-hidden="true">▾</span></button><div class="langmenu" id="langmenu" role="listbox" aria-label="Languages"><button type="button" class="langopt" role="option" data-lang="en" aria-selected="true"><span>English</span><span>EN</span></button><button type="button" class="langopt" role="option" data-lang="ar" aria-selected="false"><span>العربية</span><span>AR</span></button><button type="button" class="langopt" role="option" data-lang="es" aria-selected="false"><span>Español</span><span>ES</span></button><button type="button" class="langopt" role="option" data-lang="hi" aria-selected="false"><span>हिन्दी</span><span>HI</span></button></div></div><button type="button" class="thm" id="tg" role="switch" aria-checked="false" aria-label="Switch theme"><span class="tk"><i class="st"></i><b class="tx"></b><span class="kn"></span></span></button></div></div><div class="w"><div class="ad" id="ad" aria-label="Advertisement"></div></div></header>
 <div class="ad-layout"><aside class="ad ad-side" id="ad-left" aria-label="Advertisement, left"></aside>
