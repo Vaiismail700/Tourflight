@@ -819,7 +819,6 @@ box.innerHTML=r.map(function(c){var a=AP[c];return '<div class="si" role="option
 function pick(inp,c){var a=AP[c];inp.value=a.n+', '+a.c+' ('+c+')';inp.parentNode.querySelector('.sug').classList.remove('on');inp.dispatchEvent(new Event('change',{bubbles:true}))}
 function swapLeg(i){var a=$('f'+i),b=$('t'+i);if(!a||!b)return;var tmp=a.value;a.value=b.value;b.value=tmp;a.dispatchEvent(new Event('change',{bubbles:true}));b.dispatchEvent(new Event('change',{bubbles:true}))}
 var searchController=null,searchVersion=0,cnt={},mn={},type='round',nleg=2,data=[],today=new Date().toISOString().slice(0,10),offerPage=null,visibleGroups={};
-(function(){try{var z=Intl.DateTimeFormat().resolvedOptions().timeZone,m={'Asia/Dhaka':'bdt','Asia/Kolkata':'inr','Asia/Calcutta':'inr','Asia/Dubai':'aed','Asia/Riyadh':'sar','Asia/Qatar':'qar','Asia/Kuwait':'kwd','Asia/Bahrain':'bhd','Asia/Muscat':'omr','Asia/Karachi':'pkr','Asia/Colombo':'lkr','Asia/Kathmandu':'npr','Asia/Kuala_Lumpur':'myr','Asia/Singapore':'sgd','Asia/Bangkok':'thb','Asia/Jakarta':'idr','Asia/Manila':'php','Asia/Ho_Chi_Minh':'vnd','Asia/Tokyo':'jpy','Asia/Shanghai':'cny','Asia/Seoul':'krw','Asia/Hong_Kong':'hkd','Australia/Sydney':'aud','Australia/Melbourne':'aud','America/Toronto':'cad','America/Vancouver':'cad','Pacific/Auckland':'nzd','Europe/Zurich':'chf','Europe/Istanbul':'try','Africa/Cairo':'egp','Africa/Johannesburg':'zar','Africa/Lagos':'ngn','Europe/Moscow':'rub','America/Sao_Paulo':'brl','America/Mexico_City':'mxn','Europe/London':'gbp','Europe/Berlin':'eur','Europe/Paris':'eur','Europe/Rome':'eur','Europe/Madrid':'eur','Europe/Amsterdam':'eur','America/New_York':'usd','America/Chicago':'usd','America/Los_Angeles':'usd'},locMap={'ae':'aed','bd':'bdt','in':'inr','sa':'sar','qa':'qar','kw':'kwd','bh':'bhd','om':'omr','pk':'pkr','lk':'lkr','np':'npr','my':'myr','sg':'sgd','th':'thb','id':'idr','ph':'php','vn':'vnd','jp':'jpy','cn':'cny','kr':'krw','hk':'hkd','au':'aud','ca':'cad','nz':'nzd','ch':'chf','tr':'try','eg':'egp','za':'zar','ng':'ngn','ru':'rub','br':'brl','mx':'mxn','gb':'gbp','de':'eur','fr':'eur','it':'eur','es':'eur','nl':'eur','us':'usd'},l=(navigator.language||'').toLowerCase(),reg=l.indexOf('-')>=0?l.split('-')[1]:'';$('cy').value=m[z]||locMap[reg]||(l.indexOf('bn')===0?'bdt':'usd')}catch(e){}})();
 function row(i,ret){return '<div class="rtrow"><div><label for="f'+i+'">'+esc(t('from_lbl'))+'</label><div class="acw"><input id="f'+i+'" data-ac="1" autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="'+esc(t('from_ph'))+'"><div class="sug" role="listbox"></div></div></div><button type="button" class="swpbtn" onclick="swapLeg('+i+')" aria-label="'+esc(t('swap_aria'))+'" title="'+esc(t('swap_aria'))+'"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h11l-3-3M17 17H6l3 3"/></svg></button><div><label for="t'+i+'">'+esc(t('to_lbl'))+'</label><div class="acw"><input id="t'+i+'" data-ac="1" autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="'+esc(t('to_ph'))+'"><div class="sug" role="listbox"></div></div></div></div><div class="g2">'+dField('d'+i,t('dep_date'))+(ret?dField('rt',t('ret_date')):'')+'</div>'}
 var pax={a:1,c:0,i:0};
 function chg(k,d){var n=pax[k]+d,tot=pax.a+pax.c+pax.i;if(d>0&&tot>=9)return;if(n<0||(k==='a'&&(n<1||n<pax.i))||(k==='i'&&n>pax.a))return;pax[k]=n;clearSearch();paxUi()}
@@ -896,7 +895,7 @@ function fmt(v){if(!v)return'';var p=v.split('-');try{return new Date(+p[0],+p[1
 function dField(id,label){
 return '<div class="acw"><label for="v_'+id+'">'+esc(label)+'</label><input type="hidden" id="'+id+'" min="'+today+'"><input id="v_'+id+'" class="dpi" inputmode="none" aria-expanded="false" data-for="'+id+'" readonly placeholder="'+esc(t('select_date'))+'" autocomplete="off"><div class="cal'+(id==='rt'?' r':'')+'"></div></div>'}
 function syncDates(){document.querySelectorAll('.dpi').forEach(function(i){i.value=fmt($(i.dataset.for).value);i.placeholder=t('select_date')})}
-var SYM={usd:'$',eur:'\u20ac',gbp:'\u00a3',inr:'\u20b9',bdt:'\u09f3',jpy:'\u00a5',cny:'CN\u00a5',krw:'\u20a9',php:'\u20b1',vnd:'\u20ab',try:'\u20ba',egp:'E\u00a3',ngn:'\u20a6',hkd:'HK$',aud:'A$',sgd:'S$',zar:'R ',sar:'SR ',qar:'QR ',pkr:'Rs ',lkr:'Rs ',npr:'Rs ',myr:'RM ',thb:'\u0e3f',idr:'Rp '};
+var SYM={usd:'$',eur:'\u20ac',gbp:'\u00a3',inr:'\u20b9',bdt:'\u09f3',cny:'CN\u00a5',php:'\u20b1',try:'\u20ba',egp:'E\u00a3',aud:'A$',zar:'R ',sar:'SR ',qar:'QR ',pkr:'Rs '};
 function symOf(c){c=String(c).toLowerCase();return SYM[c]||c.toUpperCase()+' '}
 var priceFormats = new Map();
 function money(n, currency, compact){
@@ -928,13 +927,14 @@ function extractPricesMap(j,currency){
 var strips={};
 function fillStrip(xi,back){var k=(back?'b':'')+xi,x=data[xi],el=$('st'+k);if(!el||!x)return;var q=x.q, currency=x.j.currency||$('cy').value;
 var base=back?q.r0:(q.d0||q.d);if(!base||base.length===7){el.style.display='none';return}
-if(strips[k]){paintStrip(xi,back);return}
+if(strips[k]&&strips[k].expires>Date.now()){paintStrip(xi,back);return}
 el.innerHTML='<div class="s">'+esc(t('strip_loading'))+'</div>';
 var start=addDays(base,-10);if(start<today)start=today;if(back&&q.d0&&start<q.d0)start=q.d0;var end=addDays(base,20);if(end<start)end=start;var months=[],mc=start.slice(0,7);while(mc<=end.slice(0,7)){months.push(mc);var pp=mc.split('-');mc=new Date(Date.UTC(+pp[0],+pp[1],1)).toISOString().slice(0,7)}
 Promise.all(months.map(function(mo){return fetch(apiUrl('/api/calendar?origin='+(back?q.t:q.f)+'&destination='+(back?q.f:q.t)+'&month='+mo+'&currency='+currency)).then(readJsonSafe).catch(function(){return{prices:{}}})})).then(function(rs){
 if(data[xi]!==x)return;
 var pr={};rs.forEach(function(r){var pm=extractPricesMap(r,currency);Object.keys(pm).forEach(function(k){pr[k]=pm[k]})});
-strips[k]={start:start,end:end,pr:pr,cy:currency,sort:'date'};paintStrip(xi,back)})}
+var expires=rs.reduce(function(until,r){return Math.min(until,priceCacheExpiry(r))},Date.now()+120000);
+strips[k]={start:start,end:end,pr:pr,cy:currency,sort:'date',expires:expires};paintStrip(xi,back)})}
 function paintStrip(xi,back){var k=(back?'b':'')+xi,st=strips[k],el=$('st'+k);if(!st||!el)return;var q=data[xi].q,days=[],lo=null,loD='',cur=back?q.r0:(q.d0||q.d),ttl=(back?t('strip_ret'):(q.r0?t('strip_dep'):t('strip_any')))+t('strip_range');
 for(var d=st.start;d<=st.end;d=addDays(d,1)){var p=st.pr[d]||0;days.push({d:d,p:p});if(p&&(lo===null||p<lo)){lo=p;loD=d}}
 if(lo===null){el.innerHTML='<div class="s">'+esc(t('strip_none'))+'</div>';return}
@@ -957,11 +957,14 @@ var ar=e.target.closest&&e.target.closest('.arw');if(ar){var ch2=ar.parentNode.q
 var c=e.target.closest&&e.target.closest('.chip');if(c){pickDay(+c.dataset.x,c.dataset.d,c.dataset.b==='1');return}
 var so=e.target.closest&&e.target.closest('.ssort');if(so){var st=strips[so.dataset.k];if(st){st.sort=st.sort==='date'?'price':'date';paintStrip(+so.dataset.x,so.dataset.b==='1')}}});
 var calP={};
+function priceCacheExpiry(response){
+  return Date.parse(response&&response.valid_until)||Date.now()+30000;
+}
 function legCodes(inp){var id=inp.dataset.for,n=id==='rt'?0:parseInt(id.slice(1),10),f=codeOf(($('f'+n)||{}).value),t2=codeOf(($('t'+n)||{}).value);
 if(!f||!t2||f===t2)return null;return id==='rt'?[t2,f]:[f,t2]}
 function getPrices(inp,y,m){var c=legCodes(inp);if(!c)return null;var mo=y+'-'+('0'+(m+1)).slice(-2),cy=$('cy').value,key=c[0]+c[1]+mo+cy;
-if(calP[key]===undefined){calP[key]=null;fetch(apiUrl('/api/calendar?origin='+c[0]+'&destination='+c[1]+'&month='+mo+'&currency='+cy)).then(readJsonSafe).then(function(j){calP[key]=extractPricesMap(j,cy);if(cal.box&&cal.box.classList.contains('on')&&(cal.pickingReturn?$('v_rt'):cal.inp)===inp&&cal.y===y&&cal.m===m)renderCal()}).catch(function(){calP[key]={}})}
-return calP[key]}
+if(calP[key]===undefined||(calP[key]&&calP[key].expires<=Date.now())){calP[key]=null;fetch(apiUrl('/api/calendar?origin='+c[0]+'&destination='+c[1]+'&month='+mo+'&currency='+cy)).then(readJsonSafe).then(function(j){calP[key]={prices:extractPricesMap(j,cy),expires:priceCacheExpiry(j)};if(cal.box&&cal.box.classList.contains('on')&&(cal.pickingReturn?$('v_rt'):cal.inp)===inp&&cal.y===y&&cal.m===m)renderCal()}).catch(function(){calP[key]={prices:{},expires:priceCacheExpiry(null)}})}
+return calP[key]&&calP[key].prices}
 function renderCal(){var inp=cal.inp,hid=cal.pickingReturn?$('rt'):$(inp.dataset.for),min=hid.min||today,val=hid.value,dep=hid.id==='rt'?$('d0').value:'',y=cal.y,m=cal.m;
 var pr=getPrices(cal.pickingReturn?$('v_rt'):inp,y,m),mo2=y+'-'+('0'+(m+1)).slice(-2),lo=null,hasp=false;if(pr){var vs=[];Object.keys(pr).forEach(function(k){if(k.slice(0,7)===mo2&&k>=min)vs.push(pr[k])});if(vs.length){lo=Math.min.apply(null,vs);hasp=true}}
 var off=(new Date(y,m,1).getDay()+6)%7,days=new Date(y,m+1,0).getDate();
@@ -1193,9 +1196,10 @@ h+=list.map(function(o,i){
   var lnk=/^https:\/\//i.test(o.link||'')?o.link:(o.search_id&&o.id?apiUrl('/go?s='+encodeURIComponent(o.search_id)+'&p='+encodeURIComponent(o.id)+'&ag='+encodeURIComponent(ag)+'&src='+encodeURIComponent(SITE_SRC)):'');
   return ofRow(ag,o.price,lnk,currency,i===0&&list.length>1);
 }).join('')}
-else{var fo=g.offers.slice().sort(function(a,b){return Number(a.price)-Number(b.price)});
+else{var fo=g.offers.filter(function(o){return !o.expires_at||Date.parse(o.expires_at)>Date.now()}).sort(function(a,b){return Number(a.price)-Number(b.price)});
 h+='<div class="s" style="margin:6px 0">'+esc(t('of_fb'))+' '+esc(t('partner_check'))+'</div>';
 if(q.cabin==='business')h+='<div class="s">'+esc(t('biz_unverified'))+'</div>';
+if(!fo.length)h+=providerSearchLink(q);
 h+=fo.map(function(o,i){return ofRow(agName(o),o.price,fbLink(o.link),fareCurrency,i===0&&fo.length>1)}).join('')}
 var offers=$('ofl');if(offers){offers.classList.remove('s');offers.innerHTML=h}})}
 $('ofx').addEventListener('click',closeOffers);
@@ -1231,7 +1235,7 @@ var list=(j.data||[]).filter(function(f){return matchesStops(f,sf,oneAirlinePerD
 list=list.filter(function(f){
   var departure=String(f.departure_at||'');
   var returned=String(f.return_at||'');
-  return departure.startsWith(q.d)&&(q.r ? returned.startsWith(q.r) : !returned);
+  return (!f.expires_at||Date.parse(f.expires_at)>Date.now())&&departure.startsWith(q.d)&&(q.r ? returned.startsWith(q.r) : !returned);
 });
 var grouped={};list.forEach(function(f){var k=flightKey(f)+(oneAirlinePerDirection?"|"+itineraryAirlineStatus(f):"");if(!grouped[k])grouped[k]={key:k,q:q,flight:f,offers:[],currency:j.currency};grouped[k].offers.push(f)});
 var groups=Object.keys(grouped).map(function(k){var g=grouped[k],byAgency={};g.offers.forEach(function(o){var agency=String(o.gate||'Travel agency');if(!byAgency[agency]||Number(o.price)<Number(byAgency[agency].price))byAgency[agency]=o});g.offers=Object.keys(byAgency).map(function(a){return byAgency[a]});g.best=g.offers.reduce(function(a,b){return !a||Number(b.price)<Number(a.price)?b:a},null);return g});
@@ -1289,66 +1293,38 @@ var CURS = [
   ["gbp", "British Pound"],
   ["sar", "Saudi Riyal"],
   ["inr", "Indian Rupee"],
-  ["myr", "Malaysian Ringgit"],
-  ["sgd", "Singapore Dollar"],
-  ["thb", "Thai Baht"],
   ["qar", "Qatari Riyal"],
   ["kwd", "Kuwaiti Dinar"],
   ["bhd", "Bahraini Dinar"],
   ["omr", "Omani Rial"],
   ["pkr", "Pakistani Rupee"],
-  ["lkr", "Sri Lankan Rupee"],
-  ["npr", "Nepali Rupee"],
-  ["idr", "Indonesian Rupiah"],
   ["php", "Philippine Peso"],
-  ["vnd", "Vietnamese Dong"],
-  ["jpy", "Japanese Yen"],
   ["cny", "Chinese Yuan"],
-  ["krw", "South Korean Won"],
-  ["hkd", "Hong Kong Dollar"],
   ["aud", "Australian Dollar"],
   ["try", "Turkish Lira"],
   ["egp", "Egyptian Pound"],
   ["zar", "South African Rand"],
-  ["ngn", "Nigerian Naira"],
-  ["kes", "Kenyan Shilling"],
-  ["ghs", "Ghanaian Cedi"],
-  ["mad", "Moroccan Dirham"],
   ["tnd", "Tunisian Dinar"],
   ["dzd", "Algerian Dinar"],
   ["etb", "Ethiopian Birr"],
   ["tzs", "Tanzanian Shilling"],
-  ["ugx", "Ugandan Shilling"],
-  ["xaf", "Central African CFA Franc"],
   ["xof", "West African CFA Franc"],
-  ["mur", "Mauritian Rupee"],
-  ["nad", "Namibian Dollar"],
   ["bwp", "Botswana Pula"],
   ["twd", "New Taiwan Dollar"],
-  ["ils", "Israeli New Shekel"],
-  ["jod", "Jordanian Dinar"],
-  ["kzt", "Kazakhstani Tenge"],
-  ["uzs", "Uzbekistani Som"],
-  ["gel", "Georgian Lari"],
-  ["azn", "Azerbaijani Manat"]
 ], cyTyped=false, currencyLocked=false;
 var countryCurrencies = {
-  AD: 'eur', AE: 'aed', AR: 'usd', AS: 'usd', AT: 'eur', AU: 'aud', AX: 'eur', AZ: 'azn',
-  BD: 'bdt', BE: 'eur', BF: 'xof', BG: 'eur', BH: 'bhd', BJ: 'xof', BL: 'eur', BR: 'usd',
-  BW: 'bwp', CA: 'usd', CF: 'xaf', CG: 'xaf', CI: 'xof', CL: 'usd', CM: 'xaf', CN: 'cny',
-  CO: 'usd', CR: 'usd', CY: 'eur', DE: 'eur', DO: 'usd', DZ: 'dzd', EC: 'usd', EE: 'eur',
-  EG: 'egp', EH: 'mad', ES: 'eur', ET: 'etb', FI: 'eur', FM: 'usd', FR: 'eur', GA: 'xaf',
-  GB: 'gbp', GE: 'gel', GF: 'eur', GH: 'ghs', GP: 'eur', GQ: 'xaf', GR: 'eur', GU: 'usd',
-  GW: 'xof', HK: 'hkd', HR: 'eur', ID: 'idr', IE: 'eur', IL: 'ils', IN: 'inr', IO: 'usd',
-  IT: 'eur', JO: 'jod', JP: 'jpy', KE: 'kes', KR: 'krw', KW: 'kwd', KZ: 'kzt', LK: 'lkr',
-  LT: 'eur', LU: 'eur', LV: 'eur', MA: 'mad', MC: 'eur', ME: 'eur', MF: 'eur', MH: 'usd',
-  ML: 'xof', MP: 'usd', MQ: 'eur', MT: 'eur', MU: 'mur', MX: 'usd', MY: 'myr', NA: 'nad',
-  NE: 'xof', NG: 'ngn', NL: 'eur', NP: 'npr', OM: 'omr', PE: 'usd', PH: 'php', PK: 'pkr',
-  PM: 'eur', PR: 'usd', PS: 'ils', PT: 'eur', PW: 'usd', QA: 'qar', RE: 'eur', SA: 'sar',
-  SG: 'sgd', SI: 'eur', SK: 'eur', SM: 'eur', SN: 'xof', SV: 'usd', TC: 'usd', TD: 'xaf',
-  TF: 'eur', TG: 'xof', TH: 'thb', TL: 'usd', TN: 'tnd', TR: 'try', TW: 'twd', TZ: 'tzs',
-  UG: 'ugx', UM: 'usd', US: 'usd', UY: 'usd', UZ: 'uzs', VA: 'eur', VG: 'usd', VI: 'usd',
-  VN: 'vnd', XK: 'eur', YT: 'eur', ZA: 'zar'
+  AD: 'eur', AE: 'aed', AR: 'usd', AS: 'usd', AT: 'eur', AU: 'aud', AX: 'eur', BD: 'bdt',
+  BE: 'eur', BF: 'xof', BG: 'eur', BH: 'bhd', BJ: 'xof', BL: 'eur', BR: 'usd', BW: 'bwp',
+  CA: 'usd', CI: 'xof', CL: 'usd', CN: 'cny', CO: 'usd', CR: 'usd', CY: 'eur', DE: 'eur',
+  DO: 'usd', DZ: 'dzd', EC: 'usd', EE: 'eur', EG: 'egp', ES: 'eur', ET: 'etb', FI: 'eur',
+  FM: 'usd', FR: 'eur', GB: 'gbp', GF: 'eur', GP: 'eur', GR: 'eur', GU: 'usd', GW: 'xof',
+  HR: 'eur', IE: 'eur', IN: 'inr', IO: 'usd', IT: 'eur', KW: 'kwd', LT: 'eur',
+  LU: 'eur', LV: 'eur', MC: 'eur', ME: 'eur', MF: 'eur', MH: 'usd', ML: 'xof', MP: 'usd',
+  MQ: 'eur', MT: 'eur', MX: 'usd', NE: 'xof', NL: 'eur', OM: 'omr', PE: 'usd', PH: 'php',
+  PK: 'pkr', PM: 'eur', PR: 'usd', PT: 'eur', PW: 'usd', QA: 'qar', RE: 'eur', SA: 'sar',
+  SI: 'eur', SK: 'eur', SM: 'eur', SN: 'xof', SV: 'usd', TC: 'usd', TF: 'eur', TG: 'xof',
+  TL: 'usd', TN: 'tnd', TR: 'try', TW: 'twd', TZ: 'tzs', UM: 'usd', US: 'usd', UY: 'usd',
+  VA: 'eur', VG: 'usd', VI: 'usd', XK: 'eur', YT: 'eur', ZA: 'zar'
 };
 var timezoneCountries = {
   AD: 'Europe/Andorra',
@@ -1358,7 +1334,6 @@ var timezoneCountries = {
   AT: 'Europe/Vienna',
   AU: 'Antarctica/Macquarie Australia/ACT Australia/Adelaide Australia/Brisbane Australia/Broken_Hill Australia/Canberra Australia/Currie Australia/Darwin Australia/Eucla Australia/Hobart Australia/LHI Australia/Lindeman Australia/Lord_Howe Australia/Melbourne Australia/NSW Australia/North Australia/Perth Australia/Queensland Australia/South Australia/Sydney Australia/Tasmania Australia/Victoria Australia/West Australia/Yancowinna',
   AX: 'Europe/Mariehamn',
-  AZ: 'Asia/Baku',
   BD: 'Asia/Dacca Asia/Dhaka',
   BE: 'CET Europe/Brussels MET',
   BF: 'Africa/Ouagadougou',
@@ -1369,11 +1344,8 @@ var timezoneCountries = {
   BR: 'America/Araguaina America/Bahia America/Belem America/Boa_Vista America/Campo_Grande America/Cuiaba America/Eirunepe America/Fortaleza America/Maceio America/Manaus America/Noronha America/Porto_Acre America/Porto_Velho America/Recife America/Rio_Branco America/Santarem America/Sao_Paulo Brazil/Acre Brazil/DeNoronha Brazil/East Brazil/West',
   BW: 'Africa/Gaborone',
   CA: 'America/Atikokan America/Blanc-Sablon America/Cambridge_Bay America/Coral_Harbour America/Creston America/Dawson America/Dawson_Creek America/Edmonton America/Fort_Nelson America/Glace_Bay America/Goose_Bay America/Halifax America/Inuvik America/Iqaluit America/Moncton America/Montreal America/Nipigon America/Pangnirtung America/Rainy_River America/Rankin_Inlet America/Regina America/Resolute America/St_Johns America/Swift_Current America/Thunder_Bay America/Toronto America/Vancouver America/Whitehorse America/Winnipeg America/Yellowknife Canada/Atlantic Canada/Central Canada/Eastern Canada/Mountain Canada/Newfoundland Canada/Pacific Canada/Saskatchewan Canada/Yukon',
-  CF: 'Africa/Bangui',
-  CG: 'Africa/Brazzaville',
   CI: 'Africa/Abidjan',
   CL: 'America/Coyhaique America/Punta_Arenas America/Santiago Chile/Continental Chile/EasterIsland Pacific/Easter',
-  CM: 'Africa/Douala',
   CN: 'Asia/Chongqing Asia/Chungking Asia/Harbin Asia/Kashgar Asia/Shanghai Asia/Urumqi PRC',
   CO: 'America/Bogota',
   CR: 'America/Costa_Rica',
@@ -1384,41 +1356,26 @@ var timezoneCountries = {
   EC: 'America/Guayaquil Pacific/Galapagos',
   EE: 'Europe/Tallinn',
   EG: 'Africa/Cairo Egypt',
-  EH: 'Africa/El_Aaiun',
   ES: 'Africa/Ceuta Atlantic/Canary Europe/Madrid',
   ET: 'Africa/Addis_Ababa',
   FI: 'Europe/Helsinki',
   FM: 'Pacific/Chuuk Pacific/Kosrae Pacific/Pohnpei Pacific/Ponape Pacific/Truk Pacific/Yap',
   FR: 'Europe/Paris',
-  GA: 'Africa/Libreville',
   GB: 'Europe/Belfast Europe/London GB GB-Eire',
-  GE: 'Asia/Tbilisi',
   GF: 'America/Cayenne',
-  GH: 'Africa/Accra',
   GP: 'America/Guadeloupe',
-  GQ: 'Africa/Malabo',
   GR: 'EET Europe/Athens',
   GU: 'Pacific/Guam',
   GW: 'Africa/Bissau',
-  HK: 'Asia/Hong_Kong Hongkong',
   HR: 'Europe/Zagreb',
-  ID: 'Asia/Jakarta Asia/Jayapura Asia/Makassar Asia/Pontianak Asia/Ujung_Pandang',
   IE: 'Eire Europe/Dublin',
-  IL: 'Asia/Jerusalem Asia/Tel_Aviv Israel',
   IN: 'Asia/Calcutta Asia/Kolkata',
   IO: 'Indian/Chagos',
   IT: 'Europe/Rome',
-  JO: 'Asia/Amman',
-  JP: 'Asia/Tokyo Japan',
-  KE: 'Africa/Nairobi',
-  KR: 'Asia/Seoul ROK',
   KW: 'Asia/Kuwait',
-  KZ: 'Asia/Almaty Asia/Aqtau Asia/Aqtobe Asia/Atyrau Asia/Oral Asia/Qostanay Asia/Qyzylorda',
-  LK: 'Asia/Colombo',
   LT: 'Europe/Vilnius',
   LU: 'Europe/Luxembourg',
   LV: 'Europe/Riga',
-  MA: 'Africa/Casablanca',
   MC: 'Europe/Monaco',
   ME: 'Europe/Podgorica',
   MF: 'America/Marigot',
@@ -1427,51 +1384,39 @@ var timezoneCountries = {
   MP: 'Pacific/Saipan',
   MQ: 'America/Martinique',
   MT: 'Europe/Malta',
-  MU: 'Indian/Mauritius',
   MX: 'America/Bahia_Banderas America/Cancun America/Chihuahua America/Ciudad_Juarez America/Ensenada America/Hermosillo America/Matamoros America/Mazatlan America/Merida America/Mexico_City America/Monterrey America/Ojinaga America/Santa_Isabel America/Tijuana Mexico/BajaNorte Mexico/BajaSur Mexico/General',
-  MY: 'Asia/Kuala_Lumpur Asia/Kuching',
-  NA: 'Africa/Windhoek',
   NE: 'Africa/Niamey',
-  NG: 'Africa/Lagos',
   NL: 'Europe/Amsterdam',
-  NP: 'Asia/Kathmandu Asia/Katmandu',
   OM: 'Asia/Muscat',
   PE: 'America/Lima',
   PH: 'Asia/Manila',
   PK: 'Asia/Karachi',
   PM: 'America/Miquelon',
   PR: 'America/Puerto_Rico',
-  PS: 'Asia/Gaza Asia/Hebron',
   PT: 'Atlantic/Azores Atlantic/Madeira Europe/Lisbon Portugal WET',
   PW: 'Pacific/Palau',
   QA: 'Asia/Qatar',
   RE: 'Indian/Reunion',
   SA: 'Asia/Riyadh',
-  SG: 'Asia/Singapore Singapore',
   SI: 'Europe/Ljubljana',
   SK: 'Europe/Bratislava',
   SM: 'Europe/San_Marino',
   SN: 'Africa/Dakar',
   SV: 'America/El_Salvador',
   TC: 'America/Grand_Turk',
-  TD: 'Africa/Ndjamena',
   TF: 'Indian/Kerguelen',
   TG: 'Africa/Lome',
-  TH: 'Asia/Bangkok',
   TL: 'Asia/Dili',
   TN: 'Africa/Tunis',
   TR: 'Asia/Istanbul Europe/Istanbul Turkey',
   TW: 'Asia/Taipei ROC',
   TZ: 'Africa/Dar_es_Salaam',
-  UG: 'Africa/Kampala',
   UM: 'Pacific/Midway Pacific/Wake',
   US: 'America/Adak America/Anchorage America/Atka America/Boise America/Chicago America/Denver America/Detroit America/Fort_Wayne America/Indiana/Indianapolis America/Indiana/Knox America/Indiana/Marengo America/Indiana/Petersburg America/Indiana/Tell_City America/Indiana/Vevay America/Indiana/Vincennes America/Indiana/Winamac America/Indianapolis America/Juneau America/Kentucky/Louisville America/Kentucky/Monticello America/Knox_IN America/Los_Angeles America/Louisville America/Menominee America/Metlakatla America/New_York America/Nome America/North_Dakota/Beulah America/North_Dakota/Center America/North_Dakota/New_Salem America/Phoenix America/Shiprock America/Sitka America/Yakutat CST6CDT EST5EDT HST MST MST7MDT Navajo PST8PDT Pacific/Honolulu Pacific/Johnston US/Alaska US/Aleutian US/Arizona US/Central US/East-Indiana US/Eastern US/Hawaii US/Indiana-Starke US/Michigan US/Mountain US/Pacific',
   UY: 'America/Montevideo',
-  UZ: 'Asia/Samarkand Asia/Tashkent',
   VA: 'Europe/Vatican',
   VG: 'America/Tortola',
   VI: 'America/St_Thomas America/Virgin',
-  VN: 'Asia/Ho_Chi_Minh Asia/Saigon',
   YT: 'Indian/Mayotte',
   ZA: 'Africa/Johannesburg'
 };
@@ -1508,10 +1453,9 @@ function initCurrency(){
 function cyName(c){for(var i=0;i<CURS.length;i++)if(CURS[i][0]===c)return CURS[i][1];return c.toUpperCase()}
 function cyUi(){var c=$('cy').value;$('cyv').value=c.toUpperCase()+' \u00b7 '+cyName(c);$('cyv').placeholder=t('currency_ph')}
 var DEFAULT_CURRENCY_CODES = [
-  'aed','bdt','usd','eur','gbp','sar',
-  'inr','myr','sgd','cny','aud',
-  'pkr','npr','lkr','idr','thb','php','jpy','krw','hkd',
-  'qar','kwd','omr','bhd','zar','kes','ngn'
+  'aed','bdt','usd','eur','gbp','sar','inr','cny',
+  'aud','pkr','php','qar','kwd','omr','bhd',
+  'zar','xof'
 ];
 function cyFind(q){q=(q||'').toLowerCase().trim();if(!q)return DEFAULT_CURRENCY_CODES.map(function(code){
   return CURS.find(function(currency){return currency[0]===code});
