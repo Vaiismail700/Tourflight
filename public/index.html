@@ -3,14 +3,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tourflight – Explore · Compare · Fly</title>
 <meta name="description" content="Search and compare flights. Tourflight never takes payments; you book on the partner site.">
- <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
-  (function () {
-      var script = document.createElement("script");
-      script.async = 1;
-      script.setAttribute("data-cmp-ab","2");
-      script.src = 'https://emrldco.com/NjA3MzI1.js?t=607325';
-      document.head.appendChild(script);})();
-</script>
 <script>
 // Multi-site backend config: set API_BASE_URL (e.g. 'https://tourflight.onrender.com') when hosted separately
 window.TF_CONFIG = Object.assign({
@@ -293,12 +285,6 @@ html[dir="rtl"] .addots{right:auto;left:12px}
   .ad-side:empty{visibility:hidden}.ad-side .adtag{color:#fff}
 }
 .cal-step{margin:0 0 8px;font-weight:700;color:var(--ink)}
-#welcome{width:min(720px,calc(100% - 24px));max-height:calc(100% - 32px);overflow:auto;border:1px solid var(--line);border-radius:16px;padding:20px;background:var(--card);color:var(--ink)}
-#welcome::backdrop{background:#0a162c99}#welcome h2{margin:0 32px 8px 0}
-#welcome .popup-close{position:absolute;inset-inline-end:12px;top:12px;border:1px solid var(--line);border-radius:50%;background:var(--field);color:var(--ink);width:34px;height:34px;font-size:22px;cursor:pointer}
-#welcome-ad:empty{display:none}#welcome-ad{background:var(--field);color:var(--ink);border-color:var(--line);margin-bottom:16px}
-#welcome-ad .adin{display:grid;gap:12px}#welcome-ad .adimg{width:100%;height:auto;max-height:50vh;object-fit:contain}#welcome-ad .adtag{color:#fff}#welcome-ad .adcta{justify-self:start}
-@media(max-width:640px){#welcome{padding:16px}#welcome-ad .adcta{white-space:normal}}
 @media(max-width:640px){
   .ad-layout{margin-top:-40px}.ad-layout .page{align-items:stretch}
   .cal.on,.cal.r.on{position:fixed;inset:auto 12px 12px;width:auto;max-width:420px;margin:0 auto;max-height:calc(100dvh - 24px);overflow:auto;z-index:60}
@@ -319,18 +305,19 @@ html[dir="rtl"] .addots{right:auto;left:12px}
   right: max(16px, env(safe-area-inset-right));
   bottom: max(16px, env(safe-area-inset-bottom));
   z-index: 45;
-  display: inline-flex;
-  align-items: center;
-  min-height: 48px;
-  padding: 0 18px;
-  border: 1px solid #fff;
-  border-radius: 28px;
-  background: #1458c7;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #ffffff90;
+  border-radius: 50%;
+  background: #087b72;
   color: #fff;
   font-weight: 700;
   text-decoration: none;
   box-shadow: 0 4px 20px #0a2a5e55;
 }
+.email-support:hover { background: #08625c; }
 .email-support:focus-visible { outline: 3px solid #ffb020; outline-offset: 2px; }
 footer { padding-bottom: max(72px, calc(env(safe-area-inset-bottom) + 58px)); }
 </style>
@@ -338,7 +325,11 @@ footer { padding-bottom: max(72px, calc(env(safe-area-inset-bottom) + 58px)); }
  section[aria-labelledby="popular-flight-routes"] {
   max-width: 1120px;
   margin: 24px auto;
-  padding: 0 16px;
+  width: calc(100% - 32px);
+  padding: clamp(14px, 3vw, 24px);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--card);
 }
 
 #popular-flight-routes {
@@ -362,14 +353,20 @@ section[aria-labelledby="popular-flight-routes"] a:visited {
 }
 
 section[aria-labelledby="popular-flight-routes"] li a {
-  display: block;
-  padding: 12px 14px;
-  border: 1px solid var(--line, #64748b);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 46px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-inline-start: 3px solid var(--grn);
   border-radius: 10px;
-  background: var(--card, transparent);
+  background: var(--field);
   text-decoration: none;
 }
 
+section[aria-labelledby="popular-flight-routes"] li a:hover { background: var(--hov); }
 section[aria-labelledby="popular-flight-routes"] a:hover,
 section[aria-labelledby="popular-flight-routes"] a:focus-visible {
   text-decoration: underline;
@@ -391,7 +388,7 @@ section[aria-labelledby="popular-flight-routes"] a:focus-visible {
 <div class="top"><div class="tabs" id="tabs"><button type="button" class="t" data-t="oneway" aria-pressed="false" data-i18n="tab_oneway">One way</button><button type="button" class="t" data-t="round" aria-pressed="true" data-i18n="tab_round">Round trip</button><button type="button" class="t" data-t="multi" aria-pressed="false" data-i18n="tab_multi">Multi-city</button></div><div class="opts"><details class="pax" id="pxd"><summary id="pxs">1 Adult</summary><div class="paxbox"><div class="pr2"><div><span data-i18n="adults">Adults</span><small data-i18n="adults_sub">12+ years</small></div><div class="stp"><button type="button" data-aria-key="fewer_adults" aria-label="Fewer Adults" onclick="chg('a',-1)">−</button><b id="na">1</b><button type="button" data-aria-key="more_adults" aria-label="More Adults" onclick="chg('a',1)">+</button></div></div><div class="pr2"><div><span data-i18n="children">Children</span><small data-i18n="children_sub">2–11 years</small></div><div class="stp"><button type="button" data-aria-key="fewer_children" aria-label="Fewer Children" onclick="chg('c',-1)">−</button><b id="nc">0</b><button type="button" data-aria-key="more_children" aria-label="More Children" onclick="chg('c',1)">+</button></div></div><div class="pr2"><div><span data-i18n="infants">Infants</span><small data-i18n="infants_sub">Under 2 years</small></div><div class="stp"><button type="button" data-aria-key="fewer_infants" aria-label="Fewer Infants" onclick="chg('i',-1)">−</button><b id="ni">0</b><button type="button" data-aria-key="more_infants" aria-label="More Infants" onclick="chg('i',1)">+</button></div></div></div></details><select id="cabin" data-aria-key="cabin_aria" aria-label="Cabin class"><option value="economy" data-i18n="cabin_eco">Economy</option><option value="business" data-i18n="cabin_biz">Business</option></select></div></div>
 <div id="legs"></div>
 <div class="g"><div><label for="cyv" data-i18n="currency_lbl">Currency (type to search)</label><div class="acw"><input type="hidden" id="cy" value="aed"><input id="cyv" autocomplete="off" spellcheck="false" data-ph-key="currency_ph" placeholder="Search currency"><div class="sug" id="cys" role="listbox"></div></div></div>
-<div style="align-self:end"><label style="display:flex;gap:8px;align-items:center;margin:0 0 8px"><input type="checkbox" id="mo" checked style="width:auto"> <span data-i18n="month_flex">Flexible dates: show the cheapest across the whole month</span></label><div class="s" style="margin-top:-5px" id="month-hint" aria-live="polite">Whole-month search is on. Untick it to search only the selected dates.</div></div></div>
+<div style="align-self:end"><label style="display:flex;gap:8px;align-items:center;margin:0 0 8px"><input type="checkbox" id="mo" autocomplete="off" style="width:auto"> <span data-i18n="month_flex">Flexible dates: show the cheapest across the whole month</span></label><div class="s" style="margin-top:-5px" id="month-hint" aria-live="polite">Only the selected dates will be searched.</div></div></div>
 <button type="button" class="go" id="go" data-i18n="search_btn">Search flights</button>
 <div class="tr" data-i18n="trust">Tourflight never takes payments or card details. You book on the partner site. Prices come from recent searches and may have changed.</div>
 </div><main id="res"></main></div></div>
@@ -412,12 +409,9 @@ section[aria-labelledby="popular-flight-routes"] a:focus-visible {
 <p data-i18n="f_disc">Tourflight is a flight search and comparison service. We do not sell tickets or take payments. Prices come from third-party sources, can change at any time and must be confirmed on the booking site. Baggage rules and fare conditions are set by the airline or booking site. We may earn a commission when you book through partner links.</p>
 <p data-i18n="f_copy">&copy; Tourflight. All rights reserved.</p></div></footer>
 <div class="ovl" id="ofm" hidden role="dialog" aria-modal="true" aria-labelledby="oft"><div class="ofd"><div class="ofh"><div><div class="ofe" data-i18n="of_eyebrow">Flight offers</div><h3 id="oft">Offers</h3></div><button type="button" class="ofx" id="ofx" data-aria-key="close_aria" aria-label="Close offers" title="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="ofb" id="ofb"></div></div></div>
-<dialog id="welcome" aria-labelledby="welcome-title">
-  <h2 id="welcome-title" data-i18n="welcome_title">Welcome to Tourflight</h2>
-  <p data-i18n="welcome_copy">Search recent flight prices and continue to a provider to book.</p>
-  <div class="ad" id="welcome-ad" aria-label="Advertisement"></div>
-  <form method="dialog"><button class="popup-close" aria-label="Close" autofocus>×</button><button class="go" data-i18n="welcome_close">Continue to search</button></form>
-</dialog>
+<a class="email-support" href="mailto:support@tourflight.fly?subject=Tourflight%20Support" data-aria-key="email_support" aria-label="Email Support">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+</a>
 <script src="/ads/placements.js"></script>
 <script src="/affiliate-links.js"></script>
 <script>
@@ -500,7 +494,7 @@ en:{
   flex_on_note:'Flexible dates is on: the flights below can be from any day in the month, not only the dates you picked.',
   direct:'Direct',stop_1:'1 stop',one_way:'One way',round_trip:'Round trip',outbound:'Outbound',return_leg:'Return',
   airline_fb:'Airline',flight_fb:'Flight',tap_offers:'Tap for agency offers',best_price:'Best price found · {ag}',view_offers:'View offers',
-  pick_depart:'Choose departure date',pick_return:'Choose return date',expand_month:'Search this whole month',welcome_title:'Welcome to Tourflight',welcome_copy:'Search recent flight prices and continue to a provider to book.',welcome_close:'Continue to search',all_stops:'Any number of stops',
+  pick_depart:'Choose departure date',pick_return:'Choose return date',expand_month:'Search this whole month',all_stops:'Any number of stops',
   stops_2plus:'2+ stops',direction_stops:'One airline per direction',direction_help:'Known mixed-airline journeys are hidden. The airline may differ on the return. Unverified journeys are shown separately.',direction_unverified:'Airline details incomplete — check with the provider',stop_many:'{n} stops',stop_unknown:'Stops unknown',return_airline_unknown:'Return airline unavailable',check_us_bangla:'Check US-Bangla Airlines',
   search_timeout:'Flight search took too long. Try again or check prices on Aviasales.',
   live_search:'Check live prices on Aviasales',price_estimate:'Recent price estimate. Confirm the fare and availability on the provider’s site.',no_filter_matches:'No flights match your selected filters.',
@@ -581,7 +575,7 @@ ar:{
   flex_on_note:'التواريخ المرنة مفعّلة: قد تكون الرحلات أدناه من أي يوم في الشهر وليس فقط التواريخ التي اخترتها.',
   direct:'مباشر',stop_1:'توقف واحد',one_way:'ذهاب فقط',round_trip:'ذهاب وعودة',outbound:'الذهاب',return_leg:'العودة',
   airline_fb:'شركة طيران',flight_fb:'رحلة',tap_offers:'اضغط لعروض الوكالات',best_price:'أفضل سعر · {ag}',view_offers:'عرض العروض',
-  pick_depart:'اختر تاريخ الذهاب',pick_return:'اختر تاريخ العودة',expand_month:'ابحث في هذا الشهر بالكامل',welcome_title:'مرحباً بك في Tourflight',welcome_copy:'ابحث عن أسعار الرحلات الحديثة ثم تابع الحجز لدى المزوّد.',welcome_close:'متابعة البحث',all_stops:'أي عدد من التوقفات',
+  pick_depart:'اختر تاريخ الذهاب',pick_return:'اختر تاريخ العودة',expand_month:'ابحث في هذا الشهر بالكامل',all_stops:'أي عدد من التوقفات',
   stops_2plus:'توقفان أو أكثر',direction_stops:'شركة طيران واحدة لكل اتجاه',direction_help:'تُخفى الرحلات التي تشغّلها شركات مختلفة في الاتجاه نفسه. يمكن أن تختلف شركة العودة. تظهر الرحلات غير المؤكدة منفصلة.',direction_unverified:'بيانات شركة الطيران غير مكتملة — تحقق لدى المزوّد',stop_many:'{n} توقفات',stop_unknown:'عدد التوقفات غير معروف',return_airline_unknown:'شركة طيران العودة غير متوفرة',check_us_bangla:'تحقق من رحلات US-Bangla',
   search_timeout:'استغرق البحث وقتًا طويلًا. أعد المحاولة أو تحقق من الأسعار على Aviasales.',
   live_search:'تحقق من الأسعار الحالية على Aviasales',price_estimate:'سعر تقديري حديث. تحقق من السعر والتوفر على موقع المزوّد.',no_filter_matches:'لا توجد رحلات مطابقة للفلاتر المحددة.',
@@ -662,7 +656,7 @@ es:{
   flex_on_note:'Fechas flexibles activadas: los vuelos de abajo pueden ser de cualquier día del mes, no solo de las fechas elegidas.',
   direct:'Directo',stop_1:'1 escala',one_way:'Solo ida',round_trip:'Ida y vuelta',outbound:'Ida',return_leg:'Vuelta',
   airline_fb:'Aerolínea',flight_fb:'Vuelo',tap_offers:'Toca para ver ofertas de agencias',best_price:'Mejor precio · {ag}',view_offers:'Ver ofertas',
-  pick_depart:'Elige la fecha de ida',pick_return:'Elige la fecha de vuelta',expand_month:'Buscar en todo el mes',welcome_title:'Te damos la bienvenida a Tourflight',welcome_copy:'Busca precios recientes y continúa con el proveedor para reservar.',welcome_close:'Continuar a la búsqueda',all_stops:'Cualquier número de escalas',
+  pick_depart:'Elige la fecha de ida',pick_return:'Elige la fecha de vuelta',expand_month:'Buscar en todo el mes',all_stops:'Cualquier número de escalas',
   stops_2plus:'2 o más escalas',direction_stops:'Una aerolínea por trayecto',direction_help:'Se ocultan los trayectos con distintas aerolíneas en el mismo sentido. La de vuelta puede ser distinta. Los trayectos sin verificar se muestran aparte.',direction_unverified:'Aerolíneas sin verificar — consulta al proveedor',stop_many:'{n} escalas',stop_unknown:'Escalas desconocidas',return_airline_unknown:'Aerolínea de vuelta no disponible',check_us_bangla:'Consultar US-Bangla Airlines',
   search_timeout:'La búsqueda tardó demasiado. Inténtalo de nuevo o consulta los precios en Aviasales.',
   live_search:'Consulta precios en tiempo real en Aviasales',price_estimate:'Precio reciente estimado. Confirma la tarifa y la disponibilidad en el sitio del proveedor.',no_filter_matches:'Ningún vuelo coincide con los filtros seleccionados.',
@@ -743,7 +737,7 @@ hi:{
   flex_on_note:'लचीली तारीखें चालू हैं: नीचे दी गई उड़ानें महीने के किसी भी दिन की हो सकती हैं, केवल आपकी चुनी गई तारीखों की नहीं।',
   direct:'सीधी',stop_1:'1 स्टॉप',one_way:'वन-वे',round_trip:'राउंड ट्रिप',outbound:'जाना',return_leg:'वापसी',
   airline_fb:'एयरलाइन',flight_fb:'उड़ान',tap_offers:'एजेंसी ऑफ़र के लिए टैप करें',best_price:'सबसे अच्छी कीमत · {ag}',view_offers:'ऑफ़र देखें',
-  pick_depart:'प्रस्थान की तारीख चुनें',pick_return:'वापसी की तारीख चुनें',expand_month:'इस पूरे महीने में खोजें',welcome_title:'Tourflight में आपका स्वागत है',welcome_copy:'हाल की कीमतें देखें और बुकिंग के लिए प्रदाता की साइट पर जाएँ।',welcome_close:'खोज जारी रखें',all_stops:'किसी भी संख्या में स्टॉप',
+  pick_depart:'प्रस्थान की तारीख चुनें',pick_return:'वापसी की तारीख चुनें',expand_month:'इस पूरे महीने में खोजें',all_stops:'किसी भी संख्या में स्टॉप',
   stops_2plus:'2 या अधिक स्टॉप',direction_stops:'हर दिशा में एक एयरलाइन',direction_help:'एक ही दिशा में अलग एयरलाइन वाली यात्राएँ छिपाई जाती हैं। वापसी की एयरलाइन अलग हो सकती है। अपुष्ट यात्राएँ अलग दिखाई जाती हैं।',direction_unverified:'एयरलाइन की जानकारी अधूरी है — प्रदाता से जाँचें',stop_many:'{n} स्टॉप',stop_unknown:'स्टॉप की जानकारी नहीं',return_airline_unknown:'वापसी की एयरलाइन उपलब्ध नहीं',check_us_bangla:'US-Bangla Airlines देखें',
   search_timeout:'खोज में बहुत समय लगा। फिर कोशिश करें या Aviasales पर कीमतें देखें।',
   live_search:'Aviasales पर लाइव कीमतें देखें',price_estimate:'हाल का अनुमानित किराया। प्रदाता की साइट पर कीमत और उपलब्धता की पुष्टि करें।',no_filter_matches:'चुने गए फ़िल्टर से कोई उड़ान मेल नहीं खाती।',
@@ -799,10 +793,10 @@ function applyLang(l){
   if(data.length){
     var al={},mn2={};
     data.forEach(function(x){(x.j.data||[]).forEach(function(f){if(f.airline){al[f.airline]=f.airline_name||f.airline;mn2[f.airline]=Math.min(mn2[f.airline]||1e18,f.price)}})});
-    var cs=null;data.forEach(function(x){if(!cs&&x.j&&x.j.currency)cs=x.j.currency});var sy=symOf(cs||'usd');
+    var cs=null;data.forEach(function(x){if(!cs&&x.j&&x.j.currency)cs=x.j.currency});var cy=cs||$('cy').value;
     var checked={};document.querySelectorAll('#al input:checked').forEach(function(i){checked[i.value]=1});
     if(document.querySelectorAll('#al input').length>0){
-      $('al').innerHTML=Object.keys(al).sort(function(a,b){return mn2[a]-mn2[b]}).map(function(c){return '<div class="ar"><label class="ck"><input type="checkbox" value="'+esc(c)+'"'+(checked[c]?' checked':'')+'>'+logo(c)+'<span class="an">'+esc(al[c])+'</span></label><span class="ap">'+sy+fmtN(mn2[c])+'</span><button type="button" class="only" data-c="'+esc(c)+'">'+esc(t('only'))+'</button></div>'}).join('')||'<div class="s">'+esc(t('no_airlines'))+'</div>';
+      $('al').innerHTML=Object.keys(al).sort(function(a,b){return mn2[a]-mn2[b]}).map(function(c){return '<div class="ar"><label class="ck"><input type="checkbox" value="'+esc(c)+'"'+(checked[c]?' checked':'')+'>'+logo(c)+'<span class="an">'+esc(al[c])+'</span></label><span class="ap">'+esc(money(mn2[c],cy))+'</span><button type="button" class="only" data-c="'+esc(c)+'">'+esc(t('only'))+'</button></div>'}).join('')||'<div class="s">'+esc(t('no_airlines'))+'</div>';
     }
     draw();
   }
@@ -892,7 +886,7 @@ $('legs').addEventListener('focusin',function(e){if(e.target.dataset&&e.target.d
 $('legs').addEventListener('click',function(e){var it=e.target.closest&&e.target.closest('.si');if(it)pick(it.closest('.acw').querySelector('input'),it.dataset.c)});
 $('legs').addEventListener('keydown',function(e){var inp=e.target;if(!inp.dataset||!inp.dataset.ac)return;var box=inp.parentNode.querySelector('.sug');if(!box.classList.contains('on'))return;
 var its=box.querySelectorAll('.si'),i=parseInt(box.dataset.i||'-1',10);
-if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();i=e.key==='ArrowDown'?Math.min(i+1,its.length-1):Math.max(i-1,0);its.forEach(function(x,k){x.classList.toggle('hl',k===i)});box.dataset.i=i}
+if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();i=e.key==='ArrowDown'?Math.min(i+1,its.length-1):Math.max(i-1,0);its.forEach(function(x,k){x.classList.toggle('hl',k===i)});if(its[i])its[i].scrollIntoView({block:'nearest'});box.dataset.i=i}
 else if(e.key==='Enter'&&its.length){e.preventDefault();pick(inp,its[i>=0?i:0].dataset.c)}else if(e.key==='Escape')box.classList.remove('on')});
 document.addEventListener('pointerdown',function(e){if(!e.target.closest('.acw'))document.querySelectorAll('.sug.on').forEach(function(b){b.classList.remove('on')})});
 var cal={y:0,m:0,inp:null,box:null,pickingReturn:false};
@@ -902,12 +896,26 @@ function fmt(v){if(!v)return'';var p=v.split('-');try{return new Date(+p[0],+p[1
 function dField(id,label){
 return '<div class="acw"><label for="v_'+id+'">'+esc(label)+'</label><input type="hidden" id="'+id+'" min="'+today+'"><input id="v_'+id+'" class="dpi" inputmode="none" aria-expanded="false" data-for="'+id+'" readonly placeholder="'+esc(t('select_date'))+'" autocomplete="off"><div class="cal'+(id==='rt'?' r':'')+'"></div></div>'}
 function syncDates(){document.querySelectorAll('.dpi').forEach(function(i){i.value=fmt($(i.dataset.for).value);i.placeholder=t('select_date')})}
-var SYM={usd:'$',eur:'\u20ac',gbp:'\u00a3',inr:'\u20b9',bdt:'\u09f3',jpy:'\u00a5',cny:'CN\u00a5',krw:'\u20a9',php:'\u20b1',vnd:'\u20ab',try:'\u20ba',egp:'E\u00a3',ngn:'\u20a6',rub:'\u20bd',brl:'R$',mxn:'MX$',hkd:'HK$',aud:'A$',cad:'C$',nzd:'NZ$',sgd:'S$',zar:'R ',chf:'CHF ',sar:'SR ',qar:'QR ',pkr:'Rs ',lkr:'Rs ',npr:'Rs ',myr:'RM ',thb:'\u0e3f',idr:'Rp '};
+var SYM={usd:'$',eur:'\u20ac',gbp:'\u00a3',inr:'\u20b9',bdt:'\u09f3',jpy:'\u00a5',cny:'CN\u00a5',krw:'\u20a9',php:'\u20b1',vnd:'\u20ab',try:'\u20ba',egp:'E\u00a3',ngn:'\u20a6',hkd:'HK$',aud:'A$',sgd:'S$',zar:'R ',sar:'SR ',qar:'QR ',pkr:'Rs ',lkr:'Rs ',npr:'Rs ',myr:'RM ',thb:'\u0e3f',idr:'Rp '};
 function symOf(c){c=String(c).toLowerCase();return SYM[c]||c.toUpperCase()+' '}
-function fmtN(n){try{return Math.round(n).toLocaleString(t('numLocale'))}catch(e){return String(Math.round(n))}}
+var priceFormats = new Map();
+function money(n, currency, compact){
+  var code=String(currency).toUpperCase(), locale=t('numLocale');
+  var key=[locale,code,Boolean(compact)].join('|');
+  try{
+    if(!priceFormats.has(key)){
+      priceFormats.set(key,new Intl.NumberFormat(locale,{
+        style:'currency',currency:code,currencyDisplay:'code',
+        ...(compact?{notation:'compact'}:{minimumFractionDigits:0})
+      }));
+    }
+    return priceFormats.get(key).format(Number(n));
+  }catch(e){return code+' '+String(n)}
+}
 function addDays(isoStr,n){var p=isoStr.split('-');return new Date(Date.UTC(+p[0],+p[1]-1,+p[2]+n)).toISOString().slice(0,10)}
 function shortDate(d){var p=d.split('-');try{return new Date(+p[0],+p[1]-1,+p[2]).toLocaleDateString(t('locale'),{weekday:'short',day:'numeric',month:'short'})}catch(e){return d}}
-function extractPricesMap(j){
+function extractPricesMap(j,currency){
+  if(!j||j.error||(j.currency&&String(j.currency).toLowerCase()!==currency))return {};
   if(j&&j.prices&&typeof j.prices==='object')return j.prices;
   var map={};
   if(j&&Array.isArray(j.days)){
@@ -918,22 +926,22 @@ function extractPricesMap(j){
   return map;
 }
 var strips={};
-function fillStrip(xi,back){var k=(back?'b':'')+xi,x=data[xi],el=$('st'+k);if(!el||!x)return;var q=x.q;
+function fillStrip(xi,back){var k=(back?'b':'')+xi,x=data[xi],el=$('st'+k);if(!el||!x)return;var q=x.q, currency=x.j.currency||$('cy').value;
 var base=back?q.r0:(q.d0||q.d);if(!base||base.length===7){el.style.display='none';return}
 if(strips[k]){paintStrip(xi,back);return}
 el.innerHTML='<div class="s">'+esc(t('strip_loading'))+'</div>';
 var start=addDays(base,-10);if(start<today)start=today;if(back&&q.d0&&start<q.d0)start=q.d0;var end=addDays(base,20);if(end<start)end=start;var months=[],mc=start.slice(0,7);while(mc<=end.slice(0,7)){months.push(mc);var pp=mc.split('-');mc=new Date(Date.UTC(+pp[0],+pp[1],1)).toISOString().slice(0,7)}
-Promise.all(months.map(function(mo){return fetch(apiUrl('/api/calendar?origin='+(back?q.t:q.f)+'&destination='+(back?q.f:q.t)+'&month='+mo+'&currency='+$('cy').value)).then(readJsonSafe).catch(function(){return{prices:{}}})})).then(function(rs){
+Promise.all(months.map(function(mo){return fetch(apiUrl('/api/calendar?origin='+(back?q.t:q.f)+'&destination='+(back?q.f:q.t)+'&month='+mo+'&currency='+currency)).then(readJsonSafe).catch(function(){return{prices:{}}})})).then(function(rs){
 if(data[xi]!==x)return;
-var pr={};rs.forEach(function(r){var pm=extractPricesMap(r);Object.keys(pm).forEach(function(k){pr[k]=pm[k]})});
-strips[k]={start:start,end:end,pr:pr,cy:(rs[0]&&rs[0].currency)||$('cy').value,sort:'date'};paintStrip(xi,back)})}
+var pr={};rs.forEach(function(r){var pm=extractPricesMap(r,currency);Object.keys(pm).forEach(function(k){pr[k]=pm[k]})});
+strips[k]={start:start,end:end,pr:pr,cy:currency,sort:'date'};paintStrip(xi,back)})}
 function paintStrip(xi,back){var k=(back?'b':'')+xi,st=strips[k],el=$('st'+k);if(!st||!el)return;var q=data[xi].q,days=[],lo=null,loD='',cur=back?q.r0:(q.d0||q.d),ttl=(back?t('strip_ret'):(q.r0?t('strip_dep'):t('strip_any')))+t('strip_range');
 for(var d=st.start;d<=st.end;d=addDays(d,1)){var p=st.pr[d]||0;days.push({d:d,p:p});if(p&&(lo===null||p<lo)){lo=p;loD=d}}
 if(lo===null){el.innerHTML='<div class="s">'+esc(t('strip_none'))+'</div>';return}
 if(st.sort==='price')days.sort(function(a,b){return(a.p||1e12)-(b.p||1e12)});
-var sym=symOf(st.cy),dirTxt=back?t('strip_dir_ret'):t('strip_dir_out');
-el.innerHTML='<div class="sh"><b>'+esc(ttl)+'</b><span class="s">'+esc(t('cheapest_lbl',{d:shortDate(loD),p:sym+fmtN(lo)}))+'</span><button type="button" class="sm ssort" data-x="'+xi+'" data-b="'+(back?1:0)+'" data-k="'+k+'">'+(st.sort==='date'?t('sort_price_btn'):t('sort_date_btn'))+'</button></div><div class="sw"><button type="button" class="arw" data-dir="-1" aria-label="'+esc(t('earlier'))+'">\u2039</button><div class="chips">'
-+days.map(function(o){return '<button type="button" class="chip'+(o.p&&o.p===lo?' lo':'')+(o.d===cur?' cur':'')+'" data-x="'+xi+'" data-b="'+(back?1:0)+'" data-d="'+o.d+'"><b>'+esc(shortDate(o.d))+'</b><span>'+(o.p?sym+fmtN(o.p):'\u2014')+'</span><small>'+(o.p&&o.p===lo?esc(t('lowest')):'')+'</small></button>'}).join('')
+var dirTxt=back?t('strip_dir_ret'):t('strip_dir_out');
+el.innerHTML='<div class="sh"><b>'+esc(ttl)+'</b><span class="s">'+esc(t('cheapest_lbl',{d:shortDate(loD),p:money(lo,st.cy)}))+'</span><button type="button" class="sm ssort" data-x="'+xi+'" data-b="'+(back?1:0)+'" data-k="'+k+'">'+(st.sort==='date'?t('sort_price_btn'):t('sort_date_btn'))+'</button></div><div class="sw"><button type="button" class="arw" data-dir="-1" aria-label="'+esc(t('earlier'))+'">\u2039</button><div class="chips">'
++days.map(function(o){return '<button type="button" class="chip'+(o.p&&o.p===lo?' lo':'')+(o.d===cur?' cur':'')+'" data-x="'+xi+'" data-b="'+(back?1:0)+'" data-d="'+o.d+'"><b>'+esc(shortDate(o.d))+'</b><span>'+(o.p?esc(money(o.p,st.cy)):'\u2014')+'</span><small>'+(o.p&&o.p===lo?esc(t('lowest')):'')+'</small></button>'}).join('')
 +'</div><button type="button" class="arw" data-dir="1" aria-label="'+esc(t('later'))+'">\u203a</button></div><div class="s">'+esc(t('strip_foot',{dir:dirTxt}))+'</div>';var ch=el.querySelector('.chips'),cu=el.querySelector('.chip.cur');if(ch){if(cu)ch.scrollLeft=cu.offsetLeft-ch.clientWidth/2+cu.offsetWidth/2;arwState(el);ch.addEventListener('scroll',function(){arwState(el)})}}
 function arwState(el){var ch=el.querySelector('.chips'),b=el.querySelectorAll('.arw');if(!ch||b.length<2)return;b[0].disabled=ch.scrollLeft<=2;b[1].disabled=ch.scrollLeft+ch.clientWidth>=ch.scrollWidth-2}
 var drag=null,lastDrag=0;
@@ -952,16 +960,15 @@ var calP={};
 function legCodes(inp){var id=inp.dataset.for,n=id==='rt'?0:parseInt(id.slice(1),10),f=codeOf(($('f'+n)||{}).value),t2=codeOf(($('t'+n)||{}).value);
 if(!f||!t2||f===t2)return null;return id==='rt'?[t2,f]:[f,t2]}
 function getPrices(inp,y,m){var c=legCodes(inp);if(!c)return null;var mo=y+'-'+('0'+(m+1)).slice(-2),cy=$('cy').value,key=c[0]+c[1]+mo+cy;
-if(calP[key]===undefined){calP[key]=null;fetch(apiUrl('/api/calendar?origin='+c[0]+'&destination='+c[1]+'&month='+mo+'&currency='+cy)).then(readJsonSafe).then(function(j){calP[key]=extractPricesMap(j);if(cal.box&&cal.box.classList.contains('on')&&(cal.pickingReturn?$('v_rt'):cal.inp)===inp&&cal.y===y&&cal.m===m)renderCal()}).catch(function(){calP[key]={}})}
+if(calP[key]===undefined){calP[key]=null;fetch(apiUrl('/api/calendar?origin='+c[0]+'&destination='+c[1]+'&month='+mo+'&currency='+cy)).then(readJsonSafe).then(function(j){calP[key]=extractPricesMap(j,cy);if(cal.box&&cal.box.classList.contains('on')&&(cal.pickingReturn?$('v_rt'):cal.inp)===inp&&cal.y===y&&cal.m===m)renderCal()}).catch(function(){calP[key]={}})}
 return calP[key]}
-function fmtP(n){return n>=10000?Math.round(n/1000)+'k':String(Math.round(n))}
 function renderCal(){var inp=cal.inp,hid=cal.pickingReturn?$('rt'):$(inp.dataset.for),min=hid.min||today,val=hid.value,dep=hid.id==='rt'?$('d0').value:'',y=cal.y,m=cal.m;
 var pr=getPrices(cal.pickingReturn?$('v_rt'):inp,y,m),mo2=y+'-'+('0'+(m+1)).slice(-2),lo=null,hasp=false;if(pr){var vs=[];Object.keys(pr).forEach(function(k){if(k.slice(0,7)===mo2&&k>=min)vs.push(pr[k])});if(vs.length){lo=Math.min.apply(null,vs);hasp=true}}
 var off=(new Date(y,m,1).getDay()+6)%7,days=new Date(y,m+1,0).getDate();
 var h='<p class="cal-step" aria-live="polite">'+esc(t(hid.id==='rt'?'pick_return':'pick_depart'))+'</p><div class="ch"><button type="button" class="cn" data-n="-1" aria-label="'+esc(t('prev_mo'))+'">‹</button><b>'+esc(moName(m))+' '+y+'</b><button type="button" class="cn" data-n="1" aria-label="'+esc(t('next_mo'))+'">›</button></div><div class="cg">'+t('wd').map(function(x){return '<span class="cw">'+esc(x)+'</span>'}).join('');
 for(var i=0;i<off;i++)h+='<span></span>';
 for(var d=1;d<=days;d++){var v=iso(y,m,d),c='dd'+(v===val?' sel':'')+(v===today?' td':'')+(dep&&v===dep&&v!==val?' rs':'')+(dep&&val&&v>dep&&v<val?' rg':'');
-h+='<button type="button" class="'+c+'" data-v="'+v+'"'+(v<min?' disabled':'')+'>'+d+(hasp&&pr[v]&&v>=min?'<small'+(pr[v]===lo?' class="lo"':'')+'>'+fmtP(pr[v])+'</small>':'')+'</button>'}
+h+='<button type="button" class="'+c+'" data-v="'+v+'"'+(v<min?' disabled':'')+'>'+d+(hasp&&pr[v]&&v>=min?'<small'+(pr[v]===lo?' class="lo"':'')+'>'+esc(money(pr[v],$('cy').value,true))+'</small>':'')+'</button>'}
 h+='</div>'+(hasp?'<div class="cl">'+esc(t('cal_leg',{cur:$('cy').value.toUpperCase()}))+'</div>':'')+'<div class="cf"><button type="button" class="cc">'+esc(t('clear'))+'</button></div>';cal.box.classList.toggle('hasp',hasp);var activeDay=cal.box.contains(document.activeElement)?document.activeElement.dataset.v:null;
 cal.box.innerHTML=h;
 if(activeDay)cal.box.querySelector('[data-v="'+activeDay+'"]:not(:disabled)')?.focus({preventScroll:true})}
@@ -1021,6 +1028,7 @@ function normFlightItem(f,q,cur){
   return out;
 }
 function search(){
+currencyLocked=true;
 clearSearch();
 var version=searchVersion,reqs=[],mo=$('mo').checked;
 var cabin=$('cabin').value,passengers=Object.assign({},pax);
@@ -1049,14 +1057,17 @@ return Promise.all(reqs.map(function(q){
   if(q.r)p.set('return',q.r);
   return fetch(apiUrl('/api/flights?'+p),{signal:controller.signal}).then(readJsonSafe).then(function(j){
     if(controller.signal.aborted)return {error:t('search_timeout'),data:[]};
+    if(j.currency&&String(j.currency).toLowerCase()!==selectedCurrency){
+      return {error:t('err_net'),data:[],currency:selectedCurrency};
+    }
     var rawList=Array.isArray(j.data)?j.data:(Array.isArray(j.flights)?j.flights:[]);
-    return Object.assign({},j,{data:rawList.filter(Boolean).map(function(item){return normFlightItem(item,q,j.currency||selectedCurrency)})});
+    return Object.assign({},j,{currency:selectedCurrency,data:rawList.filter(function(item){return item&&(!item.currency||String(item.currency).toLowerCase()===selectedCurrency)}).map(function(item){return normFlightItem(item,q,selectedCurrency)})});
   }).catch(function(){return{error:t(controller.signal.aborted?'search_timeout':'err_net'),data:[]}});
 }))
 .then(function(js){if(version!==searchVersion)return;strips={};offerPage=null;data=js.map(function(j,i){return{q:reqs[i],j:j}});var al={};
 cnt={};mn={};data.forEach(function(x){(x.j.data||[]).forEach(function(f){if(f.airline){al[f.airline]=f.airline_name||f.airline;cnt[f.airline]=(cnt[f.airline]||0)+1;mn[f.airline]=Math.min(mn[f.airline]||1e18,f.price)}})});
-var cs=null;data.forEach(function(x){if(!cs&&x.j&&x.j.currency)cs=x.j.currency});var sy=symOf(cs||'usd');
-$('al').innerHTML=Object.keys(al).sort(function(a,b){return mn[a]-mn[b]}).map(function(c){return '<div class="ar"><label class="ck"><input type="checkbox" value="'+esc(c)+'" checked>'+logo(c)+'<span class="an">'+esc(al[c])+'</span></label><span class="ap">'+sy+fmtN(mn[c])+'</span><button type="button" class="only" data-c="'+esc(c)+'">'+esc(t('only'))+'</button></div>'}).join('')||'<div class="s">'+esc(t('no_airlines'))+'</div>';
+var cs=null;data.forEach(function(x){if(!cs&&x.j&&x.j.currency)cs=x.j.currency});var cy=cs||$('cy').value;
+$('al').innerHTML=Object.keys(al).sort(function(a,b){return mn[a]-mn[b]}).map(function(c){return '<div class="ar"><label class="ck"><input type="checkbox" value="'+esc(c)+'" checked>'+logo(c)+'<span class="an">'+esc(al[c])+'</span></label><span class="ap">'+esc(money(mn[c],cy))+'</span><button type="button" class="only" data-c="'+esc(c)+'">'+esc(t('only'))+'</button></div>'}).join('')||'<div class="s">'+esc(t('no_airlines'))+'</div>';
 $('lay').classList.add('has');$('lay').classList.remove('nofl');draw()
 }).catch(function(error){
   if(version!==searchVersion)return;
@@ -1128,7 +1139,7 @@ var initials=n.split(/\s+/).filter(Boolean).slice(0,2).map(function(x){return x.
 var ofLast=null,ofSeq=0;
 function agName(o){return String((o&&o.gate)||'Aviasales')}
 function fbLink(l){l=String(l||'');if(/^https:\/\//i.test(l))return l;if(l.charAt(0)==='/'&&l.charAt(1)!=='/')return apiUrl('/out?link='+encodeURIComponent(l)+'&src='+encodeURIComponent(SITE_SRC));return ''}
-function ofRow(name,price,link,sym,lo){return '<div class="ofr'+(lo?' lo':'')+'" data-best="'+esc(t('of_best_badge'))+'"><div class="l">'+agencyLogo(name)+'<b>'+esc(name)+'</b></div><div class="pc"><div class="pr">'+sym+fmtN(price)+'</div>'+(link?'<a class="bk" href="'+esc(link)+'" target="_blank" rel="noopener noreferrer sponsored">'+esc(t('of_book',{ag:name}))+'</a>':'<span class="s">'+esc(t('of_no_link'))+'</span>')+'</div></div>'}
+function ofRow(name,price,link,currency,lo){return '<div class="ofr'+(lo?' lo':'')+'" data-best="'+esc(t('of_best_badge'))+'"><div class="l">'+agencyLogo(name)+'<b>'+esc(name)+'</b></div><div class="pc"><div class="pr">'+esc(money(price,currency))+'</div>'+(link?'<a class="bk" href="'+esc(link)+'" target="_blank" rel="noopener noreferrer sponsored">'+esc(t('of_book',{ag:name}))+'</a>':'<span class="s">'+esc(t('of_no_link'))+'</span>')+'</div></div>'}
 function offerComparison(f, q){
   var date=String(f.departure_at||'').slice(0,10),ret=String(f.return_at||'').slice(0,10);
   var origin=f.origin_airport||f.origin||q.f,destination=f.destination_airport||f.destination||q.t;
@@ -1157,7 +1168,7 @@ function offerComparison(f, q){
 }
 function closeOffers(){var m=$('ofm');if(!m||m.hidden)return;m.hidden=true;document.body.style.overflow='';ofSeq++;offerPage=null;if(ofLast&&ofLast.focus)ofLast.focus()}
 function openOffers(key,btn){var g=visibleGroups[key];if(!g)return;var q=g.q,f=g.flight,my=++ofSeq;ofLast=btn||null;offerPage=key;
-var dep=String(f.departure_at||''),ret=f.return_at?String(f.return_at):'',sym=symOf(g.currency||$('cy').value);
+var dep=String(f.departure_at||''),ret=f.return_at?String(f.return_at):'',fareCurrency=g.currency||$('cy').value;
 var oc=f.origin_airport||f.origin||q.f,dc=f.destination_airport||f.destination||q.t;
 $('oft').textContent=(f.airline_name||f.airline||t('flight_fb'))+(f.flight_number?' \u00b7 '+(f.airline||'')+' '+f.flight_number:'');
 var air=f.airline_name||f.airline||t('airline_fb'),airH=logo(f.airline)+'<span>'+esc(air)+'</span>';
@@ -1167,20 +1178,25 @@ var head='<div class="tkt"><div class="tkh">'+logo(f.airline)+'<div><b>'+esc(air
 +'<div><small>'+esc(t('of_stops_lbl'))+'</small><b>'+esc(stopLabel(f.transfers))+(ret?' / '+esc(stopLabel(f.return_transfers)):'')+'</b></div></div></div>';
 $('ofb').innerHTML=head+'<div class="s" id="ofl" aria-live="polite">'+esc(t('of_loading'))+'</div>'+offerComparison(f,q);
 $('ofm').hidden=false;document.body.style.overflow='hidden';$('ofx').focus();
-var p=new URLSearchParams({origin:q.f,destination:q.t,date:dep.slice(0,10),currency:$('cy').value,cabin:q.cabin,airline:f.airline||'',dep:dep.slice(0,16),adults:q.pax.a,children:q.pax.c,infants:q.pax.i});if(ret)p.set('return',ret.slice(0,10));
+var p=new URLSearchParams({origin:q.f,destination:q.t,date:dep.slice(0,10),currency:g.currency||$('cy').value,cabin:q.cabin,airline:f.airline||'',flight_number:f.flight_number||'',dep:dep.slice(0,16),ret:ret.slice(0,16),adults:q.pax.a,children:q.pax.c,infants:q.pax.i});if(ret)p.set('return',ret.slice(0,10));
 fetch(apiUrl('/api/offers?'+p)).then(readJsonSafe).catch(function(){return{live:false,offers:[]}}).then(function(j){
-if(my!==ofSeq)return;var h='',list=(j&&j.offers)||[];
-if(j&&j.live&&list.length){var lo=Math.min.apply(null,list.map(function(o){return o.price}));
+if(my!==ofSeq)return;
+var h='',currency=p.get('currency').toLowerCase();
+var list=j&&j.live&&Array.isArray(j.offers)?j.offers.filter(function(o){
+  return o&&String(o.agent||o.agent_name||'').trim()&&Number.isFinite(Number(o.price))&&Number(o.price)>0
+    &&String(o.currency||j.currency||'').toLowerCase()===currency;
+}).sort(function(a,b){return Number(a.price)-Number(b.price)}):[];
+if(list.length){
 h+='<div class="s" style="margin:6px 0">'+esc(list.length===1?t('of_live_1'):t('of_live_n',{n:list.length}))+'</div>';
-h+=list.map(function(o){
-  var ag=o.agent||o.agent_name||'Travel Partner';
-  var lnk=o.link||(o.search_id&&o.id?apiUrl('/go?s='+encodeURIComponent(o.search_id)+'&p='+encodeURIComponent(o.id)+'&ag='+encodeURIComponent(ag)+'&src='+encodeURIComponent(SITE_SRC)):'');
-  return ofRow(ag,o.price,lnk,symOf(j.currency||$('cy').value),o.price===lo);
+h+=list.map(function(o,i){
+  var ag=o.agent||o.agent_name;
+  var lnk=/^https:\/\//i.test(o.link||'')?o.link:(o.search_id&&o.id?apiUrl('/go?s='+encodeURIComponent(o.search_id)+'&p='+encodeURIComponent(o.id)+'&ag='+encodeURIComponent(ag)+'&src='+encodeURIComponent(SITE_SRC)):'');
+  return ofRow(ag,o.price,lnk,currency,i===0&&list.length>1);
 }).join('')}
 else{var fo=g.offers.slice().sort(function(a,b){return Number(a.price)-Number(b.price)});
 h+='<div class="s" style="margin:6px 0">'+esc(t('of_fb'))+' '+esc(t('partner_check'))+'</div>';
 if(q.cabin==='business')h+='<div class="s">'+esc(t('biz_unverified'))+'</div>';
-h+=fo.map(function(o,i){return ofRow(agName(o),o.price,fbLink(o.link),sym,i===0)}).join('')}
+h+=fo.map(function(o,i){return ofRow(agName(o),o.price,fbLink(o.link),fareCurrency,i===0&&fo.length>1)}).join('')}
 var offers=$('ofl');if(offers){offers.classList.remove('s');offers.innerHTML=h}})}
 $('ofx').addEventListener('click',closeOffers);
 $('ofm').addEventListener('click',function(e){if(e.target===$('ofm'))closeOffers()});
@@ -1207,7 +1223,7 @@ visibleGroups={};
 data.forEach(function(x,xi){var q=x.q,j=x.j;
 h+='<h2>'+esc(nm(q.f))+' → '+esc(nm(q.t))+'</h2><div class="strip" id="st'+xi+'"></div>'+(q.r0?'<div class="strip" id="stb'+xi+'"></div>':'');
 if(j.error){h+='<div class="m">'+esc(j.error)+'</div>'+providerSearchLink(q)+'<div class="cmp">'+usBanglaLink(q)+'</div>';return}
-var sym=symOf(j.currency||$('cy').value);
+var fareCurrency=j.currency||$('cy').value;
 if(q.cabin==='business')h+='<div class="m" style="margin-bottom:10px">'+esc(t('biz_note'))+'</div>';
 if(j.requested&&j.currency&&j.currency.toLowerCase()!==j.requested.toLowerCase())h+='<div class="m" style="margin-bottom:10px">'+esc(t('cur_note'))+'</div>';
 var hasAirlineOptions=document.querySelectorAll('#al input').length>0;
@@ -1225,7 +1241,6 @@ if(!groups.length){
   h+='<div class="m">'+esc(emptyMessage)+'</div>'+providerSearchLink(q);
 }
 if(groups.length&&j.indicative)h+='<div class="m">'+esc(t('price_estimate'))+'</div>';
-if(!q.mo&&(j.data||[]).length<2)h+='<div class="cmp"><button type="button" class="sm" data-expand-month>'+esc(t('expand_month'))+'</button></div>';
 if(q.mo&&groups.length)h+='<div class="s" style="margin-bottom:8px">'+esc(t('flex_on_note'))+'</div>';
 var unverifiedHeadingShown=false;
 groups.forEach(function(g){var f=g.flight,rtrip=!!f.return_at,d=f.duration_to||(rtrip?0:f.duration),db=f.duration_back||0,fm=function(m){return m>0?Math.floor(m/60)+'h '+m%60+'m':''},oc=f.origin_airport||f.origin||q.f,dc=f.destination_airport||f.destination||q.t;
@@ -1241,12 +1256,12 @@ h+='<div class="c fcard" data-open-offers="'+esc(key)+'" tabindex="0" role="butt
 +legHtml(rtrip?t('outbound'):'',String(f.departure_at||'').slice(0,10),f.departure_at,arrInfo(f,q),oc,dc,fm(d),f.transfers,tip,rtrip?airH:'',layS)
 +(rtrip?legHtml(t('return_leg'),String(f.return_at).slice(0,10),f.return_at,arrBack(f,q),dc,oc,fm(db),f.return_transfers,tipB,'<span>'+esc(t('return_airline_unknown'))+'</span>',''):'')
 +'<div><span class="tag">'+esc(stopLabel(f.transfers))+'</span><span class="tag">'+esc(rtrip?t('round_trip'):t('one_way'))+'</span><span class="tag">'+esc(t('tap_offers'))+'</span></div></div>'
-+'<div class="pc"><div><div class="pr">'+sym+fmtN(g.best.price)+'</div><div class="s">'+esc(t('best_price',{ag:agName(g.best)}))+'</div>'+(q.cabin==='business'&&g.best.indicative?'<div class="s">'+esc(t('biz_unverified'))+'</div>':'')+'</div><button type="button" class="bk" data-open-offers="'+esc(key)+'">'+esc(t('view_offers'))+'</button></div></div>';
++'<div class="pc"><div><div class="pr">'+esc(money(g.best.price,fareCurrency))+'</div><div class="s">'+esc(t('best_price',{ag:agName(g.best)}))+'</div>'+(q.cabin==='business'&&g.best.indicative?'<div class="s">'+esc(t('biz_unverified'))+'</div>':'')+'</div><button type="button" class="bk" data-open-offers="'+esc(key)+'">'+esc(t('view_offers'))+'</button></div></div>';
 });
 h+='<div class="cmp"><b>'+esc(t('cmp_title'))+'</b><div class="s">'+esc(t('cmp_sub'))+'</div><div class="s">'+esc(t('partner_check'))+'</div>'+usBanglaLink(q)+cmp(q).map(function(l){return '<a href="'+esc(l[1])+'" target="_blank" rel="noopener noreferrer">'+l[0]+'</a>'}).join('')+'</div>';
 });
 show(h);data.forEach(function(x,xi){fillStrip(xi);fillStrip(xi,true)})}
-$('res').addEventListener('click',function(e){if(e.target.closest&&e.target.closest('[data-expand-month]')){$('mo').checked=true;syncMonthHint();search();return}if(e.target.closest&&e.target.closest('a'))return;var b=e.target.closest&&e.target.closest('[data-open-offers]');if(b)openOffers(b.dataset.openOffers,b)});
+$('res').addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a'))return;var b=e.target.closest&&e.target.closest('[data-open-offers]');if(b)openOffers(b.dataset.openOffers,b)});
 $('res').addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('fcard')){e.preventDefault();openOffers(e.target.dataset.openOffers,e.target)}});
 $('direction-stops').addEventListener('click',function(){
   var active=this.getAttribute('aria-checked')!=='true';
@@ -1266,24 +1281,256 @@ document.querySelectorAll('#langmenu .langopt').forEach(function(opt){opt.addEve
 document.addEventListener('click',function(e){if(!$('langdd').contains(e.target))closeLangMenu()});
 
 setType('round');
-var CURS=[['aed','UAE Dirham'],['bdt','Bangladeshi Taka'],['usd','US Dollar'],['eur','Euro'],['gbp','British Pound'],['sar','Saudi Riyal'],['inr','Indian Rupee'],['myr','Malaysian Ringgit'],['sgd','Singapore Dollar'],['thb','Thai Baht'],['qar','Qatari Riyal'],['kwd','Kuwaiti Dinar'],['bhd','Bahraini Dinar'],['omr','Omani Rial'],['pkr','Pakistani Rupee'],['lkr','Sri Lankan Rupee'],['npr','Nepali Rupee'],['idr','Indonesian Rupiah'],['php','Philippine Peso'],['vnd','Vietnamese Dong'],['jpy','Japanese Yen'],['cny','Chinese Yuan'],['krw','South Korean Won'],['hkd','Hong Kong Dollar'],['aud','Australian Dollar'],['cad','Canadian Dollar'],['nzd','New Zealand Dollar'],['chf','Swiss Franc'],['try','Turkish Lira'],['egp','Egyptian Pound'],['zar','South African Rand'],['ngn','Nigerian Naira'],['rub','Russian Ruble'],['brl','Brazilian Real'],['mxn','Mexican Peso']],cyTyped=false;
+var CURS = [
+  ["aed", "UAE Dirham"],
+  ["bdt", "Bangladeshi Taka"],
+  ["usd", "US Dollar"],
+  ["eur", "Euro"],
+  ["gbp", "British Pound"],
+  ["sar", "Saudi Riyal"],
+  ["inr", "Indian Rupee"],
+  ["myr", "Malaysian Ringgit"],
+  ["sgd", "Singapore Dollar"],
+  ["thb", "Thai Baht"],
+  ["qar", "Qatari Riyal"],
+  ["kwd", "Kuwaiti Dinar"],
+  ["bhd", "Bahraini Dinar"],
+  ["omr", "Omani Rial"],
+  ["pkr", "Pakistani Rupee"],
+  ["lkr", "Sri Lankan Rupee"],
+  ["npr", "Nepali Rupee"],
+  ["idr", "Indonesian Rupiah"],
+  ["php", "Philippine Peso"],
+  ["vnd", "Vietnamese Dong"],
+  ["jpy", "Japanese Yen"],
+  ["cny", "Chinese Yuan"],
+  ["krw", "South Korean Won"],
+  ["hkd", "Hong Kong Dollar"],
+  ["aud", "Australian Dollar"],
+  ["try", "Turkish Lira"],
+  ["egp", "Egyptian Pound"],
+  ["zar", "South African Rand"],
+  ["ngn", "Nigerian Naira"],
+  ["kes", "Kenyan Shilling"],
+  ["ghs", "Ghanaian Cedi"],
+  ["mad", "Moroccan Dirham"],
+  ["tnd", "Tunisian Dinar"],
+  ["dzd", "Algerian Dinar"],
+  ["etb", "Ethiopian Birr"],
+  ["tzs", "Tanzanian Shilling"],
+  ["ugx", "Ugandan Shilling"],
+  ["xaf", "Central African CFA Franc"],
+  ["xof", "West African CFA Franc"],
+  ["mur", "Mauritian Rupee"],
+  ["nad", "Namibian Dollar"],
+  ["bwp", "Botswana Pula"],
+  ["twd", "New Taiwan Dollar"],
+  ["ils", "Israeli New Shekel"],
+  ["jod", "Jordanian Dinar"],
+  ["kzt", "Kazakhstani Tenge"],
+  ["uzs", "Uzbekistani Som"],
+  ["gel", "Georgian Lari"],
+  ["azn", "Azerbaijani Manat"]
+], cyTyped=false, currencyLocked=false;
+var countryCurrencies = {
+  AD: 'eur', AE: 'aed', AR: 'usd', AS: 'usd', AT: 'eur', AU: 'aud', AX: 'eur', AZ: 'azn',
+  BD: 'bdt', BE: 'eur', BF: 'xof', BG: 'eur', BH: 'bhd', BJ: 'xof', BL: 'eur', BR: 'usd',
+  BW: 'bwp', CA: 'usd', CF: 'xaf', CG: 'xaf', CI: 'xof', CL: 'usd', CM: 'xaf', CN: 'cny',
+  CO: 'usd', CR: 'usd', CY: 'eur', DE: 'eur', DO: 'usd', DZ: 'dzd', EC: 'usd', EE: 'eur',
+  EG: 'egp', EH: 'mad', ES: 'eur', ET: 'etb', FI: 'eur', FM: 'usd', FR: 'eur', GA: 'xaf',
+  GB: 'gbp', GE: 'gel', GF: 'eur', GH: 'ghs', GP: 'eur', GQ: 'xaf', GR: 'eur', GU: 'usd',
+  GW: 'xof', HK: 'hkd', HR: 'eur', ID: 'idr', IE: 'eur', IL: 'ils', IN: 'inr', IO: 'usd',
+  IT: 'eur', JO: 'jod', JP: 'jpy', KE: 'kes', KR: 'krw', KW: 'kwd', KZ: 'kzt', LK: 'lkr',
+  LT: 'eur', LU: 'eur', LV: 'eur', MA: 'mad', MC: 'eur', ME: 'eur', MF: 'eur', MH: 'usd',
+  ML: 'xof', MP: 'usd', MQ: 'eur', MT: 'eur', MU: 'mur', MX: 'usd', MY: 'myr', NA: 'nad',
+  NE: 'xof', NG: 'ngn', NL: 'eur', NP: 'npr', OM: 'omr', PE: 'usd', PH: 'php', PK: 'pkr',
+  PM: 'eur', PR: 'usd', PS: 'ils', PT: 'eur', PW: 'usd', QA: 'qar', RE: 'eur', SA: 'sar',
+  SG: 'sgd', SI: 'eur', SK: 'eur', SM: 'eur', SN: 'xof', SV: 'usd', TC: 'usd', TD: 'xaf',
+  TF: 'eur', TG: 'xof', TH: 'thb', TL: 'usd', TN: 'tnd', TR: 'try', TW: 'twd', TZ: 'tzs',
+  UG: 'ugx', UM: 'usd', US: 'usd', UY: 'usd', UZ: 'uzs', VA: 'eur', VG: 'usd', VI: 'usd',
+  VN: 'vnd', XK: 'eur', YT: 'eur', ZA: 'zar'
+};
+var timezoneCountries = {
+  AD: 'Europe/Andorra',
+  AE: 'Asia/Dubai',
+  AR: 'America/Argentina/Buenos_Aires America/Argentina/Catamarca America/Argentina/ComodRivadavia America/Argentina/Cordoba America/Argentina/Jujuy America/Argentina/La_Rioja America/Argentina/Mendoza America/Argentina/Rio_Gallegos America/Argentina/Salta America/Argentina/San_Juan America/Argentina/San_Luis America/Argentina/Tucuman America/Argentina/Ushuaia America/Buenos_Aires America/Catamarca America/Cordoba America/Jujuy America/Mendoza America/Rosario',
+  AS: 'Pacific/Pago_Pago Pacific/Samoa US/Samoa',
+  AT: 'Europe/Vienna',
+  AU: 'Antarctica/Macquarie Australia/ACT Australia/Adelaide Australia/Brisbane Australia/Broken_Hill Australia/Canberra Australia/Currie Australia/Darwin Australia/Eucla Australia/Hobart Australia/LHI Australia/Lindeman Australia/Lord_Howe Australia/Melbourne Australia/NSW Australia/North Australia/Perth Australia/Queensland Australia/South Australia/Sydney Australia/Tasmania Australia/Victoria Australia/West Australia/Yancowinna',
+  AX: 'Europe/Mariehamn',
+  AZ: 'Asia/Baku',
+  BD: 'Asia/Dacca Asia/Dhaka',
+  BE: 'CET Europe/Brussels MET',
+  BF: 'Africa/Ouagadougou',
+  BG: 'Europe/Sofia',
+  BH: 'Asia/Bahrain',
+  BJ: 'Africa/Porto-Novo',
+  BL: 'America/St_Barthelemy',
+  BR: 'America/Araguaina America/Bahia America/Belem America/Boa_Vista America/Campo_Grande America/Cuiaba America/Eirunepe America/Fortaleza America/Maceio America/Manaus America/Noronha America/Porto_Acre America/Porto_Velho America/Recife America/Rio_Branco America/Santarem America/Sao_Paulo Brazil/Acre Brazil/DeNoronha Brazil/East Brazil/West',
+  BW: 'Africa/Gaborone',
+  CA: 'America/Atikokan America/Blanc-Sablon America/Cambridge_Bay America/Coral_Harbour America/Creston America/Dawson America/Dawson_Creek America/Edmonton America/Fort_Nelson America/Glace_Bay America/Goose_Bay America/Halifax America/Inuvik America/Iqaluit America/Moncton America/Montreal America/Nipigon America/Pangnirtung America/Rainy_River America/Rankin_Inlet America/Regina America/Resolute America/St_Johns America/Swift_Current America/Thunder_Bay America/Toronto America/Vancouver America/Whitehorse America/Winnipeg America/Yellowknife Canada/Atlantic Canada/Central Canada/Eastern Canada/Mountain Canada/Newfoundland Canada/Pacific Canada/Saskatchewan Canada/Yukon',
+  CF: 'Africa/Bangui',
+  CG: 'Africa/Brazzaville',
+  CI: 'Africa/Abidjan',
+  CL: 'America/Coyhaique America/Punta_Arenas America/Santiago Chile/Continental Chile/EasterIsland Pacific/Easter',
+  CM: 'Africa/Douala',
+  CN: 'Asia/Chongqing Asia/Chungking Asia/Harbin Asia/Kashgar Asia/Shanghai Asia/Urumqi PRC',
+  CO: 'America/Bogota',
+  CR: 'America/Costa_Rica',
+  CY: 'Asia/Famagusta Asia/Nicosia Europe/Nicosia',
+  DE: 'Europe/Berlin Europe/Busingen',
+  DO: 'America/Santo_Domingo',
+  DZ: 'Africa/Algiers',
+  EC: 'America/Guayaquil Pacific/Galapagos',
+  EE: 'Europe/Tallinn',
+  EG: 'Africa/Cairo Egypt',
+  EH: 'Africa/El_Aaiun',
+  ES: 'Africa/Ceuta Atlantic/Canary Europe/Madrid',
+  ET: 'Africa/Addis_Ababa',
+  FI: 'Europe/Helsinki',
+  FM: 'Pacific/Chuuk Pacific/Kosrae Pacific/Pohnpei Pacific/Ponape Pacific/Truk Pacific/Yap',
+  FR: 'Europe/Paris',
+  GA: 'Africa/Libreville',
+  GB: 'Europe/Belfast Europe/London GB GB-Eire',
+  GE: 'Asia/Tbilisi',
+  GF: 'America/Cayenne',
+  GH: 'Africa/Accra',
+  GP: 'America/Guadeloupe',
+  GQ: 'Africa/Malabo',
+  GR: 'EET Europe/Athens',
+  GU: 'Pacific/Guam',
+  GW: 'Africa/Bissau',
+  HK: 'Asia/Hong_Kong Hongkong',
+  HR: 'Europe/Zagreb',
+  ID: 'Asia/Jakarta Asia/Jayapura Asia/Makassar Asia/Pontianak Asia/Ujung_Pandang',
+  IE: 'Eire Europe/Dublin',
+  IL: 'Asia/Jerusalem Asia/Tel_Aviv Israel',
+  IN: 'Asia/Calcutta Asia/Kolkata',
+  IO: 'Indian/Chagos',
+  IT: 'Europe/Rome',
+  JO: 'Asia/Amman',
+  JP: 'Asia/Tokyo Japan',
+  KE: 'Africa/Nairobi',
+  KR: 'Asia/Seoul ROK',
+  KW: 'Asia/Kuwait',
+  KZ: 'Asia/Almaty Asia/Aqtau Asia/Aqtobe Asia/Atyrau Asia/Oral Asia/Qostanay Asia/Qyzylorda',
+  LK: 'Asia/Colombo',
+  LT: 'Europe/Vilnius',
+  LU: 'Europe/Luxembourg',
+  LV: 'Europe/Riga',
+  MA: 'Africa/Casablanca',
+  MC: 'Europe/Monaco',
+  ME: 'Europe/Podgorica',
+  MF: 'America/Marigot',
+  MH: 'Kwajalein Pacific/Kwajalein Pacific/Majuro',
+  ML: 'Africa/Bamako Africa/Timbuktu',
+  MP: 'Pacific/Saipan',
+  MQ: 'America/Martinique',
+  MT: 'Europe/Malta',
+  MU: 'Indian/Mauritius',
+  MX: 'America/Bahia_Banderas America/Cancun America/Chihuahua America/Ciudad_Juarez America/Ensenada America/Hermosillo America/Matamoros America/Mazatlan America/Merida America/Mexico_City America/Monterrey America/Ojinaga America/Santa_Isabel America/Tijuana Mexico/BajaNorte Mexico/BajaSur Mexico/General',
+  MY: 'Asia/Kuala_Lumpur Asia/Kuching',
+  NA: 'Africa/Windhoek',
+  NE: 'Africa/Niamey',
+  NG: 'Africa/Lagos',
+  NL: 'Europe/Amsterdam',
+  NP: 'Asia/Kathmandu Asia/Katmandu',
+  OM: 'Asia/Muscat',
+  PE: 'America/Lima',
+  PH: 'Asia/Manila',
+  PK: 'Asia/Karachi',
+  PM: 'America/Miquelon',
+  PR: 'America/Puerto_Rico',
+  PS: 'Asia/Gaza Asia/Hebron',
+  PT: 'Atlantic/Azores Atlantic/Madeira Europe/Lisbon Portugal WET',
+  PW: 'Pacific/Palau',
+  QA: 'Asia/Qatar',
+  RE: 'Indian/Reunion',
+  SA: 'Asia/Riyadh',
+  SG: 'Asia/Singapore Singapore',
+  SI: 'Europe/Ljubljana',
+  SK: 'Europe/Bratislava',
+  SM: 'Europe/San_Marino',
+  SN: 'Africa/Dakar',
+  SV: 'America/El_Salvador',
+  TC: 'America/Grand_Turk',
+  TD: 'Africa/Ndjamena',
+  TF: 'Indian/Kerguelen',
+  TG: 'Africa/Lome',
+  TH: 'Asia/Bangkok',
+  TL: 'Asia/Dili',
+  TN: 'Africa/Tunis',
+  TR: 'Asia/Istanbul Europe/Istanbul Turkey',
+  TW: 'Asia/Taipei ROC',
+  TZ: 'Africa/Dar_es_Salaam',
+  UG: 'Africa/Kampala',
+  UM: 'Pacific/Midway Pacific/Wake',
+  US: 'America/Adak America/Anchorage America/Atka America/Boise America/Chicago America/Denver America/Detroit America/Fort_Wayne America/Indiana/Indianapolis America/Indiana/Knox America/Indiana/Marengo America/Indiana/Petersburg America/Indiana/Tell_City America/Indiana/Vevay America/Indiana/Vincennes America/Indiana/Winamac America/Indianapolis America/Juneau America/Kentucky/Louisville America/Kentucky/Monticello America/Knox_IN America/Los_Angeles America/Louisville America/Menominee America/Metlakatla America/New_York America/Nome America/North_Dakota/Beulah America/North_Dakota/Center America/North_Dakota/New_Salem America/Phoenix America/Shiprock America/Sitka America/Yakutat CST6CDT EST5EDT HST MST MST7MDT Navajo PST8PDT Pacific/Honolulu Pacific/Johnston US/Alaska US/Aleutian US/Arizona US/Central US/East-Indiana US/Eastern US/Hawaii US/Indiana-Starke US/Michigan US/Mountain US/Pacific',
+  UY: 'America/Montevideo',
+  UZ: 'Asia/Samarkand Asia/Tashkent',
+  VA: 'Europe/Vatican',
+  VG: 'America/Tortola',
+  VI: 'America/St_Thomas America/Virgin',
+  VN: 'Asia/Ho_Chi_Minh Asia/Saigon',
+  YT: 'Indian/Mayotte',
+  ZA: 'Africa/Johannesburg'
+};
+function localCurrency(){
+  try{
+    var zone=Intl.DateTimeFormat().resolvedOptions().timeZone||'';
+    var country=Object.keys(timezoneCountries).find(function(code){
+      return timezoneCountries[code].split(' ').includes(zone);
+    });
+    if(country)return countryCurrencies[country];
+  }catch(e){}
+  if(typeof Intl.Locale==='function'){
+    for(var language of navigator.languages||[navigator.language]){
+      try{
+        var region=new Intl.Locale(language).region;
+        if(countryCurrencies[region])return countryCurrencies[region];
+      }catch(e){}
+    }
+  }
+  return 'aed';
+}
+function initCurrency(){
+  $('cy').value=localCurrency();
+  cyUi();
+  fetch(apiUrl('/api/market')).then(readJsonSafe).then(function(market){
+    var currency=market&&countryCurrencies[market.country];
+    if(!currency||currencyLocked)return;
+    $('cy').value=currency;
+    if(document.activeElement!==$('cyv'))cyUi();
+    if(cal.box&&cal.box.classList.contains('on'))renderCal();
+  }).catch(function(){});
+}
+
 function cyName(c){for(var i=0;i<CURS.length;i++)if(CURS[i][0]===c)return CURS[i][1];return c.toUpperCase()}
 function cyUi(){var c=$('cy').value;$('cyv').value=c.toUpperCase()+' \u00b7 '+cyName(c);$('cyv').placeholder=t('currency_ph')}
-function cyFind(q){q=(q||'').toLowerCase().trim();if(!q)return CURS.slice(0,6);var a=[],b=[];
-CURS.forEach(function(x){var n=x[1].toLowerCase();if(x[0].indexOf(q)===0||n.split(' ').some(function(w){return w.indexOf(q)===0}))a.push(x);else if(n.indexOf(q)>=0)b.push(x)});return a.concat(b).slice(0,6)}
+var DEFAULT_CURRENCY_CODES = [
+  'aed','bdt','usd','eur','gbp','sar',
+  'inr','myr','sgd','cny','aud',
+  'pkr','npr','lkr','idr','thb','php','jpy','krw','hkd',
+  'qar','kwd','omr','bhd','zar','kes','ngn'
+];
+function cyFind(q){q=(q||'').toLowerCase().trim();if(!q)return DEFAULT_CURRENCY_CODES.map(function(code){
+  return CURS.find(function(currency){return currency[0]===code});
+});var a=[],b=[];
+CURS.forEach(function(x){var n=x[1].toLowerCase();if(x[0].indexOf(q)===0||n.split(' ').some(function(w){return w.indexOf(q)===0}))a.push(x);else if(n.indexOf(q)>=0)b.push(x)});return a.concat(b)}
 function cyShow(){var box=$('cys'),r=cyFind(cyTyped?$('cyv').value:'');
 box.innerHTML=r.map(function(x){return '<div class="si" role="option" data-c="'+x[0]+'"><div><b>'+x[0].toUpperCase()+'</b> <span>'+esc(symOf(x[0]).trim())+'</span><small>'+esc(x[1])+'</small></div></div>'}).join('')||'<div class="si"><div class="s">'+esc(t('no_match'))+'</div></div>';
-box.classList.add('on');box.dataset.i='-1'}
-function cyPick(c){var old=$('cy').value;$('cy').value=c;cyUi();$('cys').classList.remove('on');if(c!==old&&data.length)search()}
+box.classList.add('on');box.scrollTop=0;box.dataset.i='-1'}
+function cyPick(c){currencyLocked=true;var old=$('cy').value;$('cy').value=c;cyUi();$('cys').classList.remove('on');if(c!==old&&data.length)search()}
 $('cyv').addEventListener('focus',function(){this.select();cyTyped=false;cyShow()});
 $('cyv').addEventListener('input',function(){cyTyped=true;cyShow()});
 $('cys').addEventListener('click',function(e){var it=e.target.closest&&e.target.closest('.si');if(it&&it.dataset.c)cyPick(it.dataset.c)});
 $('cyv').addEventListener('keydown',function(e){var box=$('cys');if(!box.classList.contains('on'))return;var its=box.querySelectorAll('.si[data-c]'),i=parseInt(box.dataset.i||'-1',10);
-if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();i=e.key==='ArrowDown'?Math.min(i+1,its.length-1):Math.max(i-1,0);its.forEach(function(x,k){x.classList.toggle('hl',k===i)});box.dataset.i=i}
+if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();i=e.key==='ArrowDown'?Math.min(i+1,its.length-1):Math.max(i-1,0);its.forEach(function(x,k){x.classList.toggle('hl',k===i)});if(its[i])its[i].scrollIntoView({block:'nearest'});box.dataset.i=i}
 else if(e.key==='Enter'&&its.length){e.preventDefault();cyPick(its[i>=0?i:0].dataset.c)}else if(e.key==='Escape'){box.classList.remove('on');cyUi()}});
 document.addEventListener('pointerdown',function(e){if(!e.target.closest('.acw'))cyUi()});
-cyUi();
+initCurrency();
 function syncMonthHint(){$('month-hint').textContent=t($('mo').checked?'month_hint':'month_exact_hint')}
+$('mo').checked=false;
 $('mo').addEventListener('change',syncMonthHint);
 syncMonthHint();
 function adInit(id,ads){var box=$(id);if(!box||!ads.length)return;
@@ -1303,9 +1550,6 @@ var placements=window.TF_ADS||{};
 adInit('ad',placements.top||[]);
 adInit('ad-left',placements.left||[]);
 adInit('ad-right',placements.right||[]);
-adInit('welcome-ad',placements.popup?.ads||[]);
-if(placements.popup?.title){$('welcome-title').removeAttribute('data-i18n');$('welcome-title').textContent=placements.popup.title}
-if(placements.popup?.text){var welcomeCopy=$('welcome').querySelector('p');welcomeCopy.removeAttribute('data-i18n');welcomeCopy.textContent=placements.popup.text}
 (function(){var saved='en';try{var l=localStorage.getItem('tf-lang')||'';if(I18N[l])saved=l}catch(e){}applyLang(saved)})();
 </script><script>
 (function(){var r=document.documentElement,b=document.getElementById('tg'),manualPeriod=null;
@@ -1328,27 +1572,5 @@ setInterval(refresh,15000);
 document.addEventListener('visibilitychange',function(){if(!document.hidden)refresh()});
 window.addEventListener('pageshow',function(){manualPeriod=null;refresh()});
 })();
-(function(){
-  var welcome=document.getElementById('welcome');
-  if(!placements.popup?.enabled||typeof welcome.showModal!=='function')return;
-  try{
-    if(sessionStorage.getItem('tf-welcome-seen'))return;
-    sessionStorage.setItem('tf-welcome-seen','1');
-  }catch(e){}
-  welcome.showModal();
-})();
 </script><script src="/cookies.js" defer></script>
-<script>
-document.addEventListener('DOMContentLoaded',function(){
-  if(!window.tfConsent)return;
-  window.tfConsent.on('ads',function(){
-    var script=document.createElement('script');
-    script.async=true;
-    script.setAttribute('data-cmp-ab','2');
-    script.src='https://emrldco.com/NjAzMzg3.js?t=603387';
-    document.head.appendChild(script);
-  });
-});
-</script>
-<a class="email-support" href="mailto:support@tourflight.fly?subject=Tourflight%20Support" data-i18n="email_support">Email Support</a>
 </body></html>
