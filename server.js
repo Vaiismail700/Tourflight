@@ -114,10 +114,11 @@ function normalizePrice(item, query) {
   const departureDay = departure.slice(0, 10);
   const returnDay = returned.slice(0, 10);
   const price = Number(item.price);
+  const expiresAt = item.expires_at ? Date.parse(item.expires_at) : null;
   if (!validDate(departureDay) || !departureDay.startsWith(query.date) ||
       (query.returnDate ? (!validDate(returnDay) || returnDay < departureDay ||
         !returnDay.startsWith(query.returnDate)) : Boolean(returned)) ||
-      (item.expires_at && Date.parse(item.expires_at) <= Date.now()) ||
+      (expiresAt !== null && (!Number.isFinite(expiresAt) || expiresAt <= Date.now())) ||
       !Number.isFinite(price) || price <= 0) return null;
 
   const airline = String(item.airline || '').toUpperCase();
@@ -142,6 +143,7 @@ function normalizePrice(item, query) {
     outbound_segments: operatingSegments(item.outbound_segments),
     return_segments: operatingSegments(item.return_segments),
     currency: query.currency,
+    expires_at: expiresAt === null ? null : new Date(expiresAt).toISOString(),
     price,
     gate: 'Aviasales',
     link,
@@ -214,12 +216,17 @@ async function priceSearch(q, isCalendar = false, timeout = 12000) {
     return fail(502, 'upstream_payload', 'Flight price service returned an unexpected response.', reply.status);
   }
 
-  const upstreamCurrency = payload.currency || payload.data.find(item => item?.currency)?.currency;
-  if (upstreamCurrency && String(upstreamCurrency).toLowerCase() !== currency) {
+  const correctCurrency = value => !value || String(value).trim().toLowerCase() === currency;
+  if (!correctCurrency(payload.currency)) {
     return fail(502, 'upstream_currency', 'Flight price service returned a different currency.', reply.status);
   }
 
-  let data = payload.data.filter(Boolean).map(item => normalizePrice(item, query))
+  const faresInCurrency = payload.data.filter(item => item && correctCurrency(item.currency));
+  if (!faresInCurrency.length && payload.data.some(Boolean)) {
+    return fail(502, 'upstream_currency', 'Flight price service returned a different currency.', reply.status);
+  }
+
+  let data = faresInCurrency.map(item => normalizePrice(item, query))
     .filter(Boolean).sort((a, b) => a.price - b.price);
   // The provider can have fares in a month query even when the date query is empty.
   // Reuse only fares that satisfy the original dates.
@@ -244,6 +251,11 @@ async function priceSearch(q, isCalendar = false, timeout = 12000) {
     }
   }
 
+  const now = Date.now();
+  data = data.filter(flight => !flight.expires_at || Date.parse(flight.expires_at) > now);
+  const validUntil = data.reduce((until, flight) =>
+    flight.expires_at ? Math.min(until, Date.parse(flight.expires_at)) : until,
+  now + 120000);
   const prices = {};
   if (isCalendar) {
     for (const flight of data) {
@@ -254,12 +266,13 @@ async function priceSearch(q, isCalendar = false, timeout = 12000) {
 
   const body = {
     ...base, currency, requested: currency, status: data.length ? 'ok' : 'no_cached_prices',
+    valid_until: new Date(validUntil).toISOString(),
     diagnostics: { received: payload.data.length, returned: data.length, recoveredFromMonth },
     ...(isCalendar ? { prices } : { data })
   };
   if (data.length) {
     if (cache.size >= 250) cache.delete(cache.keys().next().value);
-    cache.set(key, { body, expires: Date.now() + 120000 });
+    cache.set(key, { body, expires: validUntil });
   }
   return { code: 200, body };
 }
@@ -419,6 +432,15 @@ http.createServer(async (req, res) => {
     if (MARKER) target.searchParams.set('marker', MARKER);
     res.writeHead(302, { Location: target.href, 'Cache-Control': 'no-store' });
     return res.end();
+  }
+
+  if (u.pathname === '/api/market') {
+    // The country is a display hint supplied by the hosting proxy.
+    const country = ['cf-ipcountry', 'x-vercel-ip-country', 'cloudfront-viewer-country',
+      'x-nf-country', 'x-geo-country', 'x-country-code']
+      .map(header => String(req.headers[header] || '').trim().toUpperCase())
+      .find(code => /^[A-Z]{2}$/.test(code) && code !== 'XX' && code !== 'ZZ');
+    return json(res, 200, { country: country || null });
   }
 
   if (u.pathname === '/api/offers') {
