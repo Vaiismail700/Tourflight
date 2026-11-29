@@ -7,5 +7,6 @@ window.TF_AFFILIATE_LINKS = [
   { name: 'Skyscanner', url: '' },
   { name: 'KAYAK', url: '' },
   { name: 'Momondo', url: '' },
-  { name: 'Cheapflights', url: '' }
-];
+  { name: 'Cheapflights', url: '' },
+  { name: 'Nile Cruise Vacation', url: 'https://fxxag.com/g/i94j249mu70b4fad0646394a395c56/' }
+  ];
