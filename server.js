@@ -154,10 +154,14 @@ function normalizePrice(item, query) {
 
 function operatingSegments(segments) {
   if (!Array.isArray(segments)) return undefined;
-  return segments.map(segment => ({
-    operating_carrier: typeof segment?.operating_carrier === 'string'
-      ? segment.operating_carrier.trim().toUpperCase() : ''
-  }));
+  return segments.map(segment => {
+    const carrier = typeof segment?.operating_carrier === 'string'
+      ? segment.operating_carrier.trim().toUpperCase() : '';
+    return {
+      operating_carrier: carrier,
+      operating_carrier_name: Object.hasOwn(NAMES, carrier) ? NAMES[carrier] : carrier
+    };
+  });
 }
 
 async function priceSearch(q, isCalendar = false, timeout = 12000) {
