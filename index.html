@@ -63,6 +63,17 @@ h2{font-size:18px;margin:18px 0 8px}
 .m{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
 .cmp{background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:12px;margin-bottom:10px}
 .cmp a{display:inline-block;margin:6px 6px 0 0;padding:6px 12px;border:1px solid var(--line);border-radius:8px;color:var(--link);text-decoration:none}
+.offer-promos{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+.offer-promos h3{margin:0 0 10px;font-size:16px;color:var(--ink)}
+.offer-promos-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:10px}
+.offer-promo{--promo-accent:#ffc782;--promo-bg:#854019;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:14px;padding:15px;border:1px solid rgba(255,255,255,.28);border-radius:14px;background:linear-gradient(140deg,#211b2d,var(--promo-bg));color:#fff;text-decoration:none;box-shadow:0 4px 12px rgba(10,30,60,.17);transition:box-shadow .15s,transform .15s}
+.offer-promo:nth-child(2){--promo-accent:#abdaff;--promo-bg:#164b82}
+.offer-promo:nth-child(3){--promo-accent:#98ebcf;--promo-bg:#126650}
+.offer-promo strong{font-size:15px;line-height:1.35;overflow-wrap:anywhere}
+.offer-promo-cta{display:inline-flex;gap:8px;align-items:center;padding:6px 10px;border-radius:8px;background:var(--promo-accent);color:#141c2b;font-size:12px;font-weight:800}
+.offer-promo:hover{color:#fff;transform:translateY(-2px);box-shadow:0 8px 18px rgba(10,30,60,.25)}
+.offer-promo:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.offer-promo{transition:none}.offer-promo:hover{transform:none}}
 footer{background:var(--ft);color:#cfe0ff;padding:24px 16px;font-size:13px}footer a{color:#fff;margin-right:14px}footer p{margin:10px 0 0;opacity:.85}
 
 /* clearer boxes */
@@ -502,6 +513,7 @@ en:{
   stops_2plus:'2+ stops',direction_stops:'One airline per direction',direction_help:'Known mixed-airline journeys are hidden. The airline may differ on the return. Unverified journeys are shown separately.',direction_unverified:'Airline details incomplete — check with the provider',stop_many:'{n} stops',stop_unknown:'Stops unknown',return_airline_unknown:'Return airline unavailable',check_us_bangla:'Check US-Bangla Airlines',
   search_timeout:'Flight search took too long. Try again or check prices on Aviasales.',
   live_search:'Check live prices on Aviasales',price_estimate:'Recent price estimate. Confirm the fare and availability on the provider’s site.',no_filter_matches:'No flights match your selected filters.',
+  promo_title:'Sponsored travel offers',promo_cta:'View offer',
   cmp_title:'Compare this trip on other sites',cmp_sub:'Opens their own search. Prices there may differ.',
   layover_lbl:'Layover',layover_prefix:'Layover: ',layover_fb:'1 stop. The layover airport and waiting time are shown on the booking site.',
   strip_loading:'Loading the lowest fares around your date…',
@@ -583,6 +595,7 @@ ar:{
   stops_2plus:'توقفان أو أكثر',direction_stops:'شركة طيران واحدة لكل اتجاه',direction_help:'تُخفى الرحلات التي تشغّلها شركات مختلفة في الاتجاه نفسه. يمكن أن تختلف شركة العودة. تظهر الرحلات غير المؤكدة منفصلة.',direction_unverified:'بيانات شركة الطيران غير مكتملة — تحقق لدى المزوّد',stop_many:'{n} توقفات',stop_unknown:'عدد التوقفات غير معروف',return_airline_unknown:'شركة طيران العودة غير متوفرة',check_us_bangla:'تحقق من رحلات US-Bangla',
   search_timeout:'استغرق البحث وقتًا طويلًا. أعد المحاولة أو تحقق من الأسعار على Aviasales.',
   live_search:'تحقق من الأسعار الحالية على Aviasales',price_estimate:'سعر تقديري حديث. تحقق من السعر والتوفر على موقع المزوّد.',no_filter_matches:'لا توجد رحلات مطابقة للفلاتر المحددة.',
+  promo_title:'عروض سفر برعاية شركائنا',promo_cta:'عرض التفاصيل',
   cmp_title:'قارن هذه الرحلة على مواقع أخرى',cmp_sub:'يفتح بحثها الخاص. قد تختلف الأسعار هناك.',
   layover_lbl:'توقف',layover_prefix:'توقف: ',layover_fb:'توقف واحد. يظهر مطار التوقف ومدة الانتظار على موقع الحجز.',
   strip_loading:'جارٍ تحميل أقل الأسعار حول تاريخك…',
@@ -664,6 +677,7 @@ es:{
   stops_2plus:'2 o más escalas',direction_stops:'Una aerolínea por trayecto',direction_help:'Se ocultan los trayectos con distintas aerolíneas en el mismo sentido. La de vuelta puede ser distinta. Los trayectos sin verificar se muestran aparte.',direction_unverified:'Aerolíneas sin verificar — consulta al proveedor',stop_many:'{n} escalas',stop_unknown:'Escalas desconocidas',return_airline_unknown:'Aerolínea de vuelta no disponible',check_us_bangla:'Consultar US-Bangla Airlines',
   search_timeout:'La búsqueda tardó demasiado. Inténtalo de nuevo o consulta los precios en Aviasales.',
   live_search:'Consulta precios en tiempo real en Aviasales',price_estimate:'Precio reciente estimado. Confirma la tarifa y la disponibilidad en el sitio del proveedor.',no_filter_matches:'Ningún vuelo coincide con los filtros seleccionados.',
+  promo_title:'Ofertas de viaje patrocinadas',promo_cta:'Ver oferta',
   cmp_title:'Compara este viaje en otros sitios',cmp_sub:'Abre su propia búsqueda. Los precios allí pueden variar.',
   layover_lbl:'Escala',layover_prefix:'Escala: ',layover_fb:'1 escala. El aeropuerto de escala y el tiempo de espera se muestran en el sitio de reserva.',
   strip_loading:'Cargando las tarifas más bajas cerca de tu fecha…',
@@ -745,6 +759,7 @@ hi:{
   stops_2plus:'2 या अधिक स्टॉप',direction_stops:'हर दिशा में एक एयरलाइन',direction_help:'एक ही दिशा में अलग एयरलाइन वाली यात्राएँ छिपाई जाती हैं। वापसी की एयरलाइन अलग हो सकती है। अपुष्ट यात्राएँ अलग दिखाई जाती हैं।',direction_unverified:'एयरलाइन की जानकारी अधूरी है — प्रदाता से जाँचें',stop_many:'{n} स्टॉप',stop_unknown:'स्टॉप की जानकारी नहीं',return_airline_unknown:'वापसी की एयरलाइन उपलब्ध नहीं',check_us_bangla:'US-Bangla Airlines देखें',
   search_timeout:'खोज में बहुत समय लगा। फिर कोशिश करें या Aviasales पर कीमतें देखें।',
   live_search:'Aviasales पर लाइव कीमतें देखें',price_estimate:'हाल का अनुमानित किराया। प्रदाता की साइट पर कीमत और उपलब्धता की पुष्टि करें।',no_filter_matches:'चुने गए फ़िल्टर से कोई उड़ान मेल नहीं खाती।',
+  promo_title:'प्रायोजित यात्रा ऑफ़र',promo_cta:'ऑफ़र देखें',
   cmp_title:'अन्य साइटों पर इस यात्रा की तुलना करें',cmp_sub:'उनकी अपनी खोज खुलती है। वहां कीमतें अलग हो सकती हैं।',
   layover_lbl:'ठहराव',layover_prefix:'ठहराव: ',layover_fb:'1 स्टॉप। ठहराव हवाई अड्डा और प्रतीक्षा समय बुकिंग साइट पर दिखता है।',
   strip_loading:'आपकी तारीख के आसपास सबसे कम किराए लोड हो रहे हैं…',
@@ -1147,31 +1162,21 @@ var ofLast=null,ofSeq=0;
 function agName(o){return String((o&&o.gate)||'Aviasales')}
 function fbLink(l){l=String(l||'');if(/^https:\/\//i.test(l))return l;if(l.charAt(0)==='/'&&l.charAt(1)!=='/')return apiUrl('/out?link='+encodeURIComponent(l)+'&src='+encodeURIComponent(SITE_SRC));return ''}
 function ofRow(name,price,link,currency,lo){return '<div class="ofr'+(lo?' lo':'')+'" data-best="'+esc(t('of_best_badge'))+'"><div class="l">'+agencyLogo(name)+'<b>'+esc(name)+'</b></div><div class="pc"><div class="pr">'+esc(money(price,currency))+'</div>'+(link?'<a class="bk" href="'+esc(link)+'" target="_blank" rel="noopener noreferrer sponsored">'+esc(t('of_book',{ag:name}))+'</a>':'<span class="s">'+esc(t('of_no_link'))+'</span>')+'</div></div>'}
-function offerComparison(f, q){
-  var date=String(f.departure_at||'').slice(0,10),ret=String(f.return_at||'').slice(0,10);
-  var origin=f.origin_airport||f.origin||q.f,destination=f.destination_airport||f.destination||q.t;
-  var links=[];
-  var exactDate=/^\d{4}-\d{2}-\d{2}$/;
-  if(/^[A-Z]{3}$/.test(origin)&&/^[A-Z]{3}$/.test(destination)&&exactDate.test(date)&&(!ret||exactDate.test(ret))){
-    links=cmp({f:origin,t:destination,d:date,r:ret,pax:q.pax,cabin:q.cabin});
-  }
-  (window.TF_AFFILIATE_LINKS || []).forEach(function(partner){
+function offerPromotions(){
+  var cards=(window.TF_AFFILIATE_LINKS||[]).map(function(partner){
     var name=String(partner.name||'').trim();
-    var url=String(partner.url||'').trim()||partner.fallbackUrl;
-    if(!name||!url)return;
+    var url=String(partner.url||'').trim();
+    if(!name||!url)return '';
     try {
       var target=new URL(url);
-      if(target.protocol!=='https:'||target.username||target.password)return;
-      var existing=links.findIndex(function(link){return link[0].toLowerCase()===name.toLowerCase()});
-      if(existing<0)links.push([name,target.href]);
-      else links[existing]=[name,target.href];
-    } catch(e){}
-  });
-  if(f.airline==='BS')links.push(['US-Bangla Airlines','https://usbair.com/']);
-  return '<div class="cmp"><b>'+esc(t('cmp_title'))+'</b><div class="s">'+esc(t('cmp_sub'))+'</div><div class="s">'+esc(t('partner_check'))+'</div>'
-    +links.map(function(link){
-      return '<a href="'+esc(link[1])+'" target="_blank" rel="noopener noreferrer sponsored">'+esc(link[0])+'</a>';
-    }).join('')+'</div>';
+      if(target.protocol!=='https:'||target.username||target.password)return '';
+      return '<a class="offer-promo" href="'+esc(target.href)+'" target="_blank" rel="noopener noreferrer sponsored">'
+        +'<strong>'+esc(name)+'</strong><span class="offer-promo-cta">'+esc(t('promo_cta'))
+        +'<span aria-hidden="true">↗</span></span></a>';
+    } catch(e){return ''}
+  }).join('');
+  return cards?'<section class="offer-promos" aria-labelledby="offer-promos-title"><h3 id="offer-promos-title">'
+    +esc(t('promo_title'))+'</h3><div class="offer-promos-grid">'+cards+'</div></section>':'';
 }
 function closeOffers(){var m=$('ofm');if(!m||m.hidden)return;m.hidden=true;document.body.style.overflow='';ofSeq++;offerPage=null;if(ofLast&&ofLast.focus)ofLast.focus()}
 function returnAirlineHtml(f){
@@ -1206,7 +1211,7 @@ var head='<div class="tkt"><div class="tkh">'+logo(f.airline)+'<div><b>'+esc(air
 +'<div class="tkd">'+offerLeg(t('of_dep_lbl'),oc,dc,dep,f.transfers,'<span class="tka">'+airH+'</span>')
 +(ret?offerLeg(t('of_ret_lbl'),dc,oc,ret,f.return_transfers,returnAirlineHtml(f)):'')
 +'</div></div>';
-$('ofb').innerHTML=head+'<div class="s" id="ofl" aria-live="polite">'+esc(t('of_loading'))+'</div>'+offerComparison(f,q);
+$('ofb').innerHTML=head+'<div class="s" id="ofl" aria-live="polite">'+esc(t('of_loading'))+'</div>'+offerPromotions();
 $('ofm').hidden=false;document.body.style.overflow='hidden';$('ofx').focus();
 var p=new URLSearchParams({origin:q.f,destination:q.t,date:dep.slice(0,10),currency:g.currency||$('cy').value,cabin:q.cabin,airline:f.airline||'',flight_number:f.flight_number||'',dep:dep.slice(0,16),ret:ret.slice(0,16),adults:q.pax.a,children:q.pax.c,infants:q.pax.i});if(ret)p.set('return',ret.slice(0,10));
 fetch(apiUrl('/api/offers?'+p)).then(readJsonSafe).catch(function(){return{live:false,offers:[]}}).then(function(j){
