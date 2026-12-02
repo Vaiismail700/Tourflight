@@ -2,8 +2,8 @@
 .ad:empty{display:none}
 .ad-side{display:none}
 .ad-banner{position:relative;display:block;overflow:hidden;border-radius:12px;background:var(--field,#18233b)}
-.adimg{display:block;width:100%;aspect-ratio:4/1;object-fit:contain}
-.ad-side .adimg{aspect-ratio:6/5}
+.adimg{display:block;width:100%;aspect-ratio:8/1;object-fit:contain}
+.ad-side .adimg{aspect-ratio:1/4}
 .ad-banner::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 40%,#ffffff25 50%,transparent 60%);transform:translateX(-100%)}
 .ad-banner:hover::after,.ad-banner:focus-visible::after{animation:sponsor-glint 1s ease-out}
 @keyframes sponsor-glint{to{transform:translateX(100%)}}

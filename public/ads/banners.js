@@ -68,7 +68,7 @@
     function updateRotation() {
       clearInterval(timer);
       if (controls && !reduceMotion && !hovering && !element.contains(document.activeElement)) {
-        timer = setInterval(() => show((current + 1) % ads.length), 6000);
+        timer = setInterval(() => show((current + 1) % ads.length), 2000);
       }
     }
 
@@ -89,8 +89,8 @@
       const links = parseLinks(text);
       const ads = slotNames.filter(slot => links.has(slot)).map(slot => ({slot, url: links.get(slot)}));
       mount(document.getElementById('ad'), ads.filter(ad => ad.slot.startsWith('top-')));
-      for (const ad of ads.filter(ad => !ad.slot.startsWith('top-'))) {
-        mount(document.getElementById('ad-' + ad.slot), [ad]);
+      for (const side of ['left', 'right']) {
+        mount(document.getElementById('ad-' + side + '-1'), ads.filter(ad => ad.slot.startsWith(side + '-')));
       }
     }).catch(() => {});
 })();
