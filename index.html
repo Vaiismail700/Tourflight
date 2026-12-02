@@ -10,7 +10,11 @@ window.TF_CONFIG = Object.assign({
   SITE_SRC: 'site1'
 }, window.TF_CONFIG || {});
 </script>
-<script>(function(){var h=new Date().getHours(),t=(h>=6&&h<18)?'light':'dark';document.documentElement.setAttribute('data-theme',t);try{var l=localStorage.getItem('tf-lang')||'en';if(['en','ar','es','hi'].indexOf(l)>=0){document.documentElement.lang=l;if(l==='ar')document.documentElement.dir='rtl'}}catch(e){}})()</script>
+<script>(function(){var h=new Date().getHours(),t=(h>=6&&h<18)?'light':'dark';try {
+  var preferred = localStorage.getItem('tf-theme');
+  if (preferred === 'light' || preferred === 'dark') t = preferred;
+} catch (e) {}
+document.documentElement.setAttribute('data-theme',t);try{var l=localStorage.getItem('tf-lang')||'en';if(['en','ar','es','hi'].indexOf(l)>=0){document.documentElement.lang=l;if(l==='ar')document.documentElement.dir='rtl'}}catch(e){}})()</script>
 <link rel="stylesheet" href="/ads/banners.css">
 <style>
 :root{--ink:#0a2a5e;--blue:#1458c7;--link:#1458c7;--sun:#ff7a00;--line:#d9e1ea;--muted:#5d6f85;--bg:#f2f5f9;--card:#fff;--field:#f3f6fb;--fb:#bccadc;--hb:#8fa6c4;--hov:#eef4ff;--hov2:#dbe8ff;--rng:#e6efff;--dis:#c3ccd8;--grn:#12805c;--grnbg:#e8f6ef;--grnbg2:#f2fbf6;--lbl:#33507a;--line2:#eef2f6;--tip:#0a2a5e;--ft:#0a2a5e;--h1:#0a2a5e;--h2:#1458c7;color-scheme:light}
@@ -52,10 +56,10 @@ header .w{max-width:1280px;padding:0 16px}
 .stp{display:flex;gap:10px;align-items:center}.stp button{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--link);font-size:18px;line-height:1}
 .page{max-width:1280px;margin:-40px auto 0;padding:0 16px;display:grid;grid-template-columns:260px minmax(0,1fr);gap:20px;align-items:start}
 .content{min-width:0}.content #res{margin:0 0 30px;padding:0;max-width:none}
-#fl{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;position:sticky;top:12px;min-height:calc(100vh - 150px)}
+#fl{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;position:sticky;top:12px}
 #fl summary{font-weight:700;cursor:pointer}.fg{margin-top:14px}.fg b{display:block;margin-bottom:4px}
 .ck{display:flex;gap:8px;align-items:center;margin:5px 0;font-size:14px;color:var(--ink)}.ck input{width:auto;flex:none}
-#al{max-height:55vh;overflow:auto}
+.fbody{max-height:calc(100vh - 80px);max-height:calc(100dvh - 80px);overflow-y:auto;padding-inline-end:4px}
 h2{font-size:18px;margin:18px 0 8px}
 .c{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
 .pr{font-size:20px;font-weight:700;color:var(--link)}.s{color:var(--muted);font-size:13px}
@@ -94,7 +98,7 @@ input[type=checkbox],input[type=radio]{background:none;border:0;box-shadow:none;
 #fl{order:2;display:none;position:sticky;top:8px;z-index:25;padding:0;border:0;background:none;box-shadow:none;min-height:0;margin:0 0 12px}.page.has #fl{display:block}
 #fl summary{background:linear-gradient(90deg,#1458c7,#0a2a5e);color:#fff;padding:14px 16px;border-radius:12px;font-size:16px;box-shadow:0 8px 18px rgba(20,88,199,.4)}
 #fl details[open] summary{border-radius:12px 12px 0 0}.chev{display:inline}
-.fbody{background:var(--card);border:1.5px solid var(--fb);border-top:0;border-radius:0 0 12px 12px;padding:2px 14px 14px;box-shadow:0 10px 20px rgba(10,30,60,.15);max-height:70vh;overflow:auto}
+.fbody{background:var(--card);border:1.5px solid var(--fb);border-top:0;border-radius:0 0 12px 12px;padding:2px 14px 14px;box-shadow:0 10px 20px rgba(10,30,60,.15);max-height:70vh;max-height:70dvh}
 }
 
 
@@ -375,7 +379,7 @@ section[aria-labelledby="popular-flight-routes"] a:focus-visible {
 </head><body>
 <header><div class="w hr"><img src="/logo.png" alt="Tourflight" onerror="this.style.display='none'"><div><h1 data-i18n="h1">Explore · Compare · Fly</h1><div data-i18n="sub">Find the lowest fares from recent traveller searches.</div></div><div class="hctrl"><div class="langdd" id="langdd"><button type="button" class="langbtn" id="langbtn" aria-haspopup="listbox" aria-expanded="false" aria-label="Select language"><span id="langcur">🌐 English</span><span aria-hidden="true">▾</span></button><div class="langmenu" id="langmenu" role="listbox" aria-label="Languages"><button type="button" class="langopt" role="option" data-lang="en" aria-selected="true"><span>English</span><span>EN</span></button><button type="button" class="langopt" role="option" data-lang="ar" aria-selected="false"><span>العربية</span><span>AR</span></button><button type="button" class="langopt" role="option" data-lang="es" aria-selected="false"><span>Español</span><span>ES</span></button><button type="button" class="langopt" role="option" data-lang="hi" aria-selected="false"><span>हिन्दी</span><span>HI</span></button></div></div><button type="button" class="thm" id="tg" role="switch" aria-checked="false" aria-label="Switch theme"><span class="tk"><i class="st"></i><b class="tx"></b><span class="kn"></span></span></button></div></div><div class="w"><div class="ad" id="ad" aria-label="Advertisement"></div></div></header>
 <div class="ad-layout"><aside class="ad-side" aria-label="Advertisement, left"><div class="ad" id="ad-left-1"></div><div class="ad" id="ad-left-2"></div></aside>
-<div class="page" id="lay"><aside id="fl"><details id="fd" open><summary><span>☰ <span data-i18n="filters">Filters &amp; sort</span><span class="fcnt" id="fcnt"></span></span><span class="chev">▾</span></summary><div class="fbody">
+<div class="page" id="lay"><aside id="fl"><details id="fd" open><summary><span>☰ <span data-i18n="filters">Filters &amp; sort</span><span class="fcnt" id="fcnt"></span></span><span class="chev">▾</span></summary><div class="fbody" tabindex="0">
 <div class="fg"><b data-i18n="stops">Stops</b><label class="ck"><input type="radio" name="sf" value="any" checked> <span data-i18n="all_stops">Any number of stops</span></label><label class="ck"><input type="radio" name="sf" value="0"> <span data-i18n="stops_0">Direct only</span></label><label class="ck"><input type="radio" name="sf" value="1"> <span data-i18n="stops_1">1 stop only</span></label>
 <label class="ck"><input type="radio" name="sf" value="2plus"> <span data-i18n="stops_2plus">2+ stops</span></label>
 <div id="direction-filter"><button type="button" class="sm" id="direction-stops" role="switch" aria-checked="false" aria-describedby="direction-help"><span class="direction-track" aria-hidden="true"></span><span data-i18n="direction_stops">One airline per direction</span></button>
@@ -1495,25 +1499,38 @@ $('mo').addEventListener('change',syncMonthHint);
 syncMonthHint();
 (function(){var saved='en';try{var l=localStorage.getItem('tf-lang')||'';if(I18N[l])saved=l}catch(e){}applyLang(saved)})();
 </script><script>
-(function(){var r=document.documentElement,b=document.getElementById('tg'),manualPeriod=null;
-// Day = 6:00 AM to 5:59 PM (light), night = 6:00 PM to 5:59 AM (dark), by the visitor's own clock.
-function auto(){var h=new Date().getHours();return h>=6&&h<18?'light':'dark'}
-function set(t){r.setAttribute('data-theme',t);b.querySelector('.tx').textContent=t==='dark'?'Night':'Day';b.setAttribute('aria-checked',t==='dark'?'true':'false');
-b.setAttribute('aria-label',t==='dark'?'Switch to light mode':'Switch to dark mode');b.title=b.getAttribute('aria-label')}
-function refresh(){
-  var current=auto();
-  if(manualPeriod===current)return;
-  manualPeriod=null;
-  set(current);
-}
-refresh();
-b.addEventListener('click',function(){
-  manualPeriod=auto();
-  set(r.getAttribute('data-theme')==='dark'?'light':'dark');
-});
-setInterval(refresh,15000);
-document.addEventListener('visibilitychange',function(){if(!document.hidden)refresh()});
-window.addEventListener('pageshow',function(){manualPeriod=null;refresh()});
+(function () {
+  var root = document.documentElement;
+  var toggle = document.getElementById('tg');
+  var label = toggle.querySelector('.tx');
+  var preference = null;
+  try {
+    var saved = localStorage.getItem('tf-theme');
+    if (saved === 'light' || saved === 'dark') preference = saved;
+  } catch (e) {}
+
+  function refresh() {
+    var hour = new Date().getHours();
+    var theme = preference || (hour >= 6 && hour < 18 ? 'light' : 'dark');
+    var dark = theme === 'dark';
+    root.setAttribute('data-theme', theme);
+    label.textContent = dark ? 'Night' : 'Day';
+    toggle.setAttribute('aria-checked', String(dark));
+    toggle.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+    toggle.title = toggle.getAttribute('aria-label');
+  }
+
+  toggle.addEventListener('click', function () {
+    preference = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('tf-theme', preference); } catch (e) {}
+    refresh();
+  });
+  refresh();
+  setInterval(refresh, 15000);
+  document.addEventListener('visibilitychange', function () {
+    if (!document.hidden) refresh();
+  });
+  window.addEventListener('pageshow', refresh);
 })();
 </script><script src="/cookies.js" defer></script>
 </body></html>
