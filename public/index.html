@@ -68,8 +68,11 @@ h2{font-size:18px;margin:18px 0 8px}
 .offer-promos h3{margin:0 0 10px;font-size:16px;color:var(--ink)}
 .offer-promos-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:10px}
 .offer-promo{--promo-accent:#ffc782;--promo-bg:#854019;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:14px;padding:15px;border:1px solid rgba(255,255,255,.28);border-radius:14px;background:linear-gradient(140deg,#211b2d,var(--promo-bg));color:#fff;text-decoration:none;box-shadow:0 4px 12px rgba(10,30,60,.17);transition:box-shadow .15s,transform .15s}
-.offer-promo:nth-child(2){--promo-accent:#abdaff;--promo-bg:#164b82}
-.offer-promo:nth-child(3){--promo-accent:#98ebcf;--promo-bg:#126650}
+.offer-promo:nth-child(6n+2){--promo-accent:#abdaff;--promo-bg:#164b82}
+.offer-promo:nth-child(6n+3){--promo-accent:#98ebcf;--promo-bg:#126650}
+.offer-promo:nth-child(6n+4){--promo-accent:#efc6ff;--promo-bg:#673185}
+.offer-promo:nth-child(6n+5){--promo-accent:#ffc4dd;--promo-bg:#8c2856}
+.offer-promo:nth-child(6n+6){--promo-accent:#c4ceff;--promo-bg:#3f438f}
 .offer-promo strong{font-size:15px;line-height:1.35;overflow-wrap:anywhere}
 .offer-promo-cta{display:inline-flex;gap:8px;align-items:center;padding:6px 10px;border-radius:8px;background:var(--promo-accent);color:#141c2b;font-size:12px;font-weight:800}
 .offer-promo:hover{color:#fff;transform:translateY(-2px);box-shadow:0 8px 18px rgba(10,30,60,.25)}
@@ -96,6 +99,7 @@ input[type=checkbox],input[type=radio]{background:none;border:0;box-shadow:none;
 
 /* advertising banner */
 .ad{position:relative;margin-top:16px;border-radius:14px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:12px 14px 20px;color:#fff;min-height:80px}
+.ad:empty{display:none}
 .adtag{position:absolute;top:8px;left:12px;font-size:10px;letter-spacing:.08em;text-transform:uppercase;background:rgba(0,0,0,.28);border-radius:6px;padding:1px 7px}
 .adin{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-top:14px}.adimg{width:64px;height:64px;object-fit:cover;border-radius:10px;background:#fff}
 .adtx{flex:1;min-width:180px}.adtx b{display:block;font-size:16px}.adtx span{font-size:13px;opacity:.9}
@@ -293,8 +297,9 @@ html[dir="rtl"] .addots{right:auto;left:12px}
 @media(min-width:1280px) and (hover:hover) and (pointer:fine){
   .ad-layout{max-width:1580px;display:grid;grid-template-columns:160px minmax(0,1fr) 160px;gap:12px;padding-inline:16px}
   .ad-layout .page{max-width:none;padding:0;grid-template-columns:210px minmax(0,1fr)}
-  .ad-side{display:block;align-self:start;margin-top:56px;background:var(--card);color:var(--ink);border-color:var(--line)}
-  .ad-side:empty{visibility:hidden}.ad-side .adtag{color:#fff}
+  .ad-side{display:grid;gap:12px;align-self:start;margin-top:56px}
+  .ad-side .ad{margin:0;background:var(--card);color:var(--ink);border-color:var(--line)}
+  .ad-side .adtag{color:#fff}
 }
 .cal-step{margin:0 0 8px;font-weight:700;color:var(--ink)}
 @media(max-width:640px){
@@ -387,7 +392,7 @@ section[aria-labelledby="popular-flight-routes"] a:focus-visible {
  <meta name="mitgo-verification" content="b462899e-7354-42be-af6b-3bd35a3e1e13" />
 </head><body>
 <header><div class="w hr"><img src="/logo.png" alt="Tourflight" onerror="this.style.display='none'"><div><h1 data-i18n="h1">Explore · Compare · Fly</h1><div data-i18n="sub">Find the lowest fares from recent traveller searches.</div></div><div class="hctrl"><div class="langdd" id="langdd"><button type="button" class="langbtn" id="langbtn" aria-haspopup="listbox" aria-expanded="false" aria-label="Select language"><span id="langcur">🌐 English</span><span aria-hidden="true">▾</span></button><div class="langmenu" id="langmenu" role="listbox" aria-label="Languages"><button type="button" class="langopt" role="option" data-lang="en" aria-selected="true"><span>English</span><span>EN</span></button><button type="button" class="langopt" role="option" data-lang="ar" aria-selected="false"><span>العربية</span><span>AR</span></button><button type="button" class="langopt" role="option" data-lang="es" aria-selected="false"><span>Español</span><span>ES</span></button><button type="button" class="langopt" role="option" data-lang="hi" aria-selected="false"><span>हिन्दी</span><span>HI</span></button></div></div><button type="button" class="thm" id="tg" role="switch" aria-checked="false" aria-label="Switch theme"><span class="tk"><i class="st"></i><b class="tx"></b><span class="kn"></span></span></button></div></div><div class="w"><div class="ad" id="ad" aria-label="Advertisement"></div></div></header>
-<div class="ad-layout"><aside class="ad ad-side" id="ad-left" aria-label="Advertisement, left"></aside>
+<div class="ad-layout"><aside class="ad-side" aria-label="Advertisement, left"><div class="ad" id="ad-left-1"></div><div class="ad" id="ad-left-2"></div></aside>
 <div class="page" id="lay"><aside id="fl"><details id="fd" open><summary><span>☰ <span data-i18n="filters">Filters &amp; sort</span><span class="fcnt" id="fcnt"></span></span><span class="chev">▾</span></summary><div class="fbody">
 <div class="fg"><b data-i18n="stops">Stops</b><label class="ck"><input type="radio" name="sf" value="any" checked> <span data-i18n="all_stops">Any number of stops</span></label><label class="ck"><input type="radio" name="sf" value="0"> <span data-i18n="stops_0">Direct only</span></label><label class="ck"><input type="radio" name="sf" value="1"> <span data-i18n="stops_1">1 stop only</span></label>
 <label class="ck"><input type="radio" name="sf" value="2plus"> <span data-i18n="stops_2plus">2+ stops</span></label>
@@ -404,7 +409,7 @@ section[aria-labelledby="popular-flight-routes"] a:focus-visible {
 <button type="button" class="go" id="go" data-i18n="search_btn">Search flights</button>
 <div class="tr" data-i18n="trust">Tourflight never takes payments or card details. You book on the partner site. Prices come from recent searches and may have changed.</div>
 </div><main id="res"></main></div></div>
-<aside class="ad ad-side" id="ad-right" aria-label="Advertisement, right"></aside></div>
+<aside class="ad-side" aria-label="Advertisement, right"><div class="ad" id="ad-right-1"></div><div class="ad" id="ad-right-2"></div></aside></div>
 <section aria-labelledby="popular-flight-routes">
   <h2 id="popular-flight-routes">Popular Flight Routes</h2>
   <ul>
@@ -1485,7 +1490,7 @@ $('mo').addEventListener('change',syncMonthHint);
 syncMonthHint();
 function adInit(id,ads){var box=$(id);if(!box||!ads.length)return;
 var i=0,timer=null,ok=function(u){return /^(https?:\/\/|mailto:|\/)/.test(u||'')};
-function drawAd(){var a=ads[i];box.innerHTML='<span class="adtag">'+esc(a.tag||'Ad')+'</span><div class="adin">'+(a.img?'<img class="adimg" src="'+esc(a.img)+'" alt="" loading="lazy">':'')
+function drawAd(){var a=ads[i];box.innerHTML='<span class="adtag">'+esc(a.tag||'Sponsored')+'</span><div class="adin">'+(a.img?'<img class="adimg" src="'+esc(a.img)+'" alt="" loading="lazy">':'')
 +'<div class="adtx"><b>'+esc(a.title||'')+'</b><span>'+esc(a.text||'')+'</span></div>'
 +(ok(a.url)?'<a class="adcta" href="'+esc(a.url)+'"'+(/^https?:/.test(a.url)?' target="_blank"':'')+' rel="sponsored noopener noreferrer" data-id="'+esc(a.id||'')+'">'+esc(a.cta||'Learn more')+'</a>':'')+'</div>'
 +(ads.length>1?'<div class="addots">'+ads.map(function(_,k){return '<button type="button" aria-label="Show ad '+(k+1)+'" data-k="'+k+'"'+(k===i?' class="on"':'')+'></button>'}).join('')+'</div>':'')}
@@ -1496,10 +1501,21 @@ drawAd();
 var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(ads.length>1&&!reduce){var start=function(){stop();timer=setInterval(function(){go(i+1)},6000)},stop=function(){if(timer){clearInterval(timer);timer=null}};
 box.addEventListener('mouseenter',stop);box.addEventListener('mouseleave',start);box.addEventListener('focusin',stop);box.addEventListener('focusout',start);start()}}
+function sponsoredAds(ads){
+  return (Array.isArray(ads)?ads.slice(0,2):[]).filter(function(ad){
+    if(!ad||typeof ad.title!=='string'||!ad.title.trim()||typeof ad.url!=='string')return false;
+    try {
+      var url=new URL(ad.url);
+      return url.protocol==='https:'&&!url.username&&!url.password;
+    } catch(e){return false}
+  });
+}
 var placements=window.TF_ADS||{};
-adInit('ad',placements.top||[]);
-adInit('ad-left',placements.left||[]);
-adInit('ad-right',placements.right||[]);
+adInit('ad',sponsoredAds(placements.top));
+['left','right'].forEach(function(side){
+  var ads=sponsoredAds(placements[side]);
+  ads.forEach(function(ad,index){adInit('ad-'+side+'-'+(index+1),[ad])});
+});
 (function(){var saved='en';try{var l=localStorage.getItem('tf-lang')||'';if(I18N[l])saved=l}catch(e){}applyLang(saved)})();
 </script><script>
 (function(){var r=document.documentElement,b=document.getElementById('tg'),manualPeriod=null;
