@@ -18,7 +18,9 @@
   .ad-layout{max-width:1580px;display:grid;grid-template-columns:clamp(112px,13vw,160px) minmax(0,1fr) clamp(112px,13vw,160px);gap:12px;padding-inline:16px}
   .ad-layout .page{width:100%;min-width:0;max-width:none;padding:0;grid-template-columns:210px minmax(0,1fr)}
   .ad-layout .strip,.ad-layout .chips{min-width:0;max-width:100%}
-  .ad-side{display:grid;gap:12px;align-self:start;margin-top:56px}
+  /* Reserve room for the rotation controls beneath each banner. */
+  .ad-side .adimg{max-height:calc(100vh - 52px);max-height:calc(100dvh - 52px)}
+  .ad-side{display:grid;gap:12px;position:sticky;top:12px;align-self:start;margin-top:56px}
   .ad-side .ad{margin:0}
 }
 @media(max-width:640px){.ad-layout .page{align-items:stretch}}
