@@ -1,49 +1,96 @@
-(function(){
-'use strict';
-function esc(value){
-  return String(value).replace(/[&<>"]/g,function(character){
-    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[character];
-  });
-}
-function bannerImage(source){
-  if(typeof source!=='string'||!source.trim())return '';
-  try {
-    var url=new URL(source,new URL('/ads/',window.location.origin));
-    if(url.origin===window.location.origin&&url.pathname.startsWith('/ads/'))return url.pathname+url.search;
-  } catch(e){}
-  return '';
-}
-var apiBase=(window.TF_CONFIG&&window.TF_CONFIG.API_BASE_URL||'').replace(/\/+$/,'');
-function adInit(id,ads){var box=document.getElementById(id);if(!box||!ads.length)return;
-var i=0,timer=null,ok=function(u){return /^(https?:\/\/|mailto:|\/)/.test(u||'')};
-function drawAd(){var a=ads[i];
-var image=bannerImage(a.img);
-if(a.theme)box.dataset.adTheme=a.theme;
-else delete box.dataset.adTheme;
-box.innerHTML='<span class="adtag">'+esc(a.tag||'Sponsored')+'</span><div class="adin">'+(image?'<img class="adimg" src="'+esc(image)+'" alt="" loading="lazy">':'')
-+'<div class="adtx"><b>'+esc(a.title||'')+'</b><span>'+esc(a.text||'')+'</span></div>'
-+(ok(a.url)?'<a class="adcta" href="'+esc(a.url)+'"'+(/^https?:/.test(a.url)?' target="_blank"':'')+' rel="sponsored noopener noreferrer" data-id="'+esc(a.id||'')+'">'+esc(a.cta||'Learn more')+'</a>':'')+'</div>'
-+(ads.length>1?'<div class="addots">'+ads.map(function(_,k){return '<button type="button" aria-label="Show ad '+(k+1)+'" data-k="'+k+'"'+(k===i?' class="on"':'')+'></button>'}).join('')+'</div>':'')}
-function go(n){i=(n+ads.length)%ads.length;drawAd()}
-box.addEventListener('click',function(e){var d=e.target.closest&&e.target.closest('.addots button');if(d){go(+d.dataset.k);return}
-var c=e.target.closest&&e.target.closest('.adcta');if(c&&navigator.sendBeacon)navigator.sendBeacon(apiBase+'/adclick?id='+encodeURIComponent(c.dataset.id))});
-drawAd();
-var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(ads.length>1&&!reduce){var start=function(){stop();timer=setInterval(function(){go(i+1)},6000)},stop=function(){if(timer){clearInterval(timer);timer=null}};
-box.addEventListener('mouseenter',stop);box.addEventListener('mouseleave',start);box.addEventListener('focusin',stop);box.addEventListener('focusout',start);start()}}
-function sponsoredAds(ads){
-  return (Array.isArray(ads)?ads.slice(0,2):[]).filter(function(ad){
-    if(!ad||typeof ad.title!=='string'||!ad.title.trim()||typeof ad.url!=='string')return false;
-    try {
-      var url=new URL(ad.url);
-      return url.protocol==='https:'&&!url.username&&!url.password;
-    } catch(e){return false}
-  });
-}
-var placements=window.TF_ADS||{};
-adInit('ad',sponsoredAds(placements.top));
-['left','right'].forEach(function(side){
-  var ads=sponsoredAds(placements[side]);
-  ads.forEach(function(ad,index){adInit('ad-'+side+'-'+(index+1),[ad])});
-});
+(function () {
+  'use strict';
+
+  const folder = new URL('./', document.currentScript.src);
+  const slotNames = ['top-1', 'top-2', 'left-1', 'left-2', 'right-1', 'right-2'];
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const apiBase = (window.TF_CONFIG?.API_BASE_URL || '').replace(/\/+$/, '');
+
+  function parseLinks(text) {
+    const links = new Map();
+    for (const line of text.split(/\r?\n/)) {
+      const match = line.match(/^\s*(top-[12]|left-[12]|right-[12])\s*=\s*(.*?)\s*$/);
+      if (!match) continue;
+      try {
+        const url = new URL(match[2]);
+        if (url.protocol === 'https:' && !url.username && !url.password) {
+          links.set(match[1], url.href);
+        }
+      } catch {}
+    }
+    return links;
+  }
+
+  function mount(element, ads) {
+    if (!element || !ads.length) return;
+    element.replaceChildren();
+    let current = 0;
+    let timer;
+    let hovering = false;
+
+    const link = document.createElement('a');
+    link.className = 'ad-banner';
+    link.target = '_blank';
+    link.rel = 'sponsored noopener noreferrer';
+
+    const image = document.createElement('img');
+    image.className = 'adimg';
+    image.alt = '';
+    link.append(image);
+    element.append(link);
+
+    const controls = ads.length > 1 ? document.createElement('div') : null;
+    const buttons = ads.map((ad, index) => {
+      if (!controls) return null;
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.setAttribute('aria-label', 'Show sponsor ' + (index + 1));
+      button.addEventListener('click', () => show(index));
+      controls.append(button);
+      return button;
+    });
+    if (controls) {
+      controls.className = 'addots';
+      element.append(controls);
+    }
+
+    function show(index) {
+      current = index;
+      const ad = ads[index];
+      link.href = ad.url;
+      link.setAttribute('aria-label', 'Open sponsor website (' + ad.slot + ')');
+      image.src = new URL(ad.slot + '.jpg', folder).href;
+      buttons.forEach((button, position) => {
+        if (button) button.setAttribute('aria-pressed', String(position === index));
+      });
+    }
+
+    function updateRotation() {
+      clearInterval(timer);
+      if (controls && !reduceMotion && !hovering && !element.contains(document.activeElement)) {
+        timer = setInterval(() => show((current + 1) % ads.length), 6000);
+      }
+    }
+
+    element.addEventListener('mouseenter', () => { hovering = true; updateRotation(); });
+    element.addEventListener('mouseleave', () => { hovering = false; updateRotation(); });
+    element.addEventListener('focusin', updateRotation);
+    element.addEventListener('focusout', () => setTimeout(updateRotation, 0));
+    link.addEventListener('click', () => {
+      navigator.sendBeacon?.(apiBase + '/adclick?id=' + encodeURIComponent(ads[current].slot));
+    });
+    show(0);
+    updateRotation();
+  }
+
+  fetch(new URL('links.txt', folder), {cache: 'no-cache'})
+    .then(response => response.ok ? response.text() : '')
+    .then(text => {
+      const links = parseLinks(text);
+      const ads = slotNames.filter(slot => links.has(slot)).map(slot => ({slot, url: links.get(slot)}));
+      mount(document.getElementById('ad'), ads.filter(ad => ad.slot.startsWith('top-')));
+      for (const ad of ads.filter(ad => !ad.slot.startsWith('top-'))) {
+        mount(document.getElementById('ad-' + ad.slot), [ad]);
+      }
+    }).catch(() => {});
 })();
