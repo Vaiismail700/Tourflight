@@ -7,5 +7,4 @@ window.TF_AFFILIATE_LINKS = [
   { name: 'Travel Italy by train', url: 'https://ujhjj.com/g/ca326rdm5v0b4fad0646ef1cea9751/' },
   { name: 'The best time to go on vacation is…', url: 'https://vxrlm.com/g/dquwu4q32h0b4fad06467eaf385c59/' },
   { name: 'Grow revenue through partnerships – for brands and publishers', url: 'https://twnfz.com/g/vtnpdcgcec0b4fad0646bef570c363/' }
-  
-];
+  ];
