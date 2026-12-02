@@ -6,6 +6,6 @@ window.TF_AFFILIATE_LINKS = [
   { name: 'Welcome to Palazzo Versace Dubai', url: 'https://xmknb.com/g/6z621dqopy0b4fad0646080b20079f/' },
   { name: 'Travel Italy by train', url: 'https://ujhjj.com/g/ca326rdm5v0b4fad0646ef1cea9751/' },
   { name: 'The best time to go on vacation is…', url: 'https://vxrlm.com/g/dquwu4q32h0b4fad06467eaf385c59/' },
-  { name: 'Book Hotels With Crypto', url: 'https://xcdus.com/g/0xtgjon8ae0b4fad0646a2e4f55a9f/' }
+  { name: 'Grow revenue through partnerships – for brands and publishers', url: 'https://twnfz.com/g/vtnpdcgcec0b4fad0646bef570c363/' }
   
 ];
