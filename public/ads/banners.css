@@ -15,12 +15,33 @@
 .addots button[aria-pressed=true]::before{background:#fff}
 .ad-layout{margin:-40px auto 0}.ad-layout .page{margin:0 auto}
 @media(min-width:768px){
-  .ad-layout{max-width:1580px;display:grid;grid-template-columns:clamp(112px,13vw,160px) minmax(0,1fr) clamp(112px,13vw,160px);gap:12px;padding-inline:16px}
+  :root{
+    --ad-layout-max:1580px;
+    --ad-rail-width:clamp(112px,13vw,160px);
+    --ad-rail-gutter:16px;
+    --ad-rail-gap:12px;
+    --ad-rail-reserve:calc(var(--ad-rail-width) + var(--ad-rail-gutter) + var(--ad-rail-gap));
+    --ad-center-width:calc(100% - 2 * var(--ad-rail-reserve));
+  }
+  .ad-layout{max-width:var(--ad-layout-max);padding-inline:var(--ad-rail-reserve)}
   .ad-layout .page{width:100%;min-width:0;max-width:none;padding:0;grid-template-columns:210px minmax(0,1fr)}
   .ad-layout .strip,.ad-layout .chips{min-width:0;max-width:100%}
-  /* Reserve room for the rotation controls beneath each banner. */
-  .ad-side .adimg{max-height:calc(100vh - 52px);max-height:calc(100dvh - 52px)}
-  .ad-side{display:grid;gap:12px;position:sticky;top:12px;align-self:start;margin-top:56px}
+  /* Keep page content clear of the viewport-fixed advertisement rails. */
+  body > header .w{width:var(--ad-center-width)}
+  body > section[aria-labelledby="popular-flight-routes"]{width:var(--ad-center-width)}
+  body > footer .w{width:calc(100% - 2 * (var(--ad-rail-width) + var(--ad-rail-gap)))}
+  .ad-side{
+    display:grid;
+    position:fixed;
+    inset-block-start:12px;
+    width:var(--ad-rail-width);
+    z-index:3;
+    --ad-rail-inset:max(var(--ad-rail-gutter),calc((100% - var(--ad-layout-max)) / 2 + var(--ad-rail-gutter)));
+  }
+  .ad-layout > .ad-side:first-child{inset-inline-start:var(--ad-rail-inset)}
+  .ad-layout > .ad-side:last-child{inset-inline-end:var(--ad-rail-inset)}
+  /* Leave room for the rotation controls on short screens. */
+  .ad-side .adimg{max-height:calc(100vh - 68px);max-height:calc(100dvh - 68px)}
   .ad-side .ad{margin:0}
 }
 @media(max-width:640px){.ad-layout .page{align-items:stretch}}
