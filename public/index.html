@@ -12,6 +12,7 @@ window.TF_CONFIG = Object.assign({
 }, window.TF_CONFIG || {});
 </script>
 <script>(function(){var h=new Date().getHours(),t=(h>=6&&h<18)?'light':'dark';document.documentElement.setAttribute('data-theme',t);try{var l=localStorage.getItem('tf-lang')||'en';if(['en','ar','es','hi'].indexOf(l)>=0){document.documentElement.lang=l;if(l==='ar')document.documentElement.dir='rtl'}}catch(e){}})()</script>
+<link rel="stylesheet" href="/ads/banners.css">
 <style>
 :root{--ink:#0a2a5e;--blue:#1458c7;--link:#1458c7;--sun:#ff7a00;--line:#d9e1ea;--muted:#5d6f85;--bg:#f2f5f9;--card:#fff;--field:#f3f6fb;--fb:#bccadc;--hb:#8fa6c4;--hov:#eef4ff;--hov2:#dbe8ff;--rng:#e6efff;--dis:#c3ccd8;--grn:#12805c;--grnbg:#e8f6ef;--grnbg2:#f2fbf6;--lbl:#33507a;--line2:#eef2f6;--tip:#0a2a5e;--ft:#0a2a5e;--h1:#0a2a5e;--h2:#1458c7;color-scheme:light}
 :root[data-theme=dark]{--ink:#e6edf7;--blue:#2f6fdc;--link:#7db0ff;--line:#2a3a52;--muted:#9bacc2;--bg:#0d1420;--card:#162131;--field:#1b2a3e;--fb:#3a4d68;--hb:#5d7597;--hov:#1f3350;--hov2:#2a4268;--rng:#1d3558;--dis:#4a5a72;--grn:#3ecf94;--grnbg:#12352a;--grnbg2:#0f2a22;--lbl:#a9bddb;--line2:#243348;--tip:#2b3a55;--ft:#0a0f19;--h1:#0b1a38;--h2:#143e86;color-scheme:dark}
@@ -97,15 +98,6 @@ input[type=checkbox],input[type=radio]{background:none;border:0;box-shadow:none;
 .fbody{background:var(--card);border:1.5px solid var(--fb);border-top:0;border-radius:0 0 12px 12px;padding:2px 14px 14px;box-shadow:0 10px 20px rgba(10,30,60,.15);max-height:70vh;overflow:auto}
 }
 
-/* advertising banner */
-.ad{position:relative;margin-top:16px;border-radius:14px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:12px 14px 20px;color:#fff;min-height:80px}
-.ad:empty{display:none}
-.adtag{position:absolute;top:8px;left:12px;font-size:10px;letter-spacing:.08em;text-transform:uppercase;background:rgba(0,0,0,.28);border-radius:6px;padding:1px 7px}
-.adin{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-top:14px}.adimg{display:block;width:100%;height:auto;aspect-ratio:4/1;object-fit:contain;border-radius:10px;background:var(--field)}
-.adtx{flex:1;min-width:180px}.adtx b{display:block;font-size:16px}.adtx span{font-size:13px;opacity:.9}
-.adcta{background:var(--sun);color:#2a1300;text-decoration:none;font-weight:700;border-radius:10px;padding:9px 16px;white-space:nowrap}
-.addots{position:absolute;right:12px;bottom:6px;display:flex;gap:6px}.addots button{width:8px;height:8px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.45)}.addots button.on{background:var(--card)}
-@media(max-width:600px){.adcta{width:100%;text-align:center}}
 
 .cal.hasp .dd{height:46px;border-radius:10px;line-height:1.15;padding:2px 0}.dd small{display:block;font-size:10px;color:var(--muted);font-weight:500}
 .dd small.lo{color:var(--grn);font-weight:700}.dd.sel small,.dd.rs small{color:#fff}.dd:disabled small{color:var(--dis)}.cl{font-size:11px;color:var(--muted);margin-top:8px;line-height:1.35}
@@ -293,32 +285,14 @@ html[dir="rtl"] .tkc.r{text-align:left}
 html[dir="rtl"] .tkd::before{left:auto;right:-25px}
 html[dir="rtl"] .tkd::after{right:auto;left:-25px}
 html[dir="rtl"] .ofr.lo::before{left:auto;right:12px}
-html[dir="rtl"] .adtag{left:auto;right:12px}
-html[dir="rtl"] .addots{right:auto;left:12px}
 @media(max-width:600px){html[dir="rtl"] .pc{text-align:right}}
-.ad-layout{margin:-40px auto 0}.ad-layout .page{margin:0 auto}
-.ad-side{display:none}.ad-side .adin{display:grid;gap:12px}.ad-side .adtx{min-width:0;overflow-wrap:anywhere}.ad-side .adcta{white-space:normal;text-align:center}.ad-side .adimg{aspect-ratio:6/5}
-@media(min-width:768px){
-  .ad-layout{max-width:1580px;display:grid;grid-template-columns:clamp(112px,13vw,160px) minmax(0,1fr) clamp(112px,13vw,160px);gap:12px;padding-inline:16px}
-  .ad-layout .page{width:100%;min-width:0;max-width:none;padding:0;grid-template-columns:210px minmax(0,1fr)}
-  .ad-layout .strip,.ad-layout .chips{min-width:0;max-width:100%}
-  .ad-side{display:grid;gap:12px;align-self:start;margin-top:56px}
-  .ad-side .ad{margin:0;background:var(--card);color:var(--ink);border-color:var(--line)}
-  .ad-side .adtag{color:#fff}
-}
-@media(min-width:768px) and (max-width:1199px){
-  .ad-side .ad{padding-inline:8px}
-  .ad-side .adcta{padding-inline:7px;overflow-wrap:anywhere}
-}
 .cal-step{margin:0 0 8px;font-weight:700;color:var(--ink)}
 @media(max-width:640px){
-  .ad-layout{margin-top:-40px}.ad-layout .page{align-items:stretch}
   .cal.on,.cal.r.on{position:fixed;inset:auto 12px 12px;width:auto;max-width:420px;margin:0 auto;max-height:calc(100dvh - 24px);overflow:auto;z-index:60}
   .cal.on,.cal.r.on{bottom:max(12px,env(safe-area-inset-bottom));overscroll-behavior:contain}
   .cal .dd,.cal .cn,.cal .cc{min-height:44px}
   .ofd{max-height:92dvh;padding-bottom:env(safe-area-inset-bottom)}
   #f0,#t0,[data-ac],.dpi,#cyv{font-size:16px}
-  .adtx{min-width:min(180px,100%)}
 }
 #direction-filter{margin-top:10px}#direction-help{margin:4px 0 0}#direction-stops{display:flex;align-items:center;gap:8px;min-height:42px;text-align:start}
 .direction-track{display:inline-flex;align-items:center;flex:none;width:36px;height:20px;padding:2px;border-radius:20px;background:var(--muted)}
@@ -438,7 +412,8 @@ section[aria-labelledby="popular-flight-routes"] a:focus-visible {
 <a class="email-support" href="mailto:support@tourflight.fly?subject=Tourflight%20Support" data-aria-key="email_support" aria-label="Email Support">
   <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
 </a>
-<script src="/ads/placements.js"></script>
+<script src="/ads/placements.js" defer></script>
+<script src="/ads/banners.js" defer></script>
 <script src="/affiliate-links.js"></script>
 <script>
 var $=function(i){return document.getElementById(i)};
@@ -1520,34 +1495,6 @@ function syncMonthHint(){$('month-hint').textContent=t($('mo').checked?'month_hi
 $('mo').checked=false;
 $('mo').addEventListener('change',syncMonthHint);
 syncMonthHint();
-function adInit(id,ads){var box=$(id);if(!box||!ads.length)return;
-var i=0,timer=null,ok=function(u){return /^(https?:\/\/|mailto:|\/)/.test(u||'')};
-function drawAd(){var a=ads[i];box.innerHTML='<span class="adtag">'+esc(a.tag||'Sponsored')+'</span><div class="adin">'+(a.img?'<img class="adimg" src="'+esc(a.img)+'" alt="" loading="lazy">':'')
-+'<div class="adtx"><b>'+esc(a.title||'')+'</b><span>'+esc(a.text||'')+'</span></div>'
-+(ok(a.url)?'<a class="adcta" href="'+esc(a.url)+'"'+(/^https?:/.test(a.url)?' target="_blank"':'')+' rel="sponsored noopener noreferrer" data-id="'+esc(a.id||'')+'">'+esc(a.cta||'Learn more')+'</a>':'')+'</div>'
-+(ads.length>1?'<div class="addots">'+ads.map(function(_,k){return '<button type="button" aria-label="Show ad '+(k+1)+'" data-k="'+k+'"'+(k===i?' class="on"':'')+'></button>'}).join('')+'</div>':'')}
-function go(n){i=(n+ads.length)%ads.length;drawAd()}
-box.addEventListener('click',function(e){var d=e.target.closest&&e.target.closest('.addots button');if(d){go(+d.dataset.k);return}
-var c=e.target.closest&&e.target.closest('.adcta');if(c&&navigator.sendBeacon)navigator.sendBeacon(apiUrl('/adclick?id='+encodeURIComponent(c.dataset.id)))});
-drawAd();
-var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(ads.length>1&&!reduce){var start=function(){stop();timer=setInterval(function(){go(i+1)},6000)},stop=function(){if(timer){clearInterval(timer);timer=null}};
-box.addEventListener('mouseenter',stop);box.addEventListener('mouseleave',start);box.addEventListener('focusin',stop);box.addEventListener('focusout',start);start()}}
-function sponsoredAds(ads){
-  return (Array.isArray(ads)?ads.slice(0,2):[]).filter(function(ad){
-    if(!ad||typeof ad.title!=='string'||!ad.title.trim()||typeof ad.url!=='string')return false;
-    try {
-      var url=new URL(ad.url);
-      return url.protocol==='https:'&&!url.username&&!url.password;
-    } catch(e){return false}
-  });
-}
-var placements=window.TF_ADS||{};
-adInit('ad',sponsoredAds(placements.top));
-['left','right'].forEach(function(side){
-  var ads=sponsoredAds(placements[side]);
-  ads.forEach(function(ad,index){adInit('ad-'+side+'-'+(index+1),[ad])});
-});
 (function(){var saved='en';try{var l=localStorage.getItem('tf-lang')||'';if(I18N[l])saved=l}catch(e){}applyLang(saved)})();
 </script><script>
 (function(){var r=document.documentElement,b=document.getElementById('tg'),manualPeriod=null;
