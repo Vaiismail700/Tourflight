@@ -1,4 +1,5 @@
 // Tourflight server: no dependencies, Node 18+
+const flightOffers = require('./flight-offers');
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
@@ -381,8 +382,8 @@ http.createServer(async (req, res) => {
       ok: true,
       tokenSet: !!TOKEN,
       markerSet: Boolean(MARKER),
-      liveOffers: false,
-      mode: 'data',
+      liveOffers: flightOffers.enabled,
+      mode: flightOffers.enabled ? 'serpapi_exact_dates' : 'data',
       release: RELEASE
     });
   }
@@ -407,6 +408,11 @@ http.createServer(async (req, res) => {
   if (u.pathname === '/api/flights') {
     if (limited(ip)) {
       return json(res, 429, { error: 'Too many requests. Please wait a minute.' });
+    }
+    const query = readSearch(u.searchParams, false);
+    if (flightOffers.enabled && query?.date.length === 10 && (!query.returnDate || query.returnDate.length === 10)) {
+      try { return json(res, 200, await flightOffers.search(query, u.searchParams)); }
+      catch (e) { return json(res, 503, {error:e.message,data:[]}); }
     }
     const r = await priceSearch(u.searchParams);
     return json(res, r.code, r.body);
@@ -451,7 +457,20 @@ http.createServer(async (req, res) => {
     if (limited(ip + '|off')) {
       return json(res, 429, { error: 'Too many requests. Please wait a minute.' });
     }
+    const ref = u.searchParams.get('ref');
+    if (ref) {
+      try { return json(res, 200, await flightOffers.offers(ref)); }
+      catch (e) { return json(res, 503, {error:e.message,offers:[]}); }
+    }
     return json(res, 200, { live: false, reason: 'data_api_only', offers: [] });
+  }
+
+  if (u.pathname === '/booking-option') {
+    try {
+      const location = await flightOffers.book(u.searchParams.get('id'));
+      res.writeHead(302, {Location:location, 'Cache-Control':'no-store'});
+      return res.end();
+    } catch (e) { return json(res, 410, {error:e.message}); }
   }
 
   if (u.pathname === '/go') {
