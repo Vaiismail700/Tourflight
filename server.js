@@ -458,6 +458,30 @@ http.createServer(async (req, res) => {
     return res.end();
   }
 
+  if (u.pathname === '/api/hotels') {
+    const key = process.env.SERPAPI_HOTEL_KEY;
+    if (!key) return json(res, 200, {results:[]});
+    const q=u.searchParams, city=q.get('city')||'', hotel=q.get('hotel')||'';
+    const start=q.get('in')||'', end=q.get('out')||'', currency=q.get('currency')||'';
+    if (!city.trim() || city.length>100 || hotel.length>160 || !validDate(start) || !validDate(end) ||
+        start.length!==10 || end.length!==10 || end<=start || !/^[A-Z]{3}$/.test(currency) ||
+        !/^[1-9][0-9]?$/.test(q.get('adults')||'') || !/^[0-9]{1,2}$/.test(q.get('kids')||''))
+      return json(res,400,{results:[]});
+    if(limited(ip+'|hotels')) return json(res,429,{results:[]});
+    const params=new URLSearchParams({engine:'google_hotels',api_key:key,q:[hotel||'hotels',city].join(' '),
+      check_in_date:start,check_out_date:end,adults:q.get('adults'),children:q.get('kids'),currency,hl:'en'});
+    try {
+      const reply=await fetch('https://serpapi.com/search.json?'+params,{signal:AbortSignal.timeout(10000)});
+      if(!reply.ok) return json(res,502,{results:[]});
+      const body=await reply.json();
+      const rows=Array.isArray(body.properties)?body.properties:[body];
+      const results=rows.filter(row=>row.name && (!hotel || row.name.trim().toLowerCase()===hotel.trim().toLowerCase()) &&
+        row.rate_per_night?.lowest).slice(0,20).map(row=>({
+          name:row.name,price:row.rate_per_night.lowest,link:/^https:\/\//i.test(row.link||'')?row.link:''
+        }));
+      return json(res,200,{results});
+    } catch {return json(res,503,{results:[]});}
+  }
   if (u.pathname === '/api/market') {
     // The country is a display hint supplied by the hosting proxy.
     const country = ['cf-ipcountry', 'x-vercel-ip-country', 'cloudfront-viewer-country',
