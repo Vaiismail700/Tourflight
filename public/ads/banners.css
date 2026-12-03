@@ -1,0 +1,47 @@
+.ad{position:relative;margin-top:16px;min-width:0}
+.ad:empty{display:none}
+.ad-side{display:none}
+.ad-banner{position:relative;display:block;overflow:hidden;border-radius:12px;background:var(--field,#18233b)}
+.adimg{display:block;width:100%;aspect-ratio:8/1;object-fit:contain}
+.ad-side .adimg{aspect-ratio:1/4}
+.ad-banner::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 40%,#ffffff25 50%,transparent 60%);transform:translateX(-100%)}
+.ad-banner:hover::after,.ad-banner:focus-visible::after{animation:sponsor-glint 1s ease-out}
+@keyframes sponsor-glint{to{transform:translateX(100%)}}
+@media(prefers-reduced-motion:reduce){.ad-banner::after{animation:none}}
+.ad-banner:focus-visible,.addots button:focus-visible{outline:2px solid var(--link,#1766c7);outline-offset:2px}
+.addots{display:flex;justify-content:center;gap:5px;padding-top:4px}
+.addots button{display:grid;place-items:center;width:26px;height:24px;padding:0;border:0;border-radius:6px;background:transparent;cursor:pointer}
+.addots button::before{content:'';width:8px;height:8px;border-radius:50%;background:#ffffff75}
+.addots button[aria-pressed=true]::before{background:#fff}
+.ad-layout{margin:-40px auto 0}.ad-layout .page{margin:0 auto}
+@media(min-width:768px){
+  :root{
+    --ad-layout-max:1580px;
+    --ad-rail-width:clamp(112px,13vw,160px);
+    --ad-rail-gutter:16px;
+    --ad-rail-gap:12px;
+    --ad-rail-reserve:calc(var(--ad-rail-width) + var(--ad-rail-gutter) + var(--ad-rail-gap));
+    --ad-center-width:calc(100% - 2 * var(--ad-rail-reserve));
+  }
+  .ad-layout{max-width:var(--ad-layout-max);padding-inline:var(--ad-rail-reserve)}
+  .ad-layout .page{width:100%;min-width:0;max-width:none;padding:0;grid-template-columns:210px minmax(0,1fr)}
+  .ad-layout .strip,.ad-layout .chips{min-width:0;max-width:100%}
+  /* Keep page content clear of the viewport-fixed advertisement rails. */
+  body > header .w{width:var(--ad-center-width)}
+  body > section[aria-labelledby="popular-flight-routes"]{width:var(--ad-center-width)}
+  body > footer .w{width:calc(100% - 2 * (var(--ad-rail-width) + var(--ad-rail-gap)))}
+  .ad-side{
+    display:grid;
+    position:fixed;
+    inset-block-start:12px;
+    width:var(--ad-rail-width);
+    z-index:3;
+    --ad-rail-inset:max(var(--ad-rail-gutter),calc((100% - var(--ad-layout-max)) / 2 + var(--ad-rail-gutter)));
+  }
+  .ad-layout > .ad-side:first-child{inset-inline-start:var(--ad-rail-inset)}
+  .ad-layout > .ad-side:last-child{inset-inline-end:var(--ad-rail-inset)}
+  /* Leave room for the rotation controls on short screens. */
+  .ad-side .adimg{max-height:calc(100vh - 68px);max-height:calc(100dvh - 68px)}
+  .ad-side .ad{margin:0}
+}
+@media(max-width:640px){.ad-layout .page{align-items:stretch}}
