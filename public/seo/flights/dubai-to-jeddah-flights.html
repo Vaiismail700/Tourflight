@@ -20,16 +20,16 @@
     .button { display: inline-block; background: #1458c7; color: white; font-weight: 700; padding: .65rem 1.1rem; border-radius: .5rem; text-decoration: none; }
     a:focus-visible { outline: 3px solid #ff7a00; outline-offset: 4px; }
   </style>
-  <meta name="robots" content="noindex,follow">
-</head>
+  
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tourflight.fly/"}, {"@type": "ListItem", "position": 2, "name": "Flight routes", "item": "https://tourflight.fly/seo/flights/flight-routes.html"}, {"@type": "ListItem", "position": 3, "name": "Dubai to Jeddah Flights", "item": "https://tourflight.fly/seo/flights/dubai-to-jeddah-flights.html"}]}</script></head>
 <body>
   <header><div class="wrap"><a href="/">Tourflight</a></div></header>
   <main class="wrap">
     <section>
       <nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/seo/flights/flight-routes.html">Flight routes</a></nav>
       <h1>Dubai to Jeddah Flights</h1>
-      <p>Compare one-way and round-trip flights from Dubai International (DXB) to King Abdulaziz International (JED). Enter <strong>DXB</strong> and <strong>JED</strong> in the Tourflight search and select your dates.</p>
-      <a class="button" href="/">Compare Flights</a>
+      <p>Compare one-way and round-trip flights from Dubai International (DXB) to King Abdulaziz International (JED). Select your dates to compare available fares.</p>
+      <a class="button" href="/?from=DXB&amp;to=JED#flights">Check DXB to JED ticket prices</a>
     </section>
     <section>
       <h2>Planning your trip to Jeddah</h2>
@@ -37,6 +37,6 @@
       <p>Compare the total journey time and included baggage. If an offer has a connection, check whether the flights share one booking before you pay the provider.</p>
       <p>Return route: <a href="/seo/flights/jeddah-to-dubai-flights.html">Jeddah to Dubai Flights</a>.</p>
     </section>
-  </main>
-</body>
+  <section><h2>Local time at each airport</h2><ul><li><strong>Dubai (DXB)</strong> · Dubai Intl · <time data-zone="Asia/Dubai">Asia/Dubai</time></li><li><strong>Jeddah (JED)</strong> · King Abdulaziz Intl · <time data-zone="Asia/Riyadh">Asia/Riyadh</time></li></ul><p>Flight schedules use the local date and time at each airport. For an overnight arrival in Jeddah, check the arrival date before choosing a hotel check-in date.</p><a href="/seo/hotels/sa/Jeddah.html">Browse hotels in Jeddah</a></section></main><script>document.querySelectorAll("time[data-zone]").forEach(el=>{el.textContent=new Intl.DateTimeFormat("en",{timeZone:el.dataset.zone,weekday:"short",hour:"numeric",minute:"2-digit",timeZoneName:"short"}).format(new Date())});</script>
+<footer class="wrap"><p><a href="/about.html">About Tourflight</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></p></footer></body>
 </html>

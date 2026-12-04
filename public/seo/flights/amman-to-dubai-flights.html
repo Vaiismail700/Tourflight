@@ -20,16 +20,16 @@
     .button { display: inline-block; background: #1458c7; color: white; font-weight: 700; padding: .65rem 1.1rem; border-radius: .5rem; text-decoration: none; }
     a:focus-visible { outline: 3px solid #ff7a00; outline-offset: 4px; }
   </style>
-  <meta name="robots" content="noindex,follow">
-</head>
+  
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tourflight.fly/"}, {"@type": "ListItem", "position": 2, "name": "Flight routes", "item": "https://tourflight.fly/seo/flights/flight-routes.html"}, {"@type": "ListItem", "position": 3, "name": "Amman to Dubai Flights", "item": "https://tourflight.fly/seo/flights/amman-to-dubai-flights.html"}]}</script></head>
 <body>
   <header><div class="wrap"><a href="/">Tourflight</a></div></header>
   <main class="wrap">
     <section>
       <nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/seo/flights/flight-routes.html">Flight routes</a></nav>
       <h1>Amman to Dubai Flights</h1>
-      <p>Compare one-way and round-trip flights from Queen Alia International (AMM) to Dubai International (DXB). Enter <strong>AMM</strong> and <strong>DXB</strong> in the Tourflight search and select your dates.</p>
-      <a class="button" href="/">Compare Flights</a>
+      <p>Compare one-way and round-trip flights from Queen Alia International (AMM) to Dubai International (DXB). Select your dates to compare available fares.</p>
+      <a class="button" href="/?from=AMM&amp;to=DXB#flights">Check AMM to DXB ticket prices</a>
     </section>
     <section>
       <h2>Planning your trip to Dubai</h2>
@@ -37,6 +37,6 @@
       <p>Compare the total journey time and included baggage. If an offer has a connection, check whether the flights share one booking before you pay the provider.</p>
       <p>Return route: <a href="/seo/flights/dubai-to-amman-flights.html">Dubai to Amman Flights</a>.</p>
     </section>
-  </main>
-</body>
+  <section><h2>Local time at each airport</h2><ul><li><strong>Amman (AMM)</strong> · Queen Alia Intl · <time data-zone="Asia/Amman">Asia/Amman</time></li><li><strong>Dubai (DXB)</strong> · Dubai Intl · <time data-zone="Asia/Dubai">Asia/Dubai</time></li></ul><p>Flight schedules use the local date and time at each airport. For an overnight arrival in Dubai, check the arrival date before choosing a hotel check-in date.</p><a href="/seo/hotels/">Browse hotel destinations</a></section></main><script>document.querySelectorAll("time[data-zone]").forEach(el=>{el.textContent=new Intl.DateTimeFormat("en",{timeZone:el.dataset.zone,weekday:"short",hour:"numeric",minute:"2-digit",timeZoneName:"short"}).format(new Date())});</script>
+<footer class="wrap"><p><a href="/about.html">About Tourflight</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></p></footer></body>
 </html>

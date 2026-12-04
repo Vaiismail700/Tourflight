@@ -28,8 +28,8 @@
     <section>
       <nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/seo/flights/flight-routes.html">Flight routes</a></nav>
       <h1>Paris to Cairo Flights</h1>
-      <p>Compare one-way and round-trip flights from Charles de Gaulle (CDG) to Cairo International (CAI). Enter <strong>CDG</strong> and <strong>CAI</strong> in the Tourflight search and select your dates.</p>
-      <a class="button" href="/">Open flight search</a>
+      <p>Compare one-way and round-trip flights from Charles de Gaulle (CDG) to Cairo International (CAI). Select your dates to compare available fares.</p>
+      <a class="button" href="/?from=CDG&amp;to=CAI#flights">Check CDG to CAI ticket prices</a>
     </section>
     <section>
       <h2>Airports and onward travel</h2>
@@ -44,6 +44,6 @@
       <p>Compare the total journey time and included baggage. If an offer has a connection, check whether the flights share one booking before you pay the provider.</p>
       <p>Return route: <a href="/seo/flights/cairo-to-paris-flights.html">Cairo to Paris Flights</a>.</p>
     </section>
-  </main>
-</body>
+  <section><h2>Local time at each airport</h2><ul><li><strong>Paris (CDG)</strong> · Charles de Gaulle · <time data-zone="Europe/Paris">Europe/Paris</time></li><li><strong>Cairo (CAI)</strong> · Cairo Intl · <time data-zone="Africa/Cairo">Africa/Cairo</time></li></ul><p>Flight schedules use the local date and time at each airport. For an overnight arrival in Cairo, check the arrival date before choosing a hotel check-in date.</p><a href="/seo/hotels/eg/Cairo.html">Browse hotels in Cairo</a></section></main><script>document.querySelectorAll("time[data-zone]").forEach(el=>{el.textContent=new Intl.DateTimeFormat("en",{timeZone:el.dataset.zone,weekday:"short",hour:"numeric",minute:"2-digit",timeZoneName:"short"}).format(new Date())});</script>
+<footer class="wrap"><p><a href="/about.html">About Tourflight</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></p></footer></body>
 </html>

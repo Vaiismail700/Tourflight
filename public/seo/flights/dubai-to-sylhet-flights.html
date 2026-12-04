@@ -20,8 +20,8 @@
     .button { display: inline-block; background: #1458c7; color: white; font-weight: 700; padding: .65rem 1.1rem; border-radius: .5rem; text-decoration: none; }
     a:focus-visible { outline: 3px solid #ff7a00; outline-offset: 4px; }
   </style>
-  <meta name="robots" content="noindex,follow">
-</head>
+  
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tourflight.fly/"}, {"@type": "ListItem", "position": 2, "name": "Flight routes", "item": "https://tourflight.fly/seo/flights/flight-routes.html"}, {"@type": "ListItem", "position": 3, "name": "Dubai to Sylhet Flights", "item": "https://tourflight.fly/seo/flights/dubai-to-sylhet-flights.html"}]}</script></head>
 <body>
   <header><div class="wrap"><a href="/">Tourflight</a></div></header>
   <main class="wrap">
@@ -29,8 +29,8 @@
       <nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/seo/flights/flight-routes.html">Flight routes</a></nav>
       <h1>Dubai to Sylhet Flights</h1>
       <p>Compare one-way and round-trip flight options from Dubai (DXB) to Sylhet (ZYL) for your travel dates.</p>
-      <a class="button" href="/">Compare Flights</a>
-      <p>On the search page, enter <strong>DXB</strong> for departure and <strong>ZYL</strong> for arrival. Choose your dates and compare the available offers.</p>
+      <a class="button" href="/?from=DXB&amp;to=ZYL#flights">Check DXB to ZYL ticket prices</a>
+      <p>Choose your travel dates to compare the available offers.</p>
     </section>
     <section>
       <h2>Planning your trip to Sylhet</h2>
@@ -41,6 +41,6 @@
       <h2>Other routes to compare</h2>
       <ul><li><a href="/seo/flights/dubai-to-london-flights.html">Dubai to London Flights</a></li><li><a href="/seo/flights/dubai-to-istanbul-flights.html">Dubai to Istanbul Flights</a></li></ul>
     </section>
-  </main>
-</body>
+  <section><h2>Local time at each airport</h2><ul><li><strong>Dubai (DXB)</strong> · Dubai Intl · <time data-zone="Asia/Dubai">Asia/Dubai</time></li><li><strong>Sylhet (ZYL)</strong> · Osmani Intl · <time data-zone="Asia/Dhaka">Asia/Dhaka</time></li></ul><p>Flight schedules use the local date and time at each airport. For an overnight arrival in Sylhet, check the arrival date before choosing a hotel check-in date.</p><a href="/seo/hotels/bd/Sylhet.html">Browse hotels in Sylhet</a></section></main><script>document.querySelectorAll("time[data-zone]").forEach(el=>{el.textContent=new Intl.DateTimeFormat("en",{timeZone:el.dataset.zone,weekday:"short",hour:"numeric",minute:"2-digit",timeZoneName:"short"}).format(new Date())});</script>
+<footer class="wrap"><p><a href="/about.html">About Tourflight</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></p></footer></body>
 </html>

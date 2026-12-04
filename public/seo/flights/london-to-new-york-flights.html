@@ -20,16 +20,16 @@
     .button { display: inline-block; background: #1458c7; color: white; font-weight: 700; padding: .65rem 1.1rem; border-radius: .5rem; text-decoration: none; }
     a:focus-visible { outline: 3px solid #ff7a00; outline-offset: 4px; }
   </style>
-  <meta name="robots" content="noindex,follow">
-</head>
+  
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tourflight.fly/"}, {"@type": "ListItem", "position": 2, "name": "Flight routes", "item": "https://tourflight.fly/seo/flights/flight-routes.html"}, {"@type": "ListItem", "position": 3, "name": "London to New York Flights", "item": "https://tourflight.fly/seo/flights/london-to-new-york-flights.html"}]}</script></head>
 <body>
   <header><div class="wrap"><a href="/">Tourflight</a></div></header>
   <main class="wrap">
     <section>
       <nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/seo/flights/flight-routes.html">Flight routes</a></nav>
       <h1>London to New York Flights</h1>
-      <p>Compare one-way and round-trip flights from Heathrow (LHR) to John F. Kennedy International (JFK). Enter <strong>LHR</strong> and <strong>JFK</strong> in the Tourflight search and select your dates.</p>
-      <a class="button" href="/">Compare Flights</a>
+      <p>Compare one-way and round-trip flights from Heathrow (LHR) to John F. Kennedy International (JFK). Select your dates to compare available fares.</p>
+      <a class="button" href="/?from=LHR&amp;to=JFK#flights">Check LHR to JFK ticket prices</a>
     </section>
     <section>
       <h2>Planning your trip to New York</h2>
@@ -37,6 +37,6 @@
       <p>Compare the total journey time and included baggage. If an offer has a connection, check whether the flights share one booking before you pay the provider.</p>
       <p>Return route: <a href="/seo/flights/new-york-to-london-flights.html">New York to London Flights</a>.</p>
     </section>
-  </main>
-</body>
+  <section><h2>Local time at each airport</h2><ul><li><strong>London Heathrow (LHR)</strong> · Heathrow · <time data-zone="Europe/London">Europe/London</time></li><li><strong>New York JFK (JFK)</strong> · John F. Kennedy Intl · <time data-zone="America/New_York">America/New_York</time></li></ul><p>Flight schedules use the local date and time at each airport. For an overnight arrival in New York JFK, check the arrival date before choosing a hotel check-in date.</p><a href="/seo/hotels/">Browse hotel destinations</a></section></main><script>document.querySelectorAll("time[data-zone]").forEach(el=>{el.textContent=new Intl.DateTimeFormat("en",{timeZone:el.dataset.zone,weekday:"short",hour:"numeric",minute:"2-digit",timeZoneName:"short"}).format(new Date())});</script>
+<footer class="wrap"><p><a href="/about.html">About Tourflight</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></p></footer></body>
 </html>
