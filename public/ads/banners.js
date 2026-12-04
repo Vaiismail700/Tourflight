@@ -37,7 +37,14 @@
     image.className = 'adimg';
     image.alt = '';
     link.append(image);
-    element.append(link);
+    const label = document.createElement('span');
+    label.className = 'sponsor-label';
+    const translateLabel = () => {
+      label.textContent = ({ar:'إعلان ممول',es:'Patrocinado',hi:'प्रायोजित'})[document.documentElement.lang] || 'Sponsored';
+    };
+    translateLabel();
+    document.addEventListener('hotel-language-change', translateLabel);
+    element.append(label, link);
 
     const controls = ads.length > 1 ? document.createElement('div') : null;
     const buttons = ads.map((ad, index) => {
@@ -77,6 +84,7 @@
     element.addEventListener('focusin', updateRotation);
     element.addEventListener('focusout', () => setTimeout(updateRotation, 0));
     link.addEventListener('click', () => {
+      if (!window.tfConsent?.get().ads) return;
       navigator.sendBeacon?.(apiBase + '/adclick?id=' + encodeURIComponent(ads[current].slot));
     });
     show(0);

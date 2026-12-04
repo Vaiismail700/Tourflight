@@ -45,3 +45,5 @@
   .ad-side .ad{margin:0}
 }
 @media(max-width:640px){.ad-layout .page{align-items:stretch}}
+
+.sponsor-label{display:table;background:#183650;color:white;font:600 11px/1.5 system-ui;padding:1px 7px;border-radius:4px;margin-block-end:3px}
