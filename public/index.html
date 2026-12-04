@@ -415,7 +415,7 @@ section[aria-labelledby="popular-flight-routes"] a:focus-visible {
 .party-options select{width:52px;flex:none;padding:4px}
 .hotel-fields>label{min-width:0}.hotel-fields input,.hotel-fields select{max-width:100%;min-width:0}
 #party-breakdown{font-size:.9em}
-#stay-cities{max-height:176px;overflow-y:auto;z-index:45}#stay-cities .si{min-height:34px;padding:6px 10px}
+#stay-cities,#stay-properties{max-height:176px;overflow-y:auto;z-index:45}#stay-cities .si,#stay-properties .si{min-height:34px;padding:6px 10px}
 #hotel-results ul{padding:0;list-style:none}#hotel-results li{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;border:1px solid var(--line);border-radius:10px;padding:12px;margin:8px 0;background:var(--card)}
 #hotel-results li strong,#hotel-results li small{display:block}
 </style></head><body>
@@ -430,7 +430,7 @@ section[aria-labelledby="popular-flight-routes"] a:focus-visible {
 <div class="fg"><b data-i18n="airlines">Airlines</b><button type="button" class="sm" onclick="selAll(true)" data-i18n="all">All</button><button type="button" class="sm" onclick="selAll(false)" data-i18n="none">None</button><div id="al"><div class="s" data-i18n="al_empty">Search to see airlines</div></div></div>
 <div class="fg"><b data-i18n="sort_by">Sort by</b><select id="so"><option value="price" data-i18n="sort_price">Price: low to high</option><option value="dur" data-i18n="sort_dur">Shortest flight</option><option value="dep" data-i18n="sort_dep">Earliest departure</option></select></div>
 </div></details></aside><div class="content"><div class="p">
-<nav class="services"><a id="flights-link" href="#flights"><span data-i18n="service_flights">Flights</span></a><a id="hotels-link" href="#hotels"><span data-i18n="service_hotels">Hotels</span></a></nav><form id="hotel-form" aria-labelledby="hotels-link" hidden><div class="hotel-fields"><div><label for="stay-city" data-i18n="hotel_city">City</label><div class="acw"><input name="city" type="text" autocomplete="off" required id="stay-city" role="combobox" aria-autocomplete="list" aria-controls="stay-cities" aria-expanded="false" data-ph-key="hotel_choose" placeholder="Search or select a city"><div class="sug" id="stay-cities" role="listbox"></div></div></div><label><span data-i18n="hotel_hotel">Hotel</span><select name="hotel" disabled><option value="" data-i18n="hotel_any">All hotels in this city</option></select></label><label><span data-i18n="service_checkin">Check-in</span><input name="checkin" type="date"></label><label><span data-i18n="service_checkout">Check-out</span><input name="checkout" type="date"></label><details class="hotel-party"><summary><span data-i18n="hotel_party">Guests</span> · <output id="party-size">2</output></summary><div class="party-options"><label><span data-i18n="hotel_men">Male adults</span><select name="men"><option>0</option><option selected>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>13</option><option>14</option><option>15</option><option>16</option><option>17</option><option>18</option><option>19</option><option>20</option><option>21</option><option>22</option><option>23</option><option>24</option><option>25</option><option>26</option><option>27</option><option>28</option><option>29</option><option>30</option></select></label><label><span data-i18n="hotel_women">Female adults</span><select name="women"><option>0</option><option selected>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>13</option><option>14</option><option>15</option><option>16</option><option>17</option><option>18</option><option>19</option><option>20</option><option>21</option><option>22</option><option>23</option><option>24</option><option>25</option><option>26</option><option>27</option><option>28</option><option>29</option><option>30</option></select></label><label><span data-i18n="hotel_kids">Kids</span><select name="kids"><option selected>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>13</option><option>14</option><option>15</option><option>16</option><option>17</option><option>18</option><option>19</option><option>20</option><option>21</option><option>22</option><option>23</option><option>24</option><option>25</option><option>26</option><option>27</option><option>28</option><option>29</option><option>30</option></select></label></div></details><label><span data-i18n="service_rooms">Rooms</span><select name="rooms"><option selected>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>13</option><option>14</option><option>15</option><option>16</option><option>17</option><option>18</option><option>19</option><option>20</option><option>21</option><option>22</option><option>23</option><option>24</option><option>25</option><option>26</option><option>27</option><option>28</option><option>29</option><option>30</option></select></label></div><p><span data-i18n="service_guests">Adults</span> · <output id="hotel-adults">2</output><span id="party-breakdown"></span></p><div class="hotel-search"><button class="go" type="submit" data-i18n="hotel_findhotel">Search hotels</button></div><section id="hotel-results" aria-live="polite" hidden><h3 data-i18n="stay_results">Hotel results</h3><p id="hotel-stay"></p><p id="stay-status" class="s" role="status"></p><ul></ul></section></form><div id="flight-form"><div class="top"><div class="tabs" id="tabs"><button type="button" class="t" data-t="oneway" aria-pressed="false" data-i18n="tab_oneway">One way</button><button type="button" class="t" data-t="round" aria-pressed="true" data-i18n="tab_round">Round trip</button><button type="button" class="t" data-t="multi" aria-pressed="false" data-i18n="tab_multi">Multi-city</button></div><div class="opts"><details class="pax" id="pxd"><summary id="pxs">1 Adult</summary><div class="paxbox"><div class="pr2"><div><span data-i18n="adults">Adults</span><small data-i18n="adults_sub">12+ years</small></div><div class="stp"><button type="button" data-aria-key="fewer_adults" aria-label="Fewer Adults" onclick="chg('a',-1)">−</button><b id="na">1</b><button type="button" data-aria-key="more_adults" aria-label="More Adults" onclick="chg('a',1)">+</button></div></div><div class="pr2"><div><span data-i18n="children">Children</span><small data-i18n="children_sub">2–11 years</small></div><div class="stp"><button type="button" data-aria-key="fewer_children" aria-label="Fewer Children" onclick="chg('c',-1)">−</button><b id="nc">0</b><button type="button" data-aria-key="more_children" aria-label="More Children" onclick="chg('c',1)">+</button></div></div><div class="pr2"><div><span data-i18n="infants">Infants</span><small data-i18n="infants_sub">Under 2 years</small></div><div class="stp"><button type="button" data-aria-key="fewer_infants" aria-label="Fewer Infants" onclick="chg('i',-1)">−</button><b id="ni">0</b><button type="button" data-aria-key="more_infants" aria-label="More Infants" onclick="chg('i',1)">+</button></div></div></div></details><select id="cabin" data-aria-key="cabin_aria" aria-label="Cabin class"><option value="economy" data-i18n="cabin_eco">Economy</option><option value="business" data-i18n="cabin_biz">Business</option></select></div></div>
+<nav class="services"><a id="flights-link" href="#flights"><span data-i18n="service_flights">Flights</span></a><a id="hotels-link" href="#hotels"><span data-i18n="service_hotels">Hotels</span></a></nav><form id="hotel-form" aria-labelledby="hotels-link" hidden><div class="hotel-fields"><div><label for="stay-city" data-i18n="hotel_city">City</label><div class="acw"><input name="city" type="text" autocomplete="off" required id="stay-city" role="combobox" aria-autocomplete="list" aria-controls="stay-cities" aria-expanded="false" data-ph-key="hotel_choose" placeholder="Search or select a city"><div class="sug" id="stay-cities" role="listbox"></div></div></div><div><label for="stay-hotel" data-i18n="hotel_hotel">Hotel</label><div class="acw"><input id="stay-hotel" name="hotel" disabled type="search" autocomplete="off" role="combobox" aria-controls="stay-properties" aria-expanded="false" aria-autocomplete="list" data-ph-key="hotel_lookup" placeholder="Search hotels"><div class="sug" id="stay-properties" role="listbox"></div></div></div><label><span data-i18n="service_checkin">Check-in</span><input name="checkin" type="date"></label><label><span data-i18n="service_checkout">Check-out</span><input name="checkout" type="date"></label><details class="hotel-party"><summary><span data-i18n="hotel_party">Guests</span> · <output id="party-size">2</output></summary><div class="party-options"><label><span data-i18n="hotel_men">Male adults</span><select name="men"><option>0</option><option selected>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>13</option><option>14</option><option>15</option><option>16</option><option>17</option><option>18</option><option>19</option><option>20</option><option>21</option><option>22</option><option>23</option><option>24</option><option>25</option><option>26</option><option>27</option><option>28</option><option>29</option><option>30</option></select></label><label><span data-i18n="hotel_women">Female adults</span><select name="women"><option>0</option><option selected>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>13</option><option>14</option><option>15</option><option>16</option><option>17</option><option>18</option><option>19</option><option>20</option><option>21</option><option>22</option><option>23</option><option>24</option><option>25</option><option>26</option><option>27</option><option>28</option><option>29</option><option>30</option></select></label><label><span data-i18n="hotel_kids">Kids</span><select name="kids"><option selected>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>13</option><option>14</option><option>15</option><option>16</option><option>17</option><option>18</option><option>19</option><option>20</option><option>21</option><option>22</option><option>23</option><option>24</option><option>25</option><option>26</option><option>27</option><option>28</option><option>29</option><option>30</option></select></label></div></details><label><span data-i18n="service_rooms">Rooms</span><select name="rooms"><option selected>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>13</option><option>14</option><option>15</option><option>16</option><option>17</option><option>18</option><option>19</option><option>20</option><option>21</option><option>22</option><option>23</option><option>24</option><option>25</option><option>26</option><option>27</option><option>28</option><option>29</option><option>30</option></select></label></div><p><span data-i18n="service_guests">Adults</span> · <output id="hotel-adults">2</output><span id="party-breakdown"></span></p><div class="hotel-search"><button class="go" type="submit" data-i18n="hotel_findhotel">Search hotels</button></div><section id="hotel-results" aria-live="polite" hidden><h3 data-i18n="stay_results">Hotel results</h3><p id="hotel-stay"></p><p id="stay-status" class="s" role="status"></p><ul></ul></section></form><div id="flight-form"><div class="top"><div class="tabs" id="tabs"><button type="button" class="t" data-t="oneway" aria-pressed="false" data-i18n="tab_oneway">One way</button><button type="button" class="t" data-t="round" aria-pressed="true" data-i18n="tab_round">Round trip</button><button type="button" class="t" data-t="multi" aria-pressed="false" data-i18n="tab_multi">Multi-city</button></div><div class="opts"><details class="pax" id="pxd"><summary id="pxs">1 Adult</summary><div class="paxbox"><div class="pr2"><div><span data-i18n="adults">Adults</span><small data-i18n="adults_sub">12+ years</small></div><div class="stp"><button type="button" data-aria-key="fewer_adults" aria-label="Fewer Adults" onclick="chg('a',-1)">−</button><b id="na">1</b><button type="button" data-aria-key="more_adults" aria-label="More Adults" onclick="chg('a',1)">+</button></div></div><div class="pr2"><div><span data-i18n="children">Children</span><small data-i18n="children_sub">2–11 years</small></div><div class="stp"><button type="button" data-aria-key="fewer_children" aria-label="Fewer Children" onclick="chg('c',-1)">−</button><b id="nc">0</b><button type="button" data-aria-key="more_children" aria-label="More Children" onclick="chg('c',1)">+</button></div></div><div class="pr2"><div><span data-i18n="infants">Infants</span><small data-i18n="infants_sub">Under 2 years</small></div><div class="stp"><button type="button" data-aria-key="fewer_infants" aria-label="Fewer Infants" onclick="chg('i',-1)">−</button><b id="ni">0</b><button type="button" data-aria-key="more_infants" aria-label="More Infants" onclick="chg('i',1)">+</button></div></div></div></details><select id="cabin" data-aria-key="cabin_aria" aria-label="Cabin class"><option value="economy" data-i18n="cabin_eco">Economy</option><option value="business" data-i18n="cabin_biz">Business</option></select></div></div>
 <div id="legs"></div>
 <div class="g">
 <div style="align-self:end"><label style="display:flex;gap:8px;align-items:center;margin:0 0 8px"><input type="checkbox" id="mo" autocomplete="off" style="width:auto"> <span data-i18n="month_flex">Flexible dates: show the cheapest across the whole month</span></label><div class="s" style="margin-top:-5px" id="month-hint" aria-live="polite">Only the selected dates will be searched.</div></div></div>
@@ -488,6 +488,8 @@ var LANG_META={
 };
 var I18N={
 en:{
+ hotel_lookup:"Search hotels",
+ stay_more:"Show more hotels",stay_retry:"Directory unavailable. Select the city again to retry.",
 stay_results:"Hotel results", stay_rates:"View rates", stay_official:"View rooms on Hilton", stay_browse:"Find hotel rates", stay_fallback:"Check rates and availability on the hotel or search site.", stay_waiting:"Checking rates…", stay_nightly:"per night",
   hotel_needplace:"Select a city from the list.",
   hotel_party:"Guests",
@@ -575,6 +577,8 @@ stay_results:"Hotel results", stay_rates:"View rates", stay_official:"View rooms
   of_book:'Book on {ag}',of_no_link:'Booking link unavailable',of_view_aria:'View agency offers'
 },
 ar:{
+ hotel_lookup:"ابحث عن فندق",
+ stay_more:"عرض المزيد من الفنادق",stay_retry:"تعذر تحميل الدليل. اختر المدينة مجددًا.",
 stay_results:"نتائج الفنادق", stay_rates:"عرض الأسعار", stay_official:"عرض الغرف على هيلتون", stay_browse:"البحث عن أسعار الفندق", stay_fallback:"تحقق من الأسعار والتوافر على موقع الفندق أو موقع البحث.", stay_waiting:"جارٍ التحقق من الأسعار…", stay_nightly:"لليلة",
   hotel_needplace:"اختر مدينة من القائمة.",
   hotel_party:"الضيوف",
@@ -662,6 +666,8 @@ stay_results:"نتائج الفنادق", stay_rates:"عرض الأسعار", st
   of_book:'احجز عبر {ag}',of_no_link:'رابط الحجز غير متاح',of_view_aria:'عرض عروض الوكالات'
 },
 es:{
+ hotel_lookup:"Buscar hotel",
+ stay_more:"Ver más hoteles",stay_retry:"Directorio no disponible. Vuelve a seleccionar la ciudad.",
 stay_results:"Resultados de hoteles", stay_rates:"Ver tarifas", stay_official:"Ver habitaciones en Hilton", stay_browse:"Buscar tarifas", stay_fallback:"Consulta precios y disponibilidad en el sitio del hotel o de búsqueda.", stay_waiting:"Consultando tarifas…", stay_nightly:"por noche",
   hotel_needplace:"Selecciona una ciudad de la lista.",
   hotel_party:"Huéspedes",
@@ -749,6 +755,8 @@ stay_results:"Resultados de hoteles", stay_rates:"Ver tarifas", stay_official:"V
   of_book:'Reservar en {ag}',of_no_link:'Enlace de reserva no disponible',of_view_aria:'Ver ofertas de agencias'
 },
 hi:{
+ hotel_lookup:"होटल खोजें",
+ stay_more:"और होटल दिखाएँ",stay_retry:"सूची उपलब्ध नहीं है। शहर फिर चुनें।",
 stay_results:"होटल परिणाम", stay_rates:"दरें देखें", stay_official:"Hilton पर कमरे देखें", stay_browse:"होटल की दरें खोजें", stay_fallback:"दरें और उपलब्धता होटल या खोज साइट पर जाँचें।", stay_waiting:"दरें देखी जा रही हैं…", stay_nightly:"प्रति रात",
   hotel_needplace:"सूची से एक शहर चुनें।",
   hotel_party:"मेहमान",
@@ -1635,6 +1643,7 @@ syncMonthHint();
     document.getElementById('lay').classList.toggle('hotel-mode', hotels);
     document.getElementById('flight-form').hidden = hotels;
     form.hidden = !hotels;
+    if (hotels) loadDirectory();
     for (const service of ['flights', 'hotels']) {
       const link = document.getElementById(service + '-link');
       if ((service === 'hotels') === hotels) link.setAttribute('aria-current', 'page');
@@ -1653,206 +1662,42 @@ syncMonthHint();
     fields.checkout.min = localDay(start);
     if (fields.checkout.value && fields.checkout.value < fields.checkout.min) fields.checkout.value = '';
   }
-  const catalog = {
-  "Abu Dhabi": [
-    "Emirates Palace Mandarin Oriental, Abu Dhabi",
-    "Conrad Abu Dhabi Etihad Towers"
-  ],
-  "Ajman": [
-    "Ajman Saray, a Luxury Collection Resort, Ajman"
-  ],
-  "Al Ain": [
-    "Aloft Al Ain"
-  ],
-  "Amman": [
-    "Amman Marriott Hotel"
-  ],
-  "Atlanta": [
-    "Atlanta Marriott Marquis"
-  ],
-  "Auckland": [
-    "Hilton Auckland"
-  ],
-  "Bangkok": [
-    "Millennium Hilton Bangkok"
-  ],
-  "Barcelona": [
-    "W Barcelona"
-  ],
-  "Beijing": [
-    "Hilton Beijing"
-  ],
-  "Bengaluru": [
-    "JW Marriott Hotel Bengaluru"
-  ],
-  "Cairo": [
-    "Cairo Marriott Hotel & Omar Khayyam Casino"
-  ],
-  "Cape Town": [
-    "The Westin Cape Town"
-  ],
-  "Chattogram": [
-    "Radisson Blu Chattogram Bay View"
-  ],
-  "Chennai": [
-    "Hilton Chennai"
-  ],
-  "Chicago": [
-    "Hilton Chicago"
-  ],
-  "Colombo": [
-    "Shangri-La Colombo"
-  ],
-  "Cox's Bazar": [
-    "Sayeman Beach Resort"
-  ],
-  "Delhi": [
-    "The Imperial, New Delhi"
-  ],
-  "Dhaka": [
-    "The Westin Dhaka",
-    "Le Méridien Dhaka",
-    "InterContinental Dhaka"
-  ],
-  "Doha": [
-    "The St. Regis Doha",
-    "Hilton Doha"
-  ],
-  "Dubai": [
-    "Atlantis The Palm",
-    "Sheraton Grand Hotel, Dubai",
-    "JW Marriott Marquis Hotel Dubai"
-  ],
-  "Fujairah": [
-    "DoubleTree by Hilton Fujairah City"
-  ],
-  "Hanoi": [
-    "Sofitel Legend Metropole Hanoi"
-  ],
-  "Hong Kong": [
-    "Mandarin Oriental, Hong Kong"
-  ],
-  "Hyderabad": [
-    "Hyderabad Marriott Hotel & Convention Centre"
-  ],
-  "Islamabad": [
-    "Islamabad Marriott Hotel"
-  ],
-  "Istanbul": [
-    "Hilton Istanbul Bosphorus"
-  ],
-  "Jaipur": [
-    "Jaipur Marriott Hotel"
-  ],
-  "Jakarta": [
-    "Mandarin Oriental, Jakarta"
-  ],
-  "Jeddah": [
-    "Jeddah Hilton"
-  ],
-  "Karachi": [
-    "Karachi Marriott Hotel"
-  ],
-  "Kathmandu": [
-    "Kathmandu Marriott Hotel"
-  ],
-  "Kochi": [
-    "Kochi Marriott Hotel"
-  ],
-  "Kolkata": [
-    "ITC Royal Bengal"
-  ],
-  "Kuala Lumpur": [
-    "Hilton Kuala Lumpur"
-  ],
-  "Kuwait City": [
-    "Four Seasons Hotel Kuwait at Burj Alshaya"
-  ],
-  "Lahore": [
-    "Pearl-Continental Hotel Lahore"
-  ],
-  "London": [
-    "Hilton London Metropole"
-  ],
-  "Madinah": [
-    "Madinah Hilton"
-  ],
-  "Madrid": [
-    "Mandarin Oriental Ritz, Madrid"
-  ],
-  "Makkah": [
-    "Hilton Suites Makkah"
-  ],
-  "Manama": [
-    "Four Seasons Hotel Bahrain Bay"
-  ],
-  "Manila": [
-    "The Peninsula Manila"
-  ],
-  "Melbourne": [
-    "Grand Hyatt Melbourne"
-  ],
-  "Mumbai": [
-    "The Taj Mahal Palace, Mumbai"
-  ],
-  "Munich": [
-    "Hilton Munich City"
-  ],
-  "Muscat": [
-    "The Chedi Muscat"
-  ],
-  "Nairobi": [
-    "Villa Rosa Kempinski Nairobi"
-  ],
-  "New York": [
-    "New York Marriott Marquis"
-  ],
-  "Paris": [
-    "Hilton Paris Opera"
-  ],
-  "Pune": [
-    "JW Marriott Hotel Pune"
-  ],
-  "Ras Al Khaimah": [
-    "Waldorf Astoria Ras Al Khaimah"
-  ],
-  "Riyadh": [
-    "Hilton Riyadh Hotel & Residences"
-  ],
-  "Rome": [
-    "Rome Cavalieri, A Waldorf Astoria Hotel"
-  ],
-  "Seoul": [
-    "Conrad Seoul"
-  ],
-  "Shanghai": [
-    "The Peninsula Shanghai"
-  ],
-  "Sharjah": [
-    "DoubleTree by Hilton Sharjah Waterfront Hotel & Residences"
-  ],
-  "Singapore": [
-    "Hilton Singapore Orchard",
-    "Conrad Singapore Orchard"
-  ],
-  "Sydney": [
-    "Hilton Sydney"
-  ],
-  "Sylhet": [
-    "Grand Sylhet Hotel & Resort"
-  ],
-  "Tokyo": [
-    "Hilton Tokyo"
-  ],
-  "Toronto": [
-    "Fairmont Royal York"
-  ],
-  "Vienna": [
-    "Hilton Vienna Park"
-  ]
-};
   const results = document.getElementById('hotel-results');
-  const cities = Object.keys(catalog).sort((a,b) => a.localeCompare(b, 'en'));
+  const catalog = Object.create(null);
+  const cityInfo = new Map(), exact = new Map();
+  let featured = [], cities = [], directoryRequest, hotelRequest, loadVersion = 0;
+  let visibleCount = 40;
+  const notice = document.createElement('p');
+  notice.setAttribute('role','status');
+  form.querySelector('.hotel-fields').after(notice);
+  function fold(value) {
+    return value.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,'').trim().toLowerCase();
+  }
+  function loadDirectory() {
+    if (directoryRequest) return directoryRequest;
+    notice.textContent=t('stay_waiting');
+    directoryRequest=fetch(apiUrl('/api/hotel-directory')).then(async response=>{
+      if(!response.ok) throw Error();
+      const {countries,cities:rows, featured:ids=[], aliases={}}=await response.json();
+      const popularIds=new Set(ids);
+      rows.forEach(([name,code],id)=>{
+        const label=name+' · '+(countries[code]||code);
+        const otherNames=(aliases[id]||[]).map(fold);
+        cityInfo.set(label,{id,name,search:fold(name),labelSearch:fold(label),otherNames});
+        if(popularIds.has(id)) featured.push(label);
+        for(const alias of otherNames) if(!exact.has(alias)) exact.set(alias,label);
+        const bare=fold(name);
+        exact.set(bare,exact.has(bare)?null:label);
+        exact.set(fold(label),label);
+      });
+      cities=Array.from(cityInfo.keys()).sort((a,b)=>a.localeCompare(b,'en'));
+      featured.sort((a,b)=>a.localeCompare(b,'en'));
+      notice.textContent='';
+      refreshHotels();
+      if(document.activeElement===fields.city) suggest();
+    }).catch(()=>{directoryRequest=null; notice.textContent=t('stay_retry');});
+    return directoryRequest;
+  }
   const menu = document.getElementById('stay-cities');
   let active = -1;
   function closeMenu() {
@@ -1862,10 +1707,19 @@ syncMonthHint();
     active = -1;
   }
   function suggest() {
-    const prefix = fields.city.value.trim().toLowerCase();
+    const prefix = fold(fields.city.value);
     menu.replaceChildren();
     closeMenu();
-    for (const city of cities.filter(c => c.toLowerCase().startsWith(prefix))) {
+    const first = prefix ? featured.filter(label=>{
+      const info=cityInfo.get(label);
+      return info.search.split(',')[0]===prefix || info.otherNames.includes(prefix);
+    }) : featured;
+    const shown=new Set();
+    for (const city of prefix ? first.concat(cities) : first) {
+      const info=cityInfo.get(city);
+      if (shown.has(city) || (prefix && !info.labelSearch.startsWith(prefix) && !info.otherNames.some(name=>name.startsWith(prefix)))) continue;
+      if (prefix && menu.children.length>=80) break;
+      shown.add(city);
       const option = document.createElement('div');
       option.className = 'si'; option.id = 'stay-opt-' + menu.children.length;
       option.setAttribute('role','option'); option.textContent = city; menu.append(option);
@@ -1875,7 +1729,7 @@ syncMonthHint();
   function pick(city) {
     fields.city.value = city; refreshHotels(); results.hidden = true; closeMenu();
   }
-  fields.city.addEventListener('focus',suggest);
+  fields.city.addEventListener('focus',()=>{loadDirectory();suggest();});
   fields.city.addEventListener('input',suggest);
   fields.city.addEventListener('blur',closeMenu);
   menu.addEventListener('pointerdown',e=>e.preventDefault());
@@ -1893,22 +1747,91 @@ syncMonthHint();
     }
   });
   function selectedCity() {
-    const value = fields.city.value.trim().toLowerCase();
-    return cities.find(city => city.toLowerCase() === value);
+    return exact.get(fold(fields.city.value)) || '';
   }
   function updateDestination() {
     fields.city.setCustomValidity(selectedCity() ? '' : t('hotel_needplace'));
   }
+  const hotelBox=document.getElementById('stay-properties');
+  let hotelIndex=-1;
+  function hideHotelMenu(){
+    hotelBox.classList.remove('on');
+    fields.hotel.setAttribute('aria-expanded','false');
+    fields.hotel.removeAttribute('aria-activedescendant');
+    hotelIndex=-1;
+  }
+  function matchesHotel(name){
+    const words=fold(fields.hotel.value).split(/\s+/);
+    const candidate=fold(name);
+    return words.every(word=>candidate.includes(word));
+  }
+  function showHotels(){
+    hideHotelMenu(); hotelBox.replaceChildren();
+    const names=catalog[selectedCity()] || [];
+    for(const name of names){
+      if(!matchesHotel(name)) continue;
+      const opt=document.createElement('div');
+      opt.className='si'; opt.id='hotel-opt-'+hotelBox.children.length;
+      opt.setAttribute('role','option'); opt.textContent=name; hotelBox.append(opt);
+      if(hotelBox.children.length===80) break;
+    }
+    if(!hotelBox.children.length){
+      const message=document.createElement('div');message.className='si';
+      message.textContent=t('hotel_empty');hotelBox.append(message);
+    }
+    hotelBox.classList.add('on');fields.hotel.setAttribute('aria-expanded','true');
+  }
+  function chooseHotel(el){
+    fields.hotel.value=el.textContent; results.hidden=true;requestVersion++;hideHotelMenu();
+  }
+  fields.hotel.addEventListener('focus',showHotels);
+  fields.hotel.addEventListener('input',showHotels);
+  fields.hotel.addEventListener('blur',hideHotelMenu);
+  hotelBox.addEventListener('pointerdown',e=>e.preventDefault());
+  hotelBox.addEventListener('click',e=>{const opt=e.target.closest('[role="option"]');if(opt) chooseHotel(opt);});
+  fields.hotel.addEventListener('keydown',e=>{
+    if(e.key==='Escape'){hideHotelMenu();return;}
+    if(e.key==='ArrowDown'||e.key==='ArrowUp'){
+      e.preventDefault();if(!hotelBox.classList.contains('on')) showHotels();
+      const opts=hotelBox.querySelectorAll('[role="option"]');
+      if(!opts.length)return;
+      hotelIndex=Math.max(0,Math.min(opts.length-1,hotelIndex+(e.key==='ArrowDown'?1:-1)));
+      opts.forEach((opt,i)=>opt.classList.toggle('hl',i===hotelIndex));
+      fields.hotel.setAttribute('aria-activedescendant',opts[hotelIndex].id);
+      opts[hotelIndex].scrollIntoView({block:'nearest'});
+    }else if(e.key==='Enter'&&hotelIndex>=0){
+      e.preventDefault();chooseHotel(hotelBox.children[hotelIndex]);
+    }
+  });
   function refreshHotels() {
     const city = selectedCity();
     updateDestination();
-    if (fields.hotel.dataset.city === (city || '')) return;
-    fields.hotel.dataset.city = city || '';
+    if (fields.hotel.dataset.city === city) return hotelRequest;
+    fields.hotel.dataset.city = city;
+    const version=++loadVersion;
     requestVersion++;
-    fields.hotel.length = 1;
-    fields.hotel.disabled = !city;
-    for (const name of catalog[city] || []) fields.hotel.add(new Option(name, name));
-    updateDestination();
+    fields.hotel.value='';hideHotelMenu();
+    fields.hotel.disabled=true;
+    if(!city) return;
+    notice.textContent=t('stay_waiting');
+    hotelRequest=(async()=>{
+      try {
+        if(!catalog[city]) {
+          const response=await fetch(apiUrl('/api/hotel-directory?id='+cityInfo.get(city).id));
+          if(!response.ok) throw Error();
+          const names=await response.json();
+          if(version!==loadVersion) return;
+          for(const previous of Object.keys(catalog)) delete catalog[previous];
+          catalog[city]=names;
+        }
+        if(version!==loadVersion) return;
+
+        fields.hotel.disabled=false; notice.textContent='';
+      } catch {
+        if(version===loadVersion) {notice.textContent=t('stay_retry');delete fields.hotel.dataset.city;}
+      }
+    })();
+    return hotelRequest;
   }
   let requestVersion = 0;
   let rates = [];
@@ -1941,19 +1864,28 @@ syncMonthHint();
     const list = results.querySelector('ul');
     list.replaceChildren();
     const city = selectedCity();
-    const wanted = fields.hotel.value;
-    const rows = rates.length ? rates : (catalog[city] || []).filter(n=>!wanted||n===wanted).map(name=>({name}));
+    const wanted = (catalog[city]||[]).find(name=>fold(name)===fold(fields.hotel.value));
+    const quoted = new Set(rates.map(rate=>rate.name.toLowerCase()));
+    const rows = rates.concat((catalog[city] || [])
+      .filter(name=>(wanted ? name===wanted : matchesHotel(name)) && !quoted.has(name.toLowerCase()))
+      .map(name=>({name})));
     document.getElementById('stay-status').textContent = checking ? t('stay_waiting') : rates.length ? '' : t('stay_fallback');
-    for (const row of rows) {
+    for (const row of rows.slice(0,visibleCount)) {
       const item=document.createElement('li'), info=document.createElement('div');
       const title=document.createElement('strong'), detail=document.createElement('small'), link=document.createElement('a');
       title.textContent=row.name; detail.textContent=city+(row.price?' · '+row.price+' '+t('stay_nightly'):'');
       info.append(title,detail); link.className='bk';link.target='_blank';link.rel='noopener noreferrer';
-      const hilton=city==='Doha' && row.name==='Hilton Doha';
+      const hilton=cityInfo.get(city)?.name==='Doha' && row.name==='Hilton Doha';
       const query=new URLSearchParams({q:row.name+' '+city});
       link.href=row.link || (hilton?'https://www.hilton.com/en/hotels/dohhdhi-hilton-doha/rooms/':'https://www.google.com/travel/hotels?'+query);
       link.textContent=t(row.link?'stay_rates':hilton?'stay_official':'stay_browse');
       item.append(info,link); list.append(item);
+    }
+    if(rows.length>visibleCount){
+      const next=document.createElement('button');
+      next.type='button'; next.className='sm'; next.textContent=t('stay_more')+' ('+visibleCount+'/'+rows.length+')';
+      const more=document.createElement('li'); more.append(next);list.append(more);
+      next.onclick=()=>{visibleCount+=40;renderResults();};
     }
     if (!list.children.length) {
       const item = document.createElement('li');
@@ -1971,14 +1903,19 @@ syncMonthHint();
     syncDates();
     updateGuests();
     if (!form.reportValidity()) return;
+    const chosen=selectedCity();
+    await refreshHotels();
+    if(!chosen || chosen!==selectedCity() || !catalog[chosen]) return;
+    visibleCount=40;
     const version=++requestVersion;
-    closeMenu(); rates=[];
-    checking=Boolean(fields.checkin.value && fields.checkout.value && fields.rooms.value==='1');
+    closeMenu(); hideHotelMenu(); rates=[];
+    const hotelName=catalog[chosen].find(n=>fold(n)===fold(fields.hotel.value));
+    checking=Boolean(fields.checkin.value && fields.checkout.value && fields.rooms.value==='1' && (!fields.hotel.value.trim() || hotelName));
     renderResults();
     results.hidden = false;
     results.scrollIntoView({block:'nearest'});
     if(!checking) return;
-    const params=new URLSearchParams({city:selectedCity(),hotel:fields.hotel.value,in:fields.checkin.value,out:fields.checkout.value,
+    const params=new URLSearchParams({city:selectedCity(),hotel:hotelName||'',in:fields.checkin.value,out:fields.checkout.value,
       adults:adultCount(),kids:fields.kids.value,currency:document.getElementById('cy').value.toUpperCase()});
     try {
       const response=await fetch(apiUrl('/api/hotels?'+params));
