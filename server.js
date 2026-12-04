@@ -13,6 +13,21 @@ const ALLOWED_ORIGINS = (process.env.ALLOWED_ORIGINS || '')
   .filter(Boolean);
 const PUB = path.join(__dirname, 'public');
 
+const hotelDataDir = path.join(__dirname, 'hotel-data');
+const {gunzip} = require('zlib');
+const unzipData = require('util').promisify(gunzip);
+const hotelShards = new Map();
+async function hotelNames(id) {
+  const shard = Number(id) % 32;
+  if (!hotelShards.has(shard)) {
+    if (hotelShards.size >= 3) hotelShards.delete(hotelShards.keys().next().value);
+    const pending = fs.promises.readFile(path.join(hotelDataDir, shard + '.json.gz'))
+      .then(unzipData).then(bytes => JSON.parse(bytes.toString()));
+    hotelShards.set(shard, pending);
+    pending.catch(() => { if(hotelShards.get(shard)===pending) hotelShards.delete(shard); });
+  }
+  return (await hotelShards.get(shard))[id];
+}
 const MIME = {
   '.html': 'text/html; charset=utf-8',
   '.xml': 'application/xml; charset=utf-8',
@@ -458,6 +473,19 @@ http.createServer(async (req, res) => {
     return res.end();
   }
 
+  if (u.pathname === '/api/hotel-directory') {
+    try {
+      const id = u.searchParams.get('id');
+      if (id === null) {
+        const bytes = await fs.promises.readFile(path.join(hotelDataDir,'cities.json.gz'));
+        res.writeHead(200,{'Content-Type':'application/json; charset=utf-8','Content-Encoding':'gzip','Cache-Control':'no-cache'});
+        return res.end(bytes);
+      }
+      if (!/^(0|[1-9]\d{0,6})$/.test(id)) return json(res,400,{error:'Invalid destination'});
+      const names = await hotelNames(id);
+      return names ? json(res,200,names) : json(res,404,{error:'Unknown destination'});
+    } catch { return json(res,503,{error:'Directory temporarily unavailable'}); }
+  }
   if (u.pathname === '/api/hotels') {
     const key = process.env.SERPAPI_HOTEL_KEY;
     if (!key) return json(res, 200, {results:[]});
