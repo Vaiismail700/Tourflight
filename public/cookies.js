@@ -39,7 +39,7 @@
   }
   var hindi = [
     'कुकी और आपकी गोपनीयता',
-    'हम आपकी पसंद याद रखने के लिए एक कुकी इस्तेमाल करते हैं। विज्ञापन की अनुमति देने पर ही वैकल्पिक अफ़िलिएट स्क्रिप्ट चालू होती है। ',
+    'हम आपकी पसंद याद रखने के लिए एक कुकी इस्तेमाल करते हैं। विज्ञापन की अनुमति देने पर प्रायोजित लिंक के क्लिक गिने जाते हैं। ',
     'गोपनीयता नीति', ' देखें।',
     'सभी स्वीकार करें', 'ग़ैर-ज़रूरी कुकी अस्वीकार करें', 'सेटिंग बदलें',
     'चुनें कि हम कौन-सी वैकल्पिक कुकी इस्तेमाल कर सकते हैं।',
@@ -70,7 +70,7 @@
     var b = document.createElement('div'); b.id = 'tfck'; b.setAttribute('role', 'dialog'); b.setAttribute('aria-label', 'Cookie preferences');
     if (open) b.className = 'open';
     b.innerHTML = '<div class="ckin"><b>Cookies and your privacy</b>' +
-      '<div class="ckmain"><p>We use one small cookie to remember your cookie choice. The optional affiliate script stays off unless you allow advertising. See our <a href="/privacy.html">Privacy Policy</a>.</p>' +
+      '<div class="ckmain"><p>We use one small cookie to remember your cookie choice. Allow advertising to enable sponsor click measurement. See our <a href="/privacy.html">Privacy Policy</a>.</p>' +
       '<div class="ckb"><button type="button" class="pri" data-a="all">Accept all</button><button type="button" data-a="none">Reject non-essential</button><button type="button" class="nav" data-a="set">Customise</button></div></div>' +
       '<div class="ckset"><p>Choose which optional cookies we may use.</p>' +
       '<div class="ckr"><div><b style="font-size:14px">Essential</b><small>Remembers your cookie choice. Always on.</small></div><input type="checkbox" checked disabled aria-label="Essential cookies, always on"></div>' +

@@ -1,9 +1,11 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tourflight – Explore · Compare · Fly</title>
+<title>Tourflight | Flight Search and Worldwide Hotel Directory</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Tourflight", "url": "https://tourflight.fly/"}</script>
+<link rel="canonical" href="https://tourflight.fly/">
 <link rel="icon" href="/favicon.png" type="image/png">
-<meta name="description" content="Search and compare flights. Tourflight never takes payments; you book on the partner site.">
+<meta name="description" content="Compare flights by route and date, browse hotels by city, and check available offers with booking partners.">
 <script>
 // Multi-site backend config: set API_BASE_URL (e.g. 'https://tourflight.fly') when hosted separately
 window.TF_CONFIG = Object.assign({
@@ -423,8 +425,43 @@ section[aria-labelledby="popular-flight-routes"] a:focus-visible {
 .stay-date-button::before{content:"▦";margin-inline-end:6px;color:var(--link)}
 .stay-calendar{position:absolute;z-index:48;inset-inline-start:0;top:100%;width:min(292px,calc(100vw - 36px));background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:12px;box-shadow:0 12px 32px rgba(10,30,60,.22)}
 .stay-date:has(#pick-checkout) .stay-calendar{inset-inline-start:auto;inset-inline-end:0}
+
+#cys {
+  width:min(210px,54vw); left:auto; right:0;
+  max-height:min(248px,42vh); max-height:min(248px,42dvh);
+  overflow-y:auto; overflow-x:hidden; overscroll-behavior-y:contain;
+  touch-action:pan-y pinch-zoom; scrollbar-width:thin;
+  padding:4px; border-radius:14px;
+}
+[dir=rtl] #cys {left:0;right:auto}
+#cys .si {padding:7px 10px;min-height:44px;border-radius:9px}
+#cys .si[aria-selected=true] {background:var(--hov);color:var(--link)}
+#cys .si[aria-selected=true]::after {content:"✓";font-weight:700}
+.services a[aria-current],.stay-calendar .dd.sel:not(:disabled) {
+  background:linear-gradient(115deg,#17449b,#116a96);color:white;
+  box-shadow:0 3px 9px rgba(14,70,133,.22);
+}
+.stay-date-button {
+  display:flex;align-items:center;justify-content:space-between;gap:6px;
+  padding:10px 11px;font-family:inherit;
+  font-size:.91rem;font-weight:600;line-height:1.35;border-radius:12px;
+}
+.stay-date-button::before {content:none}
+.stay-date-button::after {
+  content:"";width:12px;height:11px;flex:none;box-sizing:border-box;
+  border:1.5px solid var(--link);border-top-width:3px;border-radius:3px;
+  background:radial-gradient(circle,var(--link) 1px,transparent 1.1px) center/4px 4px;
+}
+.stay-date-button[aria-expanded=true],.stay-date-button:focus-visible {
+  outline:2px solid var(--link);outline-offset:1px;
+}
+.stay-calendar {margin-top:6px;border-radius:16px}
+.stay-calendar .ch {background:var(--hov);padding:5px;border-radius:10px;color:var(--ink)}
+.stay-calendar .ch b {font-size:.96rem}
+.stay-calendar .cn {background:var(--card)}
+.stay-calendar .dd.sel {border-radius:10px}
 </style></head><body>
-<header><div class="w hr"><img src="/logo.png" alt="Tourflight" onerror="this.style.display='none'"><div class="header-copy"><h1 data-i18n="h1">Explore · Compare · Fly</h1><div data-i18n="sub">Find the lowest fares from recent traveller searches.</div></div><div class="hctrl"><div class="langdd" id="langdd"><button type="button" class="langbtn" id="langbtn" aria-haspopup="listbox" aria-expanded="false" aria-label="Select language"><span id="langcur">🌐 English</span><span aria-hidden="true">▾</span></button><div class="langmenu" id="langmenu" role="listbox" aria-label="Languages"><button type="button" class="langopt" role="option" data-lang="en" aria-selected="true"><span>English</span><span>EN</span></button><button type="button" class="langopt" role="option" data-lang="ar" aria-selected="false"><span>العربية</span><span>AR</span></button><button type="button" class="langopt" role="option" data-lang="es" aria-selected="false"><span>Español</span><span>ES</span></button><button type="button" class="langopt" role="option" data-lang="hi" aria-selected="false"><span>हिन्दी</span><span>HI</span></button></div></div><div class="head-currency"><label for="cyv" data-i18n="currency_lbl">Currency (type to search)</label><div class="acw"><input type="hidden" id="cy" value="aed"><input id="cyv" autocomplete="off" spellcheck="false" data-ph-key="currency_ph" placeholder="Search currency"><div class="sug" id="cys" role="listbox"></div></div></div><button type="button" class="thm" id="tg" role="switch" aria-checked="false" aria-label="Switch theme"><span class="tk"><i class="st"></i><b class="tx"></b><span class="kn"></span></span></button></div></div><div class="w"><div class="ad" id="ad" aria-label="Advertisement"></div></div></header>
+<header><div class="w hr"><img src="/logo.png" alt="Tourflight" onerror="this.style.display='none'"><div class="header-copy"><h1 data-i18n="h1">Explore · Compare · Fly</h1><div data-i18n="sub">Compare available flight fares and find hotels by city.</div></div><div class="hctrl"><div class="langdd" id="langdd"><button type="button" class="langbtn" id="langbtn" aria-haspopup="listbox" aria-expanded="false" aria-label="Select language"><span id="langcur">🌐 English</span><span aria-hidden="true">▾</span></button><div class="langmenu" id="langmenu" role="listbox" aria-label="Languages"><button type="button" class="langopt" role="option" data-lang="en" aria-selected="true"><span>English</span><span>EN</span></button><button type="button" class="langopt" role="option" data-lang="ar" aria-selected="false"><span>العربية</span><span>AR</span></button><button type="button" class="langopt" role="option" data-lang="es" aria-selected="false"><span>Español</span><span>ES</span></button><button type="button" class="langopt" role="option" data-lang="hi" aria-selected="false"><span>हिन्दी</span><span>HI</span></button></div></div><div class="head-currency"><label for="cyv" data-i18n="currency_lbl">Currency (type to search)</label><div class="acw"><input type="hidden" id="cy" value="aed"><input id="cyv" autocomplete="off" spellcheck="false" data-ph-key="currency_ph" placeholder="Search currency"><div class="sug" id="cys" role="listbox"></div></div></div><button type="button" class="thm" id="tg" role="switch" aria-checked="false" aria-label="Switch theme"><span class="tk"><i class="st"></i><b class="tx"></b><span class="kn"></span></span></button></div></div><div class="w"><div class="ad" id="ad" aria-label="Advertisement"></div></div></header>
 <div class="ad-layout"><aside class="ad-side" aria-label="Advertisement, left"><div class="ad" id="ad-left-1"></div><div class="ad" id="ad-left-2"></div></aside>
 <div class="page" id="lay"><aside id="fl"><details id="fd" open><summary><span>☰ <span data-i18n="filters">Filters &amp; sort</span><span class="fcnt" id="fcnt"></span></span><span class="chev">▾</span></summary><div class="fbody" tabindex="0">
 <div class="fg"><b data-i18n="stops">Stops</b><label class="ck"><input type="radio" name="sf" value="any" checked> <span data-i18n="all_stops">Any number of stops</span></label><label class="ck"><input type="radio" name="sf" value="0"> <span data-i18n="stops_0">Direct only</span></label><label class="ck"><input type="radio" name="sf" value="1"> <span data-i18n="stops_1">1 stop only</span></label>
@@ -453,7 +490,7 @@ section[aria-labelledby="popular-flight-routes"] a:focus-visible {
 <li><a href="/seo/flights/delhi-to-dubai-flights.html">Delhi to Dubai Flights</a></li>
 <li><a href="/seo/flights/dhaka-to-madinah-flights.html">Dhaka to Madinah Flights</a></li>
   </ul>
-  <p><a href="/seo/flights/flight-routes.html">View all flight routes</a></p>
+  <p><a href="/seo/flights/flight-routes.html">View all flight routes</a> · <a href="/seo/hotels/" id="hotel-guide-link">Browse hotel destinations</a></p>
 </section>
 
  <footer><div class="w"><a href="/about.html" data-i18n="f_about">About</a><a href="/terms.html" data-i18n="f_terms">Terms &amp; Conditions</a><a href="/privacy.html" data-i18n="f_privacy">Privacy Policy</a>
@@ -504,7 +541,7 @@ stay_results:"Hotel results", stay_rates:"View rates", stay_official:"View rooms
   service_flights:"Flights", service_hotels:"Hotels", service_destination:"City or hotel name", service_checkin:"Check-in", service_checkout:"Check-out", service_guests:"Adults", service_rooms:"Rooms",
   locale:'en-GB',numLocale:'en-US',
   h1:'Explore · Compare · Fly',
-  sub:'Find the lowest fares from recent traveller searches.',
+  sub:'Compare available flight fares and find hotels by city.',
   filters:'Filters & sort',
   stops:'Stops',stops_any:'Direct and 1 stop',stops_0:'Direct only',stops_1:'1 stop only',
   dep_time:'Departure time',
@@ -594,7 +631,7 @@ stay_results:"نتائج الفنادق", stay_rates:"عرض الأسعار", st
   service_flights:"رحلات الطيران", service_hotels:"الفنادق", service_destination:"المدينة أو اسم الفندق", service_checkin:"تسجيل الوصول", service_checkout:"تسجيل المغادرة", service_guests:"البالغون", service_rooms:"الغرف",
   locale:'ar-EG',numLocale:'ar-EG',
   h1:'اكتشف · قارن · سافر',
-  sub:'اعثر على أقل الأسعار من عمليات البحث الحديثة للمسافرين.',
+  sub:'قارن أسعار الرحلات المتاحة وابحث عن الفنادق حسب المدينة.',
   filters:'الفلاتر والترتيب',
   stops:'التوقفات',stops_any:'مباشر وتوقف واحد',stops_0:'مباشر فقط',stops_1:'توقف واحد فقط',
   dep_time:'وقت المغادرة',
@@ -684,7 +721,7 @@ stay_results:"Resultados de hoteles", stay_rates:"Ver tarifas", stay_official:"V
   service_flights:"Vuelos", service_hotels:"Hoteles", service_destination:"Ciudad o nombre del hotel", service_checkin:"Entrada", service_checkout:"Salida", service_guests:"Adultos", service_rooms:"Habitaciones",
   locale:'es-ES',numLocale:'es-ES',
   h1:'Explora · Compara · Vuela',
-  sub:'Encuentra las tarifas más bajas de búsquedas recientes de viajeros.',
+  sub:'Compara las tarifas de vuelos disponibles y busca hoteles por ciudad.',
   filters:'Filtros y orden',
   stops:'Escalas',stops_any:'Directo y 1 escala',stops_0:'Solo directo',stops_1:'Solo 1 escala',
   dep_time:'Hora de salida',
@@ -774,7 +811,7 @@ stay_results:"होटल परिणाम", stay_rates:"दरें दे�
   service_flights:"उड़ानें", service_hotels:"होटल", service_destination:"शहर या होटल का नाम", service_checkin:"चेक-इन", service_checkout:"चेक-आउट", service_guests:"वयस्क", service_rooms:"कमरे",
   locale:'hi-IN',numLocale:'hi-IN',
   h1:'खोजें · तुलना करें · उड़ान भरें',
-  sub:'हाल की यात्री खोजों से सबसे कम किराए पाएं।',
+  sub:'उपलब्ध उड़ान किरायों की तुलना करें और शहर के अनुसार होटल खोजें।',
   filters:'फ़िल्टर और क्रम',
   stops:'स्टॉप',stops_any:'सीधी और 1 स्टॉप',stops_0:'केवल सीधी',stops_1:'केवल 1 स्टॉप',
   dep_time:'प्रस्थान का समय',
@@ -889,7 +926,7 @@ function applyLang(l){
     draw();
   }
 }
-var AIRP="DAC|Dhaka|Bangladesh|Hazrat Shahjalal Intl|Asia/Dhaka;CGP|Chattogram|Bangladesh|Shah Amanat Intl|Asia/Dhaka;ZYL|Sylhet|Bangladesh|Osmani Intl|Asia/Dhaka;CXB|Cox\'s Bazar|Bangladesh|Cox\'s Bazar Airport|Asia/Dhaka;DEL|Delhi|India|Indira Gandhi Intl|Asia/Kolkata;BOM|Mumbai|India|Chhatrapati Shivaji Intl|Asia/Kolkata;CCU|Kolkata|India|Netaji Subhas Chandra Bose Intl|Asia/Kolkata;MAA|Chennai|India|Chennai Intl|Asia/Kolkata;BLR|Bengaluru|India|Kempegowda Intl|Asia/Kolkata;HYD|Hyderabad|India|Rajiv Gandhi Intl|Asia/Kolkata;KTM|Kathmandu|Nepal|Tribhuvan Intl|Asia/Kathmandu;CMB|Colombo|Sri Lanka|Bandaranaike Intl|Asia/Colombo;MLE|Male|Maldives|Velana Intl|Indian/Maldives;ISB|Islamabad|Pakistan|Islamabad Intl|Asia/Karachi;KHI|Karachi|Pakistan|Jinnah Intl|Asia/Karachi;LHE|Lahore|Pakistan|Allama Iqbal Intl|Asia/Karachi;SIN|Singapore|Singapore|Changi|Asia/Singapore;KUL|Kuala Lumpur|Malaysia|Kuala Lumpur Intl|Asia/Kuala_Lumpur;BKK|Bangkok|Thailand|Suvarnabhumi|Asia/Bangkok;HKT|Phuket|Thailand|Phuket Intl|Asia/Bangkok;CGK|Jakarta|Indonesia|Soekarno-Hatta|Asia/Jakarta;DPS|Bali|Indonesia|Ngurah Rai|Asia/Makassar;MNL|Manila|Philippines|Ninoy Aquino Intl|Asia/Manila;SGN|Ho Chi Minh City|Vietnam|Tan Son Nhat|Asia/Ho_Chi_Minh;HAN|Hanoi|Vietnam|Noi Bai|Asia/Ho_Chi_Minh;HKG|Hong Kong|Hong Kong|Hong Kong Intl|Asia/Hong_Kong;PEK|Beijing|China|Beijing Capital|Asia/Shanghai;PVG|Shanghai|China|Pudong|Asia/Shanghai;CAN|Guangzhou|China|Baiyun|Asia/Shanghai;TPE|Taipei|Taiwan|Taoyuan|Asia/Taipei;ICN|Seoul|South Korea|Incheon|Asia/Seoul;NRT|Tokyo|Japan|Narita|Asia/Tokyo;KIX|Osaka|Japan|Kansai|Asia/Tokyo;DXB|Dubai|UAE|Dubai Intl|Asia/Dubai;AUH|Abu Dhabi|UAE|Zayed Intl|Asia/Dubai;SHJ|Sharjah|UAE|Sharjah Intl|Asia/Dubai;DOH|Doha|Qatar|Hamad Intl|Asia/Qatar;JED|Jeddah|Saudi Arabia|King Abdulaziz Intl|Asia/Riyadh;RUH|Riyadh|Saudi Arabia|King Khalid Intl|Asia/Riyadh;DMM|Dammam|Saudi Arabia|King Fahd Intl|Asia/Riyadh;MED|Madinah|Saudi Arabia|Prince Mohammad bin Abdulaziz|Asia/Riyadh;KWI|Kuwait City|Kuwait|Kuwait Intl|Asia/Kuwait;BAH|Bahrain|Bahrain|Bahrain Intl|Asia/Bahrain;MCT|Muscat|Oman|Muscat Intl|Asia/Muscat;AMM|Amman|Jordan|Queen Alia Intl|Asia/Amman;BEY|Beirut|Lebanon|Rafic Hariri Intl|Asia/Beirut;TLV|Tel Aviv|Israel|Ben Gurion|Asia/Jerusalem;IST|Istanbul|Turkey|Istanbul Airport|Europe/Istanbul;SAW|Istanbul Sabiha Gokcen|Turkey|Sabiha Gokcen|Europe/Istanbul;LHR|London Heathrow|UK|Heathrow|Europe/London;LGW|London Gatwick|UK|Gatwick|Europe/London;MAN|Manchester|UK|Manchester Airport|Europe/London;CDG|Paris|France|Charles de Gaulle|Europe/Paris;AMS|Amsterdam|Netherlands|Schiphol|Europe/Amsterdam;FRA|Frankfurt|Germany|Frankfurt Airport|Europe/Berlin;MUC|Munich|Germany|Munich Airport|Europe/Berlin;BER|Berlin|Germany|Brandenburg|Europe/Berlin;MAD|Madrid|Spain|Barajas|Europe/Madrid;BCN|Barcelona|Spain|El Prat|Europe/Madrid;FCO|Rome|Italy|Fiumicino|Europe/Rome;MXP|Milan|Italy|Malpensa|Europe/Rome;ZRH|Zurich|Switzerland|Zurich Airport|Europe/Zurich;VIE|Vienna|Austria|Vienna Intl|Europe/Vienna;BRU|Brussels|Belgium|Brussels Airport|Europe/Brussels;CPH|Copenhagen|Denmark|Kastrup|Europe/Copenhagen;ARN|Stockholm|Sweden|Arlanda|Europe/Stockholm;OSL|Oslo|Norway|Gardermoen|Europe/Oslo;HEL|Helsinki|Finland|Helsinki-Vantaa|Europe/Helsinki;DUB|Dublin|Ireland|Dublin Airport|Europe/Dublin;LIS|Lisbon|Portugal|Humberto Delgado|Europe/Lisbon;ATH|Athens|Greece|Eleftherios Venizelos|Europe/Athens;WAW|Warsaw|Poland|Chopin|Europe/Warsaw;PRG|Prague|Czechia|Vaclav Havel|Europe/Prague;BUD|Budapest|Hungary|Ferenc Liszt|Europe/Budapest;MOW|Moscow|Russia|All Moscow airports|Europe/Moscow;CAI|Cairo|Egypt|Cairo Intl|Africa/Cairo;ADD|Addis Ababa|Ethiopia|Bole Intl|Africa/Addis_Ababa;NBO|Nairobi|Kenya|Jomo Kenyatta Intl|Africa/Nairobi;JNB|Johannesburg|South Africa|O.R. Tambo Intl|Africa/Johannesburg;CPT|Cape Town|South Africa|Cape Town Intl|Africa/Johannesburg;CMN|Casablanca|Morocco|Mohammed V Intl|Africa/Casablanca;LOS|Lagos|Nigeria|Murtala Muhammed Intl|Africa/Lagos;ACC|Accra|Ghana|Kotoka Intl|Africa/Accra;JFK|New York JFK|USA|John F. Kennedy Intl|America/New_York;EWR|Newark|USA|Newark Liberty Intl|America/New_York;LAX|Los Angeles|USA|Los Angeles Intl|America/Los_Angeles;SFO|San Francisco|USA|San Francisco Intl|America/Los_Angeles;ORD|Chicago|USA|O\'Hare Intl|America/Chicago;ATL|Atlanta|USA|Hartsfield-Jackson|America/New_York;DFW|Dallas|USA|Dallas/Fort Worth Intl|America/Chicago;MIA|Miami|USA|Miami Intl|America/New_York;IAD|Washington|USA|Dulles Intl|America/New_York;BOS|Boston|USA|Logan Intl|America/New_York;SEA|Seattle|USA|Seattle-Tacoma Intl|America/Los_Angeles;YYZ|Toronto|Canada|Pearson Intl|America/Toronto;YVR|Vancouver|Canada|Vancouver Intl|America/Vancouver;MEX|Mexico City|Mexico|Benito Juarez Intl|America/Mexico_City;GRU|Sao Paulo|Brazil|Guarulhos Intl|America/Sao_Paulo;GIG|Rio de Janeiro|Brazil|Galeao Intl|America/Sao_Paulo;EZE|Buenos Aires|Argentina|Ezeiza Intl|America/Argentina/Buenos_Aires;SCL|Santiago|Chile|Arturo Merino Benitez|America/Santiago;BOG|Bogota|Colombia|El Dorado Intl|America/Bogota;LIM|Lima|Peru|Jorge Chavez Intl|America/Lima;SYD|Sydney|Australia|Kingsford Smith|Australia/Sydney;MEL|Melbourne|Australia|Tullamarine|Australia/Melbourne;BNE|Brisbane|Australia|Brisbane Airport|Australia/Brisbane;PER|Perth|Australia|Perth Airport|Australia/Perth;AKL|Auckland|New Zealand|Auckland Airport|Pacific/Auckland;NAN|Nadi|Fiji|Nadi Intl|Pacific/Fiji",AP={},DL='';
+var AIRP="COK|Kochi|India|Cochin International|Asia/Kolkata;DAC|Dhaka|Bangladesh|Hazrat Shahjalal Intl|Asia/Dhaka;CGP|Chattogram|Bangladesh|Shah Amanat Intl|Asia/Dhaka;ZYL|Sylhet|Bangladesh|Osmani Intl|Asia/Dhaka;CXB|Cox\'s Bazar|Bangladesh|Cox\'s Bazar Airport|Asia/Dhaka;DEL|Delhi|India|Indira Gandhi Intl|Asia/Kolkata;BOM|Mumbai|India|Chhatrapati Shivaji Intl|Asia/Kolkata;CCU|Kolkata|India|Netaji Subhas Chandra Bose Intl|Asia/Kolkata;MAA|Chennai|India|Chennai Intl|Asia/Kolkata;BLR|Bengaluru|India|Kempegowda Intl|Asia/Kolkata;HYD|Hyderabad|India|Rajiv Gandhi Intl|Asia/Kolkata;KTM|Kathmandu|Nepal|Tribhuvan Intl|Asia/Kathmandu;CMB|Colombo|Sri Lanka|Bandaranaike Intl|Asia/Colombo;MLE|Male|Maldives|Velana Intl|Indian/Maldives;ISB|Islamabad|Pakistan|Islamabad Intl|Asia/Karachi;KHI|Karachi|Pakistan|Jinnah Intl|Asia/Karachi;LHE|Lahore|Pakistan|Allama Iqbal Intl|Asia/Karachi;SIN|Singapore|Singapore|Changi|Asia/Singapore;KUL|Kuala Lumpur|Malaysia|Kuala Lumpur Intl|Asia/Kuala_Lumpur;BKK|Bangkok|Thailand|Suvarnabhumi|Asia/Bangkok;HKT|Phuket|Thailand|Phuket Intl|Asia/Bangkok;CGK|Jakarta|Indonesia|Soekarno-Hatta|Asia/Jakarta;DPS|Bali|Indonesia|Ngurah Rai|Asia/Makassar;MNL|Manila|Philippines|Ninoy Aquino Intl|Asia/Manila;SGN|Ho Chi Minh City|Vietnam|Tan Son Nhat|Asia/Ho_Chi_Minh;HAN|Hanoi|Vietnam|Noi Bai|Asia/Ho_Chi_Minh;HKG|Hong Kong|Hong Kong|Hong Kong Intl|Asia/Hong_Kong;PEK|Beijing|China|Beijing Capital|Asia/Shanghai;PVG|Shanghai|China|Pudong|Asia/Shanghai;CAN|Guangzhou|China|Baiyun|Asia/Shanghai;TPE|Taipei|Taiwan|Taoyuan|Asia/Taipei;ICN|Seoul|South Korea|Incheon|Asia/Seoul;NRT|Tokyo|Japan|Narita|Asia/Tokyo;KIX|Osaka|Japan|Kansai|Asia/Tokyo;DXB|Dubai|UAE|Dubai Intl|Asia/Dubai;AUH|Abu Dhabi|UAE|Zayed Intl|Asia/Dubai;SHJ|Sharjah|UAE|Sharjah Intl|Asia/Dubai;DOH|Doha|Qatar|Hamad Intl|Asia/Qatar;JED|Jeddah|Saudi Arabia|King Abdulaziz Intl|Asia/Riyadh;RUH|Riyadh|Saudi Arabia|King Khalid Intl|Asia/Riyadh;DMM|Dammam|Saudi Arabia|King Fahd Intl|Asia/Riyadh;MED|Madinah|Saudi Arabia|Prince Mohammad bin Abdulaziz|Asia/Riyadh;KWI|Kuwait City|Kuwait|Kuwait Intl|Asia/Kuwait;BAH|Bahrain|Bahrain|Bahrain Intl|Asia/Bahrain;MCT|Muscat|Oman|Muscat Intl|Asia/Muscat;AMM|Amman|Jordan|Queen Alia Intl|Asia/Amman;BEY|Beirut|Lebanon|Rafic Hariri Intl|Asia/Beirut;TLV|Tel Aviv|Israel|Ben Gurion|Asia/Jerusalem;IST|Istanbul|Turkey|Istanbul Airport|Europe/Istanbul;SAW|Istanbul Sabiha Gokcen|Turkey|Sabiha Gokcen|Europe/Istanbul;LHR|London Heathrow|UK|Heathrow|Europe/London;LGW|London Gatwick|UK|Gatwick|Europe/London;MAN|Manchester|UK|Manchester Airport|Europe/London;CDG|Paris|France|Charles de Gaulle|Europe/Paris;AMS|Amsterdam|Netherlands|Schiphol|Europe/Amsterdam;FRA|Frankfurt|Germany|Frankfurt Airport|Europe/Berlin;MUC|Munich|Germany|Munich Airport|Europe/Berlin;BER|Berlin|Germany|Brandenburg|Europe/Berlin;MAD|Madrid|Spain|Barajas|Europe/Madrid;BCN|Barcelona|Spain|El Prat|Europe/Madrid;FCO|Rome|Italy|Fiumicino|Europe/Rome;MXP|Milan|Italy|Malpensa|Europe/Rome;ZRH|Zurich|Switzerland|Zurich Airport|Europe/Zurich;VIE|Vienna|Austria|Vienna Intl|Europe/Vienna;BRU|Brussels|Belgium|Brussels Airport|Europe/Brussels;CPH|Copenhagen|Denmark|Kastrup|Europe/Copenhagen;ARN|Stockholm|Sweden|Arlanda|Europe/Stockholm;OSL|Oslo|Norway|Gardermoen|Europe/Oslo;HEL|Helsinki|Finland|Helsinki-Vantaa|Europe/Helsinki;DUB|Dublin|Ireland|Dublin Airport|Europe/Dublin;LIS|Lisbon|Portugal|Humberto Delgado|Europe/Lisbon;ATH|Athens|Greece|Eleftherios Venizelos|Europe/Athens;WAW|Warsaw|Poland|Chopin|Europe/Warsaw;PRG|Prague|Czechia|Vaclav Havel|Europe/Prague;BUD|Budapest|Hungary|Ferenc Liszt|Europe/Budapest;MOW|Moscow|Russia|All Moscow airports|Europe/Moscow;CAI|Cairo|Egypt|Cairo Intl|Africa/Cairo;ADD|Addis Ababa|Ethiopia|Bole Intl|Africa/Addis_Ababa;NBO|Nairobi|Kenya|Jomo Kenyatta Intl|Africa/Nairobi;JNB|Johannesburg|South Africa|O.R. Tambo Intl|Africa/Johannesburg;CPT|Cape Town|South Africa|Cape Town Intl|Africa/Johannesburg;CMN|Casablanca|Morocco|Mohammed V Intl|Africa/Casablanca;LOS|Lagos|Nigeria|Murtala Muhammed Intl|Africa/Lagos;ACC|Accra|Ghana|Kotoka Intl|Africa/Accra;JFK|New York JFK|USA|John F. Kennedy Intl|America/New_York;EWR|Newark|USA|Newark Liberty Intl|America/New_York;LAX|Los Angeles|USA|Los Angeles Intl|America/Los_Angeles;SFO|San Francisco|USA|San Francisco Intl|America/Los_Angeles;ORD|Chicago|USA|O\'Hare Intl|America/Chicago;ATL|Atlanta|USA|Hartsfield-Jackson|America/New_York;DFW|Dallas|USA|Dallas/Fort Worth Intl|America/Chicago;MIA|Miami|USA|Miami Intl|America/New_York;IAD|Washington|USA|Dulles Intl|America/New_York;BOS|Boston|USA|Logan Intl|America/New_York;SEA|Seattle|USA|Seattle-Tacoma Intl|America/Los_Angeles;YYZ|Toronto|Canada|Pearson Intl|America/Toronto;YVR|Vancouver|Canada|Vancouver Intl|America/Vancouver;MEX|Mexico City|Mexico|Benito Juarez Intl|America/Mexico_City;GRU|Sao Paulo|Brazil|Guarulhos Intl|America/Sao_Paulo;GIG|Rio de Janeiro|Brazil|Galeao Intl|America/Sao_Paulo;EZE|Buenos Aires|Argentina|Ezeiza Intl|America/Argentina/Buenos_Aires;SCL|Santiago|Chile|Arturo Merino Benitez|America/Santiago;BOG|Bogota|Colombia|El Dorado Intl|America/Bogota;LIM|Lima|Peru|Jorge Chavez Intl|America/Lima;SYD|Sydney|Australia|Kingsford Smith|Australia/Sydney;MEL|Melbourne|Australia|Tullamarine|Australia/Melbourne;BNE|Brisbane|Australia|Brisbane Airport|Australia/Brisbane;PER|Perth|Australia|Perth Airport|Australia/Perth;AKL|Auckland|New Zealand|Auckland Airport|Pacific/Auckland;NAN|Nadi|Fiji|Nadi Intl|Pacific/Fiji",AP={},DL='';
   AIRP.split(';').forEach(function(s){var p=s.split('|');AP[p[0]]={n:p[1],c:p[2],a:p[3],tz:p[4]};DL+='<option value="'+p[1]+', '+p[2]+' ('+p[0]+')" label="'+p[3]+'">'});
 
 function codeOf(v){var m=/\(([A-Za-z]{3})\)/.exec(v||'');if(m)return m[1].toUpperCase();v=(v||'').trim();if(/^[A-Za-z]{3}$/.test(v)&&AP[v.toUpperCase()])return v.toUpperCase();var r=find(v,1);return r.length?r[0]:(/^[A-Za-z]{3}$/.test(v)?v.toUpperCase():'')}
@@ -1592,14 +1629,19 @@ function cyFind(q){q=(q||'').toLowerCase().trim();if(!q)return DEFAULT_CURRENCY_
 });var a=[],b=[];
 CURS.forEach(function(x){var n=x[1].toLowerCase();if(x[0].indexOf(q)===0||n.split(' ').some(function(w){return w.indexOf(q)===0}))a.push(x);else if(n.indexOf(q)>=0)b.push(x)});return a.concat(b)}
 function cyShow(){var box=$('cys'),r=cyFind(cyTyped?$('cyv').value:'');
-box.innerHTML=r.map(function(x){return '<div class="si" role="option" data-c="'+x[0]+'"><div><b>'+x[0].toUpperCase()+'</b> <span>'+esc(symOf(x[0]).trim())+'</span><small>'+esc(x[1])+'</small></div></div>'}).join('')||'<div class="si"><div class="s">'+esc(t('no_match'))+'</div></div>';
+box.innerHTML=r.map(function(x){return '<div class="si" role="option" aria-selected="'+(x[0]===$('cy').value)+'" data-c="'+x[0]+'"><div><b>'+x[0].toUpperCase()+'</b> <span>'+esc(symOf(x[0]).trim())+'</span><small>'+esc(x[1])+'</small></div></div>'}).join('')||'<div class="si"><div class="s">'+esc(t('no_match'))+'</div></div>';
 box.classList.add('on');box.scrollTop=0;box.dataset.i='-1'}
 function cyPick(c){currencyLocked=true;var old=$('cy').value;$('cy').value=c;cyUi();$('cys').classList.remove('on');if(c!==old&&data.length)search()}
 $('cyv').addEventListener('focus',function(){this.select();cyTyped=false;cyShow()});
+$('cyv').addEventListener('click',function(){if(!$('cys').classList.contains('on')){cyTyped=false;this.select();cyShow()}});
 $('cyv').addEventListener('input',function(){cyTyped=true;cyShow()});
 $('cys').addEventListener('click',function(e){var it=e.target.closest&&e.target.closest('.si');if(it&&it.dataset.c)cyPick(it.dataset.c)});
 $('cyv').addEventListener('keydown',function(e){var box=$('cys');if(!box.classList.contains('on'))return;var its=box.querySelectorAll('.si[data-c]'),i=parseInt(box.dataset.i||'-1',10);
-if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();i=e.key==='ArrowDown'?Math.min(i+1,its.length-1):Math.max(i-1,0);its.forEach(function(x,k){x.classList.toggle('hl',k===i)});if(its[i])its[i].scrollIntoView({block:'nearest'});box.dataset.i=i}
+if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();i=e.key==='ArrowDown'?Math.min(i+1,its.length-1):Math.max(i-1,0);its.forEach(function(x,k){x.classList.toggle('hl',k===i)});if(its[i]){
+  var row=its[i].getBoundingClientRect(),menu=box.getBoundingClientRect();
+  if(row.bottom>menu.bottom)box.scrollTop+=row.bottom-menu.bottom;
+  else if(row.top<menu.top)box.scrollTop-=menu.top-row.top;
+}box.dataset.i=i}
 else if(e.key==='Enter'&&its.length){e.preventDefault();cyPick(its[i>=0?i:0].dataset.c)}else if(e.key==='Escape'){box.classList.remove('on');cyUi()}});
 document.addEventListener('pointerdown',function(e){if(!e.target.closest('.acw'))cyUi()});
 initCurrency();
@@ -1608,6 +1650,11 @@ $('mo').checked=false;
 $('mo').addEventListener('change',syncMonthHint);
 syncMonthHint();
 (function(){var saved='en';try{var l=localStorage.getItem('tf-lang')||'';if(I18N[l])saved=l}catch(e){}applyLang(saved)})();
+const routeParams=new URLSearchParams(location.search);
+for(const [key,id] of [['from','f0'],['to','t0']]){
+  const code=routeParams.get(key);
+  if(code && /^[A-Z]{3}$/.test(code) && AP[code] && $(id))pick($(id),code);
+}
 </script><script>
 (function () {
   var root = document.documentElement;
@@ -1647,6 +1694,11 @@ syncMonthHint();
 (function () {
   const form = document.getElementById('hotel-form');
   const fields = form.elements;
+  function translateDirectoryLink(){
+    document.getElementById('hotel-guide-link').textContent=({ar:'تصفح وجهات الفنادق',es:'Explorar destinos de hoteles',hi:'होटल गंतव्य देखें'})[document.documentElement.lang]||'Browse hotel destinations';
+  }
+  translateDirectoryLink();
+  document.addEventListener('hotel-language-change',translateDirectoryLink);
   function showService() {
     const hotels = location.hash === '#hotels';
     document.getElementById('lay').classList.toggle('hotel-mode', hotels);
@@ -1766,6 +1818,8 @@ syncMonthHint();
         byCountry.get(code).push(label);
       }
       featured.sort((a,b)=>a.localeCompare(b,'en'));
+      const preset=new URLSearchParams(location.search).get('stay');
+      if(!fields.city.value && cityInfo.has(preset))fields.city.value=preset;
       notice.textContent='';
       refreshHotels();
       if(document.activeElement===fields.city) suggest();
