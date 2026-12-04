@@ -1,4 +1,5 @@
 // Tourflight server: no dependencies, Node 18+
+const hotelGuides = require('./hotel-guides');
 const flightOffers = require('./flight-offers');
 const http = require('http');
 const fs = require('fs');
@@ -397,6 +398,14 @@ http.createServer(async (req, res) => {
     return res.end('Bad request');
   }
 
+  if (u.pathname === '/index.html' || u.pathname === '/seo/hotels') {
+    const location = u.pathname === '/index.html' ? '/' : '/seo/hotels/';
+    res.writeHead(301, {Location: location + u.search});
+    return res.end();
+  }
+  if (u.pathname.startsWith('/api/') || ['/health','/go','/adclick'].includes(u.pathname)) {
+    res.setHeader('X-Robots-Tag','noindex');
+  }
   // Keep indexed flight URLs working after moving the static pages.
   if (/^\/(?:[a-z0-9-]+-flights\.html|flight-routes\.html|flight-routes-sitemap\.xml)$/.test(u.pathname) &&
       fs.existsSync(path.join(PUB, 'seo/flights', u.pathname.slice(1)))) {
@@ -404,6 +413,10 @@ http.createServer(async (req, res) => {
     return res.end();
   }
 
+  if (u.pathname.startsWith('/seo/hotels/') &&
+      !['/seo/hotels/directory.css','/seo/hotels/sources.txt','/seo/hotels/README.md'].includes(u.pathname)) {
+    return hotelGuides(u,res,hotelDataDir,hotelNames);
+  }
   const ip = clientIp(req);
 
   if (u.pathname === '/health') {
