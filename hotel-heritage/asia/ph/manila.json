@@ -1,0 +1,58 @@
+{
+  "city": "Manila",
+  "summary": "Explore Fort Santiago and Intramuros, then trace Manila's waterfront history through The Manila Hotel.",
+  "historyTitle": "The Walled City and the bay",
+  "history": [
+    "Intramuros preserves a distinct part of Manila's history within a compact street plan. Fort Santiago gives the walled city's relationship with the river a physical point of reference. The nearby bayfront tells a later story about the way civic spaces and big hotels were planned.",
+    "Fort Santiago stands near the mouth of the Pasig River. Its strategic position explains why it served different military powers across several centuries. Walk the fort grounds and then continue into Intramuros to appreciate the difference between the defensive site and the streets it guarded. The Manila Hotel and waterfront offer a later point of comparison."
+  ],
+  "places": [
+    [
+      "Fort Santiago and Intramuros",
+      "Allow time for the fort as well as the streets inside the walls. An itinerary based here can take in several parts of the district on foot."
+    ],
+    [
+      "Rizal Park and the bay",
+      "Use the park area for a separate stage of the visit and a look at the waterfront setting of The Manila Hotel."
+    ]
+  ],
+  "hotels": [
+    {
+      "listing": "The Manila Hotel",
+      "story": "The hotel dates its opening to 1912. Its own history links the site to a city plan that put a major hotel at one end of a broad landscaped boulevard.",
+      "sources": [
+        [
+          "Our History - The Manila Hotel",
+          "https://www.manila-hotel.com.ph/about-the-manila-hotel/our-history/"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Philippines Department of Tourism · Intramuros",
+      "https://www.tourism.gov.ph/dot/news/dot-intramuros-honor-ofws-with-free-heritage-access-and-guided-tours/"
+    ],
+    [
+      "Our History - The Manila Hotel",
+      "https://www.manila-hotel.com.ph/about-the-manila-hotel/our-history/"
+    ],
+    [
+      "Preparatory Study of Fort Santiago Seal and Details, 1983 | Intramuros Administration",
+      "https://intramuros.gov.ph/2022/02/22/preparatory-study-of-fort-santiago-seal-and-details-1983/"
+    ]
+  ],
+  "focus": "Intramuros, Fort Santiago & The Manila Hotel",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "manila.jpg",
+    "w": 1133,
+    "h": 850,
+    "caption": "The front of The Manila Hotel near Rizal Park",
+    "alt": "The front of The Manila Hotel near Rizal Park",
+    "author": "Patrickroque01",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Manila_hotel_luneta_(2012).jpg"
+  }
+}

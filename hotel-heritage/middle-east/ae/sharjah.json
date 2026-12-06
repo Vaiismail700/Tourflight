@@ -1,0 +1,58 @@
+{
+  "city": "Sharjah",
+  "summary": "Visit the souk lanes and former residences at the Heart of Sharjah, where a heritage hotel occupies restored houses.",
+  "historyTitle": "The houses of old Sharjah",
+  "history": [
+    "The Heart of Sharjah brings shops, meeting places and old homes together at a walkable scale. The area around Souk Al Arsa offers a close look at the courtyard and street patterns of the historic commercial quarter.",
+    "Across from Souk Al Arsa, the Sharjah Heritage Museum occupies a restored pearl merchant’s house. Its domestic scale puts the surrounding market in context: commerce enriched households whose rooms, courtyards and meeting places were close to the trading streets. The museum’s collections also introduce customs and everyday life that a walk past the façades alone would miss."
+  ],
+  "places": [
+    [
+      "Souk Al Arsa",
+      "Begin in the covered market lanes before continuing to the nearby houses and cultural spaces."
+    ],
+    [
+      "Majlis Al Midfa",
+      "Look for the historic meeting place behind the souk. Visit Sharjah identifies its round wind tower as a distinctive feature of the old quarter."
+    ]
+  ],
+  "hotels": [
+    {
+      "listing": "The Chedi Al Bait Sharjah",
+      "story": "Part of the hotel's accommodation is set in historic houses. The operator describes the Serai wing as an extension centred on the Bait Khalid bin Ibrahim houses.",
+      "sources": [
+        [
+          "Visit Sharjah · Majlis Al Midfa",
+          "https://www.visitsharjah.com/activities/heritage/majlis-al-midfa/"
+        ],
+        [
+          "GHM Announces The Chedi Al Bait’s New Wing: Bait Khalid bin Ibrahim at The Serai Wing - GHM Hotels",
+          "https://www.ghmhotels.com/en/news/ghm-announces-the-chedi-al-baits-new-wing-bait-khalid-bin-ibrahim-at-the-serai-wing/"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Visit Sharjah · Majlis Al Midfa",
+      "https://www.visitsharjah.com/activities/heritage/majlis-al-midfa/"
+    ],
+    [
+      "Visit Sharjah · Sharjah Heritage Museum",
+      "https://www.visitsharjah.com/en/activities/heritage/sharjah-heritage-museum/"
+    ]
+  ],
+  "focus": "Souk Al Arsa & The Chedi Al Bait",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "sharjah.jpg",
+    "w": 1200,
+    "h": 800,
+    "caption": "Al Hisn Fort in the historic centre of Sharjah",
+    "alt": "Al Hisn Fort in the historic centre of Sharjah",
+    "author": "Alexandermcnabb",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sharjah_Fort_(Al_Hisn).JPG"
+  }
+}

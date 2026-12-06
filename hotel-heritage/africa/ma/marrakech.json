@@ -1,0 +1,54 @@
+{
+  "city": "Marrakech",
+  "summary": "Use the medina, Jemaa el-Fna and La Mamounia to explore two sides of Marrakech's historic centre.",
+  "historyTitle": "Medina lanes and garden walls",
+  "history": [
+    "Marrakech's medina preserves the relationship between market streets, monuments and residential courtyards. A stay close to the old core puts much of that heritage at walking distance, although the last part of the route may run through narrow lanes.",
+    "The Almoravids founded Marrakech in the late eleventh century, and the city later served as an Almohad capital. The Koutoubia minaret marks that part of its history on the skyline. The Saadian Tombs and other later monuments show that the medina changed across many reigns. Use a landmark like the minaret to orient yourself before exploring the narrower residential and market streets."
+  ],
+  "places": [
+    [
+      "Jemaa el-Fna and the medina",
+      "Use the square as an orientation point before heading into the lanes. Ask your accommodation where a car can stop if you have luggage."
+    ],
+    [
+      "Medina edge",
+      "Properties around the edge of the old centre can suit a visit split between the medina and longer trips outside it."
+    ]
+  ],
+  "hotels": [
+    {
+      "listing": "La Mamounia",
+      "story": "The hotel opened in 1923 and developed around a garden setting already associated with the city. Walking from the hotel area toward the medina shows the contrast between the enclosed grounds and the public streets.",
+      "sources": [
+        [
+          "La Mamounia, the soul of a magical place in images and words",
+          "https://mamounia.com/en/magazine/mamounia-soul-magical-place-images-words.html"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Medina of Marrakesh - UNESCO World Heritage Centre",
+      "https://whc.unesco.org/en/list/331/"
+    ],
+    [
+      "La Mamounia, the soul of a magical place in images and words",
+      "https://mamounia.com/en/magazine/mamounia-soul-magical-place-images-words.html"
+    ]
+  ],
+  "focus": "The Medina, Jemaa el-Fna & La Mamounia",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "marrakech.jpg",
+    "w": 1200,
+    "h": 800,
+    "caption": "Jemaa el-Fna in the Marrakech medina",
+    "alt": "Jemaa el-Fna in the Marrakech medina",
+    "author": "Boris Macek",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Djemaa_el_Fna.jpg"
+  }
+}

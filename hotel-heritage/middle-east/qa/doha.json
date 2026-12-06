@@ -1,0 +1,59 @@
+{
+  "city": "Doha",
+  "summary": "Explore Doha's heritage houses, Souq Waqif and the museum built around a historic palace.",
+  "historyTitle": "Between the old market and the desert rose",
+  "history": [
+    "Much of central Doha can be understood through the streets between Souq Waqif and Msheireb. The market offers a lively view of trade at street level, while the four Msheireb Museums use former houses to tell stories about family life, labour and the city's development.",
+    "The houses in Msheireb each have a distinct purpose. Radwani House looks at family life, Bin Jelmood House deals with the history of slavery, and Company House relates the experiences of early workers in Qatar’s oil industry. Mohammed Bin Jassim House links those stories to changes in the neighbourhood. A stop at two or more houses helps explain why the district matters beyond its restored streets."
+  ],
+  "places": [
+    [
+      "Souq Waqif and Msheireb",
+      "Stay close to the market for an evening walk and visit the heritage houses in daylight. The two areas are within walking distance."
+    ],
+    [
+      "National Museum of Qatar",
+      "Jean Nouvel's interlocking discs recall the shape of a desert rose. The new museum surrounds a historic palace, which anchors the modern complex in the city's earlier history."
+    ]
+  ],
+  "hotels": [
+    {
+      "listing": "Souq Waqif Boutique Hotels - Tivoli",
+      "name": "Souq Waqif Boutique Hotels by Tivoli",
+      "story": "Visit Qatar describes this as a group of restored boutique properties around the market. Each has its own building character, so check the particular address when choosing a room.",
+      "sources": [
+        [
+          "Souq Waqif Boutique Hotels by Tivoli",
+          "https://visitqatar.com/intl-en/plan-your-trip/accommodation/souq-waqif-boutique-hotels-by-tivoli"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Msheireb Museums Doha",
+      "https://visitqatar.com/intl-en/things-to-do/art-culture/museums/msheireb"
+    ],
+    [
+      "National Museum of Qatar (NMoQ)",
+      "https://visitqatar.com/intl-en/things-to-do/art-culture/museums/national-museum"
+    ],
+    [
+      "Msheireb Museums · Visitor guide to the four houses",
+      "https://msheirebmuseums.com/wp-content/uploads/2022/08/260622_MM-VH-Leaflet-En_small.pdf#page=5"
+    ]
+  ],
+  "focus": "Souq Waqif, Msheireb & Historic Stays",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "doha.jpg",
+    "w": 1200,
+    "h": 717,
+    "caption": "A passage through Souq Waqif, Doha",
+    "alt": "A passage through Souq Waqif, Doha",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Souq_Waqif,_Doha,_Catar,_2013-08-05,_DD_84.JPG"
+  }
+}

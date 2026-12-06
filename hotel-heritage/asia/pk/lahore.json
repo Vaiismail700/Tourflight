@@ -1,0 +1,43 @@
+{
+  "city": "Lahore",
+  "summary": "Explore Lahore Fort and the Shalamar Gardens, then choose where to stay for the parts of the city you want to visit.",
+  "historyTitle": "Fort courtyards and Mughal gardens",
+  "history": [
+    "Lahore Fort and the Shalamar Gardens preserve two sides of the Mughal chapter in Lahore's history. The fort makes its case through gateways and palaces, while the garden uses terraces and water to order the landscape.",
+    "The two sites reached their architectural height in the Mughal period associated with Shah Jahan. Inside the fort, look for decorated surfaces and marble work. At the gardens, watch how changes in level and the movement of water organise the spaces. This contrast between the fortified palace and the designed landscape explains why the two sites read so well as a pair."
+  ],
+  "places": [
+    [
+      "Lahore Fort",
+      "Leave time beyond the main gateway for the courtyards and buildings within the complex."
+    ],
+    [
+      "Shalamar Gardens",
+      "Plan this as a separate stop. Comparing the gardens with the fort makes the different uses of space in Mughal Lahore clearer."
+    ]
+  ],
+  "hotels": [],
+  "sources": [
+    [
+      "UNESCO · Lahore Fort and Shalamar Gardens",
+      "https://whc.unesco.org/en/list/171/maps/"
+    ],
+    [
+      "Fort and Shalamar Gardens in Lahore - UNESCO World Heritage Centre",
+      "https://whc.unesco.org/en/list/171"
+    ]
+  ],
+  "focus": "Lahore Fort, Shalamar Gardens & Stays",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "lahore.jpg",
+    "w": 1160,
+    "h": 850,
+    "caption": "A view of the buildings at Lahore Fort",
+    "alt": "A view of the buildings at Lahore Fort",
+    "author": "Rohaan Bhatti",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lahore_Fort_view_from_Baradari.jpg"
+  }
+}

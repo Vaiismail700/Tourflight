@@ -1,0 +1,54 @@
+{
+  "city": "Colombo",
+  "summary": "Compare Colombo's seafront promenade with the streets around Fort and the history of Galle Face Hotel.",
+  "historyTitle": "From Galle Face Green to the old port",
+  "history": [
+    "Galle Face Green and the streets approaching Fort show Colombo from two different angles. One opens onto the Indian Ocean, while the other brings the city's civic buildings and commercial districts into view.",
+    "The walk from the Green toward Fort passes the former Parliament building and brings the transition from coastal open space to a denser part of the city into view. Take the walk at a pace that leaves time to look back at the shoreline. Going inland afterward makes a useful contrast with the broad promenade that gave the Galle Face Hotel its name."
+  ],
+  "places": [
+    [
+      "Galle Face Green",
+      "Choose a seafront base if you want to return to the promenade at different hours. The walk toward Fort also passes the old Parliament building."
+    ],
+    [
+      "Fort",
+      "Spend a separate part of your visit in the streets around Fort for a closer look at Colombo's older civic and commercial architecture."
+    ]
+  ],
+  "hotels": [
+    {
+      "listing": "Galle Face Hotel",
+      "story": "The hotel opened in 1864 and took its name from the adjoining public green. Its waterfront frontage makes the relationship between the hotel and the promenade easy to see today.",
+      "sources": [
+        [
+          "Galle Face Hotel · Hotel history",
+          "https://gallefacehotel.com/history/"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Galle Face Green",
+      "https://www.srilanka.travel/attractions/galle-face-green"
+    ],
+    [
+      "Galle Face Hotel · Hotel history",
+      "https://gallefacehotel.com/history/"
+    ]
+  ],
+  "focus": "Galle Face, Fort & Historic Waterfront Hotels",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "colombo.jpg",
+    "w": 1200,
+    "h": 308,
+    "caption": "Galle Face Hotel in Colombo",
+    "alt": "Galle Face Hotel in Colombo",
+    "author": "AKS.9955",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Galle_Face_Hotel,_Colombo.JPG"
+  }
+}

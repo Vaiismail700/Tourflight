@@ -1,0 +1,39 @@
+{
+  "city": "Kyoto",
+  "summary": "Build a Kyoto stay around the city's temple districts and garden design, with time to travel between sites.",
+  "historyTitle": "An imperial capital in gardens and temple precincts",
+  "history": [
+    "Kyoto was established as an imperial capital in 794 and remained the imperial seat into the nineteenth century. Its World Heritage monuments are spread across several areas and preserve different periods of Japanese architecture and landscape design.",
+    "UNESCO groups 17 monuments across Kyoto, Uji and Otsu. Their variety is one reason Kyoto rewards a selective itinerary. Kiyomizu-dera offers an experience shaped by its hillside setting. The garden at Ryōan-ji invites a slower visit focused on what can be seen from a fixed vantage point. Plan travel between these areas so you have time to appreciate those different relationships to landscape."
+  ],
+  "places": [
+    [
+      "Eastern Kyoto",
+      "Choose the eastern side of the city if your itinerary centres on Kiyomizu-dera and the streets around it."
+    ],
+    [
+      "Northwestern Kyoto",
+      "Keep a separate part of your visit for the monuments around Kinkaku-ji and Ryōan-ji. Comparing their landscapes offers a different experience from trying to fit every temple into one circuit."
+    ]
+  ],
+  "hotels": [],
+  "sources": [
+    [
+      "Historic Monuments of Ancient Kyoto (Kyoto, Uji and Otsu Cities) - UNESCO World Heritage Centre",
+      "https://whc.unesco.org/en/list/688"
+    ]
+  ],
+  "focus": "Kiyomizu-dera, Temple Gardens & Where to Stay",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "kyoto.jpg",
+    "w": 1200,
+    "h": 801,
+    "caption": "Kiyomizu-dera on the wooded hillside in Kyoto",
+    "alt": "Kiyomizu-dera on the wooded hillside in Kyoto",
+    "author": "Jordy Meow",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kiyomizu.jpg"
+  }
+}

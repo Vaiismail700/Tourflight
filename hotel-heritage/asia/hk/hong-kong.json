@@ -1,0 +1,58 @@
+{
+  "city": "Hong Kong",
+  "summary": "Visit Tsim Sha Tsui and take the Star Ferry toward Central, following a route that helps explain the Peninsula's location.",
+  "historyTitle": "Across Victoria Harbour",
+  "history": [
+    "Victoria Harbour ties together some of Hong Kong's most recognisable streets and waterfronts. The Star Ferry offers a way to experience that geography directly, with one short crossing linking Kowloon and Hong Kong Island.",
+    "The Clock Tower on the Kowloon waterfront was erected in 1915 as part of the old railway terminus. It is a useful landmark for reading the site where rail and sea journeys once came together. Walk from the tower to the ferry and look back toward Tsim Sha Tsui once on the water. The route helps explain the Peninsula’s historic position near arriving passengers."
+  ],
+  "places": [
+    [
+      "Tsim Sha Tsui",
+      "Use the Kowloon waterfront for views across the harbour and a look at the Peninsula's setting near older arrivals points for rail and sea travellers."
+    ],
+    [
+      "Central by ferry",
+      "For a day split across the harbour, compare the distance from your hotel to the ferry pier as well as rail connections."
+    ]
+  ],
+  "hotels": [
+    {
+      "listing": "The Peninsula Hong Kong",
+      "story": "The Kadoorie family established the hotel in 1928. Its location near the former Kowloon railway terminus and passenger docks connected it to the way visitors entered the city at the time.",
+      "sources": [
+        [
+          "Hong Kong Tourism Board · The Peninsula",
+          "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-the-peninsula.html"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Travel around Hong Kong: a guide to public transport and travel mobile app",
+      "https://www.discoverhongkong.com/eng/plan/traveller-info/getting-around.html"
+    ],
+    [
+      "Hong Kong Tourism Board · The Peninsula",
+      "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-the-peninsula.html"
+    ],
+    [
+      "Clock Tower",
+      "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-clock-tower.html"
+    ]
+  ],
+  "focus": "Tsim Sha Tsui, the Star Ferry & The Peninsula",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "hong-kong.jpg",
+    "w": 1140,
+    "h": 850,
+    "caption": "The Peninsula Hong Kong in Tsim Sha Tsui",
+    "alt": "The Peninsula Hong Kong in Tsim Sha Tsui",
+    "author": "Exploringlife",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Peninsula_Hong_Kong_(full_view).jpg"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "city": "Muscat",
+  "summary": "Choose between Mutrah's waterfront and souq, Old Muscat's palace district and the coast at Al Bustan.",
+  "historyTitle": "Mountains, harbour and market lanes",
+  "history": [
+    "In Muscat the mountains often form the backdrop even on the waterfront. Mutrah's market lanes and harbour make a good introduction to the city's maritime setting. Old Muscat, farther along the coast, has a more ceremonial character around Al Alam Palace.",
+    "Old Muscat’s harbour is framed by Al Jalali and Al Mirani. Al Jalali was built by the Portuguese in the 1580s and subsequently rebuilt under Omani rulers. From the palace district, the forts’ elevated position makes sense of their defensive role. Muttrah’s waterside market tells the corresponding commercial story, so the two stops make a better pair than either does on its own."
+  ],
+  "places": [
+    [
+      "Mutrah Souq",
+      "Use the waterfront as a starting point and spend time inside the market as well as along the Corniche."
+    ],
+    [
+      "Al Alam Palace",
+      "Visit the palace district for the exterior and the streets around it. Choose accommodation nearer Mutrah if market visits are your main priority."
+    ]
+  ],
+  "hotels": [
+    {
+      "listing": "Al Bustan Palace A Ritz Carlton Hotel",
+      "name": "Al Bustan Palace, a Ritz-Carlton Hotel",
+      "story": "The hotel opened in 1985 to coincide with the Gulf Cooperation Council summit in Muscat. Its original role as a venue for heads of state connects the coastal property to Oman's modern diplomatic history.",
+      "sources": [
+        [
+          "A New Chapter for a National Landmark",
+          "https://www.omanobserver.om/ampArticle/1192269"
+        ],
+        [
+          "Al Bustan Palace, a Ritz-Carlton Hotel",
+          "https://www.ritzcarlton.com/en/hotels/mctrz-al-bustan-palace-a-ritz-carlton-hotel/overview/"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Mutrah Souq",
+      "https://experienceoman.om/en/destinations/muscat/mutrah-souq"
+    ],
+    [
+      "Al Alam Palace",
+      "https://experienceoman.om/en/destinations/muscat/al-alam-palace"
+    ],
+    [
+      "Experience Oman · Forts and castles",
+      "https://experienceoman.om/media/pigfokjz/oman-tourism-directory.pdf#page=33"
+    ]
+  ],
+  "focus": "Muttrah, Old Muscat & Al Bustan Palace",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "muscat.jpg",
+    "w": 1133,
+    "h": 850,
+    "caption": "The shoreline and mountains of Muttrah, Muscat",
+    "alt": "The shoreline and mountains of Muttrah, Muscat",
+    "author": "Izeberg007",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_coastline_of_Muttrah.jpg"
+  }
+}

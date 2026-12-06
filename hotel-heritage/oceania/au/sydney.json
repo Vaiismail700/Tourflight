@@ -1,0 +1,59 @@
+{
+  "city": "Sydney, New South Wales",
+  "heading": "Sydney",
+  "summary": "See Sydney from the harbour and walk inland to Martin Place, where a hotel occupies the former General Post Office.",
+  "historyTitle": "The Rocks and the old General Post Office",
+  "history": [
+    "Sydney's harbour and its old civic buildings offer two ways to understand the city. The Rocks is a useful starting point near Circular Quay. Farther inland, the former General Post Office records a period when Sydney was making substantial investments in public architecture.",
+    "Cadmans Cottage, built in 1816, is among the surviving buildings from Sydney’s early colonial decades. Its later uses included water transport and the water police. It makes a useful contrast with the scale of the former General Post Office, whose first stage opened in 1874. Together, the two buildings make an informative harbour-to-city walk."
+  ],
+  "places": [
+    [
+      "The Rocks and Circular Quay",
+      "Choose this area if your days revolve around harbour walks or ferries. Leave time for the streets behind the waterfront."
+    ],
+    [
+      "Martin Place",
+      "Choose a central base around Martin Place for visits that span the civic buildings and the harbour."
+    ]
+  ],
+  "hotels": [
+    {
+      "listing": "The Fullerton Hotel Sydney",
+      "story": "The hotel is housed in the former Sydney General Post Office. The first stage of the GPO opened in 1874, and the property documents the building's subsequent changes through its heritage programme.",
+      "sources": [
+        [
+          "GPO Heritage Tour",
+          "https://www.fullertonhotels.com/fullerton-hotel-sydney/around-you/heritage-tours-sydney"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "The Rocks Markets",
+      "https://www.sydney.com/in/destinations/sydney/sydney-city/the-rocks/events/the-rocks-markets"
+    ],
+    [
+      "GPO Heritage Tour",
+      "https://www.fullertonhotels.com/fullerton-hotel-sydney/around-you/heritage-tours-sydney"
+    ],
+    [
+      "Cadmans Cottage | Sydney, Australia - Official Travel & Accommodation Website",
+      "https://www.sydney.com/destinations/sydney/sydney-city/the-rocks/attractions/cadmans-cottage"
+    ]
+  ],
+  "focus": "The Rocks, Martin Place & The Fullerton",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "sydney.jpg",
+    "w": 1185,
+    "h": 850,
+    "caption": "The former General Post Office in central Sydney",
+    "alt": "The former General Post Office in central Sydney",
+    "author": "Maksym Kozlenko",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:General_Post_Office,_Sydney.jpg"
+  }
+}

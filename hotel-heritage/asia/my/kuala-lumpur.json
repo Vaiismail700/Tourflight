@@ -1,0 +1,43 @@
+{
+  "city": "Kuala Lumpur",
+  "summary": "Take in the Sultan Abdul Samad Building and the streets around Merdeka Square before choosing a central stay.",
+  "historyTitle": "The civic square and old city centre",
+  "history": [
+    "Merdeka Square's open ground gives the surrounding civic architecture room to be seen as a whole. Across it, the Sultan Abdul Samad Building is a useful starting point for understanding the administrative history of Kuala Lumpur and the architecture it left behind.",
+    "The Sultan Abdul Samad Building and its clock tower were completed in 1897. Look at the arches and copper domes from the wide square before crossing to see them at closer range. On the other side, the Royal Selangor Club offers an architectural contrast. A short circuit around the square is enough to see why this area has remained a focus of civic life."
+  ],
+  "places": [
+    [
+      "Merdeka Square",
+      "Walk the edge of the square to see the building from more than one angle and take in the relationship between the facades and the open space."
+    ],
+    [
+      "Central Kuala Lumpur",
+      "Use the square as one point in your itinerary and compare where you would stay for heritage walks with where you will spend the rest of the visit."
+    ]
+  ],
+  "hotels": [],
+  "sources": [
+    [
+      "Malaysia Truly Asia - Sultan Abdul Samad Building: The History of Kuala Lumpur",
+      "https://www.malaysia.travel/explore/sultan-abdul-samad-building"
+    ],
+    [
+      "Malaysia Truly Asia - Top Place to Visit in Kuala Lumpur",
+      "https://www.malaysia.travel/explore/top-places-to-visit-in-kuala-lumpur"
+    ]
+  ],
+  "focus": "Merdeka Square, Civic Architecture & Stays",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "kuala-lumpur.jpg",
+    "w": 1133,
+    "h": 850,
+    "caption": "The Sultan Abdul Samad Building in Kuala Lumpur",
+    "alt": "The Sultan Abdul Samad Building in Kuala Lumpur",
+    "author": "Gerold Kogler",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Sultan_Abdul_Building.jpg"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "city": "London",
+  "summary": "Walk from the Thames to Covent Garden and discover the different histories of The Savoy and Claridge's.",
+  "historyTitle": "From the Strand to Mayfair",
+  "history": [
+    "The Strand brings several layers of central London together above the Thames. Somerset House sits near the river, while the streets that lead north toward Covent Garden shift the focus to shops, theatres and smaller lanes.",
+    "Somerset House provides a link between the river and the government that once occupied the site. Sir William Chambers designed the neoclassical complex for public offices, and for much of its later history it housed registration records. The courtyard is worth a pause before continuing toward Covent Garden. Mayfair’s Brook Street streetscape works better as a second walk than an extension to squeeze into the first."
+  ],
+  "places": [
+    [
+      "Strand and Covent Garden",
+      "Choose a base here for riverside walks, Somerset House and evening theatre plans."
+    ],
+    [
+      "Mayfair",
+      "Plan a separate walk through Mayfair if your interest is the quieter streets around Brook Street and the history of its hotels."
+    ]
+  ],
+  "hotels": [
+    {
+      "listing": "The Savoy",
+      "story": "The Savoy opened on the Strand in 1889. Its location still makes it a practical point from which to see both the river and the theatre district.",
+      "sources": [
+        [
+          "The Savoy · Hotel history and location",
+          "https://www.thesavoylondon.com/faqs"
+        ]
+      ]
+    },
+    {
+      "listing": "Claridge's",
+      "story": "Claridge's traces the beginnings of its Brook Street property to two houses run by James Mivart. William and Marianne Claridge acquired the houses in 1854 and brought them into their hotel business.",
+      "sources": [
+        [
+          "Claridge’s · Hotel history",
+          "https://www.claridges.co.uk/siteassets/rooms/in-room-menus/may-2021/claridges-guest-directory.pdf#page=1"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Somerset House",
+      "https://www.visitlondon.com/things-to-do/place/282859-somerset-house"
+    ],
+    [
+      "The Savoy · Hotel history and location",
+      "https://www.thesavoylondon.com/faqs"
+    ],
+    [
+      "Somerset House Trust · History of Somerset House",
+      "https://media.somersethouse.org.uk/documents/Somerset_House_Trust_19-20_Annual_Report_and_Financial_Statement.pdf#page=6"
+    ]
+  ],
+  "focus": "The Strand, The Savoy & Claridge’s",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "london.jpg",
+    "w": 640,
+    "h": 447,
+    "caption": "The courtyard of Somerset House, London",
+    "alt": "The courtyard of Somerset House, London",
+    "author": "Anthony O'Neil",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_courtyard_of_Somerset_House,_Strand,_London_-_geograph.org.uk_-_1601172.jpg"
+  }
+}

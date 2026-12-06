@@ -1,0 +1,59 @@
+{
+  "city": "Beirut",
+  "summary": "Discover Beirut's layers through the National Museum and the history of the Phoenicia near the waterfront.",
+  "historyTitle": "An archaeology collection and a waterfront hotel",
+  "history": [
+    "The National Museum is a useful starting point for understanding the long history of present-day Lebanon. A second stop near the waterfront offers a later chapter through the hotels and public spaces that shaped Beirut's twentieth-century image.",
+    "Inside the National Museum, the sarcophagus of Ahiram, king of Byblos, makes a useful point of reference for the region’s Phoenician past. The wider collection spans much more than that period, extending from prehistory to the Ottoman era. Seen alongside the Phoenicia’s twentieth-century history, it gives a short itinerary two very different timescales."
+  ],
+  "places": [
+    [
+      "National Museum of Beirut",
+      "Build the first part of a heritage itinerary around the archaeological collections, then leave time to explore a different district."
+    ],
+    [
+      "Waterfront",
+      "Choose a waterfront base if evening walks are important to you, and plan separately for visits to museums farther inland."
+    ]
+  ],
+  "hotels": [
+    {
+      "listing": "InterContinental Phoenicia Beirut",
+      "name": "InterContinental Phoenicia Beirut",
+      "story": "The Phoenicia opened in December 1961. Its establishment as an international hotel belongs to a period when Beirut drew a wide range of diplomatic, business and leisure travellers.",
+      "sources": [
+        [
+          "Phoenicia Hotel Beirut",
+          "https://phoeniciabeirut.com/phoenicia-hotel-beirut-our-history/"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "National Museum of Beirut Inaugurates New Pavilion and Café » Beirut.com",
+      "https://www.beirut.com/en/734570/national-museum-of-beirut-inaugurates-new-pavilion-and-cafe/"
+    ],
+    [
+      "Phoenicia Hotel Beirut",
+      "https://phoeniciabeirut.com/phoenicia-hotel-beirut-our-history/"
+    ],
+    [
+      "UNESCO · National Museum of Beirut",
+      "https://www.unesco.org/sites/default/files/medias/fichiers/2026/10/Cultural%20Properties%20Under%20Enhanced%20Protection%20THE%20BOOK_compressed.pdf#page=157"
+    ]
+  ],
+  "focus": "National Museum & Phoenicia Hotel",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "beirut.jpg",
+    "w": 1133,
+    "h": 850,
+    "caption": "The National Museum of Beirut",
+    "alt": "The National Museum of Beirut",
+    "author": "Elie plus",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Beirut_Museum.jpg"
+  }
+}

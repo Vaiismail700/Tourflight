@@ -1,0 +1,43 @@
+{
+  "city": "Bangkok",
+  "summary": "Choose a riverside or old-city base to see Wat Pho, the Grand Palace area and Wat Arun across the water.",
+  "historyTitle": "The old city on the Chao Phraya",
+  "history": [
+    "The Chao Phraya gives Bangkok's old centre its orientation. Around the Grand Palace and Wat Pho, temple walls and courtyards create a rhythm very different from the commercial streets in the newer parts of the city.",
+    "Wat Pho began as an older monastery that Rama I restored near the Grand Palace. Its history connects the temple to the establishment of the early Bangkok capital. The walls and courtyards tell that story at a different scale from the open river beside it. Start on the old city bank and give Wat Arun its own stop across the water."
+  ],
+  "places": [
+    [
+      "Wat Pho and the Grand Palace area",
+      "Stay nearby if these are the main reasons for your visit. Splitting the monuments between outings gives you more time at each stop."
+    ],
+    [
+      "Wat Arun and the river",
+      "Look across the water toward Wat Arun and consider river crossings when comparing hotel locations on different banks."
+    ]
+  ],
+  "hotels": [],
+  "sources": [
+    [
+      "Tourism Authority of Thailand · Old Bangkok landmarks",
+      "https://www.tourismthailand.org/Restaurant/salarattanakosin-eatery-and-bar"
+    ],
+    [
+      "วัดโพธิ์ Wat Pho",
+      "https://www.watpho.com/en/history"
+    ]
+  ],
+  "focus": "Wat Pho, the Grand Palace & Riverside Stays",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "bangkok.jpg",
+    "w": 1200,
+    "h": 801,
+    "caption": "The main prang of Wat Arun, Bangkok",
+    "alt": "The main prang of Wat Arun, Bangkok",
+    "author": "Mastertongapollo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg"
+  }
+}

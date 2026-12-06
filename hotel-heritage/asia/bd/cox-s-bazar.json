@@ -1,0 +1,47 @@
+{
+  "city": "Cox's Bazar",
+  "summary": "Pair the beaches of Cox’s Bazar with a separate visit to the Buddhist temples and monasteries of Ramu.",
+  "historyTitle": "The coast and the monasteries inland",
+  "history": [
+    "The coast is the part of Cox’s Bazar most travellers see first. The district’s heritage also includes Buddhist sites at Ramu, where monasteries, temple buildings and religious images show a different side of its cultural landscape.",
+    "The modern town takes its name from Hiram Cox, an officer of the British East India Company. Bangladesh Tourism Board traces the name to a market established in his memory. Ramu represents a different strand of the district’s history. Its temples and monasteries are better understood as living places of worship, so allow time for the inland visit and check local guidance on entry."
+  ],
+  "places": [
+    [
+      "Cox’s Bazar beach",
+      "Choose a coastal base if you want time on the beach in the morning and evening, then plan a separate inland trip."
+    ],
+    [
+      "Ramu",
+      "Leave time to see more than one site. Check access locally, especially when visiting places used for worship."
+    ]
+  ],
+  "hotels": [],
+  "sources": [
+    [
+      "Bangladesh Tourism Board · Coast and beaches",
+      "https://tourismboard.gov.bd/pages/static-pages/6922dc8d933eb65569e10f2f"
+    ],
+    [
+      "Beautiful Bangladesh · Ramu",
+      "https://beautifulbangladesh.gov.bd/district-destination/coxsbazar/landmarks/21"
+    ],
+    [
+      "Cox’s Bazar",
+      "https://beautifulbangladesh.gov.bd/district-destination/coxsbazar/sea-beaches/12"
+    ]
+  ],
+  "focus": "The Seafront, Ramu & Where to Stay",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "cox-s-bazar.jpg",
+    "w": 1200,
+    "h": 675,
+    "caption": "Sunset at Cox’s Bazar beach",
+    "alt": "Sunset at Cox’s Bazar beach",
+    "author": "Mehediabedin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cox%27s_Bazaar_Sunset_Sep2019.jpg"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "city": "Madinah",
+  "summary": "Plan a Madinah stay around the Prophet’s Mosque district or a separate visit to the historic Quba Mosque.",
+  "historyTitle": "Two sites in the early history of Islam",
+  "history": [
+    "Madinah’s religious geography is closely connected to the Hijra. Quba Mosque’s history is associated with the Prophet Muhammad’s arrival as an emigrant. The Prophet’s Mosque is another focal point of the city and shapes the way many visitors choose their accommodation.",
+    "The Prophet’s Mosque was founded in 622 CE, the first year of the Hijra. Later rulers expanded it repeatedly, producing the much larger complex and courtyards seen today. Quba and the Prophet’s Mosque tell related stories about the same period, but each deserves its own visit. Check current access guidance and use the relevant entrance when comparing walking distances from hotels."
+  ],
+  "places": [
+    [
+      "Prophet’s Mosque district",
+      "For visits to the mosque, compare the actual walking routes and gates from your hotel. Check official entry rules for your visit."
+    ],
+    [
+      "Quba Mosque",
+      "Allow a separate part of the itinerary for Quba. Its significance comes from the early history of the city as well as the building seen today."
+    ]
+  ],
+  "hotels": [],
+  "sources": [
+    [
+      "Saudi General Authority for Awqaf · Quba Mosque",
+      "https://awqaf.gov.sa/en/endowment-models/quba-mosque"
+    ],
+    [
+      "Visit Saudi · Official visitor terms",
+      "https://visa.visitsaudi.com/Home/TermsConditions"
+    ],
+    [
+      "The Courtyards of the Prophet’s Mosque",
+      "https://alharamain.gov.sa/public/?page=nabawi-courtyards-en&site=ar"
+    ]
+  ],
+  "focus": "The Prophet’s Mosque, Quba & Hotel Areas",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "madinah.jpg",
+    "w": 1200,
+    "h": 540,
+    "caption": "Quba Mosque in Madinah",
+    "alt": "Quba Mosque in Madinah",
+    "author": "MrSalmon2",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Quba_Masjid.jpg"
+  }
+}

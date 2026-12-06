@@ -1,0 +1,58 @@
+{
+  "city": "Hanoi",
+  "summary": "Walk from Hoan Kiem Lake to the old commercial streets and discover the story of Hanoi's 1901 Metropole hotel.",
+  "historyTitle": "Courtyards, lake walks and the Metropole",
+  "history": [
+    "Hanoi brings trading streets, lakeside public space and formal French-era buildings within reach of one another. The streets around Hoan Kiem make a compact starting point. Farther west, the Temple of Literature offers a quieter series of courtyards tied to the history of education.",
+    "The names of many Old Quarter streets recall the trades that once clustered there. Hang Bac, or Silver Street, is one example. The street pattern and names help explain a part of Hanoi’s history that a walk around the lake alone cannot convey. Visiting the lake, one or two trade streets and the Temple of Literature gives the day three different settings without requiring an exhaustive monument list."
+  ],
+  "places": [
+    [
+      "Hoan Kiem and the Old Quarter",
+      "Choose this area for short outings along the lake and visits to the commercial lanes at different times of day."
+    ],
+    [
+      "Temple of Literature",
+      "Allow a separate visit to take in the courtyards and gates and see how they structure the route through the complex."
+    ]
+  ],
+  "hotels": [
+    {
+      "listing": "Sofitel Legend Metropole Hanoi",
+      "story": "The hotel opened in 1901. The Heritage Wing dates from its early years, and the preserved wartime shelter adds a later chapter to the building's history.",
+      "sources": [
+        [
+          "Accor · Sofitel Legend Metropole history",
+          "https://sofitel.accor.com/en/hotels/1555.html"
+        ],
+        [
+          "Vietnam National Digital Culture Database · Metropole Hotel",
+          "https://cdt.gov.vn/data/khach-san-sofitel-legend-metropole-ha-noi"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Six heritage sites that capture the story and spirit of Ha Noi",
+      "https://vietnam.travel/things-to-do/hanoi-six-heritage-sites/"
+    ],
+    [
+      "Shopping in Ha Noi - Markets and Malls | Vietnam Tourism",
+      "https://vietnam.travel/things-to-do/shopping-hanoi-markets-and-malls/"
+    ]
+  ],
+  "focus": "Hoan Kiem, the Old Quarter & The Metropole",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "hanoi.jpg",
+    "w": 1200,
+    "h": 800,
+    "caption": "The Sofitel Legend Metropole Hanoi",
+    "alt": "The Sofitel Legend Metropole Hanoi",
+    "author": "The Hanoian",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sofitel_Metropole,_Ng%C3%B4_Quy%E1%BB%81n_-_2022-09-02_01.jpg"
+  }
+}

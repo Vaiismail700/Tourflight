@@ -1,0 +1,58 @@
+{
+  "city": "Rome",
+  "summary": "Discover Rome's layered centre and a hotel beside the site of the Baths of Diocletian.",
+  "historyTitle": "Ancient baths and modern public squares",
+  "history": [
+    "The historic centre of Rome holds buildings from many periods close together. Around Piazza della Repubblica, the ancient Baths of Diocletian provide a useful example of how later buildings and public spaces grew around the remains of an earlier city.",
+    "The Baths of Diocletian were built between 298 and 306 CE. Their scale makes more sense when the remains are read together with the later street plan and buildings around Piazza della Repubblica. The hotel’s archaeological remains are one part of that larger story. Allow a separate walk through central Rome to see how other ancient structures were absorbed into the living city."
+  ],
+  "places": [
+    [
+      "Piazza della Repubblica and Termini",
+      "Choose this side of the centre if your itinerary includes rail connections or the monuments around the former baths."
+    ],
+    [
+      "Historic centre",
+      "Allow a separate walk through the lanes and public squares of the older centre. Short distances can take longer when the architecture is part of the reason for the trip."
+    ]
+  ],
+  "hotels": [
+    {
+      "listing": "Anantara Palazzo Naiadi",
+      "story": "The hotel occupies a site with a direct link to the Baths of Diocletian. Its operator documents archaeological remains of the baths under part of the property.",
+      "sources": [
+        [
+          "The history of the hotel",
+          "https://www.anantara.com/en/palazzo-naiadi-rome/history"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Historic Centre of Rome, the Properties of the Holy See in that City Enjoying Extraterritorial Rights and San Paolo Fuori le Mura - UNESCO World Heritage Centre",
+      "https://whc.unesco.org/en/list/91/"
+    ],
+    [
+      "The history of the hotel",
+      "https://www.anantara.com/en/palazzo-naiadi-rome/history"
+    ],
+    [
+      "Museo Nazionale Romano · History of the Baths of Diocletian",
+      "https://museonazionaleromano.beniculturali.it/sito/wp-content/uploads/2023/06/All.-9.pdf#page=13"
+    ]
+  ],
+  "focus": "The Baths of Diocletian & Palazzo Naiadi",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "rome.jpg",
+    "w": 1200,
+    "h": 675,
+    "caption": "Piazza della Repubblica in Rome",
+    "alt": "Piazza della Repubblica in Rome",
+    "author": "Fabiano (LicoSp)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Piazza_de_la_Republica_-_Roma_-_panoramio.jpg"
+  }
+}

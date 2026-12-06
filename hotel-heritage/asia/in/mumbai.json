@@ -1,0 +1,56 @@
+{
+  "city": "Mumbai, Maharashtra",
+  "heading": "Mumbai",
+  "summary": "See the Gateway of India area, the open space of the Oval Maidan and the harbour hotel that opened in 1903.",
+  "historyTitle": "From the harbour to Art Deco Mumbai",
+  "history": [
+    "South Mumbai's streets make the relationship between the city's port and its building history easy to see. The Victorian Gothic and Art Deco ensembles recognised by UNESCO show two waves of urban development, with the Oval Maidan a good place to read the styles side by side.",
+    "Stand at the Oval and look east for the Victorian Gothic buildings, then west for the later Art Deco blocks. The two groups share an open space, so their differences are visible without crossing the city. The Colaba harbour walk adds another layer: the waterfront hotel that opened in 1903 belongs to Mumbai’s history as a place of arrival as well as a city of public monuments."
+  ],
+  "places": [
+    [
+      "Colaba waterfront",
+      "Stay in or near Colaba to build an itinerary around the harbour, the Gateway of India and the surrounding streets."
+    ],
+    [
+      "Oval Maidan",
+      "Allow time to study the late nineteenth-century Gothic and twentieth-century Art Deco buildings on opposite sides of the open ground."
+    ]
+  ],
+  "hotels": [
+    {
+      "listing": "The Taj Mahal Palace Mumbai",
+      "name": "The Taj Mahal Palace, Mumbai",
+      "story": "The original hotel dates to 1903. Its position on the Colaba waterfront makes it a natural stop in a walk through South Mumbai's architectural history.",
+      "sources": [
+        [
+          "Taj Hotels · Mumbai hotel factsheet",
+          "https://assets.tajhotels.com/en-in/hotels/taj-mahal-palace-mumbai/documents/taj-mahal-palace-mumbai-factsheet.pdf#page=2"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Victorian Gothic and Art Deco Ensembles of Mumbai",
+      "https://whc.unesco.org/en/list/1480/"
+    ],
+    [
+      "Decision",
+      "https://whc.unesco.org/en/decisions/7132/"
+    ]
+  ],
+  "focus": "Colaba, Oval Maidan & The Taj Mahal Palace",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "mumbai.jpg",
+    "w": 1200,
+    "h": 666,
+    "caption": "The Taj Mahal Palace in Mumbai’s Colaba district",
+    "alt": "The Taj Mahal Palace in Mumbai’s Colaba district",
+    "author": "Photofinder.cr2",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_Palace_Hotel_photo.jpg"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "city": "Buenos Aires",
+  "summary": "Explore the civic and social history of Recoleta through its cemetery, avenues and the Alvear Palace.",
+  "historyTitle": "Recoleta's avenues and old meeting places",
+  "history": [
+    "Recoleta's cemetery is a record of the people and families commemorated by Buenos Aires. Its passages and monuments reward a slow walk, while the streets outside offer a view of how a different part of the city took shape around its public spaces and hotels.",
+    "Recoleta’s cemetery began as the orchard of the adjoining Basílica Nuestra Señora del Pilar and opened as the city’s first public cemetery in 1822. The church and cemetery explain a chapter of Recoleta distinct from the hotel culture of Avenida Alvear. Visit the two parts of the district on the same walk and give each enough time to make sense on its own."
+  ],
+  "places": [
+    [
+      "Recoleta Cemetery",
+      "Set aside an unhurried visit to the monuments and sculpture. The cemetery is an architectural destination in its own right."
+    ],
+    [
+      "Avenida Alvear",
+      "Choose a base around the avenue if you want to explore Recoleta on foot and visit its historic addresses over more than one outing."
+    ]
+  ],
+  "hotels": [
+    {
+      "listing": "Alvear Palace Hotel - Leading Hotels of the World",
+      "name": "Alvear Palace Hotel",
+      "story": "The hotel dates its Lobby Bar's social history to 1932. That long use as a gathering place helps explain the hotel's role in the life of the neighbourhood.",
+      "sources": [
+        [
+          "Alvear Palace Hotel, Lobby Bar",
+          "https://www.alvearpalace.com/en/restaurants-bars/lobby-bar/"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Recoleta Cemetery",
+      "https://turismo.buenosaires.gob.ar/es/node/50888"
+    ],
+    [
+      "Alvear Palace Hotel, Lobby Bar",
+      "https://www.alvearpalace.com/en/restaurants-bars/lobby-bar/"
+    ],
+    [
+      "Recoleta Cemetery | Official English Website for the City of Buenos Aires",
+      "https://turismo.buenosaires.gob.ar/en/otros-establecimientos/recoleta-cemetery"
+    ]
+  ],
+  "focus": "Recoleta, Avenida Alvear & Alvear Palace",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "buenos-aires.jpg",
+    "w": 1200,
+    "h": 801,
+    "caption": "Alvear Palace Hotel on Avenida Alvear, Buenos Aires",
+    "alt": "Alvear Palace Hotel on Avenida Alvear, Buenos Aires",
+    "author": "Barcex",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_Avenida_Alvear_-_20090104-r.jpg"
+  }
+}

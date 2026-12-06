@@ -1,0 +1,43 @@
+{
+  "city": "Sylhet",
+  "summary": "Visit the Shah Jalal shrine in the city and the Malnichhara tea landscape beyond the central streets.",
+  "historyTitle": "Pilgrimage and tea country",
+  "history": [
+    "Sylhet’s setting brings two distinct parts of northeastern Bangladesh into view. The shrine of Shah Jalal is a living pilgrimage site in the city, while tea gardens in the surrounding hills reflect the region’s other long-established identity.",
+    "In central Sylhet, the shrine is a place of pilgrimage that still draws devotees. Make room for their use of the site and any visiting instructions. The tea landscape belongs to a separate outing. Malnichhara is listed by Sylhet Sadar as a visitor site, and the approach toward the estate lets you see a greener side of the district beyond the central streets."
+  ],
+  "places": [
+    [
+      "Shah Jalal shrine",
+      "Choose a central stay if this is the main reason for your visit. Allow time for the lanes and transport around the shrine."
+    ],
+    [
+      "Malnichhara",
+      "Plan a separate outing toward the tea landscape. Check where visitors can enter before travelling from your hotel."
+    ]
+  ],
+  "hotels": [],
+  "sources": [
+    [
+      "Beautiful Bangladesh · Shrine of Shah Jalal",
+      "https://beautifulbangladesh.gov.bd/cat/landmarks/126"
+    ],
+    [
+      "Sylhet Sadar · Visitor sites",
+      "https://sylhetsadar.sylhet.gov.bd/pages/tourist-spot"
+    ]
+  ],
+  "focus": "Shah Jalal’s Shrine, Tea Gardens & Stays",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "sylhet.jpg",
+    "w": 1200,
+    "h": 698,
+    "caption": "A tea garden in Sylhet",
+    "alt": "A tea garden in Sylhet",
+    "author": "Abu Hasan Mehedi",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tea_garden_in_Sylhet_(40349163252).jpg"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "city": "Cape Town",
+  "summary": "Walk the historic streets below Signal Hill and discover the building that became Cape Heritage Hotel.",
+  "historyTitle": "From Heritage Square to Bo-Kaap",
+  "history": [
+    "Central Cape Town's streets can show very different parts of the city's past over a short walk. Heritage Square preserves late-eighteenth-century buildings. Bo-Kaap's history includes people who were enslaved or exiled from other parts of the Dutch colonial world.",
+    "Many of the low houses in Bo-Kaap grew out of rental housing established from the 1760s. The area’s heritage is also part of the history of people brought to the Cape under Dutch colonial rule and the communities they formed. Look at the shape of the streets and houses, then make time for a museum or local account to understand who lived there."
+  ],
+  "places": [
+    [
+      "Heritage Square",
+      "Choose the city centre if you want to compare older commercial buildings and streets during a walk."
+    ],
+    [
+      "Bo-Kaap",
+      "The slopes below Signal Hill give the neighbourhood its setting. Take time to learn about its communities as well as looking at the street architecture."
+    ]
+  ],
+  "hotels": [
+    {
+      "listing": "Cape Heritage Hotel",
+      "story": "The hotel traces the building it occupies to the 1780s. It stands among other historic buildings in Heritage Square, where the architecture is part of the experience of staying in the city centre.",
+      "sources": [
+        [
+          "Cape Heritage Hotel · Heritage Square history",
+          "https://www.capeheritage.co.za/heritage-square/"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Bo-Kaap - Cape Town Tourism",
+      "https://www.capetown.travel/neighbourhood/bo-kaap/"
+    ],
+    [
+      "Cape Heritage Hotel · Heritage Square history",
+      "https://www.capeheritage.co.za/heritage-square/"
+    ]
+  ],
+  "focus": "Bo-Kaap, Heritage Square & Historic Hotels",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "cape-town.jpg",
+    "w": 1200,
+    "h": 489,
+    "caption": "Colourful houses in Bo-Kaap, Cape Town",
+    "alt": "Colourful houses in Bo-Kaap, Cape Town",
+    "author": "SkyPixels",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Boe-Kaap.jpg"
+  }
+}

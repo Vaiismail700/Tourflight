@@ -1,0 +1,59 @@
+{
+  "city": "Cairo",
+  "summary": "Explore Historic Cairo's streets and monuments, then see a different chapter of the region's history from Giza.",
+  "historyTitle": "The old city and the pyramid plateau",
+  "history": [
+    "Historic Cairo preserves a dense urban heritage of religious buildings, streets and trade. The Giza plateau, across the Nile from much of the historic city, is a separate part of a visitor's itinerary even where hotel addresses use Cairo.",
+    "The ninth-century Mosque of Ibn Tulun is a useful starting point for the city’s Islamic architectural history. Cairo’s later Fatimid foundations left a different set of landmarks, including gates and major mosques. These layers belong to streets far from the pyramid plateau. Make the older city and Giza two separate outings so neither is reduced to a brief stop between hotel and airport."
+  ],
+  "places": [
+    [
+      "Historic Cairo",
+      "Choose time for walking among the older buildings and streets. Consider the location of your hotel if you intend to return for more than one visit."
+    ],
+    [
+      "Giza",
+      "Choose a base near the plateau if early pyramid visits are central to your trip. Keep travel across the metropolitan area in mind if you also plan several days in Cairo."
+    ]
+  ],
+  "hotels": [
+    {
+      "listing": "Marriott Mena House Cairo",
+      "name": "Marriott Mena House, Cairo",
+      "story": "Marriott traces the property to a former royal hunting lodge. Its location at the foot of the Giza plateau connects the hotel's own history with a much older landscape.",
+      "sources": [
+        [
+          "Travel Like a Celebrity: 12 Marriott Bonvoy Hotels with A-List Amenities - Marriott Bonvoy Traveler",
+          "https://traveler.marriott.com/hotel-experiences/travel-like-a-celebrity-marriott-bonvoy/"
+        ],
+        [
+          "Marriott Mena House, Cairo",
+          "https://www.marriott.com/hotels/travel/caimn-marriott-mena-house-cairo/"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Historic Cairo - UNESCO World Heritage Centre",
+      "https://whc.unesco.org/en/list/89"
+    ],
+    [
+      "UNESCO · Historic Cairo heritage assessment",
+      "https://whc.unesco.org/document/120215#page=32"
+    ]
+  ],
+  "focus": "Historic Cairo, Giza & Marriott Mena House",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "cairo.jpg",
+    "w": 1200,
+    "h": 655,
+    "caption": "The courtyard and arcades of the Mosque of Ibn Tulun, Cairo",
+    "alt": "The courtyard and arcades of the Mosque of Ibn Tulun, Cairo",
+    "author": "Berthold Werner",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kairo_Ibn_Tulun_Moschee_BW_4.jpg"
+  }
+}

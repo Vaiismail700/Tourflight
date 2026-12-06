@@ -1,0 +1,58 @@
+{
+  "city": "Dubai",
+  "summary": "Walk the wind-tower lanes of Al Fahidi, follow Dubai Creek and discover the story behind the sail-shaped Burj Al Arab.",
+  "historyTitle": "From the creek to the coast",
+  "history": [
+    "Before Dubai's high-rise skyline, the creek shaped the way merchants and residents moved through town. The preserved buildings of Al Fahidi show how narrow lanes, courtyards and wind towers made life more comfortable in the heat.",
+    "The older houses reveal practical choices that still shape how the neighbourhood feels. A wind tower catches moving air above roof level and channels it into the rooms below. Sandstone, gypsum, timber and palm materials served different needs in the same building. Look at the towers and courtyards in Al Fahidi before heading to the creek, where the scale of the public waterfront becomes apparent."
+  ],
+  "places": [
+    [
+      "Al Fahidi",
+      "Start in the shaded lanes and look up at the wind towers above the old houses. This is the strongest base for exploring the city's early built heritage on foot."
+    ],
+    [
+      "Al Seef and Dubai Creek",
+      "Continue along the water to Al Seef. Its heritage-inspired section offers a modern interpretation of creekside building traditions."
+    ]
+  ],
+  "hotels": [
+    {
+      "listing": "Burj Al Arab Jumeirah",
+      "story": "The sail-shaped hotel opened in 1999. Jumeirah describes the silhouette as a reference to the dhow, tying a new coastal landmark to a boat closely associated with the Gulf.",
+      "sources": [
+        [
+          "25 Years of Redefining Luxury: Celebrating The Legacy of Jumeirah Burj Al Arab",
+          "https://mediahub.jumeirah.com/25-years-of-redefining-luxury-celebrating-the-legacy-of-jumeirah-burj-al-arab/?lang=eng"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Al Fahidi Historical Neighbourhood",
+      "https://www.visitdubai.com/en/places-to-visit/dubai-old-town/al-fahidi-historical-neighbourhood"
+    ],
+    [
+      "Visit Dubai · Al Seef",
+      "https://www.visitdubai.com/en/explore-dubai/dubai-neighbourhoods/al-seef"
+    ],
+    [
+      "Al Fahidi Historical Neighbourhood",
+      "https://www.visitdubai.com/en/places-to-visit/al-fahidi-historical-neighbourhood"
+    ]
+  ],
+  "focus": "Al Fahidi, Dubai Creek & Burj Al Arab",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "dubai.jpg",
+    "w": 1200,
+    "h": 801,
+    "caption": "Boats and buildings along Dubai Creek",
+    "alt": "Boats and buildings along Dubai Creek",
+    "author": "Phil6007",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_view_of_Dubai_Creek.jpg"
+  }
+}

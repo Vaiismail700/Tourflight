@@ -1,0 +1,43 @@
+{
+  "city": "Kathmandu",
+  "summary": "Plan a stay around the old palace squares and Buddhist monuments of Kathmandu and its neighbouring valley cities.",
+  "historyTitle": "Palace squares of the Kathmandu Valley",
+  "history": [
+    "The Kathmandu Valley's World Heritage property includes several separate monument zones. The palace squares and Buddhist and Hindu sites show how worship, royal life and urban design have developed side by side.",
+    "The World Heritage listing brings seven monument groups together. Three are old royal squares in Kathmandu, Patan and Bhaktapur. The others include the Buddhist sites of Swayambhu and Boudhanath and two Hindu temple precincts. Begin with Hanuman Dhoka in the city, then choose one or two outlying stops according to your interests instead of treating the valley as one compact site."
+  ],
+  "places": [
+    [
+      "Hanuman Dhoka Durbar Square",
+      "Start in central Kathmandu for the historic palace complex and the temples around it."
+    ],
+    [
+      "Patan and Boudhanath",
+      "Plan time for a separate trip to Patan's palace square and another to Boudhanath if you want to see distinct parts of the valley's built heritage."
+    ]
+  ],
+  "hotels": [],
+  "sources": [
+    [
+      "UNESCO · Kathmandu Valley monument zones",
+      "https://whc.unesco.org/en/list/121/maps/"
+    ],
+    [
+      "Kathmandu Valley - UNESCO World Heritage Centre",
+      "https://whc.unesco.org/en/list/121"
+    ]
+  ],
+  "focus": "Durbar Squares, Boudhanath & Where to Stay",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "kathmandu.jpg",
+    "w": 1133,
+    "h": 850,
+    "caption": "Basantapur Tower at Kathmandu Durbar Square",
+    "alt": "Basantapur Tower at Kathmandu Durbar Square",
+    "author": "Artha at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Basantapurpalace.JPG"
+  }
+}

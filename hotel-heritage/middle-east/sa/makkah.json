@@ -1,0 +1,43 @@
+{
+  "city": "Makkah",
+  "summary": "Explore the relationship between Masjid Al Haram, the Clock Tower and the way visitors choose where to stay.",
+  "historyTitle": "Staying near the Grand Mosque",
+  "history": [
+    "The Grand Mosque is the focus of Makkah's religious geography. Its relationship to pilgrimage and the Kaaba explains why accommodation around it is chosen as much for the route to the mosque as for the view or distance on a map.",
+    "The Grand Mosque was enlarged repeatedly as the number of pilgrims rose. One stage of Saudi expansion enlarged the open area around the Kaaba, known as the mataf, and provided additional space on the route between Safa and Marwah. These are different parts of the pilgrimage complex. When comparing nearby hotels, use the approach you expect to take and check current guidance for your visit."
+  ],
+  "places": [
+    [
+      "Masjid Al Haram area",
+      "Compare walking routes to the mosque and check the actual approach from each hotel before choosing a property."
+    ],
+    [
+      "Clock Tower area",
+      "Use the tower as a landmark when comparing nearby stays. For your own travel dates, check the access information given by the property and local authorities."
+    ]
+  ],
+  "hotels": [],
+  "sources": [
+    [
+      "Visa & Tourism",
+      "https://my.gov.sa/en/content/tourism"
+    ],
+    [
+      "The Kingdom and Pilgrims: A Century of Service",
+      "https://www.spa.gov.sa/N2121541"
+    ]
+  ],
+  "focus": "The Grand Mosque, Pilgrimage & Hotel Areas",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "makkah.jpg",
+    "w": 1039,
+    "h": 850,
+    "caption": "The Grand Mosque in Makkah",
+    "alt": "The Grand Mosque in Makkah",
+    "author": "Saudipics.com",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Edited_Great_Mosque_of_Mecca1_5-2019-ccsa4.0_(cropped).jpg"
+  }
+}

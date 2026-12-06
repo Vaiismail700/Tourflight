@@ -1,0 +1,55 @@
+{
+  "city": "Delhi",
+  "heading": "Delhi",
+  "summary": "Visit Humayun's Tomb and explore central New Delhi from the area around Connaught Place and The Imperial.",
+  "historyTitle": "Mughal gardens and central New Delhi",
+  "history": [
+    "Delhi's monuments belong to many different eras. Humayun's Tomb provides one way into Mughal Delhi: its garden layout and large dynastic mausoleum helped define an architectural vocabulary that later works developed further.",
+    "UNESCO dates Humayun’s Tomb to around 1570 and identifies the monument as a significant early example of a dynastic garden-tomb. The arrangement of paths and smaller structures helps explain why its influence was so durable. Take time to walk the grounds rather than going straight to the main chamber. An afternoon in central New Delhi then brings a much later phase of the capital into view."
+  ],
+  "places": [
+    [
+      "Humayun's Tomb",
+      "Allow time for the garden paths and smaller tombs around the main monument. The setting is part of the heritage, as much as the building itself."
+    ],
+    [
+      "Connaught Place and Janpath",
+      "Choose a base here for central New Delhi. Plan a separate visit to the tomb complex rather than assuming the major heritage sites are in one walkable cluster."
+    ]
+  ],
+  "hotels": [
+    {
+      "listing": "The Imperial, New Delhi",
+      "story": "The Imperial traces its hotel history to 1936. Its colonnades and collection of artworks offer a view of the period in which this part of New Delhi took shape.",
+      "sources": [
+        [
+          "5-Star Luxury Hotel in Connaught Place",
+          "https://www.theimperialindia.com/"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Humayun’s Tomb",
+      "https://whc.unesco.org/en/list/232/"
+    ],
+    [
+      "5-Star Luxury Hotel in Connaught Place",
+      "https://www.theimperialindia.com/"
+    ]
+  ],
+  "focus": "Humayun’s Tomb, Janpath & The Imperial",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "delhi.jpg",
+    "w": 1129,
+    "h": 850,
+    "caption": "The red sandstone façade and dome of Humayun’s Tomb",
+    "alt": "The red sandstone façade and dome of Humayun’s Tomb",
+    "author": "Komal Sambhudas",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Humayun%27s_Tomb-Delhi_front_view.jpg"
+  }
+}

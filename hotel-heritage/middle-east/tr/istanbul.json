@@ -1,0 +1,65 @@
+{
+  "city": "Istanbul",
+  "summary": "Visit the historic peninsula and cross the Golden Horn for Beyoğlu's streets and the hotel associated with the Orient Express.",
+  "historyTitle": "Two shores and two historic hotel stories",
+  "history": [
+    "Istanbul's position on the Bosphorus links its Byzantine and Ottoman history to water, movement and trade. The historic peninsula concentrates some of the city's best-known monuments, while the streets rising from Galata toward Beyoğlu give a different view of its commercial and cultural history.",
+    "The UNESCO property is spread across several parts of the city. Alongside the archaeological area around Sultanahmet it includes the Süleymaniye and Zeyrek quarters and part of the land walls. If you have time for a second day, spend it outside the main monument cluster. The streets and houses around a mosque, or the space beside the walls, put the famous buildings in an everyday urban setting."
+  ],
+  "places": [
+    [
+      "Sultanahmet",
+      "Stay here if you want to spend several mornings exploring the historic peninsula's major monuments on foot."
+    ],
+    [
+      "Beyoğlu and Pera",
+      "Choose this side of the Golden Horn for hillside streets and the hotel associated with the arrival of long-distance European rail travellers."
+    ]
+  ],
+  "hotels": [
+    {
+      "listing": "Pera Palace Hotel",
+      "story": "The hotel's history is closely tied to the Orient Express and the era when rail passengers needed accommodation at the end of their journey to Istanbul.",
+      "sources": [
+        [
+          "A Journey to History: The Orient Express Story - Pera Palace Hotel",
+          "https://perapalace.com/en/a-journey-to-history-the-orient-express-story/"
+        ]
+      ]
+    },
+    {
+      "listing": "Four Seasons Hotel Istanbul At Sultanahmet",
+      "name": "Four Seasons Hotel Istanbul at Sultanahmet",
+      "story": "The building was constructed as a prison in 1918–19 and converted into a hotel in 1996. The operator identifies the southwest wing as the part with the most surviving historic details.",
+      "sources": [
+        [
+          "Four Seasons · Sultanahmet property history",
+          "https://press.fourseasons.com/content/fourseasons_pressroom/printView.html?pageToPrint=%2Fcontent%2Ffourseasons_pressroom%2Fen%2Fproperties%2Feurope%2Fistanbul%2Ffacts"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Historic Areas of Istanbul - UNESCO World Heritage Centre",
+      "https://whc.unesco.org/en/list/356/"
+    ],
+    [
+      "Historic Areas of Istanbul - Maps - UNESCO World Heritage Centre",
+      "https://whc.unesco.org/en/list/356/maps/"
+    ]
+  ],
+  "focus": "Sultanahmet, Pera & Historic Hotels",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "istanbul.jpg",
+    "w": 1133,
+    "h": 850,
+    "caption": "The exterior of Pera Palace Hotel in Istanbul",
+    "alt": "The exterior of Pera Palace Hotel in Istanbul",
+    "author": "qwesy qwesy",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pera_Palace_Hotel_Jumeirah_-_panoramio.jpg"
+  }
+}

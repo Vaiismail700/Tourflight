@@ -1,0 +1,59 @@
+{
+  "city": "Kolkata",
+  "summary": "Explore Kolkata's nineteenth-century hotel heritage through The LaLiT Great Eastern and the surrounding city centre.",
+  "historyTitle": "A trading city's old centre",
+  "history": [
+    "Kolkata's long history as a trading and administrative centre can be read in the variety of buildings around its old commercial districts. Great Eastern's history spans successive eras, from the early hotel business to the redevelopment of the property as a contemporary stay.",
+    "Extend a visit to the old commercial district with a separate stop at Victoria Memorial Hall. Opened to the public in 1921, the museum now holds material from multiple phases of India’s history. It provides useful context for the Great Eastern building, whose Victorian and Edwardian sections belong to earlier phases of the same city’s development."
+  ],
+  "places": [
+    [
+      "Old commercial centre",
+      "Stay near the centre if you want to see the streets around the old commercial buildings at different times of day."
+    ],
+    [
+      "Around the Great Eastern",
+      "Use the hotel's area as an anchor for a walk and look at how late-colonial building forms sit beside modern shops and offices."
+    ]
+  ],
+  "hotels": [
+    {
+      "listing": "The Lalit Great Eastern Kolkat",
+      "name": "The LaLiT Great Eastern Kolkata",
+      "story": "The operator dates the building to 1840 and identifies its original name as Auckland Hotel. The present property combines Victorian, Edwardian and later architecture.",
+      "sources": [
+        [
+          "Best Luxury 5 Star Hotel in Kolkata",
+          "https://www.thelalit.com/the-lalit-kolkata/"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "A Historical Trail at Asia’s First Luxury Hotel in Kolkata",
+      "https://www.thelalit.com/media-coverage/a-historical-trail-in-asias-first-luxury-hotel-in-kolkata-kolkata/"
+    ],
+    [
+      "Best Luxury 5 Star Hotel in Kolkata",
+      "https://www.thelalit.com/the-lalit-kolkata/"
+    ],
+    [
+      "India Ministry of Culture · Victoria Memorial Hall",
+      "https://www.culture.gov.in/files/inline-documents/Directory_of_Indian_Museums_080620231.pdf#page=681"
+    ]
+  ],
+  "focus": "Great Eastern Hotel, Victoria Memorial & Stays",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "kolkata.jpg",
+    "w": 1024,
+    "h": 678,
+    "caption": "The entrance to The LaLiT Great Eastern Kolkata",
+    "alt": "The entrance to The LaLiT Great Eastern Kolkata",
+    "author": "Rangan Datta Wiki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_Eastern_Entry.jpg"
+  }
+}

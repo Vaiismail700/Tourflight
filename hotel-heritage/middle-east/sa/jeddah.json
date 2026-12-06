@@ -1,0 +1,39 @@
+{
+  "city": "Jeddah",
+  "summary": "Explore the trading streets and distinctive architecture of Al Balad before choosing a base in historic or modern Jeddah.",
+  "historyTitle": "The Red Sea port and its coral houses",
+  "history": [
+    "Historic Jeddah grew as a Red Sea port for goods and a gateway for pilgrims travelling to Makkah. UNESCO highlights the tall houses and timber screens of the old town as part of a distinct Red Sea building tradition.",
+    "Look for the projecting timber screens on the tall merchant houses. Known as roshan, they give the upper floors their distinctive profile above lanes and small public squares. Lower coral-stone houses, markets and religious buildings fill out the picture. Jeddah’s significance as both a port and a route for pilgrims helps explain the mixture of commercial and community spaces."
+  ],
+  "places": [
+    [
+      "Al Balad",
+      "Give yourself time to walk the trading streets and look above the shopfronts. The upper floors and projecting wooden windows are central to the district's character."
+    ],
+    [
+      "Old town or modern waterfront",
+      "Choose by the part of Jeddah you plan to visit most. Staying along the modern coast gives a different daily itinerary from staying near the old trading quarter."
+    ]
+  ],
+  "hotels": [],
+  "sources": [
+    [
+      "Historic Jeddah, the Gate to Makkah - UNESCO World Heritage Centre",
+      "https://whc.unesco.org/en/list/1361/"
+    ]
+  ],
+  "focus": "Al Balad, Coral Houses & Where to Stay",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "jeddah.jpg",
+    "w": 1200,
+    "h": 800,
+    "caption": "Historic buildings in Al Balad, Jeddah",
+    "alt": "Historic buildings in Al Balad, Jeddah",
+    "author": "Francisco Anzola",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Old_Jeddah_(Al_Balad)_architecture_3_Feb_2022.jpg"
+  }
+}

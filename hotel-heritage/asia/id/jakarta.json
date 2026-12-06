@@ -1,0 +1,59 @@
+{
+  "city": "Jakarta",
+  "summary": "Visit Kota Tua and the early trading districts, then look for a later period of Jakarta's architecture in Menteng.",
+  "historyTitle": "From the old port to Art Deco Menteng",
+  "history": [
+    "Kota Tua offers a view of the port-era city through former civic buildings and streets associated with colonial Batavia. Its public square and the wider port setting help explain why this part of Jakarta developed as a trading centre.",
+    "The Fatahillah Museum occupies the former city hall. Its position between the old civic district and the approach to Sunda Kelapa connects the story of government to the working port. Start in the square to orient yourself, then plan whether to add the harbour area or head separately to Menteng for a later period of the city’s architecture."
+  ],
+  "places": [
+    [
+      "Kota Tua",
+      "Give the old quarter its own visit so you can see the square and neighbouring streets without rushing to another district."
+    ],
+    [
+      "Menteng",
+      "Choose Menteng for a separate look at a later architectural era. Build travel time across the city into your hotel choice."
+    ]
+  ],
+  "hotels": [
+    {
+      "listing": "The Hermitage a Tribute Portfolio Hotel Jakarta",
+      "name": "The Hermitage, a Tribute Portfolio Hotel, Jakarta",
+      "story": "Marriott describes this property as occupying a 1920s Art Deco building in Menteng. The building gives travellers a way to experience that architectural era from inside the property.",
+      "sources": [
+        [
+          "The Hermitage, a Tribute Portfolio Hotel, Jakarta",
+          "https://www.marriott.com/en-us/hotels/jkttx-the-hermitage-a-tribute-portfolio-hotel-jakarta/overview/"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Cruise around Kota Tua: Old Batavia of Dutch East India Company Heydays - Indonesia Travel",
+      "https://www.indonesia.travel/id/en/travel-ideas/heritage/cruise-around-kota-tua-old-batavia-of-dutch-east-india-company-heydays"
+    ],
+    [
+      "The Hermitage, a Tribute Portfolio Hotel, Jakarta",
+      "https://www.marriott.com/en-us/hotels/jkttx-the-hermitage-a-tribute-portfolio-hotel-jakarta/overview/"
+    ],
+    [
+      "dki jakarta - fatahilah museum",
+      "https://www.indonesia.travel/id/id/destination/java/jakarta/dki-jakarta---fatahilah-museum"
+    ]
+  ],
+  "focus": "Kota Tua, Menteng & The Hermitage",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "jakarta.jpg",
+    "w": 1133,
+    "h": 850,
+    "caption": "The former Batavia City Hall on Fatahillah Square, Jakarta",
+    "alt": "The former Batavia City Hall on Fatahillah Square, Jakarta",
+    "author": "Chainwit.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Batavia_City_Hall_(Jakarta_History_Museum)_Fatahillah_Square_(2025)_-_img_01.jpg"
+  }
+}

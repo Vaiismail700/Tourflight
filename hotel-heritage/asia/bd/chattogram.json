@@ -1,0 +1,43 @@
+{
+  "city": "Chattogram",
+  "summary": "Explore Chattogram through its museums and hills, with a separate city hotel list for planning a stay.",
+  "historyTitle": "Port-city heritage and the hills",
+  "history": [
+    "Chattogram's identity as a port city is visible in the contrast between the busy commercial districts and the green hills that interrupt the urban landscape. The Ethnological Museum adds another perspective through collections about communities and traditions in Bangladesh.",
+    "The modern port took shape on the Karnaphuli River as well as along the coast. Port records describe the acquisition of riverbank land in the 1890s for jetties and warehouses. That commercial growth is part of the story behind today’s port districts. Allow a separate outing for Foy’s Lake to see the hills and water that give the city a different character away from the working river."
+  ],
+  "places": [
+    [
+      "Agrabad",
+      "Choose this district for access to the Ethnological Museum and the surrounding commercial area."
+    ],
+    [
+      "Foy's Lake",
+      "Use the lake and hill setting for a separate outing. If it is a priority, compare the route from your chosen property instead of choosing solely by distance."
+    ]
+  ],
+  "hotels": [],
+  "sources": [
+    [
+      "Chattogram Division · Visitor attractions",
+      "https://chattogramdiv.gov.bd/pages/static-pages/69911a4835ce18e1c073e4e5"
+    ],
+    [
+      "Chittagong Port - Banglapedia",
+      "https://en.banglapedia.org/index.php?lang=en&title=Chittagong_Port"
+    ]
+  ],
+  "focus": "Karnaphuli Port, Agrabad & Foy’s Lake",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "chattogram.jpg",
+    "w": 1133,
+    "h": 850,
+    "caption": "Foy’s Lake and the surrounding hills in Chattogram",
+    "alt": "Foy’s Lake and the surrounding hills in Chattogram",
+    "author": "Ctg4Rahat",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Foy%27s_Lake_2_by_Rahat.jpg"
+  }
+}

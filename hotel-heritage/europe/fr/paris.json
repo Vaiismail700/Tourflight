@@ -1,0 +1,39 @@
+{
+  "city": "Paris",
+  "summary": "Follow the Seine from the Louvre toward the Eiffel Tower and use the river to plan where to stay.",
+  "historyTitle": "Paris through its bridges and riverbanks",
+  "history": [
+    "The UNESCO-listed Seine riverbanks show how Paris developed around its river. The Louvre, the public spaces around Place de la Concorde and the later landmarks farther west provide a sequence of streetscapes rather than a single architectural period.",
+    "The protected stretch incorporates bridges, quays and islands as well as the buildings along the banks. Include at least one crossing and, if time allows, a stop on the Île de la Cité or Île Saint-Louis. A bridge or island brings both banks into a single view and makes it easier to understand how the river ties together places built in very different centuries."
+  ],
+  "places": [
+    [
+      "Louvre and the central riverbanks",
+      "Choose a central base if several museum visits are the priority. Walk one bank and use a bridge to return for a different view of the same buildings."
+    ],
+    [
+      "Western riverbanks",
+      "Give the Eiffel Tower and the grand public spaces farther west their own part of the itinerary rather than treating them as brief stops on the way across town."
+    ]
+  ],
+  "hotels": [],
+  "sources": [
+    [
+      "Paris, Banks of the Seine - UNESCO World Heritage Centre",
+      "https://whc.unesco.org/en/list/600"
+    ]
+  ],
+  "focus": "The Seine, the Louvre & Where to Stay",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "paris.jpg",
+    "w": 1200,
+    "h": 668,
+    "caption": "Pont Neuf and the western end of the Île de la Cité, Paris",
+    "alt": "Pont Neuf and the western end of the Île de la Cité, Paris",
+    "author": "Rmrfstar",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_western_sides_of_the_%C3%8Ele_de_la_Cit%C3%A9_and_the_Pont_Neuf,_14_July_2008.jpg"
+  }
+}

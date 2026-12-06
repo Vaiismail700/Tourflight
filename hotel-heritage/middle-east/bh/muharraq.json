@@ -1,0 +1,44 @@
+{
+  "city": "Al Muharraq",
+  "heading": "Muharraq",
+  "summary": "Follow Muharraq’s pearling heritage from the old town’s houses and shops to the shore at Bu Mahir.",
+  "historyTitle": "A town shaped by the pearl trade",
+  "history": [
+    "Muharraq’s pearling heritage includes urban buildings as well as the coast and offshore oyster beds. The UNESCO listing links these elements to the people who owned boats, financed voyages, dived for oysters and sold pearls.",
+    "The Siyadi complex gives the pearling economy a domestic address. It includes a family house, a majlis for receiving guests and a mosque. A surviving house dates to 1931, when the industry was already in decline. Following the trail from these buildings toward the shore makes it easier to picture the connections between merchants, boat crews and oyster beds."
+  ],
+  "places": [
+    [
+      "Old Muharraq",
+      "Give the streets and buildings their own walk. The route through town makes the relationship between trade and domestic life easier to see."
+    ],
+    [
+      "Bu Mahir",
+      "Visit the southern shore to see where the maritime part of the story begins. Check access before setting out from your hotel."
+    ]
+  ],
+  "hotels": [],
+  "sources": [
+    [
+      "UNESCO · Pearling, Testimony of an Island Economy",
+      "https://whc.unesco.org/en/list/1364/"
+    ],
+    [
+      "Siyadi House - Pearling path",
+      "https://pearlingpath.bh/en/location/siyadi-house/"
+    ]
+  ],
+  "focus": "The Pearling Path & Old Town Stays",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "muharraq.jpg",
+    "w": 1183,
+    "h": 850,
+    "caption": "Siyadi House on the Muharraq Pearling Path",
+    "alt": "Siyadi House on the Muharraq Pearling Path",
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Muharraq_Bayt_Siyadi_1.jpg"
+  }
+}

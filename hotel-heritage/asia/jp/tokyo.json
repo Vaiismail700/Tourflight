@@ -1,0 +1,58 @@
+{
+  "city": "Tokyo",
+  "summary": "Explore the Imperial Palace area, Hibiya Park and the long hotel history of the Hibiya neighbourhood.",
+  "historyTitle": "Hibiya and the changing Imperial Hotel",
+  "history": [
+    "Hibiya Park opened a new chapter in the design of Tokyo's public spaces as a Western-style landscaped park. Its location makes it a useful starting point for seeing how the palace area, modern civic space and commercial Ginza fit together.",
+    "The park grounds had earlier uses during the Edo and Meiji periods. The latter included a military parade ground before the site was made into a Western-inspired public park in 1903. That change helps explain why Hibiya is particularly useful for a short itinerary about modern Tokyo. The history of the Imperial Hotel a few streets away adds a second view of the same transition."
+  ],
+  "places": [
+    [
+      "Hibiya Park",
+      "Allow a walk through the park before visiting the streets toward the Imperial Palace. The change in scale between the landscaped park and adjoining streets is worth noticing."
+    ],
+    [
+      "Ginza",
+      "Compare stays near Hibiya and Ginza depending on whether your time is split more between the park and palace area or the commercial streets."
+    ]
+  ],
+  "hotels": [
+    {
+      "listing": "Imperial Hotel Tokyo",
+      "story": "The Imperial Hotel began in Hibiya in 1890. A later building designed by Frank Lloyd Wright was part of the hotel's history. The present Tokyo hotel occupies a subsequent building.",
+      "sources": [
+        [
+          "Imperial Hotel · Brand history",
+          "https://www.imperialhotel.co.jp/en/special/brand-story"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Hibiya Park",
+      "https://www.gotokyo.org/en/spot/26/"
+    ],
+    [
+      "Imperial Hotel · Brand history",
+      "https://www.imperialhotel.co.jp/en/special/brand-story"
+    ],
+    [
+      "Hibiya Park | The Official Tokyo Travel Guide, GO TOKYO",
+      "https://www.gotokyo.org/en/spot/26/index.html"
+    ]
+  ],
+  "focus": "Hibiya Park, Ginza & Imperial Hotel History",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "tokyo.jpg",
+    "w": 1200,
+    "h": 788,
+    "caption": "Hibiya Park in Tokyo",
+    "alt": "Hibiya Park in Tokyo",
+    "author": "Kakidai",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hibiya_Park_summer.jpg"
+  }
+}

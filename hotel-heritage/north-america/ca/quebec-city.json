@@ -1,0 +1,56 @@
+{
+  "city": "Quebec, Quebec",
+  "heading": "Québec City",
+  "summary": "Walk the fortified streets of Old Québec and discover the railway-hotel history of Château Frontenac.",
+  "historyTitle": "Upper Town and the river below",
+  "history": [
+    "Old Québec's layout reflects a fortified city above the St Lawrence River. Its buildings record periods under French and British rule, with the position of the Upper Town explaining why the site's defences mattered.",
+    "Upper Town’s ramparts and citadel reflect its military position on Cap Diamant. Lower Town developed around the harbour and Place Royale, where the commercial side of the settlement is easier to read. Walking both areas makes the relation between defence and trade apparent. Consider the steep ground between them if you will be moving luggage on foot."
+  ],
+  "places": [
+    [
+      "Upper Town",
+      "Choose this part of the old city for the streets around the château and the river views from above the escarpment."
+    ],
+    [
+      "Lower Town",
+      "Allow time around the streets below the walls. If you will move between upper and lower areas with luggage, compare the walking routes before choosing a stay."
+    ]
+  ],
+  "hotels": [
+    {
+      "listing": "Fairmont Le Chateau Frontenac",
+      "name": "Fairmont Le Château Frontenac",
+      "story": "The hotel opened in 1893 as part of Canada's railway-hotel era. It later hosted wartime conferences in 1943 and 1944.",
+      "sources": [
+        [
+          "Fairmont Le Château Frontenac",
+          "https://www.fairmont.com/en/hotels/quebec-city/fairmont-le-chateau-frontenac/story.html"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Historic District of Old Québec - UNESCO World Heritage Centre",
+      "https://whc.unesco.org/en/list/300"
+    ],
+    [
+      "Fairmont Le Château Frontenac",
+      "https://www.fairmont.com/en/hotels/quebec-city/fairmont-le-chateau-frontenac/story.html"
+    ]
+  ],
+  "focus": "Old Québec, Place Royale & Château Frontenac",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "quebec-city.jpg",
+    "w": 1200,
+    "h": 781,
+    "caption": "Château Frontenac and Old Québec seen from Lévis",
+    "alt": "Château Frontenac and Old Québec seen from Lévis",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Frontenac_02.jpg"
+  }
+}

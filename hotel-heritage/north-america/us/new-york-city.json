@@ -1,0 +1,54 @@
+{
+  "city": "New York City",
+  "summary": "Read SoHo's cast-iron buildings at street level and discover how the Soho Grand belongs to a later chapter in the district.",
+  "historyTitle": "Industrial facades and a later SoHo hotel",
+  "history": [
+    "The SoHo–Cast Iron Historic District preserves commercial and industrial buildings whose facades tell the story of a different New York economy. Shops and hotels now share streets where the surviving architecture still records those earlier uses.",
+    "The most distinctive commercial buildings in SoHo date largely from the second half of the nineteenth century. Cast iron let builders repeat decorative columns and frame broad window openings. Compare a few façades from across the street to see how much variety that method allowed. The Soho Grand belongs to a much later era when the district’s industrial buildings had become part of its identity."
+  ],
+  "places": [
+    [
+      "SoHo historic district",
+      "Look above the shopfronts at repeated columns and broad windows. A short walk on a few different streets is more revealing than a single stop."
+    ],
+    [
+      "SoHo and nearby districts",
+      "Consider where you want to begin and end most days. A downtown base gives easy access to the lower Manhattan streets around SoHo, while other parts of the city need a separate outing."
+    ]
+  ],
+  "hotels": [
+    {
+      "listing": "Soho Grand Hotel",
+      "story": "The Soho Grand opened in 1996. Its operator describes a design by Bill Sofield that draws on the neighbourhood's industrial and artistic character.",
+      "sources": [
+        [
+          "Soho Grand · Hotel history",
+          "https://www.sohogrand.com/about/history/"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "NYC Landmarks Preservation Commission · SoHo district",
+      "https://s-media.nyc.gov/agencies/lpc/arch_reports/1798.pdf#page=253"
+    ],
+    [
+      "Soho Grand · Hotel history",
+      "https://www.sohogrand.com/about/history/"
+    ]
+  ],
+  "focus": "SoHo Cast Iron & Soho Grand Hotel",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "new-york-city.jpg",
+    "w": 1024,
+    "h": 680,
+    "caption": "Cast-iron buildings on Greene Street in SoHo, Manhattan",
+    "alt": "Cast-iron buildings on Greene Street in SoHo, Manhattan",
+    "author": "50greenestreet",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cast_Iron_Buildings_-_SoHo_Historic_District.jpg"
+  }
+}

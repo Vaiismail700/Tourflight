@@ -1,0 +1,47 @@
+{
+  "city": "Riyadh",
+  "summary": "Explore central Riyadh around Al Masmak and set aside a separate visit for the historic At-Turaif district.",
+  "historyTitle": "From central Riyadh to the mudbrick palaces of Diriyah",
+  "history": [
+    "The story of Riyadh and its surroundings can be read in two separate settings. Al Masmak anchors a visit in the capital, while At-Turaif looks out over the oasis landscape at Diriyah and preserves the earthen building traditions of the region.",
+    "At-Turaif was the seat of the first Saudi state. Its mud-brick palaces and houses follow the slope and ridges above Wadi Hanifah, giving the district a profile quite unlike the broad streets of modern Riyadh. Salwa Palace is a good point from which to understand the scale of the old seat of government. Allow enough time to see the surrounding lanes as well."
+  ],
+  "places": [
+    [
+      "Al Masmak",
+      "Use this fort as a landmark for a central Riyadh itinerary. Compare where you will stay with your other plans in the city."
+    ],
+    [
+      "At-Turaif, Diriyah",
+      "Set aside its own part of the day. Take time to see how the palace and settlement structures follow the terrain above the wadi."
+    ]
+  ],
+  "hotels": [],
+  "sources": [
+    [
+      "Visit Saudi · Riyadh and Diriyah sights",
+      "https://www.visitsaudi.com/en/saudi-rewards/offers/sana-tours-riyadh-hop-on-tour"
+    ],
+    [
+      "UNESCO · At-Turaif district",
+      "https://whc.unesco.org/en/decisions/3994/"
+    ],
+    [
+      "At-Turaif District Diriyah | UNESCO Heritage Site Guide",
+      "https://www.diriyah.sa/en/at-turaif"
+    ]
+  ],
+  "focus": "Al Masmak, At-Turaif & Where to Stay",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "riyadh.jpg",
+    "w": 1200,
+    "h": 798,
+    "caption": "The walls and towers of Al Masmak Fort, Riyadh",
+    "alt": "The walls and towers of Al Masmak Fort, Riyadh",
+    "author": "Francisco Anzola",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Masmak_Fort_(12753717253).jpg"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "city": "Dhaka",
+  "summary": "Discover Mughal Dhaka, the old city's riverside palace and one of the capital's longest-established international hotels.",
+  "historyTitle": "From the Buriganga to Shahbag",
+  "history": [
+    "Old Dhaka still tells its story through courtyards, markets and streets that lead toward the Buriganga. Lalbagh Fort preserves a chapter of the Mughal city. Ahsan Manzil, with its pink facade near the river, introduces a different era and the history of the Dhaka Nawab family.",
+    "At the late-seventeenth-century Lalbagh Fort, the surviving buildings include a mosque, a hall and the tomb of Bibi Pari. They show how a Mughal palace-fort combined residence and ceremony within its walls. Ahsan Manzil then brings the story forward to the Dhaka Nawabs. The two sites are best given separate stops, with travel time between them."
+  ],
+  "places": [
+    [
+      "Lalbagh and the riverfront",
+      "Set aside one part of your visit for the fort and another for the palace. Allow extra time between them so your schedule can accommodate Old Dhaka traffic."
+    ],
+    [
+      "Shahbag",
+      "Use Shahbag as a base for central-city visits. It offers a different setting from the dense streets around the old river port."
+    ]
+  ],
+  "hotels": [
+    {
+      "listing": "InterContinental Dhaka",
+      "story": "Bangladesh Services Limited dates the property's beginnings to the mid-1960s. The hotel later traded as Dhaka Sheraton and Ruposhi Bangla, linking several generations of Dhaka's hospitality history to the same address.",
+      "sources": [
+        [
+          "Bangladesh Services Limited · InterContinental Dhaka",
+          "https://bsl.portal.gov.bd/pages/static-pages/6922de1a933eb65569e1846c"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Bangladesh Ministry of Cultural Affairs · Ahsan Manzil",
+      "https://moca.gov.bd/pages/static-pages/694032df35ce18e1c0563bd6"
+    ],
+    [
+      "Architecture - Banglapedia",
+      "https://en.banglapedia.org/index.php?title=Architecture"
+    ]
+  ],
+  "focus": "Lalbagh Fort, Ahsan Manzil & Historic Hotels",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "dhaka.jpg",
+    "w": 1200,
+    "h": 802,
+    "caption": "The pink façade of Ahsan Manzil in Old Dhaka",
+    "alt": "The pink façade of Ahsan Manzil in Old Dhaka",
+    "author": "Mahbub Hossain Shaheed (mahosha)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ahsan_Manzil-Front_View.jpg"
+  }
+}

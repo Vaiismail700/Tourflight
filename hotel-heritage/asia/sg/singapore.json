@@ -1,0 +1,58 @@
+{
+  "city": "Singapore",
+  "summary": "Visit the former City Hall and Supreme Court and learn how a small Beach Road hotel grew into Raffles Singapore.",
+  "historyTitle": "From Beach Road to the Civic District",
+  "history": [
+    "Singapore's Civic District preserves buildings that once housed public institutions and now serve new purposes. At the National Gallery, the former City Hall and Supreme Court put civic architecture and Southeast Asian art side by side.",
+    "National Gallery Singapore brings together the former City Hall, completed in 1929, and the former Supreme Court, completed in 1939. Their change of use puts civic architecture in the service of a public art collection. From there, the walk toward Beach Road follows another thread of the city’s past, from public institutions to the hotel business that grew with international travel."
+  ],
+  "places": [
+    [
+      "National Gallery and Civic District",
+      "Give yourself time to see the buildings as well as the art. Staying around this part of the city makes it easy to return for a shorter visit."
+    ],
+    [
+      "Beach Road",
+      "Use the streets around Raffles as a complement to the civic buildings. The hotel illustrates how accommodation grew alongside the port city's international connections."
+    ]
+  ],
+  "hotels": [
+    {
+      "listing": "Raffles Singapore",
+      "story": "The Sarkies brothers opened Raffles in 1887 with ten rooms. Later additions expanded the original bungalow into the much larger hotel familiar today.",
+      "sources": [
+        [
+          "National Heritage Board · Civic District Heritage Trail",
+          "https://www.roots.gov.sg/-/media/Roots/Files/Civic-District-Heritage-Trail/Civic-District-Trail_Booklet.ashx#page=30"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "National Gallery: Singapore Art Gallery & Museum Guide",
+      "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/civic-district/national-gallery-singapore/"
+    ],
+    [
+      "National Heritage Board · Civic District Heritage Trail",
+      "https://www.roots.gov.sg/-/media/Roots/Files/Civic-District-Heritage-Trail/Civic-District-Trail_Booklet.ashx#page=30"
+    ],
+    [
+      "10 Architectural Highlights | Tales from the Gallery",
+      "https://www.nationalgallery.sg/sg/en/gallery-turns-10/fun-facts/10-architectural-highlights.html"
+    ]
+  ],
+  "focus": "Civic District, Raffles & Historic Hotels",
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "singapore.jpg",
+    "w": 1133,
+    "h": 850,
+    "caption": "Raffles Hotel on Beach Road, Singapore",
+    "alt": "Raffles Hotel on Beach Road, Singapore",
+    "author": "Anthere",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wikimania_Singapore_2023_118.jpg"
+  }
+}
