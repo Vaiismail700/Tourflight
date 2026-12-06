@@ -1,0 +1,132 @@
+{
+  "heading": "Almaty",
+  "historyTitle": "From Verny to an independent Kazakhstan’s first capital",
+  "summary": "Read Almaty’s history through the mountain setting, the wooden Ascension Cathedral and the Central State Museum.",
+  "history": [
+    "Read Almaty’s history through the mountain setting, the wooden Ascension Cathedral and the Central State Museum."
+  ],
+  "chapters": [
+    {
+      "id": "foothills",
+      "title": "The foothills and the Verny settlement",
+      "text": "Almaty lies where streams emerge from the mountains into a broad plain. The relationship between high ground and usable land helped shape the choice of site for settlements in the area. The modern city grew around a military fortification founded by the Russian Empire in 1854. Known as Verny, the fort stood between the larger and smaller Almatinka rivers. The settlement expanded beyond the military site as trade and population grew.",
+      "more": [
+        "Seen from an elevated point, the city still makes historical sense as a place between mountain valleys and lower country. Back at street level, the descending ground helps explain the direction of routes and the importance of water. The view provides a way to start the history before reading the individual monuments of later periods."
+      ],
+      "photo": {
+        "w": 1200,
+        "h": 800,
+        "author": "Dauren Nabijan",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Almaty_K%C3%B6k_T%C3%B6be.jpg",
+        "file": "history-almaty-0.jpg",
+        "caption": "Almaty seen from Kök Töbe hill",
+        "alt": "Almaty seen from Kök Töbe hill"
+      }
+    },
+    {
+      "id": "cathedral",
+      "title": "The wooden cathedral and the Kemin earthquake",
+      "text": "The Ascension Cathedral was built between 1904 and 1907. Its timber construction and coloured exterior belong to the Russian Orthodox history of Verny. When the Kemin earthquake struck in 1911, much of the town was badly damaged. The cathedral remained standing. Its survival gives the building local meaning beyond its place in Orthodox religious life and offers a way to discuss how builders dealt with a hazardous setting.",
+      "more": [
+        "The cathedral now stands in the Park of the 28 Panfilov Guardsmen, a setting that brings the imperial period and later war commemoration close together. Allow time to walk around the building and the park rather than treating them as one monument. Each reflects a different reason for preserving a place in the heart of Almaty."
+      ],
+      "photo": {
+        "w": 664,
+        "h": 850,
+        "author": "Petar Milošević",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Zenkov_cathedral.jpg",
+        "file": "history-almaty-1.jpg",
+        "caption": "Almaty’s Ascension Cathedral",
+        "alt": "Almaty’s Ascension Cathedral"
+      }
+    },
+    {
+      "id": "capital",
+      "title": "Alma-Ata and the making of a capital",
+      "text": "Verny became Alma-Ata in 1921 under Soviet rule. As a Soviet republican capital, the city accumulated institutions that served a territory much larger than its own streets and markets. Kazakhstan became independent in 1991, and Almaty was the country's first capital. The transfer of the capital in 1997 changed its administrative role, while the museums and other cultural institutions built up over time remained part of its public life.",
+      "more": [
+        "The Central State Museum is a useful place to connect this political chronology to longer histories. Its collections include steppe archaeology, household material and clothing. The museum itself occupies a building of the Soviet period. Consider the building and its holdings together: an institution assembled in one political period provides access to the lives of people across many earlier ones."
+      ],
+      "photo": {
+        "w": 637,
+        "h": 850,
+        "author": "Dauren Nabijan",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Kazakhstan_State_Museum.jpg",
+        "file": "history-almaty-2.jpg",
+        "caption": "Central State Museum in Almaty",
+        "alt": "Central State Museum in Almaty"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Almaty City Administration · City history",
+      "url": "https://www.gov.kz/org/almaty/activities/27965?lang=en"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Kazakh Tourism · Ascension Cathedral",
+      "url": "https://kazakhstan.travel/en/attractions/403"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Kazakh Tourism · Central State Museum",
+      "url": "https://kazakhstan.travel/en/attractions/410"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Almaty City Administration · City history",
+      "url": "https://www.gov.kz/org/almaty/activities/27965?lang=en"
+    },
+    {
+      "section": "walk",
+      "label": "Compare the history of Tashkent",
+      "url": "/hotels/asia/uz/Tashkent.html"
+    }
+  ],
+  "sources": [
+    [
+      "Almaty City Administration · City history",
+      "https://www.gov.kz/org/almaty/activities/27965?lang=en"
+    ],
+    [
+      "Kazakh Tourism · Ascension Cathedral",
+      "https://kazakhstan.travel/en/attractions/403"
+    ],
+    [
+      "Kazakh Tourism · Central State Museum",
+      "https://kazakhstan.travel/en/attractions/410"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Visit the park and cathedral together, then plan a separate stop for the museum. A view from higher ground puts those places in context."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Check the route between your accommodation and the park, museum and uphill stops. The gradient can matter as much as the distance."
+  },
+  "seoTitle": "Almaty history and travel guide",
+  "city": "Almaty",
+  "focus": "From Verny to an independent Kazakhstan’s first capital",
+  "photo": {
+    "w": 1200,
+    "h": 800,
+    "author": "Dauren Nabijan",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Almaty_K%C3%B6k_T%C3%B6be.jpg",
+    "file": "history-almaty-0.jpg",
+    "caption": "Almaty seen from Kök Töbe hill",
+    "alt": "Almaty seen from Kök Töbe hill"
+  }
+}

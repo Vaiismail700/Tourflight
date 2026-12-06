@@ -62,11 +62,34 @@
   "chapters": [
     {
       "title": "The city that took shape around new dynasties",
-      "text": "The Mosque of Ibn Tulun predates the Fatimid foundation of Cairo in the tenth century. Al-Azhar and the old gates tell later parts of the story, as rulers added religious and civic institutions to a dense trading city. By the fourteenth century, Cairo was a major centre of the Islamic world. Walk a single district carefully and look at the relationship between the markets, monuments and narrow connecting streets."
+      "text": "The Mosque of Ibn Tulun predates the Fatimid foundation of Cairo in the tenth century. Al-Azhar and the old gates tell later parts of the story, as rulers added religious and civic institutions to a dense trading city. By the fourteenth century, Cairo was a major centre of the Islamic world. Walk a single district carefully and look at the relationship between the markets, monuments and narrow connecting streets.",
+      "photo": {
+        "file": "cairo.jpg",
+        "w": 1200,
+        "h": 655,
+        "caption": "The courtyard and arcades of the Mosque of Ibn Tulun, Cairo",
+        "alt": "The courtyard and arcades of the Mosque of Ibn Tulun, Cairo",
+        "author": "Berthold Werner",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kairo_Ibn_Tulun_Moschee_BW_4.jpg",
+        "context": true
+      }
     },
     {
       "title": "Giza belongs to a much older chronology",
-      "text": "The pyramids sit on the plateau across the Nile with a different relationship to the landscape. Seeing Cairo’s older neighbourhoods and the pyramid complex on separate days keeps those timelines distinct. Mena House is useful for a Giza-centred itinerary; choose a different daily route if the Islamic city is why you came."
+      "text": "The pyramids sit on the plateau across the Nile with a different relationship to the landscape. Seeing Cairo’s older neighbourhoods and the pyramid complex on separate days keeps those timelines distinct. Mena House is useful for a Giza-centred itinerary; choose a different daily route if the Islamic city is why you came.",
+      "photo": {
+        "file": "history-cairo-2.jpg",
+        "w": 960,
+        "h": 400,
+        "author": "KennyOMG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg",
+        "caption": "Giza pyramid complex",
+        "alt": "Giza pyramid complex"
+      }
     }
   ],
   "explore": [
@@ -88,7 +111,7 @@
     {
       "section": "chapter-1",
       "label": "Continue south with the guide to ancient Thebes and Luxor",
-      "url": "/seo/hotels/africa/eg/Luxor.html"
+      "url": "/hotels/africa/eg/Luxor.html"
     }
   ]
 }

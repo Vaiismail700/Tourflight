@@ -9,11 +9,33 @@
   "chapters": [
     {
       "title": "The colonial civic centre",
-      "text": "The Central Post Office and the nearby cathedral form one of the clearest surviving parts of the French-era plan. The post office was built for communications and public access, so the large interior and visible service fittings still help a visitor picture what the building did. Farther down Dong Khoi, theatres and hotels grew around roads developed for a different pattern of traffic than the city has now."
+      "text": "The Central Post Office and the nearby cathedral form one of the clearest surviving parts of the French-era plan. The post office was built for communications and public access, so the large interior and visible service fittings still help a visitor picture what the building did. Farther down Dong Khoi, theatres and hotels grew around roads developed for a different pattern of traffic than the city has now.",
+      "photo": {
+        "file": "ho-chi-minh-city.jpg",
+        "w": 1200,
+        "h": 800,
+        "caption": "Saigon Central Post Office in Ho Chi Minh City",
+        "alt": "Saigon Central Post Office in Ho Chi Minh City",
+        "author": "Kevin Rutherford",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Saigon_Central_Post_Office_(52681461470).jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
     },
     {
       "title": "The twentieth-century political city",
-      "text": "Reunification Palace belongs to the later story of South Vietnam and the end of the war in 1975. Visiting it after the post office makes clear how the city’s political centre used a different architectural language in the twentieth century. The nearby hotel streets offer a commercial counterpart: buildings such as the Rex continued to change use as the city and its visitors changed."
+      "text": "Reunification Palace belongs to the later story of South Vietnam and the end of the war in 1975. Visiting it after the post office makes clear how the city’s political centre used a different architectural language in the twentieth century. The nearby hotel streets offer a commercial counterpart: buildings such as the Rex continued to change use as the city and its visitors changed.",
+      "photo": {
+        "file": "history-ho-chi-minh-city-2.jpg",
+        "w": 960,
+        "h": 640,
+        "author": "Balon Greyjoy",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:20190923_Independence_Palace-10.jpg",
+        "caption": "Independence Palace",
+        "alt": "Independence Palace"
+      }
     }
   ],
   "walk": {
@@ -79,7 +101,7 @@
     {
       "section": "walk",
       "label": "Compare Hanoi’s old trading streets and former imperial citadel",
-      "url": "/seo/hotels/asia/vn/Hanoi.html"
+      "url": "/hotels/asia/vn/Hanoi.html"
     }
   ]
 }

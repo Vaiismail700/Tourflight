@@ -9,11 +9,33 @@
   "chapters": [
     {
       "title": "The depot and the expanding town",
-      "text": "The Uganda Railway reached the site in 1899, and Nairobi became a railway headquarters soon afterward. A depot needed workers, workshops and residential areas as well as tracks. The growing colonial town was therefore shaped by labour and administration as much as by travel. The route between the station and other early civic addresses makes it possible to see how separate functions helped the city grow."
+      "text": "The Uganda Railway reached the site in 1899, and Nairobi became a railway headquarters soon afterward. A depot needed workers, workshops and residential areas as well as tracks. The growing colonial town was therefore shaped by labour and administration as much as by travel. The route between the station and other early civic addresses makes it possible to see how separate functions helped the city grow.",
+      "photo": {
+        "file": "history-nairobi-1.jpg",
+        "w": 960,
+        "h": 618,
+        "author": "Stephenwanjau",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Locomotive_87_KUR,_Karamoja.jpg",
+        "caption": "The Karamoja locomotive at Nairobi Railway Museum",
+        "alt": "The Karamoja locomotive at Nairobi Railway Museum"
+      }
     },
     {
       "title": "A museum as a sign of permanent civic life",
-      "text": "The natural history society behind the National Museum began collecting in 1910. The museum building on Museum Hill opened in 1930. That history belongs to a Nairobi that had moved beyond the role of supporting a railway. On a visit, the collections can give the city and region a longer perspective than the colonial origin story of the downtown streets alone."
+      "text": "The natural history society behind the National Museum began collecting in 1910. The museum building on Museum Hill opened in 1930. That history belongs to a Nairobi that had moved beyond the role of supporting a railway. On a visit, the collections can give the city and region a longer perspective than the colonial origin story of the downtown streets alone.",
+      "photo": {
+        "file": "nairobi.jpg",
+        "w": 1200,
+        "h": 675,
+        "caption": "Nairobi National Museum on Museum Hill",
+        "alt": "Nairobi National Museum on Museum Hill",
+        "author": "KeMang??",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_National_Museums_of_Kenya_-_Nairobi_02.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
     }
   ],
   "walk": {
@@ -83,7 +105,7 @@
     {
       "section": "walk",
       "label": "Continue to Cape Town for another port and museum itinerary",
-      "url": "/seo/hotels/africa/za/Cape%20Town.html"
+      "url": "/hotels/africa/za/Cape%20Town.html"
     }
   ]
 }

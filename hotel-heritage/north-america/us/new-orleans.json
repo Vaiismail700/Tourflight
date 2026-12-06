@@ -1,0 +1,139 @@
+{
+  "heading": "New Orleans",
+  "historyTitle": "The Mississippi port, Spanish rebuilding and Congo Square",
+  "summary": "Follow New Orleans through its French and Spanish periods, the Louisiana Purchase, the port economy and the history of Congo Square.",
+  "revised": "2026-12-06",
+  "history": [
+    "Follow New Orleans through its French and Spanish periods, the Louisiana Purchase, the port economy and the history of Congo Square."
+  ],
+  "chapters": [
+    {
+      "id": "bend",
+      "title": "A port at a bend in the Mississippi",
+      "text": "The French settlement of New Orleans was founded in 1718, near a bend in the Mississippi. Indigenous people already used and knew the waterways of the region. A European colonial town at this location could serve ships and the interior trade of the river, but the low delta landscape made drainage and flooding repeating concerns. Look at the street grid and the river together: the reasons to settle here are closely linked to the reasons the city needed to manage water.",
+      "more": [
+        "The early colonial centre was in what is now the French Quarter. It provided a relationship between civic and religious buildings, a public square and access to the river. It was a compact place of administration and commerce before it became the historical district that most visitors know."
+      ],
+      "photo": {
+        "file": "history-new-orleans-1.jpg",
+        "w": 554,
+        "h": 820,
+        "author": "Andrew rodden",
+        "source": "https://commons.wikimedia.org/wiki/File:Jackson_Square,_French_Quarter.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "alt": "Jackson Square in the French Quarter, New Orleans",
+        "caption": "Jackson Square in the French Quarter, New Orleans",
+        "context": true
+      }
+    },
+    {
+      "id": "spanish",
+      "title": "Spanish rule, rebuilding and the 1803 transfer",
+      "text": "Despite its present name, the French Quarter preserves an important Spanish-era building history. Fires in 1788 and 1794 damaged much of the city, and later rebuilding shaped the materials and forms that survive. The name of a district and the date of its visible buildings are different kinds of historical information. Jackson Square is a helpful point from which to see how later buildings occupy an earlier public layout.",
+      "more": [
+        "Louisiana returned to French control before transfer to the United States in 1803 under the Louisiana Purchase. A change of sovereignty did not immediately remove existing languages, laws, religious traditions or commerce. The city grew through their coexistence and contest rather than starting again with every transfer of power.",
+        "The 1815 Battle of New Orleans took place in the wider region at Chalmette, downstream of the French Quarter. Its location is a useful correction to the assumption that the name of a battle identifies a downtown site. By then Louisiana had become a state. Control of approaches along the Mississippi mattered to a new state just as the river’s commercial and defensive geography had mattered under earlier governments."
+      ],
+      "photo": {
+        "file": "history-new-orleans-1.jpg",
+        "w": 554,
+        "h": 820,
+        "author": "Andrew rodden",
+        "source": "https://commons.wikimedia.org/wiki/File:Jackson_Square,_French_Quarter.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "alt": "Jackson Square in the French Quarter, New Orleans",
+        "caption": "Jackson Square in the French Quarter, New Orleans"
+      }
+    },
+    {
+      "id": "congo",
+      "title": "Enslavement, cultural life and the memory of Congo Square",
+      "text": "The port’s prosperity depended in part on enslavement and on the movement and sale of enslaved people. Congo Square, just outside the earlier built-up area, preserves a different record of the people who lived within that system. Its National Register documentation describes gatherings connected with music, dance and trade among people of African descent. A square can carry that history even when it does not contain a grand port building.",
+      "more": [
+        "New Orleans’ cultural life did not arise only in official buildings in the Quarter. It grew through communities whose work and public gatherings were constrained by unequal laws. Later experiences, including the disaster and displacement associated with Hurricane Katrina in 2005, show that people in different neighbourhoods also experienced water and rebuilding differently. Keep the old port, Congo Square and present-day neighbourhoods distinct when reading those layers."
+      ],
+      "photo": {
+        "file": "history-new-orleans-1.jpg",
+        "w": 554,
+        "h": 820,
+        "author": "Andrew rodden",
+        "source": "https://commons.wikimedia.org/wiki/File:Jackson_Square,_French_Quarter.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "alt": "Jackson Square in the French Quarter, New Orleans",
+        "caption": "Jackson Square in the French Quarter, New Orleans",
+        "context": true
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "City of New Orleans · History and urban development",
+      "url": "https://www.epa.gov/system/files/documents/2022-01/city-of-new-orleans-hazard-mitigation-plan-2015.pdf#page=20"
+    },
+    {
+      "section": "chapter-1",
+      "label": "City of New Orleans · History and urban development",
+      "url": "https://www.epa.gov/system/files/documents/2022-01/city-of-new-orleans-hazard-mitigation-plan-2015.pdf#page=20"
+    },
+    {
+      "section": "chapter-2",
+      "label": "U.S. National Park Service · Congo Square National Register documentation",
+      "url": "https://npgallery.nps.gov/GetAsset/d6f38269-6631-4996-a48f-bf08ca4fc572#page=5"
+    },
+    {
+      "section": "chapter-2",
+      "label": "City of New Orleans · History and urban development",
+      "url": "https://www.epa.gov/system/files/documents/2022-01/city-of-new-orleans-hazard-mitigation-plan-2015.pdf#page=20"
+    },
+    {
+      "section": "walk",
+      "label": "Read about Mexico City",
+      "url": "/hotels/north-america/mx/Mexico%20City.html"
+    },
+    {
+      "section": "chapter-1",
+      "label": "U.S. National Park Service · Chalmette history and the 1815 battle",
+      "url": "https://irma.nps.gov/DataStore/FileSource/Get/2285308?filename=J20210419-KOA_Malus_Beauregard_HSR_Final_2021.pdf#page=71"
+    }
+  ],
+  "sources": [
+    [
+      "City of New Orleans · History and urban development",
+      "https://www.epa.gov/system/files/documents/2022-01/city-of-new-orleans-hazard-mitigation-plan-2015.pdf#page=20"
+    ],
+    [
+      "U.S. National Park Service · Congo Square National Register documentation",
+      "https://npgallery.nps.gov/GetAsset/d6f38269-6631-4996-a48f-bf08ca4fc572#page=5"
+    ],
+    [
+      "U.S. National Park Service · Chalmette history and the 1815 battle",
+      "https://irma.nps.gov/DataStore/FileSource/Get/2285308?filename=J20210419-KOA_Malus_Beauregard_HSR_Final_2021.pdf#page=71"
+    ]
+  ],
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Choose the places that represent the periods you want to explore, and check access with the specific venue."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "Use the hotel directory to choose a base near the visits you have planned."
+  },
+  "city": "New Orleans, Louisiana",
+  "focus": "The Mississippi port, Spanish rebuilding and Congo Square",
+  "photo": {
+    "file": "history-new-orleans-1.jpg",
+    "w": 554,
+    "h": 820,
+    "author": "Andrew rodden",
+    "source": "https://commons.wikimedia.org/wiki/File:Jackson_Square,_French_Quarter.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Jackson Square in the French Quarter, New Orleans",
+    "caption": "Jackson Square in the French Quarter, New Orleans"
+  }
+}

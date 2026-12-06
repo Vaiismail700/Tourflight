@@ -1,0 +1,133 @@
+{
+  "heading": "Yerevan",
+  "historyTitle": "Erebuni, Erivan and the making of a capital",
+  "summary": "Explore Yerevan from the dated Erebuni inscription through changes of rule to Tamanyan’s plan and Republic Square.",
+  "history": [
+    "Explore Yerevan from the dated Erebuni inscription through changes of rule to Tamanyan’s plan and Republic Square."
+  ],
+  "chapters": [
+    {
+      "id": "erebuni",
+      "title": "An Urartian fortress before the modern capital",
+      "text": "In 782 BCE King Argishti I established Erebuni, a fortified centre on a hill now within southeastern Yerevan. His cuneiform inscription is unusually specific evidence for a building project. It gives a ruler’s name and a date. It also tells us more about the founding of a fortress than about the boundaries of the present city. The hill, storage facilities and defensible position belonged to a kingdom with centres elsewhere in the Armenian Highlands.",
+      "more": [
+        "Begin at the archaeological site and museum. The modern city gives an impression of one continuous built-up area, but the fortress is easier to read as a separate vantage point with a distinct purpose. From there the link between defence, control of the surrounding plain and the organisation of supplies becomes visible. Later urban Yerevan grew around other routes and institutions."
+      ],
+      "photo": {
+        "file": "history-yerevan-1.jpg",
+        "w": 960,
+        "h": 721,
+        "author": "Armen888",
+        "source": "https://commons.wikimedia.org/wiki/File:Erebuni_fortress_in_Armenia.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "Remains of Erebuni Fortress in Yerevan",
+        "alt": "Remains of Erebuni Fortress in Yerevan"
+      }
+    },
+    {
+      "id": "erivan",
+      "title": "Erivan, the earthquake and changes of rule",
+      "text": "Older records often call the city Erivan. Between the medieval and modern periods, control changed repeatedly, including between Ottoman and Iranian authorities. The city's own chronology records a severe earthquake in 1679. A written description of the earlier settlement cannot always be matched to visible buildings after that degree of damage and rebuilding. Sources about the fortress, trade and population make more sense when read for their particular century.",
+      "more": [
+        "Russian forces captured the fortress in 1827 during the Russo-Persian war. The change of rule and later administrative institutions produced another urban layer. Rather than trying to find every earlier landmark on today's streets, look for names in documents and check where the old fortress, river crossings and later administrative squares lay in relation to one another.",
+        "At the Blue Mosque a different inscription supplements the record of Erivan. The city’s heritage entry dates the mosque to 1765–66 and names Hussein Ali Khan as its patron. Its enclosed courtyard and worship space make the Persian-period city visible in a way that military accounts of the fortress cannot. Seeing it between the archaeological visit and Soviet-era central squares adds a surviving place of worship to an itinerary otherwise dominated by the changes of rulers."
+      ],
+      "photo": {
+        "file": "history-yerevan-1.jpg",
+        "w": 960,
+        "h": 721,
+        "author": "Armen888",
+        "source": "https://commons.wikimedia.org/wiki/File:Erebuni_fortress_in_Armenia.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "Remains of Erebuni Fortress in Yerevan",
+        "alt": "Remains of Erebuni Fortress in Yerevan",
+        "context": true
+      }
+    },
+    {
+      "id": "twentyth",
+      "title": "The 1924 plan and Republic Square",
+      "text": "Yerevan became the capital of the First Republic of Armenia in 1918. Under Soviet rule, Alexander Tamanyan's 1924 master plan reworked the small city into a capital with broad planned spaces. The area of Republic Square had connections to an earlier Persian-period square and to a later square of the Russian period. The new design worked on land that already had a civic history rather than placing the centre on an empty map.",
+      "more": [
+        "Look at Republic Square and the approach to it separately from a visit to Erebuni. The shape of the square, its stone buildings and street connections show the priorities of a modern administration, while the fortress shows a very different organisation of land and authority. After Armenia became independent in 1991, the square continued to be a site of public life under a new political order."
+      ],
+      "photo": {
+        "file": "history-yerevan-2.jpg",
+        "w": 960,
+        "h": 638,
+        "author": "Vyacheslav Argenberg",
+        "source": "https://commons.wikimedia.org/wiki/File:Yerevan,_Government_House_of_Armenia,_Republic_Square_of_Yerevan,_Armenia.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "caption": "The Armenian Government House at Republic Square, Yerevan",
+        "alt": "The Armenian Government House at Republic Square, Yerevan"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Visit Yerevan · Chronology and Erebuni inscription",
+      "url": "https://www.visityerevan.am/browse/yerevan-yerevan-chronology/en/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Yerevan · Chronology and Erebuni inscription",
+      "url": "https://www.visityerevan.am/browse/yerevan-yerevan-chronology/en/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Yerevan · Tamanyan’s 1924 plan and earlier squares",
+      "url": "https://visityerevan.am/places/details/349/en/"
+    },
+    {
+      "section": "walk",
+      "label": "Read the history of Kabul",
+      "url": "/hotels/asia/af/Kabul.html"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Yerevan · Blue Mosque and its inscription",
+      "url": "https://www.visityerevan.am/places/details/251/en/"
+    }
+  ],
+  "sources": [
+    [
+      "Visit Yerevan · Chronology and Erebuni inscription",
+      "https://www.visityerevan.am/browse/yerevan-yerevan-chronology/en/"
+    ],
+    [
+      "Visit Yerevan · Tamanyan’s 1924 plan and earlier squares",
+      "https://visityerevan.am/places/details/349/en/"
+    ],
+    [
+      "Visit Yerevan · Blue Mosque and its inscription",
+      "https://www.visityerevan.am/places/details/251/en/"
+    ]
+  ],
+  "revised": "2026-12-06",
+  "hotels": [],
+  "walk": {
+    "title": "Planning your visit",
+    "text": "Plan by period and location. Allow separate time for landmarks outside the central streets."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "Choose accommodation around the journeys you plan to make from the town."
+  },
+  "city": "Yerevan",
+  "focus": "Erebuni, Erivan and the making of a capital",
+  "photo": {
+    "file": "history-yerevan-1.jpg",
+    "w": 960,
+    "h": 721,
+    "author": "Armen888",
+    "source": "https://commons.wikimedia.org/wiki/File:Erebuni_fortress_in_Armenia.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "Remains of Erebuni Fortress in Yerevan",
+    "alt": "Remains of Erebuni Fortress in Yerevan"
+  }
+}

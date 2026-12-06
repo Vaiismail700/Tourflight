@@ -1,0 +1,155 @@
+{
+  "heading": "Florence",
+  "historyTitle": "The Arno, the cathedral and the Medici court",
+  "summary": "Follow Florence’s history from the merchant commune and Brunelleschi’s dome to the Uffizi, Vasari Corridor and Pitti Palace.",
+  "history": [
+    "Follow Florence’s history from the merchant commune and Brunelleschi’s dome to the Uffizi, Vasari Corridor and Pitti Palace."
+  ],
+  "chapters": [
+    {
+      "id": "commune",
+      "title": "Arno crossings and the merchant commune",
+      "text": "Florence grew at a crossing of the Arno. The Roman street plan can still be traced near the city centre, although the standing buildings are mostly later. In the medieval commune, cloth manufacture, banking and trade helped sustain groups that exercised political power through the city’s institutions. The area around Palazzo Vecchio was part of that civic life. The square in front provided a public setting for the government of a wealthy and often divided city.",
+      "more": [
+        "Begin in Piazza della Signoria and walk to the Arno. The route crosses commercial streets before it reaches the river. This short distance helps explain how political power, workshops and long-distance trade could become closely connected in the same city. Ponte Vecchio preserves the link between a crossing and the sale of goods along it."
+      ],
+      "photo": {
+        "w": 789,
+        "h": 850,
+        "author": "Francesco Bini",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Piazza_della_signoria,_palazzo_vecchio,_veduta_01.jpg",
+        "file": "history-florence-0.jpg",
+        "caption": "Palazzo Vecchio in Florence",
+        "alt": "Palazzo Vecchio in Florence"
+      }
+    },
+    {
+      "id": "dome",
+      "title": "Brunelleschi and the cathedral dome",
+      "text": "The cathedral of Santa Maria del Fiore developed across several generations. By the fifteenth century the builders faced the problem of roofing a very broad crossing. Filippo Brunelleschi’s dome was built from 1420 to 1436. Its double shell and the methods used to raise and organise materials let the builders work at a scale that would otherwise have been difficult to achieve. The project depended on workshop knowledge and civic resources as much as on an individual design.",
+      "more": [
+        "See the dome first from the cathedral square, and then from the other side of the Arno. Up close the surrounding buildings make the structure hard to see as a whole. From farther away, its place in a skyline of towers and roofs makes the scale of the undertaking clear."
+      ],
+      "photo": {
+        "w": 1200,
+        "h": 803,
+        "author": "Gary Campbell-Hall",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg",
+        "file": "history-florence-1.jpg",
+        "caption": "Florence Cathedral and its dome",
+        "alt": "Florence Cathedral and its dome"
+      }
+    },
+    {
+      "id": "uffizi",
+      "title": "The Medici, government offices and the river corridor",
+      "text": "Under Cosimo I de’ Medici, buildings helped bind administration to the government of the duke. The Uffizi served as offices before it became associated with the public display of collections. In 1565 Giorgio Vasari designed an elevated corridor to connect the government palace with Pitti Palace across the Arno. It gave the ruling household a private passage above public streets and the shops of Ponte Vecchio.",
+      "more": [
+        "Follow the corridor’s route from the outside, beginning near Palazzo Vecchio and continuing along the river. Even without entering the passage, the relationship between civic space below and a route reserved for the court above is visible. The Uffizi collections belong to the history of patronage that developed around these same institutions."
+      ],
+      "photo": {
+        "w": 1133,
+        "h": 850,
+        "author": "Dror Feitelson",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Vasari_Corridor_and_Ponte_Vecchio,_Florence.jpg",
+        "file": "history-florence-2.jpg",
+        "caption": "The Vasari Corridor and Ponte Vecchio",
+        "alt": "The Vasari Corridor and Ponte Vecchio"
+      }
+    },
+    {
+      "id": "pitti",
+      "title": "Pitti Palace and the changing court on the south bank",
+      "text": "Across the river in Oltrarno, Pitti Palace became a residence of the Medici grand dukes and later of the Habsburg-Lorraine rulers. Its collections and interiors record the changing priorities of ruling households over centuries. The adjoining Boboli Gardens use the slope behind the palace to create avenues, terraces and views. This side of the river provides a chance to see the residential and garden spaces that supported a court whose public business took place on the other bank.",
+      "more": [
+        "Allow time between palace rooms and the garden paths. The municipal square and cathedral explain how the city assembled in public. The palace and gardens show where rulers housed collections, received visitors and shaped a less public setting for their lives."
+      ],
+      "photo": {
+        "w": 1200,
+        "h": 800,
+        "author": "Almaak",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Palazzo_Pitti_nel_tardo_pomeriggio.jpg",
+        "file": "history-florence-3.jpg",
+        "caption": "Pitti Palace on the south bank of the Arno",
+        "alt": "Pitti Palace on the south bank of the Arno"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Historic Centre of Florence",
+      "url": "https://whc.unesco.org/en/list/174/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Opera del Duomo · Brunelleschi’s dome",
+      "url": "https://duomo.firenze.it/en/discover/dome"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Uffizi Galleries · History of the Vasari Corridor",
+      "url": "https://www.uffizi.it/en/corridoio-vasariano/history"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Uffizi Galleries · History of Pitti Palace",
+      "url": "https://www.uffizi.it/en/pitti-palace/history"
+    },
+    {
+      "section": "walk",
+      "label": "Read how another Italian trading city grew in Venice",
+      "url": "/hotels/europe/it/Venice.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Historic Centre of Florence",
+      "https://whc.unesco.org/en/list/174/"
+    ],
+    [
+      "Opera del Duomo · Brunelleschi’s dome",
+      "https://duomo.firenze.it/en/discover/dome"
+    ],
+    [
+      "Uffizi Galleries · History of the Vasari Corridor",
+      "https://www.uffizi.it/en/corridoio-vasariano/history"
+    ],
+    [
+      "Uffizi Galleries · History of Pitti Palace",
+      "https://www.uffizi.it/en/pitti-palace/history"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Start in the cathedral and civic squares, then cross the Arno for Pitti Palace and the gardens of Oltrarno."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "From the historic centre the cathedral and Uffizi are close. Staying in Oltrarno brings the palace and gardens into a shorter walk."
+  },
+  "seoTitle": "Florence history and travel guide",
+  "city": "Florence",
+  "focus": "The Arno, the cathedral and the Medici court",
+  "photo": {
+    "w": 1200,
+    "h": 803,
+    "author": "Gary Campbell-Hall",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg",
+    "file": "history-florence-1.jpg",
+    "caption": "Florence Cathedral and its dome",
+    "alt": "Florence Cathedral and its dome"
+  }
+}

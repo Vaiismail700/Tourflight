@@ -61,11 +61,33 @@
   "chapters": [
     {
       "title": "Why At-Turaif looks over a valley",
-      "text": "At-Turaif was the seat of the First Saudi State, which lasted from 1727 to 1818. Salwa Palace and the nearby buildings were set on a rise above Wadi Hanifah. Mud brick was used at a large scale, while the ridge set the limits of the streets and courts. Seen from opposite the district, the terrain explains why the site could serve as both a seat of government and a community of houses."
+      "text": "At-Turaif was the seat of the First Saudi State, which lasted from 1727 to 1818. Salwa Palace and the nearby buildings were set on a rise above Wadi Hanifah. Mud brick was used at a large scale, while the ridge set the limits of the streets and courts. Seen from opposite the district, the terrain explains why the site could serve as both a seat of government and a community of houses.",
+      "photo": {
+        "file": "history-riyadh-1.jpg",
+        "w": 554,
+        "h": 820,
+        "author": "وكالة الأنباء السعودية",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D8%A3%D8%AD%D8%AF_%D8%A7%D9%84%D9%85%D9%85%D8%B1%D8%A7%D8%AA_%D8%A8%D8%AD%D9%8A_%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%81_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A_%D8%A8%D8%A7%D9%84%D8%AF%D8%B1%D8%B9%D9%8A%D8%A9.jpg",
+        "caption": "A narrow passage in the historic At-Turaif district of Diriyah",
+        "alt": "A narrow passage in the historic At-Turaif district of Diriyah"
+      }
     },
     {
       "title": "Why Riyadh and Diriyah tell different stories",
-      "text": "Al Masmak sits within the capital’s older centre and gives visitors a place to begin a separate account of Riyadh. The valley setting in Diriyah belongs to the earlier state. A day that gives both sites their own time makes the relationship easier to understand. Walk the streets around the fort before comparing their scale with the longer approaches and open ground around At-Turaif."
+      "text": "Al Masmak sits within the capital’s older centre and gives visitors a place to begin a separate account of Riyadh. The valley setting in Diriyah belongs to the earlier state. A day that gives both sites their own time makes the relationship easier to understand. Walk the streets around the fort before comparing their scale with the longer approaches and open ground around At-Turaif.",
+      "photo": {
+        "file": "riyadh.jpg",
+        "w": 1200,
+        "h": 798,
+        "caption": "The walls and towers of Al Masmak Fort, Riyadh",
+        "alt": "The walls and towers of Al Masmak Fort, Riyadh",
+        "author": "Francisco Anzola",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Masmak_Fort_(12753717253).jpg"
+      }
     }
   ],
   "explore": [
@@ -87,7 +109,7 @@
     {
       "section": "walk",
       "label": "Compare Riyadh’s inland heritage with the old port streets of Jeddah",
-      "url": "/seo/hotels/middle-east/sa/Jeddah.html"
+      "url": "/hotels/middle-east/sa/Jeddah.html"
     }
   ]
 }

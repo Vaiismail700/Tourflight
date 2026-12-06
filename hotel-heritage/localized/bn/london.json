@@ -1,5 +1,5 @@
 {
-  "original": "/seo/hotels/europe/gb/London.html",
+  "original": "/hotels/europe/gb/London.html",
   "aliases": [
     "London",
     "লন্ডন",
@@ -77,11 +77,11 @@
       {
         "section": "walk",
         "label": "প্যারিসের সেন নদীর হাঁটার বাংলা গাইড পড়ুন",
-        "url": "/seo/hotels/europe/fr/Paris.html"
+        "url": "/hotels/europe/fr/Paris.html"
       },
       {
         "section": "chapter-1",
-        "url": "/seo/hotels/history/savoy-strand/",
+        "url": "/hotels/history/savoy-strand/",
         "label": "দ্য স্যাভয় হোটেল ও স্ট্র্যান্ডের বিস্তারিত ইতিহাস পড়ুন"
       }
     ]

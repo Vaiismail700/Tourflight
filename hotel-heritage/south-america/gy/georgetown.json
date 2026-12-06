@@ -1,0 +1,147 @@
+{
+  "heading": "Georgetown",
+  "historyTitle": "The Demerara capital, the seawall and Stabroek Market",
+  "summary": "Read Georgetown through its Dutch and British names, the Kingston Seawall, Stabroek Market and independence in 1966.",
+  "history": [
+    "Read Georgetown through its Dutch and British names, the Kingston Seawall, Stabroek Market and independence in 1966."
+  ],
+  "chapters": [
+    {
+      "id": "demarara",
+      "title": "A capital moved towards the mouth of the Demerara",
+      "text": "Georgetown is on the Atlantic coast near the mouth of the Demerara River. Guyana’s National Trust traces the shift of the colonial centre from an earlier site upriver. In the late eighteenth century control changed among European powers, and the new capital developed near the shore. The Dutch name Stabroek survives in the name of the market. Georgetown became the official name under British rule in 1812.",
+      "more": [
+        "These names identify periods when officials and merchants reorganised colonial government and the port. They do not date the first settlement in the wider region, whose Indigenous history predates those decisions. The map of an earlier capital and the position of market streets in the newer one show why a centre closer to both ocean and river transport served a different purpose."
+      ],
+      "photo": {
+        "file": "history-georgetown-1.jpg",
+        "w": 960,
+        "h": 720,
+        "author": "John Cray",
+        "source": "https://commons.wikimedia.org/wiki/File:Stabroek_Market_Georgetown_Guyana.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "Stabroek Market in Georgetown, Guyana",
+        "alt": "Stabroek Market in Georgetown, Guyana",
+        "context": true
+      }
+    },
+    {
+      "id": "sea-wall",
+      "title": "Low land, drainage and the Kingston Seawall",
+      "text": "Georgetown’s coastal position required protection from the sea and ways to drain water inland. The National Trust dates completion of the Kingston Seawall to 1860. It was not the earliest attempt at coastal defence, but its survival makes one stage of the work visible. Looking at the seawall and then at canals and low streets provides a better sense of the town’s geography than relying solely on a view of historic buildings.",
+      "more": [
+        "This history also belongs to the people who maintained drainage and worked on the coast, not just those whose names appear on administrative plans. The organisation of labour and the plantation economy influenced the city, which developed alongside the wider history of slavery and its abolition in the British colonies. Infrastructure is part of this history of work, as well as a response to physical conditions.",
+        "The National Archives holds records relating to nineteenth-century arrivals under indenture. Those documents give particular names, ships and dates to a history that is often summarised only as a shift after emancipation. The capital’s market and port served a wider country being reshaped by plantation labour and migration. For a fuller account, compare the date of a surviving civic building with the kinds of workers and families recorded in the archives around the same time."
+      ],
+      "photo": {
+        "file": "history-georgetown-1.jpg",
+        "w": 960,
+        "h": 720,
+        "author": "John Cray",
+        "source": "https://commons.wikimedia.org/wiki/File:Stabroek_Market_Georgetown_Guyana.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "Stabroek Market in Georgetown, Guyana",
+        "alt": "Stabroek Market in Georgetown, Guyana",
+        "context": true
+      }
+    },
+    {
+      "id": "market",
+      "title": "Stabroek Market and the independent capital",
+      "text": "The present Stabroek Market opened in 1881 on land including a portion reclaimed from the Demerara. Its location shows how much commercial life depended on connections between river transport and people buying in town. The age of the market building is separate from the older Dutch name it preserves. Each provides a different clue to the history of the riverfront.",
+      "more": [
+        "Guyana became independent on 26 May 1966, with Georgetown as its capital. A route from the market towards the institutions of government offers a way to compare a nineteenth-century trading place with a city serving a new state. The waterfront, seawall and commercial streets reveal how the older urban functions continued alongside those political changes."
+      ],
+      "photo": {
+        "file": "history-georgetown-1.jpg",
+        "w": 960,
+        "h": 720,
+        "author": "John Cray",
+        "source": "https://commons.wikimedia.org/wiki/File:Stabroek_Market_Georgetown_Guyana.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "Stabroek Market in Georgetown, Guyana",
+        "alt": "Stabroek Market in Georgetown, Guyana"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "National Trust of Guyana · Historic Georgetown",
+      "url": "https://ntg.gov.gy/historic-georgetown/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "National Trust of Guyana · Kingston Seawall",
+      "url": "https://ntg.gov.gy/monument/kingston-seawall/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "National Trust of Guyana · Stabroek Market",
+      "url": "https://ntg.gov.gy/monument/stabroek-market/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Parliament of Guyana · Independence and parliamentary history",
+      "url": "https://www.parliament.gov.gy/about-parliament/history-of-parliament"
+    },
+    {
+      "section": "walk",
+      "label": "Read the history of Freetown",
+      "url": "/hotels/africa/sl/Freetown.html"
+    },
+    {
+      "section": "chapter-1",
+      "label": "National Archives of Guyana · Indentureship and arrival records",
+      "url": "https://nationalarchives.gov.gy/how-to-do-research/"
+    }
+  ],
+  "sources": [
+    [
+      "National Trust of Guyana · Historic Georgetown",
+      "https://ntg.gov.gy/historic-georgetown/"
+    ],
+    [
+      "National Trust of Guyana · Kingston Seawall",
+      "https://ntg.gov.gy/monument/kingston-seawall/"
+    ],
+    [
+      "National Trust of Guyana · Stabroek Market",
+      "https://ntg.gov.gy/monument/stabroek-market/"
+    ],
+    [
+      "Parliament of Guyana · Independence and parliamentary history",
+      "https://www.parliament.gov.gy/about-parliament/history-of-parliament"
+    ],
+    [
+      "National Archives of Guyana · Indentureship and arrival records",
+      "https://nationalarchives.gov.gy/how-to-do-research/"
+    ]
+  ],
+  "revised": "2026-12-06",
+  "hotels": [],
+  "walk": {
+    "title": "Planning your visit",
+    "text": "Plan by period and location. Allow separate time for landmarks outside the central streets."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "Choose accommodation around the journeys you plan to make from the town."
+  },
+  "city": "Georgetown",
+  "focus": "The Demerara capital, the seawall and Stabroek Market",
+  "photo": {
+    "file": "history-georgetown-1.jpg",
+    "w": 960,
+    "h": 720,
+    "author": "John Cray",
+    "source": "https://commons.wikimedia.org/wiki/File:Stabroek_Market_Georgetown_Guyana.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "Stabroek Market in Georgetown, Guyana",
+    "alt": "Stabroek Market in Georgetown, Guyana"
+  }
+}

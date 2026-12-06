@@ -1,0 +1,168 @@
+{
+  "heading": "Bruges",
+  "historyTitle": "The market, maritime trade and the golden age of painting",
+  "summary": "Read the history of Bruges through Markt and its belfry, the Hanseatic Quarter, Flemish painting and the Ten Wijngaerde beguinage.",
+  "history": [
+    "Read the history of Bruges through Markt and its belfry, the Hanseatic Quarter, Flemish painting and the Ten Wijngaerde beguinage."
+  ],
+  "chapters": [
+    {
+      "id": "belfry",
+      "title": "The market square and the belfry’s civic authority",
+      "text": "Bruges’ Markt was a trading space in the centre of a city that could reach the North Sea through waterways. Its belfry rose above the market halls. The tower and its bells served civic purposes, including announcing events to people far beyond the square. The halls below, the open space and the tower above formed a group that put trade and civic government within hearing and sight of each other.",
+      "more": [
+        "Stand in the market before walking towards Burg, where the institutions of local government occupy a different square. The distance between the two is small. Compare what each space needed to accommodate: buyers and sellers at Markt, and offices and ceremonial buildings at Burg."
+      ],
+      "photo": {
+        "w": 567,
+        "h": 850,
+        "author": "Adiel lo",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Brugge_Belfort_HDR.jpg",
+        "file": "history-bruges-0.jpg",
+        "caption": "The belfry and market halls in Bruges",
+        "alt": "The belfry and market halls in Bruges"
+      }
+    },
+    {
+      "id": "port",
+      "title": "Canals and the merchants of the Hanseatic Quarter",
+      "text": "Between the thirteenth and fifteenth centuries, Bruges connected northern trade networks with markets farther south and west. Merchants brought business customs, credit relationships and goods from many parts of Europe. Near today’s Jan van Eyckplein, channels once linked unloading points and trading houses. The city’s importance depended in part on access to the sea through the Zwin. Over time, changing navigation and shifting trade favoured other centres, including Antwerp.",
+      "more": [
+        "On foot around the Hanseatic Quarter, look at how streets meet the water. Some modern squares and lanes offer few hints that cargo used to pass nearby. The tourist office’s description of the district helps put back the missing relation between water access and the position of merchants’ buildings."
+      ],
+      "photo": {
+        "w": 1133,
+        "h": 850,
+        "author": "Chad K",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Jan-van-Eyckplein-view-from-canal.jpg",
+        "file": "history-bruges-1.jpg",
+        "caption": "Jan van Eyck Square from the canal",
+        "alt": "Jan van Eyck Square from the canal"
+      }
+    },
+    {
+      "id": "painters",
+      "title": "Fifteenth-century painting and its patrons",
+      "text": "The commercial wealth and courtly institutions of late medieval Bruges supported a demand for paintings. Artists such as Jan van Eyck and Hans Memling worked for patrons whose interests included devotion, public reputation and remembrance. Today the Groeningemuseum and Museum St John’s Hospital give different settings for seeing these works. The physical setting matters because a painting made for worship or commemoration answered a specific need at the time.",
+      "more": [
+        "Choose a few works and spend time with the museum records of who ordered them and where they were first displayed. Those details connect painting technique to the lives of merchants, religious organisations and families. The artwork becomes evidence of how prosperous people in the city put money and labour to use."
+      ],
+      "photo": {
+        "w": 567,
+        "h": 850,
+        "author": "Navy8300",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Brugge_-_Dijver_12_-Voormalig_poortgebouw_van_de_proosdij_van_Onze-Lieve-Vrouw,_heden_ingang_van_het_Groeningemuseum_-_82339.jpg",
+        "file": "history-bruges-2.jpg",
+        "caption": "The entrance to the Groeningemuseum",
+        "alt": "The entrance to the Groeningemuseum"
+      }
+    },
+    {
+      "id": "beguinage",
+      "title": "The beguinage and women’s communal life",
+      "text": "The Bruges beguinage was founded in 1245. It belonged to a tradition in which women could share a religious way of life and a community, with an arrangement distinct from permanent monastic vows. The enclosed green and the rows of houses show how dwellings and communal space could sit together in a separate precinct. The buildings have changed over time, and later religious use contributed to the site’s continuity.",
+      "more": [
+        "Walk along the public route near the entrance and consider how the group of houses is set away from commercial streets. The deliberate quiet is part of the experience. Respect posted access limits and compare the space with Markt, where the sound of bells and the visibility of crowds mattered to civic life."
+      ],
+      "photo": {
+        "w": 1200,
+        "h": 800,
+        "author": "Joseolgon",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Beguinage_of_Brugge.jpg",
+        "file": "history-bruges-3.jpg",
+        "caption": "The Ten Wijngaerde beguinage in Bruges",
+        "alt": "The Ten Wijngaerde beguinage in Bruges"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Visit Bruges · The Belfry",
+      "url": "https://www.visitbruges.be/en/things-to-do/culture-and-heritage/belfort-belfry"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Bruges · Hanseatic Quarter",
+      "url": "https://www.visitbruges.be/en/things-to-do/sights/hanseatic-quarter"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Bruges · History of the city",
+      "url": "https://www.visitbruges.be/en/things-to-do/about-bruges/history"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Bruges · Flemish Primitives in Bruges",
+      "url": "https://www.visitbruges.be/en/things-to-do/sights/flemish-primitives"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Visit Bruges · The Beguinage",
+      "url": "https://www.visitbruges.be/en/things-to-do/culture-and-heritage/begijnhof-beguinage"
+    },
+    {
+      "section": "walk",
+      "label": "Follow the history of trade and canals in Amsterdam",
+      "url": "/hotels/europe/nl/Amsterdam.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Historic Centre of Brugge",
+      "https://whc.unesco.org/en/list/996/"
+    ],
+    [
+      "Visit Bruges · The Belfry",
+      "https://www.visitbruges.be/en/things-to-do/culture-and-heritage/belfort-belfry"
+    ],
+    [
+      "Visit Bruges · Hanseatic Quarter",
+      "https://www.visitbruges.be/en/things-to-do/sights/hanseatic-quarter"
+    ],
+    [
+      "Visit Bruges · History of the city",
+      "https://www.visitbruges.be/en/things-to-do/about-bruges/history"
+    ],
+    [
+      "Visit Bruges · Flemish Primitives in Bruges",
+      "https://www.visitbruges.be/en/things-to-do/sights/flemish-primitives"
+    ],
+    [
+      "Visit Bruges · The Beguinage",
+      "https://www.visitbruges.be/en/things-to-do/culture-and-heritage/begijnhof-beguinage"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Combine Markt and Burg with the old port area, and leave a second walk for the museum and beguinage."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Central accommodation shortens walks to Markt. If arriving by rail, check the route over cobbled streets from the station or bus stop."
+  },
+  "seoTitle": "Bruges history and travel guide",
+  "city": "Bruges",
+  "focus": "The market, maritime trade and the golden age of painting",
+  "photo": {
+    "w": 567,
+    "h": 850,
+    "author": "Adiel lo",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brugge_Belfort_HDR.jpg",
+    "file": "history-bruges-0.jpg",
+    "caption": "The belfry and market halls in Bruges",
+    "alt": "The belfry and market halls in Bruges"
+  }
+}

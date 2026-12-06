@@ -1,0 +1,128 @@
+{
+  "heading": "Alexandria",
+  "summary": "Read Alexandria from its founding in 331 BCE through the Roman city and the harbour fort of Qaitbay.",
+  "historyTitle": "From Ptolemaic harbour to Kom el-Dikka and Qaitbay",
+  "history": [
+    "Read Alexandria from its founding in 331 BCE through the Roman city and the harbour fort of Qaitbay."
+  ],
+  "chapters": [
+    {
+      "id": "foundation",
+      "title": "Alexander’s city and the Ptolemaic Mediterranean",
+      "text": "Alexander founded Alexandria in 331 BCE on Egypt’s Mediterranean coast. Under the Ptolemies it became a royal capital, a harbour and a place of scholarship connected to the eastern Mediterranean. Those functions depended on one another. Ships linked the city to supplies, visitors and commercial traffic, while royal institutions and patronage attracted scholars and workers. The name of the city’s founder is therefore only a starting point.",
+      "more": [
+        "The ancient library and lighthouse are part of accounts of Alexandria at its height, but neither can simply be read off the modern city as an intact surviving building. Examine the shore and the museum collections as records of different things. The harbour geography helps explain why a lighthouse mattered; inscriptions, objects and excavation help explain the city that used it."
+      ],
+      "photo": {
+        "file": "history-alexandria-1.jpg",
+        "w": 960,
+        "h": 640,
+        "author": "Osama Awny",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Citadel_of_Qaitbay_-_Sea_View.jpg",
+        "caption": "The Citadel of Qaitbay from the sea in Alexandria",
+        "alt": "The Citadel of Qaitbay from the sea in Alexandria",
+        "context": true
+      }
+    },
+    {
+      "id": "roman",
+      "title": "Kom el-Dikka and daily life in a Roman and Byzantine city",
+      "text": "Kom el-Dikka preserves a residential and civic quarter from the Roman and Byzantine periods. Egypt’s antiquities ministry identifies an odeon, baths and other evidence of institutional and domestic life. This is a different picture from that of the royal capital at its founding. The buildings show how people attended public activities, lived and made use of spaces within the city much later.",
+      "more": [
+        "The quarter lies in the modern city, making it possible to see how ruins of ordinary urban institutions sit beneath a much later pattern of streets. Give the archaeological site time of its own. A visit based only on the lighthouse and the waterfront would miss the long history of inhabitants living away from the most famous monuments."
+      ],
+      "photo": {
+        "file": "history-alexandria-1.jpg",
+        "w": 960,
+        "h": 640,
+        "author": "Osama Awny",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Citadel_of_Qaitbay_-_Sea_View.jpg",
+        "caption": "The Citadel of Qaitbay from the sea in Alexandria",
+        "alt": "The Citadel of Qaitbay from the sea in Alexandria",
+        "context": true
+      }
+    },
+    {
+      "id": "qaitbay",
+      "title": "Qaitbay’s fort and a harbour that remained strategic",
+      "text": "The Mamluk sultan Qaitbay built his fort in the late fifteenth century at the site of the earlier lighthouse. The two structures did not perform the same task. One was a guide to ships approaching the coast. The fort used the position to defend the entrance and watch movement across its waters. The change of structures therefore offers a particularly clear instance of successive rulers adapting a prominent location for their own needs.",
+      "more": [
+        "A visit to the fort can show the position of the harbour’s entrance but should not replace a visit to Kom el-Dikka or to the city’s collections. These places preserve different records: navigation and defence on the coast, later urban institutions inland, and objects that help place Alexandria within the wider Mediterranean."
+      ],
+      "photo": {
+        "file": "history-alexandria-1.jpg",
+        "w": 960,
+        "h": 640,
+        "author": "Osama Awny",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Citadel_of_Qaitbay_-_Sea_View.jpg",
+        "caption": "The Citadel of Qaitbay from the sea in Alexandria",
+        "alt": "The Citadel of Qaitbay from the sea in Alexandria"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Egyptian Ministry of Tourism and Antiquities · Alexandria",
+      "url": "https://egymonuments.gov.eg/en/collections/alexandria"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Egyptian Ministry of Tourism and Antiquities · Kom el-Dikka",
+      "url": "https://egymonuments.gov.eg/archaeological-sites/kom-el-dikka/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Egyptian Ministry of Tourism and Antiquities · Qaitbay Fort",
+      "url": "https://egymonuments.gov.eg/monuments/qaitbay-fort/"
+    },
+    {
+      "section": "walk",
+      "label": "Read the history of Cairo",
+      "url": "/hotels/africa/eg/Cairo.html"
+    }
+  ],
+  "sources": [
+    [
+      "Egyptian Ministry of Tourism and Antiquities · Alexandria",
+      "https://egymonuments.gov.eg/en/collections/alexandria"
+    ],
+    [
+      "Egyptian Ministry of Tourism and Antiquities · Kom el-Dikka",
+      "https://egymonuments.gov.eg/archaeological-sites/kom-el-dikka/"
+    ],
+    [
+      "Egyptian Ministry of Tourism and Antiquities · Qaitbay Fort",
+      "https://egymonuments.gov.eg/monuments/qaitbay-fort/"
+    ]
+  ],
+  "revised": "2026-12-06",
+  "hotels": [],
+  "walk": {
+    "title": "Visiting the historical sites",
+    "text": "Allow separate time for the archaeological, waterfront and civic parts of your route."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "Choose a hotel with easy access to your first visit."
+  },
+  "city": "Alexandria",
+  "focus": "From Ptolemaic harbour to Kom el-Dikka and Qaitbay",
+  "photo": {
+    "file": "history-alexandria-1.jpg",
+    "w": 960,
+    "h": 640,
+    "author": "Osama Awny",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Citadel_of_Qaitbay_-_Sea_View.jpg",
+    "caption": "The Citadel of Qaitbay from the sea in Alexandria",
+    "alt": "The Citadel of Qaitbay from the sea in Alexandria"
+  }
+}

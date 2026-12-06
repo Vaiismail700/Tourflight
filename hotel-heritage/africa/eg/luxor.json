@@ -9,11 +9,33 @@
   "chapters": [
     {
       "title": "A capital and a centre of worship",
-      "text": "Ancient Thebes was a royal centre during the Middle and New Kingdoms. Karnak grew as a complex dedicated above all to Amun, expanded by generations of rulers. Luxor Temple occupied a different place in the city’s religious life. A visit to both is more rewarding when one looks at how different halls, courts and approaches were added instead of expecting one vast building from one moment."
+      "text": "Ancient Thebes was a royal centre during the Middle and New Kingdoms. Karnak grew as a complex dedicated above all to Amun, expanded by generations of rulers. Luxor Temple occupied a different place in the city’s religious life. A visit to both is more rewarding when one looks at how different halls, courts and approaches were added instead of expecting one vast building from one moment.",
+      "photo": {
+        "file": "luxor.jpg",
+        "w": 1200,
+        "h": 803,
+        "caption": "Luxor Temple in the evening",
+        "alt": "Luxor Temple in the evening",
+        "author": "Holger Uwe Schmitt",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:1550_bis_1070_v._Chr._ca._wurde_der_Tempel_von_Luxor_erbaut._01.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "title": "Across the river for the necropolis",
-      "text": "The west-bank valleys and temples show the work involved in commemorating royalty and elites. The Valley of the Kings and the wider archaeological area offer a different environment from the east-bank temples. Allow travel between sites and give close attention to the architecture and landscape around the tombs. The division between the two banks gives a structure to a trip that can otherwise become a rush between famous names."
+      "text": "The west-bank valleys and temples show the work involved in commemorating royalty and elites. The Valley of the Kings and the wider archaeological area offer a different environment from the east-bank temples. Allow travel between sites and give close attention to the architecture and landscape around the tombs. The division between the two banks gives a structure to a trip that can otherwise become a rush between famous names.",
+      "photo": {
+        "file": "history-luxor-2.jpg",
+        "w": 860,
+        "h": 605,
+        "author": "Fotograf/Photographer: Peter J. Bubenik (1995)",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Luxor,_Tal_der_K%C3%B6nige_(1995,_860x605).jpg",
+        "caption": "Valley of the Kings",
+        "alt": "Valley of the Kings"
+      }
     }
   ],
   "walk": {
@@ -79,7 +101,7 @@
     {
       "section": "chapter-1",
       "label": "Compare the Theban monuments with Historic Cairo and Giza",
-      "url": "/seo/hotels/africa/eg/Cairo.html"
+      "url": "/hotels/africa/eg/Cairo.html"
     }
   ]
 }

@@ -61,11 +61,33 @@
   "chapters": [
     {
       "title": "Why Tokyo needed an international hotel",
-      "text": "The Imperial Hotel opened in 1890 near Hibiya, when Japan wanted a place equipped to receive visitors from abroad. Later, a widely discussed building designed by Frank Lloyd Wright opened in 1923, on the day of the Great Kantō Earthquake. The current Tokyo property belongs to a later generation of buildings. Its history is a succession of changing approaches to welcoming visitors rather than a single preserved hotel structure."
+      "text": "The Imperial Hotel opened in 1890 near Hibiya, when Japan wanted a place equipped to receive visitors from abroad. Later, a widely discussed building designed by Frank Lloyd Wright opened in 1923, on the day of the Great Kantō Earthquake. The current Tokyo property belongs to a later generation of buildings. Its history is a succession of changing approaches to welcoming visitors rather than a single preserved hotel structure.",
+      "photo": {
+        "file": "history-tokyo-1.jpg",
+        "w": 724,
+        "h": 820,
+        "author": "Kakidai",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Imperial_Hotel_Tokyo.JPG",
+        "caption": "Imperial Hotel, Tokyo",
+        "alt": "Imperial Hotel, Tokyo"
+      }
     },
     {
       "title": "How the public park fits in",
-      "text": "Hibiya Park opened in 1903 after the area had been used for military purposes. Its landscape and public paths belong to the same broader changes that made Hibiya a setting for a new international hotel. Walk from the grounds toward the palace area and Ginza to see how public landscape, government space and later commercial streets fit together."
+      "text": "Hibiya Park opened in 1903 after the area had been used for military purposes. Its landscape and public paths belong to the same broader changes that made Hibiya a setting for a new international hotel. Walk from the grounds toward the palace area and Ginza to see how public landscape, government space and later commercial streets fit together.",
+      "photo": {
+        "file": "tokyo.jpg",
+        "w": 1200,
+        "h": 788,
+        "caption": "Hibiya Park in Tokyo",
+        "alt": "Hibiya Park in Tokyo",
+        "author": "Kakidai",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hibiya_Park_summer.jpg"
+      }
     }
   ],
   "explore": [
@@ -87,7 +109,7 @@
     {
       "section": "walk",
       "label": "Explore Kyoto’s former imperial capital and temple districts",
-      "url": "/seo/hotels/asia/jp/Kyoto.html"
+      "url": "/hotels/asia/jp/Kyoto.html"
     }
   ]
 }

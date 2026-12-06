@@ -1,19 +1,59 @@
-Tourflight Hotel Heritage Pages
-================================
+Tourflight Heritage: Expanded Destination Histories
+==========================================================
 
-Install over the current Tourflight update
------------------------------------------
-1. Extract this ZIP into a separate folder. Copy hotel-guides.js,
-   hotel-heritage/, and public/ into your existing Tourflight repository.
-   Merge the folders and replace the matching files when prompted.
-2. Merge the included images into public/hotel-guide-images/. Keep your
-   existing photos and public/logo.png. The shared header now uses that
-   existing logo file. This package builds on the original 41 city guides.
-3. Commit these changes in GitHub Desktop, press Push origin, then check
-   Render deploy status. Open https://tourflight.fly/seo/hotels/history/ for the new histories.
+Europe update, December 7, 2026
+-------------------------------
+This edition adds English and Bengali articles with credited section photos:
+- Budapest: /hotels/europe/hu/Budapest.html
+- Florence: /hotels/europe/it/Florence.html
+- Porto, Portugal: /hotels/europe/pt/Porto.html
+- Bruges, Belgium: /hotels/europe/be/Bruges.html
+- Kraków: /hotels/europe/pl/Krakow.html
+- Córdoba, Spain: /hotels/europe/es/Cordoba.html
 
-ZIP Extract করে hotel-guides.js, hotel-heritage/ এবং public/ আগের
-Tourflight ফোল্ডারে কপি করুন। একই নামের ফাইল Replace করুন। ছবিগুলো আগের ছবির ফোল্ডারেই যোগ হবে। GitHub Desktop-এ Commit করে Push origin চাপুন।
+The Europe routes contain 30,571 destinations across 49 country or territory
+codes, with 24 researched city guides and 30,547 pending. Filter destination_path
+by /hotels/europe/ in HISTORY_COVERAGE.csv to see every destination and its
+current status. Worldwide coverage is 110 of 50,359, with 50,249 pending.
+
+December 7, 2026 update
+------------------------
+Added English and Bengali histories with credited section images for:
+- Strasbourg: /hotels/europe/fr/Strasbourg.html
+- Prague: /hotels/europe/cz/Prague.html
+- Osaka: /hotels/asia/jp/Osaka.html
+- Almaty: /hotels/asia/kz/Almaty.html
+- Kumasi: /hotels/africa/gh/Kumasi.html
+- Valparaiso, Chile: /hotels/south-america/cl/Valparaiso.html
+
+At that release, HISTORY_COVERAGE.csv recorded 104 city guides and 50,255 pending destinations
+out of 50,359 catalogue entries.
+
+Install over the current Tourflight project
+------------------------------------------
+1. Extract the ZIP into a separate folder. Copy server.js, index.html,
+   hotel-guides.js, hotel-heritage/, and public/ into your existing
+   Tourflight repository. Merge the folders and replace matching files.
+   The ZIP uses your Tourflight SEO Publisher server and home page as its
+   base. If you have newer changes in those two files, merge the updated
+   guide routes and guide links into those files before committing.
+2. Keep the existing flight-offers.js, hotel-data/, public/logo.png and
+   any other site files. This package includes the referenced guide photos
+   and the existing public flight-route pages under their new path.
+3. In GitHub Desktop commit and push, then wait for the Render deploy.
+   Open https://tourflight.fly/hotels/asia/bd/Feni.html to test.
+
+ZIP Extract করে server.js, index.html, hotel-guides.js, hotel-heritage
+ও public আগের Tourflight ফোল্ডারে কপি করুন। ফোল্ডার Merge করুন।
+GitHub Desktop-এ Commit করে Push origin চাপুন।
+
+Public guide links
+------------------
+Hotel guides now use /hotels/ and flight routes use /flights/.
+Old /seo/hotels/ and /seo/flights/ requests redirect permanently.
+The links in the home page, canonical tags, language alternates, translated
+page links and sitemaps now point to the new addresses. Old links with
+query strings preserve those query strings on redirect.
 
 Edit a city guide
 -----------------
@@ -33,20 +73,40 @@ listing fields as they appear in the directory, and use optional heading
 and name fields for visitor-facing spellings. Add sources for new claims.
 When editing a guide, update its revised date in YYYY-MM-DD format.
 
-Images are in public/hotel-guide-images/. The photo block in each guide
-holds its filename, actual width and height, alt text, caption, creator,
-license and original Wikimedia Commons file page. Keep the credit and
-license linked when reusing a photo. The existing copies were resized
-and converted to progressive JPEG. Use the same filename or update the
-photo block if an image changes. Commit and redeploy after making edits.
+Images are in public/hotel-guide-images/. Each city or landmark story
+has an image in its own chapter. Update the chapter's photo block to
+change its filename, pixel dimensions, caption, alt text, creator,
+license and original Wikimedia Commons page. Keep those attribution
+details with the image. The files are resized, progressive JPEGs.
+Set "context": true on a chapter photo when it illustrates the general
+area. Its displayed caption should name the actual place or object shown.
+Translations reuse the image for the corresponding story. Add a localized
+chapter caption only when it describes that same image.
 
 Translated guides and search
 ----------------------------
 Existing English article URLs are the source-page URLs. Other languages
-use /seo/hotels/lang/<language>/<article-name>/, for example:
-  https://tourflight.fly/seo/hotels/lang/bn/dagestan/
-  https://tourflight.fly/seo/hotels/lang/bn/feni/
-  https://tourflight.fly/seo/hotels/lang/ru/dagestan/
+use /hotels/lang/<language>/<article-name>/, for example:
+  https://tourflight.fly/hotels/lang/bn/dagestan/
+  https://tourflight.fly/hotels/lang/bn/feni/
+  https://tourflight.fly/hotels/lang/ru/dagestan/
+
+Every city or history article has a language menu below its headline.
+It offers 21 choices and gives priority to languages used in the destination
+and to existing Tourflight versions of the article. The options per country
+can be edited in hotel-heritage/article-language-options.json.
+
+Tourflight editions open on your own domain. Other choices send the full
+article URL to Google Translate for on-demand reading. Website translation
+requires a reachable public article and availability of Google Translate in
+the visitor's region. Automatic versions do not create Tourflight URLs or
+sitemap entries. Your own translated articles remain available for indexing.
+
+The history index links directly to each story card. Each story has its
+own heading, text, direct link, relevant further reading when available,
+a credited image, and a link to the next story. The last
+story links back to the history index. History sections
+and hotel profiles remain visible to search engines without JavaScript.
 
 The language index lets visitors search in that language. Reviewed
 translations have their own URLs, canonical tags, linked language
@@ -85,7 +145,7 @@ Dedicated history articles
 Edit hotel-heritage/features/history-topics.json to update the detailed
 articles. Each topic records its original city or regional guide, its
 sources and its localized editions. English topic URLs start with
-/seo/hotels/history/. The Bengali editions are listed in the Bengali
+/hotels/history/. The Bengali editions are listed in the Bengali
 guide hub and have matching language alternates.
 
 Each article has an HTML table of contents populated from its headings.
@@ -141,12 +201,48 @@ https://support.google.com/publisherpolicies/answer/10437794
 
 Coverage
 --------
-57 English city guides and one separate Dagestan guide. There are also
-five detailed histories each in English and Bengali, as well as 15
+This update adds Bengali and English histories of Lyon, Marseille, Bordeaux,
+Alexandria and Havana. New city routes are /hotels/europe/fr/Lyon.html,
+/hotels/europe/fr/Marseille.html, /hotels/europe/fr/Bordeaux.html,
+/hotels/africa/eg/Alexandria.html and /hotels/north-america/cu/Havana.html. The
+editorial/reconcile_coverage.py script validates new bilingual guides against
+the catalogue and keeps HISTORY_COVERAGE.csv current. The editorial folder
+is for maintenance, outside public/.
+
+An earlier update added Bengali and English histories of Yerevan, Paro, Tórshavn,
+Ilulissat, Skopje, Freetown, Georgetown (Guyana), and Dushanbe. Each one
+completes the sole destination in its country or territory in the supplied
+catalogue. HISTORY_COVERAGE.csv records the exact status of all 50,359
+catalogue entries for editorial review. It is a working list and does not
+need to be copied to public/.
+
+An earlier update added Bengali and English histories of Kabul, Karachi, Varanasi,
+Samarkand, Tashkent, Berlin, Vienna, New Orleans, Mexico City, Accra, Cusco
+and Auckland.
+
+An earlier update added Bengali and English histories of 12 destinations: Noakhali
+(Maijdee), Chandpur, Dinajpur, Rangpur, Jashore, Benapole, Mongla, Chhota
+Sona Mosque (Shibganj), Rangamati, Bandarban, Sreemangal and Kuakata.
+Earlier updates included the city histories of Cumilla and Khulna.
+The hotel history index is at /hotels/properties/. The following individual
+properties have separate English and Bengali history articles, linked from
+the corresponding city articles: InterContinental Dhaka, The Taj Mahal
+Palace in Mumbai, and Raffles Singapore. Edit the property histories in
+hotel-heritage/features/property-histories.json. Each entry's parent city,
+exact listing name and source links connect the article to the directory.
+
+This update rewrites Dhaka and Dubai, adds river, administrative and
+1971 history to Feni, and publishes new guides for Rajshahi and Bogura.
+All five updates include English and Bengali versions. Sources are linked
+beside their relevant sections. Directory-only destinations do not yet
+have a researched city-history article. In the supplied directory snapshot,
+50,359 destinations are listed, of which 110 have a city history guide.
+
+110 English destination guides and one separate Dagestan guide. There are also
+five detailed histories each in English and Bengali, as well as 56
 localized editions in Bengali, Arabic, Russian, French, Japanese and
-Spanish. There are 59
-matched hotel profiles. The city and regional guides use 63 photographs,
-including the 22 photos in this ZIP. Dagestan includes archive imagery,
+Spanish. There are 59 matched hotel profiles. The ZIP contains the
+guide images used by these pages. Dagestan includes archive imagery,
 location photos, solo and group planning and dated travel advisory links.
 Feni groups ten documented places by six separate upazilas.
 The guide uses headings and jump links for Gimry, Akhulgo, Gunib,

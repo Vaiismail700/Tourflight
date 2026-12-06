@@ -65,11 +65,33 @@
   "chapters": [
     {
       "title": "From a Beach Road bungalow to a hotel district",
-      "text": "Raffles first welcomed guests in 1887. The Sarkies brothers began in a bungalow owned by the merchant Syed Mohamed Alsagoff. Its Beach Road location belonged to a Singapore where international journeys and local trading networks overlapped. Later wings and public rooms made the property more visible, but its first years show how small a new hotel business could be in a busy port city."
+      "text": "Raffles first welcomed guests in 1887. The Sarkies brothers began in a bungalow owned by the merchant Syed Mohamed Alsagoff. Its Beach Road location belonged to a Singapore where international journeys and local trading networks overlapped. Later wings and public rooms made the property more visible, but its first years show how small a new hotel business could be in a busy port city.",
+      "photo": {
+        "file": "singapore.jpg",
+        "w": 1133,
+        "h": 850,
+        "caption": "Raffles Hotel on Beach Road, Singapore",
+        "alt": "Raffles Hotel on Beach Road, Singapore",
+        "author": "Anthere",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wikimania_Singapore_2023_118.jpg"
+      }
     },
     {
       "title": "Civic buildings in a later Singapore",
-      "text": "City Hall and the old Supreme Court belong to the twentieth-century expansion of civic institutions. As National Gallery Singapore, the buildings now hold art in spaces originally built for public administration and law. Walk from Beach Road to the gallery to connect the histories of hosting visitors and administering a growing city. The distance is short enough to look carefully at the streets in between."
+      "text": "City Hall and the old Supreme Court belong to the twentieth-century expansion of civic institutions. As National Gallery Singapore, the buildings now hold art in spaces originally built for public administration and law. Walk from Beach Road to the gallery to connect the histories of hosting visitors and administering a growing city. The distance is short enough to look carefully at the streets in between.",
+      "photo": {
+        "file": "history-singapore-2.jpg",
+        "w": 960,
+        "h": 721,
+        "author": "Basile Morin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Interior_of_the_National_Gallery_Singapore.jpg",
+        "caption": "National Gallery Singapore",
+        "alt": "National Gallery Singapore"
+      }
     }
   ],
   "explore": [
@@ -91,7 +113,7 @@
     {
       "section": "stay",
       "label": "Visit Kuala Lumpur’s civic square and old railway district",
-      "url": "/seo/hotels/asia/my/Kuala%20Lumpur.html"
+      "url": "/hotels/asia/my/Kuala%20Lumpur.html"
     }
   ]
 }

@@ -50,11 +50,33 @@
   "chapters": [
     {
       "title": "The work behind the jewellery",
-      "text": "Pearling was seasonal work, but it affected the town throughout the year. Boats needed crews and supplies, buyers needed a system for sorting and trading pearls, and credit linked people ashore with those at sea. The rising trade in the nineteenth century helped shape Muharraq’s economic life. Its contraction in the twentieth century also changed how the merchant properties were used and why some survived."
+      "text": "Pearling was seasonal work, but it affected the town throughout the year. Boats needed crews and supplies, buyers needed a system for sorting and trading pearls, and credit linked people ashore with those at sea. The rising trade in the nineteenth century helped shape Muharraq’s economic life. Its contraction in the twentieth century also changed how the merchant properties were used and why some survived.",
+      "photo": {
+        "file": "muharraq.jpg",
+        "w": 1183,
+        "h": 850,
+        "caption": "Siyadi House on the Muharraq Pearling Path",
+        "alt": "Siyadi House on the Muharraq Pearling Path",
+        "author": "Zairon",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Muharraq_Bayt_Siyadi_1.jpg"
+      }
     },
     {
       "title": "The trail connects land and water",
-      "text": "At Siyadi House, rooms for receiving guests give you a way to picture how trade was discussed inland. At Bu Mahir, the shore offers the opposite viewpoint, where boats would set out toward the offshore banks. Looking at both places explains the shape of the UNESCO property. The sea was the source of the trade, but the streets held many of the institutions that made it possible."
+      "text": "At Siyadi House, rooms for receiving guests give you a way to picture how trade was discussed inland. At Bu Mahir, the shore offers the opposite viewpoint, where boats would set out toward the offshore banks. Looking at both places explains the shape of the UNESCO property. The sea was the source of the trade, but the streets held many of the institutions that made it possible.",
+      "photo": {
+        "file": "history-muharraq-2.jpg",
+        "w": 820,
+        "h": 820,
+        "author": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fuerte_Bu_Maher,_Manama,_Bar%C3%A9in,_2024-08-18,_DD_32.jpg",
+        "caption": "Bu Maher Fort",
+        "alt": "Bu Maher Fort"
+      }
     }
   ],
   "explore": [
@@ -76,7 +98,7 @@
     {
       "section": "walk",
       "label": "Plan a separate Manama walk around Bab Al Bahrain and the souq",
-      "url": "/seo/hotels/middle-east/bh/Manama.html"
+      "url": "/hotels/middle-east/bh/Manama.html"
     }
   ]
 }

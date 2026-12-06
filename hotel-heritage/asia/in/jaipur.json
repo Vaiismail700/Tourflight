@@ -10,11 +10,34 @@
   "chapters": [
     {
       "title": "Sawai Jai Singh II’s new capital",
-      "text": "Sawai Jai Singh II founded the walled city in 1727. Its grid produced distinct sectors called chowkris, combining a geometric layout with ideas about the organisation of a traditional Hindu city. Markets lined the larger streets. As you walk from a bazaar toward the palace area, the relation between public commerce and a ceremonial centre becomes easier to see."
+      "text": "Sawai Jai Singh II founded the walled city in 1727. Its grid produced distinct sectors called chowkris, combining a geometric layout with ideas about the organisation of a traditional Hindu city. Markets lined the larger streets. As you walk from a bazaar toward the palace area, the relation between public commerce and a ceremonial centre becomes easier to see.",
+      "photo": {
+        "file": "jaipur.jpg",
+        "w": 1133,
+        "h": 850,
+        "caption": "The many windows of Hawa Mahal in Jaipur",
+        "alt": "The many windows of Hawa Mahal in Jaipur",
+        "author": "Chainwit.",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_(July_2022)_-_img_01.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "context": true
+      }
     },
     {
       "title": "A court with an interest in observation",
-      "text": "The City Palace occupies a central position, and Jantar Mantar nearby shows another interest of the founder: large instruments gave the court a way to observe the sky. Hawa Mahal’s windowed frontage shows yet another relationship with public life, looking out over the street from within a building associated with the palace. These buildings are close, but they were made for different activities."
+      "text": "The City Palace occupies a central position, and Jantar Mantar nearby shows another interest of the founder: large instruments gave the court a way to observe the sky. Hawa Mahal’s windowed frontage shows yet another relationship with public life, looking out over the street from within a building associated with the palace. These buildings are close, but they were made for different activities.",
+      "photo": {
+        "file": "history-jaipur-2.jpg",
+        "w": 960,
+        "h": 604,
+        "author": "Knowledge Seeker",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Jantar_Mantar_at_Jaipur.jpg",
+        "caption": "Jantar Mantar, Jaipur",
+        "alt": "Jantar Mantar, Jaipur"
+      }
     }
   ],
   "walk": {
@@ -80,7 +103,7 @@
     {
       "section": "walk",
       "label": "Plan the Agra stop on a wider northern India itinerary",
-      "url": "/seo/hotels/asia/in/Agra%2C%20Uttar%20Pradesh.html"
+      "url": "/hotels/asia/in/Agra%2C%20Uttar%20Pradesh.html"
     }
   ]
 }

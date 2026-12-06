@@ -57,11 +57,33 @@
   "chapters": [
     {
       "title": "How the river made room for a modern port",
-      "text": "The Port Trust set up under the 1887 Act began formal administration of the port. In the 1890s it sought space on the Karnaphuli’s bank for landing goods and storing them. Wharves, warehouses and connections inland helped the port handle more than local traffic. That development explains why commercial districts such as Agrabad are often the practical centre of a visit even though the old port story reaches farther back."
+      "text": "The Port Trust set up under the 1887 Act began formal administration of the port. In the 1890s it sought space on the Karnaphuli’s bank for landing goods and storing them. Wharves, warehouses and connections inland helped the port handle more than local traffic. That development explains why commercial districts such as Agrabad are often the practical centre of a visit even though the old port story reaches farther back.",
+      "photo": {
+        "file": "history-chattogram-1.jpg",
+        "w": 960,
+        "h": 638,
+        "author": "Moheen Reeyad",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Straddle_carrier_from_Port_of_Chittagong_(01).jpg",
+        "caption": "A cargo-handling vehicle at the Port of Chattogram",
+        "alt": "A cargo-handling vehicle at the Port of Chattogram"
+      }
     },
     {
       "title": "What remains visible away from the docks",
-      "text": "Near Agrabad, the museum offers a view of the communities that give the region its cultural variety. The hills around Foy’s Lake show a landscape very different from the riverfront. Visiting both places lets you understand why a trip organised only around the commercial district misses a part of the city. Plan that comparison into your itinerary rather than trying to see it from the road to the hotel."
+      "text": "Near Agrabad, the museum offers a view of the communities that give the region its cultural variety. The hills around Foy’s Lake show a landscape very different from the riverfront. Visiting both places lets you understand why a trip organised only around the commercial district misses a part of the city. Plan that comparison into your itinerary rather than trying to see it from the road to the hotel.",
+      "photo": {
+        "file": "chattogram.jpg",
+        "w": 1133,
+        "h": 850,
+        "caption": "Foy’s Lake and the surrounding hills in Chattogram",
+        "alt": "Foy’s Lake and the surrounding hills in Chattogram",
+        "author": "Ctg4Rahat",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Foy%27s_Lake_2_by_Rahat.jpg"
+      }
     }
   ],
   "explore": [
@@ -83,7 +105,7 @@
     {
       "section": "walk",
       "label": "Combine the port city with the coast and monasteries around Cox’s Bazar",
-      "url": "/seo/hotels/asia/bd/Cox%27s%20Bazar.html"
+      "url": "/hotels/asia/bd/Cox%27s%20Bazar.html"
     }
   ]
 }

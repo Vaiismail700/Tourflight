@@ -65,11 +65,34 @@
   "chapters": [
     {
       "title": "Pearling wealth inside one house",
-      "text": "Bait Al Naboodah was built in 1845 for a Sharjah pearl merchant’s household. The pearl trade connected merchants to people working on the water and to distant buyers, but a visit to the house makes that economy easier to see at street level. The rooms and courtyard show where money from trade was put to use, and the proximity to the market indicates how closely work and domestic life were tied."
+      "text": "Bait Al Naboodah was built in 1845 for a Sharjah pearl merchant’s household. The pearl trade connected merchants to people working on the water and to distant buyers, but a visit to the house makes that economy easier to see at street level. The rooms and courtyard show where money from trade was put to use, and the proximity to the market indicates how closely work and domestic life were tied.",
+      "photo": {
+        "file": "history-sharjah-1.jpg",
+        "w": 547,
+        "h": 820,
+        "author": "Clémence Jacqueri",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sharjah%27s_Bait_Al_Naboodah.jpg",
+        "caption": "Bait Al Naboodah",
+        "alt": "Bait Al Naboodah"
+      }
     },
     {
       "title": "Houses, guests and the market",
-      "text": "The majlis served a different purpose from family rooms. A merchant or household could receive guests in a defined space, close to the lanes through which people moved between the market and the harbour. Looking for the entrances and transitions between these spaces makes the old quarter readable even from outside. Inside the Heritage Museum, use the objects to fill in the practical details behind the restored walls."
+      "text": "The majlis served a different purpose from family rooms. A merchant or household could receive guests in a defined space, close to the lanes through which people moved between the market and the harbour. Looking for the entrances and transitions between these spaces makes the old quarter readable even from outside. Inside the Heritage Museum, use the objects to fill in the practical details behind the restored walls.",
+      "photo": {
+        "file": "history-sharjah-2.jpg",
+        "w": 543,
+        "h": 820,
+        "author": "Maricar1977",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sharjah_Heritage.jpg",
+        "caption": "Traditional architecture in Sharjah’s heritage district",
+        "alt": "Traditional architecture in Sharjah’s heritage district",
+        "context": true
+      }
     }
   ],
   "explore": [
@@ -91,7 +114,7 @@
     {
       "section": "walk",
       "label": "Compare the old market and creekside houses of Dubai",
-      "url": "/seo/hotels/middle-east/ae/Dubai.html"
+      "url": "/hotels/middle-east/ae/Dubai.html"
     }
   ]
 }

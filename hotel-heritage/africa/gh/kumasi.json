@@ -1,0 +1,161 @@
+{
+  "heading": "Kumasi",
+  "historyTitle": "The Asante court, its surrounding shrines and the trading city",
+  "summary": "Follow Kumasi’s history through the Asante confederacy, the Manhyia Palace Museum, traditional buildings and Kejetia market.",
+  "history": [
+    "Follow Kumasi’s history through the Asante confederacy, the Manhyia Palace Museum, traditional buildings and Kejetia market."
+  ],
+  "chapters": [
+    {
+      "id": "union",
+      "title": "Kumasi and the rise of the Asante confederacy",
+      "text": "In the late seventeenth century Osei Tutu and his adviser Okomfo Anokye helped bring Asante chiefs into a confederacy. Kumasi became its political centre. The tradition of the Golden Stool tells how authority and unity were understood within the confederacy, and why the stool has a significance distinct from ordinary royal furniture. Kumasi's importance grew as chiefs and communities maintained ties with a court able to bring together people and resources from a wider region.",
+      "more": [
+        "The story can be introduced at the Manhyia Palace Museum. Court objects and records of Asante rulers help explain the offices and relationships that sustained the city. Some traditions describe sacred events. Their importance for Asante political identity is part of the history a visitor can learn, alongside the dated records that describe changes in power."
+      ],
+      "photo": {
+        "w": 1133,
+        "h": 850,
+        "author": "Maven Egote",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kronum_Kumasi_2018-11-08_(130246).jpg",
+        "file": "history-kumasi-0.jpg",
+        "caption": "Kronum, a neighbourhood in Kumasi today",
+        "alt": "Kronum, a neighbourhood in Kumasi today",
+        "context": true
+      }
+    },
+    {
+      "id": "palace",
+      "title": "British conquest, Yaa Asantewaa and Manhyia",
+      "text": "British expansion brought a succession of conflicts that reached the Asante capital. In 1900, Yaa Asantewaa, queen mother of Ejisu, led the last major uprising against British power. Her role illustrates the political authority attached to offices held by women. The fighting and subsequent colonial rule changed what the court could do, while Asante institutions continued to matter to the people of Kumasi and the surrounding districts.",
+      "more": [
+        "The museum occupies a palace originally built in 1925 as the private residence of Asantehene Nana Agyeman Prempeh I. A visit to the palace helps connect the older confederacy and the twentieth-century court. Read the building in its own setting and look for accounts of how successive rulers served under changing political conditions."
+      ],
+      "photo": {
+        "w": 720,
+        "h": 480,
+        "author": "Nkansahrexford",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Manhyia_Palace_Museum.jpg",
+        "file": "history-kumasi-1.jpg",
+        "caption": "Manhyia Palace Museum",
+        "alt": "Manhyia Palace Museum"
+      }
+    },
+    {
+      "id": "buildings",
+      "title": "Traditional buildings around the city",
+      "text": "The Asante Traditional Buildings listed by UNESCO are dispersed across several sites near Kumasi. They preserve construction knowledge in the use of earth, timber and plant materials. Decoration and arrangement help explain how spaces served local religious life. The buildings' survival matters because the materials need maintenance, and because political upheaval and the replacement of older building methods reduced the number of examples that can be seen today.",
+      "more": [
+        "Treat a visit as a trip to a particular community. Confirm the site and access before setting out, and ask about rules for entering or photographing sacred spaces. The purpose of going is to understand the relationship between the building and the people who used it. The UNESCO listing supplies a starting point for identifying the surviving sites."
+      ],
+      "photo": {
+        "w": 1200,
+        "h": 849,
+        "author": "Sucram Yef",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Besease_Traditional_Shrine_(Ejisu,_Ghana_2019).jpg",
+        "file": "history-kumasi-2.jpg",
+        "caption": "Besease traditional shrine in Ejisu near Kumasi",
+        "alt": "Besease traditional shrine in Ejisu near Kumasi"
+      }
+    },
+    {
+      "id": "market",
+      "title": "Kejetia and a city built around exchange",
+      "text": "Kumasi's central market area developed with transport as well as trading. A study of the city's urban governance dates the preparation of land for the Kejetia lorry terminal to 1929. Traders could make connections between suppliers, wholesale buyers and goods going to other towns. The adjoining terminal and market helped organise trade on a scale that reached far beyond the streets immediately around them.",
+      "more": [
+        "Observe the market from the edges first if visiting at a busy hour. The intersecting flows of people, vehicles and goods show how transport supports everyday commerce. A palace visit and time in the market give two accounts of Kumasi's influence: one grounded in the Asante court, the other in traders' relationships with towns across the region."
+      ],
+      "photo": {
+        "w": 1133,
+        "h": 850,
+        "author": "Afus199620",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Modern_market_hall_of_Kejetia_market.jpg",
+        "file": "history-kumasi-3.jpg",
+        "caption": "The modern Kejetia market hall",
+        "alt": "The modern Kejetia market hall"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO World Heritage · Asante confederacy and cultural heritage",
+      "url": "https://whc.unesco.org/uploads/news/documents/news-2348-2.pdf#page=12"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Manhyia Palace Museum · History of the museum",
+      "url": "https://manhyiapalacemuseum.org/history-of-manhyia-palace-museum/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO World Heritage · Asante confederacy and cultural heritage",
+      "url": "https://whc.unesco.org/uploads/news/documents/news-2348-2.pdf#page=12"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Asante Traditional Buildings",
+      "url": "https://whc.unesco.org/en/list/35/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Humboldt University repository · Lewis Abedi Asante on Kejetia and urban governance",
+      "url": "https://edoc.hu-berlin.de/bitstream/handle/18452/21929/dissertation_asante_lewisabedi.pdf#page=55"
+    },
+    {
+      "section": "walk",
+      "label": "Read the history of Ghana’s capital, Accra",
+      "url": "/hotels/africa/gh/Accra.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO World Heritage · Asante confederacy and cultural heritage",
+      "https://whc.unesco.org/uploads/news/documents/news-2348-2.pdf#page=12"
+    ],
+    [
+      "Manhyia Palace Museum · History of the museum",
+      "https://manhyiapalacemuseum.org/history-of-manhyia-palace-museum/"
+    ],
+    [
+      "UNESCO · Asante Traditional Buildings",
+      "https://whc.unesco.org/en/list/35/"
+    ],
+    [
+      "Humboldt University repository · Lewis Abedi Asante on Kejetia and urban governance",
+      "https://edoc.hu-berlin.de/bitstream/handle/18452/21929/dissertation_asante_lewisabedi.pdf#page=55"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Visit Manhyia and Kejetia in the city, and allow separate travel time for a confirmed traditional-building site near Kumasi."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Choose a base with straightforward transport to the palace and market. Verify the onward route if visiting a shrine outside the centre."
+  },
+  "seoTitle": "Kumasi history and travel guide",
+  "city": "Kumasi",
+  "focus": "The Asante court, its surrounding shrines and the trading city",
+  "photo": {
+    "w": 720,
+    "h": 480,
+    "author": "Nkansahrexford",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Manhyia_Palace_Museum.jpg",
+    "file": "history-kumasi-1.jpg",
+    "caption": "Manhyia Palace Museum",
+    "alt": "Manhyia Palace Museum"
+  }
+}

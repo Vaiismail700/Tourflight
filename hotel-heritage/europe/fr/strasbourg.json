@@ -1,0 +1,151 @@
+{
+  "heading": "Strasbourg",
+  "historyTitle": "From the medieval island to the imperial Neustadt",
+  "summary": "Strasbourg’s cathedral, riverside trades, Vauban defences and imperial Neustadt tell the history of a city on the Rhine frontier.",
+  "history": [
+    "Strasbourg’s cathedral, riverside trades, Vauban defences and imperial Neustadt tell the history of a city on the Rhine frontier."
+  ],
+  "chapters": [
+    {
+      "id": "island",
+      "title": "The Ill, the Grande-Île and the market city",
+      "text": "Strasbourg's historic centre occupies an island embraced by the Ill. Its setting close to the Rhine gave the town access to long-distance routes, while waterways and crossings organised the work of the town itself. Streets on the Grande-Île bring civic squares and places of worship within a short walk of waterside trades. The district tells a story about how merchants, artisans and religious institutions shared an increasingly dense centre.",
+      "more": [
+        "Begin between Place Kléber and the cathedral, where the streets narrow before opening onto the cathedral square. At the western end of the island, the channels around Petite France explain a different side of the same geography. Water served trades and helped protect approaches to the city. A walk across the island brings these working landscapes into view alongside its ceremonial spaces."
+      ],
+      "photo": {
+        "w": 1200,
+        "h": 800,
+        "author": "Photo Claude TRUONG-NGOC",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Strasbourg_Petite-France_place_Benjamin-Zix_septembre_2015.jpg",
+        "file": "history-strasbourg-1.jpg",
+        "caption": "The tanners’ quarter around Place Benjamin-Zix in Petite France",
+        "alt": "The tanners’ quarter around Place Benjamin-Zix in Petite France"
+      }
+    },
+    {
+      "id": "cathedral",
+      "title": "A cathedral built across generations",
+      "text": "The cathedral is the most visible sign of the island's medieval prosperity. Romanesque and Gothic work survives in the same building because construction and alterations stretched over generations. Its tall west front announces the cathedral to people approaching through the town, while the plan inside preserves evidence of earlier decisions. Work on a building like this drew craftspeople and resources over a period much longer than a single ruler's reign.",
+      "more": [
+        "Stand back in the square to see the sandstone front and then look up from near the doorway. The distance changes what the stonework communicates. From afar the spire gives neighbourhoods across Strasbourg a point of orientation. Up close, the sculpted entrances show how a public religious building could address people through images."
+      ],
+      "photo": {
+        "w": 665,
+        "h": 850,
+        "author": "Diliff",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Strasbourg_Cathedral_Exterior_-_Diliff.jpg",
+        "file": "history-strasbourg-0.jpg",
+        "caption": "Strasbourg Cathedral seen from Rue Mercière",
+        "alt": "Strasbourg Cathedral seen from Rue Mercière"
+      }
+    },
+    {
+      "id": "border",
+      "title": "French annexation and the Vauban defences",
+      "text": "Strasbourg surrendered to Louis XIV in 1681 and became part of France. Control of a city so close to the Rhine mattered to the monarchy because the river crossing could carry people and supplies as readily as armies. The military engineer Vauban adapted existing defensive works and added new ones. The barrage near the covered bridges was designed in part to let defenders flood low ground on the approaches.",
+      "more": [
+        "The river crossing now makes a good place to compare towers, the barrage and the channels of Petite France. They represent different answers to the same question of how a town could control water and movement. The view from the defensive works also places the cathedral in the distance, a reminder of the medieval city that the newer system was built to defend."
+      ],
+      "photo": {
+        "w": 1200,
+        "h": 706,
+        "author": "Claude TRUONG-NGOC",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Strasbourg_Barrage_Vauban_apr%C3%A8s_restauration_2012-01.jpg",
+        "file": "history-strasbourg-2.jpg",
+        "caption": "The Vauban barrage after restoration",
+        "alt": "The Vauban barrage after restoration"
+      }
+    },
+    {
+      "id": "neustadt",
+      "title": "Neustadt and the ambitions of imperial planners",
+      "text": "After the Franco-Prussian War, Strasbourg became part of the German Empire. The Neustadt grew outside the old centre as planners provided new administrative buildings, housing and institutions for a regional capital. Broad streets and formal squares gave public buildings prominence, and a planning scale associated with the railway age changed how people could cross the city. Place de la République preserves the relation between open square and the institutions grouped around it.",
+      "more": [
+        "Strasbourg returned to France after the First World War, but the new district continued to serve the city. Cross from the island toward Place de la République to see how the street widths and sightlines change. In 2017 UNESCO extended the World Heritage property to include the Neustadt. That decision recognised what the two districts together reveal about successive governments adapting the same city."
+      ],
+      "photo": {
+        "w": 1133,
+        "h": 850,
+        "author": "Valentin R. from France",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Avenue_de_la_libert%C3%A9_(43633488914).jpg",
+        "file": "history-strasbourg-3.jpg",
+        "caption": "Avenue de la Liberté in the Neustadt",
+        "alt": "Avenue de la Liberté in the Neustadt"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Strasbourg, Grande-Île and Neustadt",
+      "url": "https://whc.unesco.org/en/list/495/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Strasbourg, Grande-Île and Neustadt",
+      "url": "https://whc.unesco.org/en/list/495/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "City of Strasbourg · Annexation and the Vauban defences",
+      "url": "https://www.strasbourg.eu/web/strasbourg-int/from-royal-free-city-to-industrialisation"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Strasbourg Tourism · The imperial quarter",
+      "url": "https://www.visitstrasbourg.fr/en/fiche-sit/F223012506_the-imperial-or-german-quarter-1870-1918-strasbourg/"
+    },
+    {
+      "section": "walk",
+      "label": "Read about the trading quarters of Lyon",
+      "url": "/hotels/europe/fr/Lyon.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Strasbourg, Grande-Île and Neustadt",
+      "https://whc.unesco.org/en/list/495/"
+    ],
+    [
+      "City of Strasbourg · Annexation and the Vauban defences",
+      "https://www.strasbourg.eu/web/strasbourg-int/from-royal-free-city-to-industrialisation"
+    ],
+    [
+      "Strasbourg Tourism · The imperial quarter",
+      "https://www.visitstrasbourg.fr/en/fiche-sit/F223012506_the-imperial-or-german-quarter-1870-1918-strasbourg/"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Walk from the cathedral through Petite France to the Vauban barrage, and give the Neustadt a second walk across the Ill."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "An island hotel puts the older streets within walking distance. For train connections, compare the station area and the walking route to the Grande-Île."
+  },
+  "seoTitle": "Strasbourg history and travel guide",
+  "city": "Strasbourg",
+  "focus": "From the medieval island to the imperial Neustadt",
+  "photo": {
+    "w": 665,
+    "h": 850,
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Strasbourg_Cathedral_Exterior_-_Diliff.jpg",
+    "file": "history-strasbourg-0.jpg",
+    "caption": "Strasbourg Cathedral seen from Rue Mercière",
+    "alt": "Strasbourg Cathedral seen from Rue Mercière"
+  }
+}

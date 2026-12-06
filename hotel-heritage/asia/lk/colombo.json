@@ -57,11 +57,34 @@
   "chapters": [
     {
       "title": "How the seafront became public space",
-      "text": "The plan for Galle Face Green goes back to 1859 under Governor Henry George Ward. Its open stretch beside the sea offered space for activities that did not fit the tighter streets of Fort. The hotel opened a few years later and grew beside the same promenade. The pairing helps explain why the seafront became both a place for public outings and an address for visitors arriving in Colombo."
+      "text": "The plan for Galle Face Green goes back to 1859 under Governor Henry George Ward. Its open stretch beside the sea offered space for activities that did not fit the tighter streets of Fort. The hotel opened a few years later and grew beside the same promenade. The pairing helps explain why the seafront became both a place for public outings and an address for visitors arriving in Colombo.",
+      "photo": {
+        "file": "history-colombo-1.jpg",
+        "w": 604,
+        "h": 453,
+        "author": "Mayakaru at English Wikipedia",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Colombo_-_Galle_Face.jpg",
+        "caption": "Colombo’s waterfront and skyline near Galle Face",
+        "alt": "Colombo’s waterfront and skyline near Galle Face",
+        "context": true
+      }
     },
     {
       "title": "From the green to Fort",
-      "text": "Walk toward the old Parliament building and then turn inland. The older civic buildings sit near streets shaped by trade and administration, giving the route a different feeling from the open ocean frontage. Plan a separate hour for Fort if you want to follow this change through more than a single road. For a shorter stay, the stretch between the Green and Fort still tells the story clearly."
+      "text": "Walk toward the old Parliament building and then turn inland. The older civic buildings sit near streets shaped by trade and administration, giving the route a different feeling from the open ocean frontage. Plan a separate hour for Fort if you want to follow this change through more than a single road. For a shorter stay, the stretch between the Green and Fort still tells the story clearly.",
+      "photo": {
+        "file": "history-colombo-2.jpg",
+        "w": 960,
+        "h": 537,
+        "author": "weranga rajapaksha",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:WerangaR_Old_Parliament_CMB.jpeg",
+        "caption": "Old Parliament Building, Colombo",
+        "alt": "Old Parliament Building, Colombo"
+      }
     }
   ],
   "explore": [
@@ -83,7 +106,7 @@
     {
       "section": "walk",
       "label": "Explore the port and waterfront history of Mumbai",
-      "url": "/seo/hotels/asia/in/Mumbai%2C%20Maharashtra.html"
+      "url": "/hotels/asia/in/Mumbai%2C%20Maharashtra.html"
     }
   ]
 }

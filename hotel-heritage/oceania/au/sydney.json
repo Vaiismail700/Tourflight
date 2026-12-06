@@ -66,11 +66,33 @@
   "chapters": [
     {
       "title": "A harbour landing and the city’s expanding public life",
-      "text": "The Rocks grew beside the working harbour, whose scale can still be seen around the low buildings near the water. In later Sydney the General Post Office needed an address appropriate to a larger city. Designed by James Barnet, its first stage opened in 1874 and further construction followed. Martin Place came to frame that substantial civic building, so the street and the former post office tell the story together."
+      "text": "The Rocks grew beside the working harbour, whose scale can still be seen around the low buildings near the water. In later Sydney the General Post Office needed an address appropriate to a larger city. Designed by James Barnet, its first stage opened in 1874 and further construction followed. Martin Place came to frame that substantial civic building, so the street and the former post office tell the story together.",
+      "photo": {
+        "file": "history-sydney-1.jpg",
+        "w": 960,
+        "h": 638,
+        "author": "Julioenrekei",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Front_of_Cadman%27s_Cottage.jpg",
+        "caption": "Cadman’s Cottage in The Rocks, Sydney",
+        "alt": "Cadman’s Cottage in The Rocks, Sydney"
+      }
     },
     {
       "title": "Why the old post office works as a hotel visit",
-      "text": "The Fullerton now uses a building designed for public work rather than sleeping rooms. On the walk from the harbour, notice the shift from narrow early streets to the GPO’s long stone frontage and the open space outside it. An address here helps bring that later civic history into a visit that might otherwise be spent only around Circular Quay."
+      "text": "The Fullerton now uses a building designed for public work rather than sleeping rooms. On the walk from the harbour, notice the shift from narrow early streets to the GPO’s long stone frontage and the open space outside it. An address here helps bring that later civic history into a visit that might otherwise be spent only around Circular Quay.",
+      "photo": {
+        "file": "sydney.jpg",
+        "w": 1185,
+        "h": 850,
+        "caption": "The former General Post Office in central Sydney",
+        "alt": "The former General Post Office in central Sydney",
+        "author": "Maksym Kozlenko",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:General_Post_Office,_Sydney.jpg"
+      }
     }
   ],
   "explore": [
@@ -92,7 +114,7 @@
     {
       "section": "stay",
       "label": "Compare a historic transport-side stay in the Toronto guide",
-      "url": "/seo/hotels/north-america/ca/Toronto%2C%20Ontario.html"
+      "url": "/hotels/north-america/ca/Toronto%2C%20Ontario.html"
     }
   ]
 }

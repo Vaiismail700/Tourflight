@@ -1,0 +1,147 @@
+{
+  "heading": "Valparaíso",
+  "historyTitle": "A Pacific port climbing the hills",
+  "summary": "Discover Valparaíso’s Chilean port history, merchant neighbourhoods, hillside lifts and the effects of the 1906 earthquake.",
+  "history": [
+    "Discover Valparaíso’s Chilean port history, merchant neighbourhoods, hillside lifts and the effects of the 1906 earthquake."
+  ],
+  "chapters": [
+    {
+      "id": "bay",
+      "title": "The bay, the plain and the hills",
+      "text": "Valparaíso faces the Pacific on the central Chilean coast. The hills wrap around a strip of relatively level ground by the water. As the port grew, streets on the lower ground could be laid out more regularly, while paths and houses uphill had to make use of narrow terraces and slopes. UNESCO treats this contrast as one of the main reasons the historic quarter matters. The shape of the land affected where people could work, live and reach services.",
+      "more": [
+        "Start on the lower streets and choose a route that climbs to a public viewpoint on Cerro Alegre or Cerro Concepción. Looking back toward the water, you can see how short the distance to the port can look on a map and how much climbing that distance can involve. That difference underlies the development of the hillsides and their transport."
+      ],
+      "photo": {
+        "w": 1000,
+        "h": 638,
+        "author": "Julia Sumangil",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Historic_Quarter_of_the_Seaport_City_of_Valpara%C3%ADso_04.jpg",
+        "file": "history-valparaiso-0.jpg",
+        "caption": "Valparaíso’s historic seaport quarter",
+        "alt": "Valparaíso’s historic seaport quarter"
+      }
+    },
+    {
+      "id": "trade",
+      "title": "Ships, merchants and a Pacific trading centre",
+      "text": "In the nineteenth century Valparaíso grew into a major Pacific port. Ships coming around the southern end of South America could stop to take on supplies, handle cargo and connect with merchants. The port became a place where institutions serving overseas trade took root. Business districts near the shore and homes on the surrounding hills developed in connection with one another. In Cerro Alegre and Cerro Concepción, the built environment records part of the city's contact with immigrant merchant communities.",
+      "more": [
+        "The Panama Canal opened in 1914, changing the advantages of the long route around the continent. This altered the port's place in shipping networks, even as its older commercial buildings and streets survived. Around Plaza Sotomayor, look at the scale of the square and its relationship to the water. The arrangement helps explain how closely business and public life were tied to the harbour."
+      ],
+      "photo": {
+        "w": 637,
+        "h": 850,
+        "author": "simenon simenon from Chile",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Monumento_H%C3%A9roes_Iquique.jpg",
+        "file": "history-valparaiso-3.jpg",
+        "caption": "Plaza Sotomayor and its monument",
+        "alt": "Plaza Sotomayor and its monument"
+      }
+    },
+    {
+      "id": "ascensores",
+      "title": "Ascensores and the work of crossing a hillside",
+      "text": "The city's ascensores are short hillside lifts, many arranged as funiculars, built for a street network that rises steeply from the level port district. They connected homes on the hills to streets below where many people worked or changed transport. The short tracks are part of the port's industrial heritage because they show how machinery and public infrastructure could solve a problem created by the shape of the city.",
+      "more": [
+        "Try to see a lower entrance as well as an upper station or viewpoint. The pairing makes clear how the lift links businesses and dwellings separated by a slope. Individual lifts can be shut for restoration or operation changes. Check the status before planning a route and identify a street alternative that suits the people travelling with you."
+      ],
+      "photo": {
+        "w": 1200,
+        "h": 803,
+        "author": "Éric Depagne",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Ascensor_Artilleria_in_Valpara%C3%ADso.jpg",
+        "file": "history-valparaiso-2.jpg",
+        "caption": "The Artillería funicular in Valparaíso",
+        "alt": "The Artillería funicular in Valparaíso"
+      }
+    },
+    {
+      "id": "quake",
+      "title": "The 1906 earthquake and the evidence of rebuilding",
+      "text": "On 16 August 1906 an earthquake struck Valparaíso. Photographs and records preserved by Chile's National Library show the scale of the damage and give visitors a way to compare the city before and after rebuilding. Earthquake history belongs alongside the narrative of shipping because the rebuilding changed the streets and public spaces used by the people whose labour supported the port.",
+      "more": [
+        "A contemporary walk through the historic quarter brings together buildings from different stages of change. Read dates on individual monuments or in site material where available, and use the National Library's archive to investigate a street that interests you. Keeping the earthquake in mind helps account for gaps and changes in an otherwise continuous-looking streetscape."
+      ],
+      "photo": {
+        "w": 665,
+        "h": 850,
+        "author": "US Geological Survey",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:1906_Valpara%C3%ADso_earthquake.jpg",
+        "file": "history-valparaiso-quake.jpg",
+        "caption": "Damage in the 1906 Valparaíso earthquake",
+        "alt": "Damage in the 1906 Valparaíso earthquake"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Historic Quarter of the Seaport City of Valparaíso",
+      "url": "https://whc.unesco.org/en/list/959/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Historic Quarter of the Seaport City of Valparaíso",
+      "url": "https://whc.unesco.org/en/list/959/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Historic Quarter of the Seaport City of Valparaíso",
+      "url": "https://whc.unesco.org/en/list/959/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "National Library of Chile · Valparaíso earthquake of 1906",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-97953.html"
+    },
+    {
+      "section": "walk",
+      "label": "Read about another port city in Buenos Aires",
+      "url": "/hotels/south-america/ar/Buenos%20Aires.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Historic Quarter of the Seaport City of Valparaíso",
+      "https://whc.unesco.org/en/list/959/"
+    ],
+    [
+      "National Library of Chile · Valparaíso earthquake of 1906",
+      "https://www.memoriachilena.gob.cl/602/w3-article-97953.html"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Start near Plaza Sotomayor and follow a route from the lower port to a hill neighbourhood. Check the intended lift before leaving."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "For hillside hotels, check stairs and vehicle access to the entrance. A place on the lower streets can suit travellers planning a gentler route."
+  },
+  "seoTitle": "Valparaíso history and travel guide",
+  "city": "Valparaiso",
+  "focus": "A Pacific port climbing the hills",
+  "photo": {
+    "w": 1000,
+    "h": 638,
+    "author": "Julia Sumangil",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Historic_Quarter_of_the_Seaport_City_of_Valpara%C3%ADso_04.jpg",
+    "file": "history-valparaiso-0.jpg",
+    "caption": "Valparaíso’s historic seaport quarter",
+    "alt": "Valparaíso’s historic seaport quarter"
+  }
+}

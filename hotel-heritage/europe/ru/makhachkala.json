@@ -23,11 +23,33 @@
   "chapters": [
     {
       "title": "From coastal fortification to Petrovsk port",
-      "text": "The modern city developed around a fortification founded in 1844. A charter for the port town of Petrovsk followed in 1857. The coast gave the settlement a wider role through maritime transport. The city was renamed Makhachkala in the early Soviet period and is now Dagestan’s capital. The former name survives in some local names, so it can help a visitor recognise a reference to the older town."
+      "text": "The modern city developed around a fortification founded in 1844. A charter for the port town of Petrovsk followed in 1857. The coast gave the settlement a wider role through maritime transport. The city was renamed Makhachkala in the early Soviet period and is now Dagestan’s capital. The former name survives in some local names, so it can help a visitor recognise a reference to the older town.",
+      "photo": {
+        "file": "makhachkala-caspian.jpg",
+        "w": 1200,
+        "h": 800,
+        "caption": "The city of Makhachkala seen from Tarki",
+        "alt": "The city of Makhachkala seen from Tarki",
+        "author": "Alexander Novikov",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dagestan-031.jpg"
+      }
     },
     {
       "title": "The republic’s history in one museum",
-      "text": "The National Museum of the Republic of Dagestan, named for Alibek Takho-Godi, brings together archaeological material, art and records of different communities. Its interpretation of the Caucasian War includes an entry on Pyotr Gruzinsky’s painting of Gunib. The painting gives you a view of how the event was represented afterward. Compare it with the description of the terrain and the written chronology before drawing conclusions from the composition."
+      "text": "The National Museum of the Republic of Dagestan, named for Alibek Takho-Godi, brings together archaeological material, art and records of different communities. Its interpretation of the Caucasian War includes an entry on Pyotr Gruzinsky’s painting of Gunib. The painting gives you a view of how the event was represented afterward. Compare it with the description of the terrain and the written chronology before drawing conclusions from the composition.",
+      "photo": {
+        "file": "history-makhachkala-2.jpg",
+        "w": 960,
+        "h": 641,
+        "author": "PersianDutchNetwork",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:National_Museum_of_the_Republic_of_Dagestan_-_Makhachkala_2019.jpg",
+        "caption": "The National Museum of the Republic of Dagestan in Makhachkala",
+        "alt": "The National Museum of the Republic of Dagestan in Makhachkala"
+      }
     }
   ],
   "walk": {
@@ -105,7 +127,7 @@
     {
       "section": "walk",
       "label": "Follow Imam Shamil’s history from Gimry to Gunib in the Dagestan guide",
-      "url": "/seo/hotels/dagestan/"
+      "url": "/hotels/dagestan/"
     }
   ]
 }

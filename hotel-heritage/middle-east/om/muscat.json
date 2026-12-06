@@ -66,11 +66,33 @@
   "chapters": [
     {
       "title": "A harbour that could be defended",
-      "text": "In the late sixteenth century the Portuguese built Al Jalali to overlook Old Muscat’s harbour. The fort was later rebuilt under the Ya’arubah rulers of Oman. The headland explains its importance: ships using the inlet could be watched from above, with another fort on the opposite side. The buildings have passed through more than one period of control, while their defensive placement remains easy to understand from the palace district below."
+      "text": "In the late sixteenth century the Portuguese built Al Jalali to overlook Old Muscat’s harbour. The fort was later rebuilt under the Ya’arubah rulers of Oman. The headland explains its importance: ships using the inlet could be watched from above, with another fort on the opposite side. The buildings have passed through more than one period of control, while their defensive placement remains easy to understand from the palace district below.",
+      "photo": {
+        "file": "history-muscat-1.jpg",
+        "w": 960,
+        "h": 640,
+        "author": "Andries Oudshoorn",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Old_Muscat_(2).jpg",
+        "caption": "Al Jalali Fort",
+        "alt": "Al Jalali Fort"
+      }
     },
     {
       "title": "An adjoining port with a different task",
-      "text": "Muttrah has its own harbour and market streets. Its role is easier to read from the Corniche, where goods arriving by water could be moved straight toward the shops. Old Muscat’s forts and the palace, by comparison, show a place arranged around access and authority. Seeing one area from the shore and the other from beneath the forts makes the division between trade and defence clear."
+      "text": "Muttrah has its own harbour and market streets. Its role is easier to read from the Corniche, where goods arriving by water could be moved straight toward the shops. Old Muscat’s forts and the palace, by comparison, show a place arranged around access and authority. Seeing one area from the shore and the other from beneath the forts makes the division between trade and defence clear.",
+      "photo": {
+        "file": "muscat.jpg",
+        "w": 1133,
+        "h": 850,
+        "caption": "The shoreline and mountains of Muttrah, Muscat",
+        "alt": "The shoreline and mountains of Muttrah, Muscat",
+        "author": "Izeberg007",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_coastline_of_Muttrah.jpg"
+      }
     }
   ],
   "explore": [
@@ -92,7 +114,7 @@
     {
       "section": "walk",
       "label": "Explore another Gulf waterfront market around Dubai Creek",
-      "url": "/seo/hotels/middle-east/ae/Dubai.html"
+      "url": "/hotels/middle-east/ae/Dubai.html"
     }
   ]
 }

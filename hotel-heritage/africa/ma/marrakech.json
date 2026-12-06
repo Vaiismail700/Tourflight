@@ -57,11 +57,33 @@
   "chapters": [
     {
       "title": "The dynasties that changed the medina",
-      "text": "The Almoravids founded Marrakech around 1070–72. Their successors, the Almohads, made it a capital and left monumental architecture including the Koutoubia Mosque. Later dynasties added buildings such as those around the Saadian Tombs. As you move through the medina, think of the streets as spaces reused by successive generations rather than the setting of a single dynasty."
+      "text": "The Almoravids founded Marrakech around 1070–72. Their successors, the Almohads, made it a capital and left monumental architecture including the Koutoubia Mosque. Later dynasties added buildings such as those around the Saadian Tombs. As you move through the medina, think of the streets as spaces reused by successive generations rather than the setting of a single dynasty.",
+      "photo": {
+        "file": "history-marrakech-1.jpg",
+        "w": 615,
+        "h": 820,
+        "author": "Rol1000",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Marokko0112_(retouched).jpg",
+        "caption": "Kutubiyya Mosque",
+        "alt": "Kutubiyya Mosque"
+      }
     },
     {
       "title": "Why the minaret and the market read together",
-      "text": "The Koutoubia is easy to use as a point of orientation from open ground. From Jemaa el-Fna, the lanes lead inward to places whose entrances are much less visible at a distance. Walking between the two shows how monumental and everyday parts of the city occupy the same area. Before choosing a stay, check where cars can stop if the final part of the route goes through narrow streets."
+      "text": "The Koutoubia is easy to use as a point of orientation from open ground. From Jemaa el-Fna, the lanes lead inward to places whose entrances are much less visible at a distance. Walking between the two shows how monumental and everyday parts of the city occupy the same area. Before choosing a stay, check where cars can stop if the final part of the route goes through narrow streets.",
+      "photo": {
+        "file": "marrakech.jpg",
+        "w": 1200,
+        "h": 800,
+        "caption": "Jemaa el-Fna in the Marrakech medina",
+        "alt": "Jemaa el-Fna in the Marrakech medina",
+        "author": "Boris Macek",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Djemaa_el_Fna.jpg"
+      }
     }
   ],
   "explore": [
@@ -83,7 +105,7 @@
     {
       "section": "stay",
       "label": "Explore another historic market quarter in Sharjah",
-      "url": "/seo/hotels/middle-east/ae/Sharjah.html"
+      "url": "/hotels/middle-east/ae/Sharjah.html"
     }
   ]
 }

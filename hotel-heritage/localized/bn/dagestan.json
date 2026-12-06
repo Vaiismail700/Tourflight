@@ -1,5 +1,5 @@
 {
-  "original": "/seo/hotels/dagestan/",
+  "original": "/hotels/dagestan/",
   "aliases": [
     "Dagestan",
     "Dagistan",
@@ -112,7 +112,7 @@
       {
         "section": "walk",
         "label": "মাখাচকালার জাদুঘর ও কাস্পিয়ান তীরের বাংলা গাইড পড়ুন",
-        "url": "/seo/hotels/europe/ru/Makhachkala.html"
+        "url": "/hotels/europe/ru/Makhachkala.html"
       },
       {
         "section": "chapter-4",
@@ -121,7 +121,7 @@
       },
       {
         "section": "chapter-2",
-        "url": "/seo/hotels/history/imam-shamil/",
+        "url": "/hotels/history/imam-shamil/",
         "label": "গিমরি থেকে মদিনা পর্যন্ত ইমাম শামিলের সময়রেখা পড়ুন"
       }
     ]

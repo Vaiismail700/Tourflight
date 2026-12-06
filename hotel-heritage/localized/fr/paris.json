@@ -1,5 +1,5 @@
 {
-  "original": "/seo/hotels/europe/fr/Paris.html",
+  "original": "/hotels/europe/fr/Paris.html",
   "aliases": [
     "Paris",
     "Seine",
@@ -71,7 +71,7 @@
       {
         "section": "walk",
         "label": "Découvrez un autre parcours au bord d’un fleuve dans le guide de Londres",
-        "url": "/seo/hotels/europe/gb/London.html"
+        "url": "/hotels/europe/gb/London.html"
       }
     ]
   }

@@ -1,0 +1,153 @@
+{
+  "heading": "Lyon",
+  "historyTitle": "From Roman Lugdunum to workers’ Lyon",
+  "summary": "Walk through Roman Fourvière, Renaissance Vieux Lyon, the silk workshops of Croix-Rousse and Lyon’s Resistance history.",
+  "history": [
+    "Walk through Roman Fourvière, Renaissance Vieux Lyon, the silk workshops of Croix-Rousse and Lyon’s Resistance history."
+  ],
+  "chapters": [
+    {
+      "id": "lugdunum",
+      "title": "Fourvière and the Roman city of Lugdunum",
+      "text": "Lyon grew where routes along the Rhône and Saône met. Roman Lugdunum was founded in the first century BCE on the hill now called Fourvière. It became a centre of government in Roman Gaul, with buildings that served public life as well as administration. The ancient theatres on the hill show the scale at which public events could be organised. Their location is also a clue to how different the old city was from the later quarters down by the rivers.",
+      "more": [
+        "A useful first visit follows the change in height from Fourvière to the Saône. It connects two kinds of evidence: excavated structures on the hill and the much later occupied streets in Vieux Lyon. They belong in one city history, but each must be read on its own terms. Foundations of a Roman theatre provide another kind of detail than a later house with an inhabited courtyard."
+      ],
+      "photo": {
+        "file": "history-lyon-2.jpg",
+        "w": 960,
+        "h": 640,
+        "author": "Jacmin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:LYON_La_Croix_Rousse_vue_de_Fourvi%C3%A8re.jpg",
+        "caption": "La Croix-Rousse seen from Fourvière, Lyon",
+        "alt": "La Croix-Rousse seen from Fourvière, Lyon",
+        "context": true
+      }
+    },
+    {
+      "id": "renaissance",
+      "title": "Merchants, printing and the occupied streets of Vieux Lyon",
+      "text": "The city on the Saône became a commercial centre in the late medieval and Renaissance periods. Trade fairs drew merchants with connections well beyond the region. Printing and book commerce were also part of a city able to gather capital, customers and skilled workers. The substantial Renaissance houses in Vieux Lyon are reminders of those networks, and details such as courtyards and passages show how a narrow street frontage could give access to a much larger property.",
+      "more": [
+        "Rather than treating every passage as a shortcut open to the public, check access and consider its former function. Some connected courtyards and surrounding streets within the constraints of a crowded district. A house that faced a commercial lane could contain work and domestic space behind it. That relation between trade and everyday life is a clearer way to read the quarter than a catalogue of handsome facades."
+      ],
+      "photo": {
+        "file": "history-lyon-2.jpg",
+        "w": 960,
+        "h": 640,
+        "author": "Jacmin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:LYON_La_Croix_Rousse_vue_de_Fourvi%C3%A8re.jpg",
+        "caption": "La Croix-Rousse seen from Fourvière, Lyon",
+        "alt": "La Croix-Rousse seen from Fourvière, Lyon",
+        "context": true
+      }
+    },
+    {
+      "id": "silk",
+      "title": "La Croix-Rousse, the silk workshops and the canuts",
+      "text": "La Croix-Rousse preserves a different part of Lyon's trade. The district became strongly associated with silk weaving. Workshops with tall windows and high ceilings could accommodate large looms and let in light for detailed work. To understand the silk business, distinguish the merchant commissioning cloth from the people who owned or worked in particular workshops. Their interests did not always coincide.",
+      "more": [
+        "The revolts of the canuts in 1831 and 1834 show the tensions behind this industry. The fourth arrondissement commemorates them on its town hall. Reading those events while looking at the scale of workshop buildings gives the district a social history alongside its architectural one. The city’s wealth from woven goods depended on people bargaining, working and living on the same hill."
+      ],
+      "photo": {
+        "file": "history-lyon-2.jpg",
+        "w": 960,
+        "h": 640,
+        "author": "Jacmin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:LYON_La_Croix_Rousse_vue_de_Fourvi%C3%A8re.jpg",
+        "caption": "La Croix-Rousse seen from Fourvière, Lyon",
+        "alt": "La Croix-Rousse seen from Fourvière, Lyon"
+      }
+    },
+    {
+      "id": "resistance",
+      "title": "Occupation, resistance and another kind of museum",
+      "text": "In the twentieth century Lyon became a centre of the French Resistance. The city's Resistance museum records that Jean Moulin established himself in Lyon in early 1942 to help bring disparate groups together. The city’s communications and networks made it important for this work. The public commemoration of occupation and resistance belongs to a different kind of history than imperial building or profitable trade. It records activities and people whose work was often deliberately hidden at the time.",
+      "more": [
+        "Give this history a separate visit alongside the Roman sites, Renaissance streets and nineteenth-century workshops. The sequence keeps distinct periods visible and explains why Lyon’s city history extends well beyond the rivers and buildings that first attract a visitor."
+      ],
+      "photo": {
+        "file": "history-lyon-2.jpg",
+        "w": 960,
+        "h": 640,
+        "author": "Jacmin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:LYON_La_Croix_Rousse_vue_de_Fourvi%C3%A8re.jpg",
+        "caption": "La Croix-Rousse seen from Fourvière, Lyon",
+        "alt": "La Croix-Rousse seen from Fourvière, Lyon",
+        "context": true
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Historic Site of Lyon",
+      "url": "https://whc.unesco.org/en/list/872"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Historic Site of Lyon",
+      "url": "https://whc.unesco.org/en/list/872"
+    },
+    {
+      "section": "chapter-2",
+      "label": "City of Lyon · La Croix-Rousse and the canuts’ revolts",
+      "url": "https://mairie4.lyon.fr/decouvrir-le-4e/infos-sur-votre-arrondissement/presentation-du-4e-arrondissement"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Centre d’Histoire de la Résistance et de la Déportation · Lyon and the Resistance",
+      "url": "https://www.chrd.lyon.fr/chrd/objet-phare-musee/pourquoi-dit-que-lyon-est-la-capitale-de-la-resistance"
+    },
+    {
+      "section": "walk",
+      "label": "Read Marseille’s city history",
+      "url": "/hotels/europe/fr/Marseille.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Historic Site of Lyon",
+      "https://whc.unesco.org/en/list/872"
+    ],
+    [
+      "City of Lyon · La Croix-Rousse and the canuts’ revolts",
+      "https://mairie4.lyon.fr/decouvrir-le-4e/infos-sur-votre-arrondissement/presentation-du-4e-arrondissement"
+    ],
+    [
+      "Centre d’Histoire de la Résistance et de la Déportation · Lyon and the Resistance",
+      "https://www.chrd.lyon.fr/chrd/objet-phare-musee/pourquoi-dit-que-lyon-est-la-capitale-de-la-resistance"
+    ]
+  ],
+  "revised": "2026-12-06",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Give early archaeological sites and later working districts separate time. Check the admission schedule for each museum."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "Choose accommodation around the first neighbourhood and museum visits you plan."
+  },
+  "city": "Lyon",
+  "focus": "From Roman Lugdunum to workers’ Lyon",
+  "photo": {
+    "file": "history-lyon-2.jpg",
+    "w": 960,
+    "h": 640,
+    "author": "Jacmin",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:LYON_La_Croix_Rousse_vue_de_Fourvi%C3%A8re.jpg",
+    "caption": "La Croix-Rousse seen from Fourvière, Lyon",
+    "alt": "La Croix-Rousse seen from Fourvière, Lyon"
+  }
+}

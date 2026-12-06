@@ -62,11 +62,33 @@
   "chapters": [
     {
       "title": "A monastery became a store of knowledge",
-      "text": "Wat Pho stood on the site of an older monastery when Rama I restored it in the early period of Bangkok as a capital. A later programme under Rama III had scholars record knowledge in stone inscriptions during the 1830s and early 1840s. The subjects include medicine and other fields as well as religious material. The temple was therefore a place where learning was meant to be visible to visitors."
+      "text": "Wat Pho stood on the site of an older monastery when Rama I restored it in the early period of Bangkok as a capital. A later programme under Rama III had scholars record knowledge in stone inscriptions during the 1830s and early 1840s. The subjects include medicine and other fields as well as religious material. The temple was therefore a place where learning was meant to be visible to visitors.",
+      "photo": {
+        "file": "history-bangkok-1.jpg",
+        "w": 547,
+        "h": 820,
+        "author": "Mastertongapollo",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%84%E0%B8%AA%E0%B8%A2%E0%B8%B2%E0%B8%AA%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99.jpg",
+        "caption": "The Reclining Buddha at Wat Pho, Bangkok",
+        "alt": "The Reclining Buddha at Wat Pho, Bangkok"
+      }
     },
     {
       "title": "A river crossing completes the picture",
-      "text": "Across the Chao Phraya, Wat Arun’s main tower gives the river a landmark of its own. The crossing brings the two temples into the same landscape but gives each a different approach. Spend time in Wat Pho’s courtyards before going to the opposite side; from the river, look back to see how the palace and temple district occupy the bank."
+      "text": "Across the Chao Phraya, Wat Arun’s main tower gives the river a landmark of its own. The crossing brings the two temples into the same landscape but gives each a different approach. Spend time in Wat Pho’s courtyards before going to the opposite side; from the river, look back to see how the palace and temple district occupy the bank.",
+      "photo": {
+        "file": "bangkok.jpg",
+        "w": 1200,
+        "h": 801,
+        "caption": "The main prang of Wat Arun, Bangkok",
+        "alt": "The main prang of Wat Arun, Bangkok",
+        "author": "Mastertongapollo",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg"
+      }
     }
   ],
   "explore": [
@@ -88,7 +110,7 @@
     {
       "section": "walk",
       "label": "Explore another river-centred visit in Hoi An",
-      "url": "/seo/hotels/asia/vn/Hoi%20An.html"
+      "url": "/hotels/asia/vn/Hoi%20An.html"
     }
   ]
 }

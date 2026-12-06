@@ -62,11 +62,34 @@
   "chapters": [
     {
       "title": "A national collection in wartime",
-      "text": "The National Museum opened in 1942. Its displays bring together objects from sites beyond modern Beirut, so even one room may move between different coastal cities and periods. The museum building later suffered during the civil war, and the survival and restoration of the collection are part of its history. Take a moment to look at the building as well as the archaeological pieces it houses."
+      "text": "The National Museum opened in 1942. Its displays bring together objects from sites beyond modern Beirut, so even one room may move between different coastal cities and periods. The museum building later suffered during the civil war, and the survival and restoration of the collection are part of its history. Take a moment to look at the building as well as the archaeological pieces it houses.",
+      "photo": {
+        "file": "beirut.jpg",
+        "w": 1133,
+        "h": 850,
+        "caption": "The National Museum of Beirut",
+        "alt": "The National Museum of Beirut",
+        "author": "Elie plus",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Beirut_Museum.jpg"
+      }
     },
     {
       "title": "The twentieth-century city beside the sea",
-      "text": "A waterfront walk gives a different view of Beirut, through hotels built for an increasingly international city. The Phoenicia’s opening in 1961 belongs to that period. Its story, like the museum’s, also passes through interruption and rebuilding. Put the two addresses on different parts of your itinerary and you will see more than one expression of the city’s relationship with the Mediterranean."
+      "text": "A waterfront walk gives a different view of Beirut, through hotels built for an increasingly international city. The Phoenicia’s opening in 1961 belongs to that period. Its story, like the museum’s, also passes through interruption and rebuilding. Put the two addresses on different parts of your itinerary and you will see more than one expression of the city’s relationship with the Mediterranean.",
+      "photo": {
+        "file": "beirut.jpg",
+        "w": 1133,
+        "h": 850,
+        "caption": "The National Museum of Beirut",
+        "alt": "The National Museum of Beirut",
+        "author": "Elie plus",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Beirut_Museum.jpg",
+        "context": true
+      }
     }
   ],
   "explore": [
@@ -88,7 +111,7 @@
     {
       "section": "stay",
       "label": "Compare another Mediterranean waterfront and seafront hotel in Istanbul",
-      "url": "/seo/hotels/middle-east/tr/Istanbul.html"
+      "url": "/hotels/middle-east/tr/Istanbul.html"
     }
   ]
 }

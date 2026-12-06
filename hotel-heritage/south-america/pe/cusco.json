@@ -1,0 +1,130 @@
+{
+  "heading": "Cusco",
+  "historyTitle": "The Inca capital and a Spanish city built amid its walls",
+  "summary": "Explore how Cusco became the Inca capital and how colonial buildings at Qorikancha and the plaza preserve the layered history of the city.",
+  "revised": "2026-12-06",
+  "history": [
+    "Explore how Cusco became the Inca capital and how colonial buildings at Qorikancha and the plaza preserve the layered history of the city."
+  ],
+  "chapters": [
+    {
+      "id": "inca",
+      "title": "An earlier settlement made into an Inca capital",
+      "text": "Cusco sits in a high Andean valley whose settlement history predates the Inca Empire. UNESCO describes a major remodelling under Pachacutec in the fifteenth century, when the city became the capital of Tawantinsuyu. Streets, enclosures, religious compounds and water systems made the landscape part of a state able to coordinate work over a large territory. It was a particular use of an existing settlement, not the beginning of all activity in the valley.",
+      "more": [
+        "The state drew on territories far beyond Cusco. That scale matters in explaining why engineering, craft and ceremonial work were brought together here. A surviving wall is evidence of skilled labour and of decisions about how a city should function. Look at its position within the street and at the ways entrances were fitted through it before considering a single block in isolation."
+      ],
+      "photo": {
+        "file": "history-cusco-1.jpg",
+        "w": 960,
+        "h": 720,
+        "author": "karlnorling",
+        "source": "https://commons.wikimedia.org/wiki/File:Plaza_de_Armas_Cusco,_Peru.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "alt": "Plaza de Armas in Cusco",
+        "caption": "Plaza de Armas in Cusco",
+        "context": true
+      }
+    },
+    {
+      "id": "colonial",
+      "title": "Qorikancha and the Spanish city built amid Inca stonework",
+      "text": "The Spanish entered Cusco in 1533 and reworked the city for colonial government and religion. The temple complex of Qorikancha is a particularly visible instance of this process: the Santo Domingo convent was built over and around earlier Inca work. The relationship is physical. Earlier walls can remain in use beneath very different building forms, so the two periods are visible in the same visit.",
+      "more": [
+        "The Plaza de Armas also reflects change in the use of central public space, with colonial religious buildings addressing a square shaped by earlier urban organisation. Rather than dividing the city into a purely Inca part and a wholly colonial part, read where the forms meet. It is at those points that continuity of place and the loss or replacement of its uses become clearest."
+      ],
+      "photo": {
+        "file": "history-cusco-2.jpg",
+        "w": 960,
+        "h": 720,
+        "author": "Bgabel",
+        "source": "https://commons.wikimedia.org/wiki/File:Cusco-korikancha.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "alt": "Qorikancha and Santo Domingo in Cusco",
+        "caption": "Qorikancha and Santo Domingo in Cusco"
+      }
+    },
+    {
+      "id": "remains",
+      "title": "Earthquake, reconstruction and walking the two layers",
+      "text": "Cusco’s surviving fabric has also been affected by earthquakes and reconstruction. The visible age of a facade and the age of the wall behind it may differ substantially. Conservation accounts help explain why some buildings were repaired in forms associated with an older appearance, while other elements became more apparent after damage. A photograph of one facade cannot capture those successive decisions.",
+      "more": [
+        "A visit starting at Qorikancha and continuing to the plaza and nearby streets provides a workable order. Give the urban history time of its own rather than treating Cusco only as transport to other Andean sites. The careful placement of Inca walls and later buildings tells stories at the scale of the street that would otherwise be easy to miss.",
+        "The 1950 earthquake prompted recovery and conservation work that UNESCO traces through the following decades. Training specialists and choosing how to repair archaeological and historic monuments became sustained tasks rather than a single repair campaign. A building in the centre can therefore bear evidence of at least three histories: its early use, changes under Spanish colonial government, and the modern work that allowed parts of it to survive another disaster."
+      ],
+      "photo": {
+        "file": "history-cusco-1.jpg",
+        "w": 960,
+        "h": 720,
+        "author": "karlnorling",
+        "source": "https://commons.wikimedia.org/wiki/File:Plaza_de_Armas_Cusco,_Peru.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "alt": "Plaza de Armas in Cusco",
+        "caption": "Plaza de Armas in Cusco",
+        "context": true
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · City of Cuzco",
+      "url": "https://whc.unesco.org/en/list/273"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · City of Cuzco",
+      "url": "https://whc.unesco.org/en/list/273"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · City of Cuzco",
+      "url": "https://whc.unesco.org/en/list/273"
+    },
+    {
+      "section": "walk",
+      "label": "Read about Mexico City",
+      "url": "/hotels/north-america/mx/Mexico%20City.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Cusco conservation after the 1950 earthquake",
+      "url": "https://whc.unesco.org/archive/2013/whc13-37com-8e-en.pdf#page=210"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · City of Cuzco",
+      "https://whc.unesco.org/en/list/273"
+    ],
+    [
+      "UNESCO · Cusco conservation after the 1950 earthquake",
+      "https://whc.unesco.org/archive/2013/whc13-37com-8e-en.pdf#page=210"
+    ]
+  ],
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Choose the places that represent the periods you want to explore, and check access with the specific venue."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "Use the hotel directory to choose a base near the visits you have planned."
+  },
+  "city": "Cusco",
+  "focus": "The Inca capital and a Spanish city built amid its walls",
+  "photo": {
+    "file": "history-cusco-1.jpg",
+    "w": 960,
+    "h": 720,
+    "author": "karlnorling",
+    "source": "https://commons.wikimedia.org/wiki/File:Plaza_de_Armas_Cusco,_Peru.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "Plaza de Armas in Cusco",
+    "caption": "Plaza de Armas in Cusco"
+  }
+}

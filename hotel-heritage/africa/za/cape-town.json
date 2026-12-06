@@ -61,11 +61,34 @@
   "chapters": [
     {
       "title": "A community history recorded in streets",
-      "text": "The early houses of Bo-Kaap included rentals occupied by people whose lives were shaped by slavery and exile under colonial rule. Over time the district became a centre of Muslim life at the Cape. Auwal Masjid, established in the 1790s, helps put that history into a particular street and a place that still serves a community. Look at the changes in slope and the small scale of the street frontages as well as the colours of the houses."
+      "text": "The early houses of Bo-Kaap included rentals occupied by people whose lives were shaped by slavery and exile under colonial rule. Over time the district became a centre of Muslim life at the Cape. Auwal Masjid, established in the 1790s, helps put that history into a particular street and a place that still serves a community. Look at the changes in slope and the small scale of the street frontages as well as the colours of the houses.",
+      "photo": {
+        "file": "cape-town.jpg",
+        "w": 1200,
+        "h": 489,
+        "caption": "Colourful houses in Bo-Kaap, Cape Town",
+        "alt": "Colourful houses in Bo-Kaap, Cape Town",
+        "author": "SkyPixels",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Boe-Kaap.jpg"
+      }
     },
     {
       "title": "Connect the old houses to the city around them",
-      "text": "A walk out of Heritage Square toward Bo-Kaap moves from older commercial blocks towards residential streets on the hill. That change is part of the history, not just a difference in scenery. If your time is limited, see the two areas together and give the waterfront another part of the day so you can look carefully at how the central streets fit."
+      "text": "A walk out of Heritage Square toward Bo-Kaap moves from older commercial blocks towards residential streets on the hill. That change is part of the history, not just a difference in scenery. If your time is limited, see the two areas together and give the waterfront another part of the day so you can look carefully at how the central streets fit.",
+      "photo": {
+        "file": "history-cape-town-2.jpg",
+        "w": 615,
+        "h": 820,
+        "author": "LiebeB",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Auwal_Mosque_in_Bo-Kaap.jpg",
+        "caption": "Auwal Mosque in Bo-Kaap, Cape Town",
+        "alt": "Auwal Mosque in Bo-Kaap, Cape Town",
+        "context": true
+      }
     }
   ],
   "explore": [
@@ -87,7 +110,7 @@
     {
       "section": "walk",
       "label": "Visit Nairobi’s railway and museum districts in our Kenya guide",
-      "url": "/seo/hotels/africa/ke/Nairobi.html"
+      "url": "/hotels/africa/ke/Nairobi.html"
     }
   ]
 }

@@ -65,11 +65,33 @@
   "chapters": [
     {
       "title": "The capital underneath later Hanoi",
-      "text": "The imperial citadel offers a way into the history that predates the French-era buildings around the lake. The Lý dynasty established its citadel in the eleventh century on a site already used for earlier fortifications. Rebuilding over time left remains from several periods in one place. That layered site helps explain how Hanoi could grow as a capital long before the hotel district around the Opera House took shape."
+      "text": "The imperial citadel offers a way into the history that predates the French-era buildings around the lake. The Lý dynasty established its citadel in the eleventh century on a site already used for earlier fortifications. Rebuilding over time left remains from several periods in one place. That layered site helps explain how Hanoi could grow as a capital long before the hotel district around the Opera House took shape.",
+      "photo": {
+        "file": "history-hanoi-1.jpg",
+        "w": 960,
+        "h": 720,
+        "author": "lumoplank",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Hanoi_-_Hanoi10301.jpg",
+        "caption": "Đoan Môn gate at the Imperial Citadel of Thăng Long, Hanoi",
+        "alt": "Đoan Môn gate at the Imperial Citadel of Thăng Long, Hanoi"
+      }
     },
     {
       "title": "Three distinct settings",
-      "text": "The market streets preserve the memory of specialised trades through their names, the citadel records government and defence, and the Opera House area shows a much later building programme. Visits to two or three of these areas are more informative than an itinerary made up only of monuments around the lake. The Metropole belongs to the last of these settings but is within an outing of the older streets."
+      "text": "The market streets preserve the memory of specialised trades through their names, the citadel records government and defence, and the Opera House area shows a much later building programme. Visits to two or three of these areas are more informative than an itinerary made up only of monuments around the lake. The Metropole belongs to the last of these settings but is within an outing of the older streets.",
+      "photo": {
+        "file": "history-hanoi-2.jpg",
+        "w": 960,
+        "h": 642,
+        "author": "xiquinhosilva",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hanoi_Opera_House,_24_December_2016.jpg",
+        "caption": "Hanoi Opera House",
+        "alt": "Hanoi Opera House"
+      }
     }
   ],
   "explore": [
@@ -91,7 +113,7 @@
     {
       "section": "walk",
       "label": "Continue with the wartime and civic landmarks of Ho Chi Minh City",
-      "url": "/seo/hotels/asia/vn/Ho%20Chi%20Minh%20City.html"
+      "url": "/hotels/asia/vn/Ho%20Chi%20Minh%20City.html"
     }
   ]
 }

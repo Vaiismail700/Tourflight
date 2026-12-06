@@ -61,11 +61,33 @@
   "chapters": [
     {
       "title": "The palaces that gave the squares their name",
-      "text": "Many surviving buildings around the royal squares date from the fifteenth through eighteenth centuries. At Hanuman Dhoka, the palace shared space with ritual buildings and public courtyards. Look at the brickwork and carved timber on buildings arranged around the square; the details record Newar craft traditions as well as the authority of the kings who commissioned them."
+      "text": "Many surviving buildings around the royal squares date from the fifteenth through eighteenth centuries. At Hanuman Dhoka, the palace shared space with ritual buildings and public courtyards. Look at the brickwork and carved timber on buildings arranged around the square; the details record Newar craft traditions as well as the authority of the kings who commissioned them.",
+      "photo": {
+        "file": "kathmandu.jpg",
+        "w": 1133,
+        "h": 850,
+        "caption": "Basantapur Tower at Kathmandu Durbar Square",
+        "alt": "Basantapur Tower at Kathmandu Durbar Square",
+        "author": "Artha at English Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Basantapurpalace.JPG"
+      }
     },
     {
       "title": "Why the valley deserves more than one stop",
-      "text": "Kathmandu was one of several royal centres. Patan and Bhaktapur preserve their own squares, while places such as Boudhanath tell a story tied more closely to worship and pilgrimage. Seeing one royal square and one separate religious precinct gives a visitor a better sense of the valley. Plan travel between the sites before deciding whether to add a third stop."
+      "text": "Kathmandu was one of several royal centres. Patan and Bhaktapur preserve their own squares, while places such as Boudhanath tell a story tied more closely to worship and pilgrimage. Seeing one royal square and one separate religious precinct gives a visitor a better sense of the valley. Plan travel between the sites before deciding whether to add a third stop.",
+      "photo": {
+        "file": "history-kathmandu-2.jpg",
+        "w": 960,
+        "h": 720,
+        "author": "Sumitbhatt222",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Boudhanath_stupa_,_Kathmandu,_Nepal.jpg",
+        "caption": "Boudhanath",
+        "alt": "Boudhanath"
+      }
     }
   ],
   "explore": [
@@ -87,7 +109,7 @@
     {
       "section": "walk",
       "label": "Compare the planned streets and palace sites of Jaipur",
-      "url": "/seo/hotels/asia/in/Jaipur%2C%20Rajasthan.html"
+      "url": "/hotels/asia/in/Jaipur%2C%20Rajasthan.html"
     }
   ]
 }

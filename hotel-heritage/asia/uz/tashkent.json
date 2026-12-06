@@ -1,0 +1,137 @@
+{
+  "heading": "Tashkent",
+  "historyTitle": "The Chach oasis, the two cities and reconstruction",
+  "summary": "Read Tashkent’s history from the oasis and Chorsu through Russian and Soviet planning, the 1966 earthquake and the metro.",
+  "revised": "2026-12-06",
+  "history": [
+    "Read Tashkent’s history from the oasis and Chorsu through Russian and Soviet planning, the 1966 earthquake and the metro."
+  ],
+  "chapters": [
+    {
+      "id": "oasis",
+      "title": "Chach and a city fed by an oasis",
+      "text": "The name Tashkent belongs to a much longer urban history than the capital buildings visible today. Official Uzbek tourism material places the area within the early medieval polity of Chach. The wider oasis supported cultivation and settlements along the routes between the steppe, mountain valleys and other cities of Central Asia. It is important to distinguish the history of an urban region from the claim that today's built-up streets occupy exactly the same footprint as an ancient settlement.",
+      "more": [
+        "The older part of the city around Chorsu gives a later view of the same relationship between a town and its surrounding districts. A bazaar depends on regular movement of buyers and produce. Its importance can persist even if the structure housing the market has been rebuilt. The modern covered market is a starting place for understanding that continuity, rather than a surviving building of ancient Chach."
+      ],
+      "photo": {
+        "file": "history-tashkent-1.jpg",
+        "w": 547,
+        "h": 820,
+        "author": "Benjamin Goetzinger",
+        "source": "https://commons.wikimedia.org/wiki/File:Chorsu_bazaar_in_Tashkent,_Uzbekistan.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "alt": "The Chorsu Bazaar in Tashkent",
+        "caption": "The Chorsu Bazaar in Tashkent"
+      }
+    },
+    {
+      "id": "two-cities",
+      "title": "The Old City and the Russian imperial extension",
+      "text": "Russian forces took Tashkent in 1865. The subsequent colonial extension developed beside the existing city. The division often described as Old and New Tashkent was visible in the layout of streets, institutions and housing. It did not make the two parts self-contained, but it made the location of imperial investment and official functions more legible. A walk between market districts and later planned streets still invites comparison, even though both parts continued to change.",
+      "more": [
+        "In 1930 the capital of the Uzbek Soviet republic was transferred from Samarkand to Tashkent. New administrative responsibilities increased the scale of the city’s building programmes. This is a different change from the nineteenth-century conquest. One added a colonial extension, while the other made the city a capital within the Soviet system.",
+        "The Khast-Imam ensemble offers another view of the Old City. Its buildings include the Barak Khan madrasa, the Kaffal Shashi mausoleum and mosques, so a walk around the square brings together instruction, devotion and commemoration. It helps explain why “Old City” is a description of a part of town and a collection of functions, rather than a date for every structure. The survival of parts of this district through the 1966 earthquake also makes the ensemble important for comparing the city before and after reconstruction."
+      ],
+      "photo": {
+        "file": "history-tashkent-1.jpg",
+        "w": 547,
+        "h": 820,
+        "author": "Benjamin Goetzinger",
+        "source": "https://commons.wikimedia.org/wiki/File:Chorsu_bazaar_in_Tashkent,_Uzbekistan.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "alt": "The Chorsu Bazaar in Tashkent",
+        "caption": "The Chorsu Bazaar in Tashkent",
+        "context": true
+      }
+    },
+    {
+      "id": "earthquake",
+      "title": "The earthquake of 1966, reconstruction and the metro",
+      "text": "The 1966 earthquake destroyed extensive housing and made the relationship between the older and newer parts of the city a practical question. Reconstruction included large housing schemes and changes to streets and services. It affected families' locations as well as the appearance of the city. Some spaces kept their old names even when their architecture and function changed.",
+      "more": [
+        "The first metro stations opened in 1977. The metro belongs to the longer postwar development of the capital, not to the immediate emergency response. The decorated stations bring public art and movement into the same encounter. A city visit can use three scales: Chorsu and its surrounding streets, later planned districts, and the metro linking neighbourhoods across the modern capital."
+      ],
+      "photo": {
+        "file": "history-tashkent-2.jpg",
+        "w": 546,
+        "h": 820,
+        "author": "Tim Adams",
+        "source": "https://commons.wikimedia.org/wiki/File:Alisher_Navoiy_station_on_Uzbekistan_Line_of_Tashkent_Metro_in_Tashkent_Uzbekistan.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "alt": "Alisher Navoiy station in the Tashkent Metro",
+        "caption": "Alisher Navoiy station in the Tashkent Metro"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Uzbekistan Travel · History of Tashkent",
+      "url": "https://uzbekistan.travel/en/o/history-of-tashkent/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "University of Manchester · Reproducing Tashkent and the divided city",
+      "url": "https://research.manchester.ac.uk/files/216118310/FULL_TEXT.PDF#page=117"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Uzbekistan Travel · Tashkent Metro and its stations",
+      "url": "https://uzbekistan.travel/en/o/metro-in-tashkent/"
+    },
+    {
+      "section": "walk",
+      "label": "Read about Samarkand",
+      "url": "/hotels/asia/uz/Samarkand.html"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Uzbekistan Travel · Khast-Imam ensemble",
+      "url": "https://uzbekistan.travel/en/o/khazrati-imam/"
+    }
+  ],
+  "sources": [
+    [
+      "Uzbekistan Travel · History of Tashkent",
+      "https://uzbekistan.travel/en/o/history-of-tashkent/"
+    ],
+    [
+      "University of Manchester · Reproducing Tashkent and the divided city",
+      "https://research.manchester.ac.uk/files/216118310/FULL_TEXT.PDF#page=117"
+    ],
+    [
+      "Uzbekistan Travel · Tashkent Metro and its stations",
+      "https://uzbekistan.travel/en/o/metro-in-tashkent/"
+    ],
+    [
+      "Uzbekistan Travel · Khast-Imam ensemble",
+      "https://uzbekistan.travel/en/o/khazrati-imam/"
+    ]
+  ],
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Choose the places that represent the periods you want to explore, and check access with the specific venue."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "Use the hotel directory to choose a base near the visits you have planned."
+  },
+  "city": "Tashkent",
+  "focus": "The Chach oasis, the two cities and reconstruction",
+  "photo": {
+    "file": "history-tashkent-1.jpg",
+    "w": 547,
+    "h": 820,
+    "author": "Benjamin Goetzinger",
+    "source": "https://commons.wikimedia.org/wiki/File:Chorsu_bazaar_in_Tashkent,_Uzbekistan.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "The Chorsu Bazaar in Tashkent",
+    "caption": "The Chorsu Bazaar in Tashkent"
+  }
+}

@@ -9,11 +9,33 @@
   "chapters": [
     {
       "title": "What the castle governed",
-      "text": "The site connects to the early settlement associated with the name Dubh Linn. From 1204 until 1922, the castle served English and later British rule in Ireland. Its surviving medieval elements and later State Apartments belong to different stages of that political role. Even a view from the outside helps explain why a building with an old defensive setting could become a centre of administration."
+      "text": "The site connects to the early settlement associated with the name Dubh Linn. From 1204 until 1922, the castle served English and later British rule in Ireland. Its surviving medieval elements and later State Apartments belong to different stages of that political role. Even a view from the outside helps explain why a building with an old defensive setting could become a centre of administration.",
+      "photo": {
+        "file": "dublin.jpg",
+        "w": 1200,
+        "h": 800,
+        "caption": "The Dubhlinn Gardens and Dublin Castle",
+        "alt": "The Dubhlinn Gardens and Dublin Castle",
+        "author": "J.-H. Janßen",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Dubhlinn_Gardens_Dublin_Castle_01.JPG",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "title": "A hotel across from the Green",
-      "text": "As the city expanded, Georgian squares gave central Dublin more room around its public and private buildings. St Stephen’s Green offers a way to see how public space became part of the daily city. In 1922, work on the constitution of the Irish Free State took place at The Shelbourne beside the Green. Political history therefore connects the hotel and castle even though they were built for different purposes."
+      "text": "As the city expanded, Georgian squares gave central Dublin more room around its public and private buildings. St Stephen’s Green offers a way to see how public space became part of the daily city. In 1922, work on the constitution of the Irish Free State took place at The Shelbourne beside the Green. Political history therefore connects the hotel and castle even though they were built for different purposes.",
+      "photo": {
+        "file": "history-dublin-2.jpg",
+        "w": 960,
+        "h": 719,
+        "author": "Dronepicr (edited by King of Hearts ) Edit corrects CA and sharpens image",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dublin_Stephen%27s_Green-44_edit.jpg",
+        "caption": "St Stephen's Green",
+        "alt": "St Stephen's Green"
+      }
     }
   ],
   "walk": {
@@ -83,7 +105,7 @@
     {
       "section": "stay",
       "label": "Compare another Georgian city walk in Edinburgh",
-      "url": "/seo/hotels/europe/gb/Edinburgh.html"
+      "url": "/hotels/europe/gb/Edinburgh.html"
     }
   ]
 }

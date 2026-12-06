@@ -1,0 +1,155 @@
+{
+  "heading": "Osaka",
+  "historyTitle": "From Naniwa’s court to a canal and factory city",
+  "summary": "Explore Osaka’s Naniwa Palace, Hideyoshi’s castle, canal merchants and the experience of wartime Osaka.",
+  "history": [
+    "Explore Osaka’s Naniwa Palace, Hideyoshi’s castle, canal merchants and the experience of wartime Osaka."
+  ],
+  "chapters": [
+    {
+      "id": "naniwa",
+      "title": "A port and court at ancient Naniwa",
+      "text": "Long before modern Osaka, Naniwa was a port connected with exchanges around East Asia. Its location near waterways gave it a role in receiving goods and people arriving by sea and moving them inland. The court established palaces in the area in the Asuka and Nara periods. Their remains put a political centre alongside the older story of exchange. The two palace phases survive in archaeological evidence beneath and around the present park.",
+      "more": [
+        "Begin at Naniwa Palace Site Park, where marked building positions reveal the scale of the grounds. The Osaka Museum of History nearby helps connect the excavations to the city that grew over them. From there the later Osaka Castle is within sight. The open palace site and the high castle walls show how differently rulers in different centuries used the same part of the city."
+      ],
+      "photo": {
+        "w": 1200,
+        "h": 578,
+        "author": "Wikiwikiyarou",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Naniwanomiya.jpg",
+        "file": "history-osaka-0.jpg",
+        "caption": "The Naniwa Palace archaeological site",
+        "alt": "The Naniwa Palace archaeological site"
+      }
+    },
+    {
+      "id": "castle",
+      "title": "Hideyoshi's castle and the struggle for Osaka",
+      "text": "Toyotomi Hideyoshi began building Osaka Castle in 1583, when competing military houses were being brought under a more unified government. Construction on that scale showed who could command labour, materials and the routes supplying the site. In the early seventeenth century the stronghold became the focus of the Osaka campaigns. The defeat of the Toyotomi in 1615 cleared the way for Tokugawa rule to consolidate.",
+      "more": [
+        "The fortress was rebuilt under the Tokugawa. The main tower visitors see dates from a further reconstruction in 1931. Start along a stretch of moat to get a view of the stones and changes in height, then go toward the central tower. The route helps keep the history of the stronghold and the history of its twentieth-century commemoration in view."
+      ],
+      "photo": {
+        "w": 1200,
+        "h": 800,
+        "author": "663highland",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_03bs3200.jpg",
+        "file": "history-osaka-1.jpg",
+        "caption": "The reconstructed main tower of Osaka Castle",
+        "alt": "The reconstructed main tower of Osaka Castle"
+      }
+    },
+    {
+      "id": "canals",
+      "title": "Markets, waterways and popular entertainment",
+      "text": "Under Tokugawa rule, Osaka became a distribution centre for goods and especially for rice. Canals and rivers made it possible to unload bulk cargo close to warehouses and trading streets. The city's reputation as the nation's kitchen came out of this role in supplying markets. Water routes also encouraged specialised districts. Along Dōtonbori, the story includes entertainment and theatres as well as the movement of goods.",
+      "more": [
+        "Visit the canal from street level and pause on a bridge to compare the two banks. Bright signs and food shops are part of today's street life, while the water still explains the shape of the district. For the commercial history, pair this walk with Nakanoshima, where the relationship between islands, bridges and business streets is visible on a broader scale."
+      ],
+      "photo": {
+        "w": 1200,
+        "h": 798,
+        "author": "Type specimen",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Osaka_Dotonbori_Ebisu_Bridge.jpg",
+        "file": "history-osaka-2.jpg",
+        "caption": "Dōtonbori Canal at Ebisu Bridge",
+        "alt": "Dōtonbori Canal at Ebisu Bridge"
+      }
+    },
+    {
+      "id": "war",
+      "title": "Industry, wartime loss and the rebuilt city",
+      "text": "From the Meiji period Osaka developed as an industrial city. In the twentieth century industrial capacity also made the city important for war production. Allied air raids in 1945 destroyed homes and workplaces and killed civilians. Peace Osaka preserves accounts of that experience. They put the consequences of industrial warfare into the history of ordinary neighbourhoods within the modern metropolis.",
+      "more": [
+        "The area around the castle offers an opportunity to give this period a separate visit. The rebuilt city carries the history of the fire raids less visibly than the medieval castle carries its history of sieges. A museum visit fills in part of that gap and gives meaning to the contrast between historical landmarks and the dense postwar streets around them."
+      ],
+      "photo": {
+        "w": 1019,
+        "h": 729,
+        "author": "Unknown photographer",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Osaka_station_disastrous_scene_of_after_Great_Osaka_Air_Raid.jpg",
+        "file": "history-osaka-3.jpg",
+        "caption": "The area outside Osaka Station after the air raid",
+        "alt": "The area outside Osaka Station after the air raid"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Osaka Tourism · Naniwa Palace Ruins Park",
+      "url": "https://osaka-info.jp/en/spot/remains-naniwa-no-miya-palace/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Japan National Tourism Organization · Osaka Castle",
+      "url": "https://www.japan.travel/en/spot/1087/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Osaka Tourism · History of Osaka",
+      "url": "https://osaka-info.jp/en/osaka/basic/osaka-history/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Peace Osaka · English exhibition guide",
+      "url": "https://www.peace-osaka.or.jp/sys/wp-content/themes/peaceosaka/assets/images/education/worksheet/guide_english.pdf"
+    },
+    {
+      "section": "walk",
+      "label": "Read about Japan’s capital, Tokyo",
+      "url": "/hotels/asia/jp/Tokyo.html"
+    }
+  ],
+  "sources": [
+    [
+      "Osaka Tourism · Naniwa Palace Ruins Park",
+      "https://osaka-info.jp/en/spot/remains-naniwa-no-miya-palace/"
+    ],
+    [
+      "Japan National Tourism Organization · Osaka Castle",
+      "https://www.japan.travel/en/spot/1087/"
+    ],
+    [
+      "Osaka Tourism · History of Osaka",
+      "https://osaka-info.jp/en/osaka/basic/osaka-history/"
+    ],
+    [
+      "Peace Osaka · English exhibition guide",
+      "https://www.peace-osaka.or.jp/sys/wp-content/themes/peaceosaka/assets/images/education/worksheet/guide_english.pdf"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Pair the palace site with the castle and the history museum. Save a second walk for Dōtonbori’s canal and its bridges."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Compare rail access for the castle and the palace site with walkable access around Namba if the canal is your main stop."
+  },
+  "seoTitle": "Osaka history and travel guide",
+  "city": "Osaka",
+  "focus": "From Naniwa’s court to a canal and factory city",
+  "photo": {
+    "w": 1200,
+    "h": 800,
+    "author": "663highland",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_03bs3200.jpg",
+    "file": "history-osaka-1.jpg",
+    "caption": "The reconstructed main tower of Osaka Castle",
+    "alt": "The reconstructed main tower of Osaka Castle"
+  }
+}

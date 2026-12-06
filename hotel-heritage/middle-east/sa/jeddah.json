@@ -54,11 +54,33 @@
   "chapters": [
     {
       "title": "A port and a route to Makkah",
-      "text": "The heritage district took shape around two uses of the same waterfront. From the seventh century, Jeddah grew as an Indian Ocean trading port and a place where pilgrims continued inland to Makkah. People and goods arrived from different shores, bringing craftsmen and building ideas into contact. This is why the architecture of Al Balad reflects wider Red Sea traditions while remaining closely tied to the streets of one town."
+      "text": "The heritage district took shape around two uses of the same waterfront. From the seventh century, Jeddah grew as an Indian Ocean trading port and a place where pilgrims continued inland to Makkah. People and goods arrived from different shores, bringing craftsmen and building ideas into contact. This is why the architecture of Al Balad reflects wider Red Sea traditions while remaining closely tied to the streets of one town.",
+      "photo": {
+        "file": "jeddah.jpg",
+        "w": 1200,
+        "h": 800,
+        "caption": "Historic buildings in Al Balad, Jeddah",
+        "alt": "Historic buildings in Al Balad, Jeddah",
+        "author": "Francisco Anzola",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Old_Jeddah_(Al_Balad)_architecture_3_Feb_2022.jpg"
+      }
     },
     {
       "title": "Why the houses face the street as they do",
-      "text": "Some of the tallest residences were built by prosperous merchants in the late nineteenth century. Coral stone and plaster formed the body of the buildings, while projecting wooden roshan set the upper rooms apart from the lane. If you stop in a small square and look back, you can see those houses beside lower shops and mosques. The contrast explains how wealth, worship and trade shared the old town."
+      "text": "Some of the tallest residences were built by prosperous merchants in the late nineteenth century. Coral stone and plaster formed the body of the buildings, while projecting wooden roshan set the upper rooms apart from the lane. If you stop in a small square and look back, you can see those houses beside lower shops and mosques. The contrast explains how wealth, worship and trade shared the old town.",
+      "photo": {
+        "file": "history-jeddah-2.jpg",
+        "w": 960,
+        "h": 720,
+        "author": "Richard Mortel from Riyadh, Saudi Arabia",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bayt_Nasif,_1872,_old_Jeddah,_Saudi_Arabia_(5)_(50703484406).jpg",
+        "caption": "Nasseef House",
+        "alt": "Nasseef House"
+      }
     }
   ],
   "explore": [
@@ -80,7 +102,7 @@
     {
       "section": "walk",
       "label": "Follow Jeddah’s pilgrimage connection in the Makkah guide",
-      "url": "/seo/hotels/middle-east/sa/Makkah.html"
+      "url": "/hotels/middle-east/sa/Makkah.html"
     }
   ]
 }

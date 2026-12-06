@@ -1,0 +1,138 @@
+{
+  "heading": "Mexico City",
+  "historyTitle": "Tenochtitlan, New Spain and a capital built across a lake valley",
+  "summary": "Read Mexico City’s history through the Templo Mayor, the Zócalo and Xochimilco, including the changes brought by conquest and later reconstruction.",
+  "revised": "2026-12-06",
+  "history": [
+    "Read Mexico City’s history through the Templo Mayor, the Zócalo and Xochimilco, including the changes brought by conquest and later reconstruction."
+  ],
+  "chapters": [
+    {
+      "id": "lake-city",
+      "title": "Tenochtitlan and the lake beneath the modern street plan",
+      "text": "The Mexica capital of Tenochtitlan stood in the system of lakes occupying the Valley of Mexico. People used dikes, canals, causeways and other hydraulic works to move between settlements and manage water. The great ceremonial centre can be read near the present Zócalo, where excavated remains of the Templo Mayor stand alongside later buildings. The ruins are a reminder that the city’s history is visible in layers at the same address.",
+      "more": [
+        "The modern appearance of the central streets can conceal the earlier relationship between neighbourhoods and water. An old causeway might lead through a space that now looks entirely inland. Read an early map alongside the site rather than assuming the present shoreline, or lack of one, tells you where people could go in the earlier city."
+      ],
+      "photo": {
+        "file": "history-mexico-city-2.jpg",
+        "w": 960,
+        "h": 720,
+        "author": "Juan Carlos Fonseca Mata",
+        "source": "https://commons.wikimedia.org/wiki/File:Ruinas_del_Templo_Mayor_-_Centro_Hist%C3%B3rico_de_la_Ciudad_de_M%C3%A9xico.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "alt": "The excavated Templo Mayor site in central Mexico City",
+        "caption": "The excavated Templo Mayor site in central Mexico City"
+      }
+    },
+    {
+      "id": "colonial",
+      "title": "The capital of New Spain and the public square",
+      "text": "After the conquest in 1521, the Spanish built the capital of New Spain on the site of Tenochtitlan. The cathedral, government buildings and main plaza made the new authorities visible at the city's centre. Reusing an established urban site made it possible to take advantage of existing connections while changing the institutions that controlled them. It did not erase the people, materials or earlier use of the land.",
+      "more": [
+        "In the Zócalo, compare the open square and its surrounding facades with the exposed ceremonial ruins nearby. The distance is small, but the places belong to different political and religious arrangements. That close relationship makes otherwise abstract changes in government tangible."
+      ],
+      "photo": {
+        "file": "history-mexico-city-1.jpg",
+        "w": 590,
+        "h": 820,
+        "author": "Adam Jones from Kelowna, BC, Canada",
+        "source": "https://commons.wikimedia.org/wiki/File:Cathedral_with_Flag_-_Zocalo_(Central_Plaza)_-_Mexico_City_-_Mexico_(45241069645).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "alt": "The Metropolitan Cathedral beside the Zócalo in Mexico City",
+        "caption": "The Metropolitan Cathedral beside the Zócalo in Mexico City"
+      }
+    },
+    {
+      "id": "wider-city",
+      "title": "Xochimilco and a capital rebuilt in the twentieth century",
+      "text": "Xochimilco preserves canals and chinampas, the cultivated plots made in relation to the lake system. It is part of the same World Heritage designation, but the canals tell a history of cultivation and movement rather than one of government buildings. Visit it separately from the historic centre. The contrast shows why the history of Mexico City is inseparable from food production and water management beyond the main plaza.",
+      "more": [
+        "The capital continued to expand across the valley. The September 1985 earthquakes exposed severe vulnerabilities in the built-up city and prompted changes in how communities organised and how damaged areas were rebuilt. Those events belong to the city's modern history alongside the long changes to its lakes. The Templo Mayor, the Zócalo and Xochimilco make a good starting sequence, while the twentieth-century city explains why so many people now live and work far beyond those places.",
+        "Chapultepec Castle provides a place to follow political changes outside the Zócalo. Its uses include a military college, the nineteenth-century imperial residence of Maximilian and Carlota, and later presidential use. A 1939 decree directed that the castle become a museum of Mexican history. Thus a single building connects different governments and later decisions about the public presentation of history. Its hill location in Chapultepec offers another urban setting for understanding the city."
+      ],
+      "photo": {
+        "file": "history-mexico-city-1.jpg",
+        "w": 590,
+        "h": 820,
+        "author": "Adam Jones from Kelowna, BC, Canada",
+        "source": "https://commons.wikimedia.org/wiki/File:Cathedral_with_Flag_-_Zocalo_(Central_Plaza)_-_Mexico_City_-_Mexico_(45241069645).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "alt": "The Metropolitan Cathedral beside the Zócalo in Mexico City",
+        "caption": "The Metropolitan Cathedral beside the Zócalo in Mexico City",
+        "context": true
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Historic Centre of Mexico City and Xochimilco",
+      "url": "https://whc.unesco.org/en/list/412/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Historic Centre of Mexico City and Xochimilco",
+      "url": "https://whc.unesco.org/en/list/412/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Historic Centre of Mexico City and Xochimilco",
+      "url": "https://whc.unesco.org/en/list/412/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNAM · Mexico City after the 1985 earthquakes",
+      "url": "https://www.puec.unam.mx/pdf/publicaciones_digitales/20_anos_despues.pdf#page=9"
+    },
+    {
+      "section": "walk",
+      "label": "Read about Cusco",
+      "url": "/hotels/south-america/pe/Cusco.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "INAH · Chapultepec Castle and the National Museum of History",
+      "url": "https://lugares.inah.gob.mx/es/fut-cultura/6523"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Historic Centre of Mexico City and Xochimilco",
+      "https://whc.unesco.org/en/list/412/"
+    ],
+    [
+      "UNAM · Mexico City after the 1985 earthquakes",
+      "https://www.puec.unam.mx/pdf/publicaciones_digitales/20_anos_despues.pdf#page=9"
+    ],
+    [
+      "INAH · Chapultepec Castle and the National Museum of History",
+      "https://lugares.inah.gob.mx/es/fut-cultura/6523"
+    ]
+  ],
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Choose the places that represent the periods you want to explore, and check access with the specific venue."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "Use the hotel directory to choose a base near the visits you have planned."
+  },
+  "city": "Mexico City",
+  "focus": "Tenochtitlan, New Spain and a capital built across a lake valley",
+  "photo": {
+    "file": "history-mexico-city-1.jpg",
+    "w": 590,
+    "h": 820,
+    "author": "Adam Jones from Kelowna, BC, Canada",
+    "source": "https://commons.wikimedia.org/wiki/File:Cathedral_with_Flag_-_Zocalo_(Central_Plaza)_-_Mexico_City_-_Mexico_(45241069645).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": "The Metropolitan Cathedral beside the Zócalo in Mexico City",
+    "caption": "The Metropolitan Cathedral beside the Zócalo in Mexico City"
+  }
+}

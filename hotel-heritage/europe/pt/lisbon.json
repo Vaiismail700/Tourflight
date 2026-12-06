@@ -9,11 +9,33 @@
   "chapters": [
     {
       "title": "Reconstruction and a regular street plan",
-      "text": "The earthquake and its aftermath damaged the lower city. The rebuilding of Baixa established a more regular layout, with broad approaches and streets arranged around commerce. Walk north through the arch from Praça do Comércio and the pattern becomes obvious. The streets do not read in the same way as the narrow, sloping alleys of older districts. That difference is visible at ground level rather than only in records of the earthquake."
+      "text": "The earthquake and its aftermath damaged the lower city. The rebuilding of Baixa established a more regular layout, with broad approaches and streets arranged around commerce. Walk north through the arch from Praça do Comércio and the pattern becomes obvious. The streets do not read in the same way as the narrow, sloping alleys of older districts. That difference is visible at ground level rather than only in records of the earthquake.",
+      "photo": {
+        "file": "lisbon.jpg",
+        "w": 1200,
+        "h": 236,
+        "caption": "Praça do Comércio beside the Tagus in Lisbon",
+        "alt": "Praça do Comércio beside the Tagus in Lisbon",
+        "author": "Utilisateur ouikipedia",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Panorama_of_Pra%C3%A7a_do_comercio.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
     },
     {
       "title": "Life in the hills and above the new centre",
-      "text": "Alfama preserves a street pattern different from the reconstructed heart of Baixa. Chiado and the area around Praça Luís de Camões tell another story of routes connecting different levels of the city. It is worth moving between two of these areas on separate walks. The changes in gradient, street width and sight lines explain why accommodation in one can feel quite different from another."
+      "text": "Alfama preserves a street pattern different from the reconstructed heart of Baixa. Chiado and the area around Praça Luís de Camões tell another story of routes connecting different levels of the city. It is worth moving between two of these areas on separate walks. The changes in gradient, street width and sight lines explain why accommodation in one can feel quite different from another.",
+      "photo": {
+        "file": "history-lisbon-2.jpg",
+        "w": 960,
+        "h": 540,
+        "author": "Dale Cruse - 10M views from San Francisco, CA, USA",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Alfama_Rooftops_and_Tagus_River_View,_Lisbon_(54733828355).jpg",
+        "caption": "Alfama rooftops and the Tagus in Lisbon",
+        "alt": "Alfama rooftops and the Tagus in Lisbon"
+      }
     }
   ],
   "walk": {
@@ -79,7 +101,7 @@
     {
       "section": "walk",
       "label": "Follow another waterfront-and-bridge walk along the Seine in Paris",
-      "url": "/seo/hotels/europe/fr/Paris.html"
+      "url": "/hotels/europe/fr/Paris.html"
     }
   ]
 }

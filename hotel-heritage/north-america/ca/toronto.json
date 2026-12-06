@@ -10,11 +10,33 @@
   "chapters": [
     {
       "title": "The market and the industrial east",
-      "text": "The old town developed a network of markets and commercial streets near the waterfront. Gooderham & Worts occupied land in the district now known for its preserved distillery buildings from the nineteenth century. The large brick structures were arranged for work and storage. Their reuse for shops and other activities can be understood by looking at the former service spaces as well as the streets that now draw visitors."
+      "text": "The old town developed a network of markets and commercial streets near the waterfront. Gooderham & Worts occupied land in the district now known for its preserved distillery buildings from the nineteenth century. The large brick structures were arranged for work and storage. Their reuse for shops and other activities can be understood by looking at the former service spaces as well as the streets that now draw visitors.",
+      "photo": {
+        "file": "history-toronto-1.jpg",
+        "w": 960,
+        "h": 809,
+        "author": "Geo Swan stitched by Marku1988 This image was created with Hugin .",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gooderham.jpg",
+        "caption": "Distillery District",
+        "alt": "Distillery District"
+      }
     },
     {
       "title": "The hotel and the railway boom",
-      "text": "The Royal York opened in 1929, during the era when Canadian railway companies built imposing places for travellers to stay. Its position across from the station made the hotel and the rail journey part of the same experience. This later district gives a useful contrast to the Market and Distillery districts, where much of what survives recalls commerce and production rather than long-distance arrivals."
+      "text": "The Royal York opened in 1929, during the era when Canadian railway companies built imposing places for travellers to stay. Its position across from the station made the hotel and the rail journey part of the same experience. This later district gives a useful contrast to the Market and Distillery districts, where much of what survives recalls commerce and production rather than long-distance arrivals.",
+      "photo": {
+        "file": "toronto.jpg",
+        "w": 1200,
+        "h": 836,
+        "caption": "Union Station on Front Street in Toronto",
+        "alt": "Union Station on Front Street in Toronto",
+        "author": "Wladyslaw",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Toronto_-_ON_-_Union_Station.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
     }
   ],
   "walk": {
@@ -80,7 +102,7 @@
     {
       "section": "stay",
       "label": "Compare the railway-hotel setting of Château Frontenac in Québec City",
-      "url": "/seo/hotels/north-america/ca/Quebec%2C%20Quebec.html"
+      "url": "/hotels/north-america/ca/Quebec%2C%20Quebec.html"
     }
   ]
 }

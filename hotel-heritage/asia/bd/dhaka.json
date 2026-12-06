@@ -1,10 +1,9 @@
 {
   "city": "Dhaka",
-  "summary": "Discover Mughal Dhaka, the old city's riverside palace and one of the capital's longest-established international hotels.",
-  "historyTitle": "A Mughal fort and a Nawab’s palace",
+  "summary": "Follow Dhaka from the Buriganga and Mughal Jahangirnagar through muslin, the Nawabs, the Language Movement and independence.",
+  "historyTitle": "From Bengal’s river trade to the capital of Bangladesh",
   "history": [
-    "Start with the distance between Lalbagh Fort and the Buriganga. The fort recalls an era when Mughal governors gave the city a fortified seat. Near the river, Ahsan Manzil tells a later story about the Dhaka Nawabs and a city shaped by its waterfront. Looking at the mosque and tomb at Lalbagh before seeing the palace gives the old streets around them a clearer chronology.",
-    "At the late-seventeenth-century Lalbagh Fort, the surviving buildings include a mosque, a hall and the tomb of Bibi Pari. They show how a Mughal palace-fort combined residence and ceremony within its walls. Ahsan Manzil then brings the story forward to the Dhaka Nawabs. The two sites are best given separate stops, with travel time between them."
+    "Follow Dhaka from the Buriganga and Mughal Jahangirnagar through muslin, the Nawabs, the Language Movement and independence."
   ],
   "hotels": [
     {
@@ -39,9 +38,37 @@
     [
       "Banglapedia · Nawab family of Dhaka",
       "https://en.banglapedia.org/index.php/Nawab_Family_of_Dhaka"
+    ],
+    [
+      "UNESCO Tentative List · Mughal forts and waterways of Dhaka",
+      "https://whc.unesco.org/en/tentativelists/6675"
+    ],
+    [
+      "Willem van Schendel · A History of Bangladesh, chronology",
+      "https://assets.cambridge.org/97811084/73699/frontmatter/9781108473699_frontmatter.pdf#page=22"
+    ],
+    [
+      "Sirajul Islam · Business History of Dhaka up to 1947",
+      "https://muslintrust.org/wp-content/uploads/2018/01/commercial-history-of-dhaka.pdf"
+    ],
+    [
+      "University of Dhaka · Historical outline",
+      "https://du.ac.bd/university/HistoricalOutline"
+    ],
+    [
+      "Banglapedia · Language Movement",
+      "https://en.banglapedia.org/index.php/Language_Movement"
+    ],
+    [
+      "UNESCO Memory of the World · Historic 7 March speech",
+      "https://www.unesco.org/en/memory-world/historic-7th-march-speech-bangabandhu-sheikh-mujibur-rahman?hub=66931"
+    ],
+    [
+      "Banglapedia · The War of Liberation",
+      "https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The"
     ]
   ],
-  "focus": "Lalbagh Fort, Ahsan Manzil & Historic Hotels",
+  "focus": "From Bengal’s river trade to the capital of Bangladesh",
   "revised": "2026-12-06",
   "photo": {
     "file": "dhaka.jpg",
@@ -64,12 +91,119 @@
   },
   "chapters": [
     {
-      "title": "From fortified residence to riverfront palace",
-      "text": "Lalbagh’s surviving core belongs to a Mughal palace-fort begun in 1678. A mosque, the tomb associated with Bibi Pari and a hall survived within its walls. These buildings explain the fort’s role as a place of residence and ceremony as well as protection. Nearly two centuries later, the Dhaka Nawabs built Ahsan Manzil on the Buriganga site between 1859 and 1872. Its riverfront position reflects a later centre of influence in the same city."
+      "id": "river-setting",
+      "title": "Before the Mughal capital: a city of the Bengal delta",
+      "text": "Dhaka’s oldest surviving buildings are only one part of its history. To understand why a capital developed here, begin with the waterways of the Bengal delta. The Buriganga ran beside the city, connecting landing places and markets to a much larger network of rivers. In a region where water transport carried people and bulky cargo, such a site offered access both to the interior and to trade towards the Bay of Bengal. The commercial connections made a town on the river useful to rulers well before there was a modern capital with its present boundaries.",
+      "more": [
+        "The origins of the city and of its name have been told in several ways. The evidence for the early settlement is less continuous than the evidence for the Mughal city that followed. It is safer to keep these histories distinct. The seventeenth century gives us a relatively legible political and architectural record, but that record begins in an already inhabited and traded landscape. Across the delta, towns such as Sonargaon were centres in their own right. They make it easier to understand why Dhaka could grow quickly when imperial power concentrated here."
+      ],
+      "photo": {
+        "file": "history-dhaka-1.jpg",
+        "w": 960,
+        "h": 640,
+        "author": "Jubair Bin Iqbal",
+        "source": "https://commons.wikimedia.org/wiki/File:Burigonga_River.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "caption": "The Buriganga River beside Dhaka",
+        "alt": "The Buriganga River beside Dhaka"
+      }
     },
     {
-      "title": "What life at the river made possible",
-      "text": "Ahsan Manzil was both a family home and a place where the Nawabs met people and exercised influence. Seen from the riverside rather than only from the front gate, the site helps explain why an elite household chose that address. Today the two sites sit inside dense city streets. Give yourself time to observe how the route from the formal Mughal grounds to the river still passes through a working part of Dhaka."
+      "id": "city-history",
+      "title": "Jahangirnagar, the river forts and Lalbagh",
+      "text": "Around 1610 the Mughal provincial administration established itself at Dhaka under Islam Khan and the city was associated with the name Jahangirnagar, after Emperor Jahangir. Government at Dhaka linked the management of eastern Bengal to the rivers on which markets, military patrols and communications depended. The surviving Mughal sites should therefore be read together. A fort watching a river approach had a different job from a building used by the governor’s household, even if both appear today under the broad heading of Mughal architecture.",
+      "more": [
+        "Work on Lalbagh Fort began in 1678. Within its enclosure are a mosque, the tomb associated with Bibi Pari and a building used as an audience hall. The arrangement matters as much as individual ornament. Moving between these buildings reveals how accommodation, ceremony, prayer and commemoration could share a defended site. It also keeps Lalbagh in proportion. The fort cannot tell the whole story of the seventeenth-century city. It is one substantial remnant of a riverside capital whose trading streets, houses and connections reached far beyond its walls."
+      ],
+      "photo": {
+        "file": "history-dhaka-1.jpg",
+        "w": 960,
+        "h": 533,
+        "author": "Farha Fawzia Atashi",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%A6%B2%E0%A6%BE%E0%A6%B2_%E0%A6%95%E0%A7%87%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%BE.jpg",
+        "caption": "Lalbagh Fort",
+        "alt": "Lalbagh Fort"
+      }
+    },
+    {
+      "id": "textiles",
+      "title": "Muslin and craft beyond the city walls",
+      "text": "The name Dhaka became attached internationally to remarkable cotton fabrics, yet the industry was spread across a region. Weavers, spinners and other workers in villages and river settlements supplied different stages of production. Sonargaon, Dhamrai and places along the Shitalakshya belonged to the wider textile landscape described in Bangladesh’s UNESCO tentative-list submission. Boats moved the fabrics through market networks, and merchants organised sales to courts and foreign buyers. The spread of the trade helps explain why the story of muslin cannot be located in a single palace or workshop.",
+      "more": [
+        "As European trading concerns expanded, the commercial conditions changed. The growth of industrial production in Britain and changes in the terms of trade weakened older handloom markets. Yet the older city was not reduced to the fate of one fabric. It retained trade and craft districts, and the skills behind cloth-making continued to be cultivated in other forms. In a market lane or a museum gallery, pay attention to the people mentioned in the label: the spinner, weaver, trader and patron did different work, even when the finished cloth reached a buyer under one place-name."
+      ],
+      "photo": {
+        "file": "history-dhaka-1.jpg",
+        "w": 960,
+        "h": 640,
+        "author": "Jubair Bin Iqbal",
+        "source": "https://commons.wikimedia.org/wiki/File:Burigonga_River.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "caption": "The Buriganga River beside Dhaka",
+        "alt": "The Buriganga River beside Dhaka",
+        "context": true
+      }
+    },
+    {
+      "id": "chapter-2",
+      "title": "Ahsan Manzil and a city shaped by colonial rule",
+      "text": "On the Buriganga, Ahsan Manzil gives the visitor a way into nineteenth-century Dhaka. It was the residence of the Nawab family and a setting in which hospitality and influence were exercised. Its position is central to its story. Getting to the house by water, or at least approaching it with the river in view, shows why this was a desirable address for a household with broad commercial and political connections. The river frontage was part of the life of the building, a fact that can disappear when the palace is approached solely as a museum façade.",
+      "more": [
+        "Dhaka gained a new administrative role as the capital of Eastern Bengal and Assam in 1905. That arrangement ended after the reversal of the partition of Bengal in 1911. The two dates bracket a brief period but sit within a much longer change in the city’s institutions. The Nawabs’ influence, new educational bodies and regional arguments about political representation reached beyond the old commercial centre. Use Ahsan Manzil to see the world of a particular family, then travel to the university area to encounter a different kind of public institution."
+      ],
+      "photo": {
+        "file": "dhaka.jpg",
+        "w": 1200,
+        "h": 802,
+        "caption": "The pink façade of Ahsan Manzil in Old Dhaka",
+        "alt": "The pink façade of Ahsan Manzil in Old Dhaka",
+        "author": "Mahbub Hossain Shaheed (mahosha)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ahsan_Manzil-Front_View.jpg"
+      }
+    },
+    {
+      "id": "university",
+      "title": "The university, Partition and the Language Movement",
+      "text": "The University of Dhaka began teaching in 1921. Its buildings and grounds made higher education a visible part of the city beyond the oldest river districts. When British India was partitioned in 1947, Dhaka became the capital of the eastern province of Pakistan. This brought new administrative responsibilities and helped accelerate urban growth. It also put the relationship between the eastern province and the central government into everyday view, around offices, classrooms and public gatherings.",
+      "more": [
+        "One of the sharpest conflicts concerned the place of Bangla in the new state. In February 1952, students and other protesters demanded recognition of Bangla as a state language. On 21 February police fired on demonstrators. The Central Shaheed Minar commemorates those killed and has become a focal point for the annual observance. It is worth going there after seeing the university area. The short physical distance between campus and memorial makes the student movement tangible and gives context to a monument often seen only in photographs of the anniversary."
+      ],
+      "photo": {
+        "file": "history-dhaka-3.jpg",
+        "w": 960,
+        "h": 637,
+        "author": "Subarashitours",
+        "source": "https://commons.wikimedia.org/wiki/File:Shaheed_Minar,_Dhaka,_Bangladesh.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "Central Shaheed Minar, Dhaka",
+        "alt": "Central Shaheed Minar, Dhaka"
+      }
+    },
+    {
+      "id": "independence",
+      "title": "From the Race Course to the capital of Bangladesh",
+      "text": "At the Ramna Race Course, now part of Suhrawardy Udyan, Sheikh Mujibur Rahman spoke to a mass audience on 7 March 1971. The speech, preserved in UNESCO’s Memory of the World register, belongs to the impasse that followed Pakistan’s 1970 elections. The military crackdown later that month began a war that reached throughout the country. The surrender of Pakistani forces in Dhaka on 16 December came at the end of a struggle whose events can be followed at many locations beyond the city as well as in the capital.",
+      "more": [
+        "Independent Bangladesh inherited Dhaka as its capital, and subsequent growth extended the city far beyond both Mughal and colonial limits. A modern itinerary can make these changes legible. Give Old Dhaka and its river a distinct visit, set aside another for the university and the memorial sites, and allow time for the practical distance from a hotel in a newer commercial neighbourhood. The value of taking the city in layers is that its craftspeople, merchants, students and political movements can each be seen in the part of Dhaka their lives and work helped to shape."
+      ],
+      "photo": {
+        "file": "history-dhaka-4.jpg",
+        "w": 960,
+        "h": 720,
+        "author": "Aminul joy",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%A6%86%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0_%E0%A6%B2%E0%A6%BE%E0%A6%B2-%E0%A6%B8%E0%A6%AC%E0%A7%81%E0%A6%9C%E0%A7%87%E0%A6%B0_%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC_%E0%A6%AA%E0%A6%A4%E0%A6%BE%E0%A6%95%E0%A6%BE,_%E0%A6%B6%E0%A6%BF%E0%A6%96%E0%A6%BE_%E0%A6%9A%E0%A6%BF%E0%A6%B0%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%A8,_%E0%A6%B8%E0%A7%8B%E0%A6%B9%E0%A6%B0%E0%A6%BE%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A6%E0%A7%80_%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8,_%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A5%A4.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "Shikha Chirantan in Suhrawardy Udyan, Dhaka",
+        "alt": "Shikha Chirantan in Suhrawardy Udyan, Dhaka"
+      }
     }
   ],
   "explore": [
@@ -84,24 +218,74 @@
   ],
   "editorialLinks": [
     {
+      "section": "chapter-0",
+      "label": "UNESCO Tentative List · Mughal forts and waterways of Dhaka",
+      "url": "https://whc.unesco.org/en/tentativelists/6675"
+    },
+    {
       "section": "chapter-1",
-      "label": "Explore Ahsan Manzil with the Bangladesh Tourism Board",
-      "url": "https://beautifulbangladesh.gov.bd/cat/heritage/3"
+      "label": "UNESCO Tentative List · Mughal forts and waterways of Dhaka",
+      "url": "https://whc.unesco.org/en/tentativelists/6675"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Willem van Schendel · A History of Bangladesh, chronology",
+      "url": "https://assets.cambridge.org/97811084/73699/frontmatter/9781108473699_frontmatter.pdf#page=22"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Sirajul Islam · Business History of Dhaka up to 1947",
+      "url": "https://muslintrust.org/wp-content/uploads/2018/01/commercial-history-of-dhaka.pdf"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO Tentative List · Mughal forts and waterways of Dhaka",
+      "url": "https://whc.unesco.org/en/tentativelists/6675"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Banglapedia · Nawab family of Dhaka",
+      "url": "https://en.banglapedia.org/index.php/Nawab_Family_of_Dhaka"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Sirajul Islam · Business History of Dhaka up to 1947",
+      "url": "https://muslintrust.org/wp-content/uploads/2018/01/commercial-history-of-dhaka.pdf"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Explore Ahsan Manzil in more detail",
+      "url": "/hotels/history/ahsan-manzil/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "University of Dhaka · Historical outline",
+      "url": "https://du.ac.bd/university/HistoricalOutline"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Sirajul Islam · Business History of Dhaka up to 1947",
+      "url": "https://muslintrust.org/wp-content/uploads/2018/01/commercial-history-of-dhaka.pdf"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Banglapedia · Language Movement",
+      "url": "https://en.banglapedia.org/index.php/Language_Movement"
+    },
+    {
+      "section": "chapter-5",
+      "label": "UNESCO Memory of the World · Historic 7 March speech",
+      "url": "https://www.unesco.org/en/memory-world/historic-7th-march-speech-bangabandhu-sheikh-mujibur-rahman?hub=66931"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Banglapedia · The War of Liberation",
+      "url": "https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The"
     },
     {
       "section": "walk",
       "label": "Continue to Feni for historic ponds and roadside heritage",
-      "url": "/seo/hotels/asia/bd/Feni.html"
-    },
-    {
-      "section": "chapter-0",
-      "label": "Explore the architecture of Mughal forts in Banglapedia",
-      "url": "https://en.banglapedia.org/index.php?title=Architecture"
-    },
-    {
-      "section": "chapter-1",
-      "url": "/seo/hotels/history/ahsan-manzil/",
-      "label": "Read how Ahsan Manzil became the Nawabs’ riverfront palace"
+      "url": "/hotels/asia/bd/Feni.html"
     }
   ]
 }

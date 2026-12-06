@@ -59,11 +59,33 @@
   "chapters": [
     {
       "title": "A French colony turned British stronghold",
-      "text": "Québec was founded by Samuel de Champlain in 1608. Its elevated position over the St Lawrence helped protect access inland. The city later passed to British rule, and the defensive works remained important in the new colony. The buildings around the upper and lower streets preserve those overlapping European periods and make the fortifications more meaningful than a wall walked in isolation."
+      "text": "Québec was founded by Samuel de Champlain in 1608. Its elevated position over the St Lawrence helped protect access inland. The city later passed to British rule, and the defensive works remained important in the new colony. The buildings around the upper and lower streets preserve those overlapping European periods and make the fortifications more meaningful than a wall walked in isolation.",
+      "photo": {
+        "file": "history-quebec-city-1.jpg",
+        "w": 960,
+        "h": 638,
+        "author": "Musée Royal 22e Régiment",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:La_Citadelle_de_Qu%C3%A9bec,_vue_du_ciel.JPG",
+        "caption": "Citadelle of Quebec",
+        "alt": "Citadelle of Quebec"
+      }
     },
     {
       "title": "How the château fits the later city",
-      "text": "Château Frontenac opened in the railway-hotel era rather than the age that first built the city’s defences. Its position gives it a view over both the harbour and the streets around the ramparts. From the lower town, look back up at the skyline and distinguish the older military landscape from the hotel that later became its most visible building."
+      "text": "Château Frontenac opened in the railway-hotel era rather than the age that first built the city’s defences. Its position gives it a view over both the harbour and the streets around the ramparts. From the lower town, look back up at the skyline and distinguish the older military landscape from the hotel that later became its most visible building.",
+      "photo": {
+        "file": "quebec-city.jpg",
+        "w": 1200,
+        "h": 781,
+        "caption": "Château Frontenac and Old Québec seen from Lévis",
+        "alt": "Château Frontenac and Old Québec seen from Lévis",
+        "author": "Bernard Gagnon",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Frontenac_02.jpg"
+      }
     }
   ],
   "explore": [
@@ -85,7 +107,7 @@
     {
       "section": "stay",
       "label": "See another Canadian railway hotel in the Toronto guide",
-      "url": "/seo/hotels/north-america/ca/Toronto%2C%20Ontario.html"
+      "url": "/hotels/north-america/ca/Toronto%2C%20Ontario.html"
     }
   ]
 }

@@ -1,0 +1,199 @@
+{
+  "city": "Bogura",
+  "photo": {
+    "file": "history-bogura-1.jpg",
+    "w": 960,
+    "h": 720,
+    "author": "Zaheed Sarwer Khan",
+    "source": "https://commons.wikimedia.org/wiki/File:Walls_of_Mahasthangarh.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "caption": "The surviving fortifications of Mahasthangarh",
+    "alt": "The surviving fortifications of Mahasthangarh"
+  },
+  "hotels": [],
+  "revised": "2026-12-06",
+  "historyTitle": "Ancient Pundranagara, Gokul Medh and the modern town",
+  "summary": "Follow Bogura from the Karatoya and Mahasthangarh’s ancient citadel to Gokul Medh and the modern district town.",
+  "history": [
+    "Follow Bogura from the Karatoya and Mahasthangarh’s ancient citadel to Gokul Medh and the modern district town."
+  ],
+  "focus": "Ancient Pundranagara, Gokul Medh and the modern town",
+  "walk": {
+    "title": "A route through Bogura",
+    "text": "Reserve time for Mahasthangarh and Gokul, then return to the town centre. Read the site interpretation before looking for a particular ruin or mound."
+  },
+  "stay": {
+    "title": "Where to stay",
+    "text": "Stay in central Bogura if you need transport to several sites. For an early Mahasthangarh visit, check the departure time and where your driver will meet you."
+  },
+  "chapters": [
+    {
+      "id": "karatoya",
+      "title": "The Karatoya and the ancient city beyond modern Bogura",
+      "text": "The word Bogura can mean the present town or a larger district with a much longer record of settlement. Begin with the Karatoya and the fortified centre at Mahasthangarh, north of the modern town. The river gave an urban settlement access to surrounding country and had a different scale and importance in earlier periods. A visit to the rampart puts the relationship between river, rising ground and defended space in view. The district’s urban history therefore starts with a landscape and an ancient site, rather than with the present-day commercial centre.",
+      "more": [
+        "Bangladesh’s submission to UNESCO’s Tentative List places the early urban centre around the fourth to third centuries BCE. Later texts identify it with Pundranagara. Those claims concern different kinds of evidence. Archaeological layers tell us about construction and occupation, while names transmitted in written sources tell us how people identified the settlement in particular periods. This is a way to understand why a date for an early wall, a date for a text and the date of an object in a museum may differ even when all relate to the same city."
+      ],
+      "photo": {
+        "file": "history-bogura-1.jpg",
+        "w": 960,
+        "h": 720,
+        "author": "Zaheed Sarwer Khan",
+        "source": "https://commons.wikimedia.org/wiki/File:Walls_of_Mahasthangarh.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "caption": "The surviving fortifications of Mahasthangarh",
+        "alt": "The surviving fortifications of Mahasthangarh"
+      }
+    },
+    {
+      "id": "citadel",
+      "title": "What a walk around the citadel reveals",
+      "text": "High ramparts surround a very large enclosure. The variation between the interior and the sites outside matters. A defended administrative centre could contain places of residence and government, while different settlements, sacred sites and sources of water lay beyond its walls. Changes in construction and occupancy were repeated over centuries. Mahasthangarh was neither built in a single campaign nor left frozen in one period. Its physical record includes later uses of places with much older origins.",
+      "more": [
+        "There is a more direct way to see that history than trying to assign one date to everything. Walk a section of the rampart, then compare what you can see with an excavation plan or museum label. Which areas have been investigated and which are still mostly known as mounds? What does the label identify as a wall, and what does it leave uncertain? Those questions help prevent the surviving brickwork from becoming a generic background. They also explain why the land beyond the enclosure is part of the story.",
+        "Another place of continuing importance is the shrine of Shah Sultan Mahisawar at Mahasthan. Banglapedia distinguishes the saint’s burial place from the accounts of his life handed down in tradition. A shrine in a much older fortified landscape is a reminder that the end of an ancient political centre does not mean the end of its local importance. People found new reasons to come to a place already known for other things."
+      ],
+      "photo": {
+        "file": "history-bogura-1.jpg",
+        "w": 960,
+        "h": 720,
+        "author": "Zaheed Sarwer Khan",
+        "source": "https://commons.wikimedia.org/wiki/File:Walls_of_Mahasthangarh.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "caption": "The surviving fortifications of Mahasthangarh",
+        "alt": "The surviving fortifications of Mahasthangarh"
+      }
+    },
+    {
+      "id": "inscription",
+      "title": "Early writing and the evidence of government",
+      "text": "An early fragment of an inscription in Brahmi script is among the most significant finds associated with Mahasthan. The Tentative List submission describes it in connection with official assistance during a calamity. Its force is in the detail. People at the settlement were part of a system that could record a direction and assign responsibility for carrying it out. A small inscription thus tells a different story from a massive wall. The building speaks through its form and position. The inscription offers a small view of how an administration acted.",
+      "more": [
+        "The range of archaeological sites around the citadel adds another dimension. The region preserves remains connected with different religious traditions and periods. Draw the distinction between the date of an excavation, the estimated age of the building and the continuing use of the area by visitors and worshippers. A visit that uses those distinctions makes better sense of why later names and religious associations have survived beside remarkably old material evidence.",
+        "Banglapedia reads the record as an order to an official at Pundanagala to relieve a distressed group living in and around the settlement. It dates the fragment approximately to the third century BCE. The official title and place-name provide a link between the evidence in stone and the written histories of a regional administration. The exact details of the calamity remain less clear than the fact that someone issued an order to address it."
+      ],
+      "photo": {
+        "file": "history-bogura-1.jpg",
+        "w": 960,
+        "h": 720,
+        "author": "Zaheed Sarwer Khan",
+        "source": "https://commons.wikimedia.org/wiki/File:Walls_of_Mahasthangarh.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "caption": "The surviving fortifications of Mahasthangarh",
+        "alt": "The surviving fortifications of Mahasthangarh",
+        "context": true
+      }
+    },
+    {
+      "id": "folklore",
+      "title": "Gokul Medh and the story of Behula",
+      "text": "At Gokul an elevated brick mound is popularly called Behula’s bridal chamber. The name draws on the story of Behula and Lakshindar, one of the narratives connected with the worship of Manasa. It is a name visitors may hear before they encounter evidence about the original structure. As a piece of folklore, it helps explain the way people speak about and remember the place. Its presence in the landscape has a history of its own.",
+      "more": [
+        "The archaeological site, Gokul Medh, raises separate questions. The visible brickwork and the form of the constructed mound are evidence for a substantial built platform. They deserve close attention before accepting a popular story as a record of who built it or lived there. Reading the two together allows room for the material site and for the people who kept the story alive. Start at a viewpoint from which the height and shape of the mound are clear. Then look for official site information before trying to assign a date or function to individual features."
+      ],
+      "photo": {
+        "file": "history-bogura-2.jpg",
+        "w": 960,
+        "h": 640,
+        "author": "Mahinur11",
+        "source": "https://commons.wikimedia.org/wiki/File:House_of_behula.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "The brick-built archaeological mound at Gokul Medh",
+        "alt": "The brick-built archaeological mound at Gokul Medh"
+      }
+    },
+    {
+      "id": "modern-town",
+      "title": "Bogura’s modern streets, older names and a practical visit",
+      "text": "The present city’s history is in large part that of a district headquarters and a commercial centre. Colonial administrative accounts place the creation of Bogra District in 1821 and the municipality in 1884. The older spelling Bogra is still useful when searching historic maps and gazetteers. Bogura is the spelling adopted in the present catalogue. The difference in spelling and the distance between the town and Mahasthangarh can both create confusion for a visitor looking at older material.",
+      "more": [
+        "Satmatha offers a view of the modern centre and its streets. A hotel in town can be useful as a base, while the citadel, associated mounds and Gokul need time outside the centre. Give the archaeological area its own visit rather than assuming it can be covered in a short stop on the way somewhere else. Finish in town or return there after daylight for a different view of what Bogura means today. The visit then includes an ancient river settlement, a landscape of later stories and the modern town from which most visitors reach both."
+      ],
+      "photo": {
+        "file": "history-bogura-3.jpg",
+        "w": 960,
+        "h": 576,
+        "author": "Masum-al-hasan",
+        "source": "https://commons.wikimedia.org/wiki/File:Bogra_sath_matha.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "Satmatha junction in modern Bogura",
+        "alt": "Satmatha junction in modern Bogura"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO Tentative List · Mahasthan and the Karatoya",
+      "url": "https://whc.unesco.org/en/tentativelists/6671/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO Tentative List · Mahasthan and the Karatoya",
+      "url": "https://whc.unesco.org/en/tentativelists/6671/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO Tentative List · Mahasthan and the Karatoya",
+      "url": "https://whc.unesco.org/en/tentativelists/6671/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Banglapedia · Behula",
+      "url": "https://en.banglapedia.org/index.php?lang=en&title=Behula"
+    },
+    {
+      "section": "chapter-3",
+      "label": "UNESCO Tentative List · Mahasthan and the Karatoya",
+      "url": "https://whc.unesco.org/en/tentativelists/6671/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "RDRS · Bogura district and municipality, historical background",
+      "url": "https://www.rdrsbangladesh.org/storage/files/1/study_report/Causes-and-Conditions-of-Socio-Political-Exclusion-in-Northern-Bangladesh.pdf#page=42"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Continue to Rajshahi’s history and museum",
+      "url": "/hotels/asia/bd/Rajshahi.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Banglapedia · Mahasthan Brahmi inscription",
+      "url": "https://en.banglapedia.org/index.php?title=Mahasthan_Brahmi_Inscription"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Banglapedia · Shah Sultan Mahisawar",
+      "url": "https://en.banglapedia.org/index.php?title=Shah_Sultan_Mahisawar_%28R%29"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO Tentative List · Mahasthan and the Karatoya",
+      "https://whc.unesco.org/en/tentativelists/6671/"
+    ],
+    [
+      "Banglapedia · Behula",
+      "https://en.banglapedia.org/index.php?lang=en&title=Behula"
+    ],
+    [
+      "RDRS · Bogura district and municipality, historical background",
+      "https://www.rdrsbangladesh.org/storage/files/1/study_report/Causes-and-Conditions-of-Socio-Political-Exclusion-in-Northern-Bangladesh.pdf#page=42"
+    ],
+    [
+      "Banglapedia · Mahasthan Brahmi inscription",
+      "https://en.banglapedia.org/index.php?title=Mahasthan_Brahmi_Inscription"
+    ],
+    [
+      "Banglapedia · Shah Sultan Mahisawar",
+      "https://en.banglapedia.org/index.php?title=Shah_Sultan_Mahisawar_%28R%29"
+    ]
+  ]
+}

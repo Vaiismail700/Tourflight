@@ -1,5 +1,5 @@
 {
-  "original": "/seo/hotels/europe/ru/Makhachkala.html",
+  "original": "/hotels/europe/ru/Makhachkala.html",
   "aliases": [
     "Махачкала",
     "Дагестан",
@@ -83,7 +83,7 @@
       {
         "section": "walk",
         "label": "Продолжите знакомство с историей Шамиля в путеводителе по Дагестану",
-        "url": "/seo/hotels/dagestan/"
+        "url": "/hotels/dagestan/"
       }
     ]
   }

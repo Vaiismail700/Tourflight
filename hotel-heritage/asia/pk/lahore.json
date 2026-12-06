@@ -61,11 +61,33 @@
   "chapters": [
     {
       "title": "Two projects from an empire at its height",
-      "text": "The fort was enlarged under several Mughal rulers, so it preserves more than one generation of court building. Its marble and decorated rooms bring the high Mughal period into view. Shah Jahan’s Shalamar Gardens were laid out in 1641–42. Their three descending terraces show how carefully water and changes in level were built into a royal landscape."
+      "text": "The fort was enlarged under several Mughal rulers, so it preserves more than one generation of court building. Its marble and decorated rooms bring the high Mughal period into view. Shah Jahan’s Shalamar Gardens were laid out in 1641–42. Their three descending terraces show how carefully water and changes in level were built into a royal landscape.",
+      "photo": {
+        "file": "lahore.jpg",
+        "w": 1160,
+        "h": 850,
+        "caption": "A view of the buildings at Lahore Fort",
+        "alt": "A view of the buildings at Lahore Fort",
+        "author": "Rohaan Bhatti",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lahore_Fort_view_from_Baradari.jpg"
+      }
     },
     {
       "title": "Seeing the difference from inside",
-      "text": "At the fort, notice how you move from a defensive entrance toward courtyards and more private buildings. At the gardens, follow the terraces and look at the relationship between pools, paths and the slope. The first is an approach to a palace protected by walls; the second is organised around walking through a controlled landscape. Both deserve time beyond their entrances."
+      "text": "At the fort, notice how you move from a defensive entrance toward courtyards and more private buildings. At the gardens, follow the terraces and look at the relationship between pools, paths and the slope. The first is an approach to a palace protected by walls; the second is organised around walking through a controlled landscape. Both deserve time beyond their entrances.",
+      "photo": {
+        "file": "history-lahore-2.jpg",
+        "w": 960,
+        "h": 470,
+        "author": "Muhammad Ashar",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Reflection_of_Farah_Baksh_Terrace_(Upper_Terrace)_main_building.jpg",
+        "caption": "Shalimar Gardens, Lahore",
+        "alt": "Shalimar Gardens, Lahore"
+      }
     }
   ],
   "explore": [
@@ -87,7 +109,7 @@
     {
       "section": "chapter-1",
       "label": "Compare the Mughal fort and garden landscapes of Agra",
-      "url": "/seo/hotels/asia/in/Agra%2C%20Uttar%20Pradesh.html"
+      "url": "/hotels/asia/in/Agra%2C%20Uttar%20Pradesh.html"
     }
   ]
 }

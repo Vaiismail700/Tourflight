@@ -1,0 +1,151 @@
+{
+  "heading": "Prague",
+  "historyTitle": "Castle, river crossings and the making of modern Prague",
+  "summary": "Follow Prague’s history from Bohemian rulers and Charles Bridge through Jewish Josefov to the public gatherings of Wenceslas Square.",
+  "history": [
+    "Follow Prague’s history from Bohemian rulers and Charles Bridge through Jewish Josefov to the public gatherings of Wenceslas Square."
+  ],
+  "chapters": [
+    {
+      "id": "castle",
+      "title": "The castle on the west bank",
+      "text": "Prague grew on both sides of the Vltava. On the west bank the castle occupied high ground, well placed to command approaches to the settlement. It became a seat of Bohemian rulers and a centre of religious authority. St Vitus Cathedral anchors the story of the court. Its long construction makes the precinct a record of successive periods rather than a snapshot of one medieval reign.",
+      "more": [
+        "Charles IV made Prague a major centre of his rule in the fourteenth century. Royal building and religious patronage gave the city a position in the Holy Roman Empire that can still be traced in the layout. Look back toward the castle from the river before climbing to it. The view shows the difference in elevation between the rulers' precinct and commercial streets on the other bank."
+      ],
+      "photo": {
+        "w": 1200,
+        "h": 801,
+        "author": "Tilman2007",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Karl%C5%AFv_most_Praha,_Star%C3%A9_M%C4%9Bsto_20170810_007.jpg",
+        "file": "history-prague-0.jpg",
+        "caption": "Prague Castle and Charles Bridge across the Vltava",
+        "alt": "Prague Castle and Charles Bridge across the Vltava"
+      }
+    },
+    {
+      "id": "crossing",
+      "title": "Charles Bridge and the markets across the Vltava",
+      "text": "The bridge now named for Charles IV helped connect the Lesser Town below the castle with the Old Town across the Vltava. Crossing points mattered to residents carrying goods, visitors arriving at the city and officials moving between its centres of power. The bridge is medieval in origin. Its famous statuary records later devotion and patronage, which is part of the reason a single crossing can hold evidence from several periods.",
+      "more": [
+        "On the east bank, Old Town Square gives a sense of a commercial city's public life. The short walk from bridge to square passes through narrower streets before reaching the open market space. Take this route in both directions if time permits. The same streets serve as an approach to the market on the way in and to the castle skyline on the return."
+      ],
+      "photo": {
+        "w": 1200,
+        "h": 798,
+        "author": "Jakub Hałun",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:20190817_Widok_na_Most_Karola_i_Zamek_na_Hradczanach_z_Wie%C5%BCy_Staromiejskiej_Mostu_Karola_2035_5627.jpg",
+        "file": "history-prague-1.jpg",
+        "caption": "Charles Bridge and the castle from the Old Town Bridge Tower",
+        "alt": "Charles Bridge and the castle from the Old Town Bridge Tower"
+      }
+    },
+    {
+      "id": "josefov",
+      "title": "Jewish Prague in Josefov",
+      "text": "Josefov contains surviving sites of the former Jewish Town. Places that the Jewish Museum presents across the quarter tell different kinds of history. The Old-New Synagogue represents continuing worship. The Old Jewish Cemetery preserves a burial ground with dense, layered graves. The Maisel Synagogue recalls a community with major patrons, including Mordechai Maisel, in the Prague of Emperor Rudolf II.",
+      "more": [
+        "Give the Pinkas Synagogue a visit of its own. Its memorial to victims of the Shoah asks visitors to read individual names, a different encounter from admiring the buildings of the old quarter. Together these sites let a visitor trace religious practice, burial, patronage and remembrance within a small area. Check each site's admission arrangements before going."
+      ],
+      "photo": {
+        "w": 1200,
+        "h": 833,
+        "author": "Øyvind Holmstad",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_Den_gammelnye_synagogen.JPG",
+        "file": "history-prague-2.jpg",
+        "caption": "The Old-New Synagogue in Josefov",
+        "alt": "The Old-New Synagogue in Josefov"
+      }
+    },
+    {
+      "id": "square",
+      "title": "Wenceslas Square from horse market to public forum",
+      "text": "Wenceslas Square began as a horse market within the New Town laid out under Charles IV. Its long shape provided space for trade and later for big gatherings. The nineteenth-century name and the equestrian monument placed the patron saint at the centre of a public setting that became associated with Czech national life. The National Museum at the upper end gives the avenue a formal backdrop.",
+      "more": [
+        "The square witnessed the proclamation of Czechoslovak independence in 1918 and large gatherings in the Velvet Revolution in 1989. A walk up it brings the medieval scale of a market, nineteenth-century civic architecture and twentieth-century political memory into the same view. Allow time at both ends to see how the slope and the length affected people's ability to assemble and be seen."
+      ],
+      "photo": {
+        "w": 1200,
+        "h": 800,
+        "author": "Øyvind Holmstad",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_Vaclavplassen_i_nybyen_Nove_Mesto_flott.jpg",
+        "file": "history-prague-3.jpg",
+        "caption": "Wenceslas Square in Prague’s New Town",
+        "alt": "Wenceslas Square in Prague’s New Town"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Historic Centre of Prague",
+      "url": "https://whc.unesco.org/en/list/616/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Historic Centre of Prague",
+      "url": "https://whc.unesco.org/en/list/616/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Jewish Museum in Prague · Synagogues, exhibitions and cemetery",
+      "url": "https://www.jewishmuseum.cz/en/info/visit/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "VisitCzechia · Wenceslas Square",
+      "url": "https://www.visitczechia.com/en-us/things-to-do/places/landmarks/urban-architecture/c-prague-wenceslas-square"
+    },
+    {
+      "section": "walk",
+      "label": "Explore another historic river city in Strasbourg",
+      "url": "/hotels/europe/fr/Strasbourg.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Historic Centre of Prague",
+      "https://whc.unesco.org/en/list/616/"
+    ],
+    [
+      "Jewish Museum in Prague · Synagogues, exhibitions and cemetery",
+      "https://www.jewishmuseum.cz/en/info/visit/"
+    ],
+    [
+      "VisitCzechia · Wenceslas Square",
+      "https://www.visitczechia.com/en-us/things-to-do/places/landmarks/urban-architecture/c-prague-wenceslas-square"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Give the castle side and the Old Town separate walks, and set aside time for Josefov and its memorials."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "A base near Old Town is convenient for Josefov and the river. If staying below the castle, check the uphill route and tram access."
+  },
+  "seoTitle": "Prague history and travel guide",
+  "city": "Prague",
+  "focus": "Castle, river crossings and the making of modern Prague",
+  "photo": {
+    "w": 1200,
+    "h": 801,
+    "author": "Tilman2007",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Karl%C5%AFv_most_Praha,_Star%C3%A9_M%C4%9Bsto_20170810_007.jpg",
+    "file": "history-prague-0.jpg",
+    "caption": "Prague Castle and Charles Bridge across the Vltava",
+    "alt": "Prague Castle and Charles Bridge across the Vltava"
+  }
+}

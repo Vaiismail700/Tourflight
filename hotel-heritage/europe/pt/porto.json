@@ -1,0 +1,164 @@
+{
+  "heading": "Porto",
+  "historyTitle": "The Douro, merchant Porto and its two-level crossing",
+  "summary": "Explore Porto’s cathedral hill, Ribeira and its wine trade, the Luiz I Bridge and the tiles of São Bento station.",
+  "history": [
+    "Explore Porto’s cathedral hill, Ribeira and its wine trade, the Luiz I Bridge and the tiles of São Bento station."
+  ],
+  "chapters": [
+    {
+      "id": "river",
+      "title": "The cathedral hill and the Douro crossing",
+      "text": "Porto developed on hills above the Douro near its Atlantic mouth. Its upper streets and riverfront grew in relation to each other. The fortified and religious centre on the rise could look over the approaches, while the waterfront gave traders access to boats and cargo. The cathedral preserves Romanesque work amid later alterations. Its site makes the divide between the upper town and the lanes leading down to Ribeira easier to understand.",
+      "more": [
+        "Begin around the cathedral and follow a descent to the river. The distances are short on a map, but the slope governs where stairs, viewpoints and winding streets are needed. At the bottom, look back to see how much of the old city’s life took place between the quays and the hill."
+      ],
+      "photo": {
+        "w": 564,
+        "h": 850,
+        "author": "Diego Delso",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Catedral_de_Oporto,_Portugal,_2012-05-09,_DD_13.JPG",
+        "file": "history-porto-0.jpg",
+        "caption": "Porto Cathedral",
+        "alt": "Porto Cathedral"
+      }
+    },
+    {
+      "id": "commerce",
+      "title": "Douro trade and the merchants’ palace",
+      "text": "Wine produced farther upriver came into international trade through the Douro and its Atlantic connections. The region’s production was regulated from 1756, giving the trade a formal geographical framework. Across the river, the cellars of Vila Nova de Gaia tell part of the story of storage and overseas sales. Porto’s Palácio da Bolsa gives another view through the Commercial Association that occupied it. The building devoted considerable space to receiving visitors and representing local business.",
+      "more": [
+        "The Ribeira waterfront and the Bolsa work well as paired visits. The waterfront shows where goods moved, and the exchange building shows how business was organised and presented. Those links explain why a history of Porto’s buildings also reaches beyond the city to producing communities in the valley and customers overseas."
+      ],
+      "photo": {
+        "w": 1200,
+        "h": 800,
+        "author": "Kent Wang",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_Pal%C3%A1cio_da_Bolsa_no_Porto_22.jpg",
+        "file": "history-porto-1.jpg",
+        "caption": "The exterior of Palácio da Bolsa",
+        "alt": "The exterior of Palácio da Bolsa"
+      }
+    },
+    {
+      "id": "bridge",
+      "title": "The two decks of the Luiz I Bridge",
+      "text": "Théophile Seyrig designed the iron Luiz I Bridge inaugurated in 1886. Its two decks connect the banks at different heights, an answer to the steep terrain that lets journeys starting near the cathedral follow a different line from those beginning on the quay. The Serra do Pilar monastery on the Gaia side belongs to the World Heritage property with the bridge and historic centre. The listing takes account of how the buildings and crossings look across the same valley.",
+      "more": [
+        "If the planned route suits your mobility, see the structure from the lower bank before crossing the upper deck. From below the arch and its supports are clear. From above it is easier to understand how the bridge joins two dense urban landscapes separated by the river."
+      ],
+      "photo": {
+        "w": 1200,
+        "h": 660,
+        "author": "Diego Delso",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puente_Don_Luis_I,_Oporto,_Portugal,_2012-05-09,_DD_02.JPG",
+        "file": "history-porto-2.jpg",
+        "caption": "The Luiz I Bridge over the Douro",
+        "alt": "The Luiz I Bridge over the Douro"
+      }
+    },
+    {
+      "id": "rail",
+      "title": "São Bento station and the history on its walls",
+      "text": "São Bento station introduced a modern rail landmark into streets that had developed long before rail travel. The early twentieth-century station occupies the site of a former convent. In its entrance hall Jorge Colaço’s painted tiles present episodes from Portuguese history and scenes linked to journeying and everyday activity. The building shows what a new transport institution chose to say about the past to passengers moving through a public space.",
+      "more": [
+        "Walk into the entrance hall with enough time to read more than one panel, then continue on foot towards the cathedral. The walk brings the rail station, older religious ground and ancient approach to the river into a shared area. Their closeness shows how Porto repeatedly fitted new travel infrastructure into old streets."
+      ],
+      "photo": {
+        "w": 1200,
+        "h": 800,
+        "author": "Michael Gaylard from Horsham, UK",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Exploring_the_Azulejo-Adorned_Grand_Hall_of_S%C3%A3o_Bento_Station_(55248917165).jpg",
+        "file": "history-porto-3.jpg",
+        "caption": "Tile panels in the entrance hall of São Bento station",
+        "alt": "Tile panels in the entrance hall of São Bento station"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Historic centre, Luiz I Bridge and Serra do Pilar",
+      "url": "https://whc.unesco.org/en/list/755/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Porto · Palácio da Bolsa and the Commercial Association",
+      "url": "https://visitporto.travel/en-GB/poi/5cd04b4ef979e00001fe47f3"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Alto Douro Wine Region",
+      "url": "https://whc.unesco.org/en/list/1046/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Porto · Luiz I Bridge",
+      "url": "https://visitporto.travel/en-GB/poi/5cd04b46f979e00001234af3"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Visit Porto · São Bento railway station",
+      "url": "https://visitporto.travel/external/accessible-porto/en/Guia_ENG_Digital_2025.pdf#page=78"
+    },
+    {
+      "section": "walk",
+      "label": "Read about Lisbon’s seafaring heritage",
+      "url": "/hotels/europe/pt/Lisbon.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Historic centre, Luiz I Bridge and Serra do Pilar",
+      "https://whc.unesco.org/en/list/755/"
+    ],
+    [
+      "Visit Porto · Palácio da Bolsa and the Commercial Association",
+      "https://visitporto.travel/en-GB/poi/5cd04b4ef979e00001fe47f3"
+    ],
+    [
+      "UNESCO · Alto Douro Wine Region",
+      "https://whc.unesco.org/en/list/1046/"
+    ],
+    [
+      "Visit Porto · Luiz I Bridge",
+      "https://visitporto.travel/en-GB/poi/5cd04b46f979e00001234af3"
+    ],
+    [
+      "Visit Porto · São Bento railway station",
+      "https://visitporto.travel/external/accessible-porto/en/Guia_ENG_Digital_2025.pdf#page=78"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Follow the descent from São Bento and the cathedral towards Ribeira, then choose a crossing to Gaia according to your route and mobility."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "At riverfront accommodation, check the walk uphill to rail and metro stops. Near São Bento, allow time for steep streets down to the quay."
+  },
+  "seoTitle": "Porto history and travel guide",
+  "city": "Porto",
+  "focus": "The Douro, merchant Porto and its two-level crossing",
+  "photo": {
+    "w": 1200,
+    "h": 660,
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Puente_Don_Luis_I,_Oporto,_Portugal,_2012-05-09,_DD_02.JPG",
+    "file": "history-porto-2.jpg",
+    "caption": "The Luiz I Bridge over the Douro",
+    "alt": "The Luiz I Bridge over the Douro"
+  }
+}

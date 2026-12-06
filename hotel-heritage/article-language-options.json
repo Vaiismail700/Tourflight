@@ -1,0 +1,47 @@
+{
+  "popular": {
+    "en": "English",
+    "bn": "বাংলা",
+    "ar": "العربية",
+    "hi": "हिन्दी",
+    "ur": "اردو",
+    "ru": "Русский",
+    "fr": "Français",
+    "es": "Español",
+    "de": "Deutsch",
+    "it": "Italiano",
+    "pt": "Português",
+    "tr": "Türkçe",
+    "zh-CN": "简体中文",
+    "ja": "日本語",
+    "ko": "한국어",
+    "id": "Bahasa Indonesia",
+    "ms": "Bahasa Melayu",
+    "th": "ไทย",
+    "vi": "Tiếng Việt",
+    "nl": "Nederlands",
+    "fa": "فارسی"
+  },
+  "additionalLocal": {
+    "zh-TW": "繁體中文",
+    "si": "සිංහල",
+    "ta": "தமிழ்",
+    "ne": "नेपाली",
+    "tl": "Filipino",
+    "sw": "Kiswahili",
+    "af": "Afrikaans",
+    "zu": "isiZulu",
+    "ga": "Gaeilge"
+  },
+  "destinations": {
+    "AE": ["ar"], "AR": ["es"], "AU": ["en"], "BD": ["bn"],
+    "BH": ["ar"], "CA": ["en", "fr"], "EG": ["ar"], "FR": ["fr"],
+    "GB": ["en"], "HK": ["zh-TW", "en"], "ID": ["id"], "IE": ["en", "ga"],
+    "IN": ["hi", "en", "bn", "ta", "ur"], "IT": ["it"], "JO": ["ar"],
+    "JP": ["ja"], "KE": ["sw", "en"], "LB": ["ar", "fr"], "LK": ["si", "ta"],
+    "MA": ["ar", "fr"], "MY": ["ms"], "NL": ["nl"], "NP": ["ne"],
+    "OM": ["ar"], "PH": ["tl", "en"], "PK": ["ur", "en"], "PT": ["pt"],
+    "QA": ["ar"], "RU": ["ru"], "SA": ["ar"], "SG": ["en", "zh-CN", "ms", "ta"],
+    "TH": ["th"], "TR": ["tr"], "US": ["en"], "VN": ["vi"], "ZA": ["en", "zu", "af"]
+  }
+}

@@ -24,7 +24,18 @@
     "original": "Original on Wikimedia Commons",
     "converted": "Resized and converted to JPEG",
     "continueReading": "Continue reading",
-    "backToTop": "Back to top"
+    "backToTop": "Back to top",
+    "articleLanguages": "Choose article language",
+    "siteEditions": "Tourflight editions",
+    "autoTranslate": "Automatic translation by Google",
+    "exploreHistories": "Explore the histories",
+    "onThisTopic": "On this topic",
+    "planVisit": "Plan your visit",
+    "readSources": "Read the sources",
+    "sectionLink": "Section link",
+    "nextHistory": "Next history",
+    "contextPhoto": "Context photo",
+    "hotelHistory": "Read this hotel’s history"
   },
   "bn": {
     "name": "বাংলা",
@@ -58,7 +69,18 @@
     "noResults": "এই নামে কোনো বাংলা গাইড পাওয়া যায়নি।",
     "directory": "সম্পূর্ণ হোটেল তালিকা (ইংরেজি)",
     "continueReading": "Tourflight-এ আরও পড়ুন",
-    "backToTop": "ওপরে ফিরে যান"
+    "backToTop": "ওপরে ফিরে যান",
+    "articleLanguages": "আর্টিকেলের ভাষা বেছে নিন",
+    "siteEditions": "Tourflight-এর নিজস্ব সংস্করণ",
+    "autoTranslate": "Google-এর স্বয়ংক্রিয় অনুবাদ",
+    "exploreHistories": "ইতিহাসের বিষয়গুলো",
+    "onThisTopic": "এই বিষয় নিয়ে আরও পড়ুন",
+    "planVisit": "কাছাকাছি কী দেখবেন",
+    "readSources": "তথ্যসূত্র দেখুন",
+    "sectionLink": "এই অংশের লিংক",
+    "nextHistory": "পরের ইতিহাস",
+    "contextPhoto": "প্রাসঙ্গিক ছবি",
+    "hotelHistory": "এই হোটেলের ইতিহাস পড়ুন"
   },
   "ru": {
     "name": "Русский",
@@ -92,7 +114,18 @@
     "noResults": "Путеводитель на русском по этому запросу не найден.",
     "directory": "Полный список гостиниц (на английском)",
     "continueReading": "Читайте также на Tourflight",
-    "backToTop": "Вернуться наверх"
+    "backToTop": "Вернуться наверх",
+    "articleLanguages": "Язык статьи",
+    "siteEditions": "Версии Tourflight",
+    "autoTranslate": "Автоматический перевод Google",
+    "exploreHistories": "Исторические сюжеты",
+    "onThisTopic": "По этой теме",
+    "planVisit": "Что посмотреть",
+    "readSources": "Список источников",
+    "sectionLink": "Ссылка на раздел",
+    "nextHistory": "Следующий сюжет",
+    "contextPhoto": "Фото для контекста",
+    "hotelHistory": "Читать историю этого отеля"
   },
   "ar": {
     "name": "العربية",
@@ -126,7 +159,18 @@
     "noResults": "لم نعثر على دليل باللغة العربية لهذا البحث.",
     "directory": "قائمة الفنادق الكاملة بالإنجليزية",
     "continueReading": "تابع القراءة على Tourflight",
-    "backToTop": "العودة إلى الأعلى"
+    "backToTop": "العودة إلى الأعلى",
+    "articleLanguages": "اختر لغة المقال",
+    "siteEditions": "نسخ Tourflight",
+    "autoTranslate": "ترجمة Google الآلية",
+    "exploreHistories": "مواضيع تاريخية",
+    "onThisTopic": "المزيد عن هذا الموضوع",
+    "planVisit": "معالم للزيارة",
+    "readSources": "المصادر",
+    "sectionLink": "رابط القسم",
+    "nextHistory": "الموضوع التاريخي التالي",
+    "contextPhoto": "صورة توضيحية للمحيط",
+    "hotelHistory": "اقرأ تاريخ هذا الفندق"
   },
   "fr": {
     "name": "Français",
@@ -160,7 +204,18 @@
     "noResults": "Aucun guide en français ne correspond à cette recherche.",
     "directory": "Liste complète des hôtels (en anglais)",
     "continueReading": "À lire aussi sur Tourflight",
-    "backToTop": "Retour en haut"
+    "backToTop": "Retour en haut",
+    "articleLanguages": "Choisir la langue de l’article",
+    "siteEditions": "Versions de Tourflight",
+    "autoTranslate": "Traduction automatique par Google",
+    "exploreHistories": "Découvrir les sujets historiques",
+    "onThisTopic": "Sur ce sujet",
+    "planVisit": "Préparer votre visite",
+    "readSources": "Consulter les sources",
+    "sectionLink": "Lien vers la section",
+    "nextHistory": "Sujet historique suivant",
+    "contextPhoto": "Photo du contexte local",
+    "hotelHistory": "Lire l’histoire de cet hôtel"
   },
   "ja": {
     "name": "日本語",
@@ -194,7 +249,18 @@
     "noResults": "該当する日本語のガイドが見つかりませんでした。",
     "directory": "ホテル一覧（英語）",
     "continueReading": "Tourflightの関連記事",
-    "backToTop": "ページ上部へ"
+    "backToTop": "ページ上部へ",
+    "articleLanguages": "記事の言語を選ぶ",
+    "siteEditions": "Tourflightの記事",
+    "autoTranslate": "Googleの自動翻訳",
+    "exploreHistories": "歴史をテーマ別に読む",
+    "onThisTopic": "このテーマをもっと読む",
+    "planVisit": "見どころを探す",
+    "readSources": "出典を読む",
+    "sectionLink": "この節へのリンク",
+    "nextHistory": "次の歴史トピック",
+    "contextPhoto": "周辺の参考写真",
+    "hotelHistory": "このホテルの歴史を読む"
   },
   "es": {
     "name": "Español",
@@ -228,6 +294,17 @@
     "noResults": "No encontramos una guía en español para esa búsqueda.",
     "directory": "Directorio de hoteles (en inglés)",
     "continueReading": "Siga leyendo en Tourflight",
-    "backToTop": "Volver arriba"
+    "backToTop": "Volver arriba",
+    "articleLanguages": "Elige el idioma del artículo",
+    "siteEditions": "Ediciones de Tourflight",
+    "autoTranslate": "Traducción automática de Google",
+    "exploreHistories": "Explora los temas históricos",
+    "onThisTopic": "Más sobre este tema",
+    "planVisit": "Planea tu visita",
+    "readSources": "Consulta las fuentes",
+    "sectionLink": "Enlace a la sección",
+    "nextHistory": "Siguiente tema histórico",
+    "contextPhoto": "Foto de contexto",
+    "hotelHistory": "Lee la historia de este hotel"
   }
 }

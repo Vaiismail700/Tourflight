@@ -61,11 +61,33 @@
   "chapters": [
     {
       "title": "The baths after bathing ended",
-      "text": "Work on the Baths of Diocletian began at the end of the third century and the complex was completed in 306. The building programme provided rooms on a scale far larger than a private bath. Later uses kept parts of the complex standing. The church of Santa Maria degli Angeli took shape within its remains, giving visitors a way to see how inherited Roman spaces were adapted rather than simply cleared."
+      "text": "Work on the Baths of Diocletian began at the end of the third century and the complex was completed in 306. The building programme provided rooms on a scale far larger than a private bath. Later uses kept parts of the complex standing. The church of Santa Maria degli Angeli took shape within its remains, giving visitors a way to see how inherited Roman spaces were adapted rather than simply cleared.",
+      "photo": {
+        "file": "history-rome-1.jpg",
+        "w": 960,
+        "h": 561,
+        "author": "https://wellcomeimages.org/indexplus/obf_images/89/cf/090deb699e2229537b1c8abe09a2.jpg Gallery: https://wellcomeimages.org/indexplus/image/M0008672.html Wellcome Collection gallery (2018-03-23): https://wellcomecollection.org/works/uz8swft8 CC-BY-4.0",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Baths_of_the_Roman_Emperor_Diocletian_in_Rome,_295_A.D._Wellcome_M0008672.jpg",
+        "caption": "An archival depiction of the Baths of Diocletian in Rome",
+        "alt": "An archival depiction of the Baths of Diocletian in Rome"
+      }
     },
     {
       "title": "How to see the place as a whole",
-      "text": "Pause at Piazza della Repubblica before visiting the museum or the church. The curve of the square is easier to see outside than through the surviving rooms, while the rooms make sense of the size of the original building. The hotel’s archaeological connection belongs within that larger landscape. Give the Piazza, the baths and any hotel visit time together before continuing toward the Pantheon."
+      "text": "Pause at Piazza della Repubblica before visiting the museum or the church. The curve of the square is easier to see outside than through the surviving rooms, while the rooms make sense of the size of the original building. The hotel’s archaeological connection belongs within that larger landscape. Give the Piazza, the baths and any hotel visit time together before continuing toward the Pantheon.",
+      "photo": {
+        "file": "rome.jpg",
+        "w": 1200,
+        "h": 675,
+        "caption": "Piazza della Repubblica in Rome",
+        "alt": "Piazza della Repubblica in Rome",
+        "author": "Fabiano (LicoSp)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Piazza_de_la_Republica_-_Roma_-_panoramio.jpg"
+      }
     }
   ],
   "explore": [
@@ -87,7 +109,7 @@
     {
       "section": "walk",
       "label": "Continue to Venice for another Italian city shaped by earlier building",
-      "url": "/seo/hotels/europe/it/Venice.html"
+      "url": "/hotels/europe/it/Venice.html"
     }
   ]
 }

@@ -1,0 +1,143 @@
+{
+  "heading": "Auckland",
+  "historyTitle": "Tāmaki Makaurau, two harbours and the history of land",
+  "summary": "Read Auckland’s history through Māori settlement, the colonial capital, the waterfront and Bastion Point.",
+  "revised": "2026-12-06",
+  "history": [
+    "Read Auckland’s history through Māori settlement, the colonial capital, the waterfront and Bastion Point."
+  ],
+  "chapters": [
+    {
+      "id": "tamaki",
+      "title": "Tāmaki Makaurau before the colonial capital",
+      "text": "Tāmaki Makaurau lies across an isthmus with harbours on either side. Māori communities used its waterways, fertile volcanic land and routes for growing food, fishing and travelling between coastal areas long before the colonial town was established. Volcanic cones and coastal ground were part of places of settlement and defence. To start Auckland’s history at a decision by a colonial governor would leave out the people who already understood those connections and used the land.",
+      "more": [
+        "A view of the city across Waitematā Harbour shows why the water matters now, but the historic landscape involves more than the downtown waterfront. Think across the isthmus. It connected places to which people travelled under their own systems of authority, family and trade well before the boundaries of the present council were drawn."
+      ],
+      "photo": {
+        "file": "history-auckland-1.jpg",
+        "w": 960,
+        "h": 720,
+        "author": "Civil10",
+        "source": "https://commons.wikimedia.org/wiki/File:A_view_of_Auckland_from_the_Sky_Tower.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "alt": "Auckland viewed from the Sky Tower",
+        "caption": "Auckland viewed from the Sky Tower",
+        "context": true
+      }
+    },
+    {
+      "id": "capital",
+      "title": "Ngāti Whātua, the 1840 decision and the waterfront",
+      "text": "Lieutenant-Governor William Hobson selected the site for a new capital in 1840. Te Ara explains the encouragement from Ngāti Whātua chiefs, who saw a relationship with the settlers as a way to gain trade and protection. That choice was made by people with different aims. Colonial expansion and later land alienation should not be read as though the two sides understood every implication of the agreement in the same way.",
+      "more": [
+        "Auckland was the capital until 1865, when the seat of government moved to Wellington. The port continued to serve commerce, and reclamation brought later building sites closer to the shipping infrastructure. A waterfront walk can be read with maps showing where older land met the harbour. Present streets can sit beyond the nineteenth-century shoreline.",
+        "At Queen Street the earlier valley of the Waihorotiu Stream helps explain the shape of the downtown area. A council site assessment distinguishes the ridges, the original shore and the land subsequently added by reclamation. Walk from Queen Street toward the waterfront with that map in mind. It makes apparent why a central commercial street and a modern wharf are related even though the original stream and shoreline are difficult to see at street level."
+      ],
+      "photo": {
+        "file": "history-auckland-1.jpg",
+        "w": 960,
+        "h": 720,
+        "author": "Civil10",
+        "source": "https://commons.wikimedia.org/wiki/File:A_view_of_Auckland_from_the_Sky_Tower.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "alt": "Auckland viewed from the Sky Tower",
+        "caption": "Auckland viewed from the Sky Tower"
+      }
+    },
+    {
+      "id": "bastion",
+      "title": "Bastion Point and an area-wide city government",
+      "text": "At Takaparawhau, also called Bastion Point, Ngāti Whātua protestors occupied land in the 1970s in a dispute connected to earlier loss of land. Te Ara records that the occupation lasted 506 days before eviction in May 1978. This was not an event in a remote national capital. It happened at a site overlooking the harbour and is part of the way land and authority have been disputed in Auckland itself.",
+      "more": [
+        "The modern Auckland Council began operations in November 2010 after the merger of seven local councils and the regional council. That administrative change again widened the meaning of Auckland as a unit of government. It did not make the histories of its constituent places identical. Read the harbour, the colonial waterfront and Bastion Point together, keeping the history of Māori settlement and land claims visible beside the development of the modern city."
+      ],
+      "photo": {
+        "file": "history-auckland-1.jpg",
+        "w": 960,
+        "h": 720,
+        "author": "Civil10",
+        "source": "https://commons.wikimedia.org/wiki/File:A_view_of_Auckland_from_the_Sky_Tower.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "alt": "Auckland viewed from the Sky Tower",
+        "caption": "Auckland viewed from the Sky Tower",
+        "context": true
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Te Ara Encyclopedia of New Zealand · Founding of the colonial capital",
+      "url": "https://teara.govt.nz/en/auckland-region/page-7"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Te Ara Encyclopedia of New Zealand · Founding of the colonial capital",
+      "url": "https://teara.govt.nz/en/auckland-region/page-7"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Te Ara Encyclopedia of New Zealand · Bastion Point occupation and eviction",
+      "url": "https://teara.govt.nz/en/video/1209/television-film-of-bastion-point-eviction"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Auckland Council · Local government amalgamation",
+      "url": "https://ourauckland.aucklandcouncil.govt.nz/news/2020/11/auckland-council-10-years-together/"
+    },
+    {
+      "section": "walk",
+      "label": "Read about Sydney",
+      "url": "/hotels/oceania/au/Sydney%2C%20New%20South%20Wales.html"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Auckland Council · Central waterfront and the Waihorotiu Stream",
+      "url": "https://www.aucklandcouncil.govt.nz/ResourceConsentDocuments/CST60441513-2%20-%20AEE%20%28updated%20version%20April%202025%29.pdf#page=13"
+    }
+  ],
+  "sources": [
+    [
+      "Te Ara Encyclopedia of New Zealand · Founding of the colonial capital",
+      "https://teara.govt.nz/en/auckland-region/page-7"
+    ],
+    [
+      "Te Ara Encyclopedia of New Zealand · Bastion Point occupation and eviction",
+      "https://teara.govt.nz/en/video/1209/television-film-of-bastion-point-eviction"
+    ],
+    [
+      "Auckland Council · Local government amalgamation",
+      "https://ourauckland.aucklandcouncil.govt.nz/news/2020/11/auckland-council-10-years-together/"
+    ],
+    [
+      "Auckland Council · Central waterfront and the Waihorotiu Stream",
+      "https://www.aucklandcouncil.govt.nz/ResourceConsentDocuments/CST60441513-2%20-%20AEE%20%28updated%20version%20April%202025%29.pdf#page=13"
+    ]
+  ],
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Choose the places that represent the periods you want to explore, and check access with the specific venue."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "Use the hotel directory to choose a base near the visits you have planned."
+  },
+  "city": "Auckland",
+  "focus": "Tāmaki Makaurau, two harbours and the history of land",
+  "photo": {
+    "file": "history-auckland-1.jpg",
+    "w": 960,
+    "h": 720,
+    "author": "Civil10",
+    "source": "https://commons.wikimedia.org/wiki/File:A_view_of_Auckland_from_the_Sky_Tower.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Auckland viewed from the Sky Tower",
+    "caption": "Auckland viewed from the Sky Tower"
+  }
+}

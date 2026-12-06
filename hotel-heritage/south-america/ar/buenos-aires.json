@@ -66,11 +66,33 @@
   "chapters": [
     {
       "title": "The land before the avenue",
-      "text": "The cemetery site once belonged to the religious complex of Nuestra Señora del Pilar. In 1822 it became the city’s first public cemetery. Its later monuments record the way public commemoration changed as Buenos Aires grew. The former convent nearby later became a cultural centre, another example of the same land being reused within an increasingly urban district."
+      "text": "The cemetery site once belonged to the religious complex of Nuestra Señora del Pilar. In 1822 it became the city’s first public cemetery. Its later monuments record the way public commemoration changed as Buenos Aires grew. The former convent nearby later became a cultural centre, another example of the same land being reused within an increasingly urban district.",
+      "photo": {
+        "file": "history-buenos-aires-1.jpg",
+        "w": 656,
+        "h": 820,
+        "author": "Deensel",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:La_Recoleta_Cemetery_(41054043562).jpg",
+        "caption": "La Recoleta Cemetery",
+        "alt": "La Recoleta Cemetery"
+      }
     },
     {
       "title": "Why Avenida Alvear feels different",
-      "text": "The narrower paths inside the cemetery serve a purpose different from the broad streets leading toward the Alvear Palace. The avenue and the hotel grew within the later social history of the district. A walk that begins at the church square and finishes at the avenue gives time to see both, and helps explain why Recoleta is remembered for more than one kind of architecture."
+      "text": "The narrower paths inside the cemetery serve a purpose different from the broad streets leading toward the Alvear Palace. The avenue and the hotel grew within the later social history of the district. A walk that begins at the church square and finishes at the avenue gives time to see both, and helps explain why Recoleta is remembered for more than one kind of architecture.",
+      "photo": {
+        "file": "buenos-aires.jpg",
+        "w": 1200,
+        "h": 801,
+        "caption": "Alvear Palace Hotel on Avenida Alvear, Buenos Aires",
+        "alt": "Alvear Palace Hotel on Avenida Alvear, Buenos Aires",
+        "author": "Barcex",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_Avenida_Alvear_-_20090104-r.jpg"
+      }
     }
   ],
   "explore": [
@@ -92,7 +114,7 @@
     {
       "section": "walk",
       "label": "Compare another walk through historic squares and streets in Lisbon",
-      "url": "/seo/hotels/europe/pt/Lisbon.html"
+      "url": "/hotels/europe/pt/Lisbon.html"
     }
   ]
 }

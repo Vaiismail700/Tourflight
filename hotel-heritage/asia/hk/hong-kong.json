@@ -61,11 +61,33 @@
   "chapters": [
     {
       "title": "A terminus at the water’s edge",
-      "text": "In 1915, the Clock Tower was built as part of the terminus of the Kowloon–Canton Railway. Its position near the ferry and passenger waterfront shows why the old transport district mattered. Travellers arriving by sea could continue inland by train; visitors staying in the area could easily cross to Hong Kong Island. The Peninsula’s address made sense in relation to the transport network that existed when it opened."
+      "text": "In 1915, the Clock Tower was built as part of the terminus of the Kowloon–Canton Railway. Its position near the ferry and passenger waterfront shows why the old transport district mattered. Travellers arriving by sea could continue inland by train; visitors staying in the area could easily cross to Hong Kong Island. The Peninsula’s address made sense in relation to the transport network that existed when it opened.",
+      "photo": {
+        "file": "history-hong-kong-1.jpg",
+        "w": 960,
+        "h": 720,
+        "author": "Tomanyanimlae",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:HK_TST_Clock_Tower_interior_Salisbury_Road_night_Mar-2013.JPG",
+        "caption": "Clock Tower, Hong Kong",
+        "alt": "Clock Tower, Hong Kong"
+      }
     },
     {
       "title": "What survives of the route",
-      "text": "The tower remains even though the terminus around it is gone. Use the Star Ferry as part of the visit and look back toward the waterfront from the deck. The relationship between the shore, the hotel and the crossing is still visible. That is more useful for understanding the district than treating the tower only as a spot to take a photograph."
+      "text": "The tower remains even though the terminus around it is gone. Use the Star Ferry as part of the visit and look back toward the waterfront from the deck. The relationship between the shore, the hotel and the crossing is still visible. That is more useful for understanding the district than treating the tower only as a spot to take a photograph.",
+      "photo": {
+        "file": "history-hong-kong-2.jpg",
+        "w": 960,
+        "h": 720,
+        "author": "Baycrest",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Tsim_Sha_Tsui_Ferry_Pier.jpg",
+        "caption": "The Star Ferry pier at Tsim Sha Tsui with Wan Chai across the harbour",
+        "alt": "The Star Ferry pier at Tsim Sha Tsui with Wan Chai across the harbour"
+      }
     }
   ],
   "explore": [
@@ -87,7 +109,7 @@
     {
       "section": "stay",
       "label": "Explore Singapore’s port-era hotels and civic buildings",
-      "url": "/seo/hotels/asia/sg/Singapore.html"
+      "url": "/hotels/asia/sg/Singapore.html"
     }
   ]
 }

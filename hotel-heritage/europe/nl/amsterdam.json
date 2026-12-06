@@ -9,11 +9,33 @@
   "chapters": [
     {
       "title": "Making room beyond the medieval centre",
-      "text": "From the end of the sixteenth century and throughout the seventeenth, Amsterdam extended its urban boundaries. Waterways, quays, streets and defensible edges were planned as elements of the same city. The Singelgracht marked a new line around the expansion. The newer canals therefore surround an older port rather than making up a sequence of unrelated scenic streets."
+      "text": "From the end of the sixteenth century and throughout the seventeenth, Amsterdam extended its urban boundaries. Waterways, quays, streets and defensible edges were planned as elements of the same city. The Singelgracht marked a new line around the expansion. The newer canals therefore surround an older port rather than making up a sequence of unrelated scenic streets.",
+      "photo": {
+        "file": "amsterdam.jpg",
+        "w": 1133,
+        "h": 850,
+        "caption": "Canal-side buildings in Amsterdam",
+        "alt": "Canal-side buildings in Amsterdam",
+        "author": "Sergey Galyonkin from Berlin, Germany",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Amsterdam_(8697325011).jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
     },
     {
       "title": "Homes set within the trading city",
-      "text": "The layout made it possible for homes, businesses and warehouses to occupy addresses reached from both land and water. Along canals such as Herengracht and Keizersgracht, space for houses was part of a broader plan rather than an afterthought. Near the older Amstel approaches, the streets and views are less regular. That difference is worth tracing in a single visit."
+      "text": "The layout made it possible for homes, businesses and warehouses to occupy addresses reached from both land and water. Along canals such as Herengracht and Keizersgracht, space for houses was part of a broader plan rather than an afterthought. Near the older Amstel approaches, the streets and views are less regular. That difference is worth tracing in a single visit.",
+      "photo": {
+        "file": "history-amsterdam-2.jpg",
+        "w": 960,
+        "h": 803,
+        "author": "Gerrit Adriaenszoon Berckheyde",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Gerrit_Adriaensz._Berckheyde_-_De_bocht_van_de_Herengracht_te_Amsterdam.jpg",
+        "caption": "Historic painting of the curve in Amsterdam’s Herengracht",
+        "alt": "Historic painting of the curve in Amsterdam’s Herengracht"
+      }
     }
   ],
   "walk": {
@@ -79,7 +101,7 @@
     {
       "section": "walk",
       "label": "Compare canals and maritime trade in the Venice guide",
-      "url": "/seo/hotels/europe/it/Venice.html"
+      "url": "/hotels/europe/it/Venice.html"
     }
   ]
 }

@@ -62,11 +62,33 @@
   "chapters": [
     {
       "title": "A colonial government building and its civic setting",
-      "text": "The Sultan Abdul Samad Building, finished in 1897, housed offices of the British-era administration. The clock tower, domes and rows of arches give it a presence across the square that is easy to miss from the pavement immediately in front. The open ground also acquired a new meaning through later public events associated with independence. The same buildings and square therefore belong to more than one phase of civic life."
+      "text": "The Sultan Abdul Samad Building, finished in 1897, housed offices of the British-era administration. The clock tower, domes and rows of arches give it a presence across the square that is easy to miss from the pavement immediately in front. The open ground also acquired a new meaning through later public events associated with independence. The same buildings and square therefore belong to more than one phase of civic life.",
+      "photo": {
+        "file": "kuala-lumpur.jpg",
+        "w": 1133,
+        "h": 850,
+        "caption": "The Sultan Abdul Samad Building in Kuala Lumpur",
+        "alt": "The Sultan Abdul Samad Building in Kuala Lumpur",
+        "author": "Gerold Kogler",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Sultan_Abdul_Building.jpg"
+      }
     },
     {
       "title": "Why the railway district belongs in the walk",
-      "text": "The streets toward Central Market and the old railway station lead from administration to movement and trade. Take time to see how the scale changes between the wide ground at Merdeka Square and the approach to the station. The old Majestic Hotel makes sense within that second cluster, because accommodation developed beside a place where travellers were already arriving."
+      "text": "The streets toward Central Market and the old railway station lead from administration to movement and trade. Take time to see how the scale changes between the wide ground at Merdeka Square and the approach to the station. The old Majestic Hotel makes sense within that second cluster, because accommodation developed beside a place where travellers were already arriving.",
+      "photo": {
+        "file": "history-kuala-lumpur-2.jpg",
+        "w": 960,
+        "h": 665,
+        "author": "User:Two hundred percent",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_railway_station_(Rawang-Seremban_%26_Sentul-Port_Klang_Line)_(frontal_facade),_Kuala_Lumpur.jpg",
+        "caption": "Kuala Lumpur railway station",
+        "alt": "Kuala Lumpur railway station"
+      }
     }
   ],
   "explore": [
@@ -88,7 +110,7 @@
     {
       "section": "stay",
       "label": "Follow a second civic district itinerary in Singapore",
-      "url": "/seo/hotels/asia/sg/Singapore.html"
+      "url": "/hotels/asia/sg/Singapore.html"
     }
   ]
 }

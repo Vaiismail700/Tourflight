@@ -1,0 +1,160 @@
+{
+  "heading": "Kraków",
+  "historyTitle": "The medieval market, Wawel and Jewish Kraków",
+  "summary": "Trace Kraków’s royal and market history, Jewish life in Kazimierz, and the sites that remember wartime occupation.",
+  "history": [
+    "Trace Kraków’s royal and market history, Jewish life in Kazimierz, and the sites that remember wartime occupation."
+  ],
+  "chapters": [
+    {
+      "id": "market",
+      "title": "The chartered town and the Main Market Square",
+      "text": "Kraków developed on the Vistula below Wawel Hill. A charter issued in 1257 established the basis of the medieval town plan. Its large market square anchored a grid of streets and gave merchants space to meet, store and sell goods. The Cloth Hall in the middle of the square was part of this infrastructure. In its current form it incorporates later rebuilding, keeping commerce at the centre of the town even as the building’s style changed.",
+      "more": [
+        "Walk out from the square along one of the old streets and return by another. The routes clarify how traffic was funnelled through a public centre from surrounding properties. Look also at the short distance between the Cloth Hall and St Mary’s Basilica. Market life and parish life occupied neighbouring spaces in the prosperous medieval town."
+      ],
+      "photo": {
+        "w": 1200,
+        "h": 818,
+        "author": "Jorge Lascar",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sukiennice_and_Main_Market_Square_Krakow_Poland.JPG",
+        "file": "history-krakow-0.jpg",
+        "caption": "The Cloth Hall and Kraków’s Main Market Square",
+        "alt": "The Cloth Hall and Kraków’s Main Market Square"
+      }
+    },
+    {
+      "id": "wawel",
+      "title": "Wawel Hill and the Polish court",
+      "text": "On a rise above the river, castle and cathedral made Wawel a centre of royal government and ceremony. The cathedral contains the graves of Polish rulers. The neighbouring palace developed over successive reigns. Under the Jagiellonians, rebuilding gave the royal complex a Renaissance courtyard and formal spaces that could receive envoys and display the court’s wealth. Later fire and reconstruction added their own layers to the palace rooms.",
+      "more": [
+        "Climb from the town streets to the Wawel precinct and allow separate time for the cathedral and palace. They shared the hill and the crown, but performed different functions. The castle shows how the court lived and governed. The cathedral shows how coronation, worship and royal burial helped establish continuity across reigns."
+      ],
+      "photo": {
+        "w": 1133,
+        "h": 850,
+        "author": "Monika Towiańska",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wawel_(4).jpg",
+        "file": "history-krakow-1.jpg",
+        "caption": "Wawel Royal Castle",
+        "alt": "Wawel Royal Castle"
+      }
+    },
+    {
+      "id": "kazimierz",
+      "title": "Kazimierz and Jewish communal life",
+      "text": "Kazimierz originated as a separate town south of the medieval core. Its later Jewish quarter preserves synagogues, streets and burial places that together tell the history of community institutions. The Old Synagogue is one of the places to begin. The buildings on and near Szeroka show how the people of the quarter organised worship, education and civic relationships in a part of Kraków with its own layout and history.",
+      "more": [
+        "Give this district time before visiting sites of the German occupation. The surviving synagogue buildings and their collections show a community with a long history of ordinary life, religious practice and organisation. They make it possible to understand what was at stake when Nazi persecution destroyed so much of that life."
+      ],
+      "photo": {
+        "w": 1200,
+        "h": 535,
+        "author": "Marco Almbauer",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Alte_Synagoge_(Krakau).jpg",
+        "file": "history-krakow-2.jpg",
+        "caption": "The Old Synagogue in Kazimierz",
+        "alt": "The Old Synagogue in Kazimierz"
+      }
+    },
+    {
+      "id": "occupation",
+      "title": "Occupied Kraków, the ghetto and the factory museum",
+      "text": "German forces occupied Kraków in September 1939. In 1941 the occupation authorities ordered the creation of a ghetto in Podgórze, across the river from Kazimierz. Deportation and killings culminated in the ghetto’s liquidation in 1943. The different locations matter. Kazimierz records centuries of Jewish communal life, while Podgórze contains places where the occupying power imposed confinement.",
+      "more": [
+        "The Museum of Kraków’s branch in the former administrative building of Oskar Schindler’s enamel factory in Zabłocie presents the city under occupation. A route from Kazimierz across the Vistula towards Podgórze and Zabłocie connects distinct places of remembrance. Give the museum and the former ghetto sites time of their own."
+      ],
+      "photo": {
+        "w": 1200,
+        "h": 797,
+        "author": "Jennifer Boyer",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Schindler%E2%80%99s_factory,_Krak%C3%B3w,_2011.jpg",
+        "file": "history-krakow-3.jpg",
+        "caption": "Entrance to the former Schindler enamel factory",
+        "alt": "Entrance to the former Schindler enamel factory"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Historic Centre of Kraków",
+      "url": "https://whc.unesco.org/en/list/29/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Wawel Royal Castle · History of the palace",
+      "url": "https://wawel.krakow.pl/en/information-about-museum"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Historic Centre of Kraków",
+      "url": "https://whc.unesco.org/en/list/29/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "United States Holocaust Memorial Museum · Kraków",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/krakow-cracow"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Museum of Kraków · History of the Schindler factory",
+      "url": "https://muzeumkrakowa.pl/en/branches/history"
+    },
+    {
+      "section": "walk",
+      "label": "Read about Prague’s castle, market town and Jewish quarter",
+      "url": "/hotels/europe/cz/Prague.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Historic Centre of Kraków",
+      "https://whc.unesco.org/en/list/29/"
+    ],
+    [
+      "Wawel Royal Castle · History of the palace",
+      "https://wawel.krakow.pl/en/information-about-museum"
+    ],
+    [
+      "United States Holocaust Memorial Museum · Kraków",
+      "https://encyclopedia.ushmm.org/content/en/article/krakow-cracow"
+    ],
+    [
+      "Museum of Kraków · History of the Schindler factory",
+      "https://muzeumkrakowa.pl/en/branches/history"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Walk from the Main Market Square to Wawel, then visit Kazimierz and cross the Vistula to Podgórze on a separate outing."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "The Old Town is close to Wawel and the market. For a visit centred on synagogues and wartime sites, compare Kazimierz’s access to both banks."
+  },
+  "seoTitle": "Kraków history and travel guide",
+  "city": "Krakow",
+  "focus": "The medieval market, Wawel and Jewish Kraków",
+  "photo": {
+    "w": 1200,
+    "h": 818,
+    "author": "Jorge Lascar",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sukiennice_and_Main_Market_Square_Krakow_Poland.JPG",
+    "file": "history-krakow-0.jpg",
+    "caption": "The Cloth Hall and Kraków’s Main Market Square",
+    "alt": "The Cloth Hall and Kraków’s Main Market Square"
+  }
+}

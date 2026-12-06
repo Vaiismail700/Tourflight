@@ -9,11 +9,33 @@
   "chapters": [
     {
       "title": "A gateway for government and commerce",
-      "text": "Bab Al Bahrain was built in 1949 and originally housed government offices. It stood at the meeting of an administrative address and the commercial streets of Manama. From underneath the arch, look toward the smaller shops behind it. A broad approach served public business and arrivals, while the market’s narrower passages brought merchants and customers into close contact."
+      "text": "Bab Al Bahrain was built in 1949 and originally housed government offices. It stood at the meeting of an administrative address and the commercial streets of Manama. From underneath the arch, look toward the smaller shops behind it. A broad approach served public business and arrivals, while the market’s narrower passages brought merchants and customers into close contact.",
+      "photo": {
+        "file": "manama.jpg",
+        "w": 1150,
+        "h": 850,
+        "caption": "Bab Al Bahrain at the entrance to Manama Souq",
+        "alt": "Bab Al Bahrain at the entrance to Manama Souq",
+        "author": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bab_Al_Bahrain,_Manama,_Bar%C3%A9in,_2024-08-18,_DD_72.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "title": "The city moved toward new waterfronts",
-      "text": "Land reclamation moved the active shoreline farther away from the gateway. New financial and commercial buildings now stand between the old souq and parts of the modern harbour. Walk a short way from one to the other to see the time difference written in the scale of the streets. Bahrain’s pearling history is related to this wider commercial story; the historic Pearling Path in Muharraq is a separate visit across the water."
+      "text": "Land reclamation moved the active shoreline farther away from the gateway. New financial and commercial buildings now stand between the old souq and parts of the modern harbour. Walk a short way from one to the other to see the time difference written in the scale of the streets. Bahrain’s pearling history is related to this wider commercial story; the historic Pearling Path in Muharraq is a separate visit across the water.",
+      "photo": {
+        "file": "history-manama-2.jpg",
+        "w": 960,
+        "h": 599,
+        "author": "Zairon",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Manama_Bahrain_World_Trade_Centre_%26_Bahrain_Financial_Harbour_1.jpg",
+        "caption": "The Bahrain Financial Harbour towers and the World Trade Centre in Manama",
+        "alt": "The Bahrain Financial Harbour towers and the World Trade Centre in Manama"
+      }
     }
   ],
   "walk": {
@@ -83,7 +105,7 @@
     {
       "section": "walk",
       "label": "Continue across the water to Muharraq’s Pearling Path",
-      "url": "/seo/hotels/middle-east/bh/Al%20Muharraq.html"
+      "url": "/hotels/middle-east/bh/Al%20Muharraq.html"
     }
   ]
 }

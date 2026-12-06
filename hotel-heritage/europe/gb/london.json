@@ -84,11 +84,31 @@
   "chapters": [
     {
       "title": "A palace site became a public address",
-      "text": "Edward Seymour began a palace on the Thames in 1547. The building visitors see at Somerset House belongs to a later project. Sir William Chambers’s design made room for government institutions, including offices tied to the Navy. Before the modern Embankment altered the riverside, the building’s relationship with the water was direct. Standing on the terrace and then crossing to the Strand helps put the two entrances into context."
+      "text": "Edward Seymour began a palace on the Thames in 1547. The building visitors see at Somerset House belongs to a later project. Sir William Chambers’s design made room for government institutions, including offices tied to the Navy. Before the modern Embankment altered the riverside, the building’s relationship with the water was direct. Standing on the terrace and then crossing to the Strand helps put the two entrances into context.",
+      "photo": {
+        "file": "london.jpg",
+        "w": 640,
+        "h": 447,
+        "caption": "The courtyard of Somerset House, London",
+        "alt": "The courtyard of Somerset House, London",
+        "author": "Anthony O'Neil",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_courtyard_of_Somerset_House,_Strand,_London_-_geograph.org.uk_-_1601172.jpg"
+      }
     },
     {
       "title": "What the theatre trade brought to the Strand",
-      "text": "By the time Richard D’Oyly Carte opened The Savoy in 1889, the surrounding streets served theatres as well as public offices. His experience touring in the United States helped shape the kind of hotel he wanted to build. That combination of entertainment, visitors and new hotel technology explains why a Savoy stay still fits a theatre-based itinerary. Mayfair offers a different history at Claridge’s, where the business grew from Brook Street townhouses."
+      "text": "By the time Richard D’Oyly Carte opened The Savoy in 1889, the surrounding streets served theatres as well as public offices. His experience touring in the United States helped shape the kind of hotel he wanted to build. That combination of entertainment, visitors and new hotel technology explains why a Savoy stay still fits a theatre-based itinerary. Mayfair offers a different history at Claridge’s, where the business grew from Brook Street townhouses.",
+      "photo": {
+        "file": "savoy-strand.jpg",
+        "w": 546,
+        "h": 850,
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Savoy_The_Strand_Londres_-_edited.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "CVB, edited by Cart"
+      }
     }
   ],
   "explore": [
@@ -110,11 +130,11 @@
     {
       "section": "walk",
       "label": "Continue with another riverside heritage walk in Paris",
-      "url": "/seo/hotels/europe/fr/Paris.html"
+      "url": "/hotels/europe/fr/Paris.html"
     },
     {
       "section": "chapter-1",
-      "url": "/seo/hotels/history/savoy-strand/",
+      "url": "/hotels/history/savoy-strand/",
       "label": "Read the history of The Savoy and its Strand address"
     }
   ]

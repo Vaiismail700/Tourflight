@@ -58,11 +58,33 @@
   "chapters": [
     {
       "title": "What the expansions had to solve",
-      "text": "Pilgrimage brings repeated movement through the same sacred spaces, sometimes with very large numbers of people arriving together. The first major Saudi-era expansion of the Grand Mosque began in the mid-1950s. Later work enlarged areas for prayer and circulation, including parts of the route between Safa and Marwah. The changes help explain why upper levels, entrances and courtyards all matter to the way the complex functions today."
+      "text": "Pilgrimage brings repeated movement through the same sacred spaces, sometimes with very large numbers of people arriving together. The first major Saudi-era expansion of the Grand Mosque began in the mid-1950s. Later work enlarged areas for prayer and circulation, including parts of the route between Safa and Marwah. The changes help explain why upper levels, entrances and courtyards all matter to the way the complex functions today.",
+      "photo": {
+        "file": "makkah.jpg",
+        "w": 1039,
+        "h": 850,
+        "caption": "The Grand Mosque in Makkah",
+        "alt": "The Grand Mosque in Makkah",
+        "author": "Saudipics.com",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Edited_Great_Mosque_of_Mecca1_5-2019-ccsa4.0_(cropped).jpg"
+      }
     },
     {
       "title": "Reading the area from your hotel",
-      "text": "The Clock Tower is visible from many approaches because the modern hotel district is concentrated around the mosque. Its height is useful for orientation, while the low open space around the Kaaba tells a much older story of worship. When you pick a hotel, use the entrance and walking approach you expect to use. A room with a view and a convenient approach are separate features to check."
+      "text": "The Clock Tower is visible from many approaches because the modern hotel district is concentrated around the mosque. Its height is useful for orientation, while the low open space around the Kaaba tells a much older story of worship. When you pick a hotel, use the entrance and walking approach you expect to use. A room with a view and a convenient approach are separate features to check.",
+      "photo": {
+        "file": "history-makkah-2.jpg",
+        "w": 615,
+        "h": 820,
+        "author": "King Eliot",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Abraj_Al_Bait_Tower_2017.jpg",
+        "caption": "Abraj Al Bait",
+        "alt": "Abraj Al Bait"
+      }
     }
   ],
   "explore": [
@@ -84,7 +106,7 @@
     {
       "section": "walk",
       "label": "Continue to Madinah’s guide to the Prophet’s Mosque and Quba",
-      "url": "/seo/hotels/middle-east/sa/Madinah.html"
+      "url": "/hotels/middle-east/sa/Madinah.html"
     }
   ]
 }

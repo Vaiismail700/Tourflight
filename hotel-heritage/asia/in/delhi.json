@@ -62,11 +62,33 @@
   "chapters": [
     {
       "title": "The tomb and who commissioned it",
-      "text": "Humayun died in 1556. His widow, Bega Begum, commissioned the tomb and garden completed around 1570. The monument stands at the centre of a planned garden, with paths and water channels governing how visitors approach it. Mirak Mirza Ghiyath helped bring Persian design traditions to a building that also belongs to the early development of a distinct Mughal style in India."
+      "text": "Humayun died in 1556. His widow, Bega Begum, commissioned the tomb and garden completed around 1570. The monument stands at the centre of a planned garden, with paths and water channels governing how visitors approach it. Mirak Mirza Ghiyath helped bring Persian design traditions to a building that also belongs to the early development of a distinct Mughal style in India.",
+      "photo": {
+        "file": "delhi.jpg",
+        "w": 1129,
+        "h": 850,
+        "caption": "The red sandstone façade and dome of Humayun’s Tomb",
+        "alt": "The red sandstone façade and dome of Humayun’s Tomb",
+        "author": "Komal Sambhudas",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Humayun%27s_Tomb-Delhi_front_view.jpg"
+      }
     },
     {
       "title": "From the garden to the planned capital",
-      "text": "The formal axes inside the tomb garden serve a different purpose from the avenues of modern New Delhi. The former organise a place of burial and commemoration; the latter carry movement across a much larger city. Explore the tomb before visiting the streets around Janpath and Connaught Place. The contrast makes the itinerary a study of two periods of urban design, each with its own practical logic."
+      "text": "The formal axes inside the tomb garden serve a different purpose from the avenues of modern New Delhi. The former organise a place of burial and commemoration; the latter carry movement across a much larger city. Explore the tomb before visiting the streets around Janpath and Connaught Place. The contrast makes the itinerary a study of two periods of urban design, each with its own practical logic.",
+      "photo": {
+        "file": "history-delhi-2.jpg",
+        "w": 960,
+        "h": 720,
+        "author": "Tamjeed Ahmed",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rashrapati_Bhavan_in_September_2024.jpg",
+        "caption": "Rashtrapati Bhavan",
+        "alt": "Rashtrapati Bhavan"
+      }
     }
   ],
   "explore": [
@@ -88,7 +110,7 @@
     {
       "section": "chapter-1",
       "label": "Follow Mughal garden-tomb design onward to Agra",
-      "url": "/seo/hotels/asia/in/Agra%2C%20Uttar%20Pradesh.html"
+      "url": "/hotels/asia/in/Agra%2C%20Uttar%20Pradesh.html"
     }
   ]
 }

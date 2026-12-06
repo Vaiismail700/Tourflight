@@ -54,11 +54,33 @@
   "chapters": [
     {
       "title": "The river preserves several different cities in one view",
-      "text": "The medieval buildings on the Île de la Cité show one time when the islands mattered to the city’s religious and civic life. Farther west, palace grounds, quays and later public buildings show the city growing at a different scale. The broad nineteenth-century boulevards and squares associated with Haussmann form yet another layer. A bridge lets you compare those layers without losing sight of how the city developed along the same river."
+      "text": "The medieval buildings on the Île de la Cité show one time when the islands mattered to the city’s religious and civic life. Farther west, palace grounds, quays and later public buildings show the city growing at a different scale. The broad nineteenth-century boulevards and squares associated with Haussmann form yet another layer. A bridge lets you compare those layers without losing sight of how the city developed along the same river.",
+      "photo": {
+        "file": "history-paris-1.jpg",
+        "w": 960,
+        "h": 634,
+        "author": "Ali Sabbagh",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris,_4_October_2017.jpg",
+        "caption": "Notre-Dame de Paris",
+        "alt": "Notre-Dame de Paris"
+      }
     },
     {
       "title": "Why the banks make a good way to plan a stay",
-      "text": "Choose your first crossing for what it links. Around Pont Neuf, the islands and smaller streets make a coherent walk; farther west, the river connects much wider public spaces. It is easy to say you are staying near the Seine and still be far from the stretch you plan to visit. Pick the hotel address by pairing it with the walks you want to repeat."
+      "text": "Choose your first crossing for what it links. Around Pont Neuf, the islands and smaller streets make a coherent walk; farther west, the river connects much wider public spaces. It is easy to say you are staying near the Seine and still be far from the stretch you plan to visit. Pick the hotel address by pairing it with the walks you want to repeat.",
+      "photo": {
+        "file": "paris.jpg",
+        "w": 1200,
+        "h": 668,
+        "caption": "Pont Neuf and the western end of the Île de la Cité, Paris",
+        "alt": "Pont Neuf and the western end of the Île de la Cité, Paris",
+        "author": "Rmrfstar",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_western_sides_of_the_%C3%8Ele_de_la_Cit%C3%A9_and_the_Pont_Neuf,_14_July_2008.jpg"
+      }
     }
   ],
   "explore": [
@@ -84,7 +106,7 @@
     {
       "section": "walk",
       "label": "Compare a river-and-architecture itinerary with the Thames in London",
-      "url": "/seo/hotels/europe/gb/London.html"
+      "url": "/hotels/europe/gb/London.html"
     }
   ]
 }

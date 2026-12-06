@@ -66,11 +66,33 @@
   "chapters": [
     {
       "title": "A commercial hotel and a public monument",
-      "text": "The early Great Eastern business began when Kolkata, then Calcutta, was an important centre of British Indian trade and administration. The hotel’s successive parts reflect a building changed over time to receive more guests and adapt to newer expectations. Victoria Memorial comes from another strand of that history. Its foundation stone was laid in 1906 and it opened to the public in 1921 as a museum and memorial."
+      "text": "The early Great Eastern business began when Kolkata, then Calcutta, was an important centre of British Indian trade and administration. The hotel’s successive parts reflect a building changed over time to receive more guests and adapt to newer expectations. Victoria Memorial comes from another strand of that history. Its foundation stone was laid in 1906 and it opened to the public in 1921 as a museum and memorial.",
+      "photo": {
+        "file": "kolkata.jpg",
+        "w": 1024,
+        "h": 678,
+        "caption": "The entrance to The LaLiT Great Eastern Kolkata",
+        "alt": "The entrance to The LaLiT Great Eastern Kolkata",
+        "author": "Rangan Datta Wiki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Great_Eastern_Entry.jpg"
+      }
     },
     {
       "title": "What to look for on the ground",
-      "text": "Around the hotel, the widths of streets and the way buildings meet the pavements suit the daily movement of a commercial district. At the memorial, the scale changes to a building set back in grounds and designed to be viewed from a distance. Take in both settings for a sense of how the city used public space differently, and allow museum time to see how the collections have evolved."
+      "text": "Around the hotel, the widths of streets and the way buildings meet the pavements suit the daily movement of a commercial district. At the memorial, the scale changes to a building set back in grounds and designed to be viewed from a distance. Take in both settings for a sense of how the city used public space differently, and allow museum time to see how the collections have evolved.",
+      "photo": {
+        "file": "history-kolkata-2.jpg",
+        "w": 960,
+        "h": 430,
+        "author": "Subhrajyoti07",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Victoria_Memorial_situated_in_Kolkata.jpg",
+        "caption": "Victoria Memorial, Kolkata",
+        "alt": "Victoria Memorial, Kolkata"
+      }
     }
   ],
   "explore": [
@@ -92,7 +114,7 @@
     {
       "section": "stay",
       "label": "Compare another historic Indian hotel and waterfront in Mumbai",
-      "url": "/seo/hotels/asia/in/Mumbai%2C%20Maharashtra.html"
+      "url": "/hotels/asia/in/Mumbai%2C%20Maharashtra.html"
     }
   ]
 }

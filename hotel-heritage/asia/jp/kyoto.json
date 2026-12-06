@@ -54,11 +54,33 @@
   "chapters": [
     {
       "title": "A long imperial capital, built over centuries",
-      "text": "Kyoto’s founding in 794 gave the area a capital laid out with reference to models from China. The buildings seen today come from different periods in a city that remained the imperial seat into the nineteenth century. The surviving monuments therefore show changes in temple building and garden design over centuries instead of reflecting one moment of construction."
+      "text": "Kyoto’s founding in 794 gave the area a capital laid out with reference to models from China. The buildings seen today come from different periods in a city that remained the imperial seat into the nineteenth century. The surviving monuments therefore show changes in temple building and garden design over centuries instead of reflecting one moment of construction.",
+      "photo": {
+        "file": "history-kyoto-1.jpg",
+        "w": 615,
+        "h": 820,
+        "author": "加茂川の民",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:%E7%BE%8E%E3%81%97%E3%81%8D%E4%BA%AC%E9%83%BD%E5%BE%A1%E6%89%80.jpg",
+        "caption": "Kyoto Imperial Palace",
+        "alt": "Kyoto Imperial Palace"
+      }
     },
     {
       "title": "Why there is no single Kyoto heritage district",
-      "text": "The listed monuments are spread across Kyoto, Uji and Otsu. Kiyomizu-dera’s hillside approach is a different use of the land from the enclosed gardens around Ryōan-ji. Plan fewer sites and spend more time looking at their layout. Choose eastern Kyoto for one outing and make a separate journey if your interests take you towards the northwestern gardens."
+      "text": "The listed monuments are spread across Kyoto, Uji and Otsu. Kiyomizu-dera’s hillside approach is a different use of the land from the enclosed gardens around Ryōan-ji. Plan fewer sites and spend more time looking at their layout. Choose eastern Kyoto for one outing and make a separate journey if your interests take you towards the northwestern gardens.",
+      "photo": {
+        "file": "kyoto.jpg",
+        "w": 1200,
+        "h": 801,
+        "caption": "Kiyomizu-dera on the wooded hillside in Kyoto",
+        "alt": "Kiyomizu-dera on the wooded hillside in Kyoto",
+        "author": "Jordy Meow",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kiyomizu.jpg"
+      }
     }
   ],
   "explore": [
@@ -80,7 +102,7 @@
     {
       "section": "walk",
       "label": "Plan a separate Tokyo visit around Hibiya and the Imperial Hotel",
-      "url": "/seo/hotels/asia/jp/Tokyo.html"
+      "url": "/hotels/asia/jp/Tokyo.html"
     }
   ]
 }

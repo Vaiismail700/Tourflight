@@ -1,0 +1,160 @@
+{
+  "heading": "Córdoba",
+  "historyTitle": "The Roman crossing and the Umayyad, Castilian and Jewish city",
+  "summary": "Find the history of Córdoba through the Roman Bridge, the Mosque-Cathedral, the Alcázar and the medieval synagogue.",
+  "history": [
+    "Find the history of Córdoba through the Roman Bridge, the Mosque-Cathedral, the Alcázar and the medieval synagogue."
+  ],
+  "chapters": [
+    {
+      "id": "crossing",
+      "title": "The Guadalquivir and Córdoba’s Roman crossing",
+      "text": "Córdoba grew beside the Guadalquivir at a crossing that could connect routes through southern Iberia. In Roman times it became an important city in Baetica. The bridge preserves the location of an ancient crossing, with fabric changed by repairs and rebuilding over centuries. Its position explains why civic, religious and defensive buildings remained close to the river as governments changed. The Calahorra Tower stands on the southern approach.",
+      "more": [
+        "Begin on the south bank to see the bridge, the river and the city behind it. Then walk north and note how quickly the river crossing feeds into narrow streets. The view from across the water explains the scale of the crossing, and the arrival on foot explains its closeness to places of public life."
+      ],
+      "photo": {
+        "w": 1200,
+        "h": 800,
+        "author": "Rafesmar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Puente_Romano_Cordoba.jpg",
+        "file": "history-cordoba-0.jpg",
+        "caption": "The Roman Bridge over the Guadalquivir in Córdoba",
+        "alt": "The Roman Bridge over the Guadalquivir in Córdoba"
+      }
+    },
+    {
+      "id": "umayyad",
+      "title": "The Umayyad city and the Great Mosque",
+      "text": "Under Abd al-Rahman I, Córdoba became the centre of an Umayyad emirate. Work on the Great Mosque began in the late eighth century. Later rulers enlarged it as the city and the Umayyad state grew. The prayer hall’s repeated double arches reflect a building designed to extend in stages. The richer decoration around the mihrab belongs to the expansion under al-Hakam II and shows the resources available to the tenth-century caliphal court.",
+      "more": [
+        "Take time between the columns before approaching the mihrab. The changing intervals and features record decisions made generations apart. A visit to the archaeological site of Medina Azahara outside the city can extend the story. The urban mosque and that separate palace-city served different parts of Umayyad public life and government."
+      ],
+      "photo": {
+        "w": 557,
+        "h": 850,
+        "author": "Gzzz",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mosque%E2%80%93Cathedral_of_C%C3%B3rdoba_-_Hypostyle_hall_(3).jpg",
+        "file": "history-cordoba-1.jpg",
+        "caption": "Columns and arches inside the Mosque-Cathedral",
+        "alt": "Columns and arches inside the Mosque-Cathedral"
+      }
+    },
+    {
+      "id": "castile",
+      "title": "Castilian rule, the cathedral and the Alcázar",
+      "text": "Ferdinand III took Córdoba in 1236. The Great Mosque was consecrated as a cathedral. Subsequent alteration culminated in the insertion of a large Christian worship space within the older structure in the sixteenth century. The Alcázar de los Reyes Cristianos preserves another part of the reorganisation of the city under Christian rulers: a fortified royal complex close to the same river crossing.",
+      "more": [
+        "Visit both sites if possible and compare how they used earlier urban positions. The mosque-cathedral retained the central worship site and changed its internal use. The Alcázar made royal and defensive authority visible beside the river. Together the buildings show changes in government and worship that took place across several centuries."
+      ],
+      "photo": {
+        "w": 1200,
+        "h": 800,
+        "author": "Daniel Villafruela .",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:C%C3%B3rdoba-Alc%C3%A1zar_des_los_Reyes_Cristianos-Jard%C3%ADn-20110917.jpg",
+        "file": "history-cordoba-2.jpg",
+        "caption": "Gardens at the Alcázar de los Reyes Cristianos",
+        "alt": "Gardens at the Alcázar de los Reyes Cristianos"
+      }
+    },
+    {
+      "id": "juderia",
+      "title": "The Judería and the surviving medieval synagogue",
+      "text": "The historic Jewish Quarter contains a synagogue whose surviving inscription dates it to 1314–1315. Its wall decoration makes visible the use of Mudéjar techniques in a Jewish place of worship under Christian rule. The interior is small compared with the city’s cathedral. It gives another scale for understanding religious life, one organised around a community rather than the ceremonial presence of a ruling institution. The expulsion of Jews from Spain in 1492 ended the building’s original period of use.",
+      "more": [
+        "Set aside time for the synagogue and the lanes around it. This visit puts a different history alongside the Roman crossing, the Great Mosque and the Alcázar. The historic centre is easier to understand when each community’s places are seen in their own period and in relation to the streets its people used."
+      ],
+      "photo": {
+        "w": 1133,
+        "h": 850,
+        "author": "Américo Toledano",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:West_wall_of_the_Synagogue_of_C%C3%B3rdoba.JPG",
+        "file": "history-cordoba-3.jpg",
+        "caption": "Decorated west wall of Córdoba’s medieval synagogue",
+        "alt": "Decorated west wall of Córdoba’s medieval synagogue"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Historic Centre of Córdoba",
+      "url": "https://whc.unesco.org/en/list/313/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Mosque-Cathedral of Córdoba · Monument history",
+      "url": "https://www.mezquita-catedraldecordoba.es/en/descubre-el-monumento/la-historia/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Caliphate City of Medina Azahara",
+      "url": "https://whc.unesco.org/en/list/1560/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Historic Centre of Córdoba",
+      "url": "https://whc.unesco.org/en/list/313/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Turismo de Córdoba · The Synagogue",
+      "url": "https://www.turismodecordoba.org/synagogue"
+    },
+    {
+      "section": "walk",
+      "label": "Explore the history of Rome and its river city",
+      "url": "/hotels/europe/it/Rome.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Historic Centre of Córdoba",
+      "https://whc.unesco.org/en/list/313/"
+    ],
+    [
+      "Mosque-Cathedral of Córdoba · Monument history",
+      "https://www.mezquita-catedraldecordoba.es/en/descubre-el-monumento/la-historia/"
+    ],
+    [
+      "UNESCO · Caliphate City of Medina Azahara",
+      "https://whc.unesco.org/en/list/1560/"
+    ],
+    [
+      "Turismo de Córdoba · The Synagogue",
+      "https://www.turismodecordoba.org/synagogue"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Start across the river before entering the old city. Give the Mosque-Cathedral and the Judería separate time, and plan transport for Medina Azahara."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "A place near the old centre reduces walking between the mosque-cathedral and synagogue. Check street access if arriving with luggage."
+  },
+  "seoTitle": "Córdoba history and travel guide",
+  "city": "Cordoba",
+  "focus": "The Roman crossing and the Umayyad, Castilian and Jewish city",
+  "photo": {
+    "w": 1200,
+    "h": 800,
+    "author": "Rafesmar",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Puente_Romano_Cordoba.jpg",
+    "file": "history-cordoba-0.jpg",
+    "caption": "The Roman Bridge over the Guadalquivir in Córdoba",
+    "alt": "The Roman Bridge over the Guadalquivir in Córdoba"
+  }
+}

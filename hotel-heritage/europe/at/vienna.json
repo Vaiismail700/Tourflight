@@ -1,0 +1,137 @@
+{
+  "heading": "Vienna",
+  "historyTitle": "From Vindobona and the Habsburg court to Red Vienna",
+  "summary": "Explore Vienna’s Roman and medieval layers, the Habsburg capital, the Ringstrasse and the history of municipal housing.",
+  "revised": "2026-12-06",
+  "history": [
+    "Explore Vienna’s Roman and medieval layers, the Habsburg capital, the Ringstrasse and the history of municipal housing."
+  ],
+  "chapters": [
+    {
+      "id": "early-city",
+      "title": "From Vindobona to the medieval and Habsburg city",
+      "text": "The earliest layers of Vienna include Celtic and Roman settlement. Vindobona was a Roman military site on the frontier, while medieval Vienna developed around trade, civic and religious institutions. The present inner city includes evidence from several phases rather than preserving a single Roman or medieval plan. A cathedral, an excavation and a palace all point to different ways in which the place was occupied.",
+      "more": [
+        "The Habsburg court made Vienna a capital whose institutions extended well beyond its own population. The Hofburg complex is useful because its many parts accumulated over time. It was a working centre of government and court life. A visit through the old core can trace the coexistence of street markets, places of worship and spaces where the imperial household received people and conducted affairs."
+      ],
+      "photo": {
+        "file": "history-vienna-1.jpg",
+        "w": 875,
+        "h": 529,
+        "author": "roger4336",
+        "source": "https://commons.wikimedia.org/wiki/File:Vienna_-_Parliament.jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "alt": "The Austrian Parliament building on Vienna’s Ringstrasse",
+        "caption": "The Austrian Parliament building on Vienna’s Ringstrasse",
+        "context": true
+      }
+    },
+    {
+      "id": "ring",
+      "title": "The Ringstrasse replaced the old line of defences",
+      "text": "In the mid-nineteenth century the decision to remove the old defences made room for the Ringstrasse. The planning competition of 1858 and subsequent building regulations shaped the boulevard and the projects around it. Parliament, museums, theatres, parks and private buildings sat beside one another along a planned route where a boundary to the inner city had stood.",
+      "more": [
+        "This was a transformation of access and use, not simply a collection of new facades. A line once meant to control entry became a way to travel between public institutions. The sequence is particularly visible on foot. Compare a narrow street within the inner city with the breadth of the boulevard and the space around a building such as Parliament.",
+        "The defensive line that preceded the boulevard had its own history. The city record associates the rebuilding of the old walls with the Ottoman siege of 1529. The larger military works that followed became part of the city’s form; the second siege, in 1683, belongs to that earlier geography. When people in the nineteenth century made the decision to convert the defensive boundary, they were undoing a very long-standing separation of the inner city from its suburbs."
+      ],
+      "photo": {
+        "file": "history-vienna-1.jpg",
+        "w": 875,
+        "h": 529,
+        "author": "roger4336",
+        "source": "https://commons.wikimedia.org/wiki/File:Vienna_-_Parliament.jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "alt": "The Austrian Parliament building on Vienna’s Ringstrasse",
+        "caption": "The Austrian Parliament building on Vienna’s Ringstrasse"
+      }
+    },
+    {
+      "id": "municipal",
+      "title": "Red Vienna, war and the postwar capital",
+      "text": "After the Habsburg monarchy ended in 1918, municipal housing became an important part of the interwar city. Red Vienna’s large housing projects, including the Karl-Marx-Hof, show how public building could serve residents rather than an imperial court. The courtyards and collective facilities were integral to these developments. They make the city’s social history visible outside the grand route around the old centre.",
+      "more": [
+        "The city’s later history includes the Nazi annexation of Austria in 1938, persecution and destruction in war. Vienna was under Allied occupation after 1945 until 1955. The Ringstrasse and a municipal housing complex can be visited together, but they belong to different systems of government and public provision. Their coexistence is one reason why Vienna’s history extends far beyond the imperial buildings for which it is often known."
+      ],
+      "photo": {
+        "file": "history-vienna-2.jpg",
+        "w": 960,
+        "h": 640,
+        "author": "Thomas Ledl",
+        "source": "https://commons.wikimedia.org/wiki/File:Karl_Marx_Hof.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "alt": "Karl-Marx-Hof municipal housing in Vienna",
+        "caption": "Karl-Marx-Hof municipal housing in Vienna"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Historic Centre of Vienna",
+      "url": "https://whc.unesco.org/en/list/1033"
+    },
+    {
+      "section": "chapter-1",
+      "label": "City of Vienna · Ringstrasse and UNESCO management plan",
+      "url": "https://www.wien.gv.at/pdf/ma18/managementplan-unesco-world-heritage-english.pdf#page=24"
+    },
+    {
+      "section": "chapter-2",
+      "label": "City of Vienna · Historical periods and Red Vienna",
+      "url": "https://www.wien.gv.at/en/education/history-of-vienna"
+    },
+    {
+      "section": "walk",
+      "label": "Read about Berlin",
+      "url": "/hotels/europe/de/Berlin.html"
+    },
+    {
+      "section": "chapter-1",
+      "label": "City of Vienna · The Ottoman sieges and fortifications",
+      "url": "https://www.wien.gv.at/en/education/history-turkish-sieges"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Historic Centre of Vienna",
+      "https://whc.unesco.org/en/list/1033"
+    ],
+    [
+      "City of Vienna · Ringstrasse and UNESCO management plan",
+      "https://www.wien.gv.at/pdf/ma18/managementplan-unesco-world-heritage-english.pdf#page=24"
+    ],
+    [
+      "City of Vienna · Historical periods and Red Vienna",
+      "https://www.wien.gv.at/en/education/history-of-vienna"
+    ],
+    [
+      "City of Vienna · The Ottoman sieges and fortifications",
+      "https://www.wien.gv.at/en/education/history-turkish-sieges"
+    ]
+  ],
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Choose the places that represent the periods you want to explore, and check access with the specific venue."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "Use the hotel directory to choose a base near the visits you have planned."
+  },
+  "city": "Vienna",
+  "focus": "From Vindobona and the Habsburg court to Red Vienna",
+  "photo": {
+    "file": "history-vienna-1.jpg",
+    "w": 875,
+    "h": 529,
+    "author": "roger4336",
+    "source": "https://commons.wikimedia.org/wiki/File:Vienna_-_Parliament.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": "The Austrian Parliament building on Vienna’s Ringstrasse",
+    "caption": "The Austrian Parliament building on Vienna’s Ringstrasse"
+  }
+}

@@ -9,11 +9,33 @@
   "chapters": [
     {
       "title": "Before Rome, a palace and a temple",
-      "text": "Jordan’s Department of Antiquities identifies the hill as the site of an Ammonite palace and temple. Its early role was therefore both political and religious. Successive uses did not erase the relative advantage of the place. In the Roman period, the settlement known as Philadelphia grew as one of the cities of the Decapolis. It had public buildings at a scale that is still visible in the theatre below the hill."
+      "text": "Jordan’s Department of Antiquities identifies the hill as the site of an Ammonite palace and temple. Its early role was therefore both political and religious. Successive uses did not erase the relative advantage of the place. In the Roman period, the settlement known as Philadelphia grew as one of the cities of the Decapolis. It had public buildings at a scale that is still visible in the theatre below the hill.",
+      "photo": {
+        "file": "history-amman-1.jpg",
+        "w": 960,
+        "h": 720,
+        "author": "Alena Belova for Exhibo",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Amman_Citadel_-_Temple_of_Hercules.jpg",
+        "caption": "The Temple of Hercules at Amman Citadel",
+        "alt": "The Temple of Hercules at Amman Citadel"
+      }
     },
     {
       "title": "From the Umayyads to modern Amman",
-      "text": "The Umayyad palace complex belongs to a different period of administration, when the hill was again used to oversee a settlement. Seen after the Roman remains, it shows how people adapted the same terrain for different institutions. Modern Amman spread over more hills; the terrain still matters when walking from downtown to other districts. Give visits on different hills their own time, even when the distances look short on a map."
+      "text": "The Umayyad palace complex belongs to a different period of administration, when the hill was again used to oversee a settlement. Seen after the Roman remains, it shows how people adapted the same terrain for different institutions. Modern Amman spread over more hills; the terrain still matters when walking from downtown to other districts. Give visits on different hills their own time, even when the distances look short on a map.",
+      "photo": {
+        "file": "history-amman-2.jpg",
+        "w": 960,
+        "h": 720,
+        "author": "Alena Belova for Exhibo",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Amman_Citadel_-_Umayyad_palace_audience_hall.jpg",
+        "caption": "The Umayyad Palace audience hall at Amman Citadel",
+        "alt": "The Umayyad Palace audience hall at Amman Citadel"
+      }
     }
   ],
   "walk": {
@@ -79,7 +101,7 @@
     {
       "section": "walk",
       "label": "Explore Jeddah for another historic city shaped by regional trade",
-      "url": "/seo/hotels/middle-east/sa/Jeddah.html"
+      "url": "/hotels/middle-east/sa/Jeddah.html"
     }
   ]
 }

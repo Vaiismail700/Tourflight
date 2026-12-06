@@ -1,5 +1,5 @@
 {
-  "original": "/seo/hotels/europe/fr/Paris.html",
+  "original": "/hotels/europe/fr/Paris.html",
   "aliases": [
     "Paris",
     "প্যারিস",
@@ -71,7 +71,7 @@
       {
         "section": "walk",
         "label": "লন্ডনের থেমস ও স্ট্র্যান্ডের বাংলা গাইড পড়ুন",
-        "url": "/seo/hotels/europe/gb/London.html"
+        "url": "/hotels/europe/gb/London.html"
       }
     ]
   }

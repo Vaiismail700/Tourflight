@@ -1,0 +1,134 @@
+{
+  "heading": "Paro",
+  "historyTitle": "Dzongs, a watchtower and the sacred valley",
+  "summary": "Read Paro through the government and religious functions of Rinpung Dzong, Ta Dzong’s museum and the setting of Taktsang.",
+  "history": [
+    "Read Paro through the government and religious functions of Rinpung Dzong, Ta Dzong’s museum and the setting of Taktsang."
+  ],
+  "chapters": [
+    {
+      "id": "valley",
+      "title": "Rinpung Dzong and the institutions of the valley",
+      "text": "Paro sits in a cultivated valley enclosed by mountains. The route on the valley floor, the river crossing and the rising ground above it are useful points for reading its buildings. A dzong is not simply a castle. Rinpung Dzong was a fortified centre which brought government and religion together. Its position allowed an approach to the building and the surrounding valley to be watched while giving the institutions inside a visible place in community life.",
+      "more": [
+        "The seventeenth-century consolidation associated with Zhabdrung Ngawang Namgyal provides the political setting for these buildings. A walk from the river towards the dzong shows why height and routes of entry mattered. It also makes the difference between a building used for administration and a settlement spread out along farmland clearer."
+      ],
+      "photo": {
+        "file": "history-paro-1.jpg",
+        "w": 960,
+        "h": 639,
+        "author": "Kinleyg",
+        "source": "https://commons.wikimedia.org/wiki/File:Rinpung_dzong,_Paro.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "caption": "Rinpung Dzong in the Paro valley, Bhutan",
+        "alt": "Rinpung Dzong in the Paro valley, Bhutan"
+      }
+    },
+    {
+      "id": "watchtower",
+      "title": "Ta Dzong, from watchtower to museum",
+      "text": "Bhutan’s National Museum dates the watchtower above Rinpung Dzong to 1649. It attributes the tower to Tenzin Drugdra, the first governor of Paro. Ta Dzong was meant to guard a centre that already existed lower down. The line of sight between them is part of the record: one building held institutions, while the higher outpost watched the approaches.",
+      "more": [
+        "The tower eventually became the National Museum, opening to the public in 1968. Its later exhibits and layout can be read alongside the narrow routes and scale of the former watchtower. This change of use is important in its own right. A defensive building became a place where the objects of Bhutan’s history could be gathered and interpreted for a wider public."
+      ],
+      "photo": {
+        "file": "history-paro-1.jpg",
+        "w": 960,
+        "h": 639,
+        "author": "Kinleyg",
+        "source": "https://commons.wikimedia.org/wiki/File:Rinpung_dzong,_Paro.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "caption": "Rinpung Dzong in the Paro valley, Bhutan",
+        "alt": "Rinpung Dzong in the Paro valley, Bhutan",
+        "context": true
+      }
+    },
+    {
+      "id": "pilgrimage",
+      "title": "Taktsang and the religious landscape above the valley",
+      "text": "Taktsang is associated in Bhutanese religious tradition with Guru Rinpoche. Its cliff location has a meaning in pilgrimage that is different from a government building’s location above a crossing. The ascent, the choice of a place to practise and the valley seen from the slope are part of the experience. The present buildings and their history of protection should be understood separately from the account of the sacred events commemorated there.",
+      "more": [
+        "Treat the valley, the museum and Taktsang as separate visits. The dzong helps explain how authority was organised. The museum shows how a defensive site found a new purpose. Taktsang places a living religious tradition in a difficult physical setting. Together they provide a more accurate picture of Paro than using a single photograph of the monastery as a substitute for the town.",
+        "The valley gained another role in the twentieth century. Drukair’s account dates the inauguration of its air connection at Paro to January 1983, with Kolkata as the first link. Air travel made this valley an entrance to Bhutan for a new group of visitors. Its modern transport role is distinct from the routes to a dzong or a monastery, but each form of movement still depends on how people use the limited space of the valley."
+      ],
+      "photo": {
+        "file": "history-paro-1.jpg",
+        "w": 960,
+        "h": 639,
+        "author": "Kinleyg",
+        "source": "https://commons.wikimedia.org/wiki/File:Rinpung_dzong,_Paro.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "caption": "Rinpung Dzong in the Paro valley, Bhutan",
+        "alt": "Rinpung Dzong in the Paro valley, Bhutan",
+        "context": true
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "National Museum of Bhutan · Rinpung Dzong and Ta Dzong",
+      "url": "https://www.nationalmuseum.gov.bt/national-museum-at-a-glance"
+    },
+    {
+      "section": "chapter-1",
+      "label": "National Museum of Bhutan · Rinpung Dzong and Ta Dzong",
+      "url": "https://www.nationalmuseum.gov.bt/national-museum-at-a-glance"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Tourism Council of Bhutan · The Druk Journal on sacred sites",
+      "url": "https://www.tourism.gov.bt/uploads/attachment_files/tcb_jJocRL3Q_The%20Druk%20Journal%2010.pdf#page=33"
+    },
+    {
+      "section": "walk",
+      "label": "Read the history of Varanasi",
+      "url": "/hotels/asia/in/Varanasi%2C%20Uttar%20Pradesh.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Drukair · The 1983 opening of the air link",
+      "url": "https://drukair.com.bt/wp-content/uploads/2026/04/ECOPY-Druk-Air-Annual-Report_2024-updated.pdf#page=7"
+    }
+  ],
+  "sources": [
+    [
+      "National Museum of Bhutan · Rinpung Dzong and Ta Dzong",
+      "https://www.nationalmuseum.gov.bt/national-museum-at-a-glance"
+    ],
+    [
+      "Tourism Council of Bhutan · The Druk Journal on sacred sites",
+      "https://www.tourism.gov.bt/uploads/attachment_files/tcb_jJocRL3Q_The%20Druk%20Journal%2010.pdf#page=33"
+    ],
+    [
+      "Drukair · The 1983 opening of the air link",
+      "https://drukair.com.bt/wp-content/uploads/2026/04/ECOPY-Druk-Air-Annual-Report_2024-updated.pdf#page=7"
+    ]
+  ],
+  "revised": "2026-12-06",
+  "hotels": [],
+  "walk": {
+    "title": "Planning your visit",
+    "text": "Plan by period and location. Allow separate time for landmarks outside the central streets."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "Choose accommodation around the journeys you plan to make from the town."
+  },
+  "city": "Paro",
+  "focus": "Dzongs, a watchtower and the sacred valley",
+  "photo": {
+    "file": "history-paro-1.jpg",
+    "w": 960,
+    "h": 639,
+    "author": "Kinleyg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rinpung_dzong,_Paro.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "caption": "Rinpung Dzong in the Paro valley, Bhutan",
+    "alt": "Rinpung Dzong in the Paro valley, Bhutan"
+  }
+}

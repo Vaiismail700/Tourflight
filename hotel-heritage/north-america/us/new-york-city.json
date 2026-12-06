@@ -61,11 +61,33 @@
   "chapters": [
     {
       "title": "Why an industrial building can look ornate",
-      "text": "Cast-iron construction allowed columns and façade pieces to be made repeatedly and combined in different designs. In SoHo, those façades framed broad openings useful to commercial and manufacturing floors. When the area’s economy changed, former industrial spaces were reused and the history of the buildings remained visible at street level. The city designated the SoHo Cast Iron Historic District in 1973."
+      "text": "Cast-iron construction allowed columns and façade pieces to be made repeatedly and combined in different designs. In SoHo, those façades framed broad openings useful to commercial and manufacturing floors. When the area’s economy changed, former industrial spaces were reused and the history of the buildings remained visible at street level. The city designated the SoHo Cast Iron Historic District in 1973.",
+      "photo": {
+        "file": "new-york-city.jpg",
+        "w": 1024,
+        "h": 680,
+        "caption": "Cast-iron buildings on Greene Street in SoHo, Manhattan",
+        "alt": "Cast-iron buildings on Greene Street in SoHo, Manhattan",
+        "author": "50greenestreet",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cast_Iron_Buildings_-_SoHo_Historic_District.jpg"
+      }
     },
     {
       "title": "What to notice between Greene and Broome",
-      "text": "Give yourself time to look up above the lower shop fronts. Repeated columns and decorative panels often tell more about the original construction than the newer signs. The Soho Grand belongs to the district’s later hotel and retail era, so start with an older block and compare its industrial details with the way the hotel evokes them."
+      "text": "Give yourself time to look up above the lower shop fronts. Repeated columns and decorative panels often tell more about the original construction than the newer signs. The Soho Grand belongs to the district’s later hotel and retail era, so start with an older block and compare its industrial details with the way the hotel evokes them.",
+      "photo": {
+        "file": "history-new-york-city-2.jpg",
+        "w": 599,
+        "h": 820,
+        "author": "Kenneth C. Zirkel",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:E.V._Haughwout_Building,_Broadway,_New_York.jpg",
+        "caption": "Haughwout Building",
+        "alt": "Haughwout Building"
+      }
     }
   ],
   "explore": [
@@ -87,7 +109,7 @@
     {
       "section": "stay",
       "label": "Explore another re-used industrial quarter in Toronto",
-      "url": "/seo/hotels/north-america/ca/Toronto%2C%20Ontario.html"
+      "url": "/hotels/north-america/ca/Toronto%2C%20Ontario.html"
     }
   ]
 }

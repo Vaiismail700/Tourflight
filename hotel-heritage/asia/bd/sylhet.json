@@ -65,11 +65,33 @@
   "chapters": [
     {
       "title": "What the shrine represents",
-      "text": "Shah Jalal is associated with the early fourteenth-century establishment of Muslim rule in Sylhet. The shrine remains a place of devotion, so its importance is visible in the visitors who come as much as in the buildings. Sylhet’s later administrative history took it into Assam in the nineteenth century, before being reorganised again in 1947. The shrine’s role in the city crosses those changes."
+      "text": "Shah Jalal is associated with the early fourteenth-century establishment of Muslim rule in Sylhet. The shrine remains a place of devotion, so its importance is visible in the visitors who come as much as in the buildings. Sylhet’s later administrative history took it into Assam in the nineteenth century, before being reorganised again in 1947. The shrine’s role in the city crosses those changes.",
+      "photo": {
+        "file": "history-sylhet-1.jpg",
+        "w": 960,
+        "h": 720,
+        "author": "Robel Parvej",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Shah_Jalal_Mazar_(03).jpg",
+        "caption": "Shah Jalal Dargah",
+        "alt": "Shah Jalal Dargah"
+      }
     },
     {
       "title": "Why tea belongs in the same visit",
-      "text": "The area beyond the city grew into a landscape of plantations as well as market settlements. Malnichhara is a way to see that history where the rows of tea and the slopes are still part of the working estate. Treat the estate and shrine districts as separate places with their own visiting arrangements. Together they explain why Sylhet is associated both with a religious centre and with the tea country around it."
+      "text": "The area beyond the city grew into a landscape of plantations as well as market settlements. Malnichhara is a way to see that history where the rows of tea and the slopes are still part of the working estate. Treat the estate and shrine districts as separate places with their own visiting arrangements. Together they explain why Sylhet is associated both with a religious centre and with the tea country around it.",
+      "photo": {
+        "file": "sylhet.jpg",
+        "w": 1200,
+        "h": 698,
+        "caption": "A tea garden in Sylhet",
+        "alt": "A tea garden in Sylhet",
+        "author": "Abu Hasan Mehedi",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tea_garden_in_Sylhet_(40349163252).jpg"
+      }
     }
   ],
   "explore": [
@@ -91,7 +113,7 @@
     {
       "section": "walk",
       "label": "Plan a separate visit to Dhaka’s historic city",
-      "url": "/seo/hotels/asia/bd/Dhaka.html"
+      "url": "/hotels/asia/bd/Dhaka.html"
     }
   ]
 }

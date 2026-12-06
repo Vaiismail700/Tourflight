@@ -66,11 +66,34 @@
   "chapters": [
     {
       "title": "A residence becomes a public museum",
-      "text": "Sheikh Abdullah bin Jassim Al Thani built the Old Palace in the early twentieth century. It belonged to an era when a ruler’s household and the administration of a growing state were physically close. In 1975, the site became Qatar’s national museum. The larger museum around it later kept the residence at its centre, so the building people now see as part of the exhibition once served a very different audience."
+      "text": "Sheikh Abdullah bin Jassim Al Thani built the Old Palace in the early twentieth century. It belonged to an era when a ruler’s household and the administration of a growing state were physically close. In 1975, the site became Qatar’s national museum. The larger museum around it later kept the residence at its centre, so the building people now see as part of the exhibition once served a very different audience.",
+      "photo": {
+        "file": "history-doha-1.jpg",
+        "w": 960,
+        "h": 540,
+        "author": "Manjri Saxena",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Old_Palace_at_National_Museum_of_Qatar.jpg",
+        "caption": "The Old Palace at the National Museum of Qatar, Doha",
+        "alt": "The Old Palace at the National Museum of Qatar, Doha"
+      }
     },
     {
       "title": "The oil story at household scale",
-      "text": "Msheireb’s Company House brings the early oil industry down to the scale of the people who worked in it. Radwani House offers a parallel view of changing domestic life. Seen together, the houses show how the growth of a new industry changed work and how the city expanded around older neighbourhoods. The walk back to the souq gives those changes a street setting instead of leaving them inside the galleries."
+      "text": "Msheireb’s Company House brings the early oil industry down to the scale of the people who worked in it. Radwani House offers a parallel view of changing domestic life. Seen together, the houses show how the growth of a new industry changed work and how the city expanded around older neighbourhoods. The walk back to the souq gives those changes a street setting instead of leaving them inside the galleries.",
+      "photo": {
+        "file": "doha.jpg",
+        "w": 1200,
+        "h": 717,
+        "caption": "A passage through Souq Waqif, Doha",
+        "alt": "A passage through Souq Waqif, Doha",
+        "author": "Diego Delso",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Souq_Waqif,_Doha,_Catar,_2013-08-05,_DD_84.JPG",
+        "context": true
+      }
     }
   ],
   "explore": [
@@ -92,7 +115,7 @@
     {
       "section": "walk",
       "label": "Continue with the museums and merchant houses of old Sharjah",
-      "url": "/seo/hotels/middle-east/ae/Sharjah.html"
+      "url": "/hotels/middle-east/ae/Sharjah.html"
     }
   ]
 }

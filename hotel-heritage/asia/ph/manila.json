@@ -65,11 +65,33 @@
   "chapters": [
     {
       "title": "A military position that became a place of memory",
-      "text": "Fort Santiago occupied a position from which the mouth of the Pasig River could be controlled. Its use changed as different powers governed Manila. In 1896 José Rizal was imprisoned there shortly before his execution. The museum at the fort connects a place built for defence and detention to the independence struggle, giving the walled district a significance beyond its Spanish-era architecture."
+      "text": "Fort Santiago occupied a position from which the mouth of the Pasig River could be controlled. Its use changed as different powers governed Manila. In 1896 José Rizal was imprisoned there shortly before his execution. The museum at the fort connects a place built for defence and detention to the independence struggle, giving the walled district a significance beyond its Spanish-era architecture.",
+      "photo": {
+        "file": "history-manila-1.jpg",
+        "w": 525,
+        "h": 820,
+        "author": "Elmer B. Domingo",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fort_Santiago,_Intramuros.JPG",
+        "caption": "Fort Santiago",
+        "alt": "Fort Santiago"
+      }
     },
     {
       "title": "The bayfront in a newer plan",
-      "text": "Rizal Park and the hotel on the bay belong to a later use of the waterfront for public space and international travel. Give that area its own outing after the fort. The distance between the defensive walls and the open shoreline helps show why the two places developed differently even though a short city trip joins them today."
+      "text": "Rizal Park and the hotel on the bay belong to a later use of the waterfront for public space and international travel. Give that area its own outing after the fort. The distance between the defensive walls and the open shoreline helps show why the two places developed differently even though a short city trip joins them today.",
+      "photo": {
+        "file": "history-manila-2.jpg",
+        "w": 960,
+        "h": 646,
+        "author": "Ernest Malsin",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rizal_Monument_(Manila,_2024).jpg",
+        "caption": "Rizal Park",
+        "alt": "Rizal Park"
+      }
     }
   ],
   "explore": [
@@ -91,7 +113,7 @@
     {
       "section": "stay",
       "label": "Try another Southeast Asian old-city and harbour route in Jakarta",
-      "url": "/seo/hotels/asia/id/Jakarta.html"
+      "url": "/hotels/asia/id/Jakarta.html"
     }
   ]
 }

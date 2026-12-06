@@ -1,6 +1,6 @@
 {
   "chandgazi-mosque": {
-    "parent": "/seo/hotels/asia/bd/Feni.html",
+    "parent": "/hotels/asia/bd/Feni.html",
     "sources": [
       [
         "Feni District · District heritage and Chandgazi Mosque",
@@ -33,17 +33,50 @@
           {
             "id": "market-and-patron",
             "title": "How the market and mosque gained their name",
-            "text": "Feni District links both the bazaar and the mosque to Chand Gazi Bhuiyan, a figure it places in the Mughal period. The local record connects a patron’s name to a place through two different uses of the same area. The bazaar was the setting for daily commerce, while the mosque served religious life. Published accounts differ in how they describe the building’s precise date, so the most useful starting point is the documented connection with the Mughal era and the local settlement."
+            "text": "Feni District links both the bazaar and the mosque to Chand Gazi Bhuiyan, a figure it places in the Mughal period. The local record connects a patron’s name to a place through two different uses of the same area. The bazaar was the setting for daily commerce, while the mosque served religious life. Published accounts differ in how they describe the building’s precise date, so the most useful starting point is the documented connection with the Mughal era and the local settlement.",
+            "photo": {
+              "file": "feni-chandgazi-mosque.jpg",
+              "w": 1200,
+              "h": 800,
+              "caption": "Chandgazi Bhuiyan Mosque near Chandgazi Bazar in Chhagalnaiya, Feni District",
+              "alt": "Chandgazi Bhuiyan Mosque near Chandgazi Bazar in Chhagalnaiya, Feni District",
+              "author": "Kazi Rashed Abdallah",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Feni_Chadgaji_MG_3817.jpg",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+            }
           },
           {
             "id": "brick-and-domes",
             "title": "What to look for in the brickwork",
-            "text": "Pause outside to see the three domes together. Their repetition gives the building an even rhythm across its front. The door openings then show how visitors moved into a relatively compact space. Compare the view straight on with the view from the side. That is a better way to understand the form than judging it only from the front photograph."
+            "text": "Pause outside to see the three domes together. Their repetition gives the building an even rhythm across its front. The door openings then show how visitors moved into a relatively compact space. Compare the view straight on with the view from the side. That is a better way to understand the form than judging it only from the front photograph.",
+            "photo": {
+              "file": "feni-chandgazi-mosque.jpg",
+              "w": 1200,
+              "h": 800,
+              "caption": "Chandgazi Bhuiyan Mosque near Chandgazi Bazar in Chhagalnaiya, Feni District",
+              "alt": "Chandgazi Bhuiyan Mosque near Chandgazi Bazar in Chhagalnaiya, Feni District",
+              "author": "Kazi Rashed Abdallah",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Feni_Chadgaji_MG_3817.jpg",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+            }
           },
           {
             "id": "historic-setting",
             "title": "What dates can and cannot tell you",
-            "text": "The district inventory identifies the mosque as part of Chhagalnaiya’s local heritage and the public monument photographs identify the building in Matia Godha. A visitor should read an inscription only with a reliable transcription and its calendar. Otherwise the precise year can change between accounts that use different dating systems. The location near the market, the compact plan and the placement of the domes are visible parts of the story you can check on the visit."
+            "text": "The district inventory identifies the mosque as part of Chhagalnaiya’s local heritage and the public monument photographs identify the building in Matia Godha. A visitor should read an inscription only with a reliable transcription and its calendar. Otherwise the precise year can change between accounts that use different dating systems. The location near the market, the compact plan and the placement of the domes are visible parts of the story you can check on the visit.",
+            "photo": {
+              "file": "feni-chandgazi-mosque.jpg",
+              "w": 1200,
+              "h": 800,
+              "caption": "Chandgazi Bhuiyan Mosque near Chandgazi Bazar in Chhagalnaiya, Feni District",
+              "alt": "Chandgazi Bhuiyan Mosque near Chandgazi Bazar in Chhagalnaiya, Feni District",
+              "author": "Kazi Rashed Abdallah",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Feni_Chadgaji_MG_3817.jpg",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+            }
           }
         ],
         "explore": [
@@ -69,7 +102,7 @@
         "editorialLinks": [
           {
             "section": "stay",
-            "url": "/seo/hotels/asia/bd/Feni.html",
+            "url": "/hotels/asia/bd/Feni.html",
             "label": "Continue with the six-upazila Feni guide"
           }
         ]
@@ -129,7 +162,7 @@
         "editorialLinks": [
           {
             "section": "stay",
-            "url": "/seo/hotels/asia/bd/Feni.html",
+            "url": "/hotels/asia/bd/Feni.html",
             "label": "ফেনির ছয় উপজেলার ভ্রমণ গাইড পড়ুন"
           }
         ]
@@ -137,7 +170,7 @@
     }
   },
   "ahsan-manzil": {
-    "parent": "/seo/hotels/asia/bd/Dhaka.html",
+    "parent": "/hotels/asia/bd/Dhaka.html",
     "sources": [
       [
         "Bangladesh Tourism Board · Ahsan Manzil",
@@ -171,17 +204,50 @@
           {
             "id": "nawab-family",
             "title": "The house that became a public address",
-            "text": "Construction of this palace began in 1859 and was completed in 1872. It is associated with Nawab Khwaja Abdul Ghani and the household that succeeded him. The estate was substantial, but the palace also mattered outside family life. Visitors could be received, town affairs discussed, and the family’s public influence exercised from the building. That explains why the site is remembered both as a residence and as a place where the city’s social life met."
+            "text": "Construction of this palace began in 1859 and was completed in 1872. It is associated with Nawab Khwaja Abdul Ghani and the household that succeeded him. The estate was substantial, but the palace also mattered outside family life. Visitors could be received, town affairs discussed, and the family’s public influence exercised from the building. That explains why the site is remembered both as a residence and as a place where the city’s social life met.",
+            "photo": {
+              "file": "dhaka.jpg",
+              "w": 1200,
+              "h": 802,
+              "caption": "The pink façade of Ahsan Manzil in Old Dhaka",
+              "alt": "The pink façade of Ahsan Manzil in Old Dhaka",
+              "author": "Mahbub Hossain Shaheed (mahosha)",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Ahsan_Manzil-Front_View.jpg"
+            }
           },
           {
             "id": "river-and-museum",
             "title": "From riverfront residence to museum",
-            "text": "The dome and the long frontage are the most conspicuous parts of the building. Look at how the façade addresses the river rather than concentrating on the colour alone. The house’s conversion to a museum changed who could enter and how the rooms are used. Compare the larger reception spaces with the view outside to understand the relation between the river, visitors and ceremony."
+            "text": "The dome and the long frontage are the most conspicuous parts of the building. Look at how the façade addresses the river rather than concentrating on the colour alone. The house’s conversion to a museum changed who could enter and how the rooms are used. Compare the larger reception spaces with the view outside to understand the relation between the river, visitors and ceremony.",
+            "photo": {
+              "file": "history-topic-ahsan-manzil-2.jpg",
+              "w": 960,
+              "h": 641,
+              "author": "Mahbub Hossain Shaheed (mahosha)",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Ahsan_Manzil-Front_View.jpg",
+              "caption": "The front of Ahsan Manzil in Dhaka",
+              "alt": "The front of Ahsan Manzil in Dhaka"
+            }
           },
           {
             "id": "public-life",
             "title": "How the Nawabs’ influence reached beyond the house",
-            "text": "Khwaja Abdul Ghani expanded the family’s landed interests and used part of his wealth in the town. Banglapedia records his involvement in public welfare and local disputes, illustrating why a family residence could become a civic address. The visitors received at the palace came for more than a ceremonial view of the house. That public role helps explain why the building still matters as a museum about Dhaka’s urban history."
+            "text": "Khwaja Abdul Ghani expanded the family’s landed interests and used part of his wealth in the town. Banglapedia records his involvement in public welfare and local disputes, illustrating why a family residence could become a civic address. The visitors received at the palace came for more than a ceremonial view of the house. That public role helps explain why the building still matters as a museum about Dhaka’s urban history.",
+            "photo": {
+              "file": "dhaka.jpg",
+              "w": 1200,
+              "h": 802,
+              "caption": "The pink façade of Ahsan Manzil in Old Dhaka",
+              "alt": "The pink façade of Ahsan Manzil in Old Dhaka",
+              "author": "Mahbub Hossain Shaheed (mahosha)",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Ahsan_Manzil-Front_View.jpg"
+            }
           }
         ],
         "explore": [
@@ -207,7 +273,7 @@
         "editorialLinks": [
           {
             "section": "stay",
-            "url": "/seo/hotels/asia/bd/Dhaka.html",
+            "url": "/hotels/asia/bd/Dhaka.html",
             "label": "Read the Old Dhaka and Lalbagh Fort guide"
           }
         ]
@@ -266,7 +332,7 @@
         "editorialLinks": [
           {
             "section": "stay",
-            "url": "/seo/hotels/asia/bd/Dhaka.html",
+            "url": "/hotels/asia/bd/Dhaka.html",
             "label": "পুরান ঢাকা ও লালবাগ কেল্লার গাইড পড়ুন"
           }
         ]
@@ -274,7 +340,7 @@
     }
   },
   "imam-shamil": {
-    "parent": "/seo/hotels/dagestan/",
+    "parent": "/hotels/dagestan/",
     "sources": [
       [
         "Islam Museum · Biography of Imam Shamil",
@@ -317,22 +383,67 @@
           {
             "id": "gimry-and-leadership",
             "title": "1797–1834: Gimry and the first imams",
-            "text": "Born in Gimry in 1797, Shamil belonged to an Avar Muslim family. Ghazi Muhammad, who also came from Gimry, led the earlier movement and died there in 1832. Shamil became the third imam in 1834 after Hamzat Bek. The succession is useful when reading the Gimry museum: objects connected with the movement’s first years may refer to people other than Shamil himself."
+            "text": "Born in Gimry in 1797, Shamil belonged to an Avar Muslim family. Ghazi Muhammad, who also came from Gimry, led the earlier movement and died there in 1832. Shamil became the third imam in 1834 after Hamzat Bek. The succession is useful when reading the Gimry museum: objects connected with the movement’s first years may refer to people other than Shamil himself.",
+            "photo": {
+              "file": "gimry-panorama.jpg",
+              "w": 1200,
+              "h": 172,
+              "caption": "A modern panoramic view of Gimry, the village where Imam Shamil was born",
+              "alt": "A modern panoramic view of Gimry, the village where Imam Shamil was born",
+              "author": "Аль-Гимравий",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Gimry-wikivoyage-banner.jpg"
+            }
           },
           {
             "id": "akhulgo-gunib",
             "title": "1839 and 1859: two events, twenty years apart",
-            "text": "Akhulgo was besieged in 1839. Shamil escaped and regained influence in parts of Dagestan and Chechnya, so the siege did not end his leadership. At Gunib in 1859 he surrendered to Prince Alexander Baryatinsky. The date commonly given as 25 August in the imperial Russian calendar is 6 September in the Gregorian calendar. They refer to the same surrender."
+            "text": "Akhulgo was besieged in 1839. Shamil escaped and regained influence in parts of Dagestan and Chechnya, so the siege did not end his leadership. At Gunib in 1859 he surrendered to Prince Alexander Baryatinsky. The date commonly given as 25 August in the imperial Russian calendar is 6 September in the Gregorian calendar. They refer to the same surrender.",
+            "photo": {
+              "file": "akhulgo-landscape.jpg",
+              "w": 1133,
+              "h": 850,
+              "caption": "The modern Akhulgo mosque near Ashilta and the memorial complex",
+              "alt": "The modern Akhulgo mosque near Ashilta and the memorial complex",
+              "author": "Asħab",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D1%87%D0%B5%D1%82%D1%8C_%D0%90%D1%85%D1%83%D0%BB%D1%8C%D0%B3%D0%BE.jpg"
+            }
           },
           {
             "id": "pilgrimage",
             "title": "Kaluga, Kyiv and Medina",
-            "text": "After Gunib, Shamil lived under Russian supervision, first in Kaluga and later in Kyiv. He received permission to perform the pilgrimage in 1869. He died in Medina in 1871 and was buried at al-Baqi. His portrait can accompany an account of his life in Dagestan, while the location of his grave belongs to a separate geographical chapter."
+            "text": "After Gunib, Shamil lived under Russian supervision, first in Kaluga and later in Kyiv. He received permission to perform the pilgrimage in 1869. He died in Medina in 1871 and was buried at al-Baqi. His portrait can accompany an account of his life in Dagestan, while the location of his grave belongs to a separate geographical chapter.",
+            "photo": {
+              "file": "imam-shamil-1859.jpg",
+              "w": 607,
+              "h": 850,
+              "caption": "Imam Shamil in an archival photograph dated 1859",
+              "alt": "Imam Shamil in an archival photograph dated 1859",
+              "author": "Andrey Denyer",
+              "license": "Public domain",
+              "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+              "source": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%B0%D0%BC%D0%B8%D0%BB%D1%8C.jpg",
+              "context": true
+            }
           },
           {
             "id": "reading-images",
             "title": "What an 1859 image can tell you",
-            "text": "A photograph of Shamil identifies the person and gives a visual record of the period. A later painting of Gunib answers a different question: how an artist represented the event to an audience afterward. The National Museum of Dagestan publishes its interpretation of a Gunib painting. Read its caption alongside the chronology and a photograph of the landscape. Each source contributes a different kind of evidence."
+            "text": "A photograph of Shamil identifies the person and gives a visual record of the period. A later painting of Gunib answers a different question: how an artist represented the event to an audience afterward. The National Museum of Dagestan publishes its interpretation of a Gunib painting. Read its caption alongside the chronology and a photograph of the landscape. Each source contributes a different kind of evidence.",
+            "photo": {
+              "file": "imam-shamil-1859.jpg",
+              "w": 607,
+              "h": 850,
+              "caption": "Imam Shamil in an archival photograph dated 1859",
+              "alt": "Imam Shamil in an archival photograph dated 1859",
+              "author": "Andrey Denyer",
+              "license": "Public domain",
+              "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+              "source": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%B0%D0%BC%D0%B8%D0%BB%D1%8C.jpg"
+            }
           }
         ],
         "explore": [
@@ -358,7 +469,7 @@
         "editorialLinks": [
           {
             "section": "stay",
-            "url": "/seo/hotels/dagestan/",
+            "url": "/hotels/dagestan/",
             "label": "Continue to the Dagestan museums and travel guide"
           }
         ]
@@ -424,7 +535,7 @@
         "editorialLinks": [
           {
             "section": "stay",
-            "url": "/seo/hotels/dagestan/",
+            "url": "/hotels/dagestan/",
             "label": "দাগেস্তানের জাদুঘর ও ভ্রমণ গাইড পড়ুন"
           }
         ]
@@ -433,7 +544,7 @@
     "photoChapter": "after-gunib"
   },
   "dubai-creek": {
-    "parent": "/seo/hotels/middle-east/ae/Dubai.html",
+    "parent": "/hotels/middle-east/ae/Dubai.html",
     "sources": [
       [
         "Visit Dubai · Heritage walk in Old Dubai",
@@ -469,17 +580,50 @@
           {
             "id": "houses-and-trade",
             "title": "How the houses adapted to the creek district",
-            "text": "The protected houses in Al Fahidi use interior courtyards and narrow lanes to make better use of shade. Wind towers carried moving air down toward the rooms. Those details explain a practical concern shared by merchants and households in a neighbourhood built close to the water. Take time to see a tower from a lane and then from a courtyard if an interior is open."
+            "text": "The protected houses in Al Fahidi use interior courtyards and narrow lanes to make better use of shade. Wind towers carried moving air down toward the rooms. Those details explain a practical concern shared by merchants and households in a neighbourhood built close to the water. Take time to see a tower from a lane and then from a courtyard if an interior is open.",
+            "photo": {
+              "file": "history-topic-dubai-creek-1.jpg",
+              "w": 545,
+              "h": 820,
+              "author": "Jpatokal",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Bastakia_Windtower.JPG",
+              "caption": "A wind tower in Dubai’s Al Fahidi historical neighbourhood",
+              "alt": "A wind tower in Dubai’s Al Fahidi historical neighbourhood"
+            }
           },
           {
             "id": "shindagha-and-abra",
             "title": "Two other uses of the water",
-            "text": "Al Shindagha contains the former Al Maktoum residence. The museum uses that setting to introduce family and civic history beside the creek. Farther along the water, the abra crossing shows a more everyday use: carrying people from the Bur Dubai side to the shops of Deira. Giving each stop time makes the creek’s political and commercial roles easier to distinguish."
+            "text": "Al Shindagha contains the former Al Maktoum residence. The museum uses that setting to introduce family and civic history beside the creek. Farther along the water, the abra crossing shows a more everyday use: carrying people from the Bur Dubai side to the shops of Deira. Giving each stop time makes the creek’s political and commercial roles easier to distinguish.",
+            "photo": {
+              "file": "dubai.jpg",
+              "w": 1200,
+              "h": 801,
+              "caption": "Boats and buildings along Dubai Creek",
+              "alt": "Boats and buildings along Dubai Creek",
+              "author": "Phil6007",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:The_view_of_Dubai_Creek.jpg"
+            }
           },
           {
             "id": "museum-route",
             "title": "What to pick at Al Shindagha Museum",
-            "text": "The museum’s map separates the creek’s urban history, the Perfume House and the former Al Maktoum residence into different stops. Use that layout to decide what you want to understand before going in. The creek galleries explain the use of the waterfront, while a visit to a house gives time to look at the scale of daily life. Together they make the walk back to the markets more meaningful."
+            "text": "The museum’s map separates the creek’s urban history, the Perfume House and the former Al Maktoum residence into different stops. Use that layout to decide what you want to understand before going in. The creek galleries explain the use of the waterfront, while a visit to a house gives time to look at the scale of daily life. Together they make the walk back to the markets more meaningful.",
+            "photo": {
+              "file": "history-topic-dubai-creek-3.jpg",
+              "w": 960,
+              "h": 535,
+              "author": "Vaishnavi.vinodkumar",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:House_of_H.H_sheikh_Saeed_Al_Maktoum-_View.jpg",
+              "caption": "The house of Sheikh Saeed Al Maktoum in historic Al Shindagha",
+              "alt": "The house of Sheikh Saeed Al Maktoum in historic Al Shindagha"
+            }
           }
         ],
         "explore": [
@@ -509,7 +653,7 @@
         "editorialLinks": [
           {
             "section": "stay",
-            "url": "/seo/hotels/middle-east/ae/Dubai.html",
+            "url": "/hotels/middle-east/ae/Dubai.html",
             "label": "Plan where to stay with the Dubai city guide"
           }
         ]
@@ -574,7 +718,7 @@
         "editorialLinks": [
           {
             "section": "stay",
-            "url": "/seo/hotels/middle-east/ae/Dubai.html",
+            "url": "/hotels/middle-east/ae/Dubai.html",
             "label": "থাকার এলাকা বাছতে দুবাই গাইড পড়ুন"
           }
         ]
@@ -582,7 +726,7 @@
     }
   },
   "savoy-strand": {
-    "parent": "/seo/hotels/europe/gb/London.html",
+    "parent": "/hotels/europe/gb/London.html",
     "sources": [
       [
         "The Savoy · History and heritage",
@@ -621,17 +765,50 @@
           {
             "id": "before-the-hotel",
             "title": "The Savoy name before the hotel",
-            "text": "The Savoy’s own history traces the name to an earlier riverside palace connected with Peter of Savoy. The medieval palace and the current hotel belong to different periods. What survived in the address was the name, which links the property to a stretch of riverfront already important long before modern hotels or the present Embankment."
+            "text": "The Savoy’s own history traces the name to an earlier riverside palace connected with Peter of Savoy. The medieval palace and the current hotel belong to different periods. What survived in the address was the name, which links the property to a stretch of riverfront already important long before modern hotels or the present Embankment.",
+            "photo": {
+              "file": "history-topic-savoy-strand-1.jpg",
+              "w": 960,
+              "h": 720,
+              "author": "Neddyseagoon at English Wikipedia",
+              "license": "CC BY 2.5",
+              "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+              "source": "https://commons.wikimedia.org/wiki/File:SavoyChapel.jpg",
+              "caption": "Savoy Chapel",
+              "alt": "Savoy Chapel",
+              "context": true
+            }
           },
           {
             "id": "carte-and-travel",
             "title": "Why a theatre producer built a hotel",
-            "text": "Richard D’Oyly Carte opened The Savoy in 1889. His work in theatre gave him a reason to think about where an audience or visitor might spend the evening and stay afterward. The hotel’s account also connects his ambition to American hotels he had seen during tours. As London attracted more international visitors, new services and technologies were part of how the hotel distinguished itself."
+            "text": "Richard D’Oyly Carte opened The Savoy in 1889. His work in theatre gave him a reason to think about where an audience or visitor might spend the evening and stay afterward. The hotel’s account also connects his ambition to American hotels he had seen during tours. As London attracted more international visitors, new services and technologies were part of how the hotel distinguished itself.",
+            "photo": {
+              "file": "savoy-strand.jpg",
+              "w": 546,
+              "h": 850,
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Savoy_The_Strand_Londres_-_edited.jpg",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+              "author": "CVB, edited by Cart",
+              "context": true
+            }
           },
           {
             "id": "theatre-first",
             "title": "The theatre came first",
-            "text": "Carte had already opened the Savoy Theatre in 1881, eight years before the hotel. The hotel’s archive describes the theatre’s early use of electric lighting and the importance of modern services at the hotel. The sequence makes the location easier to understand. The hotel grew next to an entertainment business that already drew people to the Strand in the evening, rather than bringing theatre into a district with no audiences."
+            "text": "Carte had already opened the Savoy Theatre in 1881, eight years before the hotel. The hotel’s archive describes the theatre’s early use of electric lighting and the importance of modern services at the hotel. The sequence makes the location easier to understand. The hotel grew next to an entertainment business that already drew people to the Strand in the evening, rather than bringing theatre into a district with no audiences.",
+            "photo": {
+              "file": "history-topic-savoy-strand-3.jpg",
+              "w": 547,
+              "h": 820,
+              "author": "APK",
+              "license": "CC BY 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Savoy_Theatre_and_2_Savoy_Court_-_Strand,_London.jpg",
+              "caption": "The exterior of the Savoy Theatre on the Strand in London",
+              "alt": "The exterior of the Savoy Theatre on the Strand in London"
+            }
           }
         ],
         "explore": [
@@ -661,7 +838,7 @@
         "editorialLinks": [
           {
             "section": "stay",
-            "url": "/seo/hotels/europe/gb/London.html",
+            "url": "/hotels/europe/gb/London.html",
             "label": "Compare the Strand and Mayfair in the London city guide"
           }
         ]
@@ -725,7 +902,7 @@
         "editorialLinks": [
           {
             "section": "stay",
-            "url": "/seo/hotels/europe/gb/London.html",
+            "url": "/hotels/europe/gb/London.html",
             "label": "লন্ডন গাইডে স্ট্র্যান্ড ও মেফেয়ার তুলনা করুন"
           }
         ]

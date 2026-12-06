@@ -62,11 +62,33 @@
   "chapters": [
     {
       "title": "The business of government in old Batavia",
-      "text": "The former city hall at Fatahillah Square was built in 1710. It housed the Dutch East India Company’s administration and later served the colonial government. The building’s relationship to Sunda Kelapa is central to its story. Ships and warehouses provided the material reason for a civic centre to grow inland, while offices, courts and detention spaces tell how trade was governed."
+      "text": "The former city hall at Fatahillah Square was built in 1710. It housed the Dutch East India Company’s administration and later served the colonial government. The building’s relationship to Sunda Kelapa is central to its story. Ships and warehouses provided the material reason for a civic centre to grow inland, while offices, courts and detention spaces tell how trade was governed.",
+      "photo": {
+        "file": "jakarta.jpg",
+        "w": 1133,
+        "h": 850,
+        "caption": "The former Batavia City Hall on Fatahillah Square, Jakarta",
+        "alt": "The former Batavia City Hall on Fatahillah Square, Jakarta",
+        "author": "Chainwit.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Batavia_City_Hall_(Jakarta_History_Museum)_Fatahillah_Square_(2025)_-_img_01.jpg"
+      }
     },
     {
       "title": "From the port city to the residential city",
-      "text": "Save time to see the former city hall in relation to the buildings around the square before leaving Kota Tua. Menteng’s later streets and the building that became The Hermitage represent a different phase of Jakarta, with a residential district and its own architectural character. Travel between the two with time to spare so the newer part does not become an afterthought."
+      "text": "Save time to see the former city hall in relation to the buildings around the square before leaving Kota Tua. Menteng’s later streets and the building that became The Hermitage represent a different phase of Jakarta, with a residential district and its own architectural character. Travel between the two with time to spare so the newer part does not become an afterthought.",
+      "photo": {
+        "file": "history-jakarta-2.jpg",
+        "w": 960,
+        "h": 540,
+        "author": "Marwan Mohamad",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Taman_Suropati_(4).jpg",
+        "caption": "Taman Suropati in Menteng, Jakarta",
+        "alt": "Taman Suropati in Menteng, Jakarta"
+      }
     }
   ],
   "explore": [
@@ -88,7 +110,7 @@
     {
       "section": "walk",
       "label": "Compare Jakarta’s trading quarter with Hoi An’s merchant town",
-      "url": "/seo/hotels/asia/vn/Hoi%20An.html"
+      "url": "/hotels/asia/vn/Hoi%20An.html"
     }
   ]
 }

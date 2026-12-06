@@ -77,11 +77,33 @@
   "chapters": [
     {
       "title": "What changed after 1453",
-      "text": "The sixth-century Hagia Sophia was built for the eastern Roman emperor Justinian and opened in 537. After the Ottoman conquest in 1453, Mehmed II converted it into a mosque. Its fabric and later additions therefore preserve more than the date of the original building. The Süleymaniye complex, built in the sixteenth century, offers a second perspective on a capital that had acquired its own Ottoman institutions and building programme."
+      "text": "The sixth-century Hagia Sophia was built for the eastern Roman emperor Justinian and opened in 537. After the Ottoman conquest in 1453, Mehmed II converted it into a mosque. Its fabric and later additions therefore preserve more than the date of the original building. The Süleymaniye complex, built in the sixteenth century, offers a second perspective on a capital that had acquired its own Ottoman institutions and building programme.",
+      "photo": {
+        "file": "history-istanbul-1.jpg",
+        "w": 960,
+        "h": 580,
+        "author": "Adli Wahid",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg",
+        "caption": "Hagia Sophia",
+        "alt": "Hagia Sophia"
+      }
     },
     {
       "title": "Why Pera’s history looks different",
-      "text": "Across the Golden Horn, Beyoğlu developed a different relationship with visitors and trade. Pera Palace belongs to an age when passengers could reach the city through a rail network from Europe. Put that late nineteenth-century hotel beside the monuments at Sultanahmet and the gap in time becomes apparent. The trip across the water connects the city’s imperial history with the streets shaped by international travel."
+      "text": "Across the Golden Horn, Beyoğlu developed a different relationship with visitors and trade. Pera Palace belongs to an age when passengers could reach the city through a rail network from Europe. Put that late nineteenth-century hotel beside the monuments at Sultanahmet and the gap in time becomes apparent. The trip across the water connects the city’s imperial history with the streets shaped by international travel.",
+      "photo": {
+        "file": "istanbul.jpg",
+        "w": 1133,
+        "h": 850,
+        "caption": "The exterior of Pera Palace Hotel in Istanbul",
+        "alt": "The exterior of Pera Palace Hotel in Istanbul",
+        "author": "qwesy qwesy",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pera_Palace_Hotel_Jumeirah_-_panoramio.jpg"
+      }
     }
   ],
   "explore": [
@@ -103,7 +125,7 @@
     {
       "section": "walk",
       "label": "Compare the streets and waterways of Venice",
-      "url": "/seo/hotels/europe/it/Venice.html"
+      "url": "/hotels/europe/it/Venice.html"
     }
   ]
 }

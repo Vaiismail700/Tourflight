@@ -9,11 +9,33 @@
   "chapters": [
     {
       "title": "The fortified ridge",
-      "text": "Edinburgh has been Scotland’s capital since the fifteenth century. The castle’s elevated position made it a place from which the smaller town could be protected and controlled. The Royal Mile follows the spine of the ridge, with short lanes and closes dropping away from it. Look at one or two of those passages to see how tightly homes and workplaces could fit beside an important route."
+      "text": "Edinburgh has been Scotland’s capital since the fifteenth century. The castle’s elevated position made it a place from which the smaller town could be protected and controlled. The Royal Mile follows the spine of the ridge, with short lanes and closes dropping away from it. Look at one or two of those passages to see how tightly homes and workplaces could fit beside an important route.",
+      "photo": {
+        "file": "edinburgh.jpg",
+        "w": 1184,
+        "h": 850,
+        "caption": "Edinburgh Castle seen from the Esplanade",
+        "alt": "Edinburgh Castle seen from the Esplanade",
+        "author": "Daniel Kraft",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_Esplanade_20211019.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "title": "The later city beyond the ridge",
-      "text": "The New Town grew from eighteenth-century plans associated with James Craig. The wider streets, squares and regular groups of houses expressed a different idea of how the city should accommodate its inhabitants. Where the Old Town uses steep land to concentrate activity, the New Town creates room around routes and buildings. The railway hotel at Princes Street later placed travellers between these two forms of Edinburgh."
+      "text": "The New Town grew from eighteenth-century plans associated with James Craig. The wider streets, squares and regular groups of houses expressed a different idea of how the city should accommodate its inhabitants. Where the Old Town uses steep land to concentrate activity, the New Town creates room around routes and buildings. The railway hotel at Princes Street later placed travellers between these two forms of Edinburgh.",
+      "photo": {
+        "file": "history-edinburgh-2.jpg",
+        "w": 640,
+        "h": 480,
+        "author": "kim traynor",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Behind_Charlotte_Square_-_geograph.org.uk_-_3150899.jpg",
+        "caption": "A lane behind Charlotte Square in Edinburgh’s New Town",
+        "alt": "A lane behind Charlotte Square in Edinburgh’s New Town"
+      }
     }
   ],
   "walk": {
@@ -83,7 +105,7 @@
     {
       "section": "stay",
       "label": "Plan another historic railway-hotel visit in central London",
-      "url": "/seo/hotels/europe/gb/London.html"
+      "url": "/hotels/europe/gb/London.html"
     }
   ]
 }

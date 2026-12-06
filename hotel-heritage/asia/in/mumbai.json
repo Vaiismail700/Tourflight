@@ -63,11 +63,33 @@
   "chapters": [
     {
       "title": "An open ground between two building booms",
-      "text": "Victorian Gothic buildings around the Oval belong to the earlier development of the public city, with institutions and official buildings prominent on its eastern side. Another period of expansion followed as land was reclaimed toward Back Bay in the twentieth century. Art Deco apartment and commercial buildings grew to the west, alongside the development of Marine Drive. The Oval offers a way to see two phases of Mumbai’s land use at once."
+      "text": "Victorian Gothic buildings around the Oval belong to the earlier development of the public city, with institutions and official buildings prominent on its eastern side. Another period of expansion followed as land was reclaimed toward Back Bay in the twentieth century. Art Deco apartment and commercial buildings grew to the west, alongside the development of Marine Drive. The Oval offers a way to see two phases of Mumbai’s land use at once.",
+      "photo": {
+        "file": "history-mumbai-1.jpg",
+        "w": 960,
+        "h": 640,
+        "author": "Vyacheslav Argenberg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mumbai,_India,_Mumbai_public_park,_Oval_Maidan.jpg",
+        "caption": "Oval Maidan",
+        "alt": "Oval Maidan"
+      }
     },
     {
       "title": "What the waterfront hotel adds",
-      "text": "When the Taj Mahal Palace opened in 1903, its Colaba address put it on Mumbai’s harbour front. Commercial travel and accommodation developed together there. A walk from the hotel frontage to the Oval therefore connects the city’s international arrivals with the planning changes that reshaped South Mumbai. Return by a different street if you have time; the continuity of the urban fabric is as revealing as the individual buildings."
+      "text": "When the Taj Mahal Palace opened in 1903, its Colaba address put it on Mumbai’s harbour front. Commercial travel and accommodation developed together there. A walk from the hotel frontage to the Oval therefore connects the city’s international arrivals with the planning changes that reshaped South Mumbai. Return by a different street if you have time; the continuity of the urban fabric is as revealing as the individual buildings.",
+      "photo": {
+        "file": "mumbai.jpg",
+        "w": 1200,
+        "h": 666,
+        "caption": "The Taj Mahal Palace in Mumbai’s Colaba district",
+        "alt": "The Taj Mahal Palace in Mumbai’s Colaba district",
+        "author": "Photofinder.cr2",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_Palace_Hotel_photo.jpg"
+      }
     }
   ],
   "explore": [
@@ -89,7 +111,7 @@
     {
       "section": "stay",
       "label": "Read about the Great Eastern Hotel and old commercial Kolkata",
-      "url": "/seo/hotels/asia/in/Kolkata.html"
+      "url": "/hotels/asia/in/Kolkata.html"
     }
   ]
 }

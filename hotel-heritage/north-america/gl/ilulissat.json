@@ -1,0 +1,136 @@
+{
+  "heading": "Ilulissat",
+  "historyTitle": "Sermermiut, the coastal town and its icefjord",
+  "summary": "Read Ilulissat as an inhabited coast, from the archaeology of Sermermiut to the harbour, Knud Rasmussen’s birthplace and the icefjord.",
+  "history": [
+    "Read Ilulissat as an inhabited coast, from the archaeology of Sermermiut to the harbour, Knud Rasmussen’s birthplace and the icefjord."
+  ],
+  "chapters": [
+    {
+      "id": "sermermiut",
+      "title": "Sermermiut and the people of the coast",
+      "text": "The old settlement area at Sermermiut belongs near the beginning of a history of Ilulissat. Archaeological evidence records use of the area by different Indigenous cultural groups over a long period. The coast offered opportunities for fishing and hunting and for movement between settlements. The changing use of this site is better understood from those activities than from the first year a colonial administrator wrote about a nearby town.",
+      "more": [
+        "On a visit, distinguish the landscape from the archaeological traces. The open ground gives a view towards the ice and water. The traces identify where people used particular parts of that ground. Protection of the area matters because a place can remain historically legible even where major walls were never built."
+      ],
+      "photo": {
+        "file": "history-ilulissat-2.jpg",
+        "w": 960,
+        "h": 757,
+        "author": "Sebastian We",
+        "source": "https://commons.wikimedia.org/wiki/File:Sermermiut,_Ilulissat.jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "caption": "The Sermermiut area and Ilulissat Icefjord",
+        "alt": "The Sermermiut area and Ilulissat Icefjord"
+      }
+    },
+    {
+      "id": "town",
+      "title": "The harbour and the memory of Knud Rasmussen",
+      "text": "The town, formerly known in Danish records as Jakobshavn, developed around a harbour whose work changed over time. Fishing, supplies and travel tied the settlement to other communities along the coast. The town’s cultural museum occupies a former seminary for catechists. The future explorer Knud Rasmussen was born in that building in 1879. Its history as a place of teaching as well as a birthplace makes the structure relevant to more than a story of individual exploration.",
+      "more": [
+        "Rasmussen’s journeys are often the part of the region’s history encountered first abroad. The town in which he grew up also had households, work and distinct Greenlandic institutions. Seen beside Sermermiut, the museum places the biography in a much longer history of how people learned about and travelled through this coastal landscape.",
+        "The municipal plan dates the establishment of a trading post by Jacob Severin to 1741. That date records one step in the development of the colonial harbour; it cannot take the place of the much earlier coastal settlement evidence. In an itinerary, the distinction is straightforward. Sermermiut gives an archaeological landscape of Indigenous use, and the town harbour shows the emergence of a named commercial centre with permanent institutions."
+      ],
+      "photo": {
+        "file": "history-ilulissat-1.jpg",
+        "w": 960,
+        "h": 654,
+        "author": "Vincent van Zeijst",
+        "source": "https://commons.wikimedia.org/wiki/File:Greenland_1,_Harbour_of_Ilulissat.jpg",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "caption": "The harbour of Ilulissat, Greenland",
+        "alt": "The harbour of Ilulissat, Greenland"
+      }
+    },
+    {
+      "id": "icefjord",
+      "title": "The icefjord as a natural record and an inhabited setting",
+      "text": "UNESCO’s Ilulissat Icefjord listing concerns the natural system by which the Sermeq Kujalleq glacier reaches the sea, releasing large amounts of ice. The icefjord has long attracted scientific study. Its inscription is a natural heritage designation, distinct from the archaeological record of the settlements nearby. Both matter for a visit, but they answer different questions about the history of a coast.",
+      "more": [
+        "Save time for the town and its museum even if your main interest is the ice. The harbour records movement and work by people living on that coast. The icefjord shows the environmental conditions within which those lives have unfolded. Neither provides the full account on its own."
+      ],
+      "photo": {
+        "file": "history-ilulissat-2.jpg",
+        "w": 960,
+        "h": 757,
+        "author": "Sebastian We",
+        "source": "https://commons.wikimedia.org/wiki/File:Sermermiut,_Ilulissat.jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "caption": "The Sermermiut area and Ilulissat Icefjord",
+        "alt": "The Sermermiut area and Ilulissat Icefjord"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Visit Greenland · Inuit cultures and Sermermiut archaeology",
+      "url": "https://visitgreenland.com/activities/inuit-cultures/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Greenland · Ilulissat Cultural History Museum",
+      "url": "https://visitgreenland.com/local-experiences/ilulissat-cultural-history-museum/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Ilulissat Icefjord",
+      "url": "https://whc.unesco.org/en/list/1149/"
+    },
+    {
+      "section": "walk",
+      "label": "Read the history of Tórshavn",
+      "url": "/hotels/europe/fo/T%C3%B3rshavn.html"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Greenland municipal plan · Ilulissat and the 1741 trading post",
+      "url": "https://kommuneplania.qeqertalik.gl/media/2975/kommuneplan_del1_kn_dk.pdf#page=139"
+    }
+  ],
+  "sources": [
+    [
+      "Visit Greenland · Inuit cultures and Sermermiut archaeology",
+      "https://visitgreenland.com/activities/inuit-cultures/"
+    ],
+    [
+      "Visit Greenland · Ilulissat Cultural History Museum",
+      "https://visitgreenland.com/local-experiences/ilulissat-cultural-history-museum/"
+    ],
+    [
+      "UNESCO · Ilulissat Icefjord",
+      "https://whc.unesco.org/en/list/1149/"
+    ],
+    [
+      "Greenland municipal plan · Ilulissat and the 1741 trading post",
+      "https://kommuneplania.qeqertalik.gl/media/2975/kommuneplan_del1_kn_dk.pdf#page=139"
+    ]
+  ],
+  "revised": "2026-12-06",
+  "hotels": [],
+  "walk": {
+    "title": "Planning your visit",
+    "text": "Plan by period and location. Allow separate time for landmarks outside the central streets."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "Choose accommodation around the journeys you plan to make from the town."
+  },
+  "city": "Ilulissat",
+  "focus": "Sermermiut, the coastal town and its icefjord",
+  "photo": {
+    "file": "history-ilulissat-1.jpg",
+    "w": 960,
+    "h": 654,
+    "author": "Vincent van Zeijst",
+    "source": "https://commons.wikimedia.org/wiki/File:Greenland_1,_Harbour_of_Ilulissat.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "caption": "The harbour of Ilulissat, Greenland",
+    "alt": "The harbour of Ilulissat, Greenland"
+  }
+}

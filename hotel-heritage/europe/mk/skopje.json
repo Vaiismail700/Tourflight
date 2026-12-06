@@ -1,0 +1,138 @@
+{
+  "heading": "Skopje",
+  "historyTitle": "Scupi, the Old Bazaar and reconstruction after 1963",
+  "summary": "Explore Skopje’s urban layers from Roman Scupi and the Vardar to the Ottoman bazaar, the 1963 earthquake and the modern capital.",
+  "history": [
+    "Explore Skopje’s urban layers from Roman Scupi and the Vardar to the Ottoman bazaar, the 1963 earthquake and the modern capital."
+  ],
+  "chapters": [
+    {
+      "id": "scupi",
+      "title": "Roman Scupi and the place of the Vardar",
+      "text": "The Roman settlement of Scupi is an archaeological site northwest of central Skopje, near the Lepenec and Vardar rivers. It is part of the region’s urban history, but it should not be confused with the present square and bazaar. The river valley provided routes along which people, goods and officials could move. More than one city centre made use of that geography in different periods.",
+      "more": [
+        "The ancient colony and the historic town across the Stone Bridge are especially useful to compare because the surviving evidence differs. At Scupi, excavation and the location of remains tell much of the story. In the historic centre, buildings and market streets continue to be used. This contrast makes it possible to see why a modern city need not stand directly over every earlier settlement with which it shares a name or region."
+      ],
+      "photo": {
+        "file": "history-skopje-1.jpg",
+        "w": 960,
+        "h": 593,
+        "author": "Explorer1940",
+        "source": "https://commons.wikimedia.org/wiki/File:Stone_bridge,_Skopje.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "The Stone Bridge crossing the Vardar in Skopje",
+        "alt": "The Stone Bridge crossing the Vardar in Skopje",
+        "context": true
+      }
+    },
+    {
+      "id": "bazaar",
+      "title": "The Ottoman town and its working bazaar",
+      "text": "Skopje came under Ottoman rule in 1392. The Old Bazaar area grew around trade, craft workshops, religious buildings and inns offering space to merchants and their goods. This was a working district rather than simply an ensemble of monuments. A traveller arriving with a consignment needed places to stay, to store goods and to deal with buyers. The relationship between the river crossing and the trading streets helps explain the bazaar’s location.",
+      "more": [
+        "Cross the Stone Bridge and use a market lane to reach the sites inside the district. Smaller domestic and trading spaces can be just as informative as large buildings that are easier to identify in photographs. The buildings did not all serve one community or one purpose, so read the sign or museum account for each particular place before drawing conclusions about the whole bazaar."
+      ],
+      "photo": {
+        "file": "history-skopje-1.jpg",
+        "w": 960,
+        "h": 593,
+        "author": "Explorer1940",
+        "source": "https://commons.wikimedia.org/wiki/File:Stone_bridge,_Skopje.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "The Stone Bridge crossing the Vardar in Skopje",
+        "alt": "The Stone Bridge crossing the Vardar in Skopje"
+      }
+    },
+    {
+      "id": "earthquake",
+      "title": "The 1963 earthquake and later capital city",
+      "text": "In July 1963 a major earthquake damaged Skopje while it was part of Yugoslavia. The United Nations subsequently appealed for international help with a reconstruction plan. Rebuilding involved housing, transport and services, not simply restoring individual public buildings. It added a visible modern layer near the earlier town. Look at the space needed for movement and large public projects compared with the scale of the bazaar streets.",
+      "more": [
+        "Skopje became the capital of an independent state when Macedonia declared independence in 1991; the country is now North Macedonia. Government building and the public presentation of history continued to change after the reconstruction period. A visit centred on the Stone Bridge can therefore introduce both the older trading city and a much newer capital, provided the twentieth-century experience has time of its own.",
+        "The post-earthquake urban plan appears in United Nations records of international assistance. Planning at this scale had to consider how to house people quickly and how to organise longer-term public life. In the rebuilding, some of the largest decisions were about the connections between neighbourhoods rather than the appearance of a single building. The old crossing remained a useful reference point as the centres on either side acquired very different streetscapes."
+      ],
+      "photo": {
+        "file": "history-skopje-1.jpg",
+        "w": 960,
+        "h": 593,
+        "author": "Explorer1940",
+        "source": "https://commons.wikimedia.org/wiki/File:Stone_bridge,_Skopje.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "The Stone Bridge crossing the Vardar in Skopje",
+        "alt": "The Stone Bridge crossing the Vardar in Skopje",
+        "context": true
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "HAEMUS · Scupi archaeological site",
+      "url": "https://haemus.org.mk/colonia-flavia-scupinorum-scupi/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "University College London · Ottoman urban history of Skopje",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/1470032/2/Oph%C3%A9lie%20V%C3%A9ron%20Thesis.pdf#page=117"
+    },
+    {
+      "section": "chapter-2",
+      "label": "United Nations · 1963 resolution on reconstruction of Skopje",
+      "url": "https://mandates.un.org/mandate/A/RES/1882%28XVIII%29?subject=Yugoslavia"
+    },
+    {
+      "section": "walk",
+      "label": "Read the history of Vienna",
+      "url": "/hotels/europe/at/Vienna.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "United Nations Digital Library · Urban planning after the Skopje earthquake",
+      "url": "https://digitallibrary.un.org/record/787654/files/E_4994-EN.pdf#page=53"
+    }
+  ],
+  "sources": [
+    [
+      "HAEMUS · Scupi archaeological site",
+      "https://haemus.org.mk/colonia-flavia-scupinorum-scupi/"
+    ],
+    [
+      "University College London · Ottoman urban history of Skopje",
+      "https://discovery.ucl.ac.uk/id/eprint/1470032/2/Oph%C3%A9lie%20V%C3%A9ron%20Thesis.pdf#page=117"
+    ],
+    [
+      "United Nations · 1963 resolution on reconstruction of Skopje",
+      "https://mandates.un.org/mandate/A/RES/1882%28XVIII%29?subject=Yugoslavia"
+    ],
+    [
+      "United Nations Digital Library · Urban planning after the Skopje earthquake",
+      "https://digitallibrary.un.org/record/787654/files/E_4994-EN.pdf#page=53"
+    ]
+  ],
+  "revised": "2026-12-06",
+  "hotels": [],
+  "walk": {
+    "title": "Planning your visit",
+    "text": "Plan by period and location. Allow separate time for landmarks outside the central streets."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "Choose accommodation around the journeys you plan to make from the town."
+  },
+  "city": "Skopje",
+  "focus": "Scupi, the Old Bazaar and reconstruction after 1963",
+  "photo": {
+    "file": "history-skopje-1.jpg",
+    "w": 960,
+    "h": 593,
+    "author": "Explorer1940",
+    "source": "https://commons.wikimedia.org/wiki/File:Stone_bridge,_Skopje.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "The Stone Bridge crossing the Vardar in Skopje",
+    "alt": "The Stone Bridge crossing the Vardar in Skopje"
+  }
+}

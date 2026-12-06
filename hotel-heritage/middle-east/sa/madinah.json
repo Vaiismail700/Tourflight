@@ -66,11 +66,34 @@
   "chapters": [
     {
       "title": "From the first mosque to later expansions",
-      "text": "The Prophet’s Mosque grew from its foundation in the first year of the Hijra. The Umayyad caliph Al-Walid ordered an early major expansion in the eighth century. Later periods, including the Ottoman era and modern Saudi expansions, brought further changes. The present complex therefore brings several periods together. Its large courtyards have a practical role in how worshippers enter and gather around the building."
+      "text": "The Prophet’s Mosque grew from its foundation in the first year of the Hijra. The Umayyad caliph Al-Walid ordered an early major expansion in the eighth century. Later periods, including the Ottoman era and modern Saudi expansions, brought further changes. The present complex therefore brings several periods together. Its large courtyards have a practical role in how worshippers enter and gather around the building.",
+      "photo": {
+        "file": "madinah.jpg",
+        "w": 1200,
+        "h": 540,
+        "caption": "Quba Mosque in Madinah",
+        "alt": "Quba Mosque in Madinah",
+        "author": "MrSalmon2",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:View_of_Quba_Masjid.jpg",
+        "context": true
+      }
     },
     {
       "title": "Making the two visits meaningful",
-      "text": "Quba is connected to the arrival in Madinah; the Prophet’s Mosque is connected to the growth of the Muslim community after the arrival. They are distinct settings, with different approaches and different rhythms during a visit. Give each enough time to make sense on its own and check current access arrangements before setting out from a hotel near the central mosque."
+      "text": "Quba is connected to the arrival in Madinah; the Prophet’s Mosque is connected to the growth of the Muslim community after the arrival. They are distinct settings, with different approaches and different rhythms during a visit. Give each enough time to make sense on its own and check current access arrangements before setting out from a hotel near the central mosque.",
+      "photo": {
+        "file": "madinah.jpg",
+        "w": 1200,
+        "h": 540,
+        "caption": "Quba Mosque in Madinah",
+        "alt": "Quba Mosque in Madinah",
+        "author": "MrSalmon2",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:View_of_Quba_Masjid.jpg"
+      }
     }
   ],
   "explore": [
@@ -92,7 +115,7 @@
     {
       "section": "walk",
       "label": "Compare pilgrimage-area layouts in the Makkah guide",
-      "url": "/seo/hotels/middle-east/sa/Makkah.html"
+      "url": "/hotels/middle-east/sa/Makkah.html"
     }
   ]
 }

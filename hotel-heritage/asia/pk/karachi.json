@@ -1,0 +1,134 @@
+{
+  "heading": "Karachi",
+  "historyTitle": "From Kolachi and the old harbour to Pakistan’s first capital",
+  "summary": "Explore Karachi’s old gates, the expansion of its port, Frere Hall and the changes that came with Partition.",
+  "revised": "2026-12-06",
+  "history": [
+    "Explore Karachi’s old gates, the expansion of its port, Frere Hall and the changes that came with Partition."
+  ],
+  "chapters": [
+    {
+      "id": "harbour",
+      "title": "Kolachi and the harbour at the edge of Sindh",
+      "text": "Karachi’s early settlement is associated with the name Kolachi and with a harbour that could connect Sindh to coastal traffic. Stories of Mai Kolachee are part of the town’s remembered origins. Their value as local memory does not depend on every detail being recoverable as a precise founding record. What can be placed more securely is the development of a port settlement by the Arabian Sea and its links to inland routes.",
+      "more": [
+        "Accounts of the old town distinguish gates associated with fresh and salt water. Kharadar and Mithadar retain that contrast in their names. The names give a visitor a way to read the streets as part of a port town in which fresh water and access to the shore were both practical concerns. They are also a reminder that the city’s origins cannot be located solely in the grand civic buildings of a later period."
+      ],
+      "photo": {
+        "file": "history-karachi-1.jpg",
+        "w": 960,
+        "h": 541,
+        "author": "Shahid1024",
+        "source": "https://commons.wikimedia.org/wiki/File:Frere_Hall_%26_Library_Karachi.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "alt": "Frere Hall and Library in Karachi",
+        "caption": "Frere Hall and Library in Karachi",
+        "context": true
+      }
+    },
+    {
+      "id": "port-city",
+      "title": "British rule, port expansion and Frere Hall",
+      "text": "British forces took Karachi in 1839 and annexation of Sindh followed in 1843. A colonial port grew with improvements to shipping facilities and connections inland. The work demanded offices, storage, transport and neighbourhoods for people doing port-related jobs. These systems mattered to the city at least as much as a change of flag.",
+      "more": [
+        "Frere Hall belongs to the nineteenth-century civic landscape. Pakistan’s inventory of cultural property associates its construction with commemoration of Bartle Frere. Look at the hall as a public building set in grounds, in contrast to the tighter streets of the trading town. One made colonial civic authority visible. The other retained the daily work of bringing goods and people together near markets. Both are part of the history of the port."
+      ],
+      "photo": {
+        "file": "history-karachi-1.jpg",
+        "w": 960,
+        "h": 541,
+        "author": "Shahid1024",
+        "source": "https://commons.wikimedia.org/wiki/File:Frere_Hall_%26_Library_Karachi.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "alt": "Frere Hall and Library in Karachi",
+        "caption": "Frere Hall and Library in Karachi"
+      }
+    },
+    {
+      "id": "partition",
+      "title": "Partition and the city’s role as Pakistan’s first capital",
+      "text": "In 1947 Karachi became the first capital of Pakistan. The formation of the state and Partition brought large movements of people. Government accommodation, housing and transport had to meet demands quite different from those of the older colonial port. The capital later moved, but industry, commerce and the port kept Karachi central to national life.",
+      "more": [
+        "This chapter is visible in the scale of the modern city. The oldest market lanes tell one story, civic buildings such as Frere Hall another, and the neighbourhoods that expanded after independence a third. Plan them as different visits. Together they give a stronger account of Karachi than treating the entire metropolis as an enlarged version of the harbour from which it began.",
+        "One new institution was the State Bank of Pakistan, inaugurated by Muhammad Ali Jinnah on 1 July 1948. Opening a central bank so soon after Partition gave the new state a place to carry out its own monetary functions. In a city already accustomed to international commerce, it added another kind of office to the port economy. The first capital period therefore left an institutional legacy that survived the movement of the government seat."
+      ],
+      "photo": {
+        "file": "history-karachi-1.jpg",
+        "w": 960,
+        "h": 541,
+        "author": "Shahid1024",
+        "source": "https://commons.wikimedia.org/wiki/File:Frere_Hall_%26_Library_Karachi.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "alt": "Frere Hall and Library in Karachi",
+        "caption": "Frere Hall and Library in Karachi",
+        "context": true
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "ISSRA · Karachi, an historical perspective",
+      "url": "https://issra.pk/images/monographs/Monograph-Vol-V%2CIssue%20I%2C-2014.pdf#page=6"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Pakistan Department of Archaeology and Museums · Frere Hall",
+      "url": "https://doam.gov.pk/public/sites/5858"
+    },
+    {
+      "section": "chapter-2",
+      "label": "ISSRA · Karachi, an historical perspective",
+      "url": "https://issra.pk/images/monographs/Monograph-Vol-V%2CIssue%20I%2C-2014.pdf#page=6"
+    },
+    {
+      "section": "walk",
+      "label": "Read about Mumbai",
+      "url": "/hotels/asia/in/Mumbai%2C%20Maharashtra.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "State Bank of Pakistan · Historic opening of the central bank",
+      "url": "https://archive.sbp.org.pk/about/history/h_moments.htm"
+    }
+  ],
+  "sources": [
+    [
+      "ISSRA · Karachi, an historical perspective",
+      "https://issra.pk/images/monographs/Monograph-Vol-V%2CIssue%20I%2C-2014.pdf#page=6"
+    ],
+    [
+      "Pakistan Department of Archaeology and Museums · Frere Hall",
+      "https://doam.gov.pk/public/sites/5858"
+    ],
+    [
+      "State Bank of Pakistan · Historic opening of the central bank",
+      "https://archive.sbp.org.pk/about/history/h_moments.htm"
+    ]
+  ],
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Choose the places that represent the periods you want to explore, and check access with the specific venue."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "Use the hotel directory to choose a base near the visits you have planned."
+  },
+  "city": "Karachi",
+  "focus": "From Kolachi and the old harbour to Pakistan’s first capital",
+  "photo": {
+    "file": "history-karachi-1.jpg",
+    "w": 960,
+    "h": 541,
+    "author": "Shahid1024",
+    "source": "https://commons.wikimedia.org/wiki/File:Frere_Hall_%26_Library_Karachi.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Frere Hall and Library in Karachi",
+    "caption": "Frere Hall and Library in Karachi"
+  }
+}

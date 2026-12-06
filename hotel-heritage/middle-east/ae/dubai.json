@@ -1,10 +1,9 @@
 {
   "city": "Dubai",
-  "summary": "Walk the wind-tower lanes of Al Fahidi, follow Dubai Creek and discover the story behind the sail-shaped Burj Al Arab.",
-  "historyTitle": "The city the creek built",
+  "summary": "How Dubai grew from a creek-side trading settlement into a port and metropolis, with Al Fahidi, Shindagha and the 1971 federation.",
+  "historyTitle": "From Dubai Creek and the pearl trade to the UAE federation",
   "history": [
-    "A wind tower above a narrow lane in Al Fahidi tells a better story about early Dubai than a skyline photograph. The houses face inward around shaded courtyards, while the lanes lead back toward Dubai Creek. The water was the link between a merchant’s house, the souk and the boats moving goods through town. That is why the old quarter and the opposite bank are worth seeing together. The sail shape of Burj Al Arab, opened in 1999, borrows from the very maritime tradition a visitor encounters at the creek.",
-    "The older houses reveal practical choices that still shape how the neighbourhood feels. A wind tower catches moving air above roof level and channels it into the rooms below. Sandstone, gypsum, timber and palm materials served different needs in the same building. Look at the towers and courtyards in Al Fahidi before heading to the creek, where the scale of the public waterfront becomes apparent."
+    "How Dubai grew from a creek-side trading settlement into a port and metropolis, with Al Fahidi, Shindagha and the 1971 federation."
   ],
   "hotels": [
     {
@@ -67,9 +66,33 @@
     [
       "Dubai Culture · Al Shindagha Museum",
       "https://alshindagha.dubaiculture.gov.ae/Documents/LRDCR-2266-ASM%20Brochure-En-OL.pdf#page=1"
+    ],
+    [
+      "ICOMOS · Khor Dubai evaluation",
+      "https://whc.unesco.org/archive/2017/whc17-41com-inf8B1-en.pdf#page=118"
+    ],
+    [
+      "Visit Dubai · Historical timeline",
+      "https://www.visitdubai.com/en/-/media/Images/pdf/2025/city-guides/dubai-city-guide-2025-business-traveller.pdf#page=3"
+    ],
+    [
+      "ICCROM · Shindagha and the Gulf trading economy",
+      "https://www.iccrom.org/sites/default/files/publications/2023-09/iccrom_athar_sharjah_urban_conservation_reconstruction_in_gulf_2015_seminar_proceedings.pdf#page=157"
+    ],
+    [
+      "UAE National Cultural Map · Al Fahidi",
+      "https://culturalmap.gov.ae/en/facilities/al-fahidi-historical-neighbourhood"
+    ],
+    [
+      "DP World · History of Port Rashid and Jebel Ali",
+      "https://dpw-prod-cd-1.dpworld.com/about-us"
+    ],
+    [
+      "Visit Dubai · Union House",
+      "https://www.visitdubai.com/en/places-to-visit/union-house"
     ]
   ],
-  "focus": "Al Fahidi, Dubai Creek & Burj Al Arab",
+  "focus": "From Dubai Creek and the pearl trade to the UAE federation",
   "revised": "2026-12-06",
   "photo": {
     "file": "dubai.jpg",
@@ -92,12 +115,119 @@
   },
   "chapters": [
     {
-      "title": "The creek before the coast road",
-      "text": "Dubai Creek was the town’s working waterfront. In the early settlement, merchants could receive goods on the water and sell them only a few lanes away. The Shindagha end of the creek also became a centre of political life. The former Al Maktoum residence there helps place the ruling family within the same waterfront landscape as the trading houses, instead of treating the creek as a market with no wider story."
+      "id": "city-history",
+      "title": "Dubai Creek and the settlement that grew around it",
+      "text": "The most revealing starting point for Dubai’s history is the narrow waterway that separates Deira from Bur Dubai. It is a tidal inlet, and its comparatively sheltered water gave small vessels a place to unload close to houses and markets. A sailor on the creek, a merchant in Deira and a family living in Bur Dubai were using different parts of the same town. The short distance between landing place and shop mattered when goods had to be moved by hand and buyers needed to inspect what had come off a boat.",
+      "more": [
+        "The departure point for Dubai’s modern political history is usually placed in 1833, when a group led by Maktoum bin Butti settled by the creek and established Al Maktoum rule. The date refers to the ruling settlement, rather than to the earliest human activity in this part of the Gulf. In time Shindagha, near the mouth of the creek, became a seat of the ruling family. On the other bank, Al Ras and the markets of Deira made the commercial life of the harbour visible. A trip across the creek still makes the relation between these districts easier to grasp than looking at them separately on a city map."
+      ],
+      "photo": {
+        "file": "dubai.jpg",
+        "w": 1200,
+        "h": 801,
+        "caption": "Boats and buildings along Dubai Creek",
+        "alt": "Boats and buildings along Dubai Creek",
+        "author": "Phil6007",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_view_of_Dubai_Creek.jpg"
+      }
     },
     {
-      "title": "What the neighbourhood preserves",
-      "text": "The rooms in Al Fahidi were organised around shaded courtyards. Wind towers directed air down into the houses, and the narrow lanes put less ground in direct sun. Looking at these features together explains how the neighbourhood worked as a place to live. Al Seef uses some of the same forms in a recent development. See both areas on the same walk and notice how a surviving house differs from a new building inspired by it."
+      "id": "pearling",
+      "title": "Pearling, seaborne trade and the markets of Deira",
+      "text": "Before oil, the Gulf’s pearling economy linked Dubai with seasonal work at sea and long-distance trade. Divers and crews spent weeks or months away, while merchants and financiers dealt with the sale, sorting and movement of pearls. The returns and the risks fell very differently on a diver and a merchant. Look at a creek-side market with this distinction in mind. The sales visible there were the last stage of an enterprise that began far offshore and depended on people who often remained absent from accounts of the town’s wealth.",
+      "more": [
+        "Dubai also traded in goods other than pearls. Vessels connected the Gulf with ports on the Indian Ocean, and people who settled from across those waters helped shape the commercial neighbourhoods. The early twentieth-century decline of the natural pearl trade, associated with the spread of cultured pearls and the wider economic downturn, made the value of these other connections clearer. The markets near the water survived because they belonged to an adaptable trading port. Their survival also helps explain why the later government invested in shipping even after oil had been discovered."
+      ],
+      "photo": {
+        "file": "dubai.jpg",
+        "w": 1200,
+        "h": 801,
+        "caption": "Boats and buildings along Dubai Creek",
+        "alt": "Boats and buildings along Dubai Creek",
+        "author": "Phil6007",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_view_of_Dubai_Creek.jpg",
+        "context": true
+      }
+    },
+    {
+      "id": "chapter-2",
+      "title": "Houses, wind towers and daily life in Al Fahidi",
+      "text": "Across the water, Al Fahidi preserves a different scale of history. A wind tower, or barjeel, is conspicuous above a roof, but its purpose becomes clearer from the courtyard. The tower caught moving air and directed it into rooms below, helping to make the house more usable in the hot season. A shaded lane reduced exposure to the sun before a visitor reached the doorway. Courtyard, lane and tower worked together, and the building’s inward-looking arrangement also helped divide private household space from the more public activity outside.",
+      "more": [
+        "Dubai’s cultural inventory describes the quarter through the materials used in its surviving buildings, including stone, gypsum, wood and palm products. Many houses now serve as cultural venues. The way to read them is to separate the older building pattern from its current use. An exhibition may supply the reason to enter, but the wall heights, entrances and spaces between rooms still show how the house accommodated life before mechanical cooling. Al Seef, where newer construction borrows from the appearance of an older waterfront, makes for a useful comparison once you have seen the historic quarter itself."
+      ],
+      "photo": {
+        "file": "history-dubai-2.jpg",
+        "w": 545,
+        "h": 820,
+        "author": "Jpatokal",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bastakia_Windtower.JPG",
+        "caption": "A wind tower in Dubai’s Al Fahidi historical neighbourhood",
+        "alt": "A wind tower in Dubai’s Al Fahidi historical neighbourhood"
+      }
+    },
+    {
+      "id": "ports",
+      "title": "Dredging the creek and building ports for larger ships",
+      "text": "The creek had an obvious limit. Its channel was too shallow for some of the vessels a growing entrepôt needed. The international assessment of Khor Dubai notes dredging from the 1950s. Making the channel easier to navigate was a decision to protect the commerce already built up on its banks. The creek’s shoreline and access to the Gulf were then changed by engineering works and reclamation. Parts of the nineteenth-century relationship between merchant houses, markets and water are consequently harder to reconstruct from the modern street than they once were.",
+      "more": [
+        "Expansion eventually required shipping facilities beyond the old creek. Port Rashid opened in 1972, and Jebel Ali followed in 1979. Compare those dates with the discovery of oil in Dubai in 1966. New revenue mattered, but the long-term port investment also drew on knowledge the town had accumulated as a trading centre. The new facilities gave larger ships, cargo handling and storage room on a different scale. Smaller boats and market trade persisted along the creek. Walking along a quay now lets you see part of a much older maritime economy still functioning within a city whose principal freight operations have moved elsewhere."
+      ],
+      "photo": {
+        "file": "history-dubai-1.jpg",
+        "w": 960,
+        "h": 574,
+        "author": "Imre Solt",
+        "source": "https://commons.wikimedia.org/wiki/File:Port_Rashid_on_1_May_2007_Pict_1.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "caption": "Port Rashid, photographed in 2007",
+        "alt": "Port Rashid, photographed in 2007"
+      }
+    },
+    {
+      "id": "federation",
+      "title": "The federation and the new scale of Dubai",
+      "text": "Dubai was one of six emirates that formed the United Arab Emirates on 2 December 1971. Union House stands on the site of the constitutional signing in what is now the grounds of the Etihad Museum. Its historical interest is different from that of the ruler’s house at Shindagha. Shindagha opens a story about the government of a port settlement. Union House opens a story about how emirates with their own rulers entered a federation. Putting the two places on the same itinerary makes the political changes of the twentieth century more comprehensible.",
+      "more": [
+        "Symbols of the economic changes stand at another distance from the creek. The Dubai World Trade Centre opened in 1979, when a tall commercial building had a much greater visual effect on the city than it has in today’s skyline. The later growth of business and tourism along the coast made the city recognisable abroad through entirely new districts. Behind that expansion were decisions about where cargo, travellers and investment would enter the city. An account which jumps from pearl boats straight to skyscrapers leaves out the decades in which those decisions were made."
+      ],
+      "photo": {
+        "file": "history-dubai-2.jpg",
+        "w": 960,
+        "h": 297,
+        "author": "Lxs",
+        "source": "https://commons.wikimedia.org/wiki/File:Meeting_Room_-_Etihad_Museum,_Dubai,_UAE.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "caption": "The meeting room at Union House on the Etihad Museum grounds",
+        "alt": "The meeting room at Union House on the Etihad Museum grounds"
+      }
+    },
+    {
+      "id": "see-the-layers",
+      "title": "How to see the different eras on one trip",
+      "text": "Start in Al Fahidi while the lanes are quiet. Use the houses to work out what is meant by an inward-looking courtyard, then follow the water towards Shindagha to see how a ruler’s quarter was positioned close to the mouth of the harbour. Reserve time for a crossing to Deira rather than treating the opposite bank as a view from Bur Dubai. Follow the commercial lanes from the landing. When an old building meets a newer road or quay, you are seeing a record of how the town has changed since the creek ceased to be the only centre of activity.",
+      "more": [
+        "For the twentieth century, set aside a separate trip to the Etihad Museum. If you are staying near the modern beach or financial districts, compare that convenient location with the compact arrangement of the old creek town. Pick a hotel around the journeys you will make most often. Staying on one bank and deliberately visiting the other can give you a better grasp of the waterway than booking a distant room with a panoramic view."
+      ],
+      "photo": {
+        "file": "history-dubai-2.jpg",
+        "w": 545,
+        "h": 820,
+        "author": "Jpatokal",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bastakia_Windtower.JPG",
+        "caption": "A wind tower in Dubai’s Al Fahidi historical neighbourhood",
+        "alt": "A wind tower in Dubai’s Al Fahidi historical neighbourhood"
+      }
     }
   ],
   "explore": [
@@ -116,19 +246,64 @@
   ],
   "editorialLinks": [
     {
+      "section": "chapter-0",
+      "label": "ICOMOS · Khor Dubai evaluation",
+      "url": "https://whc.unesco.org/archive/2017/whc17-41com-inf8B1-en.pdf#page=118"
+    },
+    {
+      "section": "chapter-0",
+      "label": "Visit Dubai · Historical timeline",
+      "url": "https://www.visitdubai.com/en/-/media/Images/pdf/2025/city-guides/dubai-city-guide-2025-business-traveller.pdf#page=3"
+    },
+    {
+      "section": "chapter-0",
+      "label": "Read the history of Dubai Creek and its two banks",
+      "url": "/hotels/history/dubai-creek/"
+    },
+    {
       "section": "chapter-1",
-      "label": "Read the history of Al Bastakiya and Al Fahidi on Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Al_Bastakiya"
+      "label": "ICCROM · Shindagha and the Gulf trading economy",
+      "url": "https://www.iccrom.org/sites/default/files/publications/2023-09/iccrom_athar_sharjah_urban_conservation_reconstruction_in_gulf_2015_seminar_proceedings.pdf#page=157"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UAE National Cultural Map · Al Fahidi",
+      "url": "https://culturalmap.gov.ae/en/facilities/al-fahidi-historical-neighbourhood"
+    },
+    {
+      "section": "chapter-3",
+      "label": "DP World · History of Port Rashid and Jebel Ali",
+      "url": "https://dpw-prod-cd-1.dpworld.com/about-us"
+    },
+    {
+      "section": "chapter-3",
+      "label": "ICOMOS · Khor Dubai evaluation",
+      "url": "https://whc.unesco.org/archive/2017/whc17-41com-inf8B1-en.pdf#page=118"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Visit Dubai · Historical timeline",
+      "url": "https://www.visitdubai.com/en/-/media/Images/pdf/2025/city-guides/dubai-city-guide-2025-business-traveller.pdf#page=3"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Visit Dubai · Union House",
+      "url": "https://www.visitdubai.com/en/places-to-visit/union-house"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Visit Dubai · Historical timeline",
+      "url": "https://www.visitdubai.com/en/-/media/Images/pdf/2025/city-guides/dubai-city-guide-2025-business-traveller.pdf#page=3"
+    },
+    {
+      "section": "chapter-5",
+      "label": "UAE National Cultural Map · Al Fahidi",
+      "url": "https://culturalmap.gov.ae/en/facilities/al-fahidi-historical-neighbourhood"
     },
     {
       "section": "walk",
       "label": "Continue to Sharjah for historic merchant houses and market lanes",
-      "url": "/seo/hotels/middle-east/ae/Sharjah.html"
-    },
-    {
-      "section": "chapter-0",
-      "url": "/seo/hotels/history/dubai-creek/",
-      "label": "Read the history of Dubai Creek and its two banks"
+      "url": "/hotels/middle-east/ae/Sharjah.html"
     }
   ]
 }

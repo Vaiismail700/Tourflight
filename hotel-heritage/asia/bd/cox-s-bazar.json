@@ -65,11 +65,34 @@
   "chapters": [
     {
       "title": "How the market gained its name",
-      "text": "Cox’s Bazar grew in a district shaped by movement between the Bengal coast and Arakan. Bangladesh Tourism Board traces the name to a market commemorating Hiram Cox, an East India Company officer associated with refugee resettlement. The place name therefore records an inland and coastal administrative story as well as the beach for which the town is known today."
+      "text": "Cox’s Bazar grew in a district shaped by movement between the Bengal coast and Arakan. Bangladesh Tourism Board traces the name to a market commemorating Hiram Cox, an East India Company officer associated with refugee resettlement. The place name therefore records an inland and coastal administrative story as well as the beach for which the town is known today.",
+      "photo": {
+        "file": "cox-s-bazar.jpg",
+        "w": 1200,
+        "h": 675,
+        "caption": "Sunset at Cox’s Bazar beach",
+        "alt": "Sunset at Cox’s Bazar beach",
+        "author": "Mehediabedin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cox%27s_Bazaar_Sunset_Sep2019.jpg",
+        "context": true
+      }
     },
     {
       "title": "Ramu and the later coastline",
-      "text": "The monasteries and temples of Ramu offer a view of Buddhist community life in a coastal district often discussed mostly for tourism. The modern hotel story came much later. The Sayeman’s move to a newer beachfront address gives a small example of how the town’s visitor economy shifted toward the shoreline. With separate time in Ramu and Kolatoli, the two developments can be seen in context."
+      "text": "The monasteries and temples of Ramu offer a view of Buddhist community life in a coastal district often discussed mostly for tourism. The modern hotel story came much later. The Sayeman’s move to a newer beachfront address gives a small example of how the town’s visitor economy shifted toward the shoreline. With separate time in Ramu and Kolatoli, the two developments can be seen in context.",
+      "photo": {
+        "file": "history-cox-s-bazar-2.jpg",
+        "w": 960,
+        "h": 539,
+        "author": "Press Information Department",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Religious_Advisor_Dr_A_F_M_Khalid_Hossain_Visits_Rankut_Banashram_Buddhist_Monastery_Ramu_Coxs_Bazar_2025-02-17_(PID-0003430).jpg",
+        "caption": "Rankut Banashram Buddhist Monastery in Ramu, Cox’s Bazar",
+        "alt": "Rankut Banashram Buddhist Monastery in Ramu, Cox’s Bazar"
+      }
     }
   ],
   "explore": [
@@ -91,7 +114,7 @@
     {
       "section": "walk",
       "label": "Plan the Chattogram part of a coast-and-city trip",
-      "url": "/seo/hotels/asia/bd/Chattogram.html"
+      "url": "/hotels/asia/bd/Chattogram.html"
     }
   ]
 }

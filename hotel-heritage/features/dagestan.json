@@ -60,7 +60,18 @@
       "id": "gunib",
       "title": "Gunib, 1859: the end of Shamil’s command",
       "text": "Shamil and his remaining followers withdrew to Gunib in 1859. The village and plateau give the story a physical setting. Russian forces surrounded the area. Shamil surrendered to Prince Alexander Baryatinsky on 6 September 1859 in the Gregorian calendar, corresponding to 25 August in the calendar used by imperial Russia. The two dates refer to the same event.",
-      "more": "The Gunib museum is a good place to compare the written accounts with the objects and images chosen for the local collection. Ask a guide to distinguish surviving structures from later memorials. Shamil’s surrender ended his leadership in the war, while fighting in other parts of the Caucasus continued. Dates in exhibition captions often use the older calendar."
+      "more": "The Gunib museum is a good place to compare the written accounts with the objects and images chosen for the local collection. Ask a guide to distinguish surviving structures from later memorials. Shamil’s surrender ended his leadership in the war, while fighting in other parts of the Caucasus continued. Dates in exhibition captions often use the older calendar.",
+      "photo": {
+        "file": "gunib-plateau.jpg",
+        "w": 1200,
+        "h": 800,
+        "caption": "View from Gunib across the Caucasus mountains in Dagestan",
+        "alt": "View from Gunib across the Caucasus mountains in Dagestan",
+        "author": "linar.khalitov",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B4_%D0%BD%D0%B0_%D1%81%D0%B5%D0%BB%D0%BE_%D0%93%D1%83%D0%BD%D0%B8%D0%B1_-_51355762909.png"
+      }
     },
     {
       "id": "after-gunib",
@@ -100,7 +111,18 @@
       "id": "crafts",
       "title": "Dagestan beyond the nineteenth-century war",
       "text": "Dagestan is home to many language communities. Avar is one of them, alongside languages such as Dargin, Kumyk, Lak and Lezgian. A village museum may therefore tell a local story through its own objects and traditions even when museums elsewhere concentrate on a shared war. Let the names of makers and places in an exhibition guide what you record, so the people behind the objects stay visible.",
-      "more": "Kubachi offers another example of a place with a history distinct from the Shamil itinerary. The national museum traces its metalworking reputation back to the medieval period. Look for the museum’s interpretation of objects such as engraved vessels, jewellery and cast bronze. An exhibition on craft lets you see how skills passed through households and workshops. Ask before photographing religious buildings, museum displays, or people in villages, and keep the place and date with each image."
+      "more": "Kubachi offers another example of a place with a history distinct from the Shamil itinerary. The national museum traces its metalworking reputation back to the medieval period. Look for the museum’s interpretation of objects such as engraved vessels, jewellery and cast bronze. An exhibition on craft lets you see how skills passed through households and workshops. Ask before photographing religious buildings, museum displays, or people in villages, and keep the place and date with each image.",
+      "photo": {
+        "file": "history-dagestan-6.jpg",
+        "w": 960,
+        "h": 720,
+        "author": "dynamosquito from France",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kubachi_(2994444829).jpg",
+        "caption": "A Safavid-era glazed tile in the Kubachi style, photographed at the Reza Abbasi Museum in Tehran",
+        "alt": "A Safavid-era glazed tile in the Kubachi style, photographed at the Reza Abbasi Museum in Tehran"
+      }
     }
   ],
   "walk": {
@@ -200,7 +222,7 @@
     {
       "section": "walk",
       "label": "Read the Makhachkala museum and waterfront guide",
-      "url": "/seo/hotels/europe/ru/Makhachkala.html"
+      "url": "/hotels/europe/ru/Makhachkala.html"
     },
     {
       "section": "chapter-2",
@@ -214,7 +236,7 @@
     },
     {
       "section": "chapter-2",
-      "url": "/seo/hotels/history/imam-shamil/",
+      "url": "/hotels/history/imam-shamil/",
       "label": "Read Imam Shamil’s full timeline from Gimry to Medina"
     }
   ]

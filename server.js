@@ -398,8 +398,14 @@ http.createServer(async (req, res) => {
     return res.end('Bad request');
   }
 
-  if (u.pathname === '/index.html' || u.pathname === '/seo/hotels') {
-    const location = u.pathname === '/index.html' ? '/' : '/seo/hotels/';
+  const legacyGuidePath = u.pathname.startsWith('/seo/hotels/') || u.pathname === '/seo/hotels' ||
+    u.pathname.startsWith('/seo/flights/') || u.pathname === '/seo/flights';
+  if (u.pathname === '/index.html' || u.pathname === '/hotels' || u.pathname === '/flights' ||
+      u.pathname === '/flights/' || legacyGuidePath) {
+    let location = legacyGuidePath ? u.pathname.slice('/seo'.length) : u.pathname;
+    if (location === '/index.html') location = '/';
+    if (location === '/hotels') location = '/hotels/';
+    if (location === '/flights' || location === '/flights/') location = '/flights/flight-routes.html';
     res.writeHead(301, {Location: location + u.search});
     return res.end();
   }
@@ -408,13 +414,13 @@ http.createServer(async (req, res) => {
   }
   // Keep indexed flight URLs working after moving the static pages.
   if (/^\/(?:[a-z0-9-]+-flights\.html|flight-routes\.html|flight-routes-sitemap\.xml)$/.test(u.pathname) &&
-      fs.existsSync(path.join(PUB, 'seo/flights', u.pathname.slice(1)))) {
-    res.writeHead(301, { Location: '/seo/flights' + u.pathname + u.search });
+      fs.existsSync(path.join(PUB, 'flights', u.pathname.slice(1)))) {
+    res.writeHead(301, { Location: '/flights' + u.pathname + u.search });
     return res.end();
   }
 
-  if (u.pathname.startsWith('/seo/hotels/') &&
-      !['/seo/hotels/directory.css','/seo/hotels/sources.txt','/seo/hotels/README.md'].includes(u.pathname)) {
+  if (u.pathname.startsWith('/hotels/') &&
+      !['/hotels/directory.css','/hotels/sources.txt'].includes(u.pathname)) {
     return hotelGuides(u,res,hotelDataDir,hotelNames);
   }
   const ip = clientIp(req);

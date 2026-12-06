@@ -9,11 +9,33 @@
   "chapters": [
     {
       "title": "The international port",
-      "text": "From the fifteenth through the nineteenth century, Hoi An was a centre for trade with neighbouring Asian countries and more distant networks. Merchants who spent time in the town brought architectural and communal traditions with them. The town’s shop houses, neighbourhood halls and covered bridge are read most clearly as settings for trade and settlement. Look at how a building’s narrow frontage conceals a longer space behind it."
+      "text": "From the fifteenth through the nineteenth century, Hoi An was a centre for trade with neighbouring Asian countries and more distant networks. Merchants who spent time in the town brought architectural and communal traditions with them. The town’s shop houses, neighbourhood halls and covered bridge are read most clearly as settings for trade and settlement. Look at how a building’s narrow frontage conceals a longer space behind it.",
+      "photo": {
+        "file": "hoi-an.jpg",
+        "w": 1200,
+        "h": 797,
+        "caption": "Historic buildings on Hoi An’s Thu Bon riverfront",
+        "alt": "Historic buildings on Hoi An’s Thu Bon riverfront",
+        "author": "Dennis G. Jarvis",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Waterfront_of_Hoi_An_on_the_Thu_Bon_River.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
     },
     {
       "title": "What survived the change in trade",
-      "text": "The commercial regime that produced the old town did not remain in place forever. The surviving public and domestic buildings now sit alongside everyday shops and visitor services. The old riverfront and repeated building forms help the town retain its overall shape. A quiet morning visit makes it easier to see that pattern before the evening boat traffic and lights become the main attraction."
+      "text": "The commercial regime that produced the old town did not remain in place forever. The surviving public and domestic buildings now sit alongside everyday shops and visitor services. The old riverfront and repeated building forms help the town retain its overall shape. A quiet morning visit makes it easier to see that pattern before the evening boat traffic and lights become the main attraction.",
+      "photo": {
+        "file": "history-hoi-an-2.jpg",
+        "w": 960,
+        "h": 720,
+        "author": "Chainwit.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2024_H%E1%BB%99i_An_-_Japanese_Covered_Bridge_(Ch%C3%B9a_C%E1%BA%A7u)_after_renovation_-_img_11.jpg",
+        "caption": "Japanese Covered Bridge",
+        "alt": "Japanese Covered Bridge"
+      }
     }
   ],
   "walk": {
@@ -83,7 +105,7 @@
     {
       "section": "walk",
       "label": "Read Hanoi’s guide to merchant streets and public buildings",
-      "url": "/seo/hotels/asia/vn/Hanoi.html"
+      "url": "/hotels/asia/vn/Hanoi.html"
     }
   ]
 }

@@ -9,11 +9,33 @@
   "chapters": [
     {
       "title": "From lagoon settlements to maritime influence",
-      "text": "Venice’s origins lie in settlements in the lagoon formed from the early medieval period. As the city grew into a maritime power, links with trading partners helped support public buildings, churches and private palaces. The lagoon was both a protective setting and a route outward. That combination explains why waterfront façades could be just as important as their land entrances."
+      "text": "Venice’s origins lie in settlements in the lagoon formed from the early medieval period. As the city grew into a maritime power, links with trading partners helped support public buildings, churches and private palaces. The lagoon was both a protective setting and a route outward. That combination explains why waterfront façades could be just as important as their land entrances.",
+      "photo": {
+        "file": "venice.jpg",
+        "w": 1200,
+        "h": 800,
+        "caption": "The Rialto Bridge over the Grand Canal",
+        "alt": "The Rialto Bridge over the Grand Canal",
+        "author": "kallerna",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rialto_2025_4.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "title": "Public power and private wealth",
-      "text": "San Marco represents public and religious power on a monumental scale. Rialto gives a more commercial view of the same city. On the Grand Canal, private residences such as the palace that became The Gritti help put mercantile and political wealth into a domestic setting. See the canal fronts from the water and the lanes around those same buildings from land."
+      "text": "San Marco represents public and religious power on a monumental scale. Rialto gives a more commercial view of the same city. On the Grand Canal, private residences such as the palace that became The Gritti help put mercantile and political wealth into a domestic setting. See the canal fronts from the water and the lanes around those same buildings from land.",
+      "photo": {
+        "file": "history-venice-2.jpg",
+        "w": 960,
+        "h": 663,
+        "author": "Didier Descouens",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:(Venice)_Doge%27s_Palace_and_campanile_of_St._Mark%27s_Basilica_facing_the_sea.jpg",
+        "caption": "Doge's Palace",
+        "alt": "Doge's Palace"
+      }
     }
   ],
   "walk": {
@@ -79,7 +101,7 @@
     {
       "section": "walk",
       "label": "Compare Venice’s Grand Canal with the planned canal ring of Amsterdam",
-      "url": "/seo/hotels/europe/nl/Amsterdam.html"
+      "url": "/hotels/europe/nl/Amsterdam.html"
     }
   ]
 }

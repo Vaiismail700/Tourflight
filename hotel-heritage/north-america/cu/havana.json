@@ -1,0 +1,124 @@
+{
+  "heading": "Havana",
+  "summary": "Explore Havana’s harbour, the fortifications and the public squares that shaped everyday life in Old Havana.",
+  "historyTitle": "The harbour, fortifications and lived-in Old Havana",
+  "history": [
+    "Explore Havana’s harbour, the fortifications and the public squares that shaped everyday life in Old Havana."
+  ],
+  "chapters": [
+    {
+      "id": "harbour",
+      "title": "A Spanish colonial town at the harbour",
+      "text": "Havana was established in 1519 at the sheltered harbour on Cuba’s northwestern coast after earlier Spanish settlements elsewhere. The harbour later became a place for fleets to assemble, obtain supplies and undertake repairs. Its value lay in both the protection of its waters and its connection to routes across the Caribbean and Atlantic. This explains why shipping shaped the city’s early civic life as well as its defences.",
+      "more": [
+        "Old Havana developed with a series of squares, streets and facilities near the water. The multiple squares reflect activities carried on in different parts of town rather than one all-purpose central space. Start on the town side of the harbour and make time to trace how a walk from a square leads towards the water."
+      ],
+      "photo": {
+        "file": "history-havana-1.jpg",
+        "w": 960,
+        "h": 640,
+        "author": "Yoeztudioz",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Plaza_Vieja._Habana_Vieja,_La_Habana,_Cuba._Agosto_de_2016_01.jpg",
+        "caption": "Plaza Vieja in Old Havana",
+        "alt": "Plaza Vieja in Old Havana",
+        "context": true
+      }
+    },
+    {
+      "id": "fortifications",
+      "title": "Defending the narrow entrance and the lessons of 1762",
+      "text": "The forts of Havana should be read as a system around a harbour rather than as unrelated buildings. A ship entering through a narrow channel could be seen from positions on either side. British capture in 1762 exposed the city's vulnerability in a larger war. A contemporary plan preserved by the Library of Congress shows the relative positions of the city, fortifications and harbour and helps make sense of the geography described in accounts of the siege.",
+      "more": [
+        "Havana returned to Spanish authority in 1763. The later defences responded to the experience of the capture and show why earlier and newer fortifications stand close together. A visit that compares both banks of the entrance makes the role of the channel clearer than a photograph of one fort."
+      ],
+      "photo": {
+        "file": "history-havana-1.jpg",
+        "w": 960,
+        "h": 640,
+        "author": "Yoeztudioz",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Plaza_Vieja._Habana_Vieja,_La_Habana,_Cuba._Agosto_de_2016_01.jpg",
+        "caption": "Plaza Vieja in Old Havana",
+        "alt": "Plaza Vieja in Old Havana",
+        "context": true
+      }
+    },
+    {
+      "id": "inhabited",
+      "title": "Plazas, conservation and an inhabited centre",
+      "text": "The architecture of Old Havana was developed across centuries. Buildings around its squares were used by traders, businesses, religious institutions and households. The UNESCO inscription concerns the historic city and its fortification system together. Its significance lies partly in the continuity between the port and occupied urban streets, not just in the appearance of individual buildings after restoration.",
+      "more": [
+        "Plaza Vieja and the buildings around it offer a useful place to see that continuity. Compare them with the military uses of the harbour entrance. In some parts of town, the important historical questions concern work, housing and access to markets; at the forts they concern defence and control over shipping. Put both on the itinerary so the same waterfront does not appear to have had only one function."
+      ],
+      "photo": {
+        "file": "history-havana-1.jpg",
+        "w": 960,
+        "h": 640,
+        "author": "Yoeztudioz",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Plaza_Vieja._Habana_Vieja,_La_Habana,_Cuba._Agosto_de_2016_01.jpg",
+        "caption": "Plaza Vieja in Old Havana",
+        "alt": "Plaza Vieja in Old Havana"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Old Havana and its Fortification System",
+      "url": "https://whc.unesco.org/en/list/204"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Library of Congress · 1762 plan of the city and harbour of Havana",
+      "url": "https://www.loc.gov/item/2010593342/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Old Havana and its Fortification System",
+      "url": "https://whc.unesco.org/en/list/204"
+    },
+    {
+      "section": "walk",
+      "label": "Read the history of Mexico City",
+      "url": "/hotels/north-america/mx/Mexico%20City.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Old Havana and its Fortification System",
+      "https://whc.unesco.org/en/list/204"
+    ],
+    [
+      "Library of Congress · 1762 plan of the city and harbour of Havana",
+      "https://www.loc.gov/item/2010593342/"
+    ]
+  ],
+  "revised": "2026-12-06",
+  "hotels": [],
+  "walk": {
+    "title": "Visiting the historical sites",
+    "text": "Allow separate time for the archaeological, waterfront and civic parts of your route."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "Choose a hotel with easy access to your first visit."
+  },
+  "city": "Havana",
+  "focus": "The harbour, fortifications and lived-in Old Havana",
+  "photo": {
+    "file": "history-havana-1.jpg",
+    "w": 960,
+    "h": 640,
+    "author": "Yoeztudioz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Plaza_Vieja._Habana_Vieja,_La_Habana,_Cuba._Agosto_de_2016_01.jpg",
+    "caption": "Plaza Vieja in Old Havana",
+    "alt": "Plaza Vieja in Old Havana"
+  }
+}

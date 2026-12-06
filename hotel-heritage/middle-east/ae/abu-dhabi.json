@@ -61,11 +61,33 @@
   "chapters": [
     {
       "title": "From watchtower to seat of government",
-      "text": "A watchtower made sense when the settlement could be watched from a single prominent point. The inner fort added a protected residential and administrative space. The outer palace, added in the twentieth century, shows the site’s more settled role as a home for the ruling family and a place to receive people. Qasr Al Hosn later served other government and archival functions, so the buildings held political life long after their defensive role had changed."
+      "text": "A watchtower made sense when the settlement could be watched from a single prominent point. The inner fort added a protected residential and administrative space. The outer palace, added in the twentieth century, shows the site’s more settled role as a home for the ruling family and a place to receive people. Qasr Al Hosn later served other government and archival functions, so the buildings held political life long after their defensive role had changed.",
+      "photo": {
+        "file": "abu-dhabi.jpg",
+        "w": 1133,
+        "h": 850,
+        "caption": "The white walls of Qasr Al Hosn, Abu Dhabi",
+        "alt": "The white walls of Qasr Al Hosn, Abu Dhabi",
+        "author": "Peturrunar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Qasr_al_Hosn_in_2019.jpg"
+      }
     },
     {
       "title": "Why the fort matters today",
-      "text": "The surrounding blocks grew far beyond the scale of the fort. Step back from the walls and look at the difference in height between the old complex and the newer city; inside, compare the compact court with the outward-facing scale of the waterfront hotel. The two landmarks describe different moments in the capital’s growth without requiring a long detour into modern towers."
+      "text": "The surrounding blocks grew far beyond the scale of the fort. Step back from the walls and look at the difference in height between the old complex and the newer city; inside, compare the compact court with the outward-facing scale of the waterfront hotel. The two landmarks describe different moments in the capital’s growth without requiring a long detour into modern towers.",
+      "photo": {
+        "file": "history-abu-dhabi-2.jpg",
+        "w": 960,
+        "h": 720,
+        "author": "Peturrunar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Qasr_al_Hosn_in_2019.jpg",
+        "caption": "Qasr Al Hosn",
+        "alt": "Qasr Al Hosn"
+      }
     }
   ],
   "explore": [
@@ -87,7 +109,7 @@
     {
       "section": "walk",
       "label": "Compare Abu Dhabi’s fort with the creekside architecture of Dubai",
-      "url": "/seo/hotels/middle-east/ae/Dubai.html"
+      "url": "/hotels/middle-east/ae/Dubai.html"
     }
   ]
 }
