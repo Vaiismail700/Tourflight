@@ -1,20 +1,10 @@
 {
   "city": "Dhaka",
   "summary": "Discover Mughal Dhaka, the old city's riverside palace and one of the capital's longest-established international hotels.",
-  "historyTitle": "From the Buriganga to Shahbag",
+  "historyTitle": "A Mughal fort and a Nawab’s palace",
   "history": [
-    "Old Dhaka still tells its story through courtyards, markets and streets that lead toward the Buriganga. Lalbagh Fort preserves a chapter of the Mughal city. Ahsan Manzil, with its pink facade near the river, introduces a different era and the history of the Dhaka Nawab family.",
+    "Start with the distance between Lalbagh Fort and the Buriganga. The fort recalls an era when Mughal governors gave the city a fortified seat. Near the river, Ahsan Manzil tells a later story about the Dhaka Nawabs and a city shaped by its waterfront. Looking at the mosque and tomb at Lalbagh before seeing the palace gives the old streets around them a clearer chronology.",
     "At the late-seventeenth-century Lalbagh Fort, the surviving buildings include a mosque, a hall and the tomb of Bibi Pari. They show how a Mughal palace-fort combined residence and ceremony within its walls. Ahsan Manzil then brings the story forward to the Dhaka Nawabs. The two sites are best given separate stops, with travel time between them."
-  ],
-  "places": [
-    [
-      "Lalbagh and the riverfront",
-      "Set aside one part of your visit for the fort and another for the palace. Allow extra time between them so your schedule can accommodate Old Dhaka traffic."
-    ],
-    [
-      "Shahbag",
-      "Use Shahbag as a base for central-city visits. It offers a different setting from the dense streets around the old river port."
-    ]
   ],
   "hotels": [
     {
@@ -25,6 +15,11 @@
           "Bangladesh Services Limited · InterContinental Dhaka",
           "https://bsl.portal.gov.bd/pages/static-pages/6922de1a933eb65569e1846c"
         ]
+      ],
+      "nearby": "Its Shahbag address suits time around the Bangladesh National Museum area. Plan transport for Lalbagh Fort and Ahsan Manzil and allow time to continue toward the Buriganga.",
+      "stops": [
+        "Shahbag museum area",
+        "Lalbagh Fort and Ahsan Manzil as a separate outing"
       ]
     }
   ],
@@ -36,6 +31,14 @@
     [
       "Architecture - Banglapedia",
       "https://en.banglapedia.org/index.php?title=Architecture"
+    ],
+    [
+      "Bangladesh Tourism Board · Ahsan Manzil",
+      "https://beautifulbangladesh.gov.bd/cat/heritage/3"
+    ],
+    [
+      "Banglapedia · Nawab family of Dhaka",
+      "https://en.banglapedia.org/index.php/Nawab_Family_of_Dhaka"
     ]
   ],
   "focus": "Lalbagh Fort, Ahsan Manzil & Historic Hotels",
@@ -50,5 +53,55 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Ahsan_Manzil-Front_View.jpg"
-  }
+  },
+  "walk": {
+    "title": "How to explore from Shahbag",
+    "text": "Give Lalbagh and Ahsan Manzil their own time, with a buffer for the journey between them. From Shahbag you can make a separate visit to the old centre and spend part of another day at the Bangladesh National Museum area. Setting out with one main destination at a time is easier than turning Old Dhaka into a tightly timed checklist."
+  },
+  "stay": {
+    "title": "Shahbag or Old Dhaka?",
+    "text": "Shahbag works for a stay that includes central Dhaka as well as one Old Dhaka outing. Choose a property closer to the river if you want to return to the historic streets several times. Check the street address and transport access rather than relying only on a broad Dhaka label."
+  },
+  "chapters": [
+    {
+      "title": "From fortified residence to riverfront palace",
+      "text": "Lalbagh’s surviving core belongs to a Mughal palace-fort begun in 1678. A mosque, the tomb associated with Bibi Pari and a hall survived within its walls. These buildings explain the fort’s role as a place of residence and ceremony as well as protection. Nearly two centuries later, the Dhaka Nawabs built Ahsan Manzil on the Buriganga site between 1859 and 1872. Its riverfront position reflects a later centre of influence in the same city."
+    },
+    {
+      "title": "What life at the river made possible",
+      "text": "Ahsan Manzil was both a family home and a place where the Nawabs met people and exercised influence. Seen from the riverside rather than only from the front gate, the site helps explain why an elite household chose that address. Today the two sites sit inside dense city streets. Give yourself time to observe how the route from the formal Mughal grounds to the river still passes through a working part of Dhaka."
+    }
+  ],
+  "explore": [
+    [
+      "Old Dhaka",
+      "Lalbagh Fort and Ahsan Manzil"
+    ],
+    [
+      "Shahbag",
+      "Bangladesh National Museum area"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-1",
+      "label": "Explore Ahsan Manzil with the Bangladesh Tourism Board",
+      "url": "https://beautifulbangladesh.gov.bd/cat/heritage/3"
+    },
+    {
+      "section": "walk",
+      "label": "Continue to Feni for historic ponds and roadside heritage",
+      "url": "/seo/hotels/asia/bd/Feni.html"
+    },
+    {
+      "section": "chapter-0",
+      "label": "Explore the architecture of Mughal forts in Banglapedia",
+      "url": "https://en.banglapedia.org/index.php?title=Architecture"
+    },
+    {
+      "section": "chapter-1",
+      "url": "/seo/hotels/history/ahsan-manzil/",
+      "label": "Read how Ahsan Manzil became the Nawabs’ riverfront palace"
+    }
+  ]
 }

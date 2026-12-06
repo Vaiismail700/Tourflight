@@ -1,20 +1,10 @@
 {
   "city": "Abu Dhabi",
   "summary": "Explore Qasr Al Hosn, the cultural district around it and the waterfront setting of Emirates Palace.",
-  "historyTitle": "Inside the capital's old fort",
+  "historyTitle": "Before Abu Dhabi became a capital",
   "history": [
-    "Qasr Al Hosn preserves an early chapter of Abu Dhabi in the centre of the modern capital. Its watchtower and fort complex reflect a period when controlling and protecting the shoreline mattered to the settlement's growth.",
+    "At Qasr Al Hosn the watchtower, inner fort and later palace record different stages of a settlement becoming a capital. Looking at their heights and the thickness of the walls makes clear why the fort first served protection and later housed a ruling family. The white fort survives amid the contemporary street grid, a reminder that the city’s political history began at a much smaller scale than the skyline suggests.",
     "The fort was built in stages. Experience Abu Dhabi dates the inner fort to 1795 and the outer palace to the period between 1939 and 1945. Seen together, the two sections show the change from defending a coastal settlement to housing a ruling household. Visit the fort before the palace hotel if you want to see those different periods in chronological order."
-  ],
-  "places": [
-    [
-      "Qasr Al Hosn",
-      "Set aside time for the fort and then see the surrounding cultural complex. The low white walls offer a very different view of the capital from the skyline along the Corniche."
-    ],
-    [
-      "Emirates Palace waterfront",
-      "Choose this end of the city for monumental architecture and a coastal setting, or stay nearer Qasr Al Hosn to spend more time around the fort."
-    ]
   ],
   "hotels": [
     {
@@ -25,6 +15,11 @@
           "Experience Abu Dhabi · Emirates Palace",
           "https://visitabudhabi.ae/en/things-to-do/culture/landmarks-and-architecture/emirates-palace"
         ]
+      ],
+      "nearby": "Its seafront location is well suited to a coastal stay and time at the palace itself. Make Qasr Al Hosn and the adjacent cultural district a separate outing to see the earlier buildings of the capital.",
+      "stops": [
+        "Emirates Palace waterfront",
+        "Qasr Al Hosn as a separate outing"
       ]
     }
   ],
@@ -36,6 +31,10 @@
     [
       "Experience Abu Dhabi · Emirates Palace",
       "https://visitabudhabi.ae/en/things-to-do/culture/landmarks-and-architecture/emirates-palace"
+    ],
+    [
+      "Qasr Al Hosn · The watchtower, fort and palace",
+      "https://qasralhosn.ae/en/discover"
     ]
   ],
   "focus": "Qasr Al Hosn & Emirates Palace",
@@ -50,5 +49,45 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Qasr_al_Hosn_in_2019.jpg"
-  }
+  },
+  "walk": {
+    "title": "From the fort to the waterfront",
+    "text": "Spend the first part of the day at Qasr Al Hosn and the Cultural Foundation beside it. Then head west toward the waterfront for the palace hotel and a walk in the Corniche area. These places belong to distinct periods of Abu Dhabi’s architecture and are easier to appreciate as two stops than one continuous walk."
+  },
+  "stay": {
+    "title": "Where to base your stay",
+    "text": "Choose central Abu Dhabi if you plan to return to the fort and cultural sites. The west end of the waterfront suits a slower visit centred on coastal architecture. Compare the actual route from your hotel to whichever area you want to use most."
+  },
+  "chapters": [
+    {
+      "title": "From watchtower to seat of government",
+      "text": "A watchtower made sense when the settlement could be watched from a single prominent point. The inner fort added a protected residential and administrative space. The outer palace, added in the twentieth century, shows the site’s more settled role as a home for the ruling family and a place to receive people. Qasr Al Hosn later served other government and archival functions, so the buildings held political life long after their defensive role had changed."
+    },
+    {
+      "title": "Why the fort matters today",
+      "text": "The surrounding blocks grew far beyond the scale of the fort. Step back from the walls and look at the difference in height between the old complex and the newer city; inside, compare the compact court with the outward-facing scale of the waterfront hotel. The two landmarks describe different moments in the capital’s growth without requiring a long detour into modern towers."
+    }
+  ],
+  "explore": [
+    [
+      "Central city",
+      "Qasr Al Hosn and Cultural Foundation"
+    ],
+    [
+      "Western waterfront",
+      "Corniche and Emirates Palace"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read Qasr Al Hosn’s account of the watchtower, fort and palace",
+      "url": "https://qasralhosn.ae/en/discover"
+    },
+    {
+      "section": "walk",
+      "label": "Compare Abu Dhabi’s fort with the creekside architecture of Dubai",
+      "url": "/seo/hotels/middle-east/ae/Dubai.html"
+    }
+  ]
 }

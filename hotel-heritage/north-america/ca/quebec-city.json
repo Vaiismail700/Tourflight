@@ -2,20 +2,10 @@
   "city": "Quebec, Quebec",
   "heading": "Québec City",
   "summary": "Walk the fortified streets of Old Québec and discover the railway-hotel history of Château Frontenac.",
-  "historyTitle": "Upper Town and the river below",
+  "historyTitle": "A fortified upper city over a working harbour",
   "history": [
-    "Old Québec's layout reflects a fortified city above the St Lawrence River. Its buildings record periods under French and British rule, with the position of the Upper Town explaining why the site's defences mattered.",
+    "Old Québec tells two histories at different heights. The Upper Town looks over the river from Cap Diamant, protected by ramparts and defensive works. Lower Town grew around the harbour and Place Royale. Château Frontenac eventually gave the upper skyline its hotel silhouette, making the difference between the two districts visible from across the river.",
     "Upper Town’s ramparts and citadel reflect its military position on Cap Diamant. Lower Town developed around the harbour and Place Royale, where the commercial side of the settlement is easier to read. Walking both areas makes the relation between defence and trade apparent. Consider the steep ground between them if you will be moving luggage on foot."
-  ],
-  "places": [
-    [
-      "Upper Town",
-      "Choose this part of the old city for the streets around the château and the river views from above the escarpment."
-    ],
-    [
-      "Lower Town",
-      "Allow time around the streets below the walls. If you will move between upper and lower areas with luggage, compare the walking routes before choosing a stay."
-    ]
   ],
   "hotels": [
     {
@@ -27,6 +17,11 @@
           "Fairmont Le Château Frontenac",
           "https://www.fairmont.com/en/hotels/quebec-city/fairmont-le-chateau-frontenac/story.html"
         ]
+      ],
+      "nearby": "The Upper Town setting puts the terrace, ramparts and river outlook close at hand. Plan the descent toward Place Royale separately if the slope matters to members of your group.",
+      "stops": [
+        "Château Frontenac terrace and ramparts",
+        "Place Royale via the descent"
       ]
     }
   ],
@@ -52,5 +47,45 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Frontenac_02.jpg"
-  }
+  },
+  "walk": {
+    "title": "From the château down to Place Royale",
+    "text": "Begin above the old city near the château and take in the river from the terrace. Then descend toward Place Royale to see the older commercial streets. Return by a route suited to your group and check the change in elevation when deciding which hotel entrance works best for luggage."
+  },
+  "stay": {
+    "title": "Upper Town or Lower Town?",
+    "text": "Choose Upper Town to stay beside the ramparts and the château. Lower Town suits a visit built around Place Royale and the old harbour streets. Base the choice on the slope and the trips you expect to make each day."
+  },
+  "chapters": [
+    {
+      "title": "A French colony turned British stronghold",
+      "text": "Québec was founded by Samuel de Champlain in 1608. Its elevated position over the St Lawrence helped protect access inland. The city later passed to British rule, and the defensive works remained important in the new colony. The buildings around the upper and lower streets preserve those overlapping European periods and make the fortifications more meaningful than a wall walked in isolation."
+    },
+    {
+      "title": "How the château fits the later city",
+      "text": "Château Frontenac opened in the railway-hotel era rather than the age that first built the city’s defences. Its position gives it a view over both the harbour and the streets around the ramparts. From the lower town, look back up at the skyline and distinguish the older military landscape from the hotel that later became its most visible building."
+    }
+  ],
+  "explore": [
+    [
+      "Upper Town",
+      "Château Frontenac and ramparts"
+    ],
+    [
+      "Lower Town",
+      "Place Royale and harbour"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Explore the historic district of Old Québec with UNESCO",
+      "url": "https://whc.unesco.org/en/list/300"
+    },
+    {
+      "section": "stay",
+      "label": "See another Canadian railway hotel in the Toronto guide",
+      "url": "/seo/hotels/north-america/ca/Toronto%2C%20Ontario.html"
+    }
+  ]
 }

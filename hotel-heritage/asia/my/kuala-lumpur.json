@@ -1,22 +1,29 @@
 {
   "city": "Kuala Lumpur",
   "summary": "Take in the Sultan Abdul Samad Building and the streets around Merdeka Square before choosing a central stay.",
-  "historyTitle": "The civic square and old city centre",
+  "historyTitle": "Two sides of an independence square",
   "history": [
-    "Merdeka Square's open ground gives the surrounding civic architecture room to be seen as a whole. Across it, the Sultan Abdul Samad Building is a useful starting point for understanding the administrative history of Kuala Lumpur and the architecture it left behind.",
+    "At Merdeka Square the open ground makes several periods of Kuala Lumpur visible in one view. The arches and domes of the Sultan Abdul Samad Building face a different architectural tradition across the square. Walk toward the older railway district to see how the city’s administrative role grew alongside travel and trade.",
     "The Sultan Abdul Samad Building and its clock tower were completed in 1897. Look at the arches and copper domes from the wide square before crossing to see them at closer range. On the other side, the Royal Selangor Club offers an architectural contrast. A short circuit around the square is enough to see why this area has remained a focus of civic life."
   ],
-  "places": [
-    [
-      "Merdeka Square",
-      "Walk the edge of the square to see the building from more than one angle and take in the relationship between the facades and the open space."
-    ],
-    [
-      "Central Kuala Lumpur",
-      "Use the square as one point in your itinerary and compare where you would stay for heritage walks with where you will spend the rest of the visit."
-    ]
+  "hotels": [
+    {
+      "listing": "The Majestic Hotel Kuala Lumpur Autograph Collection",
+      "name": "The Majestic Hotel Kuala Lumpur",
+      "story": "The original Majestic opened in 1932. Marriott identifies the Majestic Wing as the part of the property that houses the suites and rooms associated with the older hotel experience. Confirm the wing if that is what draws you to the property.",
+      "nearby": "Use the old railway station as a nearby point of reference and make a walk toward the Central Market and Merdeka Square.",
+      "sources": [
+        [
+          "Marriott · The Majestic Hotel Kuala Lumpur",
+          "https://www.marriott.com/en-us/hotels/kulak-the-majestic-hotel-kuala-lumpur-autograph-collection/overview/"
+        ]
+      ],
+      "stops": [
+        "Old railway station",
+        "Central Market and Merdeka Square"
+      ]
+    }
   ],
-  "hotels": [],
   "sources": [
     [
       "Malaysia Truly Asia - Sultan Abdul Samad Building: The History of Kuala Lumpur",
@@ -25,6 +32,10 @@
     [
       "Malaysia Truly Asia - Top Place to Visit in Kuala Lumpur",
       "https://www.malaysia.travel/explore/top-places-to-visit-in-kuala-lumpur"
+    ],
+    [
+      "Tourism Malaysia · The Sultan Abdul Samad Building",
+      "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=12"
     ]
   ],
   "focus": "Merdeka Square, Civic Architecture & Stays",
@@ -39,5 +50,45 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Sultan_Abdul_Building.jpg"
-  }
+  },
+  "walk": {
+    "title": "From the civic square to the railway district",
+    "text": "Start at Merdeka Square and look back at the clock tower before heading past the Central Market area toward the former railway station. Give the older station frontage time of its own. With both stops, the buildings read as parts of a city built around government, markets and transport."
+  },
+  "stay": {
+    "title": "Where to base your stay",
+    "text": "The Central Market area offers a base for walks toward the civic quarter. A property near the old railway station suits visitors who want more time around that cluster of buildings. Check the pedestrian approach from your hotel before choosing between them."
+  },
+  "chapters": [
+    {
+      "title": "A colonial government building and its civic setting",
+      "text": "The Sultan Abdul Samad Building, finished in 1897, housed offices of the British-era administration. The clock tower, domes and rows of arches give it a presence across the square that is easy to miss from the pavement immediately in front. The open ground also acquired a new meaning through later public events associated with independence. The same buildings and square therefore belong to more than one phase of civic life."
+    },
+    {
+      "title": "Why the railway district belongs in the walk",
+      "text": "The streets toward Central Market and the old railway station lead from administration to movement and trade. Take time to see how the scale changes between the wide ground at Merdeka Square and the approach to the station. The old Majestic Hotel makes sense within that second cluster, because accommodation developed beside a place where travellers were already arriving."
+    }
+  ],
+  "explore": [
+    [
+      "Civic quarter",
+      "Merdeka Square and Sultan Abdul Samad Building"
+    ],
+    [
+      "Railway district",
+      "Old railway station and Central Market approach"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Explore the Sultan Abdul Samad Building with Tourism Malaysia",
+      "url": "https://www.malaysia.travel/explore/sultan-abdul-samad-building"
+    },
+    {
+      "section": "stay",
+      "label": "Follow a second civic district itinerary in Singapore",
+      "url": "/seo/hotels/asia/sg/Singapore.html"
+    }
+  ]
 }

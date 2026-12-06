@@ -1,20 +1,10 @@
 {
   "city": "Buenos Aires",
   "summary": "Explore the civic and social history of Recoleta through its cemetery, avenues and the Alvear Palace.",
-  "historyTitle": "Recoleta's avenues and old meeting places",
+  "historyTitle": "A neighbourhood shaped by a church and an avenue",
   "history": [
-    "Recoleta's cemetery is a record of the people and families commemorated by Buenos Aires. Its passages and monuments reward a slow walk, while the streets outside offer a view of how a different part of the city took shape around its public spaces and hotels.",
+    "Recoleta Cemetery began on land beside the church of Nuestra Señora del Pilar. As the city’s first public cemetery, it became a place where prominent families recorded their history through monuments. A few streets away, Avenida Alvear shows a different expression of the same district’s prominence, through avenues, grand residences and the social life around its hotels.",
     "Recoleta’s cemetery began as the orchard of the adjoining Basílica Nuestra Señora del Pilar and opened as the city’s first public cemetery in 1822. The church and cemetery explain a chapter of Recoleta distinct from the hotel culture of Avenida Alvear. Visit the two parts of the district on the same walk and give each enough time to make sense on its own."
-  ],
-  "places": [
-    [
-      "Recoleta Cemetery",
-      "Set aside an unhurried visit to the monuments and sculpture. The cemetery is an architectural destination in its own right."
-    ],
-    [
-      "Avenida Alvear",
-      "Choose a base around the avenue if you want to explore Recoleta on foot and visit its historic addresses over more than one outing."
-    ]
   ],
   "hotels": [
     {
@@ -26,6 +16,11 @@
           "Alvear Palace Hotel, Lobby Bar",
           "https://www.alvearpalace.com/en/restaurants-bars/lobby-bar/"
         ]
+      ],
+      "nearby": "Its Avenida Alvear address suits a walk to the church square and the cemetery. The route illustrates different chapters of Recoleta in one district.",
+      "stops": [
+        "Avenida Alvear",
+        "Pilar church square and Recoleta Cemetery"
       ]
     }
   ],
@@ -41,6 +36,10 @@
     [
       "Recoleta Cemetery | Official English Website for the City of Buenos Aires",
       "https://turismo.buenosaires.gob.ar/en/otros-establecimientos/recoleta-cemetery"
+    ],
+    [
+      "Buenos Aires Tourism · Recoleta heritage guide",
+      "https://turismo.buenosaires.gob.ar/sites/turismo/files/751%20-%20Guia%20de%20Patrimonio_Parte%204.pdf#page=56"
     ]
   ],
   "focus": "Recoleta, Avenida Alvear & Alvear Palace",
@@ -55,5 +54,45 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_Avenida_Alvear_-_20090104-r.jpg"
-  }
+  },
+  "walk": {
+    "title": "Start at the cemetery, finish on the avenue",
+    "text": "Give the cemetery and the church square time before continuing toward Avenida Alvear. The change from narrow passages to wider streets is part of the experience. Stop outside one or two historic addresses rather than treating the avenue simply as a route back to the hotel."
+  },
+  "stay": {
+    "title": "Where to base your stay",
+    "text": "A stay in Recoleta suits visitors who want to return to these streets more than once and spend time around the cemetery and nearby museums. If other districts dominate your plans, compare travel from Recoleta before booking. The hotel’s position on the avenue is most useful when the local walks are part of the trip."
+  },
+  "chapters": [
+    {
+      "title": "The land before the avenue",
+      "text": "The cemetery site once belonged to the religious complex of Nuestra Señora del Pilar. In 1822 it became the city’s first public cemetery. Its later monuments record the way public commemoration changed as Buenos Aires grew. The former convent nearby later became a cultural centre, another example of the same land being reused within an increasingly urban district."
+    },
+    {
+      "title": "Why Avenida Alvear feels different",
+      "text": "The narrower paths inside the cemetery serve a purpose different from the broad streets leading toward the Alvear Palace. The avenue and the hotel grew within the later social history of the district. A walk that begins at the church square and finishes at the avenue gives time to see both, and helps explain why Recoleta is remembered for more than one kind of architecture."
+    }
+  ],
+  "explore": [
+    [
+      "Recoleta",
+      "Recoleta Cemetery and the Pilar church square"
+    ],
+    [
+      "Avenida Alvear",
+      "Historic hotels and residences"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Explore Recoleta Cemetery with Buenos Aires Tourism",
+      "url": "https://turismo.buenosaires.gob.ar/en/otros-establecimientos/recoleta-cemetery"
+    },
+    {
+      "section": "walk",
+      "label": "Compare another walk through historic squares and streets in Lisbon",
+      "url": "/seo/hotels/europe/pt/Lisbon.html"
+    }
+  ]
 }

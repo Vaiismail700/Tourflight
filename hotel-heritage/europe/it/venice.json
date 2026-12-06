@@ -1,0 +1,85 @@
+{
+  "city": "Venice",
+  "summary": "Read Venice’s lagoon history through its canals and buildings, then choose a base for the places you want to see before the crowds arrive.",
+  "focus": "Rialto, San Marco & The Gritti Palace",
+  "historyTitle": "A city whose streets were never only roads",
+  "history": [
+    "At Rialto, boats and pedestrians use different levels of the same place. The Grand Canal carries movement through the city, while the bridge joins narrow streets and historic market activity. The arrangement helps explain what Venice had to solve as a settlement spread over islands rather than on a single piece of land."
+  ],
+  "chapters": [
+    {
+      "title": "From lagoon settlements to maritime influence",
+      "text": "Venice’s origins lie in settlements in the lagoon formed from the early medieval period. As the city grew into a maritime power, links with trading partners helped support public buildings, churches and private palaces. The lagoon was both a protective setting and a route outward. That combination explains why waterfront façades could be just as important as their land entrances."
+    },
+    {
+      "title": "Public power and private wealth",
+      "text": "San Marco represents public and religious power on a monumental scale. Rialto gives a more commercial view of the same city. On the Grand Canal, private residences such as the palace that became The Gritti help put mercantile and political wealth into a domestic setting. See the canal fronts from the water and the lanes around those same buildings from land."
+    }
+  ],
+  "walk": {
+    "title": "A canal ride and two measured walks",
+    "text": "Begin near Rialto and leave time for the market area and approaches to the bridge. Use a vaporetto trip to see the Grand Canal’s building fronts; choose another stretch of the day for San Marco and the lanes around La Fenice. Time spent walking between these places is useful, but plan for the slower movement that luggage and crowded bridges can bring."
+  },
+  "stay": {
+    "title": "San Marco or another district?",
+    "text": "A base near San Marco works for early returns to its main sights. Another district may suit a quieter evening or a trip focused on other neighbourhoods. Compare the number of bridges and nearest boat stop as well as the usual hotel photographs."
+  },
+  "hotels": [
+    {
+      "listing": "The Gritti Palace A Luxury Collection Hotel",
+      "name": "The Gritti Palace",
+      "story": "The palace on the Grand Canal dates to 1475. Its adaptation into a hotel allows a visitor to see a property conceived as a substantial private residence rather than a modern purpose-built accommodation block. Its canal frontage still puts the route by water at the centre of the experience.",
+      "nearby": "Walk toward La Fenice and San Marco. Use the canal for a separate look at Rialto and the wider setting from which the residence gained its significance.",
+      "sources": [
+        [
+          "Marriott · The Gritti Palace",
+          "https://www.marriott.com/en-us/hotels/vcegl-the-gritti-palace-a-luxury-collection-hotel-venice/overview/"
+        ]
+      ],
+      "stops": [
+        "La Fenice and Piazza San Marco",
+        "Rialto by the Grand Canal"
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Venice and its Lagoon",
+      "https://whc.unesco.org/en/list/394"
+    ]
+  ],
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "venice.jpg",
+    "w": 1200,
+    "h": 800,
+    "caption": "The Rialto Bridge over the Grand Canal",
+    "alt": "The Rialto Bridge over the Grand Canal",
+    "author": "kallerna",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rialto_2025_4.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "explore": [
+    [
+      "Rialto",
+      "Bridge and market"
+    ],
+    [
+      "San Marco district",
+      "Piazza San Marco and La Fenice"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read UNESCO’s account of Venice and its lagoon",
+      "url": "https://whc.unesco.org/en/list/394"
+    },
+    {
+      "section": "walk",
+      "label": "Compare Venice’s Grand Canal with the planned canal ring of Amsterdam",
+      "url": "/seo/hotels/europe/nl/Amsterdam.html"
+    }
+  ]
+}

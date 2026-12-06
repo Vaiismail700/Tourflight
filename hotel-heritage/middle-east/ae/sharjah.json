@@ -1,20 +1,10 @@
 {
   "city": "Sharjah",
   "summary": "Visit the souk lanes and former residences at the Heart of Sharjah, where a heritage hotel occupies restored houses.",
-  "historyTitle": "The houses of old Sharjah",
+  "historyTitle": "How the merchant houses tell the story",
   "history": [
-    "The Heart of Sharjah brings shops, meeting places and old homes together at a walkable scale. The area around Souk Al Arsa offers a close look at the courtyard and street patterns of the historic commercial quarter.",
+    "The Heart of Sharjah was built at the scale of an everyday walk. From Souk Al Arsa a short lane can lead straight to an old home, a courtyard or a majlis. This closeness helps explain how merchants and their families lived near their work. Begin at the Sharjah Heritage Museum and look at how the rooms in its restored merchant house were arranged around domestic life.",
     "Across from Souk Al Arsa, the Sharjah Heritage Museum occupies a restored pearl merchant’s house. Its domestic scale puts the surrounding market in context: commerce enriched households whose rooms, courtyards and meeting places were close to the trading streets. The museum’s collections also introduce customs and everyday life that a walk past the façades alone would miss."
-  ],
-  "places": [
-    [
-      "Souk Al Arsa",
-      "Begin in the covered market lanes before continuing to the nearby houses and cultural spaces."
-    ],
-    [
-      "Majlis Al Midfa",
-      "Look for the historic meeting place behind the souk. Visit Sharjah identifies its round wind tower as a distinctive feature of the old quarter."
-    ]
   ],
   "hotels": [
     {
@@ -29,6 +19,11 @@
           "GHM Announces The Chedi Al Bait’s New Wing: Bait Khalid bin Ibrahim at The Serai Wing - GHM Hotels",
           "https://www.ghmhotels.com/en/news/ghm-announces-the-chedi-al-baits-new-wing-bait-khalid-bin-ibrahim-at-the-serai-wing/"
         ]
+      ],
+      "nearby": "The site puts you beside Souk Al Arsa and the museum area. The Majlis Al Midfa is within the hotel complex. Ask which house your room is in if the building history matters to your choice.",
+      "stops": [
+        "Souk Al Arsa",
+        "Majlis Al Midfa and the Heritage Museum"
       ]
     }
   ],
@@ -40,6 +35,10 @@
     [
       "Visit Sharjah · Sharjah Heritage Museum",
       "https://www.visitsharjah.com/en/activities/heritage/sharjah-heritage-museum/"
+    ],
+    [
+      "Sharjah Museums Authority · Bait Al Naboodah",
+      "https://sharjahmuseums.ae/en-US/museums/bait-al-naboodah"
     ]
   ],
   "focus": "Souk Al Arsa & The Chedi Al Bait",
@@ -54,5 +53,45 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Sharjah_Fort_(Al_Hisn).JPG"
-  }
+  },
+  "walk": {
+    "title": "A circuit around Souk Al Arsa",
+    "text": "Pair the souk with the museum opposite it. Continue toward Majlis Al Midfa and look up at its round wind tower. As you go, compare the covered lanes used for trade with the more enclosed space of the house and majlis. Each building makes more sense when you see how close it is to the others."
+  },
+  "stay": {
+    "title": "Where to base your stay",
+    "text": "A stay in the Heart of Sharjah lets you return to the old quarter between outings. A stay elsewhere in the city can suit a broader itinerary, but check how you will reach Souk Al Arsa before booking. For the historic houses themselves, check which part of The Chedi Al Bait your room is in."
+  },
+  "chapters": [
+    {
+      "title": "Pearling wealth inside one house",
+      "text": "Bait Al Naboodah was built in 1845 for a Sharjah pearl merchant’s household. The pearl trade connected merchants to people working on the water and to distant buyers, but a visit to the house makes that economy easier to see at street level. The rooms and courtyard show where money from trade was put to use, and the proximity to the market indicates how closely work and domestic life were tied."
+    },
+    {
+      "title": "Houses, guests and the market",
+      "text": "The majlis served a different purpose from family rooms. A merchant or household could receive guests in a defined space, close to the lanes through which people moved between the market and the harbour. Looking for the entrances and transitions between these spaces makes the old quarter readable even from outside. Inside the Heritage Museum, use the objects to fill in the practical details behind the restored walls."
+    }
+  ],
+  "explore": [
+    [
+      "Heart of Sharjah",
+      "Souk Al Arsa and Heritage Museum"
+    ],
+    [
+      "Old residences",
+      "Majlis Al Midfa and restored houses"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Explore Bait Al Naboodah with Museum With No Frontiers",
+      "url": "https://sharinghistory.museumwnf.org/database_item.php?id=monument%3BAWE%3Bua%3B1%3Ben"
+    },
+    {
+      "section": "walk",
+      "label": "Compare the old market and creekside houses of Dubai",
+      "url": "/seo/hotels/middle-east/ae/Dubai.html"
+    }
+  ]
 }

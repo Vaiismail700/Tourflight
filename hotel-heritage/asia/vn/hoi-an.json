@@ -1,0 +1,89 @@
+{
+  "city": "Hoi An",
+  "summary": "Follow Hoi An’s history as a port, see what survives in its shop houses and choose between an old-town, riverside or coastal stay.",
+  "focus": "The Thu Bon River, Merchant Houses & Riverside Stays",
+  "historyTitle": "A trading town on a river",
+  "history": [
+    "Hoi An’s old streets make more sense from the Thu Bon River. Merchants and goods arrived by water, and shops, assembly halls and houses developed within reach of the landings. The town now draws visitors from the road as much as from the water, but its river-facing layout still explains where people worked and why the commercial streets took shape there."
+  ],
+  "chapters": [
+    {
+      "title": "The international port",
+      "text": "From the fifteenth through the nineteenth century, Hoi An was a centre for trade with neighbouring Asian countries and more distant networks. Merchants who spent time in the town brought architectural and communal traditions with them. The town’s shop houses, neighbourhood halls and covered bridge are read most clearly as settings for trade and settlement. Look at how a building’s narrow frontage conceals a longer space behind it."
+    },
+    {
+      "title": "What survived the change in trade",
+      "text": "The commercial regime that produced the old town did not remain in place forever. The surviving public and domestic buildings now sit alongside everyday shops and visitor services. The old riverfront and repeated building forms help the town retain its overall shape. A quiet morning visit makes it easier to see that pattern before the evening boat traffic and lights become the main attraction."
+    }
+  ],
+  "walk": {
+    "title": "How to make the old town a real visit",
+    "text": "Start with a riverside walk and then go into the lanes around the covered bridge. Pick one merchant house and one assembly hall to visit if they are open, so you see spaces built for private work and public community life. Return toward the river later to see how it changes as people come out in the evening."
+  },
+  "stay": {
+    "title": "Old town, river or coast?",
+    "text": "Stay beside the old town if repeated walks are your main reason for coming. A riverside hotel outside the busiest lanes suits guests who want access to the town with some distance from its crowds. Make a separate coast outing for a beach visit."
+  },
+  "hotels": [
+    {
+      "listing": "Anantara Hoi An Resort",
+      "name": "Anantara Hoi An Resort",
+      "story": "The resort sits along the Thu Bon just outside the older core. Its buildings give you a contemporary stay in a river setting where the geography of the trading town is still visible. The location suits visitors who want to learn how water connects the different parts of Hoi An.",
+      "nearby": "Walk along the river toward the merchant streets. If you also want beach time, plan that as a separate outing rather than expecting a coastal stay from this address.",
+      "sources": [
+        [
+          "Anantara · Hoi An resort factsheet",
+          "https://www.anantara.com/uploads/minor/anantara/documents/anantara-hoi-an-resort/hotel-info/anantara_hoi-an_resort_resort_factsheet_2026.pdf#page=2"
+        ]
+      ],
+      "stops": [
+        "Thu Bon River",
+        "Old Town merchant streets"
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Hoi An Ancient Town",
+      "https://whc.unesco.org/en/list/948"
+    ]
+  ],
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "hoi-an.jpg",
+    "w": 1200,
+    "h": 797,
+    "caption": "Historic buildings on Hoi An’s Thu Bon riverfront",
+    "alt": "Historic buildings on Hoi An’s Thu Bon riverfront",
+    "author": "Dennis G. Jarvis",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Waterfront_of_Hoi_An_on_the_Thu_Bon_River.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "explore": [
+    [
+      "Ancient Town",
+      "Merchant houses and covered bridge"
+    ],
+    [
+      "Waterfront",
+      "Thu Bon River"
+    ],
+    [
+      "Coast",
+      "An Bang area"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read UNESCO’s history of the Hoi An trading port",
+      "url": "https://whc.unesco.org/en/list/948"
+    },
+    {
+      "section": "walk",
+      "label": "Read Hanoi’s guide to merchant streets and public buildings",
+      "url": "/seo/hotels/asia/vn/Hanoi.html"
+    }
+  ]
+}

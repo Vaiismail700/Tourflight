@@ -1,0 +1,86 @@
+{
+  "city": "Toronto, Ontario",
+  "heading": "Toronto",
+  "summary": "Walk Toronto’s old market and industrial streets, then discover the railway hotel across from Union Station.",
+  "focus": "Old Town, Union Station & Fairmont Royal York",
+  "historyTitle": "The railway brought a new front door",
+  "history": [
+    "Stand outside Union Station and look at the scale of the buildings facing Front Street. This was a place where many visitors first met the city. Farther east, the market streets and former distillery buildings tell older, related stories about the goods that moved through a settlement on the shore of Lake Ontario."
+  ],
+  "chapters": [
+    {
+      "title": "The market and the industrial east",
+      "text": "The old town developed a network of markets and commercial streets near the waterfront. Gooderham & Worts occupied land in the district now known for its preserved distillery buildings from the nineteenth century. The large brick structures were arranged for work and storage. Their reuse for shops and other activities can be understood by looking at the former service spaces as well as the streets that now draw visitors."
+    },
+    {
+      "title": "The hotel and the railway boom",
+      "text": "The Royal York opened in 1929, during the era when Canadian railway companies built imposing places for travellers to stay. Its position across from the station made the hotel and the rail journey part of the same experience. This later district gives a useful contrast to the Market and Distillery districts, where much of what survives recalls commerce and production rather than long-distance arrivals."
+    }
+  ],
+  "walk": {
+    "title": "Follow Front Street in stages",
+    "text": "Begin around Union Station and the hotel, then continue east toward the St Lawrence Market area. Give the Distillery District a separate stop if you want time to walk its factory lanes. If the weather is poor, shorten the outdoor route rather than trying to see all three clusters on one circuit."
+  },
+  "stay": {
+    "title": "Union Station or a base farther east?",
+    "text": "A location near Union Station suits passengers arriving by train or splitting time across downtown. A property nearer the market is a better fit for repeated walks through the old town. Check the walk you will want at the end of the day before opting for one address over the other."
+  },
+  "hotels": [
+    {
+      "listing": "Fairmont Royal York",
+      "name": "Fairmont Royal York",
+      "story": "The hotel has stood opposite Union Station since 1929. Its size reflects the railway age and the expectations of passengers arriving for business or onward travel. Stay here to see how the hotel’s place in the city still depends on the transport network outside.",
+      "nearby": "Use the address for the station and Front Street. Continue east toward the market and later to the Distillery District to see what the railway-front hotel adds to the wider story.",
+      "sources": [
+        [
+          "Fairmont · Royal York and the railway",
+          "https://www.fairmont.com/en/destinations/americas/canada/ontario/toronto.html"
+        ]
+      ],
+      "stops": [
+        "Union Station",
+        "St Lawrence Market and Distillery District"
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "City of Toronto · Distillery District heritage study",
+      "https://www.toronto.ca/legdocs/mmis/2016/pb/bgrd/backgroundfile-98818.pdf#page=22"
+    ]
+  ],
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "toronto.jpg",
+    "w": 1200,
+    "h": 836,
+    "caption": "Union Station on Front Street in Toronto",
+    "alt": "Union Station on Front Street in Toronto",
+    "author": "Wladyslaw",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Toronto_-_ON_-_Union_Station.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "explore": [
+    [
+      "Railway district",
+      "Union Station and Royal York"
+    ],
+    [
+      "Old Town",
+      "St Lawrence Market and Distillery District"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read Toronto’s heritage study of the Distillery District",
+      "url": "https://www.toronto.ca/legdocs/mmis/2016/pb/bgrd/backgroundfile-98818.pdf#page=22"
+    },
+    {
+      "section": "stay",
+      "label": "Compare the railway-hotel setting of Château Frontenac in Québec City",
+      "url": "/seo/hotels/north-america/ca/Quebec%2C%20Quebec.html"
+    }
+  ]
+}

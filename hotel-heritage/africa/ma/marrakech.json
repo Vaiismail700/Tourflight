@@ -1,20 +1,10 @@
 {
   "city": "Marrakech",
   "summary": "Use the medina, Jemaa el-Fna and La Mamounia to explore two sides of Marrakech's historic centre.",
-  "historyTitle": "Medina lanes and garden walls",
+  "historyTitle": "From the minaret to the market lanes",
   "history": [
-    "Marrakech's medina preserves the relationship between market streets, monuments and residential courtyards. A stay close to the old core puts much of that heritage at walking distance, although the last part of the route may run through narrow lanes.",
+    "The Koutoubia minaret makes a useful first point of orientation in Marrakech. It recalls the Almohad era, when the city was a political capital. The market streets, later monuments and residential lanes around it show how the medina kept developing. La Mamounia’s enclosed grounds tell a quieter story from the same edge of the old city, within reach of the bustle around Jemaa el-Fna.",
     "The Almoravids founded Marrakech in the late eleventh century, and the city later served as an Almohad capital. The Koutoubia minaret marks that part of its history on the skyline. The Saadian Tombs and other later monuments show that the medina changed across many reigns. Use a landmark like the minaret to orient yourself before exploring the narrower residential and market streets."
-  ],
-  "places": [
-    [
-      "Jemaa el-Fna and the medina",
-      "Use the square as an orientation point before heading into the lanes. Ask your accommodation where a car can stop if you have luggage."
-    ],
-    [
-      "Medina edge",
-      "Properties around the edge of the old centre can suit a visit split between the medina and longer trips outside it."
-    ]
   ],
   "hotels": [
     {
@@ -25,6 +15,11 @@
           "La Mamounia, the soul of a magical place in images and words",
           "https://mamounia.com/en/magazine/mamounia-soul-magical-place-images-words.html"
         ]
+      ],
+      "nearby": "The hotel’s gardens give you a quiet starting point at the edge of the medina. Walk toward the Koutoubia and then Jemaa el-Fna to see the contrast with the public streets.",
+      "stops": [
+        "Koutoubia Mosque",
+        "Jemaa el-Fna"
       ]
     }
   ],
@@ -50,5 +45,45 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Djemaa_el_Fna.jpg"
-  }
+  },
+  "walk": {
+    "title": "A first circuit along the medina edge",
+    "text": "See the Koutoubia area before continuing toward Jemaa el-Fna and the lanes that branch from it. Set aside time for a different part of the medina on your second outing, perhaps around the Saadian Tombs. Ask about taxi drop-off points if you plan to stay deep inside the lanes."
+  },
+  "stay": {
+    "title": "Medina lanes or a garden hotel?",
+    "text": "Choose a stay inside the medina to walk out into the markets and residential lanes. A property near its edge may be simpler for luggage and onward trips. You can still return to the old centre on foot from a well-placed edge hotel."
+  },
+  "chapters": [
+    {
+      "title": "The dynasties that changed the medina",
+      "text": "The Almoravids founded Marrakech around 1070–72. Their successors, the Almohads, made it a capital and left monumental architecture including the Koutoubia Mosque. Later dynasties added buildings such as those around the Saadian Tombs. As you move through the medina, think of the streets as spaces reused by successive generations rather than the setting of a single dynasty."
+    },
+    {
+      "title": "Why the minaret and the market read together",
+      "text": "The Koutoubia is easy to use as a point of orientation from open ground. From Jemaa el-Fna, the lanes lead inward to places whose entrances are much less visible at a distance. Walking between the two shows how monumental and everyday parts of the city occupy the same area. Before choosing a stay, check where cars can stop if the final part of the route goes through narrow streets."
+    }
+  ],
+  "explore": [
+    [
+      "Medina edge",
+      "Koutoubia Mosque"
+    ],
+    [
+      "Old town",
+      "Jemaa el-Fna and the Saadian Tombs"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read the UNESCO history of the Marrakech medina",
+      "url": "https://whc.unesco.org/en/list/331/"
+    },
+    {
+      "section": "stay",
+      "label": "Explore another historic market quarter in Sharjah",
+      "url": "/seo/hotels/middle-east/ae/Sharjah.html"
+    }
+  ]
 }

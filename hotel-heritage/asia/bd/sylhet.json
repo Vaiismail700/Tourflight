@@ -1,22 +1,28 @@
 {
   "city": "Sylhet",
   "summary": "Visit the Shah Jalal shrine in the city and the Malnichhara tea landscape beyond the central streets.",
-  "historyTitle": "Pilgrimage and tea country",
+  "historyTitle": "A shrine city at the edge of tea country",
   "history": [
-    "Sylhet’s setting brings two distinct parts of northeastern Bangladesh into view. The shrine of Shah Jalal is a living pilgrimage site in the city, while tea gardens in the surrounding hills reflect the region’s other long-established identity.",
+    "In central Sylhet, the shrine of Shah Jalal is woven into the life of the city. Devotees visit it throughout the year, and the roads around it have their own pace. The landscape changes again on the way to the tea gardens. Malnichhara makes a good second chapter for a visitor who wants to see the region beyond the centre.",
     "In central Sylhet, the shrine is a place of pilgrimage that still draws devotees. Make room for their use of the site and any visiting instructions. The tea landscape belongs to a separate outing. Malnichhara is listed by Sylhet Sadar as a visitor site, and the approach toward the estate lets you see a greener side of the district beyond the central streets."
   ],
-  "places": [
-    [
-      "Shah Jalal shrine",
-      "Choose a central stay if this is the main reason for your visit. Allow time for the lanes and transport around the shrine."
-    ],
-    [
-      "Malnichhara",
-      "Plan a separate outing toward the tea landscape. Check where visitors can enter before travelling from your hotel."
-    ]
+  "hotels": [
+    {
+      "listing": "Grand Sylhet Hotel & Resort",
+      "story": "This is an airport-road base at Boroshala, Khadimnagar. Its location is the reason to consider it if you are arriving late, departing early or want to start from outside the dense centre.",
+      "nearby": "Set aside a trip into the shrine district. Check the route to Malnichhara separately if tea country is your priority.",
+      "sources": [
+        [
+          "Visit Sylhet · Hotel location",
+          "https://visitsylhet.bd/en/stays/grand-sylhet-hotel-resort-khadimnagar"
+        ]
+      ],
+      "stops": [
+        "Shah Jalal shrine as a city outing",
+        "Malnichhara as a separate outing"
+      ]
+    }
   ],
-  "hotels": [],
   "sources": [
     [
       "Beautiful Bangladesh · Shrine of Shah Jalal",
@@ -25,6 +31,14 @@
     [
       "Sylhet Sadar · Visitor sites",
       "https://sylhetsadar.sylhet.gov.bd/pages/tourist-spot"
+    ],
+    [
+      "Banglapedia · Burhanuddin and the conquest of Sylhet",
+      "https://en.banglapedia.org/index.php?title=Burhanuddin_%28R%29"
+    ],
+    [
+      "Bangladesh Tourism Board · History of Sylhet",
+      "https://www.beautifulbangladesh.gov.bd/district/sylhet"
     ]
   ],
   "focus": "Shah Jalal’s Shrine, Tea Gardens & Stays",
@@ -39,5 +53,45 @@
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Tea_garden_in_Sylhet_(40349163252).jpg"
-  }
+  },
+  "walk": {
+    "title": "An old city outing and a greener one",
+    "text": "Visit the shrine district first and follow any directions for access or dress at the site. Plan the Malnichhara outing separately, with the estate’s access rules in mind. The drive out of central Sylhet is itself a way to see how the city meets the surrounding landscape."
+  },
+  "stay": {
+    "title": "Central Sylhet or the airport road?",
+    "text": "Choose central Sylhet if the shrine and city visits are the focus. The airport road can be practical for a late arrival or a trip oriented towards the outskirts. Compare where you plan to spend the mornings before choosing between them."
+  },
+  "chapters": [
+    {
+      "title": "What the shrine represents",
+      "text": "Shah Jalal is associated with the early fourteenth-century establishment of Muslim rule in Sylhet. The shrine remains a place of devotion, so its importance is visible in the visitors who come as much as in the buildings. Sylhet’s later administrative history took it into Assam in the nineteenth century, before being reorganised again in 1947. The shrine’s role in the city crosses those changes."
+    },
+    {
+      "title": "Why tea belongs in the same visit",
+      "text": "The area beyond the city grew into a landscape of plantations as well as market settlements. Malnichhara is a way to see that history where the rows of tea and the slopes are still part of the working estate. Treat the estate and shrine districts as separate places with their own visiting arrangements. Together they explain why Sylhet is associated both with a religious centre and with the tea country around it."
+    }
+  ],
+  "explore": [
+    [
+      "Central Sylhet",
+      "Shah Jalal shrine"
+    ],
+    [
+      "Sylhet Sadar",
+      "Malnichhara tea estate"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read the visitor guide to the Shah Jalal shrine",
+      "url": "https://beautifulbangladesh.gov.bd/cat/landmarks/126"
+    },
+    {
+      "section": "walk",
+      "label": "Plan a separate visit to Dhaka’s historic city",
+      "url": "/seo/hotels/asia/bd/Dhaka.html"
+    }
+  ]
 }

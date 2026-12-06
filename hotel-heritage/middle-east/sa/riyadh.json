@@ -1,22 +1,28 @@
 {
   "city": "Riyadh",
   "summary": "Explore central Riyadh around Al Masmak and set aside a separate visit for the historic At-Turaif district.",
-  "historyTitle": "From central Riyadh to the mudbrick palaces of Diriyah",
+  "historyTitle": "A fort in the city, a capital above the valley",
   "history": [
-    "The story of Riyadh and its surroundings can be read in two separate settings. Al Masmak anchors a visit in the capital, while At-Turaif looks out over the oasis landscape at Diriyah and preserves the earthen building traditions of the region.",
+    "Al Masmak gives central Riyadh a historical anchor. At At-Turaif in Diriyah, the story opens out across a ridge above Wadi Hanifah, where mud-brick palaces and lanes formed the seat of the first Saudi state. Seeing both sites helps distinguish the history of a fort in Riyadh from the earlier regional centre on the edge of today’s metropolitan area.",
     "At-Turaif was the seat of the first Saudi state. Its mud-brick palaces and houses follow the slope and ridges above Wadi Hanifah, giving the district a profile quite unlike the broad streets of modern Riyadh. Salwa Palace is a good point from which to understand the scale of the old seat of government. Allow enough time to see the surrounding lanes as well."
   ],
-  "places": [
-    [
-      "Al Masmak",
-      "Use this fort as a landmark for a central Riyadh itinerary. Compare where you will stay with your other plans in the city."
-    ],
-    [
-      "At-Turaif, Diriyah",
-      "Set aside its own part of the day. Take time to see how the palace and settlement structures follow the terrain above the wadi."
-    ]
+  "hotels": [
+    {
+      "listing": "InterContinental Riyadh",
+      "story": "IHG lists the hotel as an option for travel to the National Museum. It can suit a trip divided between the capital’s museum district and a separate heritage outing to Diriyah.",
+      "nearby": "Pair the National Museum area with Al Masmak on the city itinerary. Plan a separate journey to At-Turaif from the hotel.",
+      "sources": [
+        [
+          "IHG · InterContinental Riyadh and the National Museum district",
+          "https://www.ihg.com/riyadh-saudi-arabia/hotels-near-national-museum"
+        ]
+      ],
+      "stops": [
+        "National Museum and Al Masmak",
+        "At-Turaif as a separate outing"
+      ]
+    }
   ],
-  "hotels": [],
   "sources": [
     [
       "Visit Saudi · Riyadh and Diriyah sights",
@@ -43,5 +49,45 @@
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Masmak_Fort_(12753717253).jpg"
-  }
+  },
+  "walk": {
+    "title": "One central outing and one in Diriyah",
+    "text": "Start with Al Masmak and leave enough time for the older streets around it. Visit Diriyah on a separate outing. At At-Turaif, look from Salwa Palace toward the valley to see how the terrain guided the layout. Check the route and admission arrangements for each visit."
+  },
+  "stay": {
+    "title": "Where to base your stay",
+    "text": "A central hotel works if you will split your visit between historic Riyadh and newer districts. If At-Turaif is your priority, compare transfer times from your hotel rather than assuming the word Riyadh on an address places you next to the site."
+  },
+  "chapters": [
+    {
+      "title": "Why At-Turaif looks over a valley",
+      "text": "At-Turaif was the seat of the First Saudi State, which lasted from 1727 to 1818. Salwa Palace and the nearby buildings were set on a rise above Wadi Hanifah. Mud brick was used at a large scale, while the ridge set the limits of the streets and courts. Seen from opposite the district, the terrain explains why the site could serve as both a seat of government and a community of houses."
+    },
+    {
+      "title": "Why Riyadh and Diriyah tell different stories",
+      "text": "Al Masmak sits within the capital’s older centre and gives visitors a place to begin a separate account of Riyadh. The valley setting in Diriyah belongs to the earlier state. A day that gives both sites their own time makes the relationship easier to understand. Walk the streets around the fort before comparing their scale with the longer approaches and open ground around At-Turaif."
+    }
+  ],
+  "explore": [
+    [
+      "Central Riyadh",
+      "Al Masmak and the National Museum"
+    ],
+    [
+      "Diriyah",
+      "At-Turaif and Salwa Palace"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Explore the official At-Turaif history and visitor guide",
+      "url": "https://www.diriyah.sa/en/at-turaif"
+    },
+    {
+      "section": "walk",
+      "label": "Compare Riyadh’s inland heritage with the old port streets of Jeddah",
+      "url": "/seo/hotels/middle-east/sa/Jeddah.html"
+    }
+  ]
 }

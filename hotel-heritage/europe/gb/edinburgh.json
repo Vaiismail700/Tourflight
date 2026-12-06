@@ -1,0 +1,89 @@
+{
+  "city": "Edinburgh",
+  "summary": "Understand the two historic halves of Edinburgh and choose a hotel base for the castle ridge, Princes Street or the Georgian New Town.",
+  "focus": "The Royal Mile, New Town & The Balmoral",
+  "historyTitle": "A medieval ridge beside a Georgian plan",
+  "history": [
+    "From Princes Street, the Old Town appears in profile across a lower landscape. Its buildings cluster along a ridge running down from the castle. Turn north and the New Town’s streets and squares follow a much more regular plan. The short distance between those forms is one of the reasons Edinburgh’s city history is so easy to explore on foot."
+  ],
+  "chapters": [
+    {
+      "title": "The fortified ridge",
+      "text": "Edinburgh has been Scotland’s capital since the fifteenth century. The castle’s elevated position made it a place from which the smaller town could be protected and controlled. The Royal Mile follows the spine of the ridge, with short lanes and closes dropping away from it. Look at one or two of those passages to see how tightly homes and workplaces could fit beside an important route."
+    },
+    {
+      "title": "The later city beyond the ridge",
+      "text": "The New Town grew from eighteenth-century plans associated with James Craig. The wider streets, squares and regular groups of houses expressed a different idea of how the city should accommodate its inhabitants. Where the Old Town uses steep land to concentrate activity, the New Town creates room around routes and buildings. The railway hotel at Princes Street later placed travellers between these two forms of Edinburgh."
+    }
+  ],
+  "walk": {
+    "title": "Two walks make a better day",
+    "text": "Visit the castle end of the Royal Mile first and walk down the ridge while stopping at the closes that interest you. Give the New Town a separate walk, moving from Princes Street into its wider streets and squares. Use the lower ground and views back to the castle to orient yourself between the two."
+  },
+  "stay": {
+    "title": "The Old Town or Princes Street?",
+    "text": "An Old Town base suits early visits to the castle and Royal Mile. Princes Street works for travellers coming by railway and gives useful access to both districts. Compare slopes and stairways if you are bringing luggage or walking with children."
+  },
+  "hotels": [
+    {
+      "listing": "The Balmoral Hotel",
+      "name": "The Balmoral",
+      "story": "Opened in 1902 as the North British Station Hotel, the Balmoral was built for railway travellers. Its scale and prominent clock tower make sense on an avenue used by people arriving in the city, and the address is a useful hinge between the old ridge and the planned New Town.",
+      "nearby": "Take one walk into the New Town and another across toward the Old Town. Allow time for the climb if you set off from the station area toward the castle.",
+      "sources": [
+        [
+          "Rocco Forte Hotels · The Balmoral history",
+          "https://www.roccofortehotels.com/blog-repository/articles/the-balmoral-120-years-and-counting/"
+        ]
+      ],
+      "stops": [
+        "Princes Street",
+        "Royal Mile"
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Old and New Towns of Edinburgh",
+      "https://whc.unesco.org/en/list/728/"
+    ],
+    [
+      "Edinburgh World Heritage · New Town plan",
+      "https://ewh.org.uk/plan/assets/Management-Plan-2018.pdf#page=60"
+    ]
+  ],
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "edinburgh.jpg",
+    "w": 1184,
+    "h": 850,
+    "caption": "Edinburgh Castle seen from the Esplanade",
+    "alt": "Edinburgh Castle seen from the Esplanade",
+    "author": "Daniel Kraft",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_Esplanade_20211019.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "explore": [
+    [
+      "Old Town",
+      "Edinburgh Castle and Royal Mile"
+    ],
+    [
+      "New Town",
+      "Princes Street and Georgian squares"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-1",
+      "label": "Read the Edinburgh World Heritage plan for the New Town",
+      "url": "https://ewh.org.uk/plan/assets/Management-Plan-2018.pdf#page=60"
+    },
+    {
+      "section": "stay",
+      "label": "Plan another historic railway-hotel visit in central London",
+      "url": "/seo/hotels/europe/gb/London.html"
+    }
+  ]
+}

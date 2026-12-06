@@ -1,20 +1,10 @@
 {
   "city": "Hanoi",
   "summary": "Walk from Hoan Kiem Lake to the old commercial streets and discover the story of Hanoi's 1901 Metropole hotel.",
-  "historyTitle": "Courtyards, lake walks and the Metropole",
+  "historyTitle": "Trading lanes, a lake and a French-era hotel",
   "history": [
-    "Hanoi brings trading streets, lakeside public space and formal French-era buildings within reach of one another. The streets around Hoan Kiem make a compact starting point. Farther west, the Temple of Literature offers a quieter series of courtyards tied to the history of education.",
+    "A road name in Hanoi’s Old Quarter can still recall the trade once practised there. Hang Bac, named for silver, is one example. From the lanes, the city opens up at Hoan Kiem Lake and changes scale again around the streets near the Opera House. The Metropole grew out of that later, French-era city and has its own wartime chapter.",
     "The names of many Old Quarter streets recall the trades that once clustered there. Hang Bac, or Silver Street, is one example. The street pattern and names help explain a part of Hanoi’s history that a walk around the lake alone cannot convey. Visiting the lake, one or two trade streets and the Temple of Literature gives the day three different settings without requiring an exhaustive monument list."
-  ],
-  "places": [
-    [
-      "Hoan Kiem and the Old Quarter",
-      "Choose this area for short outings along the lake and visits to the commercial lanes at different times of day."
-    ],
-    [
-      "Temple of Literature",
-      "Allow a separate visit to take in the courtyards and gates and see how they structure the route through the complex."
-    ]
   ],
   "hotels": [
     {
@@ -29,6 +19,11 @@
           "Vietnam National Digital Culture Database · Metropole Hotel",
           "https://cdt.gov.vn/data/khach-san-sofitel-legend-metropole-ha-noi"
         ]
+      ],
+      "nearby": "Its address suits the Opera House area and a walk back toward Hoan Kiem Lake. Check current arrangements with the hotel if you specifically want to see the preserved shelter.",
+      "stops": [
+        "Opera House and Hoan Kiem Lake",
+        "Temple of Literature as a separate outing"
       ]
     }
   ],
@@ -40,6 +35,10 @@
     [
       "Shopping in Ha Noi - Markets and Malls | Vietnam Tourism",
       "https://vietnam.travel/things-to-do/shopping-hanoi-markets-and-malls/"
+    ],
+    [
+      "UNESCO World Heritage Centre · Site history",
+      "https://whc.unesco.org/en/list/1328"
     ]
   ],
   "focus": "Hoan Kiem, the Old Quarter & The Metropole",
@@ -54,5 +53,45 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Sofitel_Metropole,_Ng%C3%B4_Quy%E1%BB%81n_-_2022-09-02_01.jpg"
-  }
+  },
+  "walk": {
+    "title": "From Hoan Kiem to a different Hanoi",
+    "text": "Start at the lake, choose a few Old Quarter streets rather than trying to cover them all, and then cross toward the more formal streets near the Opera House. Give the Temple of Literature a separate visit to see how its courtyards tell a longer story of education."
+  },
+  "stay": {
+    "title": "Old Quarter or the Opera House area?",
+    "text": "Choose near the lake for easy access to trading streets and regular walks. Staying closer to the Opera House gives you a different street setting with the Metropole as a natural landmark. Check the specific building or wing when a hotel’s historic rooms are important to you."
+  },
+  "chapters": [
+    {
+      "title": "The capital underneath later Hanoi",
+      "text": "The imperial citadel offers a way into the history that predates the French-era buildings around the lake. The Lý dynasty established its citadel in the eleventh century on a site already used for earlier fortifications. Rebuilding over time left remains from several periods in one place. That layered site helps explain how Hanoi could grow as a capital long before the hotel district around the Opera House took shape."
+    },
+    {
+      "title": "Three distinct settings",
+      "text": "The market streets preserve the memory of specialised trades through their names, the citadel records government and defence, and the Opera House area shows a much later building programme. Visits to two or three of these areas are more informative than an itinerary made up only of monuments around the lake. The Metropole belongs to the last of these settings but is within an outing of the older streets."
+    }
+  ],
+  "explore": [
+    [
+      "Old Quarter",
+      "Trade streets and Hoan Kiem Lake"
+    ],
+    [
+      "Other historic districts",
+      "Opera House and Temple of Literature"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read UNESCO’s history of the Imperial Citadel of Thang Long",
+      "url": "https://whc.unesco.org/en/list/1328"
+    },
+    {
+      "section": "walk",
+      "label": "Continue with the wartime and civic landmarks of Ho Chi Minh City",
+      "url": "/seo/hotels/asia/vn/Ho%20Chi%20Minh%20City.html"
+    }
+  ]
 }

@@ -1,20 +1,10 @@
 {
   "city": "Istanbul",
   "summary": "Visit the historic peninsula and cross the Golden Horn for Beyoğlu's streets and the hotel associated with the Orient Express.",
-  "historyTitle": "Two shores and two historic hotel stories",
+  "historyTitle": "Two Istanbul histories across the Golden Horn",
   "history": [
-    "Istanbul's position on the Bosphorus links its Byzantine and Ottoman history to water, movement and trade. The historic peninsula concentrates some of the city's best-known monuments, while the streets rising from Galata toward Beyoğlu give a different view of its commercial and cultural history.",
+    "The Golden Horn is a useful place to begin reading Istanbul. On one side, Sultanahmet concentrates the monuments of a capital that changed hands and religions. Across the water, Pera offers the streets, commercial buildings and hotels of a later cosmopolitan city. A single hotel choice can decide which of those stories sits just outside your door each morning.",
     "The UNESCO property is spread across several parts of the city. Alongside the archaeological area around Sultanahmet it includes the Süleymaniye and Zeyrek quarters and part of the land walls. If you have time for a second day, spend it outside the main monument cluster. The streets and houses around a mosque, or the space beside the walls, put the famous buildings in an everyday urban setting."
-  ],
-  "places": [
-    [
-      "Sultanahmet",
-      "Stay here if you want to spend several mornings exploring the historic peninsula's major monuments on foot."
-    ],
-    [
-      "Beyoğlu and Pera",
-      "Choose this side of the Golden Horn for hillside streets and the hotel associated with the arrival of long-distance European rail travellers."
-    ]
   ],
   "hotels": [
     {
@@ -25,6 +15,11 @@
           "A Journey to History: The Orient Express Story - Pera Palace Hotel",
           "https://perapalace.com/en/a-journey-to-history-the-orient-express-story/"
         ]
+      ],
+      "nearby": "Its setting in Beyoğlu is a good base for exploring the streets toward Galata and İstiklal Avenue. Allow a separate trip across the Golden Horn for the monuments of the historic peninsula.",
+      "stops": [
+        "Beyoğlu and İstiklal Avenue",
+        "Galata"
       ]
     },
     {
@@ -36,6 +31,11 @@
           "Four Seasons · Sultanahmet property history",
           "https://press.fourseasons.com/content/fourseasons_pressroom/printView.html?pageToPrint=%2Fcontent%2Ffourseasons_pressroom%2Fen%2Fproperties%2Feurope%2Fistanbul%2Ffacts"
         ]
+      ],
+      "nearby": "Choose it if the Hippodrome and Sultanahmet monuments are central to your visit. Pera is across the Golden Horn, so the other hotel in this guide will put you in a noticeably different part of the city.",
+      "stops": [
+        "Sultanahmet",
+        "Hippodrome and historic peninsula"
       ]
     }
   ],
@@ -47,6 +47,10 @@
     [
       "Historic Areas of Istanbul - Maps - UNESCO World Heritage Centre",
       "https://whc.unesco.org/en/list/356/maps/"
+    ],
+    [
+      "Türkiye Ministry of Culture and Tourism · Hagia Sophia",
+      "https://www.ktb.gov.tr/EN-113776/ayasofya-hagia-sophia.html"
     ]
   ],
   "focus": "Sultanahmet, Pera & Historic Hotels",
@@ -61,5 +65,45 @@
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Pera_Palace_Hotel_Jumeirah_-_panoramio.jpg"
-  }
+  },
+  "walk": {
+    "title": "Pair a monument day with a hill walk",
+    "text": "Begin in Sultanahmet around the old Hippodrome and the monuments near it, then make time for a second area such as Süleymaniye or Zeyrek. Give Galata and Pera a separate half-day and allow for the uphill streets. The change in topography is part of why the two sides feel so different."
+  },
+  "stay": {
+    "title": "Sultanahmet or Beyoğlu?",
+    "text": "Stay in Sultanahmet for early visits to the historic peninsula. Choose Pera for Galata, İstiklal Avenue and the international hotel history of Beyoğlu. Cross the Golden Horn for the other half of the story rather than planning to visit both from breakfast to lunch."
+  },
+  "chapters": [
+    {
+      "title": "What changed after 1453",
+      "text": "The sixth-century Hagia Sophia was built for the eastern Roman emperor Justinian and opened in 537. After the Ottoman conquest in 1453, Mehmed II converted it into a mosque. Its fabric and later additions therefore preserve more than the date of the original building. The Süleymaniye complex, built in the sixteenth century, offers a second perspective on a capital that had acquired its own Ottoman institutions and building programme."
+    },
+    {
+      "title": "Why Pera’s history looks different",
+      "text": "Across the Golden Horn, Beyoğlu developed a different relationship with visitors and trade. Pera Palace belongs to an age when passengers could reach the city through a rail network from Europe. Put that late nineteenth-century hotel beside the monuments at Sultanahmet and the gap in time becomes apparent. The trip across the water connects the city’s imperial history with the streets shaped by international travel."
+    }
+  ],
+  "explore": [
+    [
+      "Historic peninsula",
+      "Sultanahmet, Hippodrome and Süleymaniye"
+    ],
+    [
+      "Across the Golden Horn",
+      "Galata and Beyoğlu"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read UNESCO’s account of Hagia Sophia and historic Istanbul",
+      "url": "https://whc.unesco.org/en/list/356/"
+    },
+    {
+      "section": "walk",
+      "label": "Compare the streets and waterways of Venice",
+      "url": "/seo/hotels/europe/it/Venice.html"
+    }
+  ]
 }

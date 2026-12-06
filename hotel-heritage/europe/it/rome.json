@@ -1,20 +1,10 @@
 {
   "city": "Rome",
   "summary": "Discover Rome's layered centre and a hotel beside the site of the Baths of Diocletian.",
-  "historyTitle": "Ancient baths and modern public squares",
+  "historyTitle": "An ancient bath complex beneath a modern square",
   "history": [
-    "The historic centre of Rome holds buildings from many periods close together. Around Piazza della Repubblica, the ancient Baths of Diocletian provide a useful example of how later buildings and public spaces grew around the remains of an earlier city.",
+    "The Baths of Diocletian once occupied an area large enough to shape what came after them. Around present-day Piazza della Repubblica, the modern square and the remains of the baths overlap. The nearby hotel occupies part of that layered setting, making this one of the places where a day in Rome can begin with the ancient city before you even reach the older lanes.",
     "The Baths of Diocletian were built between 298 and 306 CE. Their scale makes more sense when the remains are read together with the later street plan and buildings around Piazza della Repubblica. The hotel’s archaeological remains are one part of that larger story. Allow a separate walk through central Rome to see how other ancient structures were absorbed into the living city."
-  ],
-  "places": [
-    [
-      "Piazza della Repubblica and Termini",
-      "Choose this side of the centre if your itinerary includes rail connections or the monuments around the former baths."
-    ],
-    [
-      "Historic centre",
-      "Allow a separate walk through the lanes and public squares of the older centre. Short distances can take longer when the architecture is part of the reason for the trip."
-    ]
   ],
   "hotels": [
     {
@@ -25,6 +15,11 @@
           "The history of the hotel",
           "https://www.anantara.com/en/palazzo-naiadi-rome/history"
         ]
+      ],
+      "nearby": "Start with Piazza della Repubblica and the Baths of Diocletian area, and plan a separate walk for the lanes around the Pantheon and the older centre.",
+      "stops": [
+        "Baths of Diocletian",
+        "Pantheon area as a separate walk"
       ]
     }
   ],
@@ -54,5 +49,45 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Piazza_de_la_Republica_-_Roma_-_panoramio.jpg"
-  }
+  },
+  "walk": {
+    "title": "The baths first, the historic centre later",
+    "text": "Start around Piazza della Repubblica and see the surviving site of the baths as a complex rather than a single ruin. Give the old centre a separate walk so the tight streets and squares make a contrast with the scale of the baths. Use Termini as a useful point of orientation for journeys farther away."
+  },
+  "stay": {
+    "title": "Where to base your stay",
+    "text": "Piazza della Repubblica is practical if you want the baths nearby and rail access at Termini. Choose deeper in the historic centre if small squares and repeat walks are your priority. Compare how you will reach the hotel with luggage, especially when arriving by train."
+  },
+  "chapters": [
+    {
+      "title": "The baths after bathing ended",
+      "text": "Work on the Baths of Diocletian began at the end of the third century and the complex was completed in 306. The building programme provided rooms on a scale far larger than a private bath. Later uses kept parts of the complex standing. The church of Santa Maria degli Angeli took shape within its remains, giving visitors a way to see how inherited Roman spaces were adapted rather than simply cleared."
+    },
+    {
+      "title": "How to see the place as a whole",
+      "text": "Pause at Piazza della Repubblica before visiting the museum or the church. The curve of the square is easier to see outside than through the surviving rooms, while the rooms make sense of the size of the original building. The hotel’s archaeological connection belongs within that larger landscape. Give the Piazza, the baths and any hotel visit time together before continuing toward the Pantheon."
+    }
+  ],
+  "explore": [
+    [
+      "Repubblica and Termini",
+      "Baths of Diocletian and Piazza della Repubblica"
+    ],
+    [
+      "Historic centre",
+      "Pantheon and older lanes"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Explore the Baths of Diocletian with Rome’s tourism office",
+      "url": "https://www.turismoroma.it/en/node/183"
+    },
+    {
+      "section": "walk",
+      "label": "Continue to Venice for another Italian city shaped by earlier building",
+      "url": "/seo/hotels/europe/it/Venice.html"
+    }
+  ]
 }

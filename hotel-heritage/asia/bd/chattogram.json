@@ -1,22 +1,28 @@
 {
   "city": "Chattogram",
   "summary": "Explore Chattogram through its museums and hills, with a separate city hotel list for planning a stay.",
-  "historyTitle": "Port-city heritage and the hills",
+  "historyTitle": "The port on the river",
   "history": [
-    "Chattogram's identity as a port city is visible in the contrast between the busy commercial districts and the green hills that interrupt the urban landscape. The Ethnological Museum adds another perspective through collections about communities and traditions in Bangladesh.",
+    "Chattogram’s story is tied to the Karnaphuli. Riverbank jetties and warehouses gave the modern port a working geography, and Agrabad grew into a commercial district nearby. Inland, the hills make the city feel like a different place. A first visit can take in the history of trade and the communities it brought together, then head away from the working river for a different view of the landscape.",
     "The modern port took shape on the Karnaphuli River as well as along the coast. Port records describe the acquisition of riverbank land in the 1890s for jetties and warehouses. That commercial growth is part of the story behind today’s port districts. Allow a separate outing for Foy’s Lake to see the hills and water that give the city a different character away from the working river."
   ],
-  "places": [
-    [
-      "Agrabad",
-      "Choose this district for access to the Ethnological Museum and the surrounding commercial area."
-    ],
-    [
-      "Foy's Lake",
-      "Use the lake and hill setting for a separate outing. If it is a priority, compare the route from your chosen property instead of choosing solely by distance."
-    ]
+  "hotels": [
+    {
+      "listing": "Hotel Agrabad",
+      "story": "The official address is on Sabder Ali Road in Agrabad. The property takes its name from its commercial district, a useful base for seeing both the business side of Chattogram and the cultural collections around Agrabad.",
+      "nearby": "The Ethnological Museum belongs on the Agrabad part of your itinerary. Leave Foy’s Lake for a separate outing in the hills.",
+      "sources": [
+        [
+          "Hotel Agrabad · Property location",
+          "https://agrabadhotel.com/"
+        ]
+      ],
+      "stops": [
+        "Agrabad and the Ethnological Museum",
+        "Foy’s Lake as a separate outing"
+      ]
+    }
   ],
-  "hotels": [],
   "sources": [
     [
       "Chattogram Division · Visitor attractions",
@@ -39,5 +45,45 @@
     "license": "CC0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Foy%27s_Lake_2_by_Rahat.jpg"
-  }
+  },
+  "walk": {
+    "title": "Agrabad and the hills",
+    "text": "Start in Agrabad if the Ethnological Museum is on your itinerary and check its opening before travelling. Make Foy’s Lake a separate outing. Compare the greener hills around the lake with the roads through the commercial district. That contrast is as characteristic of Chattogram as its port."
+  },
+  "stay": {
+    "title": "Where to base your stay",
+    "text": "Agrabad suits a stay built around the commercial area and museum. If the lake or the hills are the priority, compare the route from your hotel before choosing a location. For a short visit, pick the side of the city where you will spend the most time."
+  },
+  "chapters": [
+    {
+      "title": "How the river made room for a modern port",
+      "text": "The Port Trust set up under the 1887 Act began formal administration of the port. In the 1890s it sought space on the Karnaphuli’s bank for landing goods and storing them. Wharves, warehouses and connections inland helped the port handle more than local traffic. That development explains why commercial districts such as Agrabad are often the practical centre of a visit even though the old port story reaches farther back."
+    },
+    {
+      "title": "What remains visible away from the docks",
+      "text": "Near Agrabad, the museum offers a view of the communities that give the region its cultural variety. The hills around Foy’s Lake show a landscape very different from the riverfront. Visiting both places lets you understand why a trip organised only around the commercial district misses a part of the city. Plan that comparison into your itinerary rather than trying to see it from the road to the hotel."
+    }
+  ],
+  "explore": [
+    [
+      "Agrabad",
+      "Ethnological Museum"
+    ],
+    [
+      "Hills",
+      "Foy’s Lake"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read Banglapedia’s history of Chittagong Port",
+      "url": "https://en.banglapedia.org/index.php?lang=en&title=Chittagong_Port"
+    },
+    {
+      "section": "walk",
+      "label": "Combine the port city with the coast and monasteries around Cox’s Bazar",
+      "url": "/seo/hotels/asia/bd/Cox%27s%20Bazar.html"
+    }
+  ]
 }

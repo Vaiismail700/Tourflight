@@ -1,20 +1,10 @@
 {
   "city": "Doha",
   "summary": "Explore Doha's heritage houses, Souq Waqif and the museum built around a historic palace.",
-  "historyTitle": "Between the old market and the desert rose",
+  "historyTitle": "What remains of Doha’s older centre",
   "history": [
-    "Much of central Doha can be understood through the streets between Souq Waqif and Msheireb. The market offers a lively view of trade at street level, while the four Msheireb Museums use former houses to tell stories about family life, labour and the city's development.",
+    "At Souq Waqif, shopfronts and lanes still help make sense of Doha at street level. The old houses in nearby Msheireb tell a more private story. In their rooms you can follow changes in family life, the labour that shaped the country and the growth of its oil industry. Farther east, the National Museum surrounds a historic palace with a striking modern building. Seeing the three together makes Doha’s development easier to follow.",
     "The houses in Msheireb each have a distinct purpose. Radwani House looks at family life, Bin Jelmood House deals with the history of slavery, and Company House relates the experiences of early workers in Qatar’s oil industry. Mohammed Bin Jassim House links those stories to changes in the neighbourhood. A stop at two or more houses helps explain why the district matters beyond its restored streets."
-  ],
-  "places": [
-    [
-      "Souq Waqif and Msheireb",
-      "Stay close to the market for an evening walk and visit the heritage houses in daylight. The two areas are within walking distance."
-    ],
-    [
-      "National Museum of Qatar",
-      "Jean Nouvel's interlocking discs recall the shape of a desert rose. The new museum surrounds a historic palace, which anchors the modern complex in the city's earlier history."
-    ]
   ],
   "hotels": [
     {
@@ -26,6 +16,11 @@
           "Souq Waqif Boutique Hotels by Tivoli",
           "https://visitqatar.com/intl-en/plan-your-trip/accommodation/souq-waqif-boutique-hotels-by-tivoli"
         ]
+      ],
+      "nearby": "The market streets are the main reason to stay here. Compare the exact building locations for the route you will take to Msheireb Museums or back from an evening at the souq.",
+      "stops": [
+        "Souq Waqif",
+        "Msheireb Museums"
       ]
     }
   ],
@@ -41,6 +36,10 @@
     [
       "Msheireb Museums · Visitor guide to the four houses",
       "https://msheirebmuseums.com/wp-content/uploads/2022/08/260622_MM-VH-Leaflet-En_small.pdf#page=5"
+    ],
+    [
+      "Qatar Museums · The Old Palace",
+      "https://qm.org.qa/en/visit/heritage-sites/the-old-palace/"
     ]
   ],
   "focus": "Souq Waqif, Msheireb & Historic Stays",
@@ -55,5 +54,45 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Souq_Waqif,_Doha,_Catar,_2013-08-05,_DD_84.JPG"
-  }
+  },
+  "walk": {
+    "title": "A day around the souq",
+    "text": "Visit a pair of Msheireb houses in the daytime, then walk over to the souq and return in the evening if it suits your plans. Give the National Museum its own stop. Its desert-rose-inspired design is easiest to understand when you see how the newer galleries wrap around the palace."
+  },
+  "stay": {
+    "title": "Souq Waqif or the museum district?",
+    "text": "Choose the souq if you want to walk back to the market after dinner. A base closer to the museum works if the palace and the waterfront are your first priorities. At the Tivoli collection, look up the individual building as well as the group’s name when checking the address."
+  },
+  "chapters": [
+    {
+      "title": "A residence becomes a public museum",
+      "text": "Sheikh Abdullah bin Jassim Al Thani built the Old Palace in the early twentieth century. It belonged to an era when a ruler’s household and the administration of a growing state were physically close. In 1975, the site became Qatar’s national museum. The larger museum around it later kept the residence at its centre, so the building people now see as part of the exhibition once served a very different audience."
+    },
+    {
+      "title": "The oil story at household scale",
+      "text": "Msheireb’s Company House brings the early oil industry down to the scale of the people who worked in it. Radwani House offers a parallel view of changing domestic life. Seen together, the houses show how the growth of a new industry changed work and how the city expanded around older neighbourhoods. The walk back to the souq gives those changes a street setting instead of leaving them inside the galleries."
+    }
+  ],
+  "explore": [
+    [
+      "Old centre",
+      "Souq Waqif and Msheireb Museums"
+    ],
+    [
+      "Museum district",
+      "National Museum of Qatar"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read Qatar Museums’ history of the Old Palace",
+      "url": "https://qm.org.qa/en/visit/heritage-sites/the-old-palace/"
+    },
+    {
+      "section": "walk",
+      "label": "Continue with the museums and merchant houses of old Sharjah",
+      "url": "/seo/hotels/middle-east/ae/Sharjah.html"
+    }
+  ]
 }

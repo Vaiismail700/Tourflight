@@ -1,22 +1,28 @@
 {
   "city": "Cox's Bazar",
   "summary": "Pair the beaches of Cox’s Bazar with a separate visit to the Buddhist temples and monasteries of Ramu.",
-  "historyTitle": "The coast and the monasteries inland",
+  "historyTitle": "The town behind the beach",
   "history": [
-    "The coast is the part of Cox’s Bazar most travellers see first. The district’s heritage also includes Buddhist sites at Ramu, where monasteries, temple buildings and religious images show a different side of its cultural landscape.",
+    "The Bay of Bengal is the obvious starting point in Cox’s Bazar, but the area has an inland history as well. The modern town’s name recalls a market named for Hiram Cox. In Ramu, monasteries and Buddhist places of worship tell a different story about the communities of the district. A coastline holiday gains some depth when the two settings both have room in the itinerary.",
     "The modern town takes its name from Hiram Cox, an officer of the British East India Company. Bangladesh Tourism Board traces the name to a market established in his memory. Ramu represents a different strand of the district’s history. Its temples and monasteries are better understood as living places of worship, so allow time for the inland visit and check local guidance on entry."
   ],
-  "places": [
-    [
-      "Cox’s Bazar beach",
-      "Choose a coastal base if you want time on the beach in the morning and evening, then plan a separate inland trip."
-    ],
-    [
-      "Ramu",
-      "Leave time to see more than one site. Check access locally, especially when visiting places used for worship."
-    ]
+  "hotels": [
+    {
+      "listing": "Sayeman Beach Resort",
+      "story": "The hotel traces its name to the original Sayeman, which it dates to 1964. The present resort continues the business at a newer Kolatoli beachfront address. That move is part of the story of a coastal town whose accommodation spread with beach tourism.",
+      "nearby": "Use the resort for Kolatoli and the coast. Make Ramu a separate journey inland for the monasteries.",
+      "sources": [
+        [
+          "Sayeman Beach Resort · Hotel history",
+          "https://sayemanresort.com/"
+        ]
+      ],
+      "stops": [
+        "Kolatoli waterfront",
+        "Ramu as a separate outing"
+      ]
+    }
   ],
-  "hotels": [],
   "sources": [
     [
       "Bangladesh Tourism Board · Coast and beaches",
@@ -29,6 +35,10 @@
     [
       "Cox’s Bazar",
       "https://beautifulbangladesh.gov.bd/district-destination/coxsbazar/sea-beaches/12"
+    ],
+    [
+      "Banglapedia · Cox’s Bazar District",
+      "https://en.banglapedia.org/index.php/Cox%E2%80%99s_Bazar_District"
     ]
   ],
   "focus": "The Seafront, Ramu & Where to Stay",
@@ -43,5 +53,45 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Cox%27s_Bazaar_Sunset_Sep2019.jpg"
-  }
+  },
+  "walk": {
+    "title": "A morning by the water and a separate visit to Ramu",
+    "text": "Walk the coast near the part of the beach where you are staying. Then plan transport inland for a stop focused on Ramu’s temples and monasteries. Check visiting arrangements and give people using the sites for worship space. Leave time to return to the coast without rushing the visit."
+  },
+  "stay": {
+    "title": "Where to base your stay",
+    "text": "Choose Kolatoli for a stay centred on the beachfront, then put the Ramu outing on a separate part of the day. Check whether the room faces the sea and where the property opens onto the coast. Both affect the experience more than a generic beachfront label."
+  },
+  "chapters": [
+    {
+      "title": "How the market gained its name",
+      "text": "Cox’s Bazar grew in a district shaped by movement between the Bengal coast and Arakan. Bangladesh Tourism Board traces the name to a market commemorating Hiram Cox, an East India Company officer associated with refugee resettlement. The place name therefore records an inland and coastal administrative story as well as the beach for which the town is known today."
+    },
+    {
+      "title": "Ramu and the later coastline",
+      "text": "The monasteries and temples of Ramu offer a view of Buddhist community life in a coastal district often discussed mostly for tourism. The modern hotel story came much later. The Sayeman’s move to a newer beachfront address gives a small example of how the town’s visitor economy shifted toward the shoreline. With separate time in Ramu and Kolatoli, the two developments can be seen in context."
+    }
+  ],
+  "explore": [
+    [
+      "Kolatoli",
+      "Beachfront"
+    ],
+    [
+      "Ramu",
+      "Buddhist monasteries and temples"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-1",
+      "label": "Read the Bangladesh Tourism Board guide to Ramu",
+      "url": "https://beautifulbangladesh.gov.bd/district-destination/coxsbazar/landmarks/21"
+    },
+    {
+      "section": "walk",
+      "label": "Plan the Chattogram part of a coast-and-city trip",
+      "url": "/seo/hotels/asia/bd/Chattogram.html"
+    }
+  ]
 }

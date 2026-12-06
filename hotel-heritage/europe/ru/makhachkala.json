@@ -1,0 +1,111 @@
+{
+  "city": "Makhachkala",
+  "historyTitle": "A Caspian port and a starting point for Dagestan’s history",
+  "focus": "Caspian Coast, Museums & Where to Stay",
+  "summary": "Read Makhachkala’s history from Petrovsk port to present-day capital, explore the National Museum of Dagestan and compare where to stay for a museum-focused visit.",
+  "notice": {
+    "title": "Check current travel advice",
+    "text": "As checked on 6 December 2026, the UK advises against all travel to Russia. The US advises against travel to the North Caucasus, including Dagestan. Check the guidance for your passport before making plans.",
+    "links": [
+      [
+        "UK travel advice for Russia",
+        "https://www.gov.uk/foreign-travel-advice/russia"
+      ],
+      [
+        "US travel advisory for Russia",
+        "https://travel.state.gov/en/international-travel/travel-advisories/russia.html"
+      ]
+    ]
+  },
+  "history": [
+    "Makhachkala is a useful place to begin reading Dagestan’s history because it sits on the Caspian and holds collections from across the republic. For a visitor looking for Imam Shamil, the capital offers an introduction through exhibitions and museum interpretation. The principal mountain settings in his life belong to Gimry, Akhulgo and Gunib."
+  ],
+  "chapters": [
+    {
+      "title": "From coastal fortification to Petrovsk port",
+      "text": "The modern city developed around a fortification founded in 1844. A charter for the port town of Petrovsk followed in 1857. The coast gave the settlement a wider role through maritime transport. The city was renamed Makhachkala in the early Soviet period and is now Dagestan’s capital. The former name survives in some local names, so it can help a visitor recognise a reference to the older town."
+    },
+    {
+      "title": "The republic’s history in one museum",
+      "text": "The National Museum of the Republic of Dagestan, named for Alibek Takho-Godi, brings together archaeological material, art and records of different communities. Its interpretation of the Caucasian War includes an entry on Pyotr Gruzinsky’s painting of Gunib. The painting gives you a view of how the event was represented afterward. Compare it with the description of the terrain and the written chronology before drawing conclusions from the composition."
+    }
+  ],
+  "walk": {
+    "title": "Visit the museum and the Caspian in separate parts of the day",
+    "text": "Start with the national museum on Daniyalova Street and check its current displays before visiting for a particular work. Save time for the coast, where the setting makes it easier to see how a port city could connect the mountains to other Caspian shores. Use the regional guide to trace Shamil’s life beyond the capital before choosing any further outings."
+  },
+  "stay": {
+    "title": "Where to stay for a museum-focused visit",
+    "text": "Compare the actual route to Daniyalova Street with the hotel’s distance from the coast. A coastal address and a short walk to the main museum are separate features. For a group, ask the museum about guide language, group entry and which exhibits can be included in one visit."
+  },
+  "hotels": [
+    {
+      "listing": "Petrovsk Hotel",
+      "name": "Petrovsk Hotel",
+      "story": "The name recalls the former Petrovsk port. The operator lists an address on Petra I Street. Treat the hotel as a present-day place to stay, with a name that connects to the city’s port history.",
+      "nearby": "Check the journey from Petra I Street to the main museum, and plan the museum and the Caspian waterfront as separate outings if that fits the time available.",
+      "sources": [
+        [
+          "Petrovsk Hotel · Official address",
+          "https://www.hotel-m.ru/contacts.html"
+        ]
+      ],
+      "stops": [
+        "National Museum of Dagestan",
+        "Caspian waterfront"
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Institute of History · Republic of Dagestan administrative history",
+      "https://instituteofhistory.ru/media/library/publication/files/%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0_%D0%94%D0%B0%D0%B3%D0%B5%D1%81%D1%82%D0%B0%D0%BD._%D0%90%D0%B4%D0%BC%D0%B8%D0%BD._%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%BE_%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B8_%D1%82%D0%B5%D1%80%D1%80%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%8F_2001.pdf#page=10"
+    ],
+    [
+      "National Museum of Dagestan · Museum and branches",
+      "https://dagmuzey.ru/"
+    ],
+    [
+      "National Museum of Dagestan · The Storming of Gunib",
+      "https://dagmuzey.ru/exhibits/shturm-guniba"
+    ]
+  ],
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "makhachkala-caspian.jpg",
+    "w": 1200,
+    "h": 800,
+    "caption": "The city of Makhachkala seen from Tarki",
+    "alt": "The city of Makhachkala seen from Tarki",
+    "author": "Alexander Novikov",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dagestan-031.jpg"
+  },
+  "explore": [
+    [
+      "Central city",
+      "National Museum on Daniyalova Street"
+    ],
+    [
+      "Caspian shore",
+      "Waterfront"
+    ],
+    [
+      "Mountain region",
+      "Gimry and Gunib on separate visits"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-1",
+      "label": "Read the National Museum’s entry on the Gunib painting",
+      "url": "https://dagmuzey.ru/exhibits/shturm-guniba"
+    },
+    {
+      "section": "walk",
+      "label": "Follow Imam Shamil’s history from Gimry to Gunib in the Dagestan guide",
+      "url": "/seo/hotels/dagestan/"
+    }
+  ]
+}

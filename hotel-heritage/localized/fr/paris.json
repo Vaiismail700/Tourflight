@@ -1,0 +1,78 @@
+{
+  "original": "/seo/hotels/europe/fr/Paris.html",
+  "aliases": [
+    "Paris",
+    "Seine",
+    "Pont Neuf",
+    "Notre-Dame",
+    "Louvre",
+    "Quartier latin"
+  ],
+  "article": {
+    "heading": "Paris",
+    "historyTitle": "La Seine, les îles et les quartiers où séjourner",
+    "seoTitle": "Paris — la Seine, Notre-Dame, le Quartier latin et les hôtels historiques",
+    "summary": "Parcourez les berges de la Seine du Pont Neuf au Louvre, découvrez Notre-Dame et choisissez un hôtel selon les promenades que vous comptez faire.",
+    "history": [
+      "À Paris, la Seine relie des quartiers qui n’ont pas été construits à la même époque. Depuis un pont, on distingue l’échelle des îles anciennes, les quais et les grands ensembles aménagés plus tard. Changer de rive au milieu d’une promenade permet de voir comment ces différents paysages urbains s’articulent."
+    ],
+    "chapters": [
+      {
+        "title": "Plusieurs époques dans le même paysage",
+        "text": "Sur l’île de la Cité, Notre-Dame et la Sainte-Chapelle témoignent du rôle de l’île au Moyen Âge. Plus à l’ouest, le Louvre, les places et les grands édifices publics montrent une autre manière d’aménager les abords du fleuve. Les boulevards haussmanniens du XIXe siècle ajoutent une nouvelle échelle à la ville."
+      },
+      {
+        "title": "Choisir le pont avant de choisir le quartier",
+        "text": "Au Pont Neuf, les îles, les petites rues et les quais se prêtent à une même promenade. Les berges occidentales traversent des espaces publics plus vastes. Un hôtel annoncé près de la Seine peut se trouver à bonne distance de la portion que vous souhaitez explorer. Regardez donc la rive et le pont que vous emprunterez au quotidien."
+      }
+    ],
+    "explore": [
+      [
+        "Îles de la Seine",
+        "Pont Neuf et Notre-Dame"
+      ],
+      [
+        "Rive gauche",
+        "Quartier latin"
+      ],
+      [
+        "Berges occidentales",
+        "Secteur de la tour Eiffel et promenades au bord du fleuve"
+      ]
+    ],
+    "hotels": [
+      {
+        "listing": "Meliá Colbert Boutique Hotel",
+        "name": "Maison Colbert, Meliá Collection",
+        "story": "Selon l’hôtel, le bâtiment remonte au XVIe siècle. Il appartient au tissu de petites rues du Quartier latin, à une échelle différente de celle des grands monuments des quais.",
+        "nearby": "Rejoignez Notre-Dame et l’île de la Cité à pied depuis la rive gauche. Gardez le Louvre et l’ouest du fleuve pour une autre sortie si vous comptez y passer plusieurs heures.",
+        "stops": [
+          "Quartier latin",
+          "Notre-Dame et île de la Cité"
+        ]
+      }
+    ],
+    "revised": "2026-12-06",
+    "caption": "Le Pont Neuf et la pointe occidentale de l’île de la Cité à Paris",
+    "walk": {
+      "title": "Des îles au Quartier latin",
+      "text": "Partez du Pont Neuf et gagnez l’île de la Cité. Prenez le temps de voir l’extérieur de Notre-Dame avant de rejoindre le Quartier latin sur la rive gauche. Prévoyez une autre sortie pour le Louvre ou les berges vers la tour Eiffel si vous souhaitez les visiter sans vous presser."
+    },
+    "stay": {
+      "title": "Rive gauche ou rive droite ?",
+      "text": "Le Quartier latin convient aux promenades répétées vers les îles et les quais. Séjourner plus près du Louvre simplifie un itinéraire surtout consacré aux musées. Choisissez en fonction du trajet que vous voulez faire le matin et au retour."
+    },
+    "editorialLinks": [
+      {
+        "section": "chapter-0",
+        "label": "Lisez la présentation des rives de la Seine par l’UNESCO",
+        "url": "https://whc.unesco.org/fr/list/600"
+      },
+      {
+        "section": "walk",
+        "label": "Découvrez un autre parcours au bord d’un fleuve dans le guide de Londres",
+        "url": "/seo/hotels/europe/gb/London.html"
+      }
+    ]
+  }
+}

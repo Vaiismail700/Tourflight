@@ -1,20 +1,10 @@
 {
   "city": "Tokyo",
   "summary": "Explore the Imperial Palace area, Hibiya Park and the long hotel history of the Hibiya neighbourhood.",
-  "historyTitle": "Hibiya and the changing Imperial Hotel",
+  "historyTitle": "Hibiya and Tokyo’s change of scale",
   "history": [
-    "Hibiya Park opened a new chapter in the design of Tokyo's public spaces as a Western-style landscaped park. Its location makes it a useful starting point for seeing how the palace area, modern civic space and commercial Ginza fit together.",
+    "The grounds around Hibiya once served feudal and later military uses. Their conversion into an early Western-style park made a new kind of public space in the city. The Imperial Hotel developed nearby as Tokyo changed how it received foreign visitors. Together, the park and hotel make Hibiya a compact place to explore that modern transition.",
     "The park grounds had earlier uses during the Edo and Meiji periods. The latter included a military parade ground before the site was made into a Western-inspired public park in 1903. That change helps explain why Hibiya is particularly useful for a short itinerary about modern Tokyo. The history of the Imperial Hotel a few streets away adds a second view of the same transition."
-  ],
-  "places": [
-    [
-      "Hibiya Park",
-      "Allow a walk through the park before visiting the streets toward the Imperial Palace. The change in scale between the landscaped park and adjoining streets is worth noticing."
-    ],
-    [
-      "Ginza",
-      "Compare stays near Hibiya and Ginza depending on whether your time is split more between the park and palace area or the commercial streets."
-    ]
   ],
   "hotels": [
     {
@@ -25,6 +15,11 @@
           "Imperial Hotel · Brand history",
           "https://www.imperialhotel.co.jp/en/special/brand-story"
         ]
+      ],
+      "nearby": "The present hotel puts Hibiya Park at the centre of a walk toward the Imperial Palace area and Ginza. The succession of hotel buildings is part of the site's story.",
+      "stops": [
+        "Hibiya Park",
+        "Imperial Palace area and Ginza"
       ]
     }
   ],
@@ -54,5 +49,45 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Hibiya_Park_summer.jpg"
-  }
+  },
+  "walk": {
+    "title": "From the park to the palace area",
+    "text": "Walk the park first, then turn toward the Imperial Palace area to see the change in scale between the landscaped grounds and the broader public streets. Leave Ginza for a separate stretch of the walk so its commercial architecture gets time of its own."
+  },
+  "stay": {
+    "title": "Hibiya, Ginza or another base?",
+    "text": "Choose Hibiya if the park and palace precinct are your focus. Ginza works for people who also want to return to the shopping streets in the evening. Compare station and street access when you choose a hotel, especially if this is one stop in a longer rail trip."
+  },
+  "chapters": [
+    {
+      "title": "Why Tokyo needed an international hotel",
+      "text": "The Imperial Hotel opened in 1890 near Hibiya, when Japan wanted a place equipped to receive visitors from abroad. Later, a widely discussed building designed by Frank Lloyd Wright opened in 1923, on the day of the Great Kantō Earthquake. The current Tokyo property belongs to a later generation of buildings. Its history is a succession of changing approaches to welcoming visitors rather than a single preserved hotel structure."
+    },
+    {
+      "title": "How the public park fits in",
+      "text": "Hibiya Park opened in 1903 after the area had been used for military purposes. Its landscape and public paths belong to the same broader changes that made Hibiya a setting for a new international hotel. Walk from the grounds toward the palace area and Ginza to see how public landscape, government space and later commercial streets fit together."
+    }
+  ],
+  "explore": [
+    [
+      "Hibiya",
+      "Hibiya Park and the Imperial Palace area"
+    ],
+    [
+      "Ginza",
+      "Commercial streets"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read the Imperial Hotel’s account of its buildings",
+      "url": "https://www.imperialhotel.co.jp/en/special/brand-story"
+    },
+    {
+      "section": "walk",
+      "label": "Explore Kyoto’s former imperial capital and temple districts",
+      "url": "/seo/hotels/asia/jp/Kyoto.html"
+    }
+  ]
 }

@@ -1,0 +1,73 @@
+{
+  "original": "/seo/hotels/south-america/ar/Buenos%20Aires.html",
+  "aliases": [
+    "Buenos Aires",
+    "Recoleta",
+    "Avenida Alvear",
+    "Cementerio de la Recoleta",
+    "Alvear Palace"
+  ],
+  "article": {
+    "heading": "Buenos Aires",
+    "historyTitle": "Recoleta, la avenida Alvear y un hotel con historia",
+    "seoTitle": "Buenos Aires — Recoleta, cementerio, avenida Alvear y dónde alojarse",
+    "summary": "Descubra la historia de Recoleta, pasee entre el cementerio y la avenida Alvear y conozca los alrededores del Alvear Palace Hotel.",
+    "history": [
+      "La Recoleta se entiende mejor a través de dos espacios que se recorren a pie. Los pasajes del cementerio se formaron alrededor de un antiguo conjunto religioso. La avenida Alvear, en cambio, cuenta la historia de una zona residencial y de la vida social que creció en torno a sus hoteles."
+    ],
+    "chapters": [
+      {
+        "title": "El terreno antes de la avenida",
+        "text": "El solar del cementerio pertenecía al conjunto de Nuestra Señora del Pilar. En 1822 se convirtió en el primer cementerio público de la ciudad. La forma en que se agruparon sus monumentos permite ver cómo cambió la conmemoración a medida que creció Buenos Aires. El antiguo convento cercano pasó después a tener un uso cultural."
+      },
+      {
+        "title": "De la memoria pública a la vida social",
+        "text": "Al salir de los pasajes estrechos del cementerio, la avenida ofrece un paisaje urbano distinto, con fachadas y entradas de escala más amplia. El Alvear Palace pertenece a esa etapa posterior. Si empieza junto a la iglesia y termina en la avenida, la caminata une dos historias del mismo barrio sin reducirlas a una sola fecha."
+      }
+    ],
+    "explore": [
+      [
+        "Recoleta",
+        "Cementerio y plaza de Nuestra Señora del Pilar"
+      ],
+      [
+        "Avenida Alvear",
+        "Hoteles, residencias y arquitectura urbana"
+      ]
+    ],
+    "hotels": [
+      {
+        "listing": "Alvear Palace Hotel - Leading Hotels of the World",
+        "name": "Alvear Palace Hotel",
+        "story": "El hotel vincula la historia de su bar y su vida social con 1932. Su emplazamiento en la avenida permite relacionarlo con las residencias y comercios que se desarrollaron alrededor.",
+        "nearby": "Desde aquí se puede planear una caminata hasta la plaza del Pilar y el cementerio. Dé tiempo a los trayectos entre fachadas, no solo a los dos extremos del paseo.",
+        "stops": [
+          "Avenida Alvear",
+          "Plaza del Pilar y Cementerio de la Recoleta"
+        ]
+      }
+    ],
+    "revised": "2026-12-06",
+    "caption": "El Alvear Palace Hotel en la avenida Alvear, Buenos Aires",
+    "walk": {
+      "title": "Un paseo por Recoleta",
+      "text": "Reserve tiempo para el cementerio y la plaza de la iglesia. Después continúe por la avenida, deteniéndose en las fachadas que le interesen y dejando otro momento para los museos. No hace falta recorrer todo el barrio en una visita."
+    },
+    "stay": {
+      "title": "Dónde alojarse",
+      "text": "Recoleta es una buena base si quiere volver a andar por estas calles en varios momentos del día. Si su itinerario se concentra en otros barrios, compare los traslados antes de reservar."
+    },
+    "editorialLinks": [
+      {
+        "section": "chapter-0",
+        "label": "Consulte la guía patrimonial de Recoleta de la ciudad de Buenos Aires",
+        "url": "https://turismo.buenosaires.gob.ar/sites/turismo/files/751%20-%20Guia%20de%20Patrimonio_Parte%204.pdf#page=56"
+      },
+      {
+        "section": "walk",
+        "label": "Compare este recorrido con las plazas y calles históricas de Lisboa",
+        "url": "/seo/hotels/europe/pt/Lisbon.html"
+      }
+    ]
+  }
+}

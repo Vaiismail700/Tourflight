@@ -1,0 +1,89 @@
+{
+  "city": "Manama",
+  "summary": "Explore the former waterfront gateway, Manama’s old trading streets and the ways the city expanded around them.",
+  "focus": "Bab Al Bahrain, the Souq & the Waterfront",
+  "historyTitle": "From the sea gate to the market",
+  "history": [
+    "Bab Al Bahrain makes more sense when you imagine it facing the shore. Today it opens onto the souq from a street behind newer development, but the building once overlooked the sea. That change in its physical setting is one of the quickest ways to understand how Manama grew outward while continuing to use the roads of an older trading centre."
+  ],
+  "chapters": [
+    {
+      "title": "A gateway for government and commerce",
+      "text": "Bab Al Bahrain was built in 1949 and originally housed government offices. It stood at the meeting of an administrative address and the commercial streets of Manama. From underneath the arch, look toward the smaller shops behind it. A broad approach served public business and arrivals, while the market’s narrower passages brought merchants and customers into close contact."
+    },
+    {
+      "title": "The city moved toward new waterfronts",
+      "text": "Land reclamation moved the active shoreline farther away from the gateway. New financial and commercial buildings now stand between the old souq and parts of the modern harbour. Walk a short way from one to the other to see the time difference written in the scale of the streets. Bahrain’s pearling history is related to this wider commercial story; the historic Pearling Path in Muharraq is a separate visit across the water."
+    }
+  ],
+  "walk": {
+    "title": "A souq walk and a museum outing",
+    "text": "Begin at Bab Al Bahrain and explore a handful of lanes in the market. Return to the gateway before heading toward the Financial Harbour area so you can see the contrast in approaches. Make the Bahrain National Museum a separate stop, with time for the collections rather than only the waterfront view. If you also plan to visit the Muharraq Pearling Path, give it another stretch of the day."
+  },
+  "stay": {
+    "title": "Old Manama or the waterfront?",
+    "text": "Stay near the souq if you want short visits to the market at different times. A waterfront-oriented stay makes sense for evenings near the modern harbour. Check the pedestrian route from the hotel door, as the older lanes and the roads around newer developments are quite different environments."
+  },
+  "hotels": [
+    {
+      "listing": "InterContinental Regency Bahrain",
+      "name": "InterContinental Bahrain",
+      "story": "The InterContinental is a central Manama hotel near the modern Financial Harbour and the souq. Its address sits between the two areas that make the city’s expansion legible. The heritage value of a stay here comes from what you can step out to see.",
+      "nearby": "Compare the walk toward the harbour with the one into the souq. Visit Bab Al Bahrain before following the older streets behind it.",
+      "sources": [
+        [
+          "IHG · InterContinental Bahrain",
+          "https://www.ihg.com/intercontinental/hotels/us/en/manama/bahha/hoteldetail"
+        ]
+      ],
+      "stops": [
+        "Manama Souq",
+        "Bahrain Financial Harbour"
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Bahrain Authority for Culture and Antiquities · Bab Al Bahrain",
+      "https://culture.gov.bh/en/visitingbahrain/CulturalTourism/10top_must_dos/Name%2C10129%2Cen.html"
+    ]
+  ],
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "manama.jpg",
+    "w": 1150,
+    "h": 850,
+    "caption": "Bab Al Bahrain at the entrance to Manama Souq",
+    "alt": "Bab Al Bahrain at the entrance to Manama Souq",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bab_Al_Bahrain,_Manama,_Bar%C3%A9in,_2024-08-18,_DD_72.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "explore": [
+    [
+      "Old Manama",
+      "Bab Al Bahrain and Manama Souq"
+    ],
+    [
+      "Waterfront",
+      "Financial Harbour"
+    ],
+    [
+      "Museum outing",
+      "Bahrain National Museum"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read the history of Bab Al Bahrain on Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bab_Al_Bahrain"
+    },
+    {
+      "section": "walk",
+      "label": "Continue across the water to Muharraq’s Pearling Path",
+      "url": "/seo/hotels/middle-east/bh/Al%20Muharraq.html"
+    }
+  ]
+}

@@ -1,20 +1,10 @@
 {
   "city": "Colombo",
   "summary": "Compare Colombo's seafront promenade with the streets around Fort and the history of Galle Face Hotel.",
-  "historyTitle": "From Galle Face Green to the old port",
+  "historyTitle": "The green between the port and the ocean",
   "history": [
-    "Galle Face Green and the streets approaching Fort show Colombo from two different angles. One opens onto the Indian Ocean, while the other brings the city's civic buildings and commercial districts into view.",
+    "Galle Face Green opens the old city to the sea. People gather on the promenade while the approaches to Fort lead into a denser network of civic and commercial buildings. The Galle Face Hotel stands where those two experiences can be joined in a day. Its name comes from the same green that is still a public part of Colombo’s life.",
     "The walk from the Green toward Fort passes the former Parliament building and brings the transition from coastal open space to a denser part of the city into view. Take the walk at a pace that leaves time to look back at the shoreline. Going inland afterward makes a useful contrast with the broad promenade that gave the Galle Face Hotel its name."
-  ],
-  "places": [
-    [
-      "Galle Face Green",
-      "Choose a seafront base if you want to return to the promenade at different hours. The walk toward Fort also passes the old Parliament building."
-    ],
-    [
-      "Fort",
-      "Spend a separate part of your visit in the streets around Fort for a closer look at Colombo's older civic and commercial architecture."
-    ]
   ],
   "hotels": [
     {
@@ -25,6 +15,11 @@
           "Galle Face Hotel · Hotel history",
           "https://gallefacehotel.com/history/"
         ]
+      ],
+      "nearby": "The Green begins next to the hotel. Follow the shoreline toward the former Parliament building and then turn inland into Fort.",
+      "stops": [
+        "Galle Face Green",
+        "Former Parliament and Fort"
       ]
     }
   ],
@@ -50,5 +45,45 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Galle_Face_Hotel,_Colombo.JPG"
-  }
+  },
+  "walk": {
+    "title": "Walk the shoreline, then turn inland",
+    "text": "Set out along the Green and continue toward the old Parliament building and Fort. Compare the ocean-facing open space with the streets behind the waterfront. Choose another part of the day for exploring Fort in more depth rather than turning back as soon as the seafront ends."
+  },
+  "stay": {
+    "title": "Coast or Fort?",
+    "text": "Choose the Green for regular walks beside the sea. Fort works as a closer base for civic architecture and commercial streets. At the Galle Face Hotel, compare room locations and views if looking straight out to the water matters to you."
+  },
+  "chapters": [
+    {
+      "title": "How the seafront became public space",
+      "text": "The plan for Galle Face Green goes back to 1859 under Governor Henry George Ward. Its open stretch beside the sea offered space for activities that did not fit the tighter streets of Fort. The hotel opened a few years later and grew beside the same promenade. The pairing helps explain why the seafront became both a place for public outings and an address for visitors arriving in Colombo."
+    },
+    {
+      "title": "From the green to Fort",
+      "text": "Walk toward the old Parliament building and then turn inland. The older civic buildings sit near streets shaped by trade and administration, giving the route a different feeling from the open ocean frontage. Plan a separate hour for Fort if you want to follow this change through more than a single road. For a shorter stay, the stretch between the Green and Fort still tells the story clearly."
+    }
+  ],
+  "explore": [
+    [
+      "Seafront",
+      "Galle Face Green"
+    ],
+    [
+      "Fort",
+      "Old Parliament and civic streets"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read Sri Lanka Tourism’s history of Galle Face Green",
+      "url": "https://www.srilanka.travel/attractions/galle-face-green"
+    },
+    {
+      "section": "walk",
+      "label": "Explore the port and waterfront history of Mumbai",
+      "url": "/seo/hotels/asia/in/Mumbai%2C%20Maharashtra.html"
+    }
+  ]
 }

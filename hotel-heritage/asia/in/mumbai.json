@@ -2,20 +2,10 @@
   "city": "Mumbai, Maharashtra",
   "heading": "Mumbai",
   "summary": "See the Gateway of India area, the open space of the Oval Maidan and the harbour hotel that opened in 1903.",
-  "historyTitle": "From the harbour to Art Deco Mumbai",
+  "historyTitle": "The language of buildings around the Oval",
   "history": [
-    "South Mumbai's streets make the relationship between the city's port and its building history easy to see. The Victorian Gothic and Art Deco ensembles recognised by UNESCO show two waves of urban development, with the Oval Maidan a good place to read the styles side by side.",
+    "Mumbai’s harbour made the city a place of arrival and commerce. The buildings around the Oval Maidan show how that prosperity changed its architecture. Victorian Gothic buildings face the ground from the east, while later Art Deco blocks line its western side. On the waterfront in Colaba, the original Taj Mahal Palace adds another piece to the story of the city greeting travellers by sea.",
     "Stand at the Oval and look east for the Victorian Gothic buildings, then west for the later Art Deco blocks. The two groups share an open space, so their differences are visible without crossing the city. The Colaba harbour walk adds another layer: the waterfront hotel that opened in 1903 belongs to Mumbai’s history as a place of arrival as well as a city of public monuments."
-  ],
-  "places": [
-    [
-      "Colaba waterfront",
-      "Stay in or near Colaba to build an itinerary around the harbour, the Gateway of India and the surrounding streets."
-    ],
-    [
-      "Oval Maidan",
-      "Allow time to study the late nineteenth-century Gothic and twentieth-century Art Deco buildings on opposite sides of the open ground."
-    ]
   ],
   "hotels": [
     {
@@ -27,6 +17,11 @@
           "Taj Hotels · Mumbai hotel factsheet",
           "https://assets.tajhotels.com/en-in/hotels/taj-mahal-palace-mumbai/documents/taj-mahal-palace-mumbai-factsheet.pdf#page=2"
         ]
+      ],
+      "nearby": "Step out for the Gateway of India and the Colaba waterfront. Save the Oval Maidan for a separate walk inland to see the city’s Victorian Gothic and Art Deco streetscapes.",
+      "stops": [
+        "Gateway of India",
+        "Oval Maidan"
       ]
     }
   ],
@@ -38,6 +33,10 @@
     [
       "Decision",
       "https://whc.unesco.org/en/decisions/7132/"
+    ],
+    [
+      "UNESCO World Heritage Centre · Site history",
+      "https://whc.unesco.org/document/168687#page=1"
     ]
   ],
   "focus": "Colaba, Oval Maidan & The Taj Mahal Palace",
@@ -52,5 +51,45 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_Palace_Hotel_photo.jpg"
-  }
+  },
+  "walk": {
+    "title": "Colaba first, the Oval on foot",
+    "text": "Pair the Gateway of India area with the hotel frontage while you are by the harbour. Then head inland to the Oval and compare the two sides from the open ground. Move between the façades slowly enough to notice how their windows, rooflines and decoration change rather than covering the district as a list of landmarks."
+  },
+  "stay": {
+    "title": "Colaba or the Oval area?",
+    "text": "Choose Colaba if you want to begin and end the day on the waterfront. A central stay near the Oval suits visitors who want to compare the protected buildings over several short walks. Confirm which building and room type you are booking if the hotel occupies more than one part of a property."
+  },
+  "chapters": [
+    {
+      "title": "An open ground between two building booms",
+      "text": "Victorian Gothic buildings around the Oval belong to the earlier development of the public city, with institutions and official buildings prominent on its eastern side. Another period of expansion followed as land was reclaimed toward Back Bay in the twentieth century. Art Deco apartment and commercial buildings grew to the west, alongside the development of Marine Drive. The Oval offers a way to see two phases of Mumbai’s land use at once."
+    },
+    {
+      "title": "What the waterfront hotel adds",
+      "text": "When the Taj Mahal Palace opened in 1903, its Colaba address put it on Mumbai’s harbour front. Commercial travel and accommodation developed together there. A walk from the hotel frontage to the Oval therefore connects the city’s international arrivals with the planning changes that reshaped South Mumbai. Return by a different street if you have time; the continuity of the urban fabric is as revealing as the individual buildings."
+    }
+  ],
+  "explore": [
+    [
+      "Colaba",
+      "Gateway of India and harbour"
+    ],
+    [
+      "South Mumbai",
+      "Oval Maidan and Marine Drive"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Explore Mumbai’s Victorian Gothic and Art Deco ensembles",
+      "url": "https://whc.unesco.org/en/list/1480/"
+    },
+    {
+      "section": "stay",
+      "label": "Read about the Great Eastern Hotel and old commercial Kolkata",
+      "url": "/seo/hotels/asia/in/Kolkata.html"
+    }
+  ]
 }

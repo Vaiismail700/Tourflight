@@ -1,0 +1,89 @@
+{
+  "city": "Dublin",
+  "summary": "See how Dublin’s historic centre grew from the castle and river into Georgian streets, with a hotel tied to the creation of the Irish Free State.",
+  "focus": "Dublin Castle, Georgian Squares & The Shelbourne",
+  "historyTitle": "A city between a fortified site and civic squares",
+  "history": [
+    "Dublin Castle and St Stephen’s Green are close enough to visit on the same day, yet they describe very different kinds of urban life. The castle grew from a fortified position near an early settlement. The square and the Georgian streets near it came from a later city with more open public spaces and elaborate townhouses."
+  ],
+  "chapters": [
+    {
+      "title": "What the castle governed",
+      "text": "The site connects to the early settlement associated with the name Dubh Linn. From 1204 until 1922, the castle served English and later British rule in Ireland. Its surviving medieval elements and later State Apartments belong to different stages of that political role. Even a view from the outside helps explain why a building with an old defensive setting could become a centre of administration."
+    },
+    {
+      "title": "A hotel across from the Green",
+      "text": "As the city expanded, Georgian squares gave central Dublin more room around its public and private buildings. St Stephen’s Green offers a way to see how public space became part of the daily city. In 1922, work on the constitution of the Irish Free State took place at The Shelbourne beside the Green. Political history therefore connects the hotel and castle even though they were built for different purposes."
+    }
+  ],
+  "walk": {
+    "title": "Plan a walk with two centres",
+    "text": "Begin in the castle district and check current arrangements if you plan to enter. Continue toward Trinity College and the southern shopping streets, then spend time around St Stephen’s Green. Give Merrion Square its own short walk if Georgian architecture is a priority, rather than trying to cover all of the centre at once."
+  },
+  "stay": {
+    "title": "Castle or Georgian Dublin?",
+    "text": "Choose around the old centre for the castle and the nearby streets. Stay closer to the Green or Merrion Square if you would rather begin the day among parks and townhouses. Compare the routes you expect to repeat, as both places are often described simply as central Dublin."
+  },
+  "hotels": [
+    {
+      "listing": "The Shelbourne",
+      "name": "The Shelbourne, Autograph Collection",
+      "story": "The hotel stands on St Stephen’s Green. Its Constitution Room is associated with the 1922 drafting of the Irish Free State constitution, giving the address a place in the transition examined in the castle district. That connection gives the hotel a historical role beyond its position on the square.",
+      "nearby": "Walk the Green first and then continue toward the Georgian streets and the National Gallery area. Plan the castle visit separately if you want to see interiors rather than only pass the grounds.",
+      "sources": [
+        [
+          "Marriott · The Shelbourne and the Constitution Room",
+          "https://modules.marriott.com/resourcefiles/dubdt-the-shelbourne-autograph-collection-a4segmr-main/private-dining-brochure-2017.pdf#page=6"
+        ]
+      ],
+      "stops": [
+        "St Stephen’s Green",
+        "National Gallery area and Merrion Square"
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Visit Dublin · Dublin Castle",
+      "https://www.visitdublin.com/dublin-castle"
+    ],
+    [
+      "Visit Dublin · Georgian townhouses near the Green",
+      "https://www.visitdublin.com//accommodation/the-merrion"
+    ]
+  ],
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "dublin.jpg",
+    "w": 1200,
+    "h": 800,
+    "caption": "The Dubhlinn Gardens and Dublin Castle",
+    "alt": "The Dubhlinn Gardens and Dublin Castle",
+    "author": "J.-H. Janßen",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Dubhlinn_Gardens_Dublin_Castle_01.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "explore": [
+    [
+      "Old centre",
+      "Dublin Castle"
+    ],
+    [
+      "Georgian district",
+      "St Stephen’s Green and Merrion Square"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Explore Dublin Castle with Visit Dublin",
+      "url": "https://www.visitdublin.com/dublin-castle"
+    },
+    {
+      "section": "stay",
+      "label": "Compare another Georgian city walk in Edinburgh",
+      "url": "/seo/hotels/europe/gb/Edinburgh.html"
+    }
+  ]
+}

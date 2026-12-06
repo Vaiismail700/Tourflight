@@ -1,20 +1,10 @@
 {
   "city": "Hong Kong",
   "summary": "Visit Tsim Sha Tsui and take the Star Ferry toward Central, following a route that helps explain the Peninsula's location.",
-  "historyTitle": "Across Victoria Harbour",
+  "historyTitle": "The hotel at the end of the railway",
   "history": [
-    "Victoria Harbour ties together some of Hong Kong's most recognisable streets and waterfronts. The Star Ferry offers a way to experience that geography directly, with one short crossing linking Kowloon and Hong Kong Island.",
+    "The Clock Tower in Tsim Sha Tsui survives from the former railway terminus. Near it, ferry and sea journeys joined land travel, helping explain why the Peninsula stands where it does. The location is still legible from the harbour. Look back toward the Kowloon waterfront from the Star Ferry and the old geography of arrival becomes easier to picture.",
     "The Clock Tower on the Kowloon waterfront was erected in 1915 as part of the old railway terminus. It is a useful landmark for reading the site where rail and sea journeys once came together. Walk from the tower to the ferry and look back toward Tsim Sha Tsui once on the water. The route helps explain the Peninsula’s historic position near arriving passengers."
-  ],
-  "places": [
-    [
-      "Tsim Sha Tsui",
-      "Use the Kowloon waterfront for views across the harbour and a look at the Peninsula's setting near older arrivals points for rail and sea travellers."
-    ],
-    [
-      "Central by ferry",
-      "For a day split across the harbour, compare the distance from your hotel to the ferry pier as well as rail connections."
-    ]
   ],
   "hotels": [
     {
@@ -25,6 +15,11 @@
           "Hong Kong Tourism Board · The Peninsula",
           "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-the-peninsula.html"
         ]
+      ],
+      "nearby": "Head out toward the Clock Tower, Star Ferry and Kowloon waterfront. These places show how the hotel’s site once lined up with transport points used by arriving visitors.",
+      "stops": [
+        "Clock Tower",
+        "Star Ferry and the Kowloon waterfront"
       ]
     }
   ],
@@ -54,5 +49,45 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:The_Peninsula_Hong_Kong_(full_view).jpg"
-  }
+  },
+  "walk": {
+    "title": "A waterfront walk and a harbour crossing",
+    "text": "Start near the Clock Tower and follow the waterfront before taking the ferry toward Central. Give yourself time on the other side rather than turning straight back. The crossing is an easy way to see why hotel location should be judged in relation to the harbour as well as the rail map."
+  },
+  "stay": {
+    "title": "Where to base your stay",
+    "text": "Choose Tsim Sha Tsui if you want the clock tower and Kowloon waterfront nearby. Central makes sense if most of your plans are on Hong Kong Island. If staying in one to visit the other, compare the hotel's route to the ferry or MTR rather than straight-line distance."
+  },
+  "chapters": [
+    {
+      "title": "A terminus at the water’s edge",
+      "text": "In 1915, the Clock Tower was built as part of the terminus of the Kowloon–Canton Railway. Its position near the ferry and passenger waterfront shows why the old transport district mattered. Travellers arriving by sea could continue inland by train; visitors staying in the area could easily cross to Hong Kong Island. The Peninsula’s address made sense in relation to the transport network that existed when it opened."
+    },
+    {
+      "title": "What survives of the route",
+      "text": "The tower remains even though the terminus around it is gone. Use the Star Ferry as part of the visit and look back toward the waterfront from the deck. The relationship between the shore, the hotel and the crossing is still visible. That is more useful for understanding the district than treating the tower only as a spot to take a photograph."
+    }
+  ],
+  "explore": [
+    [
+      "Kowloon",
+      "Tsim Sha Tsui waterfront and Clock Tower"
+    ],
+    [
+      "Victoria Harbour",
+      "Star Ferry to Central"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read the Hong Kong Tourism Board’s Clock Tower history",
+      "url": "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-clock-tower.html"
+    },
+    {
+      "section": "stay",
+      "label": "Explore Singapore’s port-era hotels and civic buildings",
+      "url": "/seo/hotels/asia/sg/Singapore.html"
+    }
+  ]
 }

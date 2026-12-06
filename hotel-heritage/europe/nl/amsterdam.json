@@ -1,0 +1,85 @@
+{
+  "city": "Amsterdam",
+  "summary": "Follow the story of Amsterdam’s planned canals, then find what to see near an older hotel on the Amstel.",
+  "focus": "The Canal Ring, the Amstel & Tivoli Doelen",
+  "historyTitle": "Why the canals run in rings",
+  "history": [
+    "Stand on a bridge and look along two directions before you start walking. Amsterdam’s curved canals are the result of a planned expansion as the older port city grew. The links between water, streets and narrow buildings show how expansion was designed to serve trade as well as provide places to live."
+  ],
+  "chapters": [
+    {
+      "title": "Making room beyond the medieval centre",
+      "text": "From the end of the sixteenth century and throughout the seventeenth, Amsterdam extended its urban boundaries. Waterways, quays, streets and defensible edges were planned as elements of the same city. The Singelgracht marked a new line around the expansion. The newer canals therefore surround an older port rather than making up a sequence of unrelated scenic streets."
+    },
+    {
+      "title": "Homes set within the trading city",
+      "text": "The layout made it possible for homes, businesses and warehouses to occupy addresses reached from both land and water. Along canals such as Herengracht and Keizersgracht, space for houses was part of a broader plan rather than an afterthought. Near the older Amstel approaches, the streets and views are less regular. That difference is worth tracing in a single visit."
+    }
+  ],
+  "walk": {
+    "title": "Walk from the Amstel into the canal ring",
+    "text": "Begin at the Amstel near the old centre and cross a bridge to view the approaches from both sides. Follow a stretch of Herengracht or Keizersgracht, then turn into a connecting street and see how differently the second canal sits in the same neighbourhood. Allow its own time for a museum visit so the architecture walk does not become only a route between entrances."
+  },
+  "stay": {
+    "title": "Old centre or one of the quieter canals?",
+    "text": "A hotel near the Amstel suits a trip between the old centre and the canal ring. A base farther along the ring works if you intend to return to the canal streets repeatedly. Check bridges and routes from your station as well as the hotel’s distance on the map."
+  },
+  "hotels": [
+    {
+      "listing": "NH Collection Amsterdam Doelen",
+      "name": "Tivoli Doelen Amsterdam",
+      "story": "The current Tivoli brand tells a history that includes earlier innkeeping and the site’s relationship to a civic-guard setting associated with Rembrandt. The building has changed with time, and its interest lies in the way several uses came together at an active edge of the older city.",
+      "nearby": "Start with the bridges around the Amstel and the side streets toward Rembrandtplein. Give the canal ring its own walk rather than trying to see all the canals from one bridge.",
+      "sources": [
+        [
+          "Tivoli Hotels · Doelen history",
+          "https://www.tivolihotels.com/en/tivoli-doelen/history"
+        ]
+      ],
+      "stops": [
+        "Amstel bridges",
+        "Rembrandtplein and the canal ring"
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Amsterdam canal ring",
+      "https://whc.unesco.org/en/list/1349"
+    ]
+  ],
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "amsterdam.jpg",
+    "w": 1133,
+    "h": 850,
+    "caption": "Canal-side buildings in Amsterdam",
+    "alt": "Canal-side buildings in Amsterdam",
+    "author": "Sergey Galyonkin from Berlin, Germany",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Amsterdam_(8697325011).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "explore": [
+    [
+      "Amstel",
+      "Bridges and Rembrandtplein"
+    ],
+    [
+      "Canal ring",
+      "Herengracht and Keizersgracht"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Explore UNESCO’s description of Amsterdam’s canal ring",
+      "url": "https://whc.unesco.org/en/list/1349"
+    },
+    {
+      "section": "walk",
+      "label": "Compare canals and maritime trade in the Venice guide",
+      "url": "/seo/hotels/europe/it/Venice.html"
+    }
+  ]
+}

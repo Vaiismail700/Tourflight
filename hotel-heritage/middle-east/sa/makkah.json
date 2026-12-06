@@ -1,22 +1,29 @@
 {
   "city": "Makkah",
   "summary": "Explore the relationship between Masjid Al Haram, the Clock Tower and the way visitors choose where to stay.",
-  "historyTitle": "Staying near the Grand Mosque",
+  "historyTitle": "How pilgrimage shaped the city",
   "history": [
-    "The Grand Mosque is the focus of Makkah's religious geography. Its relationship to pilgrimage and the Kaaba explains why accommodation around it is chosen as much for the route to the mosque as for the view or distance on a map.",
+    "Makkah’s built environment makes the most sense when read around the Grand Mosque. The Kaaba is at its centre, the mataf provides space for circumambulation, and Safa and Marwah are connected by the route used for sa’i. As pilgrim numbers grew, successive expansions changed how people approach and move through the complex. The approach from a hotel matters as much as the distance shown on a map.",
     "The Grand Mosque was enlarged repeatedly as the number of pilgrims rose. One stage of Saudi expansion enlarged the open area around the Kaaba, known as the mataf, and provided additional space on the route between Safa and Marwah. These are different parts of the pilgrimage complex. When comparing nearby hotels, use the approach you expect to take and check current guidance for your visit."
   ],
-  "places": [
-    [
-      "Masjid Al Haram area",
-      "Compare walking routes to the mosque and check the actual approach from each hotel before choosing a property."
-    ],
-    [
-      "Clock Tower area",
-      "Use the tower as a landmark when comparing nearby stays. For your own travel dates, check the access information given by the property and local authorities."
-    ]
+  "hotels": [
+    {
+      "listing": "Makkah Clock Royal Tower, A Fairmont Hotel",
+      "name": "Makkah Clock Royal Tower, A Fairmont Hotel",
+      "story": "The clock tower is a modern landmark above the central pilgrimage district. The hotel’s location helps with orientation, while the mosque and its expansions tell the much older story of the area.",
+      "nearby": "Use Al Masjid Al Haram as the focus of your stay. Confirm the room view separately from the walking route and entrance you intend to use.",
+      "sources": [
+        [
+          "Fairmont · Makkah Clock Royal Tower",
+          "https://www.fairmont.com/en/hotels/makkah/makkah-clock-royal-tower.html"
+        ]
+      ],
+      "stops": [
+        "Masjid Al Haram",
+        "Clock Tower area"
+      ]
+    }
   ],
-  "hotels": [],
   "sources": [
     [
       "Visa & Tourism",
@@ -39,5 +46,45 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Edited_Great_Mosque_of_Mecca1_5-2019-ccsa4.0_(cropped).jpg"
-  }
+  },
+  "walk": {
+    "title": "Plan around your actual entrance",
+    "text": "Before comparing hotels, identify the areas of the complex you expect to use and check official guidance for the dates of your visit. Look at the route from the hotel entrance, paying attention to slopes and lifts where those matter for your group. Routes and crowd arrangements can differ by date."
+  },
+  "stay": {
+    "title": "Central hotel or a quieter base?",
+    "text": "The Clock Tower area puts you close to the central complex and gives you a recognisable landmark. A stay farther away can suit a different budget or pace, provided the route or hotel transport fits your schedule. Check the route separately from any room-view upgrade."
+  },
+  "chapters": [
+    {
+      "title": "What the expansions had to solve",
+      "text": "Pilgrimage brings repeated movement through the same sacred spaces, sometimes with very large numbers of people arriving together. The first major Saudi-era expansion of the Grand Mosque began in the mid-1950s. Later work enlarged areas for prayer and circulation, including parts of the route between Safa and Marwah. The changes help explain why upper levels, entrances and courtyards all matter to the way the complex functions today."
+    },
+    {
+      "title": "Reading the area from your hotel",
+      "text": "The Clock Tower is visible from many approaches because the modern hotel district is concentrated around the mosque. Its height is useful for orientation, while the low open space around the Kaaba tells a much older story of worship. When you pick a hotel, use the entrance and walking approach you expect to use. A room with a view and a convenient approach are separate features to check."
+    }
+  ],
+  "explore": [
+    [
+      "Central pilgrimage district",
+      "Masjid Al Haram"
+    ],
+    [
+      "Clock Tower area",
+      "Hotel approach and mosque access"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read about the historic expansions of the Grand Mosque",
+      "url": "https://www.spa.gov.sa/N2121541"
+    },
+    {
+      "section": "walk",
+      "label": "Continue to Madinah’s guide to the Prophet’s Mosque and Quba",
+      "url": "/seo/hotels/middle-east/sa/Madinah.html"
+    }
+  ]
 }

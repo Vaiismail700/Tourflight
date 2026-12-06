@@ -1,0 +1,90 @@
+{
+  "city": "Agra, Uttar Pradesh",
+  "heading": "Agra",
+  "summary": "See how Mughal rulers used the Yamuna River, then choose a hotel base around the Taj Mahal or closer to central Agra.",
+  "focus": "Taj Mahal, Agra Fort & Where to Stay",
+  "historyTitle": "Two Mughal monuments with different purposes",
+  "history": [
+    "Put Agra Fort and the Taj Mahal on the same mental map before planning the day. They sit along the same river, but one served a court and the other was built in memory of a person. Seeing them close together in the landscape gives an unusually direct view of how the Mughals used an imperial city’s riverfront."
+  ],
+  "chapters": [
+    {
+      "title": "Inside the enclosed city of the fort",
+      "text": "The powerful red sandstone enclosure took shape in the sixteenth century. Inside the walls are palaces, audience halls and places of worship developed under successive rulers. A visitor can move from an entrance that was planned for defence into rooms made for court meetings or residence. Those changes of scale matter because they show that the fort was also a working centre of government."
+    },
+    {
+      "title": "A statement in white marble",
+      "text": "Shah Jahan commissioned the Taj Mahal in memory of Mumtaz Mahal. UNESCO dates the construction of the main monument to the period from 1631 to 1648. The garden, water, gateway and riverside platform order the approach to the tomb. Leave time to see that approach unfold rather than treating the dome as the only thing to visit."
+    }
+  ],
+  "walk": {
+    "title": "Separate the Taj and the fort",
+    "text": "Begin at the Taj when you can give the grounds proper time, with your route planned around the entrance you will use. Visit the fort another part of the day. Look back toward the Yamuna from within the fort to connect the two sites. If the weather or queues make the morning slower, the itinerary still works because neither monument is dependent on a rushed transfer to the other."
+  },
+  "stay": {
+    "title": "East Gate or central Agra?",
+    "text": "Stay around Taj East Gate if the first priority is arriving early to the Taj. A central base may suit travellers who plan several different city visits or need a particular rail connection. Check the approach to each monument, especially if you are travelling with luggage or family."
+  },
+  "hotels": [
+    {
+      "listing": "The Oberoi Amarvilas Agra",
+      "name": "The Oberoi Amarvilas, Agra",
+      "story": "The hotel stands on Taj East Gate Road and is a contemporary resort, so its part in the itinerary is primarily its proximity to the monument. Its approach and garden setting give visitors a quiet place to begin a day at the Taj.",
+      "nearby": "Choose it if the Taj is the main reason for the stay. Plan a separate trip to Agra Fort and compare access to the actual Taj entrance before setting out.",
+      "sources": [
+        [
+          "Oberoi Hotels · Amarvilas travel information",
+          "https://www.oberoihotels.com/hotels-in-agra-amarvilas-resort/travel-information/"
+        ]
+      ],
+      "stops": [
+        "Taj Mahal via the East Gate area",
+        "Agra Fort as a separate outing"
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Taj Mahal",
+      "https://whc.unesco.org/en/list/252"
+    ],
+    [
+      "UNESCO · Agra Fort",
+      "https://whc.unesco.org/en/list/251/"
+    ]
+  ],
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "agra.jpg",
+    "w": 1200,
+    "h": 800,
+    "caption": "The sandstone architecture of Agra Fort",
+    "alt": "The sandstone architecture of Agra Fort",
+    "author": "Argha1812",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Agra_Fort_2.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "explore": [
+    [
+      "East Gate area",
+      "Taj Mahal"
+    ],
+    [
+      "Yamuna waterfront",
+      "Agra Fort"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-1",
+      "label": "Read UNESCO’s description of the Taj Mahal and its gardens",
+      "url": "https://whc.unesco.org/en/list/252"
+    },
+    {
+      "section": "walk",
+      "label": "Connect Agra with Humayun’s Tomb in the Delhi guide",
+      "url": "/seo/hotels/asia/in/Delhi.html"
+    }
+  ]
+}

@@ -1,22 +1,28 @@
 {
   "city": "Kathmandu",
   "summary": "Plan a stay around the old palace squares and Buddhist monuments of Kathmandu and its neighbouring valley cities.",
-  "historyTitle": "Palace squares of the Kathmandu Valley",
+  "historyTitle": "A valley of squares and sacred sites",
   "history": [
-    "The Kathmandu Valley's World Heritage property includes several separate monument zones. The palace squares and Buddhist and Hindu sites show how worship, royal life and urban design have developed side by side.",
+    "Kathmandu’s palace square is part of a wider valley heritage. In the old royal centres of Kathmandu, Patan and Bhaktapur, the palace and the temples share the same public space. Boudhanath and Swayambhu offer different views of Buddhist practice and architecture. The variety is the reason to give the valley more than a single quick stop.",
     "The World Heritage listing brings seven monument groups together. Three are old royal squares in Kathmandu, Patan and Bhaktapur. The others include the Buddhist sites of Swayambhu and Boudhanath and two Hindu temple precincts. Begin with Hanuman Dhoka in the city, then choose one or two outlying stops according to your interests instead of treating the valley as one compact site."
   ],
-  "places": [
-    [
-      "Hanuman Dhoka Durbar Square",
-      "Start in central Kathmandu for the historic palace complex and the temples around it."
-    ],
-    [
-      "Patan and Boudhanath",
-      "Plan time for a separate trip to Patan's palace square and another to Boudhanath if you want to see distinct parts of the valley's built heritage."
-    ]
+  "hotels": [
+    {
+      "listing": "Hotel Yak & Yeti",
+      "story": "The hotel opened in 1977 at a site associated with Lal Durbar. Its operator describes a later wing designed to respond to the architecture of the palace. This is a useful example of modern hotel development built around an older Kathmandu landmark.",
+      "nearby": "Durbar Marg is the immediate district. Hanuman Dhoka and Boudhanath are different outings, so check the route to each from the hotel.",
+      "sources": [
+        [
+          "Hotel Yak & Yeti · Lal Durbar and hotel history",
+          "https://yakandyeti.com/about/overview/"
+        ]
+      ],
+      "stops": [
+        "Durbar Marg",
+        "Hanuman Dhoka or Boudhanath on separate outings"
+      ]
+    }
   ],
-  "hotels": [],
   "sources": [
     [
       "UNESCO · Kathmandu Valley monument zones",
@@ -25,6 +31,10 @@
     [
       "Kathmandu Valley - UNESCO World Heritage Centre",
       "https://whc.unesco.org/en/list/121"
+    ],
+    [
+      "UNESCO World Heritage Centre · Site history",
+      "https://whc.unesco.org/document/180606#page=58"
     ]
   ],
   "focus": "Durbar Squares, Boudhanath & Where to Stay",
@@ -39,5 +49,45 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Basantapurpalace.JPG"
-  }
+  },
+  "walk": {
+    "title": "Choose two outings with different character",
+    "text": "Begin at Hanuman Dhoka Durbar Square and look at how the courtyards and temple buildings meet the streets. Choose Patan for a second palace square or Boudhanath for a different kind of site. Allow a separate visit for each so you have time beyond the main monument."
+  },
+  "stay": {
+    "title": "Where to base your stay",
+    "text": "A central address near Durbar Marg suits a trip using Kathmandu as a base. Compare transport to Patan or Boudhanath if either is the main reason for your visit. Allow additional time around working temples and choose routes according to the parts of the valley you will actually see."
+  },
+  "chapters": [
+    {
+      "title": "The palaces that gave the squares their name",
+      "text": "Many surviving buildings around the royal squares date from the fifteenth through eighteenth centuries. At Hanuman Dhoka, the palace shared space with ritual buildings and public courtyards. Look at the brickwork and carved timber on buildings arranged around the square; the details record Newar craft traditions as well as the authority of the kings who commissioned them."
+    },
+    {
+      "title": "Why the valley deserves more than one stop",
+      "text": "Kathmandu was one of several royal centres. Patan and Bhaktapur preserve their own squares, while places such as Boudhanath tell a story tied more closely to worship and pilgrimage. Seeing one royal square and one separate religious precinct gives a visitor a better sense of the valley. Plan travel between the sites before deciding whether to add a third stop."
+    }
+  ],
+  "explore": [
+    [
+      "Central Kathmandu",
+      "Hanuman Dhoka Durbar Square"
+    ],
+    [
+      "Valley excursions",
+      "Patan and Boudhanath"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-1",
+      "label": "Read UNESCO’s guide to the Kathmandu Valley monuments",
+      "url": "https://whc.unesco.org/en/list/121"
+    },
+    {
+      "section": "walk",
+      "label": "Compare the planned streets and palace sites of Jaipur",
+      "url": "/seo/hotels/asia/in/Jaipur%2C%20Rajasthan.html"
+    }
+  ]
 }

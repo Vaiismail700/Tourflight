@@ -1,22 +1,29 @@
 {
   "city": "Madinah",
   "summary": "Plan a Madinah stay around the Prophet’s Mosque district or a separate visit to the historic Quba Mosque.",
-  "historyTitle": "Two sites in the early history of Islam",
+  "historyTitle": "Reading the city through the Hijra",
   "history": [
-    "Madinah’s religious geography is closely connected to the Hijra. Quba Mosque’s history is associated with the Prophet Muhammad’s arrival as an emigrant. The Prophet’s Mosque is another focal point of the city and shapes the way many visitors choose their accommodation.",
+    "Quba and the Prophet’s Mosque mark two places associated with the Hijra and the first years of the Muslim community in Madinah. Quba’s role lies in the story of the arrival. The Prophet’s Mosque, founded in 622 CE, developed into a much larger complex through successive building campaigns. A visit to each shows how one religious history is connected to distinct places in the city.",
     "The Prophet’s Mosque was founded in 622 CE, the first year of the Hijra. Later rulers expanded it repeatedly, producing the much larger complex and courtyards seen today. Quba and the Prophet’s Mosque tell related stories about the same period, but each deserves its own visit. Check current access guidance and use the relevant entrance when comparing walking distances from hotels."
   ],
-  "places": [
-    [
-      "Prophet’s Mosque district",
-      "For visits to the mosque, compare the actual walking routes and gates from your hotel. Check official entry rules for your visit."
-    ],
-    [
-      "Quba Mosque",
-      "Allow a separate part of the itinerary for Quba. Its significance comes from the early history of the city as well as the building seen today."
-    ]
+  "hotels": [
+    {
+      "listing": "Dar Al Iman InterContinental",
+      "name": "InterContinental Dar Al Iman Madinah",
+      "story": "IHG places this hotel by the Prophet’s Mosque. For visitors here, the defining feature of the address is proximity to a site whose history began in the first year of the Hijra.",
+      "nearby": "Confirm the entrance and approach you will use. Make a separate outing to Quba to see the second site in the city's early Islamic history.",
+      "sources": [
+        [
+          "IHG · InterContinental Dar Al Iman Madinah",
+          "https://www.ihg.com/intercontinental/hotels/gb/en/madinah/medha/hoteldetail"
+        ]
+      ],
+      "stops": [
+        "Prophet’s Mosque",
+        "Quba Mosque as a separate outing"
+      ]
+    }
   ],
-  "hotels": [],
   "sources": [
     [
       "Saudi General Authority for Awqaf · Quba Mosque",
@@ -29,6 +36,10 @@
     [
       "The Courtyards of the Prophet’s Mosque",
       "https://alharamain.gov.sa/public/?page=nabawi-courtyards-en&site=ar"
+    ],
+    [
+      "General Authority · Development of the Prophet’s Mosque",
+      "https://alharamain.gov.sa/public/?page=nabawi-architecture-en"
     ]
   ],
   "focus": "The Prophet’s Mosque, Quba & Hotel Areas",
@@ -43,5 +54,45 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:View_of_Quba_Masjid.jpg"
-  }
+  },
+  "walk": {
+    "title": "Give each mosque its own outing",
+    "text": "Build the main part of your stay around your approach to the Prophet’s Mosque, then set aside a separate visit for Quba. Check official entrance and visitor guidance for your dates. The route between a hotel door and the area you need to reach is more useful than a straight-line distance."
+  },
+  "stay": {
+    "title": "Where to base your stay",
+    "text": "A hotel facing the central mosque area suits repeated visits on foot. Check the hotel entrance, any level changes and the relevant access routes if you are travelling with children or older relatives. Treat a Quba visit as a separate trip when choosing a central base."
+  },
+  "chapters": [
+    {
+      "title": "From the first mosque to later expansions",
+      "text": "The Prophet’s Mosque grew from its foundation in the first year of the Hijra. The Umayyad caliph Al-Walid ordered an early major expansion in the eighth century. Later periods, including the Ottoman era and modern Saudi expansions, brought further changes. The present complex therefore brings several periods together. Its large courtyards have a practical role in how worshippers enter and gather around the building."
+    },
+    {
+      "title": "Making the two visits meaningful",
+      "text": "Quba is connected to the arrival in Madinah; the Prophet’s Mosque is connected to the growth of the Muslim community after the arrival. They are distinct settings, with different approaches and different rhythms during a visit. Give each enough time to make sense on its own and check current access arrangements before setting out from a hotel near the central mosque."
+    }
+  ],
+  "explore": [
+    [
+      "Central mosque district",
+      "Prophet’s Mosque"
+    ],
+    [
+      "Separate outing",
+      "Quba Mosque"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read the Saudi Press Agency’s history of the mosque expansions",
+      "url": "https://www.spa.gov.sa/en/w2529586"
+    },
+    {
+      "section": "walk",
+      "label": "Compare pilgrimage-area layouts in the Makkah guide",
+      "url": "/seo/hotels/middle-east/sa/Makkah.html"
+    }
+  ]
 }

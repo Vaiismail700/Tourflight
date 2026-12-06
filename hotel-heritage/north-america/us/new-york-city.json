@@ -1,20 +1,10 @@
 {
   "city": "New York City",
   "summary": "Read SoHo's cast-iron buildings at street level and discover how the Soho Grand belongs to a later chapter in the district.",
-  "historyTitle": "Industrial facades and a later SoHo hotel",
+  "historyTitle": "Read SoHo above the shop windows",
   "history": [
-    "The SoHo–Cast Iron Historic District preserves commercial and industrial buildings whose facades tell the story of a different New York economy. Shops and hotels now share streets where the surviving architecture still records those earlier uses.",
+    "The broad upper windows and repeated cast-iron columns in SoHo give away its previous life as a commercial district. The same construction methods let builders vary the surface decoration from one building to the next. Shops and hotels now occupy streets where older facades retain much of that industrial character. The Soho Grand came later and consciously drew on the surrounding buildings.",
     "The most distinctive commercial buildings in SoHo date largely from the second half of the nineteenth century. Cast iron let builders repeat decorative columns and frame broad window openings. Compare a few façades from across the street to see how much variety that method allowed. The Soho Grand belongs to a much later era when the district’s industrial buildings had become part of its identity."
-  ],
-  "places": [
-    [
-      "SoHo historic district",
-      "Look above the shopfronts at repeated columns and broad windows. A short walk on a few different streets is more revealing than a single stop."
-    ],
-    [
-      "SoHo and nearby districts",
-      "Consider where you want to begin and end most days. A downtown base gives easy access to the lower Manhattan streets around SoHo, while other parts of the city need a separate outing."
-    ]
   ],
   "hotels": [
     {
@@ -25,6 +15,11 @@
           "Soho Grand · Hotel history",
           "https://www.sohogrand.com/about/history/"
         ]
+      ],
+      "nearby": "Its location makes Greene Street and the cast-iron district an easy focus for a downtown walk. Look at the older commercial buildings before returning to see how the hotel references that industrial character.",
+      "stops": [
+        "Greene Street",
+        "Broome Street and the cast-iron district"
       ]
     }
   ],
@@ -36,6 +31,10 @@
     [
       "Soho Grand · Hotel history",
       "https://www.sohogrand.com/about/history/"
+    ],
+    [
+      "NYC Landmarks Preservation Commission · SoHo district designation",
+      "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20221101/52-Greene-Street.pdf#page=3"
     ]
   ],
   "focus": "SoHo Cast Iron & Soho Grand Hotel",
@@ -50,5 +49,45 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Cast_Iron_Buildings_-_SoHo_Historic_District.jpg"
-  }
+  },
+  "walk": {
+    "title": "A short architecture circuit in Lower Manhattan",
+    "text": "Walk Greene Street and nearby cross streets such as Broome, often looking back from the opposite pavement. Then work toward the blocks you want to explore in the evening. Separating the two walks gives you time to see the nineteenth-century details before the streets become shopping destinations on your itinerary."
+  },
+  "stay": {
+    "title": "Where to base your stay",
+    "text": "Choose SoHo for Lower Manhattan streets and a stay oriented toward downtown. If most of your plans are farther north, compare subway access and expected travel before choosing. Pick a hotel address for the part of the day you will repeat."
+  },
+  "chapters": [
+    {
+      "title": "Why an industrial building can look ornate",
+      "text": "Cast-iron construction allowed columns and façade pieces to be made repeatedly and combined in different designs. In SoHo, those façades framed broad openings useful to commercial and manufacturing floors. When the area’s economy changed, former industrial spaces were reused and the history of the buildings remained visible at street level. The city designated the SoHo Cast Iron Historic District in 1973."
+    },
+    {
+      "title": "What to notice between Greene and Broome",
+      "text": "Give yourself time to look up above the lower shop fronts. Repeated columns and decorative panels often tell more about the original construction than the newer signs. The Soho Grand belongs to the district’s later hotel and retail era, so start with an older block and compare its industrial details with the way the hotel evokes them."
+    }
+  ],
+  "explore": [
+    [
+      "SoHo",
+      "Greene and Broome Streets"
+    ],
+    [
+      "Lower Manhattan",
+      "Cast-iron historic district"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read New York City’s SoHo Cast Iron Historic District record",
+      "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20221101/52-Greene-Street.pdf#page=3"
+    },
+    {
+      "section": "stay",
+      "label": "Explore another re-used industrial quarter in Toronto",
+      "url": "/seo/hotels/north-america/ca/Toronto%2C%20Ontario.html"
+    }
+  ]
 }

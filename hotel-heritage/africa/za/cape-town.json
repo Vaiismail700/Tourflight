@@ -1,20 +1,10 @@
 {
   "city": "Cape Town",
   "summary": "Walk the historic streets below Signal Hill and discover the building that became Cape Heritage Hotel.",
-  "historyTitle": "From Heritage Square to Bo-Kaap",
+  "historyTitle": "Reading the streets below Signal Hill",
   "history": [
-    "Central Cape Town's streets can show very different parts of the city's past over a short walk. Heritage Square preserves late-eighteenth-century buildings. Bo-Kaap's history includes people who were enslaved or exiled from other parts of the Dutch colonial world.",
+    "Heritage Square and Bo-Kaap are close, but they tell distinct stories. The square preserves buildings from the late eighteenth-century town. Under Signal Hill, Bo-Kaap grew from streets that housed enslaved and exiled people and developed into a living community with its own religious and cultural history. Its coloured houses deserve to be seen in that context.",
     "Many of the low houses in Bo-Kaap grew out of rental housing established from the 1760s. The area’s heritage is also part of the history of people brought to the Cape under Dutch colonial rule and the communities they formed. Look at the shape of the streets and houses, then make time for a museum or local account to understand who lived there."
-  ],
-  "places": [
-    [
-      "Heritage Square",
-      "Choose the city centre if you want to compare older commercial buildings and streets during a walk."
-    ],
-    [
-      "Bo-Kaap",
-      "The slopes below Signal Hill give the neighbourhood its setting. Take time to learn about its communities as well as looking at the street architecture."
-    ]
   ],
   "hotels": [
     {
@@ -25,6 +15,11 @@
           "Cape Heritage Hotel · Heritage Square history",
           "https://www.capeheritage.co.za/heritage-square/"
         ]
+      ],
+      "nearby": "Stay in Heritage Square for the historic city blocks nearby. Walk toward Bo-Kaap for the area beneath Signal Hill and allow time to learn about its history beyond the house colours.",
+      "stops": [
+        "Heritage Square",
+        "Bo-Kaap"
       ]
     }
   ],
@@ -36,6 +31,10 @@
     [
       "Cape Heritage Hotel · Heritage Square history",
       "https://www.capeheritage.co.za/heritage-square/"
+    ],
+    [
+      "South African History Online · Auwal Masjid",
+      "https://sahistory.org.za/place/auwal-masjid-cape-town"
     ]
   ],
   "focus": "Bo-Kaap, Heritage Square & Historic Hotels",
@@ -50,5 +49,45 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Boe-Kaap.jpg"
-  }
+  },
+  "walk": {
+    "title": "From the square up to Bo-Kaap",
+    "text": "Start around Heritage Square, then walk toward the slopes and take time to learn from a local museum or heritage account. Notice how the slope affects street design and views. Plan other outings, such as a waterfront day, separately from this central-city circuit."
+  },
+  "stay": {
+    "title": "Where to base your stay",
+    "text": "Choose the city centre for easy access to Heritage Square and Bo-Kaap. A coastal or waterfront base suits a different daily itinerary and involves a transfer back to these streets. For the old architecture at the doorstep, compare the actual city block the property occupies."
+  },
+  "chapters": [
+    {
+      "title": "A community history recorded in streets",
+      "text": "The early houses of Bo-Kaap included rentals occupied by people whose lives were shaped by slavery and exile under colonial rule. Over time the district became a centre of Muslim life at the Cape. Auwal Masjid, established in the 1790s, helps put that history into a particular street and a place that still serves a community. Look at the changes in slope and the small scale of the street frontages as well as the colours of the houses."
+    },
+    {
+      "title": "Connect the old houses to the city around them",
+      "text": "A walk out of Heritage Square toward Bo-Kaap moves from older commercial blocks towards residential streets on the hill. That change is part of the history, not just a difference in scenery. If your time is limited, see the two areas together and give the waterfront another part of the day so you can look carefully at how the central streets fit."
+    }
+  ],
+  "explore": [
+    [
+      "City centre",
+      "Heritage Square"
+    ],
+    [
+      "Signal Hill slopes",
+      "Bo-Kaap and Auwal Masjid"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read the history of Auwal Masjid in Bo-Kaap",
+      "url": "https://sahistory.org.za/place/auwal-masjid-cape-town"
+    },
+    {
+      "section": "walk",
+      "label": "Visit Nairobi’s railway and museum districts in our Kenya guide",
+      "url": "/seo/hotels/africa/ke/Nairobi.html"
+    }
+  ]
 }

@@ -1,22 +1,29 @@
 {
   "city": "Kyoto",
   "summary": "Build a Kyoto stay around the city's temple districts and garden design, with time to travel between sites.",
-  "historyTitle": "An imperial capital in gardens and temple precincts",
+  "historyTitle": "An imperial city told through its landscapes",
   "history": [
-    "Kyoto was established as an imperial capital in 794 and remained the imperial seat into the nineteenth century. Its World Heritage monuments are spread across several areas and preserve different periods of Japanese architecture and landscape design.",
+    "Kyoto grew as an imperial capital, and its monuments show what different periods valued in the space around a building. At Kiyomizu-dera the hillside is part of the experience. At Ryōan-ji, the landscape is designed to be read slowly from a more contained viewpoint. Travel between the districts to see how much of Kyoto’s heritage lies in those differences.",
     "UNESCO groups 17 monuments across Kyoto, Uji and Otsu. Their variety is one reason Kyoto rewards a selective itinerary. Kiyomizu-dera offers an experience shaped by its hillside setting. The garden at Ryōan-ji invites a slower visit focused on what can be seen from a fixed vantage point. Plan travel between these areas so you have time to appreciate those different relationships to landscape."
   ],
-  "places": [
-    [
-      "Eastern Kyoto",
-      "Choose the eastern side of the city if your itinerary centres on Kiyomizu-dera and the streets around it."
-    ],
-    [
-      "Northwestern Kyoto",
-      "Keep a separate part of your visit for the monuments around Kinkaku-ji and Ryōan-ji. Comparing their landscapes offers a different experience from trying to fit every temple into one circuit."
-    ]
+  "hotels": [
+    {
+      "listing": "Kyoto Hotel Okura",
+      "name": "Hotel Okura Kyoto",
+      "story": "The operator dates the business to 1888. That history belongs to the institution rather than the period of the present building. Its central setting suits travellers who want to explore different temple districts from one base.",
+      "nearby": "Give Kiyomizu-dera and the northwestern gardens separate outings from the hotel. Use the central address to compare transport for both.",
+      "sources": [
+        [
+          "Hotel Okura Kyoto · Name and history",
+          "https://www.hotel.kyoto/okura/wp-content/uploads/sites/2/2021/05/2021_11Rename-information.pdf#page=1"
+        ]
+      ],
+      "stops": [
+        "Kiyomizu-dera as an eastern outing",
+        "Ryōan-ji as a separate outing"
+      ]
+    }
   ],
-  "hotels": [],
   "sources": [
     [
       "Historic Monuments of Ancient Kyoto (Kyoto, Uji and Otsu Cities) - UNESCO World Heritage Centre",
@@ -35,5 +42,45 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Kiyomizu.jpg"
-  }
+  },
+  "walk": {
+    "title": "Give eastern and northwestern Kyoto their own time",
+    "text": "Start in the east with Kiyomizu-dera and nearby streets. Save the northwestern temple gardens, including Ryōan-ji, for another outing. Use the route between districts to plan transport, as the main sights grouped under Kyoto’s heritage listing are spread beyond a single walk."
+  },
+  "stay": {
+    "title": "Where to base your stay",
+    "text": "Choose eastern Kyoto if the temple slopes and adjacent streets are the priority. A central stay can work better for several separate outings, including travel toward the northwest. Pick a hotel for the journeys you plan to repeat rather than the attraction that looks closest on the map."
+  },
+  "chapters": [
+    {
+      "title": "A long imperial capital, built over centuries",
+      "text": "Kyoto’s founding in 794 gave the area a capital laid out with reference to models from China. The buildings seen today come from different periods in a city that remained the imperial seat into the nineteenth century. The surviving monuments therefore show changes in temple building and garden design over centuries instead of reflecting one moment of construction."
+    },
+    {
+      "title": "Why there is no single Kyoto heritage district",
+      "text": "The listed monuments are spread across Kyoto, Uji and Otsu. Kiyomizu-dera’s hillside approach is a different use of the land from the enclosed gardens around Ryōan-ji. Plan fewer sites and spend more time looking at their layout. Choose eastern Kyoto for one outing and make a separate journey if your interests take you towards the northwestern gardens."
+    }
+  ],
+  "explore": [
+    [
+      "Eastern Kyoto",
+      "Kiyomizu-dera"
+    ],
+    [
+      "Northwestern Kyoto",
+      "Kinkaku-ji and Ryōan-ji"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-1",
+      "label": "See the full list of ancient Kyoto’s UNESCO monuments",
+      "url": "https://whc.unesco.org/en/list/688"
+    },
+    {
+      "section": "walk",
+      "label": "Plan a separate Tokyo visit around Hibiya and the Imperial Hotel",
+      "url": "/seo/hotels/asia/jp/Tokyo.html"
+    }
+  ]
 }

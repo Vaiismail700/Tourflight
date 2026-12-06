@@ -1,0 +1,85 @@
+{
+  "city": "Lisbon",
+  "summary": "Read the changes brought by Lisbon’s 1755 earthquake, then choose between Baixa, the old hills and the streets around Chiado.",
+  "focus": "Baixa, Alfama & Where to Stay",
+  "historyTitle": "The square on the site of a royal palace",
+  "history": [
+    "At Praça do Comércio, Lisbon opens onto the Tagus. Locals also call the square Terreiro do Paço, recalling the palace once on the site. The shoreline and the symmetry of the buildings show how reconstruction after the 1755 earthquake made a new public face for the city in a place already central to its history."
+  ],
+  "chapters": [
+    {
+      "title": "Reconstruction and a regular street plan",
+      "text": "The earthquake and its aftermath damaged the lower city. The rebuilding of Baixa established a more regular layout, with broad approaches and streets arranged around commerce. Walk north through the arch from Praça do Comércio and the pattern becomes obvious. The streets do not read in the same way as the narrow, sloping alleys of older districts. That difference is visible at ground level rather than only in records of the earthquake."
+    },
+    {
+      "title": "Life in the hills and above the new centre",
+      "text": "Alfama preserves a street pattern different from the reconstructed heart of Baixa. Chiado and the area around Praça Luís de Camões tell another story of routes connecting different levels of the city. It is worth moving between two of these areas on separate walks. The changes in gradient, street width and sight lines explain why accommodation in one can feel quite different from another."
+    }
+  ],
+  "walk": {
+    "title": "From the waterfront up to Chiado",
+    "text": "Begin in Praça do Comércio and look back through Rua Augusta before heading toward an upper district. Give Alfama its own walk if the steep streets are one reason for the trip. In Chiado, pause at the square and then compare the surrounding streets with the wider layout you saw in Baixa."
+  },
+  "stay": {
+    "title": "Choose by terrain as well as district",
+    "text": "A Baixa hotel makes sense for repeat visits to the river and central shopping streets. Chiado suits a trip between the lower city and the areas above it. Check hills and the last part of the approach from transport before booking, especially if you will carry bags yourself."
+  },
+  "hotels": [
+    {
+      "listing": "Bairro Alto Hotel",
+      "name": "Bairro Alto Hotel",
+      "story": "The hotel at Praça Luís de Camões occupies a restored eighteenth-century building that once housed the Grand Hôtel de L’Europe. It offers a window into the later hospitality life of the rebuilt city, at a square that connects different districts.",
+      "nearby": "Use the Chiado streets and Praça Luís de Camões on the first outing. Allow time for the walk down toward Baixa and Praça do Comércio rather than treating the waterfront and the square as one level of the city.",
+      "sources": [
+        [
+          "Leading Hotels of the World · Bairro Alto Hotel",
+          "https://www.lhw.com/hotel/Bairro-Alto-Hotel-Lisbon-Portugal?editroom=1&indate=20250625&numadult1=2&numchild1=0&ot=g&outdate=20250627&rooms=1"
+        ]
+      ],
+      "stops": [
+        "Praça Luís de Camões",
+        "Baixa and Praça do Comércio"
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Visit Lisboa · Praça do Comércio",
+      "https://www.visitlisboa.com/en/places/praca-do-comercio-terreiro-do-paco"
+    ]
+  ],
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "lisbon.jpg",
+    "w": 1200,
+    "h": 236,
+    "caption": "Praça do Comércio beside the Tagus in Lisbon",
+    "alt": "Praça do Comércio beside the Tagus in Lisbon",
+    "author": "Utilisateur ouikipedia",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Panorama_of_Pra%C3%A7a_do_comercio.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "explore": [
+    [
+      "Baixa",
+      "Praça do Comércio and Rua Augusta"
+    ],
+    [
+      "Hills",
+      "Alfama, Chiado and Praça Luís de Camões"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read the history of Praça do Comércio from Visit Portugal",
+      "url": "https://www.visitportugal.com/en/NR/exeres/64BE2716-BB28-4041-8E05-594DF1BAAE95"
+    },
+    {
+      "section": "walk",
+      "label": "Follow another waterfront-and-bridge walk along the Seine in Paris",
+      "url": "/seo/hotels/europe/fr/Paris.html"
+    }
+  ]
+}

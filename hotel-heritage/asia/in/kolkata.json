@@ -1,20 +1,10 @@
 {
   "city": "Kolkata",
   "summary": "Explore Kolkata's nineteenth-century hotel heritage through The LaLiT Great Eastern and the surrounding city centre.",
-  "historyTitle": "A trading city's old centre",
+  "historyTitle": "What an old hotel reveals about Kolkata",
   "history": [
-    "Kolkata's long history as a trading and administrative centre can be read in the variety of buildings around its old commercial districts. Great Eastern's history spans successive eras, from the early hotel business to the redevelopment of the property as a contemporary stay.",
+    "The Great Eastern began as a hotel in a city whose commercial reach was expanding. Its building changed as tastes and demand changed, leaving different periods visibly adjacent. Elsewhere, Victoria Memorial Hall tells a later public story through its monumental architecture and museum collection. Visiting both gives more context than looking at their façades in isolation.",
     "Extend a visit to the old commercial district with a separate stop at Victoria Memorial Hall. Opened to the public in 1921, the museum now holds material from multiple phases of India’s history. It provides useful context for the Great Eastern building, whose Victorian and Edwardian sections belong to earlier phases of the same city’s development."
-  ],
-  "places": [
-    [
-      "Old commercial centre",
-      "Stay near the centre if you want to see the streets around the old commercial buildings at different times of day."
-    ],
-    [
-      "Around the Great Eastern",
-      "Use the hotel's area as an anchor for a walk and look at how late-colonial building forms sit beside modern shops and offices."
-    ]
   ],
   "hotels": [
     {
@@ -26,6 +16,11 @@
           "Best Luxury 5 Star Hotel in Kolkata",
           "https://www.thelalit.com/the-lalit-kolkata/"
         ]
+      ],
+      "nearby": "Use the hotel to see older commercial Kolkata around the building. Allow a separate visit for Victoria Memorial and the Maidan so both parts of the city receive time.",
+      "stops": [
+        "Old commercial streets",
+        "Victoria Memorial Hall as a separate outing"
       ]
     }
   ],
@@ -41,6 +36,10 @@
     [
       "India Ministry of Culture · Victoria Memorial Hall",
       "https://www.culture.gov.in/files/inline-documents/Directory_of_Indian_Museums_080620231.pdf#page=681"
+    ],
+    [
+      "India Ministry of Culture · Victoria Memorial Hall",
+      "https://www.indiaculture.gov.in/sites/default/files/annual-reports/Final_English_Annual_Report_23-24_for_Net_29082024.pdf#page=29"
     ]
   ],
   "focus": "Great Eastern Hotel, Victoria Memorial & Stays",
@@ -55,5 +54,45 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Great_Eastern_Entry.jpg"
-  }
+  },
+  "walk": {
+    "title": "Two ways to read the old centre",
+    "text": "First explore the streets around the hotel and the old commercial centre. Then set aside time for Victoria Memorial Hall and the open ground around it. The scale changes from dense working streets to a planned monument. That difference helps explain which history each area represents."
+  },
+  "stay": {
+    "title": "Where to base your stay",
+    "text": "Choose the old city centre if you intend to spend time in the streets around the hotel. For a museum-focused trip, compare routes toward the Maidan and Victoria Memorial as well. Staying near one makes it easier to return after a short first visit."
+  },
+  "chapters": [
+    {
+      "title": "A commercial hotel and a public monument",
+      "text": "The early Great Eastern business began when Kolkata, then Calcutta, was an important centre of British Indian trade and administration. The hotel’s successive parts reflect a building changed over time to receive more guests and adapt to newer expectations. Victoria Memorial comes from another strand of that history. Its foundation stone was laid in 1906 and it opened to the public in 1921 as a museum and memorial."
+    },
+    {
+      "title": "What to look for on the ground",
+      "text": "Around the hotel, the widths of streets and the way buildings meet the pavements suit the daily movement of a commercial district. At the memorial, the scale changes to a building set back in grounds and designed to be viewed from a distance. Take in both settings for a sense of how the city used public space differently, and allow museum time to see how the collections have evolved."
+    }
+  ],
+  "explore": [
+    [
+      "Old commercial centre",
+      "Great Eastern Hotel and market streets"
+    ],
+    [
+      "Maidan",
+      "Victoria Memorial Hall"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read the official museum history of Victoria Memorial Hall",
+      "url": "https://museumsofindia.gov.in/repository/museum/vmh_kol"
+    },
+    {
+      "section": "stay",
+      "label": "Compare another historic Indian hotel and waterfront in Mumbai",
+      "url": "/seo/hotels/asia/in/Mumbai%2C%20Maharashtra.html"
+    }
+  ]
 }

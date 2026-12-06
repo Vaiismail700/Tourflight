@@ -1,0 +1,85 @@
+{
+  "city": "Luxor",
+  "summary": "Understand why ancient Thebes developed on both banks of the Nile and choose a Luxor base for temples, tombs and river crossings.",
+  "focus": "Karnak, the West Bank & Winter Palace Hotel",
+  "historyTitle": "Two banks share one ancient city",
+  "history": [
+    "A visitor in Luxor can see the river almost before seeing the monuments. On the east bank, the temples of Karnak and Luxor stood within the active life of Thebes. Across the Nile, the west-bank hills hold tombs and other monuments associated with the dead. Build the visit around that division and the large distances between individual sites make more sense."
+  ],
+  "chapters": [
+    {
+      "title": "A capital and a centre of worship",
+      "text": "Ancient Thebes was a royal centre during the Middle and New Kingdoms. Karnak grew as a complex dedicated above all to Amun, expanded by generations of rulers. Luxor Temple occupied a different place in the city’s religious life. A visit to both is more rewarding when one looks at how different halls, courts and approaches were added instead of expecting one vast building from one moment."
+    },
+    {
+      "title": "Across the river for the necropolis",
+      "text": "The west-bank valleys and temples show the work involved in commemorating royalty and elites. The Valley of the Kings and the wider archaeological area offer a different environment from the east-bank temples. Allow travel between sites and give close attention to the architecture and landscape around the tombs. The division between the two banks gives a structure to a trip that can otherwise become a rush between famous names."
+    }
+  ],
+  "walk": {
+    "title": "One side of the river at a time",
+    "text": "Start with Karnak and schedule Luxor Temple around a different part of the day. Give the main west-bank itinerary a separate outing and plan your crossing and onward transport in advance. A walk along the Corniche between the hotel district and Luxor Temple makes an easy introduction to the orientation of the city."
+  },
+  "stay": {
+    "title": "East-bank Corniche or west-bank base?",
+    "text": "The east bank suits hotel access to the temples, station and city streets. A west-bank base can work for a trip built around repeated visits to the necropolis. Check the transport you will use for the other side of the river before choosing a stay."
+  },
+  "hotels": [
+    {
+      "listing": "Sofitel Winter Palace Luxor",
+      "name": "Sofitel Winter Palace Luxor",
+      "story": "The Winter Palace grew out of the later era when visitors arrived to see Egypt’s ancient monuments and stayed beside the Nile. Its garden and riverfront position belong to that hospitality history. The hotel is a distinct chapter from the much earlier temples outside.",
+      "nearby": "Use its Corniche setting for Luxor Temple and riverside walks. Make a separate outing for the Valley of the Kings and other west-bank sites.",
+      "sources": [
+        [
+          "Historic Hotels Worldwide · Winter Palace Luxor",
+          "https://www.historichotels.org/pdfs/uploads/Top_25_Lists/Haunted/2023/The_2024_Top_25_Historic_Hotels_Worldwide_Most_Magnificent_Gardens_List_Is_Announced_-_May_2024.pdf#page=9"
+        ]
+      ],
+      "stops": [
+        "Luxor Temple and the Corniche",
+        "Valley of the Kings as a separate outing"
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Ancient Thebes",
+      "https://whc.unesco.org/en/list/87"
+    ]
+  ],
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "luxor.jpg",
+    "w": 1200,
+    "h": 803,
+    "caption": "Luxor Temple in the evening",
+    "alt": "Luxor Temple in the evening",
+    "author": "Holger Uwe Schmitt",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1550_bis_1070_v._Chr._ca._wurde_der_Tempel_von_Luxor_erbaut._01.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "explore": [
+    [
+      "East bank",
+      "Karnak and Luxor Temple"
+    ],
+    [
+      "West bank",
+      "Valley of the Kings"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read UNESCO’s account of ancient Thebes",
+      "url": "https://whc.unesco.org/en/list/87"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Compare the Theban monuments with Historic Cairo and Giza",
+      "url": "/seo/hotels/africa/eg/Cairo.html"
+    }
+  ]
+}

@@ -1,20 +1,10 @@
 {
   "city": "Jakarta",
   "summary": "Visit Kota Tua and the early trading districts, then look for a later period of Jakarta's architecture in Menteng.",
-  "historyTitle": "From the old port to Art Deco Menteng",
+  "historyTitle": "The port behind the old city hall",
   "history": [
-    "Kota Tua offers a view of the port-era city through former civic buildings and streets associated with colonial Batavia. Its public square and the wider port setting help explain why this part of Jakarta developed as a trading centre.",
+    "Jakarta’s old town is easier to understand if you see Fatahillah Square as part of a port city rather than a stand-alone monument. The former town hall sits inland of Sunda Kelapa and its warehouses. Menteng gives you a later chapter, when parts of the city took on a more residential character and buildings such as the 1920s one housing The Hermitage were built.",
     "The Fatahillah Museum occupies the former city hall. Its position between the old civic district and the approach to Sunda Kelapa connects the story of government to the working port. Start in the square to orient yourself, then plan whether to add the harbour area or head separately to Menteng for a later period of the city’s architecture."
-  ],
-  "places": [
-    [
-      "Kota Tua",
-      "Give the old quarter its own visit so you can see the square and neighbouring streets without rushing to another district."
-    ],
-    [
-      "Menteng",
-      "Choose Menteng for a separate look at a later architectural era. Build travel time across the city into your hotel choice."
-    ]
   ],
   "hotels": [
     {
@@ -26,6 +16,11 @@
           "The Hermitage, a Tribute Portfolio Hotel, Jakarta",
           "https://www.marriott.com/en-us/hotels/jkttx-the-hermitage-a-tribute-portfolio-hotel-jakarta/overview/"
         ]
+      ],
+      "nearby": "The building is in Menteng, where you can see a different era of Jakarta from the old port. Treat Fatahillah Square and the former town hall as a separate outing.",
+      "stops": [
+        "Menteng",
+        "Kota Tua and Fatahillah Square as a separate outing"
       ]
     }
   ],
@@ -55,5 +50,45 @@
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Batavia_City_Hall_(Jakarta_History_Museum)_Fatahillah_Square_(2025)_-_img_01.jpg"
-  }
+  },
+  "walk": {
+    "title": "Kota Tua and Menteng in two outings",
+    "text": "Start with the square and the Jakarta History Museum in the former hall. Decide afterward whether to follow the port story toward Sunda Kelapa or give Menteng a separate outing. Keep cross-city traffic in mind if you try to see both districts on the same day."
+  },
+  "stay": {
+    "title": "Where to base your stay",
+    "text": "Stay in or near Kota Tua if your trip is centred on the early city and port. Menteng works if you want a central residential setting and a separate day for the old town. Compare your departure points as well as the name of the district."
+  },
+  "chapters": [
+    {
+      "title": "The business of government in old Batavia",
+      "text": "The former city hall at Fatahillah Square was built in 1710. It housed the Dutch East India Company’s administration and later served the colonial government. The building’s relationship to Sunda Kelapa is central to its story. Ships and warehouses provided the material reason for a civic centre to grow inland, while offices, courts and detention spaces tell how trade was governed."
+    },
+    {
+      "title": "From the port city to the residential city",
+      "text": "Save time to see the former city hall in relation to the buildings around the square before leaving Kota Tua. Menteng’s later streets and the building that became The Hermitage represent a different phase of Jakarta, with a residential district and its own architectural character. Travel between the two with time to spare so the newer part does not become an afterthought."
+    }
+  ],
+  "explore": [
+    [
+      "Kota Tua",
+      "Fatahillah Square and Jakarta History Museum"
+    ],
+    [
+      "Menteng",
+      "Twentieth-century buildings"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Explore the Fatahillah Museum in the former Batavia city hall",
+      "url": "https://www.indonesia.travel/id/id/destination/java/jakarta/dki-jakarta---fatahilah-museum"
+    },
+    {
+      "section": "walk",
+      "label": "Compare Jakarta’s trading quarter with Hoi An’s merchant town",
+      "url": "/seo/hotels/asia/vn/Hoi%20An.html"
+    }
+  ]
 }

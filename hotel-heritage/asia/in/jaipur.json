@@ -1,0 +1,86 @@
+{
+  "city": "Jaipur, Rajasthan",
+  "heading": "Jaipur",
+  "summary": "Read Jaipur’s planned streets, find what to see around the City Palace and compare palace stays with hotels near the bazaars.",
+  "focus": "City Palace, Hawa Mahal & Rambagh Palace",
+  "historyTitle": "The capital built on a plan",
+  "history": [
+    "Jaipur can feel like a busy collection of bazaars until you look along one of its main streets. The buildings make a continuous frontage, and major roads meet in planned squares. Those features came from a decision to build a capital on the plain rather than keep expanding a hill settlement. The old city still uses its planned roads as working streets."
+  ],
+  "chapters": [
+    {
+      "title": "Sawai Jai Singh II’s new capital",
+      "text": "Sawai Jai Singh II founded the walled city in 1727. Its grid produced distinct sectors called chowkris, combining a geometric layout with ideas about the organisation of a traditional Hindu city. Markets lined the larger streets. As you walk from a bazaar toward the palace area, the relation between public commerce and a ceremonial centre becomes easier to see."
+    },
+    {
+      "title": "A court with an interest in observation",
+      "text": "The City Palace occupies a central position, and Jantar Mantar nearby shows another interest of the founder: large instruments gave the court a way to observe the sky. Hawa Mahal’s windowed frontage shows yet another relationship with public life, looking out over the street from within a building associated with the palace. These buildings are close, but they were made for different activities."
+    }
+  ],
+  "walk": {
+    "title": "A walk inside the walls",
+    "text": "Begin around the City Palace and leave time for Jantar Mantar as a visit in its own right. Continue toward Hawa Mahal, pausing to view it from across the road if traffic permits. Save the bazaar lanes for a slower return. If you plan to see Amber, make that a separate outing outside this circuit and account for the journey from wherever you stay."
+  },
+  "stay": {
+    "title": "Old city or a palace base?",
+    "text": "A base near the walled city suits early walks and a trip focused on bazaars and monuments. A stay south of the old centre can work if you want time on larger hotel grounds and are happy to make a separate city outing."
+  },
+  "hotels": [
+    {
+      "listing": "Rambagh Palace",
+      "name": "Rambagh Palace",
+      "story": "The property began in 1835 and went through several royal uses, including as a guest house and then a residence of Maharaja Sawai Man Singh II and Maharani Gayatri Devi. Its history allows you to compare court life at a later royal residence with the older ceremonial centre of Jaipur.",
+      "nearby": "Allow time for the palace grounds themselves. Plan the City Palace, Jantar Mantar and the old market streets as one separate visit from the hotel.",
+      "sources": [
+        [
+          "Taj Hotels · Rambagh Palace history",
+          "https://assets.tajhotels.com/en-in/hotels/rambagh-palace-jaipur/documents/rambagh-palace-jaipur-factsheet.pdf#page=2"
+        ]
+      ],
+      "stops": [
+        "Rambagh Palace grounds",
+        "City Palace and Jantar Mantar as a separate outing"
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Jaipur City",
+      "https://whc.unesco.org/en/list/1605/"
+    ]
+  ],
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "jaipur.jpg",
+    "w": 1133,
+    "h": 850,
+    "caption": "The many windows of Hawa Mahal in Jaipur",
+    "alt": "The many windows of Hawa Mahal in Jaipur",
+    "author": "Chainwit.",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_(July_2022)_-_img_01.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "explore": [
+    [
+      "Walled city",
+      "City Palace, Jantar Mantar and Hawa Mahal"
+    ],
+    [
+      "Beyond the central walk",
+      "Amber"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Explore UNESCO’s account of Jaipur’s walled city",
+      "url": "https://whc.unesco.org/en/list/1605/"
+    },
+    {
+      "section": "walk",
+      "label": "Plan the Agra stop on a wider northern India itinerary",
+      "url": "/seo/hotels/asia/in/Agra%2C%20Uttar%20Pradesh.html"
+    }
+  ]
+}

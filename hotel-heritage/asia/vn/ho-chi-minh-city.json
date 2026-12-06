@@ -1,0 +1,85 @@
+{
+  "city": "Ho Chi Minh City",
+  "summary": "Walk Dong Khoi and the civic centre, learn how the streets changed from colonial Saigon to Ho Chi Minh City, and choose where to stay.",
+  "focus": "Old Saigon, the Palace & the Rex Hotel",
+  "historyTitle": "How one set of streets held several cities",
+  "history": [
+    "In central Ho Chi Minh City, the old post office, the political buildings and the hotel district are walkable from one another. They were built for different administrations and have changed names or uses over time. A walk connecting them gives you a better introduction to the city than following a single period alone."
+  ],
+  "chapters": [
+    {
+      "title": "The colonial civic centre",
+      "text": "The Central Post Office and the nearby cathedral form one of the clearest surviving parts of the French-era plan. The post office was built for communications and public access, so the large interior and visible service fittings still help a visitor picture what the building did. Farther down Dong Khoi, theatres and hotels grew around roads developed for a different pattern of traffic than the city has now."
+    },
+    {
+      "title": "The twentieth-century political city",
+      "text": "Reunification Palace belongs to the later story of South Vietnam and the end of the war in 1975. Visiting it after the post office makes clear how the city’s political centre used a different architectural language in the twentieth century. The nearby hotel streets offer a commercial counterpart: buildings such as the Rex continued to change use as the city and its visitors changed."
+    }
+  ],
+  "walk": {
+    "title": "A circuit through District 1",
+    "text": "Begin around the Central Post Office and cathedral precinct, then spend a separate block of time at the palace. From there, head toward the civic and hotel streets around Nguyễn Huệ. Look at the relation between the buildings and the newer public space in front of them. Add a river outing later rather than trying to fit it between monument stops."
+  },
+  "stay": {
+    "title": "Where to stay for this circuit",
+    "text": "A central District 1 hotel suits the museums and the older official streets. A riverside address may appeal to visitors who want more time by the water. Check the actual pedestrian route to the post office and palace, especially if your hotel sits on a long road."
+  },
+  "hotels": [
+    {
+      "listing": "Rex Hotel",
+      "name": "Rex Hotel Saigon",
+      "story": "The operator traces the site to a French-era garage. It was expanded into a trading and entertainment centre in 1959 and later developed into an international hotel. Those changes give the building a distinct place in the commercial history of the city.",
+      "nearby": "Use the area around Nguyễn Huệ for local walks. Plan separate time for the Central Post Office and Reunification Palace to see two other stages of the city’s development.",
+      "sources": [
+        [
+          "Rex Hotel · Hotel history",
+          "https://www.rexhotelsaigon.com/rex-history/"
+        ]
+      ],
+      "stops": [
+        "Nguyễn Huệ",
+        "Central Post Office and Reunification Palace"
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Vietnam National Authority of Tourism · Ho Chi Minh City",
+      "https://vietnam.travel/things-to-do/ho-chi-minh-city-itinerary/"
+    ]
+  ],
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "ho-chi-minh-city.jpg",
+    "w": 1200,
+    "h": 800,
+    "caption": "Saigon Central Post Office in Ho Chi Minh City",
+    "alt": "Saigon Central Post Office in Ho Chi Minh City",
+    "author": "Kevin Rutherford",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Saigon_Central_Post_Office_(52681461470).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "explore": [
+    [
+      "Civic district",
+      "Central Post Office and cathedral precinct"
+    ],
+    [
+      "District 1",
+      "Reunification Palace and Nguyễn Huệ"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-1",
+      "label": "Explore Vietnam Tourism’s civic centre and palace itinerary",
+      "url": "https://vietnam.travel/things-to-do/ho-chi-minh-city-itinerary/"
+    },
+    {
+      "section": "walk",
+      "label": "Compare Hanoi’s old trading streets and former imperial citadel",
+      "url": "/seo/hotels/asia/vn/Hanoi.html"
+    }
+  ]
+}

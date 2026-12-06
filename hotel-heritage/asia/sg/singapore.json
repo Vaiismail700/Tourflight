@@ -1,20 +1,10 @@
 {
   "city": "Singapore",
   "summary": "Visit the former City Hall and Supreme Court and learn how a small Beach Road hotel grew into Raffles Singapore.",
-  "historyTitle": "From Beach Road to the Civic District",
+  "historyTitle": "A port city’s monuments at walking scale",
   "history": [
-    "Singapore's Civic District preserves buildings that once housed public institutions and now serve new purposes. At the National Gallery, the former City Hall and Supreme Court put civic architecture and Southeast Asian art side by side.",
+    "Beach Road once served a city that received people and goods from across the region. Raffles started there as a small hotel. In the Civic District nearby, buildings erected for government now house the National Gallery. Their closeness makes it possible to connect the history of travelling through Singapore with the history of governing it, without making the day a long transfer between landmarks.",
     "National Gallery Singapore brings together the former City Hall, completed in 1929, and the former Supreme Court, completed in 1939. Their change of use puts civic architecture in the service of a public art collection. From there, the walk toward Beach Road follows another thread of the city’s past, from public institutions to the hotel business that grew with international travel."
-  ],
-  "places": [
-    [
-      "National Gallery and Civic District",
-      "Give yourself time to see the buildings as well as the art. Staying around this part of the city makes it easy to return for a shorter visit."
-    ],
-    [
-      "Beach Road",
-      "Use the streets around Raffles as a complement to the civic buildings. The hotel illustrates how accommodation grew alongside the port city's international connections."
-    ]
   ],
   "hotels": [
     {
@@ -25,6 +15,11 @@
           "National Heritage Board · Civic District Heritage Trail",
           "https://www.roots.gov.sg/-/media/Roots/Files/Civic-District-Heritage-Trail/Civic-District-Trail_Booklet.ashx#page=30"
         ]
+      ],
+      "nearby": "Beach Road puts the former civic buildings and the National Gallery within an outing on foot. Give time to the hotel’s own courtyards and verandas so you can see how it grew from the original small property.",
+      "stops": [
+        "Beach Road",
+        "National Gallery Singapore"
       ]
     }
   ],
@@ -40,6 +35,10 @@
     [
       "10 Architectural Highlights | Tales from the Gallery",
       "https://www.nationalgallery.sg/sg/en/gallery-turns-10/fun-facts/10-architectural-highlights.html"
+    ],
+    [
+      "National Heritage Board · Early history of Raffles",
+      "https://www.roots.gov.sg/collection-landing/listing/1161781"
     ]
   ],
   "focus": "Civic District, Raffles & Historic Hotels",
@@ -54,5 +53,45 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Wikimania_Singapore_2023_118.jpg"
-  }
+  },
+  "walk": {
+    "title": "Between the hotel and the gallery",
+    "text": "Begin around Raffles and then walk toward the Civic District. At the National Gallery, pay attention to where two civic buildings meet and look at the spaces left from their old functions. Give the gallery and the surrounding streets separate time, especially if art and architecture are both priorities."
+  },
+  "stay": {
+    "title": "Where to base your stay",
+    "text": "A stay around Beach Road suits the hotel and Civic District walk. A room closer to the gallery makes it easier to revisit the collections. Compare the street address and your other plans before booking rather than assuming a central Singapore label puts everything by the door."
+  },
+  "chapters": [
+    {
+      "title": "From a Beach Road bungalow to a hotel district",
+      "text": "Raffles first welcomed guests in 1887. The Sarkies brothers began in a bungalow owned by the merchant Syed Mohamed Alsagoff. Its Beach Road location belonged to a Singapore where international journeys and local trading networks overlapped. Later wings and public rooms made the property more visible, but its first years show how small a new hotel business could be in a busy port city."
+    },
+    {
+      "title": "Civic buildings in a later Singapore",
+      "text": "City Hall and the old Supreme Court belong to the twentieth-century expansion of civic institutions. As National Gallery Singapore, the buildings now hold art in spaces originally built for public administration and law. Walk from Beach Road to the gallery to connect the histories of hosting visitors and administering a growing city. The distance is short enough to look carefully at the streets in between."
+    }
+  ],
+  "explore": [
+    [
+      "Civic District",
+      "National Gallery and former public buildings"
+    ],
+    [
+      "Beach Road",
+      "Raffles Hotel"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-1",
+      "label": "Explore the architecture of National Gallery Singapore",
+      "url": "https://www.nationalgallery.sg/sg/en/gallery-turns-10/fun-facts/10-architectural-highlights.html"
+    },
+    {
+      "section": "stay",
+      "label": "Visit Kuala Lumpur’s civic square and old railway district",
+      "url": "/seo/hotels/asia/my/Kuala%20Lumpur.html"
+    }
+  ]
 }

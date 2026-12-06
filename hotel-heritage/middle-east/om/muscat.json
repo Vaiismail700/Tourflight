@@ -1,20 +1,10 @@
 {
   "city": "Muscat",
   "summary": "Choose between Mutrah's waterfront and souq, Old Muscat's palace district and the coast at Al Bustan.",
-  "historyTitle": "Mountains, harbour and market lanes",
+  "historyTitle": "What the mountains made possible",
   "history": [
-    "In Muscat the mountains often form the backdrop even on the waterfront. Mutrah's market lanes and harbour make a good introduction to the city's maritime setting. Old Muscat, farther along the coast, has a more ceremonial character around Al Alam Palace.",
+    "Old Muscat sits where steep terrain meets protected water. The forts of Al Jalali and Al Mirani make sense in that setting: from above, the harbour could be watched as well as used. Muttrah developed a different rhythm around its market and working waterfront. Following the coast between the two gives you a view of both the defensive and commercial history of the city.",
     "Old Muscat’s harbour is framed by Al Jalali and Al Mirani. Al Jalali was built by the Portuguese in the 1580s and subsequently rebuilt under Omani rulers. From the palace district, the forts’ elevated position makes sense of their defensive role. Muttrah’s waterside market tells the corresponding commercial story, so the two stops make a better pair than either does on its own."
-  ],
-  "places": [
-    [
-      "Mutrah Souq",
-      "Use the waterfront as a starting point and spend time inside the market as well as along the Corniche."
-    ],
-    [
-      "Al Alam Palace",
-      "Visit the palace district for the exterior and the streets around it. Choose accommodation nearer Mutrah if market visits are your main priority."
-    ]
   ],
   "hotels": [
     {
@@ -30,6 +20,11 @@
           "Al Bustan Palace, a Ritz-Carlton Hotel",
           "https://www.ritzcarlton.com/en/hotels/mctrz-al-bustan-palace-a-ritz-carlton-hotel/overview/"
         ]
+      ],
+      "nearby": "Its shore and mountains are part of the setting that made the venue distinctive. Make separate journeys to the harbour forts near Al Alam Palace and the shopping lanes of Muttrah.",
+      "stops": [
+        "Al Bustan coast",
+        "Old Muscat and Muttrah on separate outings"
       ]
     }
   ],
@@ -59,5 +54,45 @@
     "license": "CC0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_coastline_of_Muttrah.jpg"
-  }
+  },
+  "walk": {
+    "title": "Muttrah first, Old Muscat second",
+    "text": "Begin along the Muttrah Corniche and go inland into the souq. Then travel to the Al Alam Palace district to see the forts in relation to the harbour. Compare the shape of the coast at both stops. It explains much more than a visit focused only on individual buildings."
+  },
+  "stay": {
+    "title": "Market, palace or resort?",
+    "text": "Choose Muttrah for easy access to the market and waterfront walks. Al Bustan suits a stay centred on the coast and the resort grounds, with separate outings to Old Muscat and Muttrah. If you want to return to the market in the evening, check how you will get back to your hotel."
+  },
+  "chapters": [
+    {
+      "title": "A harbour that could be defended",
+      "text": "In the late sixteenth century the Portuguese built Al Jalali to overlook Old Muscat’s harbour. The fort was later rebuilt under the Ya’arubah rulers of Oman. The headland explains its importance: ships using the inlet could be watched from above, with another fort on the opposite side. The buildings have passed through more than one period of control, while their defensive placement remains easy to understand from the palace district below."
+    },
+    {
+      "title": "An adjoining port with a different task",
+      "text": "Muttrah has its own harbour and market streets. Its role is easier to read from the Corniche, where goods arriving by water could be moved straight toward the shops. Old Muscat’s forts and the palace, by comparison, show a place arranged around access and authority. Seeing one area from the shore and the other from beneath the forts makes the division between trade and defence clear."
+    }
+  ],
+  "explore": [
+    [
+      "Muttrah",
+      "Corniche and souq"
+    ],
+    [
+      "Old Muscat",
+      "Al Alam Palace and the harbour forts"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read Experience Oman’s guide to the forts of Old Muscat",
+      "url": "https://experienceoman.om/media/pigfokjz/oman-tourism-directory.pdf#page=33"
+    },
+    {
+      "section": "walk",
+      "label": "Explore another Gulf waterfront market around Dubai Creek",
+      "url": "/seo/hotels/middle-east/ae/Dubai.html"
+    }
+  ]
 }

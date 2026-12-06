@@ -1,20 +1,10 @@
 {
   "city": "Cairo",
   "summary": "Explore Historic Cairo's streets and monuments, then see a different chapter of the region's history from Giza.",
-  "historyTitle": "The old city and the pyramid plateau",
+  "historyTitle": "Two sites separated by the Nile",
   "history": [
-    "Historic Cairo preserves a dense urban heritage of religious buildings, streets and trade. The Giza plateau, across the Nile from much of the historic city, is a separate part of a visitor's itinerary even where hotel addresses use Cairo.",
+    "At the Mosque of Ibn Tulun, the arcades around a large courtyard tell one story of Cairo’s early Islamic architecture. Farther north, gates and other monuments record the Fatimid city that developed later. Across the Nile, the Giza plateau belongs to a much earlier civilisation. The hotel beside the pyramids is most useful to a visitor who knows which of those histories they want at the doorstep.",
     "The ninth-century Mosque of Ibn Tulun is a useful starting point for the city’s Islamic architectural history. Cairo’s later Fatimid foundations left a different set of landmarks, including gates and major mosques. These layers belong to streets far from the pyramid plateau. Make the older city and Giza two separate outings so neither is reduced to a brief stop between hotel and airport."
-  ],
-  "places": [
-    [
-      "Historic Cairo",
-      "Choose time for walking among the older buildings and streets. Consider the location of your hotel if you intend to return for more than one visit."
-    ],
-    [
-      "Giza",
-      "Choose a base near the plateau if early pyramid visits are central to your trip. Keep travel across the metropolitan area in mind if you also plan several days in Cairo."
-    ]
   ],
   "hotels": [
     {
@@ -30,6 +20,11 @@
           "Marriott Mena House, Cairo",
           "https://www.marriott.com/hotels/travel/caimn-marriott-mena-house-cairo/"
         ]
+      ],
+      "nearby": "Stay here for time on the Giza plateau and early outings around the pyramids. Save Ibn Tulun and the old city streets for a separate journey across the metropolitan area.",
+      "stops": [
+        "Giza pyramid plateau",
+        "Historic Cairo as a separate outing"
       ]
     }
   ],
@@ -55,5 +50,45 @@
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Kairo_Ibn_Tulun_Moschee_BW_4.jpg"
-  }
+  },
+  "walk": {
+    "title": "Spend separate days in Cairo and Giza",
+    "text": "Begin the old city outing with a single district and leave time to walk between the sites you choose. Give the pyramid plateau its own visit. The two areas are connected by a metropolitan journey, so booking a room by one does not put the other within the same morning walk."
+  },
+  "stay": {
+    "title": "Old city access or a pyramid-side stay?",
+    "text": "Choose a central base if you will spend several days around Cairo’s Islamic monuments. A Giza property works well for early pyramid visits when that is the main event. Compare how much travel you are happy to do on the days centred on the other side."
+  },
+  "chapters": [
+    {
+      "title": "The city that took shape around new dynasties",
+      "text": "The Mosque of Ibn Tulun predates the Fatimid foundation of Cairo in the tenth century. Al-Azhar and the old gates tell later parts of the story, as rulers added religious and civic institutions to a dense trading city. By the fourteenth century, Cairo was a major centre of the Islamic world. Walk a single district carefully and look at the relationship between the markets, monuments and narrow connecting streets."
+    },
+    {
+      "title": "Giza belongs to a much older chronology",
+      "text": "The pyramids sit on the plateau across the Nile with a different relationship to the landscape. Seeing Cairo’s older neighbourhoods and the pyramid complex on separate days keeps those timelines distinct. Mena House is useful for a Giza-centred itinerary; choose a different daily route if the Islamic city is why you came."
+    }
+  ],
+  "explore": [
+    [
+      "Historic Cairo",
+      "Mosque of Ibn Tulun and the Fatimid gates"
+    ],
+    [
+      "Giza",
+      "Pyramid plateau"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read UNESCO’s history of Islamic Cairo",
+      "url": "https://whc.unesco.org/en/list/89"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Continue south with the guide to ancient Thebes and Luxor",
+      "url": "/seo/hotels/africa/eg/Luxor.html"
+    }
+  ]
 }

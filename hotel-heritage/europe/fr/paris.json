@@ -1,22 +1,29 @@
 {
   "city": "Paris",
   "summary": "Follow the Seine from the Louvre toward the Eiffel Tower and use the river to plan where to stay.",
-  "historyTitle": "Paris through its bridges and riverbanks",
+  "historyTitle": "The Seine as an introduction to Paris",
   "history": [
-    "The UNESCO-listed Seine riverbanks show how Paris developed around its river. The Louvre, the public spaces around Place de la Concorde and the later landmarks farther west provide a sequence of streetscapes rather than a single architectural period.",
+    "A walk beside the Seine puts very different stages of Paris in the same line of sight. The old islands and bridges sit alongside civic spaces and façades built centuries later. Cross a bridge instead of staying on one bank for the entire visit: the change of viewpoint helps explain how central Paris grew on both sides of the water.",
     "The protected stretch incorporates bridges, quays and islands as well as the buildings along the banks. Include at least one crossing and, if time allows, a stop on the Île de la Cité or Île Saint-Louis. A bridge or island brings both banks into a single view and makes it easier to understand how the river ties together places built in very different centuries."
   ],
-  "places": [
-    [
-      "Louvre and the central riverbanks",
-      "Choose a central base if several museum visits are the priority. Walk one bank and use a bridge to return for a different view of the same buildings."
-    ],
-    [
-      "Western riverbanks",
-      "Give the Eiffel Tower and the grand public spaces farther west their own part of the itinerary rather than treating them as brief stops on the way across town."
-    ]
+  "hotels": [
+    {
+      "listing": "Meliá Colbert Boutique Hotel",
+      "name": "Maison Colbert Meliá Collection",
+      "story": "The operator traces this Left Bank building to the sixteenth century. Its history is part of the smaller streets of the Latin Quarter, away from the scale of the monuments on the quays.",
+      "nearby": "Walk to the river and cross toward Notre-Dame and the Île de la Cité. Leave the Louvre and the western end of the Seine for another outing if you plan to explore them in depth.",
+      "sources": [
+        [
+          "Meliá · Maison Colbert",
+          "https://www.melia.com/en/hotels/france/paris/maison-colbert-melia-collection"
+        ]
+      ],
+      "stops": [
+        "Latin Quarter",
+        "Notre-Dame and Île de la Cité"
+      ]
+    }
   ],
-  "hotels": [],
   "sources": [
     [
       "Paris, Banks of the Seine - UNESCO World Heritage Centre",
@@ -35,5 +42,49 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:The_western_sides_of_the_%C3%8Ele_de_la_Cit%C3%A9_and_the_Pont_Neuf,_14_July_2008.jpg"
-  }
+  },
+  "walk": {
+    "title": "From the islands to the Left Bank",
+    "text": "Start near Pont Neuf and the Île de la Cité. Make time for the exterior of Notre-Dame, then cross toward the Latin Quarter to see how the streets close in once you leave the river. Save the western riverbanks and the Eiffel Tower area for a separate outing if you want to spend time along the water rather than only crossing it."
+  },
+  "stay": {
+    "title": "Which side of the Seine?",
+    "text": "Choose the Left Bank around the Latin Quarter if the islands, bookshops and walks along the quays are the draw. A stay near the Louvre suits a museum-focused trip, with the Left Bank across the water. The right choice depends on which route you want to repeat at the beginning and end of the day."
+  },
+  "chapters": [
+    {
+      "title": "The river preserves several different cities in one view",
+      "text": "The medieval buildings on the Île de la Cité show one time when the islands mattered to the city’s religious and civic life. Farther west, palace grounds, quays and later public buildings show the city growing at a different scale. The broad nineteenth-century boulevards and squares associated with Haussmann form yet another layer. A bridge lets you compare those layers without losing sight of how the city developed along the same river."
+    },
+    {
+      "title": "Why the banks make a good way to plan a stay",
+      "text": "Choose your first crossing for what it links. Around Pont Neuf, the islands and smaller streets make a coherent walk; farther west, the river connects much wider public spaces. It is easy to say you are staying near the Seine and still be far from the stretch you plan to visit. Pick the hotel address by pairing it with the walks you want to repeat."
+    }
+  ],
+  "explore": [
+    [
+      "Islands",
+      "Pont Neuf and Notre-Dame"
+    ],
+    [
+      "Left Bank",
+      "Latin Quarter"
+    ],
+    [
+      "Western riverbanks",
+      "Eiffel Tower area"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Explore the Seine riverbanks in UNESCO’s heritage record",
+      "url": "https://whc.unesco.org/en/list/600"
+    },
+    {
+      "section": "walk",
+      "label": "Compare a river-and-architecture itinerary with the Thames in London",
+      "url": "/seo/hotels/europe/gb/London.html"
+    }
+  ]
 }

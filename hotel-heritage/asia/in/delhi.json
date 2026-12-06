@@ -2,20 +2,10 @@
   "city": "Delhi",
   "heading": "Delhi",
   "summary": "Visit Humayun's Tomb and explore central New Delhi from the area around Connaught Place and The Imperial.",
-  "historyTitle": "Mughal gardens and central New Delhi",
+  "historyTitle": "The garden that reordered a capital’s architecture",
   "history": [
-    "Delhi's monuments belong to many different eras. Humayun's Tomb provides one way into Mughal Delhi: its garden layout and large dynastic mausoleum helped define an architectural vocabulary that later works developed further.",
+    "Delhi’s monuments come from many periods, but Humayun’s Tomb makes a particularly clear starting point. The tomb and its garden were planned together, and the paths give you time to see the relationship before reaching the main building. Much later, central New Delhi grew around planned boulevards and commercial spaces. The contrast between those two eras is easier to read when they are given separate visits.",
     "UNESCO dates Humayun’s Tomb to around 1570 and identifies the monument as a significant early example of a dynastic garden-tomb. The arrangement of paths and smaller structures helps explain why its influence was so durable. Take time to walk the grounds rather than going straight to the main chamber. An afternoon in central New Delhi then brings a much later phase of the capital into view."
-  ],
-  "places": [
-    [
-      "Humayun's Tomb",
-      "Allow time for the garden paths and smaller tombs around the main monument. The setting is part of the heritage, as much as the building itself."
-    ],
-    [
-      "Connaught Place and Janpath",
-      "Choose a base here for central New Delhi. Plan a separate visit to the tomb complex rather than assuming the major heritage sites are in one walkable cluster."
-    ]
   ],
   "hotels": [
     {
@@ -26,6 +16,11 @@
           "5-Star Luxury Hotel in Connaught Place",
           "https://www.theimperialindia.com/"
         ]
+      ],
+      "nearby": "Its Janpath setting makes sense for a stay centred on Connaught Place and the planned city. Reserve separate time and transport for Humayun’s Tomb and its garden.",
+      "stops": [
+        "Janpath and Connaught Place",
+        "Humayun’s Tomb as a separate outing"
       ]
     }
   ],
@@ -37,6 +32,10 @@
     [
       "5-Star Luxury Hotel in Connaught Place",
       "https://www.theimperialindia.com/"
+    ],
+    [
+      "UNESCO World Heritage Centre · Site history",
+      "https://whc.unesco.org/archive/advisory_body_evaluation/232.pdf#page=1"
     ]
   ],
   "focus": "Humayun’s Tomb, Janpath & The Imperial",
@@ -51,5 +50,45 @@
     "license": "CC0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Humayun%27s_Tomb-Delhi_front_view.jpg"
-  }
+  },
+  "walk": {
+    "title": "A garden visit and a walk through central New Delhi",
+    "text": "Explore the tomb complex as a whole, including the smaller buildings around the main tomb. Later, walk around Connaught Place and Janpath. The buildings have different functions and are in different parts of the city, so allow a transfer rather than planning them as one walking route."
+  },
+  "stay": {
+    "title": "Where to base your stay",
+    "text": "A hotel around Janpath or Connaught Place works for a trip that mixes Delhi’s heritage with restaurants, shops and meetings. If the Mughal garden monuments are the goal, compare departure times and routes from your hotel so your sightseeing plan fits the time you have."
+  },
+  "chapters": [
+    {
+      "title": "The tomb and who commissioned it",
+      "text": "Humayun died in 1556. His widow, Bega Begum, commissioned the tomb and garden completed around 1570. The monument stands at the centre of a planned garden, with paths and water channels governing how visitors approach it. Mirak Mirza Ghiyath helped bring Persian design traditions to a building that also belongs to the early development of a distinct Mughal style in India."
+    },
+    {
+      "title": "From the garden to the planned capital",
+      "text": "The formal axes inside the tomb garden serve a different purpose from the avenues of modern New Delhi. The former organise a place of burial and commemoration; the latter carry movement across a much larger city. Explore the tomb before visiting the streets around Janpath and Connaught Place. The contrast makes the itinerary a study of two periods of urban design, each with its own practical logic."
+    }
+  ],
+  "explore": [
+    [
+      "Mughal Delhi",
+      "Humayun’s Tomb and gardens"
+    ],
+    [
+      "Central New Delhi",
+      "Connaught Place and Janpath"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read UNESCO’s account of Humayun’s Tomb",
+      "url": "https://whc.unesco.org/en/list/232/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Follow Mughal garden-tomb design onward to Agra",
+      "url": "/seo/hotels/asia/in/Agra%2C%20Uttar%20Pradesh.html"
+    }
+  ]
 }

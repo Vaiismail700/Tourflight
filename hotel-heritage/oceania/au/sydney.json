@@ -2,20 +2,10 @@
   "city": "Sydney, New South Wales",
   "heading": "Sydney",
   "summary": "See Sydney from the harbour and walk inland to Martin Place, where a hotel occupies the former General Post Office.",
-  "historyTitle": "The Rocks and the old General Post Office",
+  "historyTitle": "From a harbour cottage to a civic landmark",
   "history": [
-    "Sydney's harbour and its old civic buildings offer two ways to understand the city. The Rocks is a useful starting point near Circular Quay. Farther inland, the former General Post Office records a period when Sydney was making substantial investments in public architecture.",
+    "The Rocks preserves the scale of an early harbour settlement. Cadmans Cottage, built in 1816, is a good place to see it through a surviving building used later for work on the water. Farther inland, the former General Post Office records a city confident enough to build civic architecture on a much larger scale. Its reuse as a hotel gives visitors a direct way to see the change.",
     "Cadmans Cottage, built in 1816, is among the surviving buildings from Sydney’s early colonial decades. Its later uses included water transport and the water police. It makes a useful contrast with the scale of the former General Post Office, whose first stage opened in 1874. Together, the two buildings make an informative harbour-to-city walk."
-  ],
-  "places": [
-    [
-      "The Rocks and Circular Quay",
-      "Choose this area if your days revolve around harbour walks or ferries. Leave time for the streets behind the waterfront."
-    ],
-    [
-      "Martin Place",
-      "Choose a central base around Martin Place for visits that span the civic buildings and the harbour."
-    ]
   ],
   "hotels": [
     {
@@ -26,6 +16,11 @@
           "GPO Heritage Tour",
           "https://www.fullertonhotels.com/fullerton-hotel-sydney/around-you/heritage-tours-sydney"
         ]
+      ],
+      "nearby": "Martin Place gives you the former post office and the civic streets outside the door. The Rocks and Circular Quay can form a separate walk toward the harbour.",
+      "stops": [
+        "Martin Place and former General Post Office",
+        "The Rocks and Circular Quay"
       ]
     }
   ],
@@ -41,6 +36,10 @@
     [
       "Cadmans Cottage | Sydney, Australia - Official Travel & Accommodation Website",
       "https://www.sydney.com/destinations/sydney/sydney-city/the-rocks/attractions/cadmans-cottage"
+    ],
+    [
+      "City of Sydney · Martin Place and the General Post Office",
+      "https://meetings.cityofsydney.nsw.gov.au/documents/s50934/Attachment%20K%20-%20Martin%20Place.pdf#page=19"
     ]
   ],
   "focus": "The Rocks, Martin Place & The Fullerton",
@@ -55,5 +54,45 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:General_Post_Office,_Sydney.jpg"
-  }
+  },
+  "walk": {
+    "title": "From Circular Quay to Martin Place",
+    "text": "Start at the waterfront and allow time for the streets behind the quay and Cadmans Cottage. Then head inland toward Martin Place and compare the streets around the former GPO. A ferry outing works better as a separate decision than as an extra stop to squeeze into the walk."
+  },
+  "stay": {
+    "title": "Where to base your stay",
+    "text": "The Rocks works for visitors who start most days around the harbour or ferries. Martin Place is convenient for the civic streets and visits that go beyond the waterfront. A stay at the former GPO makes the building itself part of the trip."
+  },
+  "chapters": [
+    {
+      "title": "A harbour landing and the city’s expanding public life",
+      "text": "The Rocks grew beside the working harbour, whose scale can still be seen around the low buildings near the water. In later Sydney the General Post Office needed an address appropriate to a larger city. Designed by James Barnet, its first stage opened in 1874 and further construction followed. Martin Place came to frame that substantial civic building, so the street and the former post office tell the story together."
+    },
+    {
+      "title": "Why the old post office works as a hotel visit",
+      "text": "The Fullerton now uses a building designed for public work rather than sleeping rooms. On the walk from the harbour, notice the shift from narrow early streets to the GPO’s long stone frontage and the open space outside it. An address here helps bring that later civic history into a visit that might otherwise be spent only around Circular Quay."
+    }
+  ],
+  "explore": [
+    [
+      "Harbour",
+      "Circular Quay, The Rocks and Cadmans Cottage"
+    ],
+    [
+      "City centre",
+      "Martin Place and the old General Post Office"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read the City of Sydney’s heritage study of Martin Place",
+      "url": "https://meetings.cityofsydney.nsw.gov.au/documents/s50934/Attachment%20K%20-%20Martin%20Place.pdf#page=19"
+    },
+    {
+      "section": "stay",
+      "label": "Compare a historic transport-side stay in the Toronto guide",
+      "url": "/seo/hotels/north-america/ca/Toronto%2C%20Ontario.html"
+    }
+  ]
 }

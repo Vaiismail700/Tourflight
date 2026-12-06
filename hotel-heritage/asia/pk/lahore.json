@@ -1,22 +1,28 @@
 {
   "city": "Lahore",
   "summary": "Explore Lahore Fort and the Shalamar Gardens, then choose where to stay for the parts of the city you want to visit.",
-  "historyTitle": "Fort courtyards and Mughal gardens",
+  "historyTitle": "A fort for power and gardens for order",
   "history": [
-    "Lahore Fort and the Shalamar Gardens preserve two sides of the Mughal chapter in Lahore's history. The fort makes its case through gateways and palaces, while the garden uses terraces and water to order the landscape.",
+    "The fort and Shalamar Gardens express different sides of Mughal Lahore. Inside the fort, marble rooms and decorated surfaces belong to spaces of royal and official life. The gardens unfold through terraces and water. Seen in the same trip, they make it easier to understand both the display of power and the care given to a designed landscape.",
     "The two sites reached their architectural height in the Mughal period associated with Shah Jahan. Inside the fort, look for decorated surfaces and marble work. At the gardens, watch how changes in level and the movement of water organise the spaces. This contrast between the fortified palace and the designed landscape explains why the two sites read so well as a pair."
   ],
-  "places": [
-    [
-      "Lahore Fort",
-      "Leave time beyond the main gateway for the courtyards and buildings within the complex."
-    ],
-    [
-      "Shalamar Gardens",
-      "Plan this as a separate stop. Comparing the gardens with the fort makes the different uses of space in Mughal Lahore clearer."
-    ]
+  "hotels": [
+    {
+      "listing": "Avari Hotel Lahore",
+      "story": "The hotel stands on Shahrah-e-Quaid-e-Azam, The Mall. This is a central-city base for combining visits across Lahore, including the museum area, with a separate trip to the walled city.",
+      "nearby": "Plan the fort and Shalamar Gardens as separate journeys. Choose a different location if your first priority is stepping straight into the old lanes.",
+      "sources": [
+        [
+          "Avari Hotels · Lahore property address",
+          "https://avari.com/avari-hotel-lahore/contact-us-lahore/"
+        ]
+      ],
+      "stops": [
+        "The Mall and the museum area",
+        "Lahore Fort and Shalamar Gardens on separate outings"
+      ]
+    }
   ],
-  "hotels": [],
   "sources": [
     [
       "UNESCO · Lahore Fort and Shalamar Gardens",
@@ -25,6 +31,10 @@
     [
       "Fort and Shalamar Gardens in Lahore - UNESCO World Heritage Centre",
       "https://whc.unesco.org/en/list/171"
+    ],
+    [
+      "UNESCO World Heritage Centre · Site history",
+      "https://whc.unesco.org/document/116959#page=8"
     ]
   ],
   "focus": "Lahore Fort, Shalamar Gardens & Stays",
@@ -39,5 +49,45 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Lahore_Fort_view_from_Baradari.jpg"
-  }
+  },
+  "walk": {
+    "title": "Fort first, gardens on another outing",
+    "text": "Allow time for the fort beyond its main gateway and look at the relation between rooms and open courtyards. Plan Shalamar Gardens for a separate stop and follow the terraces rather than treating the entrance as the visit. Locating both sites from your hotel will give a more useful sense of the distance than the size of the old city on a map."
+  },
+  "stay": {
+    "title": "Where to base your stay",
+    "text": "A hotel on The Mall can suit a trip across several parts of Lahore. Choose an address closer to the walled city if you want to walk those streets repeatedly. Compare road routes and the time you want to arrive, particularly when the fort is your first stop."
+  },
+  "chapters": [
+    {
+      "title": "Two projects from an empire at its height",
+      "text": "The fort was enlarged under several Mughal rulers, so it preserves more than one generation of court building. Its marble and decorated rooms bring the high Mughal period into view. Shah Jahan’s Shalamar Gardens were laid out in 1641–42. Their three descending terraces show how carefully water and changes in level were built into a royal landscape."
+    },
+    {
+      "title": "Seeing the difference from inside",
+      "text": "At the fort, notice how you move from a defensive entrance toward courtyards and more private buildings. At the gardens, follow the terraces and look at the relationship between pools, paths and the slope. The first is an approach to a palace protected by walls; the second is organised around walking through a controlled landscape. Both deserve time beyond their entrances."
+    }
+  ],
+  "explore": [
+    [
+      "Walled city",
+      "Lahore Fort"
+    ],
+    [
+      "Separate Mughal site",
+      "Shalamar Gardens"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read UNESCO’s account of Lahore Fort and Shalamar Gardens",
+      "url": "https://whc.unesco.org/en/list/171/maps/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Compare the Mughal fort and garden landscapes of Agra",
+      "url": "/seo/hotels/asia/in/Agra%2C%20Uttar%20Pradesh.html"
+    }
+  ]
 }

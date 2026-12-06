@@ -1,0 +1,85 @@
+{
+  "city": "Amman",
+  "summary": "Explore the Ammonite, Roman and Umayyad layers of Amman, then choose between downtown and the streets around Rainbow Street.",
+  "focus": "Citadel, the Roman Theatre & Jabal Amman",
+  "historyTitle": "A city read from its citadel",
+  "history": [
+    "Looking down from Jabal al-Qal’a, the relationship between ancient Amman and its present streets is unusually clear. The hill could command the ground below, while later generations built streets, shops and public spaces around it. The Citadel is a useful first stop because the landscape still explains why more than one society chose the same high point."
+  ],
+  "chapters": [
+    {
+      "title": "Before Rome, a palace and a temple",
+      "text": "Jordan’s Department of Antiquities identifies the hill as the site of an Ammonite palace and temple. Its early role was therefore both political and religious. Successive uses did not erase the relative advantage of the place. In the Roman period, the settlement known as Philadelphia grew as one of the cities of the Decapolis. It had public buildings at a scale that is still visible in the theatre below the hill."
+    },
+    {
+      "title": "From the Umayyads to modern Amman",
+      "text": "The Umayyad palace complex belongs to a different period of administration, when the hill was again used to oversee a settlement. Seen after the Roman remains, it shows how people adapted the same terrain for different institutions. Modern Amman spread over more hills; the terrain still matters when walking from downtown to other districts. Give visits on different hills their own time, even when the distances look short on a map."
+    }
+  ],
+  "walk": {
+    "title": "A downtown walk, then a second hill",
+    "text": "Start at the Citadel while you have time to explore the ruins and look out across downtown. Continue toward the Roman Theatre and the adjoining commercial streets using a route that suits your group’s mobility. Make Rainbow Street a separate outing in Jabal Amman. The cafés and neighbourhood scale there give you a more recent view of the city than the buildings at the theatre."
+  },
+  "stay": {
+    "title": "Downtown or Jabal Amman?",
+    "text": "Choose downtown if you want easy access to markets and the theatre. A stay in Jabal Amman can suit visitors who prefer to return each evening to a different neighbourhood and travel into downtown for the archaeological stops."
+  },
+  "hotels": [
+    {
+      "listing": "Intercontinental Jordan",
+      "name": "InterContinental Amman (Jordan)",
+      "story": "This is a hotel in Jabal Amman, and its location is the reason to include it in this itinerary. Compared with a property on the downtown floor, it gives you a base closer to the streets around Rainbow Street and a separate journey to the oldest sites.",
+      "nearby": "Combine the hotel area with an outing toward Rainbow Street. Set aside a separate visit for the Citadel and Roman Theatre, and check the slope of the route before setting out on foot.",
+      "sources": [
+        [
+          "IHG · InterContinental Amman and its neighbourhood",
+          "https://www.ihg.com/intercontinental/hotels/us/en/amman/ammha/hoteldetail/local-area-guide"
+        ]
+      ],
+      "stops": [
+        "Rainbow Street",
+        "Amman Citadel and the Roman Theatre on a separate outing"
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Jordan Department of Antiquities · Amman Citadel",
+      "https://doa.gov.jo/EN/ListDetails/Archeological_Sites/1157/2"
+    ]
+  ],
+  "revised": "2026-12-06",
+  "photo": {
+    "file": "amman.jpg",
+    "w": 1200,
+    "h": 800,
+    "caption": "The Citadel above downtown Amman",
+    "alt": "The Citadel above downtown Amman",
+    "author": "David Bjorgen",
+    "license": "CC BY 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Amman_Citadel.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+  },
+  "explore": [
+    [
+      "Citadel and downtown",
+      "Jabal al-Qal’a and the Roman Theatre"
+    ],
+    [
+      "Jabal Amman",
+      "Rainbow Street"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read Jordan’s Department of Antiquities guide to Amman Citadel",
+      "url": "https://doa.gov.jo/EN/ListDetails/Archeological_Sites/1157/2"
+    },
+    {
+      "section": "walk",
+      "label": "Explore Jeddah for another historic city shaped by regional trade",
+      "url": "/seo/hotels/middle-east/sa/Jeddah.html"
+    }
+  ]
+}

@@ -1,30 +1,41 @@
 {
   "city": "Dubai",
   "summary": "Walk the wind-tower lanes of Al Fahidi, follow Dubai Creek and discover the story behind the sail-shaped Burj Al Arab.",
-  "historyTitle": "From the creek to the coast",
+  "historyTitle": "The city the creek built",
   "history": [
-    "Before Dubai's high-rise skyline, the creek shaped the way merchants and residents moved through town. The preserved buildings of Al Fahidi show how narrow lanes, courtyards and wind towers made life more comfortable in the heat.",
+    "A wind tower above a narrow lane in Al Fahidi tells a better story about early Dubai than a skyline photograph. The houses face inward around shaded courtyards, while the lanes lead back toward Dubai Creek. The water was the link between a merchant’s house, the souk and the boats moving goods through town. That is why the old quarter and the opposite bank are worth seeing together. The sail shape of Burj Al Arab, opened in 1999, borrows from the very maritime tradition a visitor encounters at the creek.",
     "The older houses reveal practical choices that still shape how the neighbourhood feels. A wind tower catches moving air above roof level and channels it into the rooms below. Sandstone, gypsum, timber and palm materials served different needs in the same building. Look at the towers and courtyards in Al Fahidi before heading to the creek, where the scale of the public waterfront becomes apparent."
-  ],
-  "places": [
-    [
-      "Al Fahidi",
-      "Start in the shaded lanes and look up at the wind towers above the old houses. This is the strongest base for exploring the city's early built heritage on foot."
-    ],
-    [
-      "Al Seef and Dubai Creek",
-      "Continue along the water to Al Seef. Its heritage-inspired section offers a modern interpretation of creekside building traditions."
-    ]
   ],
   "hotels": [
     {
       "listing": "Burj Al Arab Jumeirah",
-      "story": "The sail-shaped hotel opened in 1999. Jumeirah describes the silhouette as a reference to the dhow, tying a new coastal landmark to a boat closely associated with the Gulf.",
+      "story": "The sail-shaped hotel opened in 1999. Its reference to a dhow links the hotel’s design to Gulf maritime culture, while its location off the Jumeirah coast belongs to a much later era of resort development. It is a landmark of modern Dubai that works as a comparison with the older buildings around the creek.",
       "sources": [
         [
           "25 Years of Redefining Luxury: Celebrating The Legacy of Jumeirah Burj Al Arab",
           "https://mediahub.jumeirah.com/25-years-of-redefining-luxury-celebrating-the-legacy-of-jumeirah-burj-al-arab/?lang=eng"
         ]
+      ],
+      "nearby": "Jumeirah is the place to combine a coastal stay with Souk Madinat Jumeirah and the waterfront around Umm Suqeim. Go to Al Fahidi and the creek separately if you also want to see the trading city behind the hotel's sail motif.",
+      "stops": [
+        "Souk Madinat Jumeirah",
+        "Umm Suqeim waterfront"
+      ]
+    },
+    {
+      "listing": "Al Seef Heritage Hotel Dubai, Curio Collection by Hilton",
+      "name": "Al Seef Heritage Hotel Dubai",
+      "story": "The hotel is spread among courtyard buildings designed to recall older creekside homes. Stay here to experience that style at the scale of a lane and a souk. The restored houses in nearby Al Fahidi give you a way to compare the contemporary interpretation with the surviving old quarter.",
+      "nearby": "Walk the Al Seef promenade first, then continue into Al Fahidi. Use a creek crossing for a separate visit to Deira's markets.",
+      "sources": [
+        [
+          "Hilton · Al Seef Heritage Hotel",
+          "https://www.hilton.com/en/locations/uae/dubai/al-seef/curio-collection/"
+        ]
+      ],
+      "stops": [
+        "Al Seef promenade",
+        "Al Fahidi and Dubai Creek"
       ]
     }
   ],
@@ -40,6 +51,22 @@
     [
       "Al Fahidi Historical Neighbourhood",
       "https://www.visitdubai.com/en/places-to-visit/al-fahidi-historical-neighbourhood"
+    ],
+    [
+      "Visit Dubai · Old Dubai heritage walk",
+      "https://www.visitdubai.com/en/articles/dubai-cultural-walking-tour"
+    ],
+    [
+      "Visit Dubai · Al Seef and Dubai Creek",
+      "https://www.visitdubai.com/explore-dubai/dubai-neighbourhoods/al-seef"
+    ],
+    [
+      "Visit Dubai · Jumeirah Burj Al Arab",
+      "https://www.visitdubai.com/places-to-visit/burj-al-arab"
+    ],
+    [
+      "Dubai Culture · Al Shindagha Museum",
+      "https://alshindagha.dubaiculture.gov.ae/Documents/LRDCR-2266-ASM%20Brochure-En-OL.pdf#page=1"
     ]
   ],
   "focus": "Al Fahidi, Dubai Creek & Burj Al Arab",
@@ -54,5 +81,54 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:The_view_of_Dubai_Creek.jpg"
-  }
+  },
+  "walk": {
+    "title": "A walk from Bur Dubai to Deira",
+    "text": "Start in Al Fahidi while the lanes are cool and leave time for the wind-tower houses before following the creek toward the Textile Souk. An abra crossing brings you to the Deira side for the spice and gold markets. If you would rather visit one museum than add more shopping, make Al Shindagha your second stop and give its waterfront setting time to register."
+  },
+  "stay": {
+    "title": "Bur Dubai, Deira or Jumeirah?",
+    "text": "Stay in Bur Dubai around Al Fahidi or Al Seef if your ideal morning starts on foot in the old quarter. Deira makes sense if the markets and evening crossings are the draw. Choose the Jumeirah coast for beach time and a visit to the sail-shaped hotel. Plan the creek as a separate outing from there, so an address sold as a coastal stay matches the trip you want."
+  },
+  "chapters": [
+    {
+      "title": "The creek before the coast road",
+      "text": "Dubai Creek was the town’s working waterfront. In the early settlement, merchants could receive goods on the water and sell them only a few lanes away. The Shindagha end of the creek also became a centre of political life. The former Al Maktoum residence there helps place the ruling family within the same waterfront landscape as the trading houses, instead of treating the creek as a market with no wider story."
+    },
+    {
+      "title": "What the neighbourhood preserves",
+      "text": "The rooms in Al Fahidi were organised around shaded courtyards. Wind towers directed air down into the houses, and the narrow lanes put less ground in direct sun. Looking at these features together explains how the neighbourhood worked as a place to live. Al Seef uses some of the same forms in a recent development. See both areas on the same walk and notice how a surviving house differs from a new building inspired by it."
+    }
+  ],
+  "explore": [
+    [
+      "Bur Dubai",
+      "Al Fahidi, Al Seef and the Textile Souk"
+    ],
+    [
+      "Deira",
+      "Spice Souk and Gold Souk"
+    ],
+    [
+      "Jumeirah coast",
+      "Burj Al Arab and Souk Madinat Jumeirah"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-1",
+      "label": "Read the history of Al Bastakiya and Al Fahidi on Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Al_Bastakiya"
+    },
+    {
+      "section": "walk",
+      "label": "Continue to Sharjah for historic merchant houses and market lanes",
+      "url": "/seo/hotels/middle-east/ae/Sharjah.html"
+    },
+    {
+      "section": "chapter-0",
+      "url": "/seo/hotels/history/dubai-creek/",
+      "label": "Read the history of Dubai Creek and its two banks"
+    }
+  ]
 }

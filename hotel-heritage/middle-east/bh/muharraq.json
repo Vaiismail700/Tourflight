@@ -2,20 +2,10 @@
   "city": "Al Muharraq",
   "heading": "Muharraq",
   "summary": "Follow Muharraq’s pearling heritage from the old town’s houses and shops to the shore at Bu Mahir.",
-  "historyTitle": "A town shaped by the pearl trade",
+  "historyTitle": "Where the pearl trade came ashore",
   "history": [
-    "Muharraq’s pearling heritage includes urban buildings as well as the coast and offshore oyster beds. The UNESCO listing links these elements to the people who owned boats, financed voyages, dived for oysters and sold pearls.",
+    "The Pearling Path begins to make sense once you see the relationship between the shore at Bu Mahir and the houses inland. Pearls were gathered offshore, but trade was organised in the town’s homes and meeting rooms. At the Siyadi complex, a residence, a majlis and a mosque show how a merchant family’s wealth changed both the household and the street.",
     "The Siyadi complex gives the pearling economy a domestic address. It includes a family house, a majlis for receiving guests and a mosque. A surviving house dates to 1931, when the industry was already in decline. Following the trail from these buildings toward the shore makes it easier to picture the connections between merchants, boat crews and oyster beds."
-  ],
-  "places": [
-    [
-      "Old Muharraq",
-      "Give the streets and buildings their own walk. The route through town makes the relationship between trade and domestic life easier to see."
-    ],
-    [
-      "Bu Mahir",
-      "Visit the southern shore to see where the maritime part of the story begins. Check access before setting out from your hotel."
-    ]
   ],
   "hotels": [],
   "sources": [
@@ -26,6 +16,14 @@
     [
       "Siyadi House - Pearling path",
       "https://pearlingpath.bh/en/location/siyadi-house/"
+    ],
+    [
+      "Accor · Mövenpick Hotel Bahrain",
+      "https://movenpick.accor.com/en/hotels/muharraq/B4K6.html"
+    ],
+    [
+      "Bahrain Pearling Path · History of pearling",
+      "https://pearlingpath.bh/history-of-pearling/"
     ]
   ],
   "focus": "The Pearling Path & Old Town Stays",
@@ -40,5 +38,45 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Muharraq_Bayt_Siyadi_1.jpg"
-  }
+  },
+  "walk": {
+    "title": "Follow the route in stages",
+    "text": "Begin in old Muharraq with the houses and streets, then make a separate stop at Bu Mahir for the seaward part of the story. Check the visitor route and opening details for the properties you want to enter. Leave enough time to see the transition between narrow streets and open shoreline."
+  },
+  "stay": {
+    "title": "Historic streets or airport convenience?",
+    "text": "A base near old Muharraq suits a visit focused on the Pearling Path. The Mövenpick Hotel Bahrain is an airport-area option in Muharraq, useful if you are arriving late or leaving early and can make a separate trip to the historic core. Confirm the exact location of a property before relying on the city label in a directory."
+  },
+  "chapters": [
+    {
+      "title": "The work behind the jewellery",
+      "text": "Pearling was seasonal work, but it affected the town throughout the year. Boats needed crews and supplies, buyers needed a system for sorting and trading pearls, and credit linked people ashore with those at sea. The rising trade in the nineteenth century helped shape Muharraq’s economic life. Its contraction in the twentieth century also changed how the merchant properties were used and why some survived."
+    },
+    {
+      "title": "The trail connects land and water",
+      "text": "At Siyadi House, rooms for receiving guests give you a way to picture how trade was discussed inland. At Bu Mahir, the shore offers the opposite viewpoint, where boats would set out toward the offshore banks. Looking at both places explains the shape of the UNESCO property. The sea was the source of the trade, but the streets held many of the institutions that made it possible."
+    }
+  ],
+  "explore": [
+    [
+      "Old Muharraq",
+      "Siyadi House and the Pearling Path"
+    ],
+    [
+      "Southern shore",
+      "Bu Mahir"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read UNESCO’s account of Bahrain’s pearling economy",
+      "url": "https://whc.unesco.org/en/list/1364/"
+    },
+    {
+      "section": "walk",
+      "label": "Plan a separate Manama walk around Bab Al Bahrain and the souq",
+      "url": "/seo/hotels/middle-east/bh/Manama.html"
+    }
+  ]
 }

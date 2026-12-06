@@ -1,20 +1,10 @@
 {
   "city": "Manila",
   "summary": "Explore Fort Santiago and Intramuros, then trace Manila's waterfront history through The Manila Hotel.",
-  "historyTitle": "The Walled City and the bay",
+  "historyTitle": "A fortified city and a hotel by the bay",
   "history": [
-    "Intramuros preserves a distinct part of Manila's history within a compact street plan. Fort Santiago gives the walled city's relationship with the river a physical point of reference. The nearby bayfront tells a later story about the way civic spaces and big hotels were planned.",
+    "Fort Santiago’s location at the mouth of the Pasig River explains its military role over several centuries. Walk from the fort into Intramuros and its relationship to the walled streets becomes clearer. Farther toward the bay, the Manila Hotel stands within a much later plan for public space. The two areas explain different ways Manila used its waterfront.",
     "Fort Santiago stands near the mouth of the Pasig River. Its strategic position explains why it served different military powers across several centuries. Walk the fort grounds and then continue into Intramuros to appreciate the difference between the defensive site and the streets it guarded. The Manila Hotel and waterfront offer a later point of comparison."
-  ],
-  "places": [
-    [
-      "Fort Santiago and Intramuros",
-      "Allow time for the fort as well as the streets inside the walls. An itinerary based here can take in several parts of the district on foot."
-    ],
-    [
-      "Rizal Park and the bay",
-      "Use the park area for a separate stage of the visit and a look at the waterfront setting of The Manila Hotel."
-    ]
   ],
   "hotels": [
     {
@@ -25,6 +15,11 @@
           "Our History - The Manila Hotel",
           "https://www.manila-hotel.com.ph/about-the-manila-hotel/our-history/"
         ]
+      ],
+      "nearby": "Take in Rizal Park and the bay from this location. Fort Santiago and the walled streets of Intramuros work as a separate walk focused on the older city.",
+      "stops": [
+        "Rizal Park",
+        "Fort Santiago as a separate outing"
       ]
     }
   ],
@@ -40,6 +35,10 @@
     [
       "Preparatory Study of Fort Santiago Seal and Details, 1983 | Intramuros Administration",
       "https://intramuros.gov.ph/2022/02/22/preparatory-study-of-fort-santiago-seal-and-details-1983/"
+    ],
+    [
+      "Intramuros Administration · Museo ni Rizal",
+      "https://intramuros.gov.ph/mnr/"
     ]
   ],
   "focus": "Intramuros, Fort Santiago & The Manila Hotel",
@@ -54,5 +53,45 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Manila_hotel_luneta_(2012).jpg"
-  }
+  },
+  "walk": {
+    "title": "Make the fort and the bay separate stops",
+    "text": "Start at Fort Santiago and give the streets of Intramuros time afterward. Then head toward Rizal Park and the hotel for a view of the bayfront plan. Depending on heat and your timetable, split the visits rather than trying to fit every place inside and outside the walls into one walk."
+  },
+  "stay": {
+    "title": "Intramuros or the bay?",
+    "text": "Choose Intramuros if the walled streets and fort are the priority. A base near Rizal Park works well for visitors who want the bayfront beside them with a separate outing to the fort. Compare the entrance you will actually use as well as the named district."
+  },
+  "chapters": [
+    {
+      "title": "A military position that became a place of memory",
+      "text": "Fort Santiago occupied a position from which the mouth of the Pasig River could be controlled. Its use changed as different powers governed Manila. In 1896 José Rizal was imprisoned there shortly before his execution. The museum at the fort connects a place built for defence and detention to the independence struggle, giving the walled district a significance beyond its Spanish-era architecture."
+    },
+    {
+      "title": "The bayfront in a newer plan",
+      "text": "Rizal Park and the hotel on the bay belong to a later use of the waterfront for public space and international travel. Give that area its own outing after the fort. The distance between the defensive walls and the open shoreline helps show why the two places developed differently even though a short city trip joins them today."
+    }
+  ],
+  "explore": [
+    [
+      "Intramuros",
+      "Fort Santiago and the walled streets"
+    ],
+    [
+      "Bay area",
+      "Rizal Park and the waterfront"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Explore the Intramuros Administration’s Rizal museum",
+      "url": "https://intramuros.gov.ph/mnr/"
+    },
+    {
+      "section": "stay",
+      "label": "Try another Southeast Asian old-city and harbour route in Jakarta",
+      "url": "/seo/hotels/asia/id/Jakarta.html"
+    }
+  ]
 }
