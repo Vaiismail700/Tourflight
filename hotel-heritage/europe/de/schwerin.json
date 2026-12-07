@@ -1,0 +1,107 @@
+{
+  "heading": "Schwerin",
+  "historyTitle": "A ducal capital between palace and lakes",
+  "seoTitle": "Schwerin — A ducal capital between palace and lakes",
+  "focus": "A ducal capital between palace and lakes",
+  "summary": "Trace Schwerin’s residence ensemble from the palace island through its theatre and museum district to the Pfaffenteich.",
+  "history": [
+    "Trace Schwerin’s residence ensemble from the palace island through its theatre and museum district to the Pfaffenteich."
+  ],
+  "chapters": [
+    {
+      "id": "section-1",
+      "title": "The island at the heart of government",
+      "text": "The palace stands on a site used for fortification long before it became the centre of a nineteenth-century grand ducal residence. Its island location makes its relationship to Lake Schwerin apparent on the approach from town. The palace is now a seat of state parliamentary government, giving an old political site a continuing public role.",
+      "more": []
+    },
+    {
+      "id": "section-2",
+      "title": "Historic styles beside one another",
+      "text": "The buildings of the residence make use of Neo-Classical, Neo-Baroque and Neo-Renaissance forms. UNESCO also identifies a regional Johann-Albrecht style within the ensemble. Start by comparing the broad forms of buildings rather than trying to assign a style to every detail. Then examine the way an entrance, tower or row of windows adapts an older architectural vocabulary to a nineteenth-century purpose.",
+      "more": []
+    },
+    {
+      "id": "section-3",
+      "title": "Culture at the Alter Garten",
+      "text": "The Alter Garten brings the theatre, State Museum and palace approach into one public space. Walk through the square along the line from Schlossstraße and pause before the bridge. The combination of cultural institutions and residence helps explain why the heritage designation includes the functions of a capital as well as a single monumental building.",
+      "more": []
+    },
+    {
+      "id": "section-4",
+      "title": "Water throughout the city",
+      "text": "The Pfaffenteich ornamental lake extends the water experience beyond the palace. Parks, gardens and smaller waterways give the designated ensemble several kinds of public spaces. A walk from the palace through the city to the Pfaffenteich adds the perspective of an urban shore, where views extend across the water towards the surrounding streets.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "How to visit the sites",
+    "text": "Approach the palace via Schlossstraße and the Alter Garten, then reserve a separate walk around the Pfaffenteich. Check current palace and museum access."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "A central base makes it possible to walk both the palace approach and the Pfaffenteich without joining them into one longer route."
+  },
+  "sources": [
+    [
+      "UNESCO · Schwerin Residence Ensemble",
+      "https://whc.unesco.org/en/list/1705/"
+    ],
+    [
+      "Schwerin Tourism · City map",
+      "https://schwerin.com/export/sites/smg/de/downloads/Citymap_Schwerin_EN2.pdf"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Schwerin Residence Ensemble",
+      "url": "https://whc.unesco.org/en/list/1705/"
+    },
+    {
+      "section": "chapter-0",
+      "label": "Schwerin Tourism · City map",
+      "url": "https://schwerin.com/export/sites/smg/de/downloads/Citymap_Schwerin_EN2.pdf"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Schwerin Residence Ensemble",
+      "url": "https://whc.unesco.org/en/list/1705/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Schwerin Tourism · City map",
+      "url": "https://schwerin.com/export/sites/smg/de/downloads/Citymap_Schwerin_EN2.pdf"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Schwerin Residence Ensemble",
+      "url": "https://whc.unesco.org/en/list/1705/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Schwerin Tourism · City map",
+      "url": "https://schwerin.com/export/sites/smg/de/downloads/Citymap_Schwerin_EN2.pdf"
+    },
+    {
+      "section": "chapter-3",
+      "label": "UNESCO · Schwerin Residence Ensemble",
+      "url": "https://whc.unesco.org/en/list/1705/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Schwerin Tourism · City map",
+      "url": "https://schwerin.com/export/sites/smg/de/downloads/Citymap_Schwerin_EN2.pdf"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/schwerin-alter-garten/",
+      "label": "What the Alter Garten reveals about a ducal capital"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/schwerin-pfaffenteich-and-palace/",
+      "label": "Two shores of Schwerin’s residence ensemble"
+    }
+  ],
+  "city": "Schwerin"
+}

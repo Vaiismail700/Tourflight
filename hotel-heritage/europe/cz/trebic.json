@@ -1,0 +1,69 @@
+{
+  "heading": "Třebíč",
+  "historyTitle": "A Moravian town through its Jewish quarter and Benedictine basilica",
+  "focus": "A Moravian town through its Jewish quarter and Benedictine basilica",
+  "seoTitle": "Třebíč · A Moravian town through its Jewish quarter and Benedictine basilica",
+  "summary": "Visit the Jewish quarter, its cemetery and the Basilica of St Procopius to see different institutions in a shared townscape.",
+  "history": [
+    "Visit the Jewish quarter, its cemetery and the Basilica of St Procopius to see different institutions in a shared townscape."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Begin with the residential streets",
+      "text": "The Jewish Quarter belongs to a group of three places that UNESCO recognises together. Its buildings retain evidence of communal life beyond a single monument. Walk the streets slowly enough to notice how the neighbourhood is organised, and use local interpretation to understand the history of the people who lived and worked there."
+    },
+    {
+      "id": "part-2",
+      "title": "Give the cemetery separate time",
+      "text": "The old Jewish cemetery adds another type of evidence to the streets. Its graves record lives across generations, while the residential district shows the spaces where ordinary activities took place. Plan the cemetery as its own visit and follow current guidance for entry and respectful behaviour."
+    },
+    {
+      "id": "part-3",
+      "title": "Cross to a monastic inheritance",
+      "text": "St Procopius’ Basilica was built as part of a Benedictine monastery in the early thirteenth century. UNESCO highlights western European architectural influences in the church. Visit the basilica with its original institutional setting in mind. Its role in the history of the town differs from the roles of the residential and burial sites, which is precisely what makes a joint visit informative."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Give the quarter, cemetery and basilica separate stops. Consult local interpretation for the routes between them."
+  },
+  "stay": {
+    "title": "Allowing time",
+    "text": "Check interior access with the operator and leave time for the outdoor route between stops."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Jewish Quarter and St Procopius’ Basilica in Třebíč",
+      "url": "https://whc.unesco.org/en/list/1078/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Jewish Quarter and St Procopius’ Basilica in Třebíč",
+      "url": "https://whc.unesco.org/en/list/1078/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Jewish Quarter and St Procopius’ Basilica in Třebíč",
+      "url": "https://whc.unesco.org/en/list/1078/"
+    },
+    {
+      "section": "walk",
+      "label": "Two kinds of evidence for Jewish life in Třebíč",
+      "url": "/hotels/history/trebic-quarter-and-cemetery/"
+    },
+    {
+      "section": "walk",
+      "label": "St Procopius’ Basilica and Třebíč’s Benedictine past",
+      "url": "/hotels/history/trebic-st-procopius/"
+    }
+  ],
+  "city": "Trebic",
+  "sources": [
+    [
+      "UNESCO · Jewish Quarter and St Procopius’ Basilica in Třebíč",
+      "https://whc.unesco.org/en/list/1078/"
+    ]
+  ]
+}

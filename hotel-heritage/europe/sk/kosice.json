@@ -1,0 +1,73 @@
+{
+  "heading": "Košice",
+  "historyTitle": "Above and below Hlavná Street",
+  "focus": "Above and below Hlavná Street",
+  "seoTitle": "Košice · Above and below Hlavná Street",
+  "summary": "Read Košice’s old town through its church precinct, bell tower and excavated gate.",
+  "history": [
+    "Read Košice’s old town through its church precinct, bell tower and excavated gate."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Find several buildings in one precinct",
+      "text": "On Hlavná, St Elizabeth’s Cathedral, Urban Tower and St Michael’s stand close together. The tower served as the cathedral’s bell tower despite occupying a separate structure. Walk around the group and compare how each building meets the public space. Their closeness lets visitors see the relationship between several religious functions without reducing the precinct to the cathedral alone."
+    },
+    {
+      "id": "part-2",
+      "title": "A bell tower associated with winegrowers",
+      "text": "Urban Tower is dedicated to St Urban, patron saint of winegrowers. At its base, the restored original bell gives an object that can be studied from street level. Looking at the bell and then at the tower connects the physical size of the object with its former function above the city."
+    },
+    {
+      "id": "part-3",
+      "title": "A gate rediscovered beneath the main street",
+      "text": "During reconstruction of Hlavná in the 1990s, archaeological remains of the Lower Gate were found. The site is one of several surviving fragments of the old defences. Visit it separately from the cathedral precinct. The lower level shows how knowledge of an old street can change when pavement is lifted and buried structures are recorded."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Begin in the cathedral precinct and then follow Hlavná to the Lower Gate. Verify which underground and tower spaces are open."
+  },
+  "stay": {
+    "title": "Allowing time",
+    "text": "Check interior access with the operator and leave time for the outdoor route between stops."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Visit Košice · Urban Tower",
+      "url": "https://visitkosice.org/en/vidiet-a-zazit/urban-tower"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Košice · Urban Tower",
+      "url": "https://visitkosice.org/en/vidiet-a-zazit/urban-tower"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Košice · Lower Gate",
+      "url": "https://visitkosice.org/en/vidiet-a-zazit/lower-gate"
+    },
+    {
+      "section": "walk",
+      "label": "From street-level bell to Košice’s Urban Tower",
+      "url": "/hotels/history/kosice-urban-tower-bell/"
+    },
+    {
+      "section": "walk",
+      "label": "How the Lower Gate came back into view on Hlavná",
+      "url": "/hotels/history/kosice-lower-gate-archaeology/"
+    }
+  ],
+  "city": "Kosice",
+  "sources": [
+    [
+      "Visit Košice · Urban Tower",
+      "https://visitkosice.org/en/vidiet-a-zazit/urban-tower"
+    ],
+    [
+      "Visit Košice · Lower Gate",
+      "https://visitkosice.org/en/vidiet-a-zazit/lower-gate"
+    ]
+  ]
+}

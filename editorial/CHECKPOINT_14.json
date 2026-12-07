@@ -1,0 +1,20 @@
+{
+  "base": "Tourflight_Checkpoint_13.zip",
+  "total_city_guides": 196,
+  "new_city_guides": 2,
+  "new_features": 4,
+  "city_guides_completed_since_checkpoint_07": 16,
+  "city_guides_remaining": 984,
+  "verified_routes": [
+    "/hotels/europe/at/Baden.html",
+    "/hotels/europe/cz/Kutna%20Hora.html",
+    "/hotels/history/baden-bei-wien-kurpark/",
+    "/hotels/history/baden-bei-wien-museum-route/",
+    "/hotels/history/kutna-hora-sedlec-cathedral/",
+    "/hotels/history/kutna-hora-st-barbaras/"
+  ],
+  "legacy_rights_review": "Pending",
+  "destination_identity_notes": [
+    "Baden bei Wien uses catalogue destination Baden. Baden by Vienna remains an alternate catalogue record and has not been counted as a second city."
+  ]
+}

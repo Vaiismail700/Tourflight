@@ -1,0 +1,78 @@
+{
+  "heading": "Maribor",
+  "historyTitle": "Maribor’s Lent waterfront through a vine and a tower",
+  "focus": "Maribor’s Lent waterfront through a vine and a tower",
+  "seoTitle": "Maribor · Maribor’s Lent waterfront through a vine and a tower",
+  "summary": "Walk the Drava past two landmarks that tell the histories of cultivation, defence and engineering.",
+  "history": [
+    "Walk the Drava past two landmarks that tell the histories of cultivation, defence and engineering."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Begin at the water",
+      "text": "The Water Tower stands on the left bank of the Drava in Lent. Built in 1555, it formed part of the city defences. From the public waterfront, look at how the pentagonal footprint and low openings meet the river. The location makes a practical setting for a fortification whose role depended on the ability to watch the bank."
+    },
+    {
+      "id": "part-2",
+      "title": "A living landmark beside the former wall",
+      "text": "An old Žametovka grapevine survives at the Oldest Grapevine House. Local tourism reports its documented age as more than four centuries. Take time to see how a plant grows against a building associated with the former city wall. The vine gives the district a historical marker whose survival depended on continued cultivation."
+    },
+    {
+      "id": "part-3",
+      "title": "How the tower survived a rising water level",
+      "text": "Construction of a hydroelectric station in the twentieth century threatened the tower. Engineers raised the structure by 2.6 metres using hydraulic jacks, according to the local visitor office. See the tower from the river walk after reading about that work. A visitor encounters both a Renaissance defence and the result of a modern preservation decision."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Follow the left-bank waterfront between the Oldest Grapevine House and Water Tower. Check opening information for indoor stops."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Visit Maribor · Water Tower",
+      "url": "https://www.visitmaribor.si/en/offer/cultural-landmarks/6809-vodni-stolp/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Maribor · The Oldest Grapevine",
+      "url": "https://www.visitmaribor.si/en/offer/cultural-landmarks/4379-the-oldest-vine-in-the-world/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Maribor · Water Tower",
+      "url": "https://www.visitmaribor.si/en/offer/cultural-landmarks/6809-vodni-stolp/"
+    },
+    {
+      "section": "walk",
+      "label": "How engineers lifted Maribor’s Water Tower",
+      "url": "/hotels/history/maribor-water-tower-lift/"
+    },
+    {
+      "section": "walk",
+      "label": "A grapevine at the former walls of Maribor",
+      "url": "/hotels/history/maribor-old-vine-and-wall/"
+    },
+    {
+      "section": "walk",
+      "label": "Reading Lent along the left bank of the Drava",
+      "url": "/hotels/history/maribor-lent-river-defences/"
+    }
+  ],
+  "city": "Maribor",
+  "sources": [
+    [
+      "Visit Maribor · The Oldest Grapevine",
+      "https://www.visitmaribor.si/en/offer/cultural-landmarks/4379-the-oldest-vine-in-the-world/"
+    ],
+    [
+      "Visit Maribor · Water Tower",
+      "https://www.visitmaribor.si/en/offer/cultural-landmarks/6809-vodni-stolp/"
+    ]
+  ]
+}

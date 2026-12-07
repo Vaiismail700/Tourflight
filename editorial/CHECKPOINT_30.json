@@ -1,0 +1,21 @@
+{
+  "base": "Tourflight_Checkpoint_29.zip",
+  "total_city_guides": 233,
+  "new_city_guides": 3,
+  "new_features": 7,
+  "city_guides_completed_since_checkpoint_07": 53,
+  "city_guides_remaining": 947,
+  "verified_routes": [
+    "/hotels/europe/hu/Keszthely.html",
+    "/hotels/europe/hu/Sz%C3%A9kesfeh%C3%A9rv%C3%A1r.html",
+    "/hotels/europe/hu/Tata.html",
+    "/hotels/history/keszthely-festetics-book-room/",
+    "/hotels/history/keszthely-festetics-prints-and-periodicals/",
+    "/hotels/history/szekesfehervar-aba-novak-memorial/",
+    "/hotels/history/szekesfehervar-coronations-and-burials/",
+    "/hotels/history/szekesfehervar-ruin-garden/",
+    "/hotels/history/tata-castle-archaeology/",
+    "/hotels/history/tata-castle-sigismund-matthias/"
+  ],
+  "legacy_rights_review": "Pending"
+}

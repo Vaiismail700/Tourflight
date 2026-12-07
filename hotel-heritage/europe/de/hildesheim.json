@@ -1,0 +1,107 @@
+{
+  "heading": "Hildesheim",
+  "historyTitle": "Ottonian church building and the reconstructed market",
+  "seoTitle": "Hildesheim — Ottonian church building and the reconstructed market",
+  "focus": "Ottonian church building and the reconstructed market",
+  "summary": "Explore Hildesheim through Bishop Bernward’s church, the cathedral’s bronze works and the civic square rebuilt after wartime destruction.",
+  "history": [
+    "Explore Hildesheim through Bishop Bernward’s church, the cathedral’s bronze works and the civic square rebuilt after wartime destruction."
+  ],
+  "chapters": [
+    {
+      "id": "section-1",
+      "title": "Bernward’s Benedictine church",
+      "text": "Bishop Bernward commissioned St Michael’s in the early eleventh century. Its two ends and symmetrical plan are good starting points for understanding the design. Walk around the exterior and compare the size and placement of each major element. The order visible outside makes it easier to notice how the interior is divided into distinct spaces.",
+      "more": []
+    },
+    {
+      "id": "section-2",
+      "title": "The cathedral and its metalwork",
+      "text": "At St Mary’s Cathedral, the bronze doors and Bernward column offer different examples of narrative work. Panels on the doors reward a view at several distances. On the column, the relief takes the eye around and up the object. Seeing both gives a sense of what ambitious metal casting could do in church interiors of the period.",
+      "more": []
+    },
+    {
+      "id": "section-3",
+      "title": "Looking up at St Michael’s",
+      "text": "The painted wooden ceiling belongs to a later artistic phase than the original building campaign. Give the ceiling time of its own after looking at the church plan. The visual experience of looking upwards at timber and paint differs from following the cast figures on a door at eye level. Together the works show the range of medieval media visitors can see across the two churches.",
+      "more": []
+    },
+    {
+      "id": "section-4",
+      "title": "The market after 1945",
+      "text": "A bombing raid destroyed the marketplace in March 1945. Reconstruction of the historic façades was completed in 1989 according to the city’s tourism office. The Butchers’ Guildhall and the Temple House help orient a visitor among buildings with different biographies. Use the square to consider how rebuilding can restore a familiar public space after much of its fabric has been lost.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "How to visit the sites",
+    "text": "Visit St Michael’s, the cathedral and the market in one walking route. Allow longer for church interiors than their proximity suggests."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "The market is a convenient base for splitting the city walk around religious services or museum visits."
+  },
+  "sources": [
+    [
+      "UNESCO · Hildesheim Cathedral and St Michael’s",
+      "https://whc.unesco.org/en/list/187/"
+    ],
+    [
+      "Hildesheim Tourism · Historic marketplace",
+      "https://www.hildesheim-tourismus.de/en/marketplace"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Hildesheim Cathedral and St Michael’s",
+      "url": "https://whc.unesco.org/en/list/187/"
+    },
+    {
+      "section": "chapter-0",
+      "label": "Hildesheim Tourism · Historic marketplace",
+      "url": "https://www.hildesheim-tourismus.de/en/marketplace"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Hildesheim Cathedral and St Michael’s",
+      "url": "https://whc.unesco.org/en/list/187/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Hildesheim Tourism · Historic marketplace",
+      "url": "https://www.hildesheim-tourismus.de/en/marketplace"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Hildesheim Cathedral and St Michael’s",
+      "url": "https://whc.unesco.org/en/list/187/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Hildesheim Tourism · Historic marketplace",
+      "url": "https://www.hildesheim-tourismus.de/en/marketplace"
+    },
+    {
+      "section": "chapter-3",
+      "label": "UNESCO · Hildesheim Cathedral and St Michael’s",
+      "url": "https://whc.unesco.org/en/list/187/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Hildesheim Tourism · Historic marketplace",
+      "url": "https://www.hildesheim-tourismus.de/en/marketplace"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/hildesheim-bernward-bronzes/",
+      "label": "Doors and a column: reading Hildesheim’s Bernward bronzes"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/hildesheim-market-reconstruction/",
+      "label": "The two histories of Hildesheim’s Butchers’ Guildhall"
+    }
+  ],
+  "city": "Hildesheim"
+}

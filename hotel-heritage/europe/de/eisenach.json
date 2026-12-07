@@ -1,0 +1,107 @@
+{
+  "heading": "Eisenach",
+  "historyTitle": "A hilltop court, Luther’s translation and Bach’s musical heritage",
+  "seoTitle": "Eisenach — A hilltop court, Luther’s translation and Bach’s musical heritage",
+  "focus": "A hilltop court, Luther’s translation and Bach’s musical heritage",
+  "summary": "Explore Wartburg Castle and the town below it through medieval court life, the Reformation and the interpretation of Johann Sebastian Bach.",
+  "history": [
+    "Explore Wartburg Castle and the town below it through medieval court life, the Reformation and the interpretation of Johann Sebastian Bach."
+  ],
+  "chapters": [
+    {
+      "id": "section-1",
+      "title": "The landgraves above the town",
+      "text": "Wartburg sits above Eisenach in a wooded setting. The medieval palace dates from the second half of the twelfth century. Its surviving fabric helps give form to the court of the Thuringian landgraves. The castle is also associated with Saint Elizabeth and with the courtly literary tradition. Start by seeing how the palace occupies the site before visiting its later interiors.",
+      "more": []
+    },
+    {
+      "id": "section-2",
+      "title": "Luther’s period in refuge",
+      "text": "Martin Luther translated the New Testament into German during his stay at Wartburg. The castle’s position makes the idea of refuge easy to visualise. The small setting associated with the translation gives a human scale to work that had a much wider effect on religious practice and writing.",
+      "more": []
+    },
+    {
+      "id": "section-3",
+      "title": "Why the castle looks as it does",
+      "text": "Nineteenth-century reconstruction helped shape the way Wartburg appears today. Some early palace and defensive fabric survives. Other rooms and façades reflect later ideas about the medieval past and about people connected to the castle. Ask when the feature in front of you took its current form as well as what period it represents.",
+      "more": []
+    },
+    {
+      "id": "section-4",
+      "title": "Bach and the town below",
+      "text": "The Bachhaus museum opened in 1907 in one of the oldest surviving houses in Eisenach. Whether Bach was born in that house is doubtful, according to the museum itself. The building remains an entry point to the city’s musical history. Its history shows how documents and architectural investigation can refine a tradition without diminishing the value of the collection.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "How to visit the sites",
+    "text": "Give the castle and its uphill approach a separate part of the day. Visit the Bachhaus in town to connect the route with Eisenach’s musical heritage."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "A base in town works for the museum and other central stops. Check the current approach to Wartburg before deciding whether to walk."
+  },
+  "sources": [
+    [
+      "UNESCO · Wartburg Castle",
+      "https://whc.unesco.org/en/list/897/"
+    ],
+    [
+      "Bachhaus Eisenach · History of the building and museum",
+      "https://bachhaus.de/en/faq"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Wartburg Castle",
+      "url": "https://whc.unesco.org/en/list/897/"
+    },
+    {
+      "section": "chapter-0",
+      "label": "Bachhaus Eisenach · History of the building and museum",
+      "url": "https://bachhaus.de/en/faq"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Wartburg Castle",
+      "url": "https://whc.unesco.org/en/list/897/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Bachhaus Eisenach · History of the building and museum",
+      "url": "https://bachhaus.de/en/faq"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Wartburg Castle",
+      "url": "https://whc.unesco.org/en/list/897/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Bachhaus Eisenach · History of the building and museum",
+      "url": "https://bachhaus.de/en/faq"
+    },
+    {
+      "section": "chapter-3",
+      "label": "UNESCO · Wartburg Castle",
+      "url": "https://whc.unesco.org/en/list/897/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Bachhaus Eisenach · History of the building and museum",
+      "url": "https://bachhaus.de/en/faq"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/eisenach-wartburg-layers/",
+      "label": "Reading Wartburg’s medieval walls and later rooms"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/eisenach-bachhaus-birthplace-tradition/",
+      "label": "What the Bachhaus tells us about Bach’s Eisenach"
+    }
+  ],
+  "city": "Eisenach"
+}

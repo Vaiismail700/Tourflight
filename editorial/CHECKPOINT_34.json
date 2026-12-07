@@ -1,0 +1,21 @@
+{
+  "base": "Tourflight_Checkpoint_33.zip",
+  "total_city_guides": 245,
+  "new_city_guides": 3,
+  "new_features": 7,
+  "city_guides_completed_since_checkpoint_07": 65,
+  "city_guides_remaining": 935,
+  "verified_routes": [
+    "/hotels/europe/hr/Pore%C4%8D.html",
+    "/hotels/europe/hr/Split.html",
+    "/hotels/europe/hr/Trogir.html",
+    "/hotels/history/porec-atrium-and-baptistery/",
+    "/hotels/history/porec-episcopal-palace-and-chapel/",
+    "/hotels/history/porec-euphrasian-mosaics/",
+    "/hotels/history/split-cathedral-and-mausoleum/",
+    "/hotels/history/split-palace-to-medieval-streets/",
+    "/hotels/history/trogir-hellenistic-grid/",
+    "/hotels/history/trogir-romanesque-and-venetian/"
+  ],
+  "legacy_rights_review": "Pending"
+}

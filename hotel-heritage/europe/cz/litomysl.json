@@ -1,0 +1,69 @@
+{
+  "heading": "Litomyšl",
+  "historyTitle": "An arcaded residence on the road between Bohemia and Moravia",
+  "focus": "An arcaded residence on the road between Bohemia and Moravia",
+  "seoTitle": "Litomyšl · An arcaded residence on the road between Bohemia and Moravia",
+  "summary": "Read Litomyšl’s hilltop castle through its sixteenth-century Renaissance design and later aristocratic additions.",
+  "history": [
+    "Read Litomyšl’s hilltop castle through its sixteenth-century Renaissance design and later aristocratic additions."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "From fortified hill to Renaissance residence",
+      "text": "Litomyšl occupied a junction on the route between Bohemia and Moravia. The hill was a fortified centre before work on the present residence started in 1568. Begin with the approach from the town. The position that had value for controlling movement also gave later builders an opportunity to place a conspicuous residence above the streets."
+    },
+    {
+      "id": "part-2",
+      "title": "A design that travelled",
+      "text": "The arcaded castle type originated in Italy before it was developed in Central Europe. The builders Jan Baptista Avostalis and his brother Oldřich worked at Litomyšl. Walk the courtyard and note how its openings establish a repeated line of passage along the edges. Seeing the galleries in relation to the whole court makes the architectural exchange more tangible than a style label alone."
+    },
+    {
+      "id": "part-3",
+      "title": "The residence continued to change",
+      "text": "Eighteenth-century High Baroque alterations form part of the castle’s history. The site also preserves ancillary buildings associated with an aristocratic household. Compare the highly decorated parts of the residence with the scale of the surrounding structures. The comparison gives a sense of the work and space necessary to support a court beyond the rooms used for display."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Approach on foot from the town and leave time for a courtyard and precinct walk. Confirm the castle’s current tour options."
+  },
+  "stay": {
+    "title": "Allowing time",
+    "text": "Check interior access with the operator and leave time for the outdoor route between stops."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Litomyšl Castle",
+      "url": "https://whc.unesco.org/en/list/901/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Litomyšl Castle",
+      "url": "https://whc.unesco.org/en/list/901/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Litomyšl Castle",
+      "url": "https://whc.unesco.org/en/list/901/"
+    },
+    {
+      "section": "walk",
+      "label": "How the arcades organise Litomyšl Castle’s courtyard",
+      "url": "/hotels/history/litomysl-courtyard-arcades/"
+    },
+    {
+      "section": "walk",
+      "label": "The buildings beyond Litomyšl’s castle walls",
+      "url": "/hotels/history/litomysl-residence-precinct/"
+    }
+  ],
+  "city": "Litomysl",
+  "sources": [
+    [
+      "UNESCO · Litomyšl Castle",
+      "https://whc.unesco.org/en/list/901/"
+    ]
+  ]
+}

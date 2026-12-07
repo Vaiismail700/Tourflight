@@ -1,0 +1,69 @@
+{
+  "heading": "Bled",
+  "historyTitle": "A defensive castle above the lake",
+  "focus": "A defensive castle above the lake",
+  "seoTitle": "Bled · A defensive castle above the lake",
+  "summary": "Read Bled Castle through its episcopal origins, medieval fortifications and the separate roles of its courtyards.",
+  "history": [
+    "Read Bled Castle through its episcopal origins, medieval fortifications and the separate roles of its courtyards."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "A grant that preceded the castle",
+      "text": "Henry II granted Bled to Bishop Albuin of Brixen in 1004. The bishops built the first castle around 1011 to defend the estate. The cliff above the lake gives this account a physical setting. From below, look for the point where the steep rock changes the approach to the buildings."
+    },
+    {
+      "id": "part-2",
+      "title": "Separate spaces within the walls",
+      "text": "The tourism office describes a defended central portion and an outer part that included service quarters. Compare those spaces during the visit. The arrangement is a useful guide to the different tasks carried out within the same enclosure. The bishops themselves did not reside there."
+    },
+    {
+      "id": "part-3",
+      "title": "Repairs after earthquake damage",
+      "text": "Earthquakes damaged the castle in 1511 and 1690. Later repairs belong to the story of the structure visible today. Use the museum interpretation to follow the sequence rather than assuming all the walls date to the early foundation. From the courtyard, return to the outward view and connect the altered building with its enduring position above the lake."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "See the castle from the lakeshore and set aside enough time for the ascent and the courtyards."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Bled Tourism · Bled Castle",
+      "url": "https://www.bled.si/en/what-to-see-do/attractions/15/bled-castle/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Bled Tourism · Bled Castle",
+      "url": "https://www.bled.si/en/what-to-see-do/attractions/15/bled-castle/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Bled Tourism · Bled Castle",
+      "url": "https://www.bled.si/en/what-to-see-do/attractions/15/bled-castle/"
+    },
+    {
+      "section": "walk",
+      "label": "Two early dates in Bled Castle’s history",
+      "url": "/hotels/history/bled-castle-1004-1011/"
+    },
+    {
+      "section": "walk",
+      "label": "Why Bled Castle has two distinct parts",
+      "url": "/hotels/history/bled-castle-courtyards/"
+    }
+  ],
+  "city": "Bled",
+  "sources": [
+    [
+      "Bled Tourism · Bled Castle",
+      "https://www.bled.si/en/what-to-see-do/attractions/15/bled-castle/"
+    ]
+  ]
+}

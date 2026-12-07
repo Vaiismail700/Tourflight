@@ -1,0 +1,73 @@
+{
+  "heading": "Hallstatt",
+  "historyTitle": "A salt town between the lake and the mountain",
+  "focus": "A salt town between the lake and the mountain",
+  "seoTitle": "Hallstatt · A salt town between the lake and the mountain",
+  "summary": "Read Hallstatt through the history of extraction, the cemetery above town and the buildings on the shore.",
+  "history": [
+    "Read Hallstatt through the history of extraction, the cemetery above town and the buildings on the shore."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "An industry high above the lake",
+      "text": "Salt was being produced in the region in the Middle Bronze Age. The evidence shifts the starting point for a visit away from the lakeside façades and towards the mountain. From the settlement, look inland to see how abruptly the land rises. A map then helps explain why extraction and residence are associated with two different elevations."
+    },
+    {
+      "id": "part-2",
+      "title": "An Iron Age cemetery with a wider significance",
+      "text": "The burial ground above the present settlement gave its name to the Hallstatt culture. Johann Georg Ramsauer began excavations in 1846 and recorded many graves during his work through 1863. The cemetery is a separate body of archaeological evidence from the mine. Its objects give researchers a way to study people and their connections as well as the technology used for extraction."
+    },
+    {
+      "id": "part-3",
+      "title": "A town supported by a resource",
+      "text": "Mining underpinned local prosperity well into the modern period. The houses at the lakeside reflect that economic history in a place where suitable land was limited. Walk along the shore and note how buildings meet the steep ground. The cultural landscape designation lets visitors read settlement and industry together without reducing the visit to a single view across the water."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Give the village and the upland mining landscape separate time. Check current access to the mine area before planning the ascent."
+  },
+  "stay": {
+    "title": "Allowing time",
+    "text": "Check interior access with the operator and leave time for the outdoor route between stops."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Hallstatt-Dachstein cultural landscape",
+      "url": "https://whc.unesco.org/en/list/806/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Natural History Museum Vienna · Research on the Hallstatt cemetery",
+      "url": "https://verlag.nhm-wien.ac.at/buecher/ag_2013_festband_angeli.pdf#page=104"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Hallstatt-Dachstein cultural landscape",
+      "url": "https://whc.unesco.org/en/list/806/"
+    },
+    {
+      "section": "walk",
+      "label": "Why Hallstatt’s salt history begins above the shoreline",
+      "url": "/hotels/history/hallstatt-salt-and-lake/"
+    },
+    {
+      "section": "walk",
+      "label": "What the Hallstatt cemetery added to the story of salt",
+      "url": "/hotels/history/hallstatt-iron-age-cemetery/"
+    }
+  ],
+  "city": "Hallstatt",
+  "sources": [
+    [
+      "UNESCO · Hallstatt-Dachstein cultural landscape",
+      "https://whc.unesco.org/en/list/806/"
+    ],
+    [
+      "Natural History Museum Vienna · Research on the Hallstatt cemetery",
+      "https://verlag.nhm-wien.ac.at/buecher/ag_2013_festband_angeli.pdf#page=104"
+    ]
+  ]
+}

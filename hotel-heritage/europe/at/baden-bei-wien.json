@@ -1,0 +1,83 @@
+{
+  "heading": "Baden bei Wien",
+  "historyTitle": "From the original spring to Beethoven’s rooms",
+  "focus": "From the original spring to Beethoven’s rooms",
+  "seoTitle": "Baden bei Wien · From the original spring to Beethoven’s rooms",
+  "summary": "Walk from Baden’s Kurpark to its Beethoven museum and the former bathing halls now used for art.",
+  "history": [
+    "Walk from Baden’s Kurpark to its Beethoven museum and the former bathing halls now used for art."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "The spring within the park",
+      "text": "The Ursprungsquelle, or original spring, is a starting point for seeing why the Kurpark occupies a central place in Baden’s spa heritage. Follow the paths around the spring and note how quickly they change the visitor’s experience of the town. The landscape makes room for walks as part of spending time near the water, a combination common to the European spa towns in the UNESCO group."
+    },
+    {
+      "id": "part-2",
+      "title": "A resort with an audience",
+      "text": "Spa culture generated an audience for gatherings, music and theatre. Baden’s summer theatre and casino occupy different places in that public life. A walk between performance settings and the park helps explain how visitors could organise a day around several activities even when the springs were the reason for their stay."
+    },
+    {
+      "id": "part-3",
+      "title": "From a private room to a museum",
+      "text": "The Beethovenhaus preserves the memory of the composer’s stays in Baden. Visit it after walking the public resort spaces so that its domestic scale is apparent. The house and the park make different kinds of history visible. One holds traces of a visitor’s working and living space, while the other shows what a whole resort offered."
+    },
+    {
+      "id": "part-4",
+      "title": "Modern art in a former bath",
+      "text": "The Arnulf Rainer Museum displays work in historic bathing halls. Use the visit to compare the building’s earlier purpose with the way it is now experienced as an exhibition venue. The Rosarium gives the itinerary a second outdoor setting after the Kurpark, with a focus on planting and display."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Begin at the original spring and Kurpark, then choose the Beethovenhaus or Arnulf Rainer Museum for an indoor stop."
+  },
+  "stay": {
+    "title": "Allowing time",
+    "text": "Check interior access with the operator and leave time for the outdoor route between stops."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Great Spa Towns of Europe · Baden bei Wien",
+      "url": "https://www.greatspatownsofeurope.eu/discover-experience/baden-bei-wien/places-of-interest/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Great Spa Towns of Europe",
+      "url": "https://whc.unesco.org/en/list/1613/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Great Spa Towns of Europe · Baden bei Wien",
+      "url": "https://www.greatspatownsofeurope.eu/discover-experience/baden-bei-wien/places-of-interest/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Great Spa Towns of Europe · Baden bei Wien",
+      "url": "https://www.greatspatownsofeurope.eu/discover-experience/baden-bei-wien/places-of-interest/"
+    },
+    {
+      "section": "walk",
+      "label": "The original spring and the walks of Baden’s Kurpark",
+      "url": "/hotels/history/baden-bei-wien-kurpark/"
+    },
+    {
+      "section": "walk",
+      "label": "Beethoven’s house and an art museum in the baths",
+      "url": "/hotels/history/baden-bei-wien-museum-route/"
+    }
+  ],
+  "city": "Baden",
+  "sources": [
+    [
+      "Great Spa Towns of Europe · Baden bei Wien",
+      "https://www.greatspatownsofeurope.eu/discover-experience/baden-bei-wien/places-of-interest/"
+    ],
+    [
+      "UNESCO · Great Spa Towns of Europe",
+      "https://whc.unesco.org/en/list/1613/"
+    ]
+  ]
+}

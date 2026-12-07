@@ -1,0 +1,73 @@
+{
+  "heading": "Travnik",
+  "historyTitle": "From the Old Town fortress to Ivo Andrić’s birthplace",
+  "focus": "From the Old Town fortress to Ivo Andrić’s birthplace",
+  "seoTitle": "Travnik · From the Old Town fortress to Ivo Andrić’s birthplace",
+  "summary": "Explore Travnik through hilltop architecture and a museum dedicated to the writer born in the town.",
+  "history": [
+    "Explore Travnik through hilltop architecture and a museum dedicated to the writer born in the town."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "A fortress with an uncertain founding date",
+      "text": "The Regional Museum places construction in the late fourteenth or early fifteenth century and notes that the builder is uncertain. Approach the fortress from below to see how its position shaped the town. The broad period supported by the evidence is more useful than assigning an exact year unsupported by surviving records."
+    },
+    {
+      "id": "part-2",
+      "title": "Later interventions in the walls",
+      "text": "The museum attributes much of the present appearance to alterations by Ottoman fortification specialists. Look at the site as a building that was adapted as its users and requirements changed. From a public viewpoint, compare the outline against the slope before studying individual features."
+    },
+    {
+      "id": "part-3",
+      "title": "A literary museum in the lower town",
+      "text": "Ivo Andrić was born in Travnik’s Zenjak neighbourhood in 1892. The reconstructed birthplace opened as a memorial museum in 1974. Visit it after the fortress to see a distinct kind of preservation. The objects and exhibition interpret a life and body of writing through a place associated with its beginning."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Allow time for the climb to the fortress and make the memorial museum a separate visit in the lower town."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Regional Museum of Travnik · Medieval fortress",
+      "url": "https://muzejtravnik.ba/en/tvrdava-stari-grad/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Regional Museum of Travnik · Medieval fortress",
+      "url": "https://muzejtravnik.ba/en/tvrdava-stari-grad/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Regional Museum of Travnik · Birthplace of Ivo Andrić",
+      "url": "https://muzejtravnik.ba/en/rodna-kuca-ive-andrica/"
+    },
+    {
+      "section": "walk",
+      "label": "Reading Travnik Fortress when its founder is uncertain",
+      "url": "/hotels/history/travnik-fortress-uncertain-founder/"
+    },
+    {
+      "section": "walk",
+      "label": "From an 1892 birthplace to a memorial museum",
+      "url": "/hotels/history/travnik-andric-birthplace/"
+    }
+  ],
+  "city": "Travnik",
+  "sources": [
+    [
+      "Regional Museum of Travnik · Medieval fortress",
+      "https://muzejtravnik.ba/en/tvrdava-stari-grad/"
+    ],
+    [
+      "Regional Museum of Travnik · Birthplace of Ivo Andrić",
+      "https://muzejtravnik.ba/en/rodna-kuca-ive-andrica/"
+    ]
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "heading": "Bad Ems",
+  "historyTitle": "A bathing palace at the bend of the Lahn",
+  "seoTitle": "Bad Ems — A bathing palace at the bend of the Lahn",
+  "focus": "A bathing palace at the bend of the Lahn",
+  "summary": "Follow Bad Ems from its older thermal springs to an eighteenth-century bathhouse and a nineteenth-century imperial retreat.",
+  "history": [
+    "Follow Bad Ems from its older thermal springs to an eighteenth-century bathhouse and a nineteenth-century imperial retreat."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "A spa city organised by water",
+      "text": "Start on the bank of the Lahn. The river supplies a line of approach through the valley, while the thermal outlets explain why bath buildings clustered in a particular place. The river and the springs are two different parts of the town’s geography. The UNESCO designation places that relationship in a European tradition in which treatment, visiting and outdoor exercise acquired buildings and public spaces of their own."
+    },
+    {
+      "id": "part-2",
+      "title": "A private palace above a spring",
+      "text": "A Nassau-Orange princess commissioned the bathing palace in the early eighteenth century. The plans put the original outlet of the Kesselbrunnen at the centre of a three-wing scheme, although only two wings were built. This is a useful detail for an exterior visit. The building’s present outline records a decision about how much to construct, while the location of the source explains the original organisation of the plan."
+    },
+    {
+      "id": "part-3",
+      "title": "When the resort drew a royal household",
+      "text": "The bathhouse took on a royal and imperial role in the nineteenth century. One wing is associated with visits by the future Emperor Wilhelm I. Its later history as a hotel gives the building another use within the same resort economy. Walk along the river frontage to see how a building initially planned around a private bathing routine also became a prominent public landmark."
+    }
+  ],
+  "walk": {
+    "title": "Planning your visit",
+    "text": "Approach the former bathhouse along the Lahn. Enjoy the riverside exterior and confirm any indoor access with the premises."
+  },
+  "stay": {
+    "title": "Time for the site",
+    "text": "Check current access and keep time for an unhurried walk before or after your interior visit."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · The Great Spa Towns of Europe",
+      "url": "https://whc.unesco.org/en/list/1613/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Bad Ems–Nassau Tourism · Baroque Bathhouse",
+      "url": "https://en.badems-nassau.info/poi/spa-house-baroque-bathhouse"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Bad Ems–Nassau Tourism · Baroque Bathhouse",
+      "url": "https://en.badems-nassau.info/poi/spa-house-baroque-bathhouse"
+    },
+    {
+      "section": "walk",
+      "label": "Why the Kesselbrunnen mattered to the plan of Bad Ems",
+      "url": "/hotels/history/bad-ems-kesselbrunnen/"
+    },
+    {
+      "section": "walk",
+      "label": "From private bathing retreat to imperial holiday address",
+      "url": "/hotels/history/bad-ems-imperial-wing/"
+    }
+  ],
+  "city": "Bad Ems",
+  "sources": [
+    [
+      "UNESCO · The Great Spa Towns of Europe",
+      "https://whc.unesco.org/en/list/1613/"
+    ],
+    [
+      "Bad Ems–Nassau Tourism · Baroque Bathhouse",
+      "https://en.badems-nassau.info/poi/spa-house-baroque-bathhouse"
+    ]
+  ]
+}

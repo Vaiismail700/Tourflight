@@ -1,0 +1,78 @@
+{
+  "heading": "Kecskemét",
+  "historyTitle": "The Main Square and the ornamental city of Kecskemét",
+  "focus": "The Main Square and the ornamental city of Kecskemét",
+  "seoTitle": "Kecskemét · The Main Square and the ornamental city of Kecskemét",
+  "summary": "Compare the Art Nouveau Town Hall and the decorated Cifra Palace to see how civic architecture made folk motifs visible.",
+  "history": [
+    "Compare the Art Nouveau Town Hall and the decorated Cifra Palace to see how civic architecture made folk motifs visible."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "A municipal commission of the 1890s",
+      "text": "Ödön Lechner and Gyula Pártos designed the Town Hall, built between 1893 and 1897. Its position on the Main Square put the new building in full public view. Start at the edge of the square to see how the frontage and roof organise the first impression before moving closer to see the details."
+    },
+    {
+      "id": "part-2",
+      "title": "Decoration as part of the architectural design",
+      "text": "The municipal description identifies a mixture of historical influences and motifs drawn from Hungarian folk art. Take the details in relation to the parts of the building they occupy. The roof and façades give the designers room to repeat shapes and colours, so ornament can guide the eye across the whole building."
+    },
+    {
+      "id": "part-3",
+      "title": "A second example in the Cifra Palace",
+      "text": "The municipal architectural guide dates the completion of the Cifra Palace to 1903 and connects its colourful majolica to folk art. The short interval between the buildings makes a walk between them a useful comparison. Look for differences in where ornament is placed and how it reads from across the street."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Begin at the Main Square, allow time to compare views of the Town Hall, and continue to the Cifra Palace."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "City of Kecskemét · Town Hall",
+      "url": "https://kecskemet.hu/en/turizmus/varosi-setak/egy-nap-kecskemeten/a-varoshaza"
+    },
+    {
+      "section": "chapter-1",
+      "label": "City of Kecskemét · Town Hall",
+      "url": "https://kecskemet.hu/en/turizmus/varosi-setak/egy-nap-kecskemeten/a-varoshaza"
+    },
+    {
+      "section": "chapter-2",
+      "label": "City of Kecskemét · Architectural guide",
+      "url": "https://kecskemet.hu/uploaded_files/prod/files/migrated_files/2018/10/181018-14-010_0.pdf#page=12"
+    },
+    {
+      "section": "walk",
+      "label": "Looking at Lechner and Pártos’s Town Hall",
+      "url": "/hotels/history/kecskemet-town-hall-design/"
+    },
+    {
+      "section": "walk",
+      "label": "Seeing the Cifra Palace through its coloured majolica",
+      "url": "/hotels/history/kecskemet-cifra-palace-majolica/"
+    },
+    {
+      "section": "walk",
+      "label": "A short walk between two ornamental façades",
+      "url": "/hotels/history/kecskemet-two-art-nouveau-facades/"
+    }
+  ],
+  "city": "Kecskemét",
+  "sources": [
+    [
+      "City of Kecskemét · Town Hall",
+      "https://kecskemet.hu/en/turizmus/varosi-setak/egy-nap-kecskemeten/a-varoshaza"
+    ],
+    [
+      "City of Kecskemét · Architectural guide",
+      "https://kecskemet.hu/uploaded_files/prod/files/migrated_files/2018/10/181018-14-010_0.pdf#page=12"
+    ]
+  ]
+}

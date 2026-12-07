@@ -1,0 +1,74 @@
+{
+  "heading": "Krk",
+  "historyTitle": "Castle and cathedral around Kamplin Square",
+  "focus": "Castle and cathedral around Kamplin Square",
+  "seoTitle": "Krk · Castle and cathedral around Kamplin Square",
+  "summary": "Explore Krk’s historic centre through a square connecting religious, defensive and public settings.",
+  "history": [
+    "Explore Krk’s historic centre through a square connecting religious, defensive and public settings."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Get your bearings in Kamplin",
+      "text": "Kamplin Square is bordered by the Frankopan Castle, Krk Cathedral and the Bishop’s Palace. Stand where you can see more than one of these buildings. Their proximity gives a good introduction to the ways different institutions shared the limited ground of the old town."
+    },
+    {
+      "id": "part-2",
+      "title": "A space described through changing uses",
+      "text": "The visitor account associates the site with activities near ancient thermal baths and with medieval tournaments. These are parts of a long history of open space rather than evidence that the current square took its form all at once. Walk around the perimeter and compare the way its present buildings enter into that story."
+    },
+    {
+      "id": "part-3",
+      "title": "See the reused columns and present-day square",
+      "text": "Columns from the former Benedictine Abbey of St Lawrence are preserved on an elevated platform in the square. Their location makes it possible to encounter a trace of another institution during a short visit to the centre. The square also hosts cultural events, adding a continuing use alongside its surviving architecture."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Make a circuit around Kamplin and confirm current access and any event arrangements at the adjoining buildings."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Krk Tourism · Kamplin Square and the Frankopan Castle",
+      "url": "https://www.visitkrk.city/en/explore-the-city-of-krk/history-and-culture/a-walk-through-cultural-monuments/kamplin-square-and-the-frankopan-castle/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Krk Tourism · Kamplin Square and the Frankopan Castle",
+      "url": "https://www.visitkrk.city/en/explore-the-city-of-krk/history-and-culture/a-walk-through-cultural-monuments/kamplin-square-and-the-frankopan-castle/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Krk Tourism · Kamplin Square and the Frankopan Castle",
+      "url": "https://www.visitkrk.city/en/explore-the-city-of-krk/history-and-culture/a-walk-through-cultural-monuments/kamplin-square-and-the-frankopan-castle/"
+    },
+    {
+      "section": "walk",
+      "label": "Two landmarks facing Kamplin Square",
+      "url": "/hotels/history/krk-kamplin-castle-and-cathedral/"
+    },
+    {
+      "section": "walk",
+      "label": "The abbey columns preserved in Kamplin Square",
+      "url": "/hotels/history/krk-kamplin-abbey-columns/"
+    },
+    {
+      "section": "walk",
+      "label": "Kamplin Square as open space across several periods",
+      "url": "/hotels/history/krk-kamplin-changing-uses/"
+    }
+  ],
+  "city": "Krk",
+  "sources": [
+    [
+      "Krk Tourism · Kamplin Square and the Frankopan Castle",
+      "https://www.visitkrk.city/en/explore-the-city-of-krk/history-and-culture/a-walk-through-cultural-monuments/kamplin-square-and-the-frankopan-castle/"
+    ]
+  ]
+}

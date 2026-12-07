@@ -1,0 +1,92 @@
+{
+  "heading": "Dresden",
+  "historyTitle": "Dresden’s rebuilt church and royal collections",
+  "seoTitle": "Dresden: Dresden’s rebuilt church and royal collections",
+  "focus": "Dresden’s rebuilt church and royal collections",
+  "summary": "Visit Dresden’s Neumarkt and the Zwinger to explore the different histories behind two landmarks of the old town.",
+  "history": [
+    "Visit Dresden’s Neumarkt and the Zwinger to explore the different histories behind two landmarks of the old town."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "The square and the wartime ruin",
+      "text": "Start at the Neumarkt to see how much of the view is organised around the Frauenkirche. The church became a ruin during the Second World War and remained so for decades. To follow the history of the site, imagine the square during those years with the broken church as its landmark. The standing church today belongs to that sequence of destruction, remembrance and rebuilding.",
+      "more": []
+    },
+    {
+      "id": "part-2",
+      "title": "How reconstruction acquired a public meaning",
+      "text": "The Frauenkirche reopened in 2005 after a reconstruction funded through donations from Germany and abroad. The project made the process of rebuilding part of its public identity. Look across the square before entering and then compare that city-scale view with the experience of the interior. The two perspectives show what was recovered for worship and what the project changed in the appearance of the surrounding streets.",
+      "more": []
+    },
+    {
+      "id": "part-3",
+      "title": "What the Zwinger holds",
+      "text": "A walk to the Zwinger brings the history of Dresden’s collections into view. The buildings house the Old Masters Picture Gallery, the Porcelain Collection and the Cabinet of Mathematical and Physical Instruments. Each collection invites a different kind of attention. Painting galleries present works side by side. Porcelain displays bring shape, finish and decoration to the fore. Scientific instruments ask visitors to think through measurement and use.",
+      "more": []
+    },
+    {
+      "id": "part-4",
+      "title": "An itinerary across two kinds of heritage",
+      "text": "Reserve an indoor visit to one Zwinger collection and leave outdoor time for the Neumarkt. Going directly from one indoor visit to another can obscure the setting shared by the two sites. Use the walk between them to observe how different public spaces introduce the buildings and how the rebuilt church shapes the view back into the square.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Planning the walk",
+    "text": "Begin at the Neumarkt and continue to the Zwinger, checking museum and church access individually."
+  },
+  "stay": {
+    "title": "Organising a visit",
+    "text": "Check current access and allow separate time for indoor stops and the walk between them."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Frauenkirche Dresden · Reconstruction",
+      "url": "https://www.frauenkirche-dresden.de/reconstruction"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Frauenkirche Dresden · Reconstruction",
+      "url": "https://www.frauenkirche-dresden.de/reconstruction"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Dresden State Art Collections · Zwinger museums",
+      "url": "https://shop.skd.museum/hausticket-zwinger.html?___store=en"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Frauenkirche Dresden · Reconstruction",
+      "url": "https://www.frauenkirche-dresden.de/reconstruction"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Dresden State Art Collections · Zwinger museums",
+      "url": "https://shop.skd.museum/hausticket-zwinger.html?___store=en"
+    },
+    {
+      "section": "walk",
+      "label": "From wartime ruin to Dresden’s reopened Frauenkirche",
+      "url": "/hotels/history/dresden-frauenkirche-reconstruction/"
+    },
+    {
+      "section": "walk",
+      "label": "A visit to three kinds of collection at Dresden’s Zwinger",
+      "url": "/hotels/history/dresden-zwinger-collections/"
+    }
+  ],
+  "city": "Dresden",
+  "sources": [
+    [
+      "Frauenkirche Dresden · Reconstruction",
+      "https://www.frauenkirche-dresden.de/reconstruction"
+    ],
+    [
+      "Dresden State Art Collections · Zwinger museums",
+      "https://shop.skd.museum/hausticket-zwinger.html?___store=en"
+    ]
+  ]
+}

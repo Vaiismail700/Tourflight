@@ -1,0 +1,107 @@
+{
+  "heading": "Trier",
+  "historyTitle": "From Roman gate to cathedral precinct",
+  "seoTitle": "Trier — From Roman gate to cathedral precinct",
+  "focus": "From Roman gate to cathedral precinct",
+  "summary": "Walk through Trier’s Roman streets and monuments and see how bishops, worshippers and later builders adapted the ancient city.",
+  "history": [
+    "Walk through Trier’s Roman streets and monuments and see how bishops, worshippers and later builders adapted the ancient city."
+  ],
+  "chapters": [
+    {
+      "id": "section-1",
+      "title": "The Augustan foundation",
+      "text": "Trier began under Augustus. The principal streets of the Roman town still help orient the visitor. Simeonstraße follows the line of its north–south avenue. Set out from the Porta Nigra and use the route to join several kinds of sites. A gate, an arena and a river crossing each show a different requirement of a substantial Roman settlement.",
+      "more": []
+    },
+    {
+      "id": "section-2",
+      "title": "An imperial city with large public buildings",
+      "text": "The Roman audience hall, normally called the Basilica or Aula Palatina, belongs to the history of imperial government in Trier. Visit it alongside the Imperial Baths and the amphitheatre to compare the space made for an imperial audience with spaces planned for bathing and spectacles. The monuments are spread across the city, so the walk gives some sense of the extent of the ancient settlement.",
+      "more": []
+    },
+    {
+      "id": "section-3",
+      "title": "From Roman structure to religious use",
+      "text": "Christian buildings developed in Trier during late antiquity. The cathedral incorporates parts of its Roman predecessor, whereas the nearby Church of Our Lady represents Gothic building. The Porta Nigra also acquired a church within the older structure during the Middle Ages. These constructions illustrate how existing walls and prestigious sites gave later patrons a place to build.",
+      "more": []
+    },
+    {
+      "id": "section-4",
+      "title": "Who shaped the view we have today",
+      "text": "Trier’s Roman appearance is partly the product of later decisions about what to preserve. At the Porta Nigra, nineteenth-century work removed much of the medieval church. At the Basilica, reconstruction helped present the form of the ancient building. In other places, such as the cathedral and the bridge, older materials remain part of a functioning structure. Bring that distinction to each site.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "How to visit the sites",
+    "text": "Start at the Porta Nigra, continue to the main market and cathedral, then walk towards the Basilica and Imperial Baths. Give the amphitheatre and Moselle bridge separate time."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "The central streets suit visitors focused on the gate and cathedral. Allow extra walking time if you add the river or amphitheatre."
+  },
+  "sources": [
+    [
+      "UNESCO · Roman Trier",
+      "https://whc.unesco.org/en/list/367/"
+    ],
+    [
+      "German National Tourist Board · Trier",
+      "https://www.germany.travel/en/cities-culture/trier.html"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Roman Trier",
+      "url": "https://whc.unesco.org/en/list/367/"
+    },
+    {
+      "section": "chapter-0",
+      "label": "German National Tourist Board · Trier",
+      "url": "https://www.germany.travel/en/cities-culture/trier.html"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Roman Trier",
+      "url": "https://whc.unesco.org/en/list/367/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "German National Tourist Board · Trier",
+      "url": "https://www.germany.travel/en/cities-culture/trier.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Roman Trier",
+      "url": "https://whc.unesco.org/en/list/367/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "German National Tourist Board · Trier",
+      "url": "https://www.germany.travel/en/cities-culture/trier.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "UNESCO · Roman Trier",
+      "url": "https://whc.unesco.org/en/list/367/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "German National Tourist Board · Trier",
+      "url": "https://www.germany.travel/en/cities-culture/trier.html"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/trier-porta-nigra/",
+      "label": "Why Trier’s Porta Nigra still stands"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/trier-cathedral-and-liebfrauen/",
+      "label": "Two churches beside Trier’s cathedral square"
+    }
+  ],
+  "city": "Trier"
+}

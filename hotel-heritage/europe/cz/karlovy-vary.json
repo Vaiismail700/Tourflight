@@ -1,0 +1,69 @@
+{
+  "heading": "Karlovy Vary",
+  "historyTitle": "A Bohemian spa seen through its colonnades",
+  "seoTitle": "Karlovy Vary — A Bohemian spa seen through its colonnades",
+  "focus": "A Bohemian spa seen through its colonnades",
+  "summary": "Walk between Karlovy Vary’s spring shelters and theatre to see how drinking, strolling and entertainment occupied different parts of a spa stay.",
+  "history": [
+    "Walk between Karlovy Vary’s spring shelters and theatre to see how drinking, strolling and entertainment occupied different parts of a spa stay."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Start with the sources",
+      "text": "Karlovy Vary has several colonnades, each giving a spring or group of springs a place on the visitor’s route. The Mill Colonnade surrounds several hot outlets with a monumental line of columns. Begin at the edge of its shelter. The arrangement is easier to understand when you can see how a long public walk and the points for taking water work together."
+    },
+    {
+      "id": "part-2",
+      "title": "Wood and iron make different streets",
+      "text": "The Market Colonnade was built in 1882–83 by Fellner and Helmer and has richly carved timber. The Park Colonnade survives from a former concert and restaurant pavilion and is made of cast iron. Comparing these stops makes the range of materials in the resort visible. Look at how each structure lets people see the street or park while remaining under cover."
+    },
+    {
+      "id": "part-3",
+      "title": "Heat, memory and performance",
+      "text": "The Hot Spring Colonnade gives the town’s very hot source a building of its own. The Castle Colonnade marks a site associated with Charles IV’s hunting castle. Together those stops connect natural water and historical memory. Finish at the Municipal Theatre, where a performing programme continues a different aspect of resort life. Set aside time for a performance if the dates suit your trip."
+    }
+  ],
+  "walk": {
+    "title": "Planning your visit",
+    "text": "Walk between the main colonnades and use the theatre as a final stop. Follow posted rules around hot water outlets."
+  },
+  "stay": {
+    "title": "Time for the site",
+    "text": "Check current access and keep time for an unhurried walk before or after your interior visit."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Great Spa Towns of Europe · Places of interest in Karlovy Vary",
+      "url": "https://www.greatspatownsofeurope.eu/discover-experience/karlovy-vary/places-of-interest/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Great Spa Towns of Europe · Places of interest in Karlovy Vary",
+      "url": "https://www.greatspatownsofeurope.eu/discover-experience/karlovy-vary/places-of-interest/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Great Spa Towns of Europe · Places of interest in Karlovy Vary",
+      "url": "https://www.greatspatownsofeurope.eu/discover-experience/karlovy-vary/places-of-interest/"
+    },
+    {
+      "section": "walk",
+      "label": "Stone columns and carved timber in Karlovy Vary",
+      "url": "/hotels/history/karlovy-vary-mill-and-market/"
+    },
+    {
+      "section": "walk",
+      "label": "The Park Colonnade and Karlovy Vary’s social season",
+      "url": "/hotels/history/karlovy-vary-park-colonnade/"
+    }
+  ],
+  "city": "Karlovy Vary",
+  "sources": [
+    [
+      "Great Spa Towns of Europe · Places of interest in Karlovy Vary",
+      "https://www.greatspatownsofeurope.eu/discover-experience/karlovy-vary/places-of-interest/"
+    ]
+  ]
+}

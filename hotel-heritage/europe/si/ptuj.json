@@ -1,0 +1,69 @@
+{
+  "heading": "Ptuj",
+  "historyTitle": "Roman evidence in the public spaces of Ptuj",
+  "focus": "Roman evidence in the public spaces of Ptuj",
+  "seoTitle": "Ptuj · Roman evidence in the public spaces of Ptuj",
+  "summary": "Explore Slovenski Square through the Orpheus Monument, reused Roman stones and the nearby parish church.",
+  "history": [
+    "Explore Slovenski Square through the Orpheus Monument, reused Roman stones and the nearby parish church."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "A monument from Poetovio",
+      "text": "The Orpheus Monument is a large third-century marble tomb monument associated with an official of Roman Poetovio. The regional museum considers it likely to stand where it was found. Its height and location make it a useful starting point for understanding how a Roman object became part of a later town square."
+    },
+    {
+      "id": "part-2",
+      "title": "How stones became a public collection",
+      "text": "In 1830 the curate Simon Povoden arranged for antique stone pieces from Ptuj and the vicinity to be built into the base of the town tower. The group includes funerary fragments, altars and inscribed blocks. Look at the different shapes and dimensions before reading details. Their variety points to many original settings."
+    },
+    {
+      "id": "part-3",
+      "title": "Continue to the parish church exterior",
+      "text": "Some altars associated with the open-air collection stand in niches by St George’s Church. Taking the church and tower in the same walk helps show how objects from the Roman town became part of a later arrangement of public buildings. That reuse is a distinct chapter alongside their Roman origins."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Make a slow circuit around Slovenski Square and use the regional museum’s description to locate the stones."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Ptuj–Ormož Regional Museum · Povoden Museum and Orpheus Monument",
+      "url": "https://pmpo.si/en/stalne-zbirke/the-povoden-museum-and-the-orpheus-monument/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Ptuj–Ormož Regional Museum · Povoden Museum and Orpheus Monument",
+      "url": "https://pmpo.si/en/stalne-zbirke/the-povoden-museum-and-the-orpheus-monument/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Ptuj–Ormož Regional Museum · Povoden Museum and Orpheus Monument",
+      "url": "https://pmpo.si/en/stalne-zbirke/the-povoden-museum-and-the-orpheus-monument/"
+    },
+    {
+      "section": "walk",
+      "label": "How to look at Ptuj’s Orpheus Monument",
+      "url": "/hotels/history/ptuj-orpheus-monument/"
+    },
+    {
+      "section": "walk",
+      "label": "How Simon Povoden assembled a Roman collection outdoors",
+      "url": "/hotels/history/ptuj-povoden-open-air-museum/"
+    }
+  ],
+  "city": "Ptuj",
+  "sources": [
+    [
+      "Ptuj–Ormož Regional Museum · Povoden Museum and Orpheus Monument",
+      "https://pmpo.si/en/stalne-zbirke/the-povoden-museum-and-the-orpheus-monument/"
+    ]
+  ]
+}

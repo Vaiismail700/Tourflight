@@ -1,0 +1,69 @@
+{
+  "heading": "Bardejov",
+  "historyTitle": "A market town on a route across the Carpathians",
+  "focus": "A market town on a route across the Carpathians",
+  "seoTitle": "Bardejov · A market town on a route across the Carpathians",
+  "summary": "Follow Bardejov’s market square, defences and Jewish quarter to understand different parts of its town plan.",
+  "history": [
+    "Follow Bardejov’s market square, defences and Jewish quarter to understand different parts of its town plan."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Trade and the town plan",
+      "text": "Bardejov developed near a route that led across the Carpathians from Hungary towards Poland. Its position supported a medieval trading town. Begin in the market and notice how several streets approach the open space. The layout gives a better introduction to the importance of commerce than selecting a single house without considering its place in the square."
+    },
+    {
+      "id": "part-2",
+      "title": "Burghers’ houses and a defensive edge",
+      "text": "Houses dating from the first half of the fifteenth century stand on three sides of the market area. Walk one frontage and then continue towards the town’s surviving fortifications. That route moves from the spaces where residents represented their prosperity to the structures that marked and defended the limits of town."
+    },
+    {
+      "id": "part-3",
+      "title": "The Jewish quarter adds another history",
+      "text": "The conservation area also includes a Jewish quarter associated with an eighteenth-century synagogue. Give it a separate stop and read its history on its own terms. The route between the market and the Jewish site helps explain the town through several communities and institutions rather than only through the medieval commercial centre."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Start in the market, follow a public route to the fortifications, and confirm access to the Jewish heritage site separately."
+  },
+  "stay": {
+    "title": "Allowing time",
+    "text": "Check interior access with the operator and leave time for the outdoor route between stops."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Bardejov Town Conservation Reserve",
+      "url": "https://whc.unesco.org/en/list/973/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Bardejov Town Conservation Reserve",
+      "url": "https://whc.unesco.org/en/list/973/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Bardejov Town Conservation Reserve",
+      "url": "https://whc.unesco.org/en/list/973/"
+    },
+    {
+      "section": "walk",
+      "label": "How to read the market frontages of Bardejov",
+      "url": "/hotels/history/bardejov-market-houses/"
+    },
+    {
+      "section": "walk",
+      "label": "A separate stop at Bardejov’s Jewish quarter",
+      "url": "/hotels/history/bardejov-jewish-quarter/"
+    }
+  ],
+  "city": "Bardejov",
+  "sources": [
+    [
+      "UNESCO · Bardejov Town Conservation Reserve",
+      "https://whc.unesco.org/en/list/973/"
+    ]
+  ]
+}

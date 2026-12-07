@@ -1,0 +1,73 @@
+{
+  "heading": "Trenčín",
+  "historyTitle": "A castle above the Váh and a Roman record in the rock",
+  "focus": "A castle above the Váh and a Roman record in the rock",
+  "seoTitle": "Trenčín · A castle above the Váh and a Roman record in the rock",
+  "summary": "Follow Trenčín from an ancient inscription below the cliff to the medieval castle guarding routes across the region.",
+  "history": [
+    "Follow Trenčín from an ancient inscription below the cliff to the medieval castle guarding routes across the region."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Begin with the evidence on the cliff",
+      "text": "An inscription cut into the rock in 179 records Roman troops at a place named Laugaricio. The lettering belongs to a period many centuries before the castle above it. View it through the city’s designated access and connect it to the exact location described by the tourist office. This is a point where written evidence and the landscape can be seen together."
+    },
+    {
+      "id": "part-2",
+      "title": "A residence and lookout above town",
+      "text": "The castle’s history reaches back to the eleventh century, with early remains in the upper courtyard. Its rise above the Váh gave the complex a view over regional routes. On the way up, look back towards the town to see what changes as you gain height. The approach puts the relationship between the castle and surrounding movement in view."
+    },
+    {
+      "id": "part-3",
+      "title": "Matthew’s Tower within a changing complex",
+      "text": "At the end of the thirteenth century the castle passed to Matúš Čák. The tower associated with him provides a point for reading the valley. Subsequent owners altered the buildings, so a castle visit involves several periods even when one name dominates the account. Use the courtyards to see how those additions fit around the older core."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "See the inscription near the lower town before making the climb. Check current castle access and the viewing arrangements for the rock."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Visit Trenčín · Roman inscription on the rock",
+      "url": "https://visit.trencin.sk/en/roman-inscription-on-the-rock/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Trenčín · Trenčín Castle",
+      "url": "https://visit.trencin.sk/en/trencin-castle/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Trenčín · Trenčín Castle",
+      "url": "https://visit.trencin.sk/en/trencin-castle/"
+    },
+    {
+      "section": "walk",
+      "label": "What the Roman inscription says about Trenčín",
+      "url": "/hotels/history/trencin-laugaricio-inscription/"
+    },
+    {
+      "section": "walk",
+      "label": "Reading Trenčín Castle from courtyard to tower",
+      "url": "/hotels/history/trencin-castle-upper-courtyard/"
+    }
+  ],
+  "city": "Trencin",
+  "sources": [
+    [
+      "Visit Trenčín · Trenčín Castle",
+      "https://visit.trencin.sk/en/trencin-castle/"
+    ],
+    [
+      "Visit Trenčín · Roman inscription on the rock",
+      "https://visit.trencin.sk/en/roman-inscription-on-the-rock/"
+    ]
+  ]
+}

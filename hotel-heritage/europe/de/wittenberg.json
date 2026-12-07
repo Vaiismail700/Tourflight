@@ -1,0 +1,131 @@
+{
+  "heading": "Wittenberg",
+  "historyTitle": "The Reformation in houses and churches",
+  "seoTitle": "Wittenberg — The Reformation in houses and churches",
+  "focus": "The Reformation in houses and churches",
+  "summary": "Follow Wittenberg’s Reformation history through its university households, preaching church and the Castle Church associated with the Ninety-Five Theses.",
+  "history": [
+    "Follow Wittenberg’s Reformation history through its university households, preaching church and the Castle Church associated with the Ninety-Five Theses."
+  ],
+  "chapters": [
+    {
+      "id": "section-1",
+      "title": "From monastery to household",
+      "text": "Luther House began as an Augustinian monastery. Luther lived there from 1508, first as a monk and later with his family. The change of use shows how one building passed between a religious community and a household that became central to religious and intellectual life. The museum’s interpretation helps place the familiar story of the reformer within that domestic setting.",
+      "more": []
+    },
+    {
+      "id": "section-2",
+      "title": "Scholarship under a shared roof",
+      "text": "Philipp Melanchthon’s house was built for him in 1536 under Elector John Frederick I. It had room for his family and students. This provides a way into a less visible aspect of the Reformation: the training and exchange of ideas that went on around the university. Compare his house with the former monastery to see how differently scholars could be accommodated in one town.",
+      "more": []
+    },
+    {
+      "id": "section-3",
+      "title": "Preaching and public controversy",
+      "text": "The Town Church and Castle Church are separate components of the World Heritage inscription. The latter is traditionally associated with the posting of the Ninety-Five Theses in 1517. The Town Church provides a setting for understanding public worship and the spread of reform through preaching. Visit both for a sense of how an academic dispute came to matter outside the university.",
+      "more": []
+    },
+    {
+      "id": "section-4",
+      "title": "Remembering the Reformation",
+      "text": "The churches and houses have been restored and altered at different times. Some interventions sought an earlier historical appearance. Others made the buildings stronger public statements about the Reformation. UNESCO recognises later historicist works as part of the group’s significance. Ask which features tell a sixteenth-century story and which show an era retelling it.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "How to visit the sites",
+    "text": "Walk between the Castle Church, the market area and the houses. Consult LutherMuseen for current access and exhibitions, and check service times separately."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "Choose a base along the old-town route if you plan to split the houses and churches between two visits."
+  },
+  "sources": [
+    [
+      "UNESCO · Luther Memorials",
+      "https://whc.unesco.org/en/list/783/"
+    ],
+    [
+      "LutherMuseen · Luther House",
+      "https://www.luthermuseen.de/en/museen/lutherhouse"
+    ],
+    [
+      "LutherMuseen · Melanchthon House",
+      "https://www.luthermuseen.de/en/museen/melanchthon-house"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Luther Memorials",
+      "url": "https://whc.unesco.org/en/list/783/"
+    },
+    {
+      "section": "chapter-0",
+      "label": "LutherMuseen · Luther House",
+      "url": "https://www.luthermuseen.de/en/museen/lutherhouse"
+    },
+    {
+      "section": "chapter-0",
+      "label": "LutherMuseen · Melanchthon House",
+      "url": "https://www.luthermuseen.de/en/museen/melanchthon-house"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Luther Memorials",
+      "url": "https://whc.unesco.org/en/list/783/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "LutherMuseen · Luther House",
+      "url": "https://www.luthermuseen.de/en/museen/lutherhouse"
+    },
+    {
+      "section": "chapter-1",
+      "label": "LutherMuseen · Melanchthon House",
+      "url": "https://www.luthermuseen.de/en/museen/melanchthon-house"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Luther Memorials",
+      "url": "https://whc.unesco.org/en/list/783/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "LutherMuseen · Luther House",
+      "url": "https://www.luthermuseen.de/en/museen/lutherhouse"
+    },
+    {
+      "section": "chapter-2",
+      "label": "LutherMuseen · Melanchthon House",
+      "url": "https://www.luthermuseen.de/en/museen/melanchthon-house"
+    },
+    {
+      "section": "chapter-3",
+      "label": "UNESCO · Luther Memorials",
+      "url": "https://whc.unesco.org/en/list/783/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "LutherMuseen · Luther House",
+      "url": "https://www.luthermuseen.de/en/museen/lutherhouse"
+    },
+    {
+      "section": "chapter-3",
+      "label": "LutherMuseen · Melanchthon House",
+      "url": "https://www.luthermuseen.de/en/museen/melanchthon-house"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/wittenberg-melanchthon-house/",
+      "label": "Melanchthon’s house and the life of a university teacher"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/wittenberg-castle-and-town-churches/",
+      "label": "Why Wittenberg’s two Reformation churches tell different stories"
+    }
+  ],
+  "city": "Wittenberg"
+}

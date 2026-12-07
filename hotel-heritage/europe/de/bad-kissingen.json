@@ -1,0 +1,73 @@
+{
+  "heading": "Bad Kissingen",
+  "historyTitle": "A Franconian spa built for drinking, walking and music",
+  "seoTitle": "Bad Kissingen — A Franconian spa built for drinking, walking and music",
+  "focus": "A Franconian spa built for drinking, walking and music",
+  "summary": "Explore Bad Kissingen through its mineral-water tradition and the large rooms that became the centre of its resort culture.",
+  "history": [
+    "Explore Bad Kissingen through its mineral-water tradition and the large rooms that became the centre of its resort culture."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "The spa in the Saale valley",
+      "text": "On the Franconian Saale, the resort developed around springs and places to take the waters. As in other European spa towns, treatments organised part of the day, leaving room for walks and meeting other visitors. Observe how the paths and garden spaces relate to the spa buildings. That layout shows the way in which a repeated daily routine could become a principle of urban design."
+    },
+    {
+      "id": "part-2",
+      "title": "A resort with a long public life",
+      "text": "The town records a spa tradition going back to the sixteenth century. Drinking and bathing both appear in that history. The resort continued to attract visitors from farther away, including Britain and Russia, as its facilities grew. This widening audience helps explain the investment in public buildings that could accommodate more than the individual visitor at a spring."
+    },
+    {
+      "id": "part-3",
+      "title": "Buildings for activity between treatments",
+      "text": "The Wandelhalle and Regentenbau reflect Max Littmann’s early twentieth-century work. Use the two buildings to ask what visitors did between scheduled treatments. A covered hall supports movement and repeated encounters. A formal assembly or concert setting gathers an audience for a particular occasion. Together the buildings help explain the difference between a water source and the social world of an established resort."
+    }
+  ],
+  "walk": {
+    "title": "Planning your visit",
+    "text": "Begin at the spa garden and walk between the Wandelhalle and Regentenbau. Check the programme separately if you want to hear a performance."
+  },
+  "stay": {
+    "title": "Time for the site",
+    "text": "Check current access and keep time for an unhurried walk before or after your interior visit."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · The Great Spa Towns of Europe",
+      "url": "https://whc.unesco.org/en/list/1613/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "City of Bad Kissingen · Contribution to World Heritage",
+      "url": "https://welterbe.badkissingen.de/welterbe-bad-kissingen/der-individuelle-beitrag-bad-kissingens"
+    },
+    {
+      "section": "chapter-2",
+      "label": "City of Bad Kissingen · Contribution to World Heritage",
+      "url": "https://welterbe.badkissingen.de/welterbe-bad-kissingen/der-individuelle-beitrag-bad-kissingens"
+    },
+    {
+      "section": "walk",
+      "label": "Reading the Wandelhalle as a room for walking",
+      "url": "/hotels/history/bad-kissingen-wandelhalle/"
+    },
+    {
+      "section": "walk",
+      "label": "How the Regentenbau broadened the spa visit",
+      "url": "/hotels/history/bad-kissingen-regentenbau/"
+    }
+  ],
+  "city": "Bad Kissingen",
+  "sources": [
+    [
+      "UNESCO · The Great Spa Towns of Europe",
+      "https://whc.unesco.org/en/list/1613/"
+    ],
+    [
+      "City of Bad Kissingen · Contribution to World Heritage",
+      "https://welterbe.badkissingen.de/welterbe-bad-kissingen/der-individuelle-beitrag-bad-kissingens"
+    ]
+  ]
+}

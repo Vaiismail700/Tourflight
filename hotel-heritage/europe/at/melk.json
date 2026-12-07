@@ -1,0 +1,73 @@
+{
+  "heading": "Melk",
+  "historyTitle": "A Benedictine abbey above the western Wachau",
+  "focus": "A Benedictine abbey above the western Wachau",
+  "seoTitle": "Melk · A Benedictine abbey above the western Wachau",
+  "summary": "Follow Melk from its medieval monastic foundation to the Baroque building overlooking the Danube landscape.",
+  "history": [
+    "Follow Melk from its medieval monastic foundation to the Baroque building overlooking the Danube landscape."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "The abbey at one end of a valley",
+      "text": "Melk forms the western end of the Wachau stretch of the Danube recognised by UNESCO. Look upwards from town before approaching the abbey. The view places it within a valley of settlements, castles and cultivated slopes. That setting helps explain why the monument belongs to a cultural landscape designation that extends well beyond its own buildings."
+    },
+    {
+      "id": "part-2",
+      "title": "A medieval foundation and a later building",
+      "text": "The abbey was founded in 1089 when Leopold II gave a palace to Benedictine monks. Its library was known by the twelfth century. The great rebuilding began in 1702 under Jakob Prandtauer. The foundation date and the building date tell different stories about the site. Seen together they show the continuity of a monastic institution within architectural surroundings that changed substantially."
+    },
+    {
+      "id": "part-3",
+      "title": "Baroque rooms and their makers",
+      "text": "Johann Michael Rottmayr and Paul Troger contributed frescoes to the Baroque rebuilding. Use the abbey’s itinerary to compare the scale of an interior intended for ceremony with the appearance of the extensive building from the town. Set aside time for the library if it is on the current visitor route. Its early history is a reminder that keeping and using books was part of the abbey’s life before the rebuilding."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Walk through town before going up to the abbey, and confirm which rooms are included in the available visit."
+  },
+  "stay": {
+    "title": "Allowing time",
+    "text": "Check interior access with the operator and leave time for the outdoor route between stops."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Wachau Cultural Landscape",
+      "url": "https://whc.unesco.org/en/list/970/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "JSTOR · Architectural record of Melk Abbey",
+      "url": "https://www.jstor.org/stable/community.31020299"
+    },
+    {
+      "section": "chapter-2",
+      "label": "JSTOR · Architectural record of Melk Abbey",
+      "url": "https://www.jstor.org/stable/community.31020299"
+    },
+    {
+      "section": "walk",
+      "label": "Two dates that explain Melk Abbey",
+      "url": "/hotels/history/melk-abbey-1089-1702/"
+    },
+    {
+      "section": "walk",
+      "label": "Seeing Melk Abbey in the Danube valley",
+      "url": "/hotels/history/melk-abbey-and-wachau/"
+    }
+  ],
+  "city": "Melk",
+  "sources": [
+    [
+      "UNESCO · Wachau Cultural Landscape",
+      "https://whc.unesco.org/en/list/970/"
+    ],
+    [
+      "JSTOR · Architectural record of Melk Abbey",
+      "https://www.jstor.org/stable/community.31020299"
+    ]
+  ]
+}

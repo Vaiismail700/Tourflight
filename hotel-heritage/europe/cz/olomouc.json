@@ -1,0 +1,69 @@
+{
+  "heading": "Olomouc",
+  "historyTitle": "Two squares and a Baroque monument",
+  "focus": "Two squares and a Baroque monument",
+  "seoTitle": "Olomouc · Two squares and a Baroque monument",
+  "summary": "Follow the Lower Square and Upper Square to see how an eighteenth-century monument took shape in public Olomouc.",
+  "history": [
+    "Follow the Lower Square and Upper Square to see how an eighteenth-century monument took shape in public Olomouc."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Begin on the Lower Square",
+      "text": "Wenzel Render was involved in work on the Lower Square’s plague column before turning to the Holy Trinity project. Start here to see the urban setting for the earlier work. A column occupies a little ground but casts a wide visual presence across an open square. That combination makes it particularly suited to a place where many people pass."
+    },
+    {
+      "id": "part-2",
+      "title": "A project carried across decades",
+      "text": "Work on the Holy Trinity Column began in 1717 and the monument was consecrated in 1754. Render proposed the project to the city council. The long interval gives the monument a history in stages rather than a single moment of arrival. On the Upper Square, walk around it before comparing the dates with what you see."
+    },
+    {
+      "id": "part-3",
+      "title": "The public face and the chapel",
+      "text": "The sandstone monument contains a chapel. Step back to take in the sculpture and then approach the lower level to see how a small interior could belong to a large public object. The consecration in the presence of Maria Theresa and Francis I gives a sense of the occasion attached to its completion."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Walk between the two squares and leave time for a circuit around the Holy Trinity Column."
+  },
+  "stay": {
+    "title": "Allowing time",
+    "text": "Check interior access with the operator and leave time for the outdoor route between stops."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "City of Olomouc · Holy Trinity Column",
+      "url": "https://www.olomouc.eu/administrace/repository/tourism/materialy-ke-stazeni/trojice-2013/sloup-nejsvetejsi-trojice.cs.pdf"
+    },
+    {
+      "section": "chapter-1",
+      "label": "City of Olomouc · Holy Trinity Column",
+      "url": "https://www.olomouc.eu/administrace/repository/tourism/materialy-ke-stazeni/trojice-2013/sloup-nejsvetejsi-trojice.cs.pdf"
+    },
+    {
+      "section": "chapter-2",
+      "label": "City of Olomouc · Holy Trinity Column",
+      "url": "https://www.olomouc.eu/administrace/repository/tourism/materialy-ke-stazeni/trojice-2013/sloup-nejsvetejsi-trojice.cs.pdf"
+    },
+    {
+      "section": "walk",
+      "label": "Finding the chapel in the Holy Trinity Column",
+      "url": "/hotels/history/olomouc-column-chapel/"
+    },
+    {
+      "section": "walk",
+      "label": "From the Lower Square to Wenzel Render’s proposal",
+      "url": "/hotels/history/olomouc-render-two-squares/"
+    }
+  ],
+  "city": "Olomouc",
+  "sources": [
+    [
+      "City of Olomouc · Holy Trinity Column",
+      "https://www.olomouc.eu/administrace/repository/tourism/materialy-ke-stazeni/trojice-2013/sloup-nejsvetejsi-trojice.cs.pdf"
+    ]
+  ]
+}

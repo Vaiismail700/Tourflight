@@ -1,0 +1,69 @@
+{
+  "heading": "Trogir",
+  "historyTitle": "An island town with a street plan older than its buildings",
+  "focus": "An island town with a street plan older than its buildings",
+  "seoTitle": "Trogir · An island town with a street plan older than its buildings",
+  "summary": "Explore Trogir through ancient street alignments, medieval churches and the later architecture of Venetian rule.",
+  "history": [
+    "Explore Trogir through ancient street alignments, medieval churches and the later architecture of Venetian rule."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Start with the island edge",
+      "text": "Trogir’s historic settlement occupies an island. Before entering the smaller streets, look at its setting from a public approach. The short distance from the edges to the centre makes it possible to connect water, access and building density within one walk."
+    },
+    {
+      "id": "part-2",
+      "title": "A street plan carried across centuries",
+      "text": "UNESCO traces the orthogonal street pattern to the Hellenistic period. That claim concerns the pattern of movement rather than the age of every building. Follow one street and turn onto another at right angles. Use a map to compare that small sequence with the broader grid."
+    },
+    {
+      "id": "part-3",
+      "title": "Places built within the inherited pattern",
+      "text": "Romanesque churches and later Venetian-period Renaissance and Baroque work occupy the historic centre. Successive generations added public buildings, houses and fortifications to the existing plan. Compare a church precinct with a residential street and a public edge. Their different uses help explain why a durable street system could support varied architecture."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Make one circuit of the island edge and one shorter walk through the inner streets, with separate time for a church visit."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Historic City of Trogir",
+      "url": "https://whc.unesco.org/en/list/810/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Historic City of Trogir",
+      "url": "https://whc.unesco.org/en/list/810/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Historic City of Trogir",
+      "url": "https://whc.unesco.org/en/list/810/"
+    },
+    {
+      "section": "walk",
+      "label": "How to see Trogir’s ancient grid on a modern walk",
+      "url": "/hotels/history/trogir-hellenistic-grid/"
+    },
+    {
+      "section": "walk",
+      "label": "Romanesque churches and later buildings within one island town",
+      "url": "/hotels/history/trogir-romanesque-and-venetian/"
+    }
+  ],
+  "city": "Trogir",
+  "sources": [
+    [
+      "UNESCO · Historic City of Trogir",
+      "https://whc.unesco.org/en/list/810/"
+    ]
+  ]
+}

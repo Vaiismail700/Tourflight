@@ -1,0 +1,74 @@
+{
+  "heading": "Tirana",
+  "historyTitle": "A public square that gathers Tirana’s institutions",
+  "focus": "A public square that gathers Tirana’s institutions",
+  "seoTitle": "Tirana · A public square that gathers Tirana’s institutions",
+  "summary": "Explore the capital through Skanderbeg’s monument, the mosque and clock tower, and the cultural buildings around the square.",
+  "history": [
+    "Explore the capital through Skanderbeg’s monument, the mosque and clock tower, and the cultural buildings around the square."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "A modern monument to a fifteenth-century figure",
+      "text": "The sculpture by Odhise Paskali was inaugurated in 1968 on the five-hundredth anniversary of Skanderbeg’s death. Begin with a view of the monument together with one side of the square. That pairing helps distinguish the history commemorated by the figure from the period in which the monument was commissioned."
+    },
+    {
+      "id": "part-2",
+      "title": "Cultural buildings around shared ground",
+      "text": "The Palace of Culture brings together the National Library and the Theatre of Opera and Ballet. Other buildings around the square serve museum, banking and government functions. Make a circuit and look at which entrances face the public space. The variety helps explain why the centre is a setting for many kinds of visit."
+    },
+    {
+      "id": "part-3",
+      "title": "A mosque and clock tower beside the square",
+      "text": "The Et’hem Bey Mosque and Clock Tower give the circuit a different architectural scale. View them as distinct stops before looking back across the square. Their place alongside other institutions shows how an open centre can connect buildings with different purposes and periods."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Walk around the square before visiting one institution. Confirm access independently for the mosque and museum."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Visit Tirana · Skanderbeg Monument and Square",
+      "url": "https://www.visit-tirana.com/locations/skanderbeg-monument-and-square/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Tirana · Skanderbeg Monument and Square",
+      "url": "https://www.visit-tirana.com/locations/skanderbeg-monument-and-square/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Tirana · Skanderbeg Monument and Square",
+      "url": "https://www.visit-tirana.com/locations/skanderbeg-monument-and-square/"
+    },
+    {
+      "section": "walk",
+      "label": "Reading Tirana’s Skanderbeg monument in its 1968 setting",
+      "url": "/hotels/history/tirana-skanderbeg-statue-1968/"
+    },
+    {
+      "section": "walk",
+      "label": "The mosque and Clock Tower on a walk around Tirana’s centre",
+      "url": "/hotels/history/tirana-mosque-clock-and-square/"
+    },
+    {
+      "section": "walk",
+      "label": "Finding the Palace of Culture within Skanderbeg Square",
+      "url": "/hotels/history/tirana-palace-of-culture-square/"
+    }
+  ],
+  "city": "Tirana",
+  "sources": [
+    [
+      "Visit Tirana · Skanderbeg Monument and Square",
+      "https://www.visit-tirana.com/locations/skanderbeg-monument-and-square/"
+    ]
+  ]
+}

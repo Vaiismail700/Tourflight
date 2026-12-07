@@ -1,0 +1,97 @@
+{
+  "heading": "Leipzig",
+  "historyTitle": "Music, public squares and the Peaceful Revolution",
+  "seoTitle": "Leipzig: Music, public squares and the Peaceful Revolution",
+  "focus": "Music, public squares and the Peaceful Revolution",
+  "summary": "Explore Leipzig’s central churches and market to follow the paths of church music, public gatherings and political change.",
+  "history": [
+    "Explore Leipzig’s central churches and market to follow the paths of church music, public gatherings and political change."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "One musician, more than one church",
+      "text": "Johann Sebastian Bach was responsible for music at both of Leipzig’s surviving churches of St Thomas and St Nicholas. Visit the two buildings to understand how church music belonged to more than a single famous venue. Notice where you stand or sit in relation to the places associated with worship and performance. The differences in the way the spaces feel can help you imagine the varied settings in which congregations heard music.",
+      "more": []
+    },
+    {
+      "id": "part-2",
+      "title": "The changing interior of St Nicholas",
+      "text": "The design of St Nicholas Church has several periods. Its late Gothic building was given a Neoclassical interior around 1790. The redesign means that the space people see today includes a major intervention from after Bach’s lifetime. Look at the church from the street before entering, then give the interior a separate moment of attention to see how the architectural language changes.",
+      "more": []
+    },
+    {
+      "id": "part-3",
+      "title": "From church gathering to public protest",
+      "text": "In the autumn of 1989 St Nicholas Church was a central starting point for the Peaceful Revolution in East Germany. The location matters because movement from the church into the public streets made political participation visible. Take a short walk from the building into the surrounding streets and use the city’s interpretation to place that geography within the events of 1989.",
+      "more": []
+    },
+    {
+      "id": "part-4",
+      "title": "The market as a continuing civic venue",
+      "text": "The market square offers a different kind of gathering place from the churches. Leipzig’s Christmas programme provides one example of how the square, the Old Town Hall and church performances can work together during a season. A visit outside the festival still makes the spatial relationships clear. Walk the triangle between the market and the two churches before choosing an indoor visit.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Planning the walk",
+    "text": "Walk from St Thomas to the market and then to St Nicholas. Check service times and programme details for any concert you plan to attend."
+  },
+  "stay": {
+    "title": "Organising a visit",
+    "text": "Check current access and allow separate time for indoor stops and the walk between them."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Leipzig Tourism · St Nicholas Church",
+      "url": "https://www.leipzig.travel/en/poi/st-nicholas-church"
+    },
+    {
+      "section": "chapter-0",
+      "label": "Leipzig Tourism · Christmas in the Leipzig Region",
+      "url": "https://www.leipzig.travel/fileadmin/Mediendatenbank/4_B2B/2_Medien/2_Press_Releases/Media_release_Christmas_in_the_Leipzig_Region_2026.pdf"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Leipzig Tourism · St Nicholas Church",
+      "url": "https://www.leipzig.travel/en/poi/st-nicholas-church"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Leipzig Tourism · St Nicholas Church",
+      "url": "https://www.leipzig.travel/en/poi/st-nicholas-church"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Leipzig Tourism · St Nicholas Church",
+      "url": "https://www.leipzig.travel/en/poi/st-nicholas-church"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Leipzig Tourism · Christmas in the Leipzig Region",
+      "url": "https://www.leipzig.travel/fileadmin/Mediendatenbank/4_B2B/2_Medien/2_Press_Releases/Media_release_Christmas_in_the_Leipzig_Region_2026.pdf"
+    },
+    {
+      "section": "walk",
+      "label": "Reading the geography of 1989 at St Nicholas Church",
+      "url": "/hotels/history/leipzig-nikolaikirche-1989/"
+    },
+    {
+      "section": "walk",
+      "label": "Why a Bach walk in Leipzig takes in two churches",
+      "url": "/hotels/history/leipzig-bach-two-churches/"
+    }
+  ],
+  "city": "Leipzig",
+  "sources": [
+    [
+      "Leipzig Tourism · St Nicholas Church",
+      "https://www.leipzig.travel/en/poi/st-nicholas-church"
+    ],
+    [
+      "Leipzig Tourism · Christmas in the Leipzig Region",
+      "https://www.leipzig.travel/fileadmin/Mediendatenbank/4_B2B/2_Medien/2_Press_Releases/Media_release_Christmas_in_the_Leipzig_Region_2026.pdf"
+    ]
+  ]
+}

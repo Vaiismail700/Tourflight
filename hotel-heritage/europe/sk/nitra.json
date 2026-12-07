@@ -1,0 +1,69 @@
+{
+  "heading": "Nitra",
+  "historyTitle": "The Upper Town and the fortified hill of Nitra",
+  "focus": "The Upper Town and the fortified hill of Nitra",
+  "seoTitle": "Nitra · The Upper Town and the fortified hill of Nitra",
+  "summary": "Walk from the streets of the Upper Town to the cathedral, defensive structures and diocesan collections of Nitra Castle.",
+  "history": [
+    "Walk from the streets of the Upper Town to the cathedral, defensive structures and diocesan collections of Nitra Castle."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Begin in the Upper Town",
+      "text": "The Upper Town gathers ecclesiastical buildings and monuments near the approach to the castle. The seminaries, diocesan library and monument to Prince Pribina provide points to locate on a public walk. Read them as different kinds of landmarks: one may commemorate a historical figure, while another holds the records or activities of an institution."
+    },
+    {
+      "id": "part-2",
+      "title": "The castle as a fortified precinct",
+      "text": "Inside the castle area, the casemates, tower and ditch make the defensive history visible. The cathedral of St Emmeram brings a different role into the same enclosure. Look at where the paths intersect. A visitor can see how close a religious centre stood to spaces designed for control of movement and protection of the hill."
+    },
+    {
+      "id": "part-3",
+      "title": "Collections and a view out to Zobor",
+      "text": "The Diocese Museum offers an indoor counterpart to the walk. Use it to give the cathedral and its setting the time they require, and then look out towards Zobor from the castle precinct. The view places the height of the hill in relation to the surrounding terrain. After seeing the fortifications close up, this wider perspective helps explain why the position mattered."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Begin in the Upper Town, then set aside time for the cathedral and museum on the castle hill."
+  },
+  "stay": {
+    "title": "Allowing time",
+    "text": "Check interior access with the operator and leave time for the outdoor route between stops."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Nitra Tourist Board · Nitra Castle",
+      "url": "https://visitnitra.eu/en/destinations/nitra-and-surroundings/top-10-in-nitra/nitra-castle/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Nitra Tourist Board · Nitra Castle",
+      "url": "https://visitnitra.eu/en/destinations/nitra-and-surroundings/top-10-in-nitra/nitra-castle/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Nitra Tourist Board · Nitra Castle",
+      "url": "https://visitnitra.eu/en/destinations/nitra-and-surroundings/top-10-in-nitra/nitra-castle/"
+    },
+    {
+      "section": "walk",
+      "label": "Casemates and ditch on the way to Nitra’s cathedral",
+      "url": "/hotels/history/nitra-castle-defensive-walk/"
+    },
+    {
+      "section": "walk",
+      "label": "Memorials and institutions below Nitra Castle",
+      "url": "/hotels/history/nitra-upper-town-library-and-pribina/"
+    }
+  ],
+  "city": "Nitra",
+  "sources": [
+    [
+      "Nitra Tourist Board · Nitra Castle",
+      "https://visitnitra.eu/en/destinations/nitra-and-surroundings/top-10-in-nitra/nitra-castle/"
+    ]
+  ]
+}

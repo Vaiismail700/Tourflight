@@ -1,0 +1,73 @@
+{
+  "heading": "Spa",
+  "historyTitle": "Spring houses and woodland paths in the Belgian Ardennes",
+  "seoTitle": "Spa — Spring houses and woodland paths in the Belgian Ardennes",
+  "focus": "Spring houses and woodland paths in the Belgian Ardennes",
+  "summary": "Follow Spa from the Pouhon Pierre le Grand to the paths that connect mineral water with the landscape beyond the town.",
+  "history": [
+    "Follow Spa from the Pouhon Pierre le Grand to the paths that connect mineral water with the landscape beyond the town."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "A reputation that travelled",
+      "text": "Spa’s international fame gave English the term now used for many places associated with baths and mineral water. A visit to the Belgian town makes the particular place behind that word tangible. Set in the Ardennes, it has wooded hills and footpaths that reach sources away from the streets. Begin by identifying which springs are in the centre and which belong to an outing into the surrounding landscape."
+    },
+    {
+      "id": "part-2",
+      "title": "A spring house as a place of memory",
+      "text": "The Pouhon Pierre le Grand houses the principal spring and the tourist office. The site includes an illustrated record connected to Peter the Great and other visitors. Such records tell a different story from the spring itself. The water provided a reason to travel, while the memory of prominent guests helped make the town familiar to people who had never been there."
+    },
+    {
+      "id": "part-3",
+      "title": "Walking as part of a stay",
+      "text": "Spa’s wooded paths allow a visitor to see several spring settings outside the principal building. Walking brings the differences in terrain and distance into view. The town was recognised with ten other Great Spa Towns in 2021. Its particular contribution becomes clearer through the relationship between a central drinking hall and the more dispersed waters accessible by footpaths."
+    }
+  ],
+  "walk": {
+    "title": "Planning your visit",
+    "text": "Start at the Pouhon Pierre le Grand. Ask the tourist office for a current map and choose one public spring walk suited to the terrain and time available."
+  },
+  "stay": {
+    "title": "Time for the site",
+    "text": "Check current access and keep time for an unhurried walk before or after your interior visit."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Great Spa Towns of Europe · Spa",
+      "url": "https://www.greatspatownsofeurope.eu/discover-experience/spa/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Great Spa Towns of Europe · Spa",
+      "url": "https://www.greatspatownsofeurope.eu/discover-experience/spa/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Great Spa Towns of Europe · Spa",
+      "url": "https://www.greatspatownsofeurope.eu/discover-experience/spa/"
+    },
+    {
+      "section": "walk",
+      "label": "The Pouhon Pierre le Grand and Spa’s visitors",
+      "url": "/hotels/history/spa-pouhon-pierre-le-grand/"
+    },
+    {
+      "section": "walk",
+      "label": "Why Spa’s spring landscape extends beyond town",
+      "url": "/hotels/history/spa-woodland-springs/"
+    }
+  ],
+  "city": "Spa",
+  "sources": [
+    [
+      "Great Spa Towns of Europe · Spa",
+      "https://www.greatspatownsofeurope.eu/discover-experience/spa/"
+    ],
+    [
+      "Spa Tourism · Visitor information",
+      "https://www.visitspa-hautesfagnes.be/en/spa/"
+    ]
+  ]
+}

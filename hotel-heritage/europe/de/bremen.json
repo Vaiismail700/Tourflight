@@ -1,0 +1,131 @@
+{
+  "heading": "Bremen",
+  "historyTitle": "A Hanseatic marketplace and a twentieth-century brick street",
+  "seoTitle": "Bremen — A Hanseatic marketplace and a twentieth-century brick street",
+  "focus": "A Hanseatic marketplace and a twentieth-century brick street",
+  "summary": "Read Bremen’s civic history through the Town Hall, the Roland statue and the route from the marketplace towards the Weser.",
+  "history": [
+    "Read Bremen’s civic history through the Town Hall, the Roland statue and the route from the marketplace towards the Weser."
+  ],
+  "chapters": [
+    {
+      "id": "section-1",
+      "title": "A hall for a trading city",
+      "text": "Bremen built its old Town Hall early in the fifteenth century, after joining the Hanseatic League. The hall gave city government a fixed presence beside the marketplace. From the square, consider how near the seat of government stood to the everyday trading it helped regulate. UNESCO recognises the building and Roland together as evidence of municipal autonomy and market rights within the Holy Roman Empire.",
+      "more": []
+    },
+    {
+      "id": "section-2",
+      "title": "A statue that made a claim",
+      "text": "The Roland statue dates to 1404. Its position in the square makes the city’s claims to civic authority visible in a place where people could see them during ordinary business. Take in its relationship to the Town Hall before approaching the carved figure. The combination of council building and public monument gives the square a clearer historical purpose than either stop seen in isolation.",
+      "more": []
+    },
+    {
+      "id": "section-3",
+      "title": "Three periods around the council hall",
+      "text": "The Gothic building received a Weser Renaissance façade in the early seventeenth century. A new Town Hall was added beside it early in the twentieth century. Look from the market front and then around the corner to find signs of these distinct campaigns. The ensemble survived the bombing of the Second World War, allowing the relationship between the buildings to remain legible.",
+      "more": []
+    },
+    {
+      "id": "section-4",
+      "title": "A different kind of civic street",
+      "text": "Böttcherstraße was developed by Ludwig Roselius in the early twentieth century. Its brick façades and integration of art, shops and architecture give it a different character from the market square. Follow the passage from the broad public space into a narrower line of sight. The change in scale is a reminder that much of Bremen’s visible character comes from modern projects as well as Hanseatic institutions.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "How to visit the sites",
+    "text": "Begin at the Roland statue, make a circuit around the Town Hall and continue through Böttcherstraße. Consult the Town Hall for access to its historic rooms."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "A stay near the market is convenient for an itinerary linking the municipal buildings and Böttcherstraße on foot."
+  },
+  "sources": [
+    [
+      "UNESCO · Bremen Town Hall and Roland",
+      "https://whc.unesco.org/en/list/1087/"
+    ],
+    [
+      "Bremen Senate Chancellery · History and architecture",
+      "https://www.rathaus.bremen.de/history-and-architecture-2309"
+    ],
+    [
+      "Bremen Tourism · Böttcherstraße",
+      "https://www.bremen.de/tourismus/sehenswuerdigkeiten/die-boettcherstrasse"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Bremen Town Hall and Roland",
+      "url": "https://whc.unesco.org/en/list/1087/"
+    },
+    {
+      "section": "chapter-0",
+      "label": "Bremen Senate Chancellery · History and architecture",
+      "url": "https://www.rathaus.bremen.de/history-and-architecture-2309"
+    },
+    {
+      "section": "chapter-0",
+      "label": "Bremen Tourism · Böttcherstraße",
+      "url": "https://www.bremen.de/tourismus/sehenswuerdigkeiten/die-boettcherstrasse"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Bremen Town Hall and Roland",
+      "url": "https://whc.unesco.org/en/list/1087/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Bremen Senate Chancellery · History and architecture",
+      "url": "https://www.rathaus.bremen.de/history-and-architecture-2309"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Bremen Tourism · Böttcherstraße",
+      "url": "https://www.bremen.de/tourismus/sehenswuerdigkeiten/die-boettcherstrasse"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Bremen Town Hall and Roland",
+      "url": "https://whc.unesco.org/en/list/1087/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Bremen Senate Chancellery · History and architecture",
+      "url": "https://www.rathaus.bremen.de/history-and-architecture-2309"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Bremen Tourism · Böttcherstraße",
+      "url": "https://www.bremen.de/tourismus/sehenswuerdigkeiten/die-boettcherstrasse"
+    },
+    {
+      "section": "chapter-3",
+      "label": "UNESCO · Bremen Town Hall and Roland",
+      "url": "https://whc.unesco.org/en/list/1087/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Bremen Senate Chancellery · History and architecture",
+      "url": "https://www.rathaus.bremen.de/history-and-architecture-2309"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Bremen Tourism · Böttcherstraße",
+      "url": "https://www.bremen.de/tourismus/sehenswuerdigkeiten/die-boettcherstrasse"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/bremen-roland-and-town-hall/",
+      "label": "Why the Roland statue faces Bremen’s public square"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/bremen-boettcherstrasse/",
+      "label": "How Böttcherstraße uses brick to shape a walk"
+    }
+  ],
+  "city": "Bremen"
+}

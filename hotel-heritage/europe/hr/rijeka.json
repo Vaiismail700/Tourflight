@@ -1,0 +1,73 @@
+{
+  "heading": "Rijeka",
+  "historyTitle": "From a gate on Korzo to the lookout at Trsat",
+  "focus": "From a gate on Korzo to the lookout at Trsat",
+  "seoTitle": "Rijeka · From a gate on Korzo to the lookout at Trsat",
+  "summary": "Explore Rijeka through two places that once controlled access at very different elevations.",
+  "history": [
+    "Explore Rijeka through two places that once controlled access at very different elevations."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "A passage on Korzo",
+      "text": "The City Tower once formed an entrance into the fortified town. Stand on Korzo and locate the passage before looking at the clock. The proportions at street level tell you where people entered. Looking upwards brings later changes into view, including the features that made the building a landmark beyond its earlier defensive use."
+    },
+    {
+      "id": "part-2",
+      "title": "A Baroque public face",
+      "text": "The portal, imperial arms and reliefs of Leopold and Charles VI are features that the tourism office associates with the tower’s Baroque phases. The clock has been part of its upper structure since the seventeenth century, although that structure was altered. Read the tower in levels rather than assigning the entire building one date."
+    },
+    {
+      "id": "part-3",
+      "title": "A lookout high above the centre",
+      "text": "Trsat Castle occupies a site 138 metres above sea level, associated with monitoring routes between the coast and the hinterland. Compare the view with the narrow passage on Korzo. One controls or observes a broad field of movement, while the other channels traffic through a specific point in town."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Visit Korzo and the City Tower first, then plan the trip to Trsat separately and check the current approach."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Visit Rijeka · City Tower",
+      "url": "https://visitrijeka.hr/en/city-tower/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Rijeka · City Tower",
+      "url": "https://visitrijeka.hr/en/city-tower/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Rijeka · Trsat Castle",
+      "url": "https://visitrijeka.hr/en/trsatski-kastel/"
+    },
+    {
+      "section": "walk",
+      "label": "How to read the City Tower from Korzo",
+      "url": "/hotels/history/rijeka-city-tower-portal-and-clock/"
+    },
+    {
+      "section": "walk",
+      "label": "Why the hillside lookout at Trsat mattered",
+      "url": "/hotels/history/rijeka-trsat-lookout/"
+    }
+  ],
+  "city": "Rijeka",
+  "sources": [
+    [
+      "Visit Rijeka · City Tower",
+      "https://visitrijeka.hr/en/city-tower/"
+    ],
+    [
+      "Visit Rijeka · Trsat Castle",
+      "https://visitrijeka.hr/en/trsatski-kastel/"
+    ]
+  ]
+}

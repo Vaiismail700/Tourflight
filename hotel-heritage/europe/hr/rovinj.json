@@ -1,0 +1,69 @@
+{
+  "heading": "Rovinj",
+  "historyTitle": "A former island from Balbi Arch to the hilltop church",
+  "focus": "A former island from Balbi Arch to the hilltop church",
+  "seoTitle": "Rovinj · A former island from Balbi Arch to the hilltop church",
+  "summary": "Walk Rovinj’s old streets to see how a settlement once separated by water remains distinct in the modern town.",
+  "history": [
+    "Walk Rovinj’s old streets to see how a settlement once separated by water remains distinct in the modern town."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "A channel filled in 1763",
+      "text": "Rovinj’s old town formerly stood on an island. The connecting channel was filled in 1763. Begin on the approach to the old town and use a map to see the shape of the peninsula. The date helps explain why the present connection to land can feel short compared with the strong identity of the streets beyond it."
+    },
+    {
+      "id": "part-2",
+      "title": "A threshold and the streets beyond",
+      "text": "Pass through the seventeenth-century Balbi Arch and continue through Grisia Street. Compare exterior elements such as doorways, balconies and ironwork rather than aiming only for the hilltop. In a compact historic centre, these features help identify different buildings whose outlines may be difficult to see from the narrow streets."
+    },
+    {
+      "id": "part-3",
+      "title": "From St Euphemia to the harbour",
+      "text": "Use the upper part of the town near St Euphemia’s Church to orient yourself towards the sea. Then descend to the harbour promenade and look back. The two perspectives make the slope and the peninsula legible together, giving the architecture a setting beyond its individual streets."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Walk from Balbi Arch towards St Euphemia’s Church and return to the harbour. Check tower access if considering an ascent."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Rovinj Tourist Board · Old Town visitor guide",
+      "url": "https://www.rovinj-tourism.com/en/plan-your-journey/tourist-guides/what-to-do-in-rovinj"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Rovinj Tourist Board · Old Town visitor guide",
+      "url": "https://www.rovinj-tourism.com/en/plan-your-journey/tourist-guides/what-to-do-in-rovinj"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Rovinj Tourist Board · Old Town visitor guide",
+      "url": "https://www.rovinj-tourism.com/en/plan-your-journey/tourist-guides/what-to-do-in-rovinj"
+    },
+    {
+      "section": "walk",
+      "label": "How to see Rovinj’s former island today",
+      "url": "/hotels/history/rovinj-filling-the-channel/"
+    },
+    {
+      "section": "walk",
+      "label": "From Balbi Arch to Grisia Street",
+      "url": "/hotels/history/rovinj-balbi-arch-grisia/"
+    }
+  ],
+  "city": "Rovinj",
+  "sources": [
+    [
+      "Rovinj Tourist Board · Old Town visitor guide",
+      "https://www.rovinj-tourism.com/en/plan-your-journey/tourist-guides/what-to-do-in-rovinj"
+    ]
+  ]
+}

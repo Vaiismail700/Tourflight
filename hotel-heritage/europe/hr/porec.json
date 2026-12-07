@@ -1,0 +1,74 @@
+{
+  "heading": "Poreč",
+  "historyTitle": "The Euphrasian Basilica within an early Christian precinct",
+  "focus": "The Euphrasian Basilica within an early Christian precinct",
+  "seoTitle": "Poreč · The Euphrasian Basilica within an early Christian precinct",
+  "summary": "Visit Poreč’s church, courtyard and baptistery as parts of a single episcopal complex.",
+  "history": [
+    "Visit Poreč’s church, courtyard and baptistery as parts of a single episcopal complex."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Arrive through the precinct",
+      "text": "The Euphrasian complex preserves a church, memorial chapel, atrium, baptistery and episcopal palace. Begin with the visitor plan rather than going straight to the mosaics. The plan shows how the separate buildings connect, and how an approach through open ground prepares a visitor for the scale of the church."
+    },
+    {
+      "id": "part-2",
+      "title": "A site with earlier phases",
+      "text": "The heritage assessment identifies an oratory and earlier basilican phases alongside the principal building. Different stages of Christian worship occupied the site over time. Look at the interpretation before deciding which remains belong together. The sequence is particularly important where the present visitor route passes between fabric of different dates."
+    },
+    {
+      "id": "part-3",
+      "title": "Mosaics within an architectural setting",
+      "text": "The complex exemplifies fifth- and sixth-century religious architecture with Byzantine influence. Its mosaics are one of its best-known features. View the principal composition from a place where its position in the church is clear. Then give smaller details their own time. That order helps keep the art within the building for which it was made."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Begin with the precinct plan, then set aside time for the mosaics and check access to the baptistery and other buildings."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Episcopal Complex of the Euphrasian Basilica",
+      "url": "https://whc.unesco.org/document/154329"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Episcopal Complex of the Euphrasian Basilica",
+      "url": "https://whc.unesco.org/document/154329"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Episcopal Complex of the Euphrasian Basilica",
+      "url": "https://whc.unesco.org/document/154329"
+    },
+    {
+      "section": "walk",
+      "label": "Viewing the Euphrasian mosaics as part of a room",
+      "url": "/hotels/history/porec-euphrasian-mosaics/"
+    },
+    {
+      "section": "walk",
+      "label": "The atrium and baptistery on the way to the Euphrasian Basilica",
+      "url": "/hotels/history/porec-atrium-and-baptistery/"
+    },
+    {
+      "section": "walk",
+      "label": "Beyond the basilica: a palace and memorial chapel",
+      "url": "/hotels/history/porec-episcopal-palace-and-chapel/"
+    }
+  ],
+  "city": "Poreč",
+  "sources": [
+    [
+      "UNESCO · Episcopal Complex of the Euphrasian Basilica",
+      "https://whc.unesco.org/document/154329"
+    ]
+  ]
+}

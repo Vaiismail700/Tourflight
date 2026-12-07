@@ -1,0 +1,21 @@
+{
+  "base": "Tourflight_Checkpoint_28.zip",
+  "total_city_guides": 230,
+  "new_city_guides": 3,
+  "new_features": 7,
+  "city_guides_completed_since_checkpoint_07": 50,
+  "city_guides_remaining": 950,
+  "verified_routes": [
+    "/hotels/europe/hu/G%C3%B6d%C3%B6ll%C3%B6.html",
+    "/hotels/europe/hu/Tihany.html",
+    "/hotels/europe/hu/Visegrad.html",
+    "/hotels/history/godollo-elisabeth-interiors/",
+    "/hotels/history/godollo-grassalkovich-to-royalty/",
+    "/hotels/history/godollo-restoration-after-1996/",
+    "/hotels/history/tihany-charter-and-museum/",
+    "/hotels/history/tihany-royal-crypt/",
+    "/hotels/history/visegrad-1335-royal-meeting/",
+    "/hotels/history/visegrad-matthias-court/"
+  ],
+  "legacy_rights_review": "Pending"
+}

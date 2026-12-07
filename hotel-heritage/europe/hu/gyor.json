@@ -1,0 +1,69 @@
+{
+  "heading": "Győr",
+  "historyTitle": "An episcopal hill above a city of rivers",
+  "focus": "An episcopal hill above a city of rivers",
+  "seoTitle": "Győr · An episcopal hill above a city of rivers",
+  "summary": "Walk Győr between its river approaches, the buildings of Káptalan Hill and the decorated streets of the old centre.",
+  "history": [
+    "Walk Győr between its river approaches, the buildings of Káptalan Hill and the decorated streets of the old centre."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Begin with the waterways",
+      "text": "Győr grew at a meeting point of rivers. Start beside the water and work out the direction of the rise towards Káptalan Hill. The short walk shows why a settlement built around routes on low ground could also have a clearly defined elevated precinct. Follow the streets back towards the centre to see where the river stops being visible."
+    },
+    {
+      "id": "part-2",
+      "title": "Church and castle across a public space",
+      "text": "On Káptalan Hill the episcopal castle stands opposite the cathedral. Spend time outside both. Their closeness makes it possible to see the relationship between a religious institution and the seat of the bishop’s authority. An interior visit can add the history of the cathedral treasury and its objects."
+    },
+    {
+      "id": "part-3",
+      "title": "Look at the later town from street level",
+      "text": "The old centre includes Baroque and Neoclassical architecture as well as traces of its earlier fortified setting. Compare the approaches to the Carmelite church, the Széchenyi Pharmacy Museum and Rosalia House. They provide civic, religious and domestic points of comparison rather than a single sequence of monumental buildings."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Combine the river and hill in the same walk and check opening times before selecting a museum interior."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Budapest Hungary · Győr visitor guide",
+      "url": "https://www.budapesthungary.hu/gyor-tourist-information.html"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Budapest Hungary · Győr visitor guide",
+      "url": "https://www.budapesthungary.hu/gyor-tourist-information.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Budapest Hungary · Győr visitor guide",
+      "url": "https://www.budapesthungary.hu/gyor-tourist-information.html"
+    },
+    {
+      "section": "walk",
+      "label": "Two institutions facing each other on Káptalan Hill",
+      "url": "/hotels/history/gyor-kaptalan-hill/"
+    },
+    {
+      "section": "walk",
+      "label": "Doorways and wrought iron in the old streets of Győr",
+      "url": "/hotels/history/gyor-old-town-street-details/"
+    }
+  ],
+  "city": "Györ",
+  "sources": [
+    [
+      "Budapest Hungary · Győr visitor guide",
+      "https://www.budapesthungary.hu/gyor-tourist-information.html"
+    ]
+  ]
+}

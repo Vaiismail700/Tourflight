@@ -1,0 +1,107 @@
+{
+  "heading": "Worms",
+  "historyTitle": "Bishops and Jewish communities in a Rhine city",
+  "seoTitle": "Worms — Bishops and Jewish communities in a Rhine city",
+  "focus": "Bishops and Jewish communities in a Rhine city",
+  "summary": "See Worms through the cathedral, the synagogue district and the Jewish cemetery, three places that tell distinct histories of the medieval city.",
+  "history": [
+    "See Worms through the cathedral, the synagogue district and the Jewish cemetery, three places that tell distinct histories of the medieval city."
+  ],
+  "chapters": [
+    {
+      "id": "section-1",
+      "title": "A seat of episcopal power",
+      "text": "Worms had been a diocesan town since the early Middle Ages. Bishop Burchard, who held office from 1000 to 1025, sponsored a new cathedral and helped develop ecclesiastical institutions in the town. Later building campaigns gave the city the cathedral visitors see today. The story shows why the bishop’s role in Worms extended well beyond services inside the church.",
+      "more": []
+    },
+    {
+      "id": "section-2",
+      "title": "The visible cathedral",
+      "text": "The main fabric of the Romanesque cathedral dates to the twelfth century. Walk around the building to see the way its east and west ends anchor the overall form. A view from farther back gives a sense of the place the church still occupies in the cityscape. The dates of construction also provide a comparison with the earlier Salian project at Speyer.",
+      "more": []
+    },
+    {
+      "id": "section-3",
+      "title": "A Jewish centre of learning and worship",
+      "text": "The synagogue compound and the old cemetery in Worms belong to the ShUM property. The synagogue site connects religious education and worship to a specific neighbourhood. The burial ground offers a different kind of record, through the markers and their inscriptions. Read both places together, and consult site interpretation for the history of destruction and reconstruction.",
+      "more": []
+    },
+    {
+      "id": "section-4",
+      "title": "The city as a place of encounter",
+      "text": "Worms was the meeting place of the imperial diet in 1521, a defining episode in the Reformation. Its familiar place in the story of Martin Luther adds a later layer to a town that already had an important bishopric and a substantial Jewish heritage. Leave space for each history rather than compressing them into a single chronological stop.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "How to visit the sites",
+    "text": "Start with the cathedral precinct, continue to the synagogue area and allot a separate visit to the Jewish cemetery. Check local rules of entry at the religious sites."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "A base in the historic centre keeps the cathedral and synagogue district within a single walking itinerary."
+  },
+  "sources": [
+    [
+      "City of Worms · Cathedral, bishop and city",
+      "https://www.worms.de/en/web/luther/Worms_1521/Worms_1521/Dom.php"
+    ],
+    [
+      "UNESCO · ShUM Sites of Speyer, Worms and Mainz",
+      "https://whc.unesco.org/en/list/1636/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "City of Worms · Cathedral, bishop and city",
+      "url": "https://www.worms.de/en/web/luther/Worms_1521/Worms_1521/Dom.php"
+    },
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · ShUM Sites of Speyer, Worms and Mainz",
+      "url": "https://whc.unesco.org/en/list/1636/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "City of Worms · Cathedral, bishop and city",
+      "url": "https://www.worms.de/en/web/luther/Worms_1521/Worms_1521/Dom.php"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · ShUM Sites of Speyer, Worms and Mainz",
+      "url": "https://whc.unesco.org/en/list/1636/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "City of Worms · Cathedral, bishop and city",
+      "url": "https://www.worms.de/en/web/luther/Worms_1521/Worms_1521/Dom.php"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · ShUM Sites of Speyer, Worms and Mainz",
+      "url": "https://whc.unesco.org/en/list/1636/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "City of Worms · Cathedral, bishop and city",
+      "url": "https://www.worms.de/en/web/luther/Worms_1521/Worms_1521/Dom.php"
+    },
+    {
+      "section": "chapter-3",
+      "label": "UNESCO · ShUM Sites of Speyer, Worms and Mainz",
+      "url": "https://whc.unesco.org/en/list/1636/"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/worms-cathedral-city/",
+      "label": "The bishops behind Worms Cathedral"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/worms-synagogue-and-cemetery/",
+      "label": "Two ways to read Jewish Worms"
+    }
+  ],
+  "city": "Worms"
+}

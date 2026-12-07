@@ -1,0 +1,69 @@
+{
+  "heading": "Szentendre",
+  "historyTitle": "The trades and church of Szentendre’s northern old town",
+  "focus": "The trades and church of Szentendre’s northern old town",
+  "seoTitle": "Szentendre · The trades and church of Szentendre’s northern old town",
+  "summary": "Follow the neighbourhood around Preobrazienska Church through its settlement history, changing buildings and Serbian festival.",
+  "history": [
+    "Follow the neighbourhood around Preobrazienska Church through its settlement history, changing buildings and Serbian festival."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "A parish shared by different trades",
+      "text": "Tanners and winegrowers once lived in the northern part of the centre. They belonged to the same parish and erected a wooden church in 1690. Start by walking the streets around the later building. This places the church amid the different livelihoods that supported a single place of worship."
+    },
+    {
+      "id": "part-2",
+      "title": "A stone church and later decoration",
+      "text": "An inscription at the façade dates the start of the current stone church to 1741. Renovation around 1800 added late Baroque decoration and iron gates. Interpret the exterior as evidence of separate efforts: putting up a durable building and investing in its appearance in a later period."
+    },
+    {
+      "id": "part-3",
+      "title": "A continuing tradition with limited access",
+      "text": "Dedicated to the Transfiguration, the church preserves an iconostasis and is associated with a Serbian festival in August. The town’s visitor information describes limited interior access. Plan an exterior visit as the main walk and consult current local information when hoping to attend a particular event."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Walk north through the town centre to the church and use public viewpoints unless there is a confirmed opening."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Szentendre Tourism · Preobrazienska Church",
+      "url": "https://iranyszentendre.hu/en/templomok/preobrazienska-church/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Szentendre Tourism · Preobrazienska Church",
+      "url": "https://iranyszentendre.hu/en/templomok/preobrazienska-church/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Szentendre Tourism · Preobrazienska Church",
+      "url": "https://iranyszentendre.hu/en/templomok/preobrazienska-church/"
+    },
+    {
+      "section": "walk",
+      "label": "One parish for tanners and winegrowers",
+      "url": "/hotels/history/szentendre-tanners-winegrowers/"
+    },
+    {
+      "section": "walk",
+      "label": "Reading the façade and gates of Preobrazienska Church",
+      "url": "/hotels/history/szentendre-preobrazienska-facade/"
+    }
+  ],
+  "city": "Szentendre",
+  "sources": [
+    [
+      "Szentendre Tourism · Preobrazienska Church",
+      "https://iranyszentendre.hu/en/templomok/preobrazienska-church/"
+    ]
+  ]
+}

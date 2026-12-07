@@ -1,0 +1,69 @@
+{
+  "heading": "Tihany",
+  "historyTitle": "A royal crypt above Lake Balaton",
+  "focus": "A royal crypt above Lake Balaton",
+  "seoTitle": "Tihany · A royal crypt above Lake Balaton",
+  "summary": "Visit Tihany’s Benedictine abbey through its medieval foundation, Baroque church and peninsula setting.",
+  "history": [
+    "Visit Tihany’s Benedictine abbey through its medieval foundation, Baroque church and peninsula setting."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "The hill above the lake",
+      "text": "From a public viewpoint near the abbey, look towards Lake Balaton before entering the buildings. The rise helps explain why the abbey is immediately recognisable from a distance. The landscape also gives a setting to the long presence of a small monastic precinct above the settlement."
+    },
+    {
+      "id": "part-2",
+      "title": "Andrew I and the foundation",
+      "text": "King Andrew I founded the Benedictine monastery in 1055 and was buried here in 1060. The royal crypt belongs to this early history. The museum displays a replica of the foundation charter, providing a documentary counterpart to the architectural evidence. See the two together to connect the establishment of the monastery with the royal burial."
+    },
+    {
+      "id": "part-3",
+      "title": "A later outline with earlier fabric",
+      "text": "The visible twin-towered church and monastery buildings date largely from the eighteenth century and incorporate remains of the medieval complex. Compare the form of the Baroque interior with the crypt below. The difference in scale and date shows why the abbey’s foundation and its familiar outline belong to distinct periods."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Start with a public lake viewpoint and check access to the church, crypt and abbey museum before arranging the inside visit."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Municipality of Tihany · Tihany Abbey",
+      "url": "https://tihany.hu/en/sights/tihany-abbey"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Municipality of Tihany · Tihany Abbey",
+      "url": "https://tihany.hu/en/sights/tihany-abbey"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Municipality of Tihany · Tihany Abbey",
+      "url": "https://tihany.hu/en/sights/tihany-abbey"
+    },
+    {
+      "section": "walk",
+      "label": "The royal crypt and the monastery founded in 1055",
+      "url": "/hotels/history/tihany-royal-crypt/"
+    },
+    {
+      "section": "walk",
+      "label": "What a replica charter adds to a visit to Tihany",
+      "url": "/hotels/history/tihany-charter-and-museum/"
+    }
+  ],
+  "city": "Tihany",
+  "sources": [
+    [
+      "Municipality of Tihany · Tihany Abbey",
+      "https://tihany.hu/en/sights/tihany-abbey"
+    ]
+  ]
+}

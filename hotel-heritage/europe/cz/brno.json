@@ -1,0 +1,73 @@
+{
+  "heading": "Brno",
+  "historyTitle": "From a hilltop fortress to the Tugendhat Villa",
+  "focus": "From a hilltop fortress to the Tugendhat Villa",
+  "seoTitle": "Brno · From a hilltop fortress to the Tugendhat Villa",
+  "summary": "Explore Brno through a medieval royal foundation and a twentieth-century family house that each use the landscape differently.",
+  "history": [
+    "Explore Brno through a medieval royal foundation and a twentieth-century family house that each use the landscape differently."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "A stronghold above the streets",
+      "text": "Přemysl Otakar II founded Špilberk Castle in the thirteenth century. It later became an extensive military fortress. Climb towards the crest to see what the position offers: slopes that make approaches visible and room for defensive structures above the town. Looking back towards the centre gives an idea of how close the stronghold stood to the streets it was built to protect."
+    },
+    {
+      "id": "part-2",
+      "title": "A fortress with a different purpose",
+      "text": "In 1783, under Joseph II, the castle acquired a role as a prison. Its later inmates included political prisoners. Let the account of confinement guide one portion of your visit. The same strong walls could turn a position intended to defend the town into a place designed to limit the movement of people within it."
+    },
+    {
+      "id": "part-3",
+      "title": "A modern house on sloping ground",
+      "text": "In Černá Pole, Grete and Frits Tugendhat commissioned a villa from Ludwig Mies van der Rohe. The house was built in 1929–30. There the slope serves a domestic purpose, shaping how rooms enter into a relationship with the garden and the view beyond it. A visit to the villa gives the city itinerary a second way of reading Brno’s terrain."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Give Špilberk and the Tugendhat Villa separate visiting times. Check villa reservations before committing to dates."
+  },
+  "stay": {
+    "title": "Allowing time",
+    "text": "Check interior access with the operator and leave time for the outdoor route between stops."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Go To Brno · Špilberk Castle",
+      "url": "https://www.gotobrno.cz/en/place/spilberk-castle/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Go To Brno · Špilberk Castle",
+      "url": "https://www.gotobrno.cz/en/place/spilberk-castle/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Tugendhat Villa in Brno",
+      "url": "https://whc.unesco.org/en/list/1052/"
+    },
+    {
+      "section": "walk",
+      "label": "Špilberk through the approach, courtyard and prison",
+      "url": "/hotels/history/brno-spilberk-fortress/"
+    },
+    {
+      "section": "walk",
+      "label": "How the Tugendhat Villa opens towards its garden",
+      "url": "/hotels/history/brno-tugendhat-villa/"
+    }
+  ],
+  "city": "Brno",
+  "sources": [
+    [
+      "UNESCO · Tugendhat Villa in Brno",
+      "https://whc.unesco.org/en/list/1052/"
+    ],
+    [
+      "Go To Brno · Špilberk Castle",
+      "https://www.gotobrno.cz/en/place/spilberk-castle/"
+    ]
+  ]
+}

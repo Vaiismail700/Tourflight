@@ -1,0 +1,73 @@
+{
+  "heading": "Plzeň",
+  "historyTitle": "A medieval square and the city that gave Pilsner its name",
+  "focus": "A medieval square and the city that gave Pilsner its name",
+  "seoTitle": "Plzeň · A medieval square and the city that gave Pilsner its name",
+  "summary": "Follow a walk from St Bartholomew’s on Republic Square to the brewery associated with Josef Groll’s 1842 lager.",
+  "history": [
+    "Follow a walk from St Bartholomew’s on Republic Square to the brewery associated with Josef Groll’s 1842 lager."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "The church and the foundation of the town",
+      "text": "Construction of St Bartholomew’s began around the time Plzeň was founded in 1295. The project continued into the early sixteenth century. The large space of Republic Square helps establish the church’s role in the historic centre. Look at how the tower dominates views from the surrounding streets even when the rest of the building is hidden."
+    },
+    {
+      "id": "part-2",
+      "title": "One tower from a plan for two",
+      "text": "Only the northern tower was completed. Use that detail to distinguish the planned church from the one visible today. The church gained cathedral status in 1993 when a bishopric was established in Plzeň. The foundation, completion and status change are three different dates in the building’s history."
+    },
+    {
+      "id": "part-3",
+      "title": "A nineteenth-century industrial landmark",
+      "text": "In 1842, Josef Groll brewed the golden lager associated with Pilsner Urquell. A visit to the brewery introduces a later kind of workplace than the buildings around the square. Think about how the story of a named product differs from the story of the buildings and workers that made production possible. The walk between the two places gives the city’s medieval and industrial periods room to stand apart."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Start on Republic Square and set a separate time for an official brewery tour if you want to see the production site."
+  },
+  "stay": {
+    "title": "Allowing time",
+    "text": "Check interior access with the operator and leave time for the outdoor route between stops."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Visit Plzeň · St Bartholomew’s Cathedral",
+      "url": "https://www.visitplzen.eu/en/visit-pilsen/pilsen-old-town/st-bartholomews-cathedral/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Plzeň · St Bartholomew’s Cathedral",
+      "url": "https://www.visitplzen.eu/en/visit-pilsen/pilsen-old-town/st-bartholomews-cathedral/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Plzeň · History and tours of the Pilsen brewery",
+      "url": "https://www.visitplzen.eu/en/events/guided-tours/tours-of-the-pilsen-brewery-pilsner-urquell/"
+    },
+    {
+      "section": "walk",
+      "label": "Reading St Bartholomew’s from Republic Square",
+      "url": "/hotels/history/plzen-st-bartholomews/"
+    },
+    {
+      "section": "walk",
+      "label": "What the 1842 lager tells us about industrial Plzeň",
+      "url": "/hotels/history/plzen-brewery-1842/"
+    }
+  ],
+  "city": "Plzen",
+  "sources": [
+    [
+      "Visit Plzeň · St Bartholomew’s Cathedral",
+      "https://www.visitplzen.eu/en/visit-pilsen/pilsen-old-town/st-bartholomews-cathedral/"
+    ],
+    [
+      "Visit Plzeň · History and tours of the Pilsen brewery",
+      "https://www.visitplzen.eu/en/events/guided-tours/tours-of-the-pilsen-brewery-pilsner-urquell/"
+    ]
+  ]
+}

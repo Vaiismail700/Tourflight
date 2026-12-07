@@ -1,0 +1,107 @@
+{
+  "heading": "Quedlinburg",
+  "historyTitle": "An Ottonian hilltop and a town of timber houses",
+  "seoTitle": "Quedlinburg — An Ottonian hilltop and a town of timber houses",
+  "focus": "An Ottonian hilltop and a town of timber houses",
+  "summary": "Explore the royal and religious history of Quedlinburg’s castle hill, then follow the town’s merchant streets and timber-building traditions.",
+  "history": [
+    "Explore the royal and religious history of Quedlinburg’s castle hill, then follow the town’s merchant streets and timber-building traditions."
+  ],
+  "chapters": [
+    {
+      "id": "section-1",
+      "title": "Royal residence and women’s foundation",
+      "text": "Quedlinburg rose to importance under the Saxon rulers of East Francia. After Henry I died in 936, members of the ruling family established a community of religious women at the hilltop. The location gave the foundation a visible position above the settlements below. Its history ties the memory of a king to the authority held by women of aristocratic families.",
+      "more": []
+    },
+    {
+      "id": "section-2",
+      "title": "A Romanesque church with older layers",
+      "text": "The Collegiate Church of St Servatius was built in phases. UNESCO dates construction of the basilica to 1070–1129 and identifies an earlier crypt incorporated within the later church. Observe the relationship between the low, vaulted space below and the larger spaces above. Tombs, capitals and murals help give the crypt its place in the history of Ottonian and Romanesque art.",
+      "more": []
+    },
+    {
+      "id": "section-3",
+      "title": "The merchant town and its timber frames",
+      "text": "Settlements of merchants and craftspeople grew around the castle hill and eventually formed a town together with other neighbourhoods. Many timber-framed houses date from the building boom of about 1620–1720. Look for differences in framing and façades as you walk. A varied street can preserve evidence of multiple generations of rebuilding even when the street itself follows an older route.",
+      "more": []
+    },
+    {
+      "id": "section-4",
+      "title": "An art collection below the hill",
+      "text": "The Lyonel Feininger Gallery opened in 1986 and adds a modern art destination to the older townscape. The timber-frame museum offers a second way to read the buildings through construction. Divide your time between the hill, the market streets and one museum. This makes room for the culture of the town beyond its most photographed houses.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "How to visit the sites",
+    "text": "Walk from the market to the castle hill, then return by the lanes around the timber-frame museum and the Feininger Gallery. Check museum and church access before choosing the order."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "If walking is your main plan, choose a base near the market. Consider the uphill route and street surfaces when organising a visit for someone with limited mobility."
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Quedlinburg",
+      "https://whc.unesco.org/en/list/535/"
+    ],
+    [
+      "Quedlinburg Tourism · A thousand years of history",
+      "https://www.quedlinburg-info.de/en/history.html"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO World Heritage Centre · Quedlinburg",
+      "url": "https://whc.unesco.org/en/list/535/"
+    },
+    {
+      "section": "chapter-0",
+      "label": "Quedlinburg Tourism · A thousand years of history",
+      "url": "https://www.quedlinburg-info.de/en/history.html"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO World Heritage Centre · Quedlinburg",
+      "url": "https://whc.unesco.org/en/list/535/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Quedlinburg Tourism · A thousand years of history",
+      "url": "https://www.quedlinburg-info.de/en/history.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO World Heritage Centre · Quedlinburg",
+      "url": "https://whc.unesco.org/en/list/535/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Quedlinburg Tourism · A thousand years of history",
+      "url": "https://www.quedlinburg-info.de/en/history.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "UNESCO World Heritage Centre · Quedlinburg",
+      "url": "https://whc.unesco.org/en/list/535/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Quedlinburg Tourism · A thousand years of history",
+      "url": "https://www.quedlinburg-info.de/en/history.html"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/quedlinburg-castle-hill/",
+      "label": "St Servatius and the hilltop foundation"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/quedlinburg-timber-framed-streets/",
+      "label": "How to read Quedlinburg’s timber-framed houses"
+    }
+  ],
+  "city": "Quedlinburg"
+}

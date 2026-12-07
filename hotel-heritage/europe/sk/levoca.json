@@ -1,0 +1,69 @@
+{
+  "heading": "Levoča",
+  "historyTitle": "A fortified town and the late Gothic art of St James",
+  "focus": "A fortified town and the late Gothic art of St James",
+  "seoTitle": "Levoča · A fortified town and the late Gothic art of St James",
+  "summary": "Walk Levoča’s historic centre and use St James to connect the town’s streets with its artistic heritage.",
+  "history": [
+    "Walk Levoča’s historic centre and use St James to connect the town’s streets with its artistic heritage."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "The town inside its defences",
+      "text": "Levoča took shape in the thirteenth and fourteenth centuries within fortifications. Begin with the line of the old town boundary and move towards the church. That sequence gives a sense of the distance between the settlement’s protected edge and the place where residents gathered for worship. Look for how the streets let the tower come into view between buildings."
+    },
+    {
+      "id": "part-2",
+      "title": "An interior built across generations",
+      "text": "The fourteenth-century Church of St James contains altars from the fifteenth and sixteenth centuries. Pause first to see how the furnishings occupy the church and then choose a few works to compare. The painted surfaces belong to a particular tradition of late Gothic sculpture. They also tell the story of continuing investment in a church already in use."
+    },
+    {
+      "id": "part-3",
+      "title": "Master Paul’s large commission",
+      "text": "The main altarpiece by Master Paul reaches roughly 18.6 metres in height. The scale sets the work in a different relationship with the congregation from the smaller furnishings. Look up from a point where you can see the entire composition, then follow the details permitted by the visit. Levoča’s wider inscription links this urban heritage with castles and religious sites elsewhere in Spiš."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Walk through the old streets before visiting St James. Allow separate time for Spiš Castle if it is part of your trip."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Levoča, Spišský Hrad and associated cultural monuments",
+      "url": "https://whc.unesco.org/en/list/620/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Levoča, Spišský Hrad and associated cultural monuments",
+      "url": "https://whc.unesco.org/en/list/620/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Levoča, Spišský Hrad and associated cultural monuments",
+      "url": "https://whc.unesco.org/en/list/620/"
+    },
+    {
+      "section": "walk",
+      "label": "Looking at Master Paul’s high altar in Levoča",
+      "url": "/hotels/history/levoca-master-paul-altarpiece/"
+    },
+    {
+      "section": "walk",
+      "label": "Levoča’s place in the wider heritage of Spiš",
+      "url": "/hotels/history/levoca-walls-and-spis/"
+    }
+  ],
+  "city": "Levoča",
+  "sources": [
+    [
+      "UNESCO · Levoča, Spišský Hrad and associated cultural monuments",
+      "https://whc.unesco.org/en/list/620/"
+    ]
+  ]
+}

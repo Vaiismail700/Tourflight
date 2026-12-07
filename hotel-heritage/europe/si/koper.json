@@ -1,0 +1,69 @@
+{
+  "heading": "Koper",
+  "historyTitle": "The Praetorian Palace and the civic life of Tito Square",
+  "focus": "The Praetorian Palace and the civic life of Tito Square",
+  "seoTitle": "Koper · The Praetorian Palace and the civic life of Tito Square",
+  "summary": "Explore Koper’s main square through a building that has served civic authority across centuries.",
+  "history": [
+    "Explore Koper’s main square through a building that has served civic authority across centuries."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Begin on the square",
+      "text": "The Praetorian Palace closes the southern side of Tito Square. Look across the open ground before walking towards it. Seen at that distance, the building works as a distinct boundary to a shared public space. This gives civic architecture a broader role than providing rooms for a municipality."
+    },
+    {
+      "id": "part-2",
+      "title": "A medieval building reshaped over time",
+      "text": "The palace has thirteenth-century origins and was redesigned in the mid-fifteenth century. Its architecture includes late Gothic and Renaissance features as well as Venetian Gothic influences. Look for differences across the frontage and read the visitor interpretation to identify which features belong to the periods you are seeing."
+    },
+    {
+      "id": "part-3",
+      "title": "The municipality still has a presence here",
+      "text": "Rooms associated with the council, municipal protocol and weddings continue to connect the palace to civic life. The tourist information office gives visitors another reason to enter. That combination of purposes helps explain why the building belongs in an itinerary about present-day Koper as well as the architectural history of the square."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Begin with a square circuit and check the local visitor office for guided palace access."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Visit Koper · History and culture, Praetorian Palace",
+      "url": "https://visitkoper.si/en/things-to-do/history-culture-en/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Koper · History and culture, Praetorian Palace",
+      "url": "https://visitkoper.si/en/things-to-do/history-culture-en/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Koper · History and culture, Praetorian Palace",
+      "url": "https://visitkoper.si/en/things-to-do/history-culture-en/"
+    },
+    {
+      "section": "walk",
+      "label": "Reading the Praetorian Palace across Tito Square",
+      "url": "/hotels/history/koper-palace-facade/"
+    },
+    {
+      "section": "walk",
+      "label": "Why a historic palace still matters to Koper’s municipality",
+      "url": "/hotels/history/koper-palace-civic-rooms/"
+    }
+  ],
+  "city": "Koper",
+  "sources": [
+    [
+      "Visit Koper · History and culture, Praetorian Palace",
+      "https://visitkoper.si/en/things-to-do/history-culture-en/"
+    ]
+  ]
+}

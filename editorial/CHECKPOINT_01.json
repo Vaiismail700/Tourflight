@@ -1,0 +1,30 @@
+{
+  "destination_total": 50359,
+  "existing_city_guides": 159,
+  "existing_feature_records": 9,
+  "new_published": 0,
+  "new_researched_drafts": 3,
+  "remaining_to_publish": 1000,
+  "remaining_to_draft_if_features_count": 997,
+  "exact_duplicate_chapter_sets": [],
+  "city_guide_photo_credit_issues": [],
+  "photo_license_metadata_counts": {
+    "CC0": 30,
+    "CC BY-SA 3.0": 128,
+    "CC BY 4.0": 43,
+    "CC BY-SA 4.0": 322,
+    "CC BY-SA 2.0": 29,
+    "CC BY 2.5": 9,
+    "Public domain": 31,
+    "CC BY 2.0": 24,
+    "CC BY 3.0": 16,
+    "CC BY-SA 2.5": 4
+  },
+  "limitations": [
+    "Photo rights not independently verified; metadata is not proof.",
+    "No external plagiarism scan.",
+    "Existing coverage validator requires Bengali editions and licensed cover for new cities; English-only drafts kept outside runtime to preserve existing behavior.",
+    "No existing content removed without evidence.",
+    "No production deployment or AdSense approval test."
+  ]
+}

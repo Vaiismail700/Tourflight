@@ -1,0 +1,73 @@
+{
+  "heading": "Bratislava",
+  "historyTitle": "A Danube castle and the streets of a coronation city",
+  "focus": "A Danube castle and the streets of a coronation city",
+  "seoTitle": "Bratislava · A Danube castle and the streets of a coronation city",
+  "summary": "Follow Bratislava from the hill above the Danube to St Martin’s Cathedral and the Main Square.",
+  "history": [
+    "Follow Bratislava from the hill above the Danube to St Martin’s Cathedral and the Main Square."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Begin high above the river",
+      "text": "The castle hill has a long history of settlement, including Celtic fortification and a role in ninth-century Great Moravia. Its position is a practical introduction to that history. From the hill, look towards the river and identify routes down to the old town. The view helps connect a defensible site to the crossings and streets that made the area valuable."
+    },
+    {
+      "id": "part-2",
+      "title": "Why the coronations moved",
+      "text": "With the old Hungarian coronation city of Székesfehérvár under Ottoman control, the ceremony for Maximilian II was held in Bratislava, then known as Pozsony, in 1563. St Martin’s Cathedral became the setting for subsequent coronations. Walk between the church and the Main Square to see how royal ceremonies entered the ordinary urban fabric. The fountain dating to 1572 adds a marker of the period outside the cathedral."
+    },
+    {
+      "id": "part-3",
+      "title": "The castle visitors see today",
+      "text": "Under Maria Theresa the castle was rebuilt as a Baroque residence. An early nineteenth-century fire left the building in ruins, and much of its present appearance comes from modern reconstruction. The Slovak National Museum’s history collection gives a reason to linger inside after studying the building’s relationship with the river and the old town."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Start at the castle and descend towards St Martin’s and the Main Square. Check museum and church access independently."
+  },
+  "stay": {
+    "title": "Allowing time",
+    "text": "Check interior access with the operator and leave time for the outdoor route between stops."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Visit Bratislava · Bratislava Castle",
+      "url": "https://www.visitbratislava.com/sights-attractions/bratislava-castle-attraction-landmark/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Bratislava · Coronation City",
+      "url": "https://www.visitbratislava.com/highlights/coronation-city/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Bratislava · Bratislava Castle",
+      "url": "https://www.visitbratislava.com/sights-attractions/bratislava-castle-attraction-landmark/"
+    },
+    {
+      "section": "walk",
+      "label": "St Martin’s and the public streets of a coronation city",
+      "url": "/hotels/history/bratislava-coronation-streets/"
+    },
+    {
+      "section": "walk",
+      "label": "Why Bratislava Castle is also a reconstruction story",
+      "url": "/hotels/history/bratislava-castle-rebuilding/"
+    }
+  ],
+  "city": "Bratislava",
+  "sources": [
+    [
+      "Visit Bratislava · Coronation City",
+      "https://www.visitbratislava.com/highlights/coronation-city/"
+    ],
+    [
+      "Visit Bratislava · Bratislava Castle",
+      "https://www.visitbratislava.com/sights-attractions/bratislava-castle-attraction-landmark/"
+    ]
+  ]
+}

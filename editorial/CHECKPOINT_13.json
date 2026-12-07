@@ -1,0 +1,25 @@
+{
+  "base": "Tourflight_Checkpoint_12.zip",
+  "total_city_guides": 194,
+  "new_city_guides": 2,
+  "new_features": 4,
+  "city_guides_completed_since_checkpoint_07": 14,
+  "city_guides_remaining": 986,
+  "verified_routes": [
+    "/hotels/europe/cz/Frantiskovy%20Lazne.html",
+    "/hotels/europe/cz/Marianske%20Lazne.html",
+    "/hotels/history/frantiskovy-lazne-narodni-avenue/",
+    "/hotels/history/frantiskovy-lazne-spa-parks/",
+    "/hotels/history/marianske-lazne-cross-spring/",
+    "/hotels/history/marianske-lazne-new-spa/"
+  ],
+  "matching_eight_word_sequences": {
+    "/hotels/europe/cz/Marianske%20Lazne.html": 0,
+    "/hotels/history/marianske-lazne-cross-spring/": 0,
+    "/hotels/history/marianske-lazne-new-spa/": 0,
+    "/hotels/europe/cz/Frantiskovy%20Lazne.html": 0,
+    "/hotels/history/frantiskovy-lazne-narodni-avenue/": 0,
+    "/hotels/history/frantiskovy-lazne-spa-parks/": 0
+  },
+  "legacy_rights_review": "Pending"
+}

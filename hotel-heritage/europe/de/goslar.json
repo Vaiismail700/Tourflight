@@ -1,0 +1,107 @@
+{
+  "heading": "Goslar",
+  "historyTitle": "An imperial town built beside the Rammelsberg mines",
+  "seoTitle": "Goslar — An imperial town built beside the Rammelsberg mines",
+  "focus": "An imperial town built beside the Rammelsberg mines",
+  "summary": "Explore how metal ore drew imperial attention to Goslar, shaped a merchant town and sustained an industrial landscape in the Harz.",
+  "history": [
+    "Explore how metal ore drew imperial attention to Goslar, shaped a merchant town and sustained an industrial landscape in the Harz."
+  ],
+  "chapters": [
+    {
+      "id": "section-1",
+      "title": "The court and the mountain",
+      "text": "From the tenth to the twelfth century Goslar became one of the seats of the Holy Roman Empire. Its position close to the Rammelsberg ore veins put the court beside a valuable source of metals. The palace and the mine are best seen on the same visit. Looking from the edge of the town towards the mountain helps explain the proximity of political authority to the labour and resources it depended upon.",
+      "more": []
+    },
+    {
+      "id": "section-2",
+      "title": "Trade in the old town",
+      "text": "The mining economy helped give Goslar a place in the Hanseatic trading network. The town centre preserves timber-framed houses built over several centuries. Compare a row near the market with a quieter street before heading towards the palace. The varied building dates illustrate how merchants and other residents renewed the town long after its role as an imperial seat had changed.",
+      "more": []
+    },
+    {
+      "id": "section-3",
+      "title": "A system that worked across valleys",
+      "text": "Mining demanded power and a way to manage the water that gathered underground. In the Upper Harz, reservoirs, channels and underground works operated together across a much wider area than the Rammelsberg museum. The network expanded substantially from the late sixteenth century to the nineteenth. Its key achievement was to make water useful wherever terrain, machinery and working levels required it.",
+      "more": []
+    },
+    {
+      "id": "section-4",
+      "title": "From workplace to museum",
+      "text": "Extraction continued at Rammelsberg into the 1980s. The museum uses former industrial buildings to tell that recent history alongside the older workings. The storehouse, processing plant and power station each answer a different question about a working mine. Leave time to move between them so the visit gives a sense of how ore, workers and energy flowed through the site.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "How to visit the sites",
+    "text": "Spend one part of the day around the market and imperial palace and a second at Rammelsberg. Plan a separate outing for the Upper Harz water landscape."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "A central base suits the old-town walk. Check underground tour arrangements and transport to the museum before selecting a departure time."
+  },
+  "sources": [
+    [
+      "UNESCO · Goslar and the Upper Harz",
+      "https://whc.unesco.org/en/list/623/"
+    ],
+    [
+      "Rammelsberg · Mining museum",
+      "https://www.rammelsberg.de/en-gb/museum"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Goslar and the Upper Harz",
+      "url": "https://whc.unesco.org/en/list/623/"
+    },
+    {
+      "section": "chapter-0",
+      "label": "Rammelsberg · Mining museum",
+      "url": "https://www.rammelsberg.de/en-gb/museum"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Goslar and the Upper Harz",
+      "url": "https://whc.unesco.org/en/list/623/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Rammelsberg · Mining museum",
+      "url": "https://www.rammelsberg.de/en-gb/museum"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Goslar and the Upper Harz",
+      "url": "https://whc.unesco.org/en/list/623/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Rammelsberg · Mining museum",
+      "url": "https://www.rammelsberg.de/en-gb/museum"
+    },
+    {
+      "section": "chapter-3",
+      "label": "UNESCO · Goslar and the Upper Harz",
+      "url": "https://whc.unesco.org/en/list/623/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Rammelsberg · Mining museum",
+      "url": "https://www.rammelsberg.de/en-gb/museum"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/goslar-mining-water/",
+      "label": "How the Upper Harz put water to work"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/goslar-ore-and-town/",
+      "label": "From Rammelsberg ore to the streets of Goslar"
+    }
+  ],
+  "city": "Goslar"
+}

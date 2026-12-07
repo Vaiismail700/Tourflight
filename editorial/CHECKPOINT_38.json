@@ -1,0 +1,21 @@
+{
+  "base": "Tourflight_Checkpoint_37.zip",
+  "total_city_guides": 257,
+  "new_city_guides": 3,
+  "new_features": 7,
+  "city_guides_completed_since_checkpoint_07": 77,
+  "city_guides_remaining": 923,
+  "verified_routes": [
+    "/hotels/europe/ba/Banja%20Luka.html",
+    "/hotels/europe/ba/Mostar.html",
+    "/hotels/europe/ba/Sarajevo.html",
+    "/hotels/history/banja-luka-ferhadija-reconstruction/",
+    "/hotels/history/banja-luka-kastel-vrbas/",
+    "/hotels/history/mostar-bridge-reconstruction/",
+    "/hotels/history/mostar-stari-most-arch/",
+    "/hotels/history/mostar-two-banks-walk/",
+    "/hotels/history/sarajevo-bascarsija-endowments/",
+    "/hotels/history/sarajevo-sebilj-and-market/"
+  ],
+  "legacy_rights_review": "Pending"
+}

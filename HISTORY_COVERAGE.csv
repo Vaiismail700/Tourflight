@@ -41,7 +41,7 @@ Albania,AL,Shengjin,history_pending,/hotels/europe/al/Shengjin.html
 Albania,AL,Shkodra,history_pending,/hotels/europe/al/Shkodra.html
 Albania,AL,Shkodër,history_pending,/hotels/europe/al/Shkod%C3%ABr.html
 Albania,AL,"Shëngjin, Lezhë County",history_pending,/hotels/europe/al/Sh%C3%ABngjin%2C%20Lezh%C3%AB%20County.html
-Albania,AL,Tirana,history_pending,/hotels/europe/al/Tirana.html
+Albania,AL,Tirana,article_in_package,/hotels/europe/al/Tirana.html
 Albania,AL,Tushemisht,history_pending,/hotels/europe/al/Tushemisht.html
 Albania,AL,Vaqarr,history_pending,/hotels/europe/al/Vaqarr.html
 Albania,AL,Velipoja,history_pending,/hotels/europe/al/Velipoja.html
@@ -1891,7 +1891,7 @@ Austria,AT,Bad Vöslau,history_pending,/hotels/europe/at/Bad%20V%C3%B6slau.html
 Austria,AT,Bad Waltersdorf,history_pending,/hotels/europe/at/Bad%20Waltersdorf.html
 Austria,AT,Bad Wimsbach-Neydharting,history_pending,/hotels/europe/at/Bad%20Wimsbach-Neydharting.html
 Austria,AT,Bad Zell,history_pending,/hotels/europe/at/Bad%20Zell.html
-Austria,AT,Baden,history_pending,/hotels/europe/at/Baden.html
+Austria,AT,Baden,article_in_package,/hotels/europe/at/Baden.html
 Austria,AT,Baden by Vienna,history_pending,/hotels/europe/at/Baden%20by%20Vienna.html
 Austria,AT,Baldramsdorf,history_pending,/hotels/europe/at/Baldramsdorf.html
 Austria,AT,Bartholomäberg,history_pending,/hotels/europe/at/Bartholom%C3%A4berg.html
@@ -2116,7 +2116,7 @@ Austria,AT,Grafenegg,history_pending,/hotels/europe/at/Grafenegg.html
 Austria,AT,Grafenweg,history_pending,/hotels/europe/at/Grafenweg.html
 Austria,AT,Grafenwörth,history_pending,/hotels/europe/at/Grafenw%C3%B6rth.html
 Austria,AT,Gratwein,history_pending,/hotels/europe/at/Gratwein.html
-Austria,AT,Graz,history_pending,/hotels/europe/at/Graz.html
+Austria,AT,Graz,article_in_package,/hotels/europe/at/Graz.html
 Austria,AT,Greifenburg,history_pending,/hotels/europe/at/Greifenburg.html
 Austria,AT,Grein,history_pending,/hotels/europe/at/Grein.html
 Austria,AT,Greisdorf,history_pending,/hotels/europe/at/Greisdorf.html
@@ -2172,7 +2172,7 @@ Austria,AT,Halbturn,history_pending,/hotels/europe/at/Halbturn.html
 Austria,AT,Haldensee,history_pending,/hotels/europe/at/Haldensee.html
 Austria,AT,Hall by Innsbruck,history_pending,/hotels/europe/at/Hall%20by%20Innsbruck.html
 Austria,AT,Hallein,history_pending,/hotels/europe/at/Hallein.html
-Austria,AT,Hallstatt,history_pending,/hotels/europe/at/Hallstatt.html
+Austria,AT,Hallstatt,article_in_package,/hotels/europe/at/Hallstatt.html
 Austria,AT,Hallwang,history_pending,/hotels/europe/at/Hallwang.html
 Austria,AT,Harbach,history_pending,/hotels/europe/at/Harbach.html
 Austria,AT,Hard,history_pending,/hotels/europe/at/Hard.html
@@ -2332,7 +2332,7 @@ Austria,AT,Krakauebene,history_pending,/hotels/europe/at/Krakauebene.html
 Austria,AT,Krakauschatten,history_pending,/hotels/europe/at/Krakauschatten.html
 Austria,AT,Kramsach,history_pending,/hotels/europe/at/Kramsach.html
 Austria,AT,Krems,history_pending,/hotels/europe/at/Krems.html
-Austria,AT,Krems an der Donau,history_pending,/hotels/europe/at/Krems%20an%20der%20Donau.html
+Austria,AT,Krems an der Donau,article_in_package,/hotels/europe/at/Krems%20an%20der%20Donau.html
 Austria,AT,Krems in Kärnten,history_pending,/hotels/europe/at/Krems%20in%20K%C3%A4rnten.html
 Austria,AT,Kremsmünster,history_pending,/hotels/europe/at/Kremsm%C3%BCnster.html
 Austria,AT,Krieglach,history_pending,/hotels/europe/at/Krieglach.html
@@ -2402,7 +2402,7 @@ Austria,AT,Liezen,history_pending,/hotels/europe/at/Liezen.html
 Austria,AT,Ligist,history_pending,/hotels/europe/at/Ligist.html
 Austria,AT,Lindenthal,history_pending,/hotels/europe/at/Lindenthal.html
 Austria,AT,Lingenau,history_pending,/hotels/europe/at/Lingenau.html
-Austria,AT,Linz,history_pending,/hotels/europe/at/Linz.html
+Austria,AT,Linz,article_in_package,/hotels/europe/at/Linz.html
 Austria,AT,Litschau,history_pending,/hotels/europe/at/Litschau.html
 Austria,AT,Lochau,history_pending,/hotels/europe/at/Lochau.html
 Austria,AT,Lochau am Bodensee,history_pending,/hotels/europe/at/Lochau%20am%20Bodensee.html
@@ -2467,7 +2467,7 @@ Austria,AT,Mauthausen,history_pending,/hotels/europe/at/Mauthausen.html
 Austria,AT,Mayerling,history_pending,/hotels/europe/at/Mayerling.html
 Austria,AT,Mayrhofen,history_pending,/hotels/europe/at/Mayrhofen.html
 Austria,AT,Medraz,history_pending,/hotels/europe/at/Medraz.html
-Austria,AT,Melk,history_pending,/hotels/europe/at/Melk.html
+Austria,AT,Melk,article_in_package,/hotels/europe/at/Melk.html
 Austria,AT,Mellau,history_pending,/hotels/europe/at/Mellau.html
 Austria,AT,Mettmach,history_pending,/hotels/europe/at/Mettmach.html
 Austria,AT,Michaelerberg,history_pending,/hotels/europe/at/Michaelerberg.html
@@ -2891,7 +2891,7 @@ Austria,AT,Steindorf-Stiegl,history_pending,/hotels/europe/at/Steindorf-Stiegl.h
 Austria,AT,"Steinfeld, Upper Austria",history_pending,/hotels/europe/at/Steinfeld%2C%20Upper%20Austria.html
 Austria,AT,Steinhaus am Semmering,history_pending,/hotels/europe/at/Steinhaus%20am%20Semmering.html
 Austria,AT,Stetten,history_pending,/hotels/europe/at/Stetten.html
-Austria,AT,Steyr,history_pending,/hotels/europe/at/Steyr.html
+Austria,AT,Steyr,article_in_package,/hotels/europe/at/Steyr.html
 Austria,AT,Stockerau,history_pending,/hotels/europe/at/Stockerau.html
 Austria,AT,Stollhof,history_pending,/hotels/europe/at/Stollhof.html
 Austria,AT,Straden,history_pending,/hotels/europe/at/Straden.html
@@ -3630,7 +3630,7 @@ Belgium,BE,Sint-Truiden,history_pending,/hotels/europe/be/Sint-Truiden.html
 Belgium,BE,Somme-Leuze,history_pending,/hotels/europe/be/Somme-Leuze.html
 Belgium,BE,Soumagne,history_pending,/hotels/europe/be/Soumagne.html
 Belgium,BE,Sourbrodt,history_pending,/hotels/europe/be/Sourbrodt.html
-Belgium,BE,Spa,history_pending,/hotels/europe/be/Spa.html
+Belgium,BE,Spa,article_in_package,/hotels/europe/be/Spa.html
 Belgium,BE,St. Ghislain,history_pending,/hotels/europe/be/St.%20Ghislain.html
 Belgium,BE,Stavelot,history_pending,/hotels/europe/be/Stavelot.html
 Belgium,BE,Stene,history_pending,/hotels/europe/be/Stene.html
@@ -3747,12 +3747,12 @@ Bolivia,BO,Vallegrande,history_pending,/hotels/south-america/bo/Vallegrande.html
 "Bonaire, Sint Eustatius and Saba",BQ,Dorp Tera Kora,history_pending,/hotels/north-america/bq/Dorp%20Tera%20Kora.html
 "Bonaire, Sint Eustatius and Saba",BQ,Kralendijk,history_pending,/hotels/north-america/bq/Kralendijk.html
 "Bonaire, Sint Eustatius and Saba",BQ,The Bottom,history_pending,/hotels/north-america/bq/The%20Bottom.html
-Bosnia Herzegovina,BA,Banja Luka,history_pending,/hotels/europe/ba/Banja%20Luka.html
+Bosnia Herzegovina,BA,Banja Luka,article_in_package,/hotels/europe/ba/Banja%20Luka.html
 Bosnia Herzegovina,BA,Bihac,history_pending,/hotels/europe/ba/Bihac.html
 Bosnia Herzegovina,BA,Bijeljina,history_pending,/hotels/europe/ba/Bijeljina.html
 Bosnia Herzegovina,BA,Bileca,history_pending,/hotels/europe/ba/Bileca.html
 Bosnia Herzegovina,BA,Bjelasnica,history_pending,/hotels/europe/ba/Bjelasnica.html
-Bosnia Herzegovina,BA,Blagaj,history_pending,/hotels/europe/ba/Blagaj.html
+Bosnia Herzegovina,BA,Blagaj,article_in_package,/hotels/europe/ba/Blagaj.html
 Bosnia Herzegovina,BA,Bosanska Dubica,history_pending,/hotels/europe/ba/Bosanska%20Dubica.html
 Bosnia Herzegovina,BA,Bosnien und Herzegowina,history_pending,/hotels/europe/ba/Bosnien%20und%20Herzegowina.html
 Bosnia Herzegovina,BA,Brcko,history_pending,/hotels/europe/ba/Brcko.html
@@ -3762,22 +3762,22 @@ Bosnia Herzegovina,BA,Doboj,history_pending,/hotels/europe/ba/Doboj.html
 Bosnia Herzegovina,BA,Grude,history_pending,/hotels/europe/ba/Grude.html
 Bosnia Herzegovina,BA,Ilidza,history_pending,/hotels/europe/ba/Ilidza.html
 Bosnia Herzegovina,BA,Jahorina,history_pending,/hotels/europe/ba/Jahorina.html
-Bosnia Herzegovina,BA,Konjic,history_pending,/hotels/europe/ba/Konjic.html
+Bosnia Herzegovina,BA,Konjic,article_in_package,/hotels/europe/ba/Konjic.html
 Bosnia Herzegovina,BA,Laktasi,history_pending,/hotels/europe/ba/Laktasi.html
 Bosnia Herzegovina,BA,Livno,history_pending,/hotels/europe/ba/Livno.html
 Bosnia Herzegovina,BA,Medjugorje,history_pending,/hotels/europe/ba/Medjugorje.html
 Bosnia Herzegovina,BA,Modriča,history_pending,/hotels/europe/ba/Modri%C4%8Da.html
-Bosnia Herzegovina,BA,Mostar,history_pending,/hotels/europe/ba/Mostar.html
+Bosnia Herzegovina,BA,Mostar,article_in_package,/hotels/europe/ba/Mostar.html
 Bosnia Herzegovina,BA,Neum,history_pending,/hotels/europe/ba/Neum.html
 Bosnia Herzegovina,BA,Novi Grad,history_pending,/hotels/europe/ba/Novi%20Grad.html
 Bosnia Herzegovina,BA,Prijedor,history_pending,/hotels/europe/ba/Prijedor.html
 Bosnia Herzegovina,BA,Prnjavor,history_pending,/hotels/europe/ba/Prnjavor.html
 Bosnia Herzegovina,BA,Rogatica,history_pending,/hotels/europe/ba/Rogatica.html
-Bosnia Herzegovina,BA,Sarajevo,history_pending,/hotels/europe/ba/Sarajevo.html
+Bosnia Herzegovina,BA,Sarajevo,article_in_package,/hotels/europe/ba/Sarajevo.html
 Bosnia Herzegovina,BA,Srebrenica,history_pending,/hotels/europe/ba/Srebrenica.html
 Bosnia Herzegovina,BA,Srebrenik,history_pending,/hotels/europe/ba/Srebrenik.html
 Bosnia Herzegovina,BA,Tešanj,history_pending,/hotels/europe/ba/Te%C5%A1anj.html
-Bosnia Herzegovina,BA,Travnik,history_pending,/hotels/europe/ba/Travnik.html
+Bosnia Herzegovina,BA,Travnik,article_in_package,/hotels/europe/ba/Travnik.html
 Bosnia Herzegovina,BA,Trebinje,history_pending,/hotels/europe/ba/Trebinje.html
 Bosnia Herzegovina,BA,Tuzla,history_pending,/hotels/europe/ba/Tuzla.html
 Bosnia Herzegovina,BA,Visoko,history_pending,/hotels/europe/ba/Visoko.html
@@ -7452,7 +7452,7 @@ Croatia,HR,Drasnice,history_pending,/hotels/europe/hr/Drasnice.html
 Croatia,HR,Dreznik Grad,history_pending,/hotels/europe/hr/Dreznik%20Grad.html
 Croatia,HR,Drinovci,history_pending,/hotels/europe/hr/Drinovci.html
 Croatia,HR,Drvenik,history_pending,/hotels/europe/hr/Drvenik.html
-Croatia,HR,Dubrovnik,history_pending,/hotels/europe/hr/Dubrovnik.html
+Croatia,HR,Dubrovnik,article_in_package,/hotels/europe/hr/Dubrovnik.html
 Croatia,HR,Dugi Rat,history_pending,/hotels/europe/hr/Dugi%20Rat.html
 Croatia,HR,Dugopolje,history_pending,/hotels/europe/hr/Dugopolje.html
 Croatia,HR,Durdevac,history_pending,/hotels/europe/hr/Durdevac.html
@@ -7474,7 +7474,7 @@ Croatia,HR,Groznjan,history_pending,/hotels/europe/hr/Groznjan.html
 Croatia,HR,Heki,history_pending,/hotels/europe/hr/Heki.html
 Croatia,HR,Horvatsko,history_pending,/hotels/europe/hr/Horvatsko.html
 Croatia,HR,Hrvatska Kostajnica,history_pending,/hotels/europe/hr/Hrvatska%20Kostajnica.html
-Croatia,HR,Hvar,history_pending,/hotels/europe/hr/Hvar.html
+Croatia,HR,Hvar,article_in_package,/hotels/europe/hr/Hvar.html
 Croatia,HR,Icici,history_pending,/hotels/europe/hr/Icici.html
 Croatia,HR,Igrane,history_pending,/hotels/europe/hr/Igrane.html
 Croatia,HR,Ilok,history_pending,/hotels/europe/hr/Ilok.html
@@ -7515,7 +7515,7 @@ Croatia,HR,Kraljevica,history_pending,/hotels/europe/hr/Kraljevica.html
 Croatia,HR,Krapinske Toplice,history_pending,/hotels/europe/hr/Krapinske%20Toplice.html
 Croatia,HR,Kringa,history_pending,/hotels/europe/hr/Kringa.html
 Croatia,HR,Krinica,history_pending,/hotels/europe/hr/Krinica.html
-Croatia,HR,Krk,history_pending,/hotels/europe/hr/Krk.html
+Croatia,HR,Krk,article_in_package,/hotels/europe/hr/Krk.html
 Croatia,HR,Kruncici,history_pending,/hotels/europe/hr/Kruncici.html
 Croatia,HR,Kuklijca,history_pending,/hotels/europe/hr/Kuklijca.html
 Croatia,HR,Labin,history_pending,/hotels/europe/hr/Labin.html
@@ -7579,7 +7579,7 @@ Croatia,HR,Opric,history_pending,/hotels/europe/hr/Opric.html
 Croatia,HR,Opuzen,history_pending,/hotels/europe/hr/Opuzen.html
 Croatia,HR,Orasac,history_pending,/hotels/europe/hr/Orasac.html
 Croatia,HR,Orihi,history_pending,/hotels/europe/hr/Orihi.html
-Croatia,HR,Osijek,history_pending,/hotels/europe/hr/Osijek.html
+Croatia,HR,Osijek,article_in_package,/hotels/europe/hr/Osijek.html
 Croatia,HR,Ostarski Stanovi,history_pending,/hotels/europe/hr/Ostarski%20Stanovi.html
 Croatia,HR,Pag,history_pending,/hotels/europe/hr/Pag.html
 Croatia,HR,Pakostane,history_pending,/hotels/europe/hr/Pakostane.html
@@ -7600,7 +7600,7 @@ Croatia,HR,Polaca,history_pending,/hotels/europe/hr/Polaca.html
 Croatia,HR,Poljanak,history_pending,/hotels/europe/hr/Poljanak.html
 Croatia,HR,Porat,history_pending,/hotels/europe/hr/Porat.html
 Croatia,HR,Porec-Spadici,history_pending,/hotels/europe/hr/Porec-Spadici.html
-Croatia,HR,Poreč,history_pending,/hotels/europe/hr/Pore%C4%8D.html
+Croatia,HR,Poreč,article_in_package,/hotels/europe/hr/Pore%C4%8D.html
 Croatia,HR,Postira,history_pending,/hotels/europe/hr/Postira.html
 Croatia,HR,Povile,history_pending,/hotels/europe/hr/Povile.html
 Croatia,HR,Povlja,history_pending,/hotels/europe/hr/Povlja.html
@@ -7614,7 +7614,7 @@ Croatia,HR,Privlaka,history_pending,/hotels/europe/hr/Privlaka.html
 Croatia,HR,Prkacini,history_pending,/hotels/europe/hr/Prkacini.html
 Croatia,HR,Promajna,history_pending,/hotels/europe/hr/Promajna.html
 Croatia,HR,Pucisca,history_pending,/hotels/europe/hr/Pucisca.html
-Croatia,HR,Pula,history_pending,/hotels/europe/hr/Pula.html
+Croatia,HR,Pula,article_in_package,/hotels/europe/hr/Pula.html
 Croatia,HR,Pula / Pula Verudela,history_pending,/hotels/europe/hr/Pula%20%2F%20Pula%20Verudela.html
 Croatia,HR,Pula Medulin,history_pending,/hotels/europe/hr/Pula%20Medulin.html
 Croatia,HR,Punat,history_pending,/hotels/europe/hr/Punat.html
@@ -7627,11 +7627,11 @@ Croatia,HR,Ravni,history_pending,/hotels/europe/hr/Ravni.html
 Croatia,HR,Razanac,history_pending,/hotels/europe/hr/Razanac.html
 Croatia,HR,Razanj,history_pending,/hotels/europe/hr/Razanj.html
 Croatia,HR,Rebici,history_pending,/hotels/europe/hr/Rebici.html
-Croatia,HR,Rijeka,history_pending,/hotels/europe/hr/Rijeka.html
+Croatia,HR,Rijeka,article_in_package,/hotels/europe/hr/Rijeka.html
 Croatia,HR,Ripenda Kras,history_pending,/hotels/europe/hr/Ripenda%20Kras.html
 Croatia,HR,Rogoznica,history_pending,/hotels/europe/hr/Rogoznica.html
 Croatia,HR,Rovanjska,history_pending,/hotels/europe/hr/Rovanjska.html
-Croatia,HR,Rovinj,history_pending,/hotels/europe/hr/Rovinj.html
+Croatia,HR,Rovinj,article_in_package,/hotels/europe/hr/Rovinj.html
 Croatia,HR,Rovinjsko Selo,history_pending,/hotels/europe/hr/Rovinjsko%20Selo.html
 Croatia,HR,Rukavac,history_pending,/hotels/europe/hr/Rukavac.html
 Croatia,HR,Sajini,history_pending,/hotels/europe/hr/Sajini.html
@@ -7656,7 +7656,7 @@ Croatia,HR,Smoljanci,history_pending,/hotels/europe/hr/Smoljanci.html
 Croatia,HR,Soline,history_pending,/hotels/europe/hr/Soline.html
 Croatia,HR,Solta Island,history_pending,/hotels/europe/hr/Solta%20Island.html
 Croatia,HR,Spanat,history_pending,/hotels/europe/hr/Spanat.html
-Croatia,HR,Split,history_pending,/hotels/europe/hr/Split.html
+Croatia,HR,Split,article_in_package,/hotels/europe/hr/Split.html
 Croatia,HR,Srima,history_pending,/hotels/europe/hr/Srima.html
 Croatia,HR,Stanici,history_pending,/hotels/europe/hr/Stanici.html
 Croatia,HR,Stara Novalja,history_pending,/hotels/europe/hr/Stara%20Novalja.html
@@ -7689,7 +7689,7 @@ Croatia,HR,Tisno,history_pending,/hotels/europe/hr/Tisno.html
 Croatia,HR,Tkon,history_pending,/hotels/europe/hr/Tkon.html
 Croatia,HR,Tribunj,history_pending,/hotels/europe/hr/Tribunj.html
 Croatia,HR,Trilj,history_pending,/hotels/europe/hr/Trilj.html
-Croatia,HR,Trogir,history_pending,/hotels/europe/hr/Trogir.html
+Croatia,HR,Trogir,article_in_package,/hotels/europe/hr/Trogir.html
 Croatia,HR,Trpanj,history_pending,/hotels/europe/hr/Trpanj.html
 Croatia,HR,Trsteno,history_pending,/hotels/europe/hr/Trsteno.html
 Croatia,HR,Tuhelj,history_pending,/hotels/europe/hr/Tuhelj.html
@@ -7699,7 +7699,7 @@ Croatia,HR,Umag-Savudrija,history_pending,/hotels/europe/hr/Umag-Savudrija.html
 Croatia,HR,Valbandon,history_pending,/hotels/europe/hr/Valbandon.html
 Croatia,HR,Valpovo,history_pending,/hotels/europe/hr/Valpovo.html
 Croatia,HR,Valtura,history_pending,/hotels/europe/hr/Valtura.html
-Croatia,HR,Varaždin,history_pending,/hotels/europe/hr/Vara%C5%BEdin.html
+Croatia,HR,Varaždin,article_in_package,/hotels/europe/hr/Vara%C5%BEdin.html
 Croatia,HR,Varaždinske Toplice,history_pending,/hotels/europe/hr/Vara%C5%BEdinske%20Toplice.html
 Croatia,HR,Vela Luka,history_pending,/hotels/europe/hr/Vela%20Luka.html
 Croatia,HR,Vela Traba,history_pending,/hotels/europe/hr/Vela%20Traba.html
@@ -7726,7 +7726,7 @@ Croatia,HR,Vrsine,history_pending,/hotels/europe/hr/Vrsine.html
 Croatia,HR,Vrvari,history_pending,/hotels/europe/hr/Vrvari.html
 Croatia,HR,Vukovar,history_pending,/hotels/europe/hr/Vukovar.html
 Croatia,HR,Zabok,history_pending,/hotels/europe/hr/Zabok.html
-Croatia,HR,Zagreb,history_pending,/hotels/europe/hr/Zagreb.html
+Croatia,HR,Zagreb,article_in_package,/hotels/europe/hr/Zagreb.html
 Croatia,HR,Zambratija,history_pending,/hotels/europe/hr/Zambratija.html
 Croatia,HR,Zaostrog,history_pending,/hotels/europe/hr/Zaostrog.html
 Croatia,HR,Zaton Nin,history_pending,/hotels/europe/hr/Zaton%20Nin.html
@@ -7879,7 +7879,7 @@ Czech Republic,CZ,Braník,history_pending,/hotels/europe/cz/Bran%C3%ADk.html
 Czech Republic,CZ,Brasy,history_pending,/hotels/europe/cz/Brasy.html
 Czech Republic,CZ,Braunsberg,history_pending,/hotels/europe/cz/Braunsberg.html
 Czech Republic,CZ,Breznice,history_pending,/hotels/europe/cz/Breznice.html
-Czech Republic,CZ,Brno,history_pending,/hotels/europe/cz/Brno.html
+Czech Republic,CZ,Brno,article_in_package,/hotels/europe/cz/Brno.html
 Czech Republic,CZ,Brno střed,history_pending,/hotels/europe/cz/Brno%20st%C5%99ed.html
 Czech Republic,CZ,Brno-jih,history_pending,/hotels/europe/cz/Brno-jih.html
 Czech Republic,CZ,Broumov,history_pending,/hotels/europe/cz/Broumov.html
@@ -7930,7 +7930,7 @@ Czech Republic,CZ,Dubenec u Dvora Králové nad Labem,history_pending,/hotels/eu
 Czech Republic,CZ,Dubi,history_pending,/hotels/europe/cz/Dubi.html
 Czech Republic,CZ,Duchcov,history_pending,/hotels/europe/cz/Duchcov.html
 Czech Republic,CZ,Dýsina,history_pending,/hotels/europe/cz/D%C3%BDsina.html
-Czech Republic,CZ,Frantiskovy Lazne,history_pending,/hotels/europe/cz/Frantiskovy%20Lazne.html
+Czech Republic,CZ,Frantiskovy Lazne,article_in_package,/hotels/europe/cz/Frantiskovy%20Lazne.html
 Czech Republic,CZ,Frydlant,history_pending,/hotels/europe/cz/Frydlant.html
 Czech Republic,CZ,Frymburk Hrdonov,history_pending,/hotels/europe/cz/Frymburk%20Hrdonov.html
 Czech Republic,CZ,Fryšava pod Žákovou horou,history_pending,/hotels/europe/cz/Fry%C5%A1ava%20pod%20%C5%BD%C3%A1kovou%20horou.html
@@ -7998,7 +7998,7 @@ Czech Republic,CZ,Kamenice-Ládví,history_pending,/hotels/europe/cz/Kamenice-L%
 Czech Republic,CZ,Kamýk nad Vltavou,history_pending,/hotels/europe/cz/Kam%C3%BDk%20nad%20Vltavou.html
 Czech Republic,CZ,Kaplice,history_pending,/hotels/europe/cz/Kaplice.html
 Czech Republic,CZ,Karlova Studanka,history_pending,/hotels/europe/cz/Karlova%20Studanka.html
-Czech Republic,CZ,Karlovy Vary,history_pending,/hotels/europe/cz/Karlovy%20Vary.html
+Czech Republic,CZ,Karlovy Vary,article_in_package,/hotels/europe/cz/Karlovy%20Vary.html
 Czech Republic,CZ,Karlsbad,history_pending,/hotels/europe/cz/Karlsbad.html
 Czech Republic,CZ,Karlstejn,history_pending,/hotels/europe/cz/Karlstejn.html
 Czech Republic,CZ,Karlín,history_pending,/hotels/europe/cz/Karl%C3%ADn.html
@@ -8033,7 +8033,7 @@ Czech Republic,CZ,Krč,history_pending,/hotels/europe/cz/Kr%C4%8D.html
 Czech Republic,CZ,Kunratice,history_pending,/hotels/europe/cz/Kunratice.html
 Czech Republic,CZ,Kunštát,history_pending,/hotels/europe/cz/Kun%C5%A1t%C3%A1t.html
 Czech Republic,CZ,Kurim,history_pending,/hotels/europe/cz/Kurim.html
-Czech Republic,CZ,Kutna Hora,history_pending,/hotels/europe/cz/Kutna%20Hora.html
+Czech Republic,CZ,Kutna Hora,article_in_package,/hotels/europe/cz/Kutna%20Hora.html
 Czech Republic,CZ,Kvilda,history_pending,/hotels/europe/cz/Kvilda.html
 Czech Republic,CZ,Kyjov,history_pending,/hotels/europe/cz/Kyjov.html
 Czech Republic,CZ,Kyselka,history_pending,/hotels/europe/cz/Kyselka.html
@@ -8041,7 +8041,7 @@ Czech Republic,CZ,Kácov,history_pending,/hotels/europe/cz/K%C3%A1cov.html
 Czech Republic,CZ,Lazne Belohrad,history_pending,/hotels/europe/cz/Lazne%20Belohrad.html
 Czech Republic,CZ,Lazne Bohdanec,history_pending,/hotels/europe/cz/Lazne%20Bohdanec.html
 Czech Republic,CZ,Lechwitz,history_pending,/hotels/europe/cz/Lechwitz.html
-Czech Republic,CZ,Lednice na Morave,history_pending,/hotels/europe/cz/Lednice%20na%20Morave.html
+Czech Republic,CZ,Lednice na Morave,article_in_package,/hotels/europe/cz/Lednice%20na%20Morave.html
 Czech Republic,CZ,Lelekovice,history_pending,/hotels/europe/cz/Lelekovice.html
 Czech Republic,CZ,Lhotka,history_pending,/hotels/europe/cz/Lhotka.html
 Czech Republic,CZ,Liberec,history_pending,/hotels/europe/cz/Liberec.html
@@ -8049,7 +8049,7 @@ Czech Republic,CZ,Libeň,history_pending,/hotels/europe/cz/Libe%C5%88.html
 Czech Republic,CZ,Libuš,history_pending,/hotels/europe/cz/Libu%C5%A1.html
 Czech Republic,CZ,Lipno nad Vltavou,history_pending,/hotels/europe/cz/Lipno%20nad%20Vltavou.html
 Czech Republic,CZ,Litomerice,history_pending,/hotels/europe/cz/Litomerice.html
-Czech Republic,CZ,Litomysl,history_pending,/hotels/europe/cz/Litomysl.html
+Czech Republic,CZ,Litomysl,article_in_package,/hotels/europe/cz/Litomysl.html
 Czech Republic,CZ,Litvínov,history_pending,/hotels/europe/cz/Litv%C3%ADnov.html
 Czech Republic,CZ,Loket,history_pending,/hotels/europe/cz/Loket.html
 Czech Republic,CZ,Lomnice nad Luznicí,history_pending,/hotels/europe/cz/Lomnice%20nad%20Luznic%C3%AD.html
@@ -8067,7 +8067,7 @@ Czech Republic,CZ,Mala Upa,history_pending,/hotels/europe/cz/Mala%20Upa.html
 Czech Republic,CZ,Malešice,history_pending,/hotels/europe/cz/Male%C5%A1ice.html
 Czech Republic,CZ,Malá Skála,history_pending,/hotels/europe/cz/Mal%C3%A1%20Sk%C3%A1la.html
 Czech Republic,CZ,Malá Strana,history_pending,/hotels/europe/cz/Mal%C3%A1%20Strana.html
-Czech Republic,CZ,Marianske Lazne,history_pending,/hotels/europe/cz/Marianske%20Lazne.html
+Czech Republic,CZ,Marianske Lazne,article_in_package,/hotels/europe/cz/Marianske%20Lazne.html
 Czech Republic,CZ,Mcely,history_pending,/hotels/europe/cz/Mcely.html
 Czech Republic,CZ,Medlánky,history_pending,/hotels/europe/cz/Medl%C3%A1nky.html
 Czech Republic,CZ,Merín,history_pending,/hotels/europe/cz/Mer%C3%ADn.html
@@ -8108,7 +8108,7 @@ Czech Republic,CZ,Nupaky,history_pending,/hotels/europe/cz/Nupaky.html
 Czech Republic,CZ,Nusle,history_pending,/hotels/europe/cz/Nusle.html
 Czech Republic,CZ,Nymburk,history_pending,/hotels/europe/cz/Nymburk.html
 Czech Republic,CZ,Obrnice,history_pending,/hotels/europe/cz/Obrnice.html
-Czech Republic,CZ,Olomouc,history_pending,/hotels/europe/cz/Olomouc.html
+Czech Republic,CZ,Olomouc,article_in_package,/hotels/europe/cz/Olomouc.html
 Czech Republic,CZ,Opava,history_pending,/hotels/europe/cz/Opava.html
 Czech Republic,CZ,Orlicky,history_pending,/hotels/europe/cz/Orlicky.html
 Czech Republic,CZ,Ostrava,history_pending,/hotels/europe/cz/Ostrava.html
@@ -8127,7 +8127,7 @@ Czech Republic,CZ,Petrikovice,history_pending,/hotels/europe/cz/Petrikovice.html
 Czech Republic,CZ,Petrovice,history_pending,/hotels/europe/cz/Petrovice.html
 Czech Republic,CZ,Pilsen,history_pending,/hotels/europe/cz/Pilsen.html
 Czech Republic,CZ,Planá nad Lužnicí,history_pending,/hotels/europe/cz/Plan%C3%A1%20nad%20Lu%C5%BEnic%C3%AD.html
-Czech Republic,CZ,Plzen,history_pending,/hotels/europe/cz/Plzen.html
+Czech Republic,CZ,Plzen,article_in_package,/hotels/europe/cz/Plzen.html
 Czech Republic,CZ,Podebrady,history_pending,/hotels/europe/cz/Podebrady.html
 Czech Republic,CZ,"Podolí, Prague",history_pending,/hotels/europe/cz/Podol%C3%AD%2C%20Prague.html
 Czech Republic,CZ,Pohorelice,history_pending,/hotels/europe/cz/Pohorelice.html
@@ -8227,7 +8227,7 @@ Czech Republic,CZ,Terezin,history_pending,/hotels/europe/cz/Terezin.html
 Czech Republic,CZ,Tisa,history_pending,/hotels/europe/cz/Tisa.html
 Czech Republic,CZ,Tisnov,history_pending,/hotels/europe/cz/Tisnov.html
 Czech Republic,CZ,Trebechovice pod Orebem,history_pending,/hotels/europe/cz/Trebechovice%20pod%20Orebem.html
-Czech Republic,CZ,Trebic,history_pending,/hotels/europe/cz/Trebic.html
+Czech Republic,CZ,Trebic,article_in_package,/hotels/europe/cz/Trebic.html
 Czech Republic,CZ,Trebiz,history_pending,/hotels/europe/cz/Trebiz.html
 Czech Republic,CZ,Trebon,history_pending,/hotels/europe/cz/Trebon.html
 Czech Republic,CZ,Trhovy Stepanov,history_pending,/hotels/europe/cz/Trhovy%20Stepanov.html
@@ -13984,7 +13984,7 @@ France,FR,Vezenobres,history_pending,/hotels/europe/fr/Vezenobres.html
 France,FR,Vias,history_pending,/hotels/europe/fr/Vias.html
 France,FR,Vic en Bigorre,history_pending,/hotels/europe/fr/Vic%20en%20Bigorre.html
 France,FR,Vic-sur-Cère,history_pending,/hotels/europe/fr/Vic-sur-C%C3%A8re.html
-France,FR,Vichy,history_pending,/hotels/europe/fr/Vichy.html
+France,FR,Vichy,article_in_package,/hotels/europe/fr/Vichy.html
 France,FR,Vichères,history_pending,/hotels/europe/fr/Vich%C3%A8res.html
 France,FR,Vico,history_pending,/hotels/europe/fr/Vico.html
 France,FR,Victot-Pontfol,history_pending,/hotels/europe/fr/Victot-Pontfol.html
@@ -14260,7 +14260,7 @@ Gambia,GM,Bijilo,history_pending,/hotels/africa/gm/Bijilo.html
 Gambia,GM,Brufut,history_pending,/hotels/africa/gm/Brufut.html
 Gambia,GM,Kerr Serign,history_pending,/hotels/africa/gm/Kerr%20Serign.html
 Georgia,GE,Borjomi,history_pending,/hotels/asia/ge/Borjomi.html
-Germany,DE,Aachen,history_pending,/hotels/europe/de/Aachen.html
+Germany,DE,Aachen,article_in_package,/hotels/europe/de/Aachen.html
 Germany,DE,Aalen,history_pending,/hotels/europe/de/Aalen.html
 Germany,DE,Abenberg,history_pending,/hotels/europe/de/Abenberg.html
 Germany,DE,Abensberg,history_pending,/hotels/europe/de/Abensberg.html
@@ -14443,7 +14443,7 @@ Germany,DE,Auetal,history_pending,/hotels/europe/de/Auetal.html
 Germany,DE,Aufkirchen,history_pending,/hotels/europe/de/Aufkirchen.html
 Germany,DE,Aufseß,history_pending,/hotels/europe/de/Aufse%C3%9F.html
 Germany,DE,Auggen,history_pending,/hotels/europe/de/Auggen.html
-Germany,DE,Augsburg,history_pending,/hotels/europe/de/Augsburg.html
+Germany,DE,Augsburg,article_in_package,/hotels/europe/de/Augsburg.html
 Germany,DE,Augustusburg,history_pending,/hotels/europe/de/Augustusburg.html
 Germany,DE,Aulendorf,history_pending,/hotels/europe/de/Aulendorf.html
 Germany,DE,Aulhausen,history_pending,/hotels/europe/de/Aulhausen.html
@@ -14501,7 +14501,7 @@ Germany,DE,Bad Dürrenberg,history_pending,/hotels/europe/de/Bad%20D%C3%BCrrenbe
 Germany,DE,Bad Dürrheim,history_pending,/hotels/europe/de/Bad%20D%C3%BCrrheim.html
 Germany,DE,Bad Eilsen,history_pending,/hotels/europe/de/Bad%20Eilsen.html
 Germany,DE,Bad Elster,history_pending,/hotels/europe/de/Bad%20Elster.html
-Germany,DE,Bad Ems,history_pending,/hotels/europe/de/Bad%20Ems.html
+Germany,DE,Bad Ems,article_in_package,/hotels/europe/de/Bad%20Ems.html
 Germany,DE,Bad Emstal,history_pending,/hotels/europe/de/Bad%20Emstal.html
 Germany,DE,Bad Endbach,history_pending,/hotels/europe/de/Bad%20Endbach.html
 Germany,DE,Bad Endorf,history_pending,/hotels/europe/de/Bad%20Endorf.html
@@ -14530,7 +14530,7 @@ Germany,DE,Bad Honnef,history_pending,/hotels/europe/de/Bad%20Honnef.html
 Germany,DE,Bad Hönningen,history_pending,/hotels/europe/de/Bad%20H%C3%B6nningen.html
 Germany,DE,Bad Iburg,history_pending,/hotels/europe/de/Bad%20Iburg.html
 Germany,DE,Bad Karlshafen,history_pending,/hotels/europe/de/Bad%20Karlshafen.html
-Germany,DE,Bad Kissingen,history_pending,/hotels/europe/de/Bad%20Kissingen.html
+Germany,DE,Bad Kissingen,article_in_package,/hotels/europe/de/Bad%20Kissingen.html
 Germany,DE,Bad Klosterlausnitz,history_pending,/hotels/europe/de/Bad%20Klosterlausnitz.html
 Germany,DE,Bad Kohlgrub,history_pending,/hotels/europe/de/Bad%20Kohlgrub.html
 Germany,DE,Bad Kreuznach,history_pending,/hotels/europe/de/Bad%20Kreuznach.html
@@ -14621,7 +14621,7 @@ Germany,DE,Bad Wünnenberg-Bleiwäsche,history_pending,/hotels/europe/de/Bad%20W
 Germany,DE,Bad Zwesten,history_pending,/hotels/europe/de/Bad%20Zwesten.html
 Germany,DE,Bad Zwischenahn,history_pending,/hotels/europe/de/Bad%20Zwischenahn.html
 Germany,DE,Bad Überkingen,history_pending,/hotels/europe/de/Bad%20%C3%9Cberkingen.html
-Germany,DE,Baden-Baden,history_pending,/hotels/europe/de/Baden-Baden.html
+Germany,DE,Baden-Baden,article_in_package,/hotels/europe/de/Baden-Baden.html
 Germany,DE,Badenweiler,history_pending,/hotels/europe/de/Badenweiler.html
 Germany,DE,Bahlingen am Kaiserstuhl,history_pending,/hotels/europe/de/Bahlingen%20am%20Kaiserstuhl.html
 Germany,DE,Baiersbronn,history_pending,/hotels/europe/de/Baiersbronn.html
@@ -14664,7 +14664,7 @@ Germany,DE,Baunatal,history_pending,/hotels/europe/de/Baunatal.html
 Germany,DE,Bautzen,history_pending,/hotels/europe/de/Bautzen.html
 Germany,DE,Bayerbach,history_pending,/hotels/europe/de/Bayerbach.html
 Germany,DE,Bayerisch Gmain,history_pending,/hotels/europe/de/Bayerisch%20Gmain.html
-Germany,DE,Bayreuth,history_pending,/hotels/europe/de/Bayreuth.html
+Germany,DE,Bayreuth,article_in_package,/hotels/europe/de/Bayreuth.html
 Germany,DE,Bayrisch Eisenstein,history_pending,/hotels/europe/de/Bayrisch%20Eisenstein.html
 Germany,DE,Bayrischzell,history_pending,/hotels/europe/de/Bayrischzell.html
 Germany,DE,Bebra,history_pending,/hotels/europe/de/Bebra.html
@@ -14892,7 +14892,7 @@ Germany,DE,Breitenthal,history_pending,/hotels/europe/de/Breitenthal.html
 Germany,DE,Breitnau,history_pending,/hotels/europe/de/Breitnau.html
 Germany,DE,Breitnau - Höllsteig,history_pending,/hotels/europe/de/Breitnau%20-%20H%C3%B6llsteig.html
 Germany,DE,Breitungen/Werra,history_pending,/hotels/europe/de/Breitungen%2FWerra.html
-Germany,DE,Bremen,history_pending,/hotels/europe/de/Bremen.html
+Germany,DE,Bremen,article_in_package,/hotels/europe/de/Bremen.html
 Germany,DE,Bremerhaven,history_pending,/hotels/europe/de/Bremerhaven.html
 Germany,DE,Bremervörde,history_pending,/hotels/europe/de/Bremerv%C3%B6rde.html
 Germany,DE,Bremm,history_pending,/hotels/europe/de/Bremm.html
@@ -15114,7 +15114,7 @@ Germany,DE,Derental,history_pending,/hotels/europe/de/Derental.html
 Germany,DE,Dermbach,history_pending,/hotels/europe/de/Dermbach.html
 Germany,DE,Dernbach,history_pending,/hotels/europe/de/Dernbach.html
 Germany,DE,Dersau,history_pending,/hotels/europe/de/Dersau.html
-Germany,DE,Dessau,history_pending,/hotels/europe/de/Dessau.html
+Germany,DE,Dessau,article_in_package,/hotels/europe/de/Dessau.html
 Germany,DE,Detmerode,history_pending,/hotels/europe/de/Detmerode.html
 Germany,DE,Detmold,history_pending,/hotels/europe/de/Detmold.html
 Germany,DE,Dettelbach,history_pending,/hotels/europe/de/Dettelbach.html
@@ -15191,7 +15191,7 @@ Germany,DE,Drei Annen Hohne,history_pending,/hotels/europe/de/Drei%20Annen%20Hoh
 Germany,DE,Dreieich,history_pending,/hotels/europe/de/Dreieich.html
 Germany,DE,Dreis-Brück,history_pending,/hotels/europe/de/Dreis-Br%C3%BCck.html
 Germany,DE,Drensteinfurt,history_pending,/hotels/europe/de/Drensteinfurt.html
-Germany,DE,Dresden,history_pending,/hotels/europe/de/Dresden.html
+Germany,DE,Dresden,article_in_package,/hotels/europe/de/Dresden.html
 Germany,DE,Drewitz,history_pending,/hotels/europe/de/Drewitz.html
 Germany,DE,Drognitz,history_pending,/hotels/europe/de/Drognitz.html
 Germany,DE,Drolshagen,history_pending,/hotels/europe/de/Drolshagen.html
@@ -15278,7 +15278,7 @@ Germany,DE,Einbeck,history_pending,/hotels/europe/de/Einbeck.html
 Germany,DE,Einruhr,history_pending,/hotels/europe/de/Einruhr.html
 Germany,DE,Einsbach,history_pending,/hotels/europe/de/Einsbach.html
 Germany,DE,Eiselfing,history_pending,/hotels/europe/de/Eiselfing.html
-Germany,DE,Eisenach,history_pending,/hotels/europe/de/Eisenach.html
+Germany,DE,Eisenach,article_in_package,/hotels/europe/de/Eisenach.html
 Germany,DE,"Eisenach, Rheinland-Pfalz",history_pending,/hotels/europe/de/Eisenach%2C%20Rheinland-Pfalz.html
 Germany,DE,"Eisenach, Thuringia",history_pending,/hotels/europe/de/Eisenach%2C%20Thuringia.html
 Germany,DE,Eisenbach (Hochschwarzwald),history_pending,/hotels/europe/de/Eisenbach%20(Hochschwarzwald).html
@@ -15691,7 +15691,7 @@ Germany,DE,Gomaringen,history_pending,/hotels/europe/de/Gomaringen.html
 Germany,DE,Gommern,history_pending,/hotels/europe/de/Gommern.html
 Germany,DE,Gondorf,history_pending,/hotels/europe/de/Gondorf.html
 Germany,DE,Gorbitz,history_pending,/hotels/europe/de/Gorbitz.html
-Germany,DE,Goslar,history_pending,/hotels/europe/de/Goslar.html
+Germany,DE,Goslar,article_in_package,/hotels/europe/de/Goslar.html
 Germany,DE,Gossersweiler-Stein,history_pending,/hotels/europe/de/Gossersweiler-Stein.html
 Germany,DE,Gotha,history_pending,/hotels/europe/de/Gotha.html
 Germany,DE,Gotthun,history_pending,/hotels/europe/de/Gotthun.html
@@ -16051,7 +16051,7 @@ Germany,DE,Hilchenbach,history_pending,/hotels/europe/de/Hilchenbach.html
 Germany,DE,Hildburghausen,history_pending,/hotels/europe/de/Hildburghausen.html
 Germany,DE,Hilden,history_pending,/hotels/europe/de/Hilden.html
 Germany,DE,Hilders,history_pending,/hotels/europe/de/Hilders.html
-Germany,DE,Hildesheim,history_pending,/hotels/europe/de/Hildesheim.html
+Germany,DE,Hildesheim,article_in_package,/hotels/europe/de/Hildesheim.html
 Germany,DE,Hildfeld,history_pending,/hotels/europe/de/Hildfeld.html
 Germany,DE,Hille,history_pending,/hotels/europe/de/Hille.html
 Germany,DE,Hillesheim (Eifel),history_pending,/hotels/europe/de/Hillesheim%20(Eifel).html
@@ -16166,7 +16166,7 @@ Germany,DE,Hörstel,history_pending,/hotels/europe/de/H%C3%B6rstel.html
 Germany,DE,Hösbach,history_pending,/hotels/europe/de/H%C3%B6sbach.html
 Germany,DE,Höslwang,history_pending,/hotels/europe/de/H%C3%B6slwang.html
 Germany,DE,Hövelhof,history_pending,/hotels/europe/de/H%C3%B6velhof.html
-Germany,DE,Höxter,history_pending,/hotels/europe/de/H%C3%B6xter.html
+Germany,DE,Höxter,article_in_package,/hotels/europe/de/H%C3%B6xter.html
 Germany,DE,Hückelhoven,history_pending,/hotels/europe/de/H%C3%BCckelhoven.html
 Germany,DE,Hüde,history_pending,/hotels/europe/de/H%C3%BCde.html
 Germany,DE,Hüfingen,history_pending,/hotels/europe/de/H%C3%BCfingen.html
@@ -16636,7 +16636,7 @@ Germany,DE,Leinefelde-Worbis,history_pending,/hotels/europe/de/Leinefelde-Worbis
 Germany,DE,Leinfelden-Echterdingen,history_pending,/hotels/europe/de/Leinfelden-Echterdingen.html
 Germany,DE,Leinsweiler,history_pending,/hotels/europe/de/Leinsweiler.html
 Germany,DE,Leipheim,history_pending,/hotels/europe/de/Leipheim.html
-Germany,DE,Leipzig,history_pending,/hotels/europe/de/Leipzig.html
+Germany,DE,Leipzig,article_in_package,/hotels/europe/de/Leipzig.html
 Germany,DE,Leisnig,history_pending,/hotels/europe/de/Leisnig.html
 Germany,DE,Leiwen,history_pending,/hotels/europe/de/Leiwen.html
 Germany,DE,Lemberg,history_pending,/hotels/europe/de/Lemberg.html
@@ -16727,7 +16727,7 @@ Germany,DE,Lohsa,history_pending,/hotels/europe/de/Lohsa.html
 Germany,DE,Lollar,history_pending,/hotels/europe/de/Lollar.html
 Germany,DE,Loose,history_pending,/hotels/europe/de/Loose.html
 Germany,DE,Lorch (Rheingau),history_pending,/hotels/europe/de/Lorch%20(Rheingau).html
-Germany,DE,Lorsch,history_pending,/hotels/europe/de/Lorsch.html
+Germany,DE,Lorsch,article_in_package,/hotels/europe/de/Lorsch.html
 Germany,DE,Losheim,history_pending,/hotels/europe/de/Losheim.html
 Germany,DE,Loßburg,history_pending,/hotels/europe/de/Lo%C3%9Fburg.html
 Germany,DE,Lubmin,history_pending,/hotels/europe/de/Lubmin.html
@@ -16763,7 +16763,7 @@ Germany,DE,Löwenstein,history_pending,/hotels/europe/de/L%C3%B6wenstein.html
 Germany,DE,Lübbecke,history_pending,/hotels/europe/de/L%C3%BCbbecke.html
 Germany,DE,Lübben,history_pending,/hotels/europe/de/L%C3%BCbben.html
 Germany,DE,Lübbenau,history_pending,/hotels/europe/de/L%C3%BCbbenau.html
-Germany,DE,Lübeck,history_pending,/hotels/europe/de/L%C3%BCbeck.html
+Germany,DE,Lübeck,article_in_package,/hotels/europe/de/L%C3%BCbeck.html
 Germany,DE,Lübstorf,history_pending,/hotels/europe/de/L%C3%BCbstorf.html
 Germany,DE,Lübz,history_pending,/hotels/europe/de/L%C3%BCbz.html
 Germany,DE,Lüchow,history_pending,/hotels/europe/de/L%C3%BCchow.html
@@ -16854,7 +16854,7 @@ Germany,DE,Marsberg,history_pending,/hotels/europe/de/Marsberg.html
 Germany,DE,Marzling,history_pending,/hotels/europe/de/Marzling.html
 Germany,DE,Maselheim,history_pending,/hotels/europe/de/Maselheim.html
 Germany,DE,Masserberg,history_pending,/hotels/europe/de/Masserberg.html
-Germany,DE,Maulbronn,history_pending,/hotels/europe/de/Maulbronn.html
+Germany,DE,Maulbronn,article_in_package,/hotels/europe/de/Maulbronn.html
 Germany,DE,Maulburg,history_pending,/hotels/europe/de/Maulburg.html
 Germany,DE,Mauth,history_pending,/hotels/europe/de/Mauth.html
 Germany,DE,Maxhütte-Haidhof,history_pending,/hotels/europe/de/Maxh%C3%BCtte-Haidhof.html
@@ -17053,7 +17053,7 @@ Germany,DE,Nastätten,history_pending,/hotels/europe/de/Nast%C3%A4tten.html
 Germany,DE,Nauen,history_pending,/hotels/europe/de/Nauen.html
 Germany,DE,Nauener Vorstadt,history_pending,/hotels/europe/de/Nauener%20Vorstadt.html
 Germany,DE,Nauheim,history_pending,/hotels/europe/de/Nauheim.html
-Germany,DE,Naumburg,history_pending,/hotels/europe/de/Naumburg.html
+Germany,DE,Naumburg,article_in_package,/hotels/europe/de/Naumburg.html
 Germany,DE,Naunhof,history_pending,/hotels/europe/de/Naunhof.html
 Germany,DE,Naurath (Eifel),history_pending,/hotels/europe/de/Naurath%20(Eifel).html
 Germany,DE,Nebra (Unstrut),history_pending,/hotels/europe/de/Nebra%20(Unstrut).html
@@ -17525,7 +17525,7 @@ Germany,DE,Possendorf,history_pending,/hotels/europe/de/Possendorf.html
 Germany,DE,Postbauer-Heng,history_pending,/hotels/europe/de/Postbauer-Heng.html
 Germany,DE,Posterstein,history_pending,/hotels/europe/de/Posterstein.html
 Germany,DE,Postmünster,history_pending,/hotels/europe/de/Postm%C3%BCnster.html
-Germany,DE,Potsdam,history_pending,/hotels/europe/de/Potsdam.html
+Germany,DE,Potsdam,article_in_package,/hotels/europe/de/Potsdam.html
 Germany,DE,Potsdam West,history_pending,/hotels/europe/de/Potsdam%20West.html
 Germany,DE,Pottenstein,history_pending,/hotels/europe/de/Pottenstein.html
 Germany,DE,Pracht,history_pending,/hotels/europe/de/Pracht.html
@@ -17565,7 +17565,7 @@ Germany,DE,Pöttmes,history_pending,/hotels/europe/de/P%C3%B6ttmes.html
 Germany,DE,Püchersreuth,history_pending,/hotels/europe/de/P%C3%BCchersreuth.html
 Germany,DE,Pünderich,history_pending,/hotels/europe/de/P%C3%BCnderich.html
 Germany,DE,Quakenbrück,history_pending,/hotels/europe/de/Quakenbr%C3%BCck.html
-Germany,DE,Quedlinburg,history_pending,/hotels/europe/de/Quedlinburg.html
+Germany,DE,Quedlinburg,article_in_package,/hotels/europe/de/Quedlinburg.html
 Germany,DE,Querfurt,history_pending,/hotels/europe/de/Querfurt.html
 Germany,DE,Quickborn,history_pending,/hotels/europe/de/Quickborn.html
 Germany,DE,"Quickborn, Schleswig-Holstein",history_pending,/hotels/europe/de/Quickborn%2C%20Schleswig-Holstein.html
@@ -17992,7 +17992,7 @@ Germany,DE,Schwelm,history_pending,/hotels/europe/de/Schwelm.html
 Germany,DE,Schwenningen,history_pending,/hotels/europe/de/Schwenningen.html
 Germany,DE,Schwenningen (Heuberg),history_pending,/hotels/europe/de/Schwenningen%20(Heuberg).html
 Germany,DE,Schwentinental,history_pending,/hotels/europe/de/Schwentinental.html
-Germany,DE,Schwerin,history_pending,/hotels/europe/de/Schwerin.html
+Germany,DE,Schwerin,article_in_package,/hotels/europe/de/Schwerin.html
 Germany,DE,"Schwerin, Mecklenburg-Vorpommern",history_pending,/hotels/europe/de/Schwerin%2C%20Mecklenburg-Vorpommern.html
 Germany,DE,Schwerte,history_pending,/hotels/europe/de/Schwerte.html
 Germany,DE,Schwetzingen,history_pending,/hotels/europe/de/Schwetzingen.html
@@ -18137,7 +18137,7 @@ Germany,DE,Spay,history_pending,/hotels/europe/de/Spay.html
 Germany,DE,Speinshart,history_pending,/hotels/europe/de/Speinshart.html
 Germany,DE,Spelle,history_pending,/hotels/europe/de/Spelle.html
 Germany,DE,Spessart,history_pending,/hotels/europe/de/Spessart.html
-Germany,DE,Speyer,history_pending,/hotels/europe/de/Speyer.html
+Germany,DE,Speyer,article_in_package,/hotels/europe/de/Speyer.html
 Germany,DE,Speyerbrunn,history_pending,/hotels/europe/de/Speyerbrunn.html
 Germany,DE,Spiegelau,history_pending,/hotels/europe/de/Spiegelau.html
 Germany,DE,Spiegelberg,history_pending,/hotels/europe/de/Spiegelberg.html
@@ -18253,7 +18253,7 @@ Germany,DE,Stoltebüll,history_pending,/hotels/europe/de/Stolteb%C3%BCll.html
 Germany,DE,Storkow,history_pending,/hotels/europe/de/Storkow.html
 Germany,DE,Stoßdorf,history_pending,/hotels/europe/de/Sto%C3%9Fdorf.html
 Germany,DE,Stotternheim,history_pending,/hotels/europe/de/Stotternheim.html
-Germany,DE,Stralsund,history_pending,/hotels/europe/de/Stralsund.html
+Germany,DE,Stralsund,article_in_package,/hotels/europe/de/Stralsund.html
 Germany,DE,Strande,history_pending,/hotels/europe/de/Strande.html
 Germany,DE,Straubenhardt,history_pending,/hotels/europe/de/Straubenhardt.html
 Germany,DE,Straubing,history_pending,/hotels/europe/de/Straubing.html
@@ -18411,7 +18411,7 @@ Germany,DE,Treuenbrietzen,history_pending,/hotels/europe/de/Treuenbrietzen.html
 Germany,DE,Triberg,history_pending,/hotels/europe/de/Triberg.html
 Germany,DE,Triebes,history_pending,/hotels/europe/de/Triebes.html
 Germany,DE,Triefenstein,history_pending,/hotels/europe/de/Triefenstein.html
-Germany,DE,Trier,history_pending,/hotels/europe/de/Trier.html
+Germany,DE,Trier,article_in_package,/hotels/europe/de/Trier.html
 Germany,DE,Triftern,history_pending,/hotels/europe/de/Triftern.html
 Germany,DE,Trippstadt,history_pending,/hotels/europe/de/Trippstadt.html
 Germany,DE,Triptis,history_pending,/hotels/europe/de/Triptis.html
@@ -18691,7 +18691,7 @@ Germany,DE,Weilerswist,history_pending,/hotels/europe/de/Weilerswist.html
 Germany,DE,Weilheim in Oberbayern,history_pending,/hotels/europe/de/Weilheim%20in%20Oberbayern.html
 Germany,DE,Weilmünster,history_pending,/hotels/europe/de/Weilm%C3%BCnster.html
 Germany,DE,Weilrod,history_pending,/hotels/europe/de/Weilrod.html
-Germany,DE,Weimar,history_pending,/hotels/europe/de/Weimar.html
+Germany,DE,Weimar,article_in_package,/hotels/europe/de/Weimar.html
 Germany,DE,Weinbergen,history_pending,/hotels/europe/de/Weinbergen.html
 Germany,DE,Weinböhla,history_pending,/hotels/europe/de/Weinb%C3%B6hla.html
 Germany,DE,Weingarten,history_pending,/hotels/europe/de/Weingarten.html
@@ -18851,13 +18851,13 @@ Germany,DE,Wipperfürth,history_pending,/hotels/europe/de/Wipperf%C3%BCrth.html
 Germany,DE,Wirges,history_pending,/hotels/europe/de/Wirges.html
 Germany,DE,Wirsberg,history_pending,/hotels/europe/de/Wirsberg.html
 Germany,DE,Wischhafen,history_pending,/hotels/europe/de/Wischhafen.html
-Germany,DE,Wismar,history_pending,/hotels/europe/de/Wismar.html
+Germany,DE,Wismar,article_in_package,/hotels/europe/de/Wismar.html
 Germany,DE,Wissen,history_pending,/hotels/europe/de/Wissen.html
 Germany,DE,Wißmannsdorf,history_pending,/hotels/europe/de/Wi%C3%9Fmannsdorf.html
 Germany,DE,Witsum auf Föhr,history_pending,/hotels/europe/de/Witsum%20auf%20F%C3%B6hr.html
 Germany,DE,Witten,history_pending,/hotels/europe/de/Witten.html
 Germany,DE,Wittenbeck,history_pending,/hotels/europe/de/Wittenbeck.html
-Germany,DE,Wittenberg,history_pending,/hotels/europe/de/Wittenberg.html
+Germany,DE,Wittenberg,article_in_package,/hotels/europe/de/Wittenberg.html
 Germany,DE,Wittenberge,history_pending,/hotels/europe/de/Wittenberge.html
 Germany,DE,Wittenburg,history_pending,/hotels/europe/de/Wittenburg.html
 Germany,DE,Wittingen,history_pending,/hotels/europe/de/Wittingen.html
@@ -18890,7 +18890,7 @@ Germany,DE,Wolnzach,history_pending,/hotels/europe/de/Wolnzach.html
 Germany,DE,Wolpertshausen,history_pending,/hotels/europe/de/Wolpertshausen.html
 Germany,DE,Woltersdorf,history_pending,/hotels/europe/de/Woltersdorf.html
 Germany,DE,Wonneberg,history_pending,/hotels/europe/de/Wonneberg.html
-Germany,DE,Worms,history_pending,/hotels/europe/de/Worms.html
+Germany,DE,Worms,article_in_package,/hotels/europe/de/Worms.html
 Germany,DE,Worpswede,history_pending,/hotels/europe/de/Worpswede.html
 Germany,DE,Wremen,history_pending,/hotels/europe/de/Wremen.html
 Germany,DE,Wrixum,history_pending,/hotels/europe/de/Wrixum.html
@@ -18917,7 +18917,7 @@ Germany,DE,Wörth am Rhein,history_pending,/hotels/europe/de/W%C3%B6rth%20am%20R
 Germany,DE,Wörth an der Donau,history_pending,/hotels/europe/de/W%C3%B6rth%20an%20der%20Donau.html
 Germany,DE,Wörthsee,history_pending,/hotels/europe/de/W%C3%B6rthsee.html
 Germany,DE,Würselen,history_pending,/hotels/europe/de/W%C3%BCrselen.html
-Germany,DE,Würzburg,history_pending,/hotels/europe/de/W%C3%BCrzburg.html
+Germany,DE,Würzburg,article_in_package,/hotels/europe/de/W%C3%BCrzburg.html
 Germany,DE,Wüstenrot,history_pending,/hotels/europe/de/W%C3%BCstenrot.html
 Germany,DE,Xanten,history_pending,/hotels/europe/de/Xanten.html
 Germany,DE,Zabeltitz,history_pending,/hotels/europe/de/Zabeltitz.html
@@ -20440,14 +20440,14 @@ Hungary,HU,Cserkeszolo,history_pending,/hotels/europe/hu/Cserkeszolo.html
 Hungary,HU,Cserszegtomaj,history_pending,/hotels/europe/hu/Cserszegtomaj.html
 Hungary,HU,Csopak,history_pending,/hotels/europe/hu/Csopak.html
 Hungary,HU,Dabotz,history_pending,/hotels/europe/hu/Dabotz.html
-Hungary,HU,Debrecen,history_pending,/hotels/europe/hu/Debrecen.html
+Hungary,HU,Debrecen,article_in_package,/hotels/europe/hu/Debrecen.html
 Hungary,HU,Demjén,history_pending,/hotels/europe/hu/Demj%C3%A9n.html
 Hungary,HU,Dombovar,history_pending,/hotels/europe/hu/Dombovar.html
 Hungary,HU,Dunaszentmiklos,history_pending,/hotels/europe/hu/Dunaszentmiklos.html
 Hungary,HU,Dávod,history_pending,/hotels/europe/hu/D%C3%A1vod.html
 Hungary,HU,Döbrönte,history_pending,/hotels/europe/hu/D%C3%B6br%C3%B6nte.html
-Hungary,HU,Eger,history_pending,/hotels/europe/hu/Eger.html
-Hungary,HU,Esztergom,history_pending,/hotels/europe/hu/Esztergom.html
+Hungary,HU,Eger,article_in_package,/hotels/europe/hu/Eger.html
+Hungary,HU,Esztergom,article_in_package,/hotels/europe/hu/Esztergom.html
 Hungary,HU,Fonyod,history_pending,/hotels/europe/hu/Fonyod.html
 Hungary,HU,Forró,history_pending,/hotels/europe/hu/Forr%C3%B3.html
 Hungary,HU,Galyatetö,history_pending,/hotels/europe/hu/Galyatet%C3%B6.html
@@ -20456,9 +20456,9 @@ Hungary,HU,Gyenesdias,history_pending,/hotels/europe/hu/Gyenesdias.html
 Hungary,HU,Gyula,history_pending,/hotels/europe/hu/Gyula.html
 Hungary,HU,Gyöngyös,history_pending,/hotels/europe/hu/Gy%C3%B6ngy%C3%B6s.html
 Hungary,HU,Gyöngyöspata,history_pending,/hotels/europe/hu/Gy%C3%B6ngy%C3%B6spata.html
-Hungary,HU,Györ,history_pending,/hotels/europe/hu/Gy%C3%B6r.html
+Hungary,HU,Györ,article_in_package,/hotels/europe/hu/Gy%C3%B6r.html
 Hungary,HU,Göd,history_pending,/hotels/europe/hu/G%C3%B6d.html
-Hungary,HU,Gödöllö,history_pending,/hotels/europe/hu/G%C3%B6d%C3%B6ll%C3%B6.html
+Hungary,HU,Gödöllö,article_in_package,/hotels/europe/hu/G%C3%B6d%C3%B6ll%C3%B6.html
 Hungary,HU,Gönyu,history_pending,/hotels/europe/hu/G%C3%B6nyu.html
 Hungary,HU,Hajduszoboszlo,history_pending,/hotels/europe/hu/Hajduszoboszlo.html
 Hungary,HU,Hajdúböszörmény,history_pending,/hotels/europe/hu/Hajd%C3%BAb%C3%B6sz%C3%B6rm%C3%A9ny.html
@@ -20482,12 +20482,12 @@ Hungary,HU,Kalocsa,history_pending,/hotels/europe/hu/Kalocsa.html
 Hungary,HU,Kapolnasnyek,history_pending,/hotels/europe/hu/Kapolnasnyek.html
 Hungary,HU,Kaposvar,history_pending,/hotels/europe/hu/Kaposvar.html
 Hungary,HU,Kazincbarcika,history_pending,/hotels/europe/hu/Kazincbarcika.html
-Hungary,HU,Kecskemét,history_pending,/hotels/europe/hu/Kecskem%C3%A9t.html
+Hungary,HU,Kecskemét,article_in_package,/hotels/europe/hu/Kecskem%C3%A9t.html
 Hungary,HU,Kehidakustány,history_pending,/hotels/europe/hu/Kehidakust%C3%A1ny.html
 Hungary,HU,Keleviz,history_pending,/hotels/europe/hu/Keleviz.html
 Hungary,HU,Kerekegyháza,history_pending,/hotels/europe/hu/Kerekegyh%C3%A1za.html
 Hungary,HU,Kerepes,history_pending,/hotels/europe/hu/Kerepes.html
-Hungary,HU,Keszthely,history_pending,/hotels/europe/hu/Keszthely.html
+Hungary,HU,Keszthely,article_in_package,/hotels/europe/hu/Keszthely.html
 Hungary,HU,Kisbér,history_pending,/hotels/europe/hu/Kisb%C3%A9r.html
 Hungary,HU,Kiskunfélegyháza,history_pending,/hotels/europe/hu/Kiskunf%C3%A9legyh%C3%A1za.html
 Hungary,HU,Kiskunhalas,history_pending,/hotels/europe/hu/Kiskunhalas.html
@@ -20527,7 +20527,7 @@ Hungary,HU,Nyiregyhaza,history_pending,/hotels/europe/hu/Nyiregyhaza.html
 Hungary,HU,Paks,history_pending,/hotels/europe/hu/Paks.html
 Hungary,HU,Paradsasvar,history_pending,/hotels/europe/hu/Paradsasvar.html
 Hungary,HU,Parádfürdö,history_pending,/hotels/europe/hu/Par%C3%A1df%C3%BCrd%C3%B6.html
-Hungary,HU,Pecs,history_pending,/hotels/europe/hu/Pecs.html
+Hungary,HU,Pecs,article_in_package,/hotels/europe/hu/Pecs.html
 Hungary,HU,Pápa,history_pending,/hotels/europe/hu/P%C3%A1pa.html
 Hungary,HU,Püspökladany,history_pending,/hotels/europe/hu/P%C3%BCsp%C3%B6kladany.html
 Hungary,HU,Rackeve,history_pending,/hotels/europe/hu/Rackeve.html
@@ -20541,13 +20541,13 @@ Hungary,HU,Simontornya,history_pending,/hotels/europe/hu/Simontornya.html
 Hungary,HU,Siófok,history_pending,/hotels/europe/hu/Si%C3%B3fok.html
 Hungary,HU,Solymár,history_pending,/hotels/europe/hu/Solym%C3%A1r.html
 Hungary,HU,Somlóvásárhely,history_pending,/hotels/europe/hu/Soml%C3%B3v%C3%A1s%C3%A1rhely.html
-Hungary,HU,Sopron,history_pending,/hotels/europe/hu/Sopron.html
+Hungary,HU,Sopron,article_in_package,/hotels/europe/hu/Sopron.html
 Hungary,HU,Szantod,history_pending,/hotels/europe/hu/Szantod.html
 Hungary,HU,Szarvas,history_pending,/hotels/europe/hu/Szarvas.html
-Hungary,HU,Szeged,history_pending,/hotels/europe/hu/Szeged.html
+Hungary,HU,Szeged,article_in_package,/hotels/europe/hu/Szeged.html
 Hungary,HU,Szekszard,history_pending,/hotels/europe/hu/Szekszard.html
 Hungary,HU,Szeleste,history_pending,/hotels/europe/hu/Szeleste.html
-Hungary,HU,Szentendre,history_pending,/hotels/europe/hu/Szentendre.html
+Hungary,HU,Szentendre,article_in_package,/hotels/europe/hu/Szentendre.html
 Hungary,HU,Szentgotthard,history_pending,/hotels/europe/hu/Szentgotthard.html
 Hungary,HU,Szerencs,history_pending,/hotels/europe/hu/Szerencs.html
 Hungary,HU,Szigetszentmiklós,history_pending,/hotels/europe/hu/Szigetszentmikl%C3%B3s.html
@@ -20557,22 +20557,22 @@ Hungary,HU,Szirák,history_pending,/hotels/europe/hu/Szir%C3%A1k.html
 Hungary,HU,Szombathely,history_pending,/hotels/europe/hu/Szombathely.html
 Hungary,HU,Szálka,history_pending,/hotels/europe/hu/Sz%C3%A1lka.html
 Hungary,HU,Százhalombatta,history_pending,/hotels/europe/hu/Sz%C3%A1zhalombatta.html
-Hungary,HU,Székesfehérvár,history_pending,/hotels/europe/hu/Sz%C3%A9kesfeh%C3%A9rv%C3%A1r.html
+Hungary,HU,Székesfehérvár,article_in_package,/hotels/europe/hu/Sz%C3%A9kesfeh%C3%A9rv%C3%A1r.html
 Hungary,HU,Sárospatak,history_pending,/hotels/europe/hu/S%C3%A1rospatak.html
 Hungary,HU,Sümeg,history_pending,/hotels/europe/hu/S%C3%BCmeg.html
 Hungary,HU,Tamasi,history_pending,/hotels/europe/hu/Tamasi.html
 Hungary,HU,Tapioszentmarton,history_pending,/hotels/europe/hu/Tapioszentmarton.html
 Hungary,HU,Tapolca,history_pending,/hotels/europe/hu/Tapolca.html
 Hungary,HU,Tarcal,history_pending,/hotels/europe/hu/Tarcal.html
-Hungary,HU,Tata,history_pending,/hotels/europe/hu/Tata.html
+Hungary,HU,Tata,article_in_package,/hotels/europe/hu/Tata.html
 Hungary,HU,Tatabanya,history_pending,/hotels/europe/hu/Tatabanya.html
 Hungary,HU,Tatarszentgyörgy,history_pending,/hotels/europe/hu/Tatarszentgy%C3%B6rgy.html
-Hungary,HU,Tihany,history_pending,/hotels/europe/hu/Tihany.html
+Hungary,HU,Tihany,article_in_package,/hotels/europe/hu/Tihany.html
 Hungary,HU,Tiszafüred,history_pending,/hotels/europe/hu/Tiszaf%C3%BCred.html
 Hungary,HU,Tiszakécske,history_pending,/hotels/europe/hu/Tiszak%C3%A9cske.html
 Hungary,HU,Tiszaug,history_pending,/hotels/europe/hu/Tiszaug.html
 Hungary,HU,Tiszaújváros,history_pending,/hotels/europe/hu/Tisza%C3%BAjv%C3%A1ros.html
-Hungary,HU,Tokaj,history_pending,/hotels/europe/hu/Tokaj.html
+Hungary,HU,Tokaj,article_in_package,/hotels/europe/hu/Tokaj.html
 Hungary,HU,Tolna,history_pending,/hotels/europe/hu/Tolna.html
 Hungary,HU,Toltestava,history_pending,/hotels/europe/hu/Toltestava.html
 Hungary,HU,Totvazsony,history_pending,/hotels/europe/hu/Totvazsony.html
@@ -20582,8 +20582,8 @@ Hungary,HU,Vasad,history_pending,/hotels/europe/hu/Vasad.html
 Hungary,HU,Velence,history_pending,/hotels/europe/hu/Velence.html
 Hungary,HU,Veresegyház,history_pending,/hotels/europe/hu/Veresegyh%C3%A1z.html
 Hungary,HU,Verpelét,history_pending,/hotels/europe/hu/Verpel%C3%A9t.html
-Hungary,HU,Veszprem,history_pending,/hotels/europe/hu/Veszprem.html
-Hungary,HU,Visegrad,history_pending,/hotels/europe/hu/Visegrad.html
+Hungary,HU,Veszprem,article_in_package,/hotels/europe/hu/Veszprem.html
+Hungary,HU,Visegrad,article_in_package,/hotels/europe/hu/Visegrad.html
 Hungary,HU,Vonyarcvashegy,history_pending,/hotels/europe/hu/Vonyarcvashegy.html
 Hungary,HU,Vásárosnamény,history_pending,/hotels/europe/hu/V%C3%A1s%C3%A1rosnam%C3%A9ny.html
 Hungary,HU,Zalacsany,history_pending,/hotels/europe/hu/Zalacsany.html
@@ -24881,7 +24881,7 @@ Italy,IT,Montecarlo,history_pending,/hotels/europe/it/Montecarlo.html
 Italy,IT,Montecarotto,history_pending,/hotels/europe/it/Montecarotto.html
 Italy,IT,Montecassiano,history_pending,/hotels/europe/it/Montecassiano.html
 Italy,IT,Montecastello Vibio,history_pending,/hotels/europe/it/Montecastello%20Vibio.html
-Italy,IT,Montecatini Terme,history_pending,/hotels/europe/it/Montecatini%20Terme.html
+Italy,IT,Montecatini Terme,article_in_package,/hotels/europe/it/Montecatini%20Terme.html
 Italy,IT,Montecatini Val di Cecina,history_pending,/hotels/europe/it/Montecatini%20Val%20di%20Cecina.html
 Italy,IT,Montecchio,history_pending,/hotels/europe/it/Montecchio.html
 Italy,IT,Montecchio Emilia,history_pending,/hotels/europe/it/Montecchio%20Emilia.html
@@ -28898,8 +28898,8 @@ Mexico,MX,Úrsulo Galván,history_pending,/hotels/north-america/mx/%C3%9Arsulo%2
 Monaco,MC,Monaco,history_pending,/hotels/europe/mc/Monaco.html
 Mongolia,MN,Terelj,history_pending,/hotels/asia/mn/Terelj.html
 Mongolia,MN,Ulan Bator,history_pending,/hotels/asia/mn/Ulan%20Bator.html
-Montenegro,ME,Budva,history_pending,/hotels/europe/me/Budva.html
-Montenegro,ME,Herceg Novi,history_pending,/hotels/europe/me/Herceg%20Novi.html
+Montenegro,ME,Budva,article_in_package,/hotels/europe/me/Budva.html
+Montenegro,ME,Herceg Novi,article_in_package,/hotels/europe/me/Herceg%20Novi.html
 Morocco,MA,Afourer,history_pending,/hotels/africa/ma/Afourer.html
 Morocco,MA,Agadir,history_pending,/hotels/africa/ma/Agadir.html
 Morocco,MA,Agafay,history_pending,/hotels/africa/ma/Agafay.html
@@ -33192,8 +33192,8 @@ Sint Maarten (Dutch part),SX,Little Bay,history_pending,/hotels/north-america/sx
 Sint Maarten (Dutch part),SX,Philipsburg,history_pending,/hotels/north-america/sx/Philipsburg.html
 Slovakia,SK,Banovce nad Bebravoua,history_pending,/hotels/europe/sk/Banovce%20nad%20Bebravoua.html
 Slovakia,SK,Banska Bystrica,history_pending,/hotels/europe/sk/Banska%20Bystrica.html
-Slovakia,SK,Banska Stiavnica (Schemnitz),history_pending,/hotels/europe/sk/Banska%20Stiavnica%20(Schemnitz).html
-Slovakia,SK,Bardejov,history_pending,/hotels/europe/sk/Bardejov.html
+Slovakia,SK,Banska Stiavnica (Schemnitz),article_in_package,/hotels/europe/sk/Banska%20Stiavnica%20(Schemnitz).html
+Slovakia,SK,Bardejov,article_in_package,/hotels/europe/sk/Bardejov.html
 Slovakia,SK,Batizovce,history_pending,/hotels/europe/sk/Batizovce.html
 Slovakia,SK,Bela (Nitriansky kraj),history_pending,/hotels/europe/sk/Bela%20(Nitriansky%20kraj).html
 Slovakia,SK,Beladice,history_pending,/hotels/europe/sk/Beladice.html
@@ -33201,7 +33201,7 @@ Slovakia,SK,Besenova,history_pending,/hotels/europe/sk/Besenova.html
 Slovakia,SK,Bobrovecka Dolina,history_pending,/hotels/europe/sk/Bobrovecka%20Dolina.html
 Slovakia,SK,Bojnice,history_pending,/hotels/europe/sk/Bojnice.html
 Slovakia,SK,Boschan,history_pending,/hotels/europe/sk/Boschan.html
-Slovakia,SK,Bratislava,history_pending,/hotels/europe/sk/Bratislava.html
+Slovakia,SK,Bratislava,article_in_package,/hotels/europe/sk/Bratislava.html
 Slovakia,SK,Brezno / Tale,history_pending,/hotels/europe/sk/Brezno%20%2F%20Tale.html
 Slovakia,SK,Brusno,history_pending,/hotels/europe/sk/Brusno.html
 Slovakia,SK,Cadca-Rakova,history_pending,/hotels/europe/sk/Cadca-Rakova.html
@@ -33230,7 +33230,7 @@ Slovakia,SK,Kaluza,history_pending,/hotels/europe/sk/Kaluza.html
 Slovakia,SK,Kezmarok,history_pending,/hotels/europe/sk/Kezmarok.html
 Slovakia,SK,Klasov,history_pending,/hotels/europe/sk/Klasov.html
 Slovakia,SK,Komarno,history_pending,/hotels/europe/sk/Komarno.html
-Slovakia,SK,Kosice,history_pending,/hotels/europe/sk/Kosice.html
+Slovakia,SK,Kosice,article_in_package,/hotels/europe/sk/Kosice.html
 Slovakia,SK,Kosicka Bela,history_pending,/hotels/europe/sk/Kosicka%20Bela.html
 Slovakia,SK,Krakovany,history_pending,/hotels/europe/sk/Krakovany.html
 Slovakia,SK,Kremnica,history_pending,/hotels/europe/sk/Kremnica.html
@@ -33238,7 +33238,7 @@ Slovakia,SK,Krpacovo,history_pending,/hotels/europe/sk/Krpacovo.html
 Slovakia,SK,Kysucké Nové Mesto,history_pending,/hotels/europe/sk/Kysuck%C3%A9%20Nov%C3%A9%20Mesto.html
 Slovakia,SK,Lazy pod Makytou,history_pending,/hotels/europe/sk/Lazy%20pod%20Makytou.html
 Slovakia,SK,Levice,history_pending,/hotels/europe/sk/Levice.html
-Slovakia,SK,Levoča,history_pending,/hotels/europe/sk/Levo%C4%8Da.html
+Slovakia,SK,Levoča,article_in_package,/hotels/europe/sk/Levo%C4%8Da.html
 Slovakia,SK,Liesek,history_pending,/hotels/europe/sk/Liesek.html
 Slovakia,SK,Limbach,history_pending,/hotels/europe/sk/Limbach.html
 Slovakia,SK,Liptovska Sielnica,history_pending,/hotels/europe/sk/Liptovska%20Sielnica.html
@@ -33257,7 +33257,7 @@ Slovakia,SK,Michalovce,history_pending,/hotels/europe/sk/Michalovce.html
 Slovakia,SK,Modra,history_pending,/hotels/europe/sk/Modra.html
 Slovakia,SK,Mojmírovce,history_pending,/hotels/europe/sk/Mojm%C3%ADrovce.html
 Slovakia,SK,Namestovo,history_pending,/hotels/europe/sk/Namestovo.html
-Slovakia,SK,Nitra,history_pending,/hotels/europe/sk/Nitra.html
+Slovakia,SK,Nitra,article_in_package,/hotels/europe/sk/Nitra.html
 Slovakia,SK,Nitrianske Rudno,history_pending,/hotels/europe/sk/Nitrianske%20Rudno.html
 Slovakia,SK,Nizna nad Oravou,history_pending,/hotels/europe/sk/Nizna%20nad%20Oravou.html
 Slovakia,SK,Nova Lesna,history_pending,/hotels/europe/sk/Nova%20Lesna.html
@@ -33317,8 +33317,8 @@ Slovakia,SK,Teplicka nad Vahom,history_pending,/hotels/europe/sk/Teplicka%20nad%
 Slovakia,SK,Terchova,history_pending,/hotels/europe/sk/Terchova.html
 Slovakia,SK,Trebišov,history_pending,/hotels/europe/sk/Trebi%C5%A1ov.html
 Slovakia,SK,Trencianske Teplice,history_pending,/hotels/europe/sk/Trencianske%20Teplice.html
-Slovakia,SK,Trencin,history_pending,/hotels/europe/sk/Trencin.html
-Slovakia,SK,Trnava,history_pending,/hotels/europe/sk/Trnava.html
+Slovakia,SK,Trencin,article_in_package,/hotels/europe/sk/Trencin.html
+Slovakia,SK,Trnava,article_in_package,/hotels/europe/sk/Trnava.html
 Slovakia,SK,Trnkov,history_pending,/hotels/europe/sk/Trnkov.html
 Slovakia,SK,Trstena,history_pending,/hotels/europe/sk/Trstena.html
 Slovakia,SK,Turcianske Teplice,history_pending,/hotels/europe/sk/Turcianske%20Teplice.html
@@ -33341,14 +33341,14 @@ Slovakia,SK,Zuberec,history_pending,/hotels/europe/sk/Zuberec.html
 Slovakia,SK,Zvolen,history_pending,/hotels/europe/sk/Zvolen.html
 Slovenia,SI,Ajdovscina,history_pending,/hotels/europe/si/Ajdovscina.html
 Slovenia,SI,Ankaran,history_pending,/hotels/europe/si/Ankaran.html
-Slovenia,SI,Bled,history_pending,/hotels/europe/si/Bled.html
+Slovenia,SI,Bled,article_in_package,/hotels/europe/si/Bled.html
 Slovenia,SI,Bohinj,history_pending,/hotels/europe/si/Bohinj.html
 Slovenia,SI,Bohinjska Bistrica,history_pending,/hotels/europe/si/Bohinjska%20Bistrica.html
 Slovenia,SI,Bovec,history_pending,/hotels/europe/si/Bovec.html
 Slovenia,SI,Bošamarin,history_pending,/hotels/europe/si/Bo%C5%A1amarin.html
 Slovenia,SI,Brda,history_pending,/hotels/europe/si/Brda.html
 Slovenia,SI,Brezice,history_pending,/hotels/europe/si/Brezice.html
-Slovenia,SI,Celje,history_pending,/hotels/europe/si/Celje.html
+Slovenia,SI,Celje,article_in_package,/hotels/europe/si/Celje.html
 Slovenia,SI,Cerklje na Gorenjskem,history_pending,/hotels/europe/si/Cerklje%20na%20Gorenjskem.html
 Slovenia,SI,Cerkno,history_pending,/hotels/europe/si/Cerkno.html
 Slovenia,SI,Divaca,history_pending,/hotels/europe/si/Divaca.html
@@ -33366,7 +33366,7 @@ Slovenia,SI,Jezersko,history_pending,/hotels/europe/si/Jezersko.html
 Slovenia,SI,Kamnik,history_pending,/hotels/europe/si/Kamnik.html
 Slovenia,SI,Kobarid,history_pending,/hotels/europe/si/Kobarid.html
 Slovenia,SI,Kocevje,history_pending,/hotels/europe/si/Kocevje.html
-Slovenia,SI,Koper,history_pending,/hotels/europe/si/Koper.html
+Slovenia,SI,Koper,article_in_package,/hotels/europe/si/Koper.html
 Slovenia,SI,Kozina,history_pending,/hotels/europe/si/Kozina.html
 Slovenia,SI,Kranj,history_pending,/hotels/europe/si/Kranj.html
 Slovenia,SI,Kranjska Gora,history_pending,/hotels/europe/si/Kranjska%20Gora.html
@@ -33374,14 +33374,14 @@ Slovenia,SI,Lasko,history_pending,/hotels/europe/si/Lasko.html
 Slovenia,SI,Lendava,history_pending,/hotels/europe/si/Lendava.html
 Slovenia,SI,Lendavske Gorice,history_pending,/hotels/europe/si/Lendavske%20Gorice.html
 Slovenia,SI,Lesce,history_pending,/hotels/europe/si/Lesce.html
-Slovenia,SI,Ljubljana,history_pending,/hotels/europe/si/Ljubljana.html
+Slovenia,SI,Ljubljana,article_in_package,/hotels/europe/si/Ljubljana.html
 Slovenia,SI,Ljubno ob Savinji,history_pending,/hotels/europe/si/Ljubno%20ob%20Savinji.html
 Slovenia,SI,Ljutomer,history_pending,/hotels/europe/si/Ljutomer.html
 Slovenia,SI,Log pod Mangartom,history_pending,/hotels/europe/si/Log%20pod%20Mangartom.html
 Slovenia,SI,Logatec,history_pending,/hotels/europe/si/Logatec.html
 Slovenia,SI,Lucija,history_pending,/hotels/europe/si/Lucija.html
 Slovenia,SI,Mala Nedelja,history_pending,/hotels/europe/si/Mala%20Nedelja.html
-Slovenia,SI,Maribor,history_pending,/hotels/europe/si/Maribor.html
+Slovenia,SI,Maribor,article_in_package,/hotels/europe/si/Maribor.html
 Slovenia,SI,Medvode,history_pending,/hotels/europe/si/Medvode.html
 Slovenia,SI,Menges,history_pending,/hotels/europe/si/Menges.html
 Slovenia,SI,Moravske Toplice,history_pending,/hotels/europe/si/Moravske%20Toplice.html
@@ -33391,15 +33391,15 @@ Slovenia,SI,Naklo,history_pending,/hotels/europe/si/Naklo.html
 Slovenia,SI,Nova Gorica,history_pending,/hotels/europe/si/Nova%20Gorica.html
 Slovenia,SI,Novo Mesto,history_pending,/hotels/europe/si/Novo%20Mesto.html
 Slovenia,SI,Osilnica,history_pending,/hotels/europe/si/Osilnica.html
-Slovenia,SI,Piran,history_pending,/hotels/europe/si/Piran.html
+Slovenia,SI,Piran,article_in_package,/hotels/europe/si/Piran.html
 Slovenia,SI,Podčetrtek,history_pending,/hotels/europe/si/Pod%C4%8Detrtek.html
 Slovenia,SI,Poljane nad Skofjo Loko,history_pending,/hotels/europe/si/Poljane%20nad%20Skofjo%20Loko.html
 Slovenia,SI,Portoroz,history_pending,/hotels/europe/si/Portoroz.html
-Slovenia,SI,Postojna,history_pending,/hotels/europe/si/Postojna.html
+Slovenia,SI,Postojna,article_in_package,/hotels/europe/si/Postojna.html
 Slovenia,SI,Prebold,history_pending,/hotels/europe/si/Prebold.html
 Slovenia,SI,Preddvor,history_pending,/hotels/europe/si/Preddvor.html
 Slovenia,SI,Prevalje,history_pending,/hotels/europe/si/Prevalje.html
-Slovenia,SI,Ptuj,history_pending,/hotels/europe/si/Ptuj.html
+Slovenia,SI,Ptuj,article_in_package,/hotels/europe/si/Ptuj.html
 Slovenia,SI,Radenci,history_pending,/hotels/europe/si/Radenci.html
 Slovenia,SI,Radovljica,history_pending,/hotels/europe/si/Radovljica.html
 Slovenia,SI,Rakitna,history_pending,/hotels/europe/si/Rakitna.html
@@ -33409,7 +33409,7 @@ Slovenia,SI,Rogaska Slatina,history_pending,/hotels/europe/si/Rogaska%20Slatina.
 Slovenia,SI,Sempeter pri Gorici,history_pending,/hotels/europe/si/Sempeter%20pri%20Gorici.html
 Slovenia,SI,Sentjanz pri Dravogradu,history_pending,/hotels/europe/si/Sentjanz%20pri%20Dravogradu.html
 Slovenia,SI,Sezana,history_pending,/hotels/europe/si/Sezana.html
-Slovenia,SI,Skofja Loka,history_pending,/hotels/europe/si/Skofja%20Loka.html
+Slovenia,SI,Skofja Loka,article_in_package,/hotels/europe/si/Skofja%20Loka.html
 Slovenia,SI,Slovenj Gradec,history_pending,/hotels/europe/si/Slovenj%20Gradec.html
 Slovenia,SI,Slovenska Bistrica,history_pending,/hotels/europe/si/Slovenska%20Bistrica.html
 Slovenia,SI,Smarjeske Toplice,history_pending,/hotels/europe/si/Smarjeske%20Toplice.html

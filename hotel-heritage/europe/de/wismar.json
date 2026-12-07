@@ -1,0 +1,107 @@
+{
+  "heading": "Wismar",
+  "historyTitle": "A Hanseatic harbour and a Swedish seat of government",
+  "seoTitle": "Wismar — A Hanseatic harbour and a Swedish seat of government",
+  "focus": "A Hanseatic harbour and a Swedish seat of government",
+  "summary": "Follow Wismar from its medieval harbour basin to the market square, Renaissance civic architecture and institutions of the Swedish period.",
+  "history": [
+    "Follow Wismar from its medieval harbour basin to the market square, Renaissance civic architecture and institutions of the Swedish period."
+  ],
+  "chapters": [
+    {
+      "id": "section-1",
+      "title": "The basin at the end of the streets",
+      "text": "Wismar was founded in the thirteenth century and developed into a significant Hanseatic centre. Its medieval harbour basin still provides a point of orientation. Follow the route from the water into the town and notice where open quays give way to building frontages. The relationship between the harbour and street plan shows how close commerce and domestic life could be.",
+      "more": []
+    },
+    {
+      "id": "section-2",
+      "title": "Brick churches and a Renaissance court",
+      "text": "Wismar is part of the Baltic tradition of monumental brick church building. Near the church quarter, the Fürstenhof adds a different layer. The city dates construction of its Renaissance New House to 1553–55. A walk between the churches and the court shows how later patrons gave older quarters new institutions and building forms.",
+      "more": []
+    },
+    {
+      "id": "section-3",
+      "title": "A public structure for the water supply",
+      "text": "The Wasserkunst in the marketplace is recorded in the municipal chronology from 1580. Its position makes the public importance of water supply easy to understand. The marketplace held infrastructure alongside exchange and civic activity. Continue towards the Schabbellhaus near the Schweinsbrücke to see another building project recorded for the same century.",
+      "more": []
+    },
+    {
+      "id": "section-4",
+      "title": "The Swedish tribunal",
+      "text": "The settlement of 1648 assigned Wismar to Sweden. In 1653 a royal Swedish tribunal took up residence in the Fürstenhof. An existing ducal complex thus gained a new place in the government of the Swedish territories in Germany. This succession of uses makes the court a particularly good stop for understanding what changed when power over the port changed hands.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "How to visit the sites",
+    "text": "Walk from the old harbour to the market and continue towards the churches and Fürstenhof. Use stops at the Wasserkunst and Schabbellhaus to connect several centuries of building."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "A central base puts the market and church quarter close together. Allow time to return to the harbour at a different hour."
+  },
+  "sources": [
+    [
+      "UNESCO · Historic Centres of Stralsund and Wismar",
+      "https://whc.unesco.org/en/list/1067/"
+    ],
+    [
+      "City of Wismar · Municipal chronology",
+      "https://www.wismar.de/Leben-in-Wismar/Kultur-Geschichte/Stadtgeschichte/Chronik/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Historic Centres of Stralsund and Wismar",
+      "url": "https://whc.unesco.org/en/list/1067/"
+    },
+    {
+      "section": "chapter-0",
+      "label": "City of Wismar · Municipal chronology",
+      "url": "https://www.wismar.de/Leben-in-Wismar/Kultur-Geschichte/Stadtgeschichte/Chronik/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Historic Centres of Stralsund and Wismar",
+      "url": "https://whc.unesco.org/en/list/1067/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "City of Wismar · Municipal chronology",
+      "url": "https://www.wismar.de/Leben-in-Wismar/Kultur-Geschichte/Stadtgeschichte/Chronik/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Historic Centres of Stralsund and Wismar",
+      "url": "https://whc.unesco.org/en/list/1067/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "City of Wismar · Municipal chronology",
+      "url": "https://www.wismar.de/Leben-in-Wismar/Kultur-Geschichte/Stadtgeschichte/Chronik/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "UNESCO · Historic Centres of Stralsund and Wismar",
+      "url": "https://whc.unesco.org/en/list/1067/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "City of Wismar · Municipal chronology",
+      "url": "https://www.wismar.de/Leben-in-Wismar/Kultur-Geschichte/Stadtgeschichte/Chronik/"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/wismar-wasserkunst-market/",
+      "label": "The Wasserkunst and the practical history of Wismar’s market"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/wismar-furstenhof-swedish-tribunal/",
+      "label": "From ducal residence to Swedish tribunal at the Fürstenhof"
+    }
+  ],
+  "city": "Wismar"
+}

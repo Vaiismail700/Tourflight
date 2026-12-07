@@ -1,0 +1,21 @@
+{
+  "base": "Tourflight_Checkpoint_26.zip",
+  "total_city_guides": 224,
+  "new_city_guides": 3,
+  "new_features": 7,
+  "city_guides_completed_since_checkpoint_07": 44,
+  "city_guides_remaining": 956,
+  "verified_routes": [
+    "/hotels/europe/hu/Debrecen.html",
+    "/hotels/europe/hu/Kecskem%C3%A9t.html",
+    "/hotels/europe/hu/Veszprem.html",
+    "/hotels/history/debrecen-kossuth-1849/",
+    "/hotels/history/debrecen-reformed-college-library/",
+    "/hotels/history/kecskemet-cifra-palace-majolica/",
+    "/hotels/history/kecskemet-town-hall-design/",
+    "/hotels/history/kecskemet-two-art-nouveau-facades/",
+    "/hotels/history/veszprem-fire-tower/",
+    "/hotels/history/veszprem-heroes-gate/"
+  ],
+  "legacy_rights_review": "Pending"
+}

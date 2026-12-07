@@ -1,0 +1,73 @@
+{
+  "heading": "Pula",
+  "historyTitle": "The Roman Arena and the city on the hill",
+  "focus": "The Roman Arena and the city on the hill",
+  "seoTitle": "Pula · The Roman Arena and the city on the hill",
+  "summary": "Walk from Pula’s amphitheatre into the historic core to see how later buildings occupied the setting of Roman Pola.",
+  "history": [
+    "Walk from Pula’s amphitheatre into the historic core to see how later buildings occupied the setting of Roman Pola."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "A large venue outside the Roman city",
+      "text": "The Arena was built in the first century, when Pula was a Roman colony. The museum places it outside the former city walls. Start with the outer circuit to gauge how much ground the amphitheatre required. Then use the walk into the centre to think about the decisions involved in situating a venue of this size beside an existing town."
+    },
+    {
+      "id": "part-2",
+      "title": "Read the arena from the edge inward",
+      "text": "The term arena derives from the sand that covered the central area. From an authorised viewpoint, compare the clear central space with the areas set aside for spectators. The two functions produce different areas within the same building, which become clear after taking in its exterior outline."
+    },
+    {
+      "id": "part-3",
+      "title": "Later landmarks beyond the arena",
+      "text": "The building of the Archaeological Museum was designed in 1890 for a German-language school. It stands within the former Roman walls on the slope below a seventeenth-century Venetian fortress. View the slope and neighbouring streets to connect those later periods to the ancient city. Consult the operator for the current museum status."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Visit the Arena and follow a public route into the old core. Verify the museum’s current opening status independently."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Archaeological Museum of Istria · Amphitheatre",
+      "url": "https://www.ami-pula.hr/en/locations/amphitheater/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Archaeological Museum of Istria · Amphitheatre",
+      "url": "https://www.ami-pula.hr/en/locations/amphitheater/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Archaeological Museum of Istria · Museum site and city context",
+      "url": "https://www.ami-pula.hr/en/locations/archaeological-museum-of-istria/"
+    },
+    {
+      "section": "walk",
+      "label": "Why Pula’s amphitheatre stood outside the walls",
+      "url": "/hotels/history/pula-arena-outside-the-walls/"
+    },
+    {
+      "section": "walk",
+      "label": "Roman ground, a Venetian fortress and a nineteenth-century school",
+      "url": "/hotels/history/pula-museum-slope-and-fortress/"
+    }
+  ],
+  "city": "Pula",
+  "sources": [
+    [
+      "Archaeological Museum of Istria · Amphitheatre",
+      "https://www.ami-pula.hr/en/locations/amphitheater/"
+    ],
+    [
+      "Archaeological Museum of Istria · Museum site and city context",
+      "https://www.ami-pula.hr/en/locations/archaeological-museum-of-istria/"
+    ]
+  ]
+}

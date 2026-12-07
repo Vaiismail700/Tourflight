@@ -1,0 +1,79 @@
+{
+  "heading": "Würzburg",
+  "historyTitle": "A prince-bishop’s palace and the rooms that survived 1945",
+  "seoTitle": "Würzburg — A prince-bishop’s palace and the rooms that survived 1945",
+  "focus": "A prince-bishop’s palace and the rooms that survived 1945",
+  "summary": "Follow the Würzburg Residence from Balthasar Neumann’s design to the wartime survival of its vaulted state rooms.",
+  "history": [
+    "Follow the Würzburg Residence from Balthasar Neumann’s design to the wartime survival of its vaulted state rooms."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Building a seat of court government",
+      "text": "Prince-Bishop Johann Philipp Franz von Schönborn commissioned the Residence from Balthasar Neumann. The main shell went up between 1720 and 1744, but the palace took much longer to finish. The building makes the unusual office of prince-bishop visible at a scale beyond a church or a private house. Its halls and apartments provided different settings for governing, receiving guests and living within the court."
+    },
+    {
+      "id": "part-2",
+      "title": "A route arranged around arrival",
+      "text": "The vestibule, staircase, White Hall and Imperial Hall form a sequence. Take note of the transitions between them rather than treating each room as an independent gallery. The staircase gives the arriving visitor a changing view of its ceiling, while the hall at the end of the route offers a setting for ceremony. Tiepolo’s frescoes belong to the design of these spaces and make the position of the viewer matter."
+    },
+    {
+      "id": "part-3",
+      "title": "Fire damage and architectural survival",
+      "text": "Fire devastated the palace in 1945. The main vaulted rooms held, while floors and ceilings in the Imperial Apartments beside the Imperial Hall were destroyed. The different outcomes inside one building give the story a more precise scale than a general account of the palace’s survival. Compare how the operator describes the preserved rooms and the areas that required reconstruction."
+    },
+    {
+      "id": "part-4",
+      "title": "The courtyard and the garden",
+      "text": "Leave time to walk outside after following the state rooms. The Court Garden gives a different view of the palace’s extent and makes it easier to place the Garden Hall within the whole building. If you have time for only one indoor route, choose the state rooms and use the garden to see the relationship between the palace and its grounds."
+    }
+  ],
+  "walk": {
+    "title": "Planning your visit",
+    "text": "Begin at the Residence, give the interior its own slot and use the Court Garden to finish the visit outdoors."
+  },
+  "stay": {
+    "title": "Time for the site",
+    "text": "Check current access and keep time for an unhurried walk before or after your interior visit."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Bavarian Palace Administration · Würzburg Residence",
+      "url": "https://www.schloesser.bayern.de/englisch/palace/objects/wu_res.htm"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Bavarian Palace Administration · Würzburg Residence",
+      "url": "https://www.schloesser.bayern.de/englisch/palace/objects/wu_res.htm"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Bavarian Palace Administration · Würzburg Residence",
+      "url": "https://www.schloesser.bayern.de/englisch/palace/objects/wu_res.htm"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Bavarian Palace Administration · Würzburg Residence",
+      "url": "https://www.schloesser.bayern.de/englisch/palace/objects/wu_res.htm"
+    },
+    {
+      "section": "walk",
+      "label": "Looking at Tiepolo from the Würzburg staircase",
+      "url": "/hotels/history/wurzburg-staircase/"
+    },
+    {
+      "section": "walk",
+      "label": "What survived the 1945 fire at the Würzburg Residence",
+      "url": "/hotels/history/wurzburg-residence-fire/"
+    }
+  ],
+  "city": "Würzburg",
+  "sources": [
+    [
+      "Bavarian Palace Administration · Würzburg Residence",
+      "https://www.schloesser.bayern.de/englisch/palace/objects/wu_res.htm"
+    ]
+  ]
+}

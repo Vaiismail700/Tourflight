@@ -1,0 +1,73 @@
+{
+  "heading": "Krems an der Donau",
+  "historyTitle": "Two historic districts at the eastern end of the Wachau",
+  "focus": "Two historic districts at the eastern end of the Wachau",
+  "seoTitle": "Krems an der Donau · Two historic districts at the eastern end of the Wachau",
+  "summary": "Explore Krems and Stein through the Danube landscape, historic streets and the museums of the Art Mile.",
+  "history": [
+    "Explore Krems and Stein through the Danube landscape, historic streets and the museums of the Art Mile."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "The river and the cultivated valley",
+      "text": "Krems is at the eastern end of the UNESCO-listed stretch of the Danube. Vineyards and apricot cultivation are part of the landscape’s historical development. Begin by looking at the river setting alongside the built areas. The heritage designation includes agricultural ground and settlements because their development can be read together."
+    },
+    {
+      "id": "part-2",
+      "title": "Krems and Stein at walking pace",
+      "text": "The historic districts of Krems and Stein sit close enough for a visitor to compare them on foot. Allow time for side streets and courtyards instead of making the route a direct walk between museums. The layout and scale of the streets provide a record of everyday life that complements the better-known river views."
+    },
+    {
+      "id": "part-3",
+      "title": "The Art Mile and present-day culture",
+      "text": "The Art Mile places modern architecture and exhibitions in the company of historic streets. Museumsplatz groups several institutions, including the Landesgalerie Niederösterreich. Choose one collection for an indoor visit and use the time outside to see how its building meets the surrounding town. The itinerary joins two kinds of heritage experience within a short walking distance."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Walk through both historic districts and choose a museum at Museumsplatz. Check exhibition and ticket information individually."
+  },
+  "stay": {
+    "title": "Allowing time",
+    "text": "Check interior access with the operator and leave time for the outdoor route between stops."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Wachau Cultural Landscape",
+      "url": "https://whc.unesco.org/en/list/970/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Kunstmeile Krems · Visiting Krems",
+      "url": "https://www.kunstmeile.at/en/visiting-krems"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Kunstmeile Krems · Visiting Krems",
+      "url": "https://www.kunstmeile.at/en/visiting-krems"
+    },
+    {
+      "section": "walk",
+      "label": "Walking between Stein’s old streets and the Art Mile",
+      "url": "/hotels/history/krems-stein-and-art-mile/"
+    },
+    {
+      "section": "walk",
+      "label": "Reading the vineyards from the Danube near Krems",
+      "url": "/hotels/history/krems-wachau-vineyards/"
+    }
+  ],
+  "city": "Krems an der Donau",
+  "sources": [
+    [
+      "UNESCO · Wachau Cultural Landscape",
+      "https://whc.unesco.org/en/list/970/"
+    ],
+    [
+      "Kunstmeile Krems · Visiting Krems",
+      "https://www.kunstmeile.at/en/visiting-krems"
+    ]
+  ]
+}

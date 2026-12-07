@@ -1,0 +1,74 @@
+{
+  "heading": "Ljubljana",
+  "historyTitle": "Reading Ljubljana through Plečnik’s public routes",
+  "focus": "Reading Ljubljana through Plečnik’s public routes",
+  "seoTitle": "Ljubljana · Reading Ljubljana through Plečnik’s public routes",
+  "summary": "Follow the Ljubljanica embankments, Vegova Street and Trnovo Bridge to see how public places fit together on foot.",
+  "history": [
+    "Follow the Ljubljanica embankments, Vegova Street and Trnovo Bridge to see how public places fit together on foot."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Start with the river",
+      "text": "The UNESCO property includes a promenade along the Ljubljanica and its bridges. Begin at water level where accessible and notice which crossings draw people off the embankment. Looking in both directions before crossing helps show how the river can function as a longer route as well as a boundary between neighbouring streets."
+    },
+    {
+      "id": "part-2",
+      "title": "Turn inland at Vegova Street",
+      "text": "The green promenade along Vegova Street is a separately identified part of the same property. The walk inland offers a contrast with the river’s linear openness. Compare the points at which a passerby can stop, turn or enter a side street. These decisions shape how a promenade works over the course of an ordinary day."
+    },
+    {
+      "id": "part-3",
+      "title": "Explore a bridge away from the busiest stretch",
+      "text": "Give Trnovo Bridge a separate visit and look at where its approaches begin. A crossing works through the streets on either side as well as through the span itself. The map also identifies Roman walls in Mirje among the works included. Plan enough time to understand each location in its own setting."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Use the UNESCO component map to link the river and Vegova Street, with a separate extension to Trnovo."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Works of Jože Plečnik in Ljubljana",
+      "url": "https://whc.unesco.org/en/list/1643/maps/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Works of Jože Plečnik in Ljubljana",
+      "url": "https://whc.unesco.org/en/list/1643/maps/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Works of Jože Plečnik in Ljubljana",
+      "url": "https://whc.unesco.org/en/list/1643/maps/"
+    },
+    {
+      "section": "walk",
+      "label": "What a river crossing does to a Ljubljana walk",
+      "url": "/hotels/history/ljubljana-plecnik-embankments/"
+    },
+    {
+      "section": "walk",
+      "label": "From the Ljubljanica to the Vegova Street promenade",
+      "url": "/hotels/history/ljubljana-vegova-promenade/"
+    },
+    {
+      "section": "walk",
+      "label": "Reading Trnovo Bridge from both approaches",
+      "url": "/hotels/history/ljubljana-trnovo-bridge/"
+    }
+  ],
+  "city": "Ljubljana",
+  "sources": [
+    [
+      "UNESCO · Works of Jože Plečnik in Ljubljana",
+      "https://whc.unesco.org/en/list/1643/maps/"
+    ]
+  ]
+}

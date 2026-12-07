@@ -1,0 +1,74 @@
+{
+  "heading": "Mostar",
+  "historyTitle": "The Old Bridge and a town on both banks of the Neretva",
+  "focus": "The Old Bridge and a town on both banks of the Neretva",
+  "seoTitle": "Mostar · The Old Bridge and a town on both banks of the Neretva",
+  "summary": "Read Mostar through the construction of Stari Most, its destruction and the international reconstruction effort.",
+  "history": [
+    "Read Mostar through the construction of Stari Most, its destruction and the international reconstruction effort."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "A crossing built in 1566",
+      "text": "Mimar Hajruddin built Stari Most in 1566. Its arch crossed the Neretva between fortified towers. Start with a public view from the bank to see how the height and curve of the crossing fit between the river edges. The bridge gave the two banks a durable connection and helped the town develop."
+    },
+    {
+      "id": "part-2",
+      "title": "What a crossing changes on foot",
+      "text": "Approach the bridge through the streets and compare the views before and after crossing. The arch is a major part of the city’s appearance, but the direction of movement matters just as much. Crossing makes it possible to see the shops and streets as parts of a town that developed around a meeting point."
+    },
+    {
+      "id": "part-3",
+      "title": "Destruction and reconstruction",
+      "text": "The bridge was destroyed in 1993. UNESCO helped organise an international committee for the reconstruction of the bridge and old town. Read that account alongside the sixteenth-century construction history. It explains why the bridge seen today is also a record of the decision to restore a damaged public connection."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "View the bridge from the banks before crossing. Use lawful public paths and allow room for others on the bridge."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Stari Most, the Old Bridge of Mostar",
+      "url": "https://whc.unesco.org/en/activities/349/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Stari Most, the Old Bridge of Mostar",
+      "url": "https://whc.unesco.org/en/activities/349/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Stari Most, the Old Bridge of Mostar",
+      "url": "https://whc.unesco.org/en/activities/349/"
+    },
+    {
+      "section": "walk",
+      "label": "Reading the curve of Stari Most from the riverbank",
+      "url": "/hotels/history/mostar-stari-most-arch/"
+    },
+    {
+      "section": "walk",
+      "label": "What the reconstruction of Stari Most restored",
+      "url": "/hotels/history/mostar-bridge-reconstruction/"
+    },
+    {
+      "section": "walk",
+      "label": "A short walk on both sides of the Neretva",
+      "url": "/hotels/history/mostar-two-banks-walk/"
+    }
+  ],
+  "city": "Mostar",
+  "sources": [
+    [
+      "UNESCO · Stari Most, the Old Bridge of Mostar",
+      "https://whc.unesco.org/en/activities/349/"
+    ]
+  ]
+}

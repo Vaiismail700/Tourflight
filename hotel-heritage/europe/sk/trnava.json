@@ -1,0 +1,69 @@
+{
+  "heading": "Trnava",
+  "historyTitle": "A royal town becomes a centre of learning and worship",
+  "focus": "A royal town becomes a centre of learning and worship",
+  "seoTitle": "Trnava · A royal town becomes a centre of learning and worship",
+  "summary": "Explore Trnava from its surviving walls and town tower to the buildings of its historic university.",
+  "history": [
+    "Explore Trnava from its surviving walls and town tower to the buildings of its historic university."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Begin with the fortified town",
+      "text": "Trnava became a free royal town in 1238. Surviving portions of the medieval defences give a way to picture its historical extent. Start at a public stretch of wall and then follow the streets towards the centre. The change from a strong boundary to a network of streets puts the scale of the early town in view."
+    },
+    {
+      "id": "part-2",
+      "title": "A tower over the civic centre",
+      "text": "The town tower dates from 1574. Its height gives visitors an opportunity to see the relationship between the old streets and surviving defences. After studying the town from the ground, identify landmarks you have already passed. A familiar route becomes a way to read the plan from above."
+    },
+    {
+      "id": "part-3",
+      "title": "Learning and worship in the Baroque city",
+      "text": "Trnava housed a university from 1635 to 1777. The associated buildings and the church of St John the Baptist add an institutional story to the skyline. Compare this precinct with St Nicholas’ Church or the Franciscan church of St James. A route between them shows how a concentration of religious buildings could reflect different communities and uses over time."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Pair a walk beside the walls with the town tower and university precinct. Check access to church interiors around services."
+  },
+  "stay": {
+    "title": "Allowing time",
+    "text": "Check interior access with the operator and leave time for the outdoor route between stops."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Piešťany Information Centre · Town of Trnava",
+      "url": "https://www.pic-piestany.sk/en/town-of-piestany/monuments/details/?tx_kioscosmotron_pi1%5Bdetail%5D=0100292"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Piešťany Information Centre · Town of Trnava",
+      "url": "https://www.pic-piestany.sk/en/town-of-piestany/monuments/details/?tx_kioscosmotron_pi1%5Bdetail%5D=0100292"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Piešťany Information Centre · Town of Trnava",
+      "url": "https://www.pic-piestany.sk/en/town-of-piestany/monuments/details/?tx_kioscosmotron_pi1%5Bdetail%5D=0100292"
+    },
+    {
+      "section": "walk",
+      "label": "What to look for from Trnava’s town tower",
+      "url": "/hotels/history/trnava-town-tower/"
+    },
+    {
+      "section": "walk",
+      "label": "The university and church buildings of historic Trnava",
+      "url": "/hotels/history/trnava-university-quarter/"
+    }
+  ],
+  "city": "Trnava",
+  "sources": [
+    [
+      "Piešťany Information Centre · Town of Trnava",
+      "https://www.pic-piestany.sk/en/town-of-piestany/monuments/details/?tx_kioscosmotron_pi1%5Bdetail%5D=0100292"
+    ]
+  ]
+}

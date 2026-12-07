@@ -1,0 +1,69 @@
+{
+  "heading": "Tata",
+  "historyTitle": "A royal castle on the shore of the Old Lake",
+  "focus": "A royal castle on the shore of the Old Lake",
+  "seoTitle": "Tata · A royal castle on the shore of the Old Lake",
+  "summary": "Read Tata Castle through medieval building, Renaissance use and later changes visible at the lake.",
+  "history": [
+    "Read Tata Castle through medieval building, Renaissance use and later changes visible at the lake."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "A castle beside water",
+      "text": "Sigismund of Luxembourg had Tata Castle built between 1397 and 1409. Its position at the Old Lake is visible from public shoreside approaches. Take time to look at the building before visiting it. The view helps connect its defensive purpose with the practical boundary made by water."
+    },
+    {
+      "id": "part-2",
+      "title": "A royal summer residence",
+      "text": "Matthias Corvinus later transformed the castle into a Renaissance summer residence. That change required the existing site to accommodate a royal household with different needs from those of an earlier defensive project. Consider the appeal of the lake setting as well as the older fortifications."
+    },
+    {
+      "id": "part-3",
+      "title": "War, rebuilding and a museum",
+      "text": "The structure bears traces of Ottoman wars and later Esterházy work. It has housed the Kuny Domokos Museum since 1954. The museum and the archive’s records of archaeological work give two ways to investigate what survived and what was uncovered or restored later."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Approach the castle from the lake and check the museum’s current access before planning an interior visit."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Hungarian National Digital Archive · Tata Castle",
+      "url": "https://mandadb.hu/tetel/943135/Tatai_var"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Hungarian National Digital Archive · Tata Castle",
+      "url": "https://mandadb.hu/tetel/943135/Tatai_var"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Hungarian National Digital Archive · Tata Castle",
+      "url": "https://mandadb.hu/tetel/943135/Tatai_var"
+    },
+    {
+      "section": "walk",
+      "label": "The castle of Sigismund and the residence of Matthias",
+      "url": "/hotels/history/tata-castle-sigismund-matthias/"
+    },
+    {
+      "section": "walk",
+      "label": "What excavation and restoration reveal at Tata Castle",
+      "url": "/hotels/history/tata-castle-archaeology/"
+    }
+  ],
+  "city": "Tata",
+  "sources": [
+    [
+      "Hungarian National Digital Archive · Tata Castle",
+      "https://mandadb.hu/tetel/943135/Tatai_var"
+    ]
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "heading": "Graz",
+  "historyTitle": "A Habsburg city and a palace designed as a cosmos",
+  "focus": "A Habsburg city and a palace designed as a cosmos",
+  "seoTitle": "Graz · A Habsburg city and a palace designed as a cosmos",
+  "summary": "Link Graz’s historic streets with the aristocratic residence at Eggenberg.",
+  "history": [
+    "Link Graz’s historic streets with the aristocratic residence at Eggenberg."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Several periods in the same streets",
+      "text": "The historic centre of Graz reflects successive periods from the Middle Ages to the eighteenth century. Its buildings register civic uses as well as the influence of Habsburg rulers and powerful families. Follow a route that takes you through open squares and narrower streets. A view across a square helps compare façades, while a passage or side street reveals where the buildings fit into the longer urban layout."
+    },
+    {
+      "id": "part-2",
+      "title": "An aristocratic residence outside the centre",
+      "text": "Hans Ulrich von Eggenberg chose to build a new residence in 1625 on the site of an earlier family seat. This tied a new architectural project to a place already associated with the household. See the palace after walking in the centre and consider what changes when a single family can shape a group of rooms and approaches around its own ambitions."
+    },
+    {
+      "id": "part-3",
+      "title": "Political ideas in the interiors",
+      "text": "The museum interprets Eggenberg as a residence which uses architectural and decorative elements to evoke a cosmological order. The Planetary Room is a place to examine that connection. Begin with the layout and direction of the room, then consider how imagery adds another level of meaning to a space used to represent the family."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Walk the historic centre first and allow a separate museum visit to Schloss Eggenberg."
+  },
+  "stay": {
+    "title": "Allowing time",
+    "text": "Check interior access with the operator and leave time for the outdoor route between stops."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Historic Centre of Graz and Schloss Eggenberg",
+      "url": "https://whc.unesco.org/en/list/931/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Universalmuseum Joanneum · Princely Residence",
+      "url": "https://www.museum-joanneum.at/en/palace-and-gardens-schloss-eggenberg/discover/princely-residence"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Universalmuseum Joanneum · Princely Residence",
+      "url": "https://www.museum-joanneum.at/en/palace-and-gardens-schloss-eggenberg/discover/princely-residence"
+    },
+    {
+      "section": "walk",
+      "label": "How to look at Eggenberg’s Planetary Room",
+      "url": "/hotels/history/graz-eggenberg-planetary-room/"
+    },
+    {
+      "section": "walk",
+      "label": "Two settings of power in Graz",
+      "url": "/hotels/history/graz-centre-and-eggenberg/"
+    }
+  ],
+  "city": "Graz",
+  "sources": [
+    [
+      "UNESCO · Historic Centre of Graz and Schloss Eggenberg",
+      "https://whc.unesco.org/en/list/931/"
+    ],
+    [
+      "Universalmuseum Joanneum · Princely Residence",
+      "https://www.museum-joanneum.at/en/palace-and-gardens-schloss-eggenberg/discover/princely-residence"
+    ]
+  ]
+}

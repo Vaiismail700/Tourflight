@@ -1,0 +1,31 @@
+{
+  "base": "Tourflight_Checkpoint_09.zip",
+  "total_city_guides": 188,
+  "new_city_guides": 3,
+  "new_features": 6,
+  "city_guides_completed_since_checkpoint_07": 8,
+  "city_guides_remaining": 992,
+  "verified_routes": [
+    "/hotels/europe/de/Bad%20Ems.html",
+    "/hotels/europe/de/Bad%20Kissingen.html",
+    "/hotels/europe/de/Baden-Baden.html",
+    "/hotels/history/bad-ems-imperial-wing/",
+    "/hotels/history/bad-ems-kesselbrunnen/",
+    "/hotels/history/bad-kissingen-regentenbau/",
+    "/hotels/history/bad-kissingen-wandelhalle/",
+    "/hotels/history/baden-baden-conversation-house/",
+    "/hotels/history/baden-baden-trinkhalle/"
+  ],
+  "matching_eight_word_sequences": {
+    "/hotels/europe/de/Bad%20Ems.html": 0,
+    "/hotels/history/bad-ems-kesselbrunnen/": 0,
+    "/hotels/history/bad-ems-imperial-wing/": 0,
+    "/hotels/europe/de/Bad%20Kissingen.html": 0,
+    "/hotels/history/bad-kissingen-wandelhalle/": 0,
+    "/hotels/history/bad-kissingen-regentenbau/": 0,
+    "/hotels/europe/de/Baden-Baden.html": 0,
+    "/hotels/history/baden-baden-trinkhalle/": 0,
+    "/hotels/history/baden-baden-conversation-house/": 0
+  },
+  "legacy_rights_review": "Pending"
+}

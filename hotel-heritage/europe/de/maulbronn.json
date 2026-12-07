@@ -1,0 +1,79 @@
+{
+  "heading": "Maulbronn",
+  "historyTitle": "A Cistercian precinct and its working landscape",
+  "seoTitle": "Maulbronn — A Cistercian precinct and its working landscape",
+  "focus": "A Cistercian precinct and its working landscape",
+  "summary": "Explore Maulbronn through medieval church architecture, enclosed living spaces and the waterworks of the Salzach valley.",
+  "history": [
+    "Explore Maulbronn through medieval church architecture, enclosed living spaces and the waterworks of the Salzach valley."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Why the whole precinct matters",
+      "text": "The Cistercians founded Maulbronn in 1147. Buildings added from the twelfth to the sixteenth century survived within a walled precinct. Begin in the open spaces between buildings and look at how the walls organise movement. That layout makes it easier to picture the monastery as a community that needed places for worship, food, circulation and work throughout the day."
+    },
+    {
+      "id": "part-2",
+      "title": "The church and the transition to Gothic",
+      "text": "The church is known for work that reflects a transition towards Gothic architecture. Rather than trying to date each stone by sight, compare the proportions of entrances and interior spaces and ask where the site interpretation identifies the change. Maulbronn helps explain how building forms travelled between religious institutions in northern and central Europe."
+    },
+    {
+      "id": "part-3",
+      "title": "Infrastructure in the surrounding valley",
+      "text": "Channels, reservoirs and drains were part of a managed landscape around the complex. These features show the practical work required to make a monastery function in its valley. Look at the terrain before following an individual water feature. Differences in elevation explain why the network needs to be understood as connected elements rather than a list of ponds."
+    },
+    {
+      "id": "part-4",
+      "title": "Reading the surviving routes",
+      "text": "Give the cloister and church their own time inside the enclosure, then use a map to locate the outer landscape. A visit centred on one building leaves little room to see how indoor and outdoor spaces relied on one another. The difference is especially clear when you return to the enclosed precinct after seeing more of the valley."
+    }
+  ],
+  "walk": {
+    "title": "Planning your visit",
+    "text": "Start at the enclosed complex and use the heritage map to identify accessible routes through the wider landscape."
+  },
+  "stay": {
+    "title": "Time for the site",
+    "text": "Check current access and keep time for an unhurried walk before or after your interior visit."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Maulbronn Monastery Complex",
+      "url": "https://whc.unesco.org/en/list/546/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Maulbronn Monastery Complex",
+      "url": "https://whc.unesco.org/en/list/546/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Maulbronn Monastery Complex",
+      "url": "https://whc.unesco.org/en/list/546/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "UNESCO · Maulbronn Monastery Complex",
+      "url": "https://whc.unesco.org/en/list/546/"
+    },
+    {
+      "section": "walk",
+      "label": "How the cloister linked daily life at Maulbronn",
+      "url": "/hotels/history/maulbronn-cloister/"
+    },
+    {
+      "section": "walk",
+      "label": "Reservoirs and channels in Maulbronn’s monastic landscape",
+      "url": "/hotels/history/maulbronn-water-landscape/"
+    }
+  ],
+  "city": "Maulbronn",
+  "sources": [
+    [
+      "UNESCO · Maulbronn Monastery Complex",
+      "https://whc.unesco.org/en/list/546/"
+    ]
+  ]
+}

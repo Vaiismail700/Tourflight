@@ -1,0 +1,69 @@
+{
+  "heading": "Lednice",
+  "historyTitle": "A South Moravian estate designed across generations",
+  "focus": "A South Moravian estate designed across generations",
+  "seoTitle": "Lednice · A South Moravian estate designed across generations",
+  "summary": "Discover Lednice through its Liechtenstein residence and the wider landscape linking it to Valtice.",
+  "history": [
+    "Discover Lednice through its Liechtenstein residence and the wider landscape linking it to Valtice."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Two properties become the core of an estate",
+      "text": "The Liechtenstein family acquired Lednice in the mid-thirteenth century and held nearby Valtice by the end of the fourteenth. Together these properties became the centre of much larger holdings. That geographical relationship matters to a visit: the château at Lednice is one place within a landscape that developed across several settlements and over many generations."
+    },
+    {
+      "id": "part-2",
+      "title": "Architecture beside deliberately shaped countryside",
+      "text": "Between the seventeenth and twentieth centuries, the estate was transformed through architectural projects and landscape design. Neo-Gothic and classical building forms coexist within the wider area with Baroque work and grounds influenced by English landscape gardening. Explore an outdoor route close to the residence before travelling elsewhere, so the relationship between building and surroundings can be seen at walking speed."
+    },
+    {
+      "id": "part-3",
+      "title": "Read the park as part of the heritage",
+      "text": "Water, open ground and groups of trees shape the way buildings appear as you move. A map gives the overall arrangement, but changing views explain why the grounds are worth visiting in their own right. Start with a shorter walk around Lednice and treat Valtice as a separate destination. This gives each residence and its landscape a clear place in the itinerary."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Set aside time for the grounds at Lednice and plan any trip to Valtice separately. Consult the current estate maps before setting out."
+  },
+  "stay": {
+    "title": "Allowing time",
+    "text": "Check interior access with the operator and leave time for the outdoor route between stops."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Lednice-Valtice Cultural Landscape",
+      "url": "https://whc.unesco.org/en/list/763/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Lednice-Valtice Cultural Landscape",
+      "url": "https://whc.unesco.org/en/list/763/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Lednice-Valtice Cultural Landscape",
+      "url": "https://whc.unesco.org/en/list/763/"
+    },
+    {
+      "section": "walk",
+      "label": "How to look at Lednice Château from its grounds",
+      "url": "/hotels/history/lednice-chateau-and-grounds/"
+    },
+    {
+      "section": "walk",
+      "label": "Why Lednice and Valtice share one heritage landscape",
+      "url": "/hotels/history/lednice-and-valtice-estate/"
+    }
+  ],
+  "city": "Lednice na Morave",
+  "sources": [
+    [
+      "UNESCO · Lednice-Valtice Cultural Landscape",
+      "https://whc.unesco.org/en/list/763/"
+    ]
+  ]
+}

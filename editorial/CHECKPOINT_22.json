@@ -1,0 +1,17 @@
+{
+  "base": "Tourflight_Checkpoint_21.zip",
+  "total_city_guides": 212,
+  "new_city_guides": 2,
+  "new_features": 4,
+  "city_guides_completed_since_checkpoint_07": 32,
+  "city_guides_remaining": 968,
+  "verified_routes": [
+    "/hotels/europe/sk/Banska%20Stiavnica%20(Schemnitz).html",
+    "/hotels/europe/sk/Bardejov.html",
+    "/hotels/history/banska-stiavnica-old-new-castle/",
+    "/hotels/history/banska-stiavnica-tajchy/",
+    "/hotels/history/bardejov-jewish-quarter/",
+    "/hotels/history/bardejov-market-houses/"
+  ],
+  "legacy_rights_review": "Pending"
+}

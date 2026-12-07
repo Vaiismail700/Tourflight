@@ -1,0 +1,107 @@
+{
+  "heading": "Naumburg",
+  "historyTitle": "A cathedral of stone figures and a town of separate quarters",
+  "seoTitle": "Naumburg — A cathedral of stone figures and a town of separate quarters",
+  "focus": "A cathedral of stone figures and a town of separate quarters",
+  "summary": "Read Naumburg’s cathedral as a work of medieval sculpture and architecture, then continue to the market and the streets of the old burgher town.",
+  "history": [
+    "Read Naumburg’s cathedral as a work of medieval sculpture and architecture, then continue to the market and the streets of the old burgher town."
+  ],
+  "chapters": [
+    {
+      "id": "section-1",
+      "title": "A medieval building of several periods",
+      "text": "Cathedral construction began in 1028, and much of the building visible today dates from the thirteenth century. A Romanesque nave connects two Gothic choirs. The arrangement gives a visitor a way to see change in medieval design within one building. Begin outside to locate both ends before concentrating on their differing interiors.",
+      "more": []
+    },
+    {
+      "id": "section-2",
+      "title": "A workshop that thought across materials",
+      "text": "The west choir brings founder figures, coloured glass and the structure around them into a single composition. The Naumburg Master is the conventional name associated with the workshop that designed and executed this work. Look at how the figures are positioned rather than treating them as independent statues. Their expressions and clothing matter, as do the settings in which they appear.",
+      "more": []
+    },
+    {
+      "id": "section-3",
+      "title": "The market of the burgher town",
+      "text": "Leave the cathedral quarter and walk towards the market. The city visitor map identifies the fountain and the seventeenth-century Residence on the square. They place later building and civic life in view after the medieval concentration of the cathedral. The Marientor helps locate the boundary of the old burgher town.",
+      "more": []
+    },
+    {
+      "id": "section-4",
+      "title": "Jewish history and later cultural memory",
+      "text": "The visitor map identifies Jüdengasse as the street of a medieval Jewish residential quarter. Much of the building visible there dates to later centuries. That difference makes the map important for interpreting the street. The Nietzsche House in Weingarten offers a much later point of entry to the town’s cultural history.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "How to visit the sites",
+    "text": "Visit the cathedral first, then take a separate walk through the market area towards the Marientor and Weingarten."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "A base near the market works well for visits to both the cathedral quarter and the burgher town."
+  },
+  "sources": [
+    [
+      "UNESCO · Naumburg Cathedral",
+      "https://whc.unesco.org/en/list/1470/"
+    ],
+    [
+      "City of Naumburg · Visitor map and site descriptions",
+      "https://www.naumburg.de/de/datei/anzeigen/id/104192%2C1164/naumburg_stadtplanflyer_layout_englisch_02_2022_web.pdf"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Naumburg Cathedral",
+      "url": "https://whc.unesco.org/en/list/1470/"
+    },
+    {
+      "section": "chapter-0",
+      "label": "City of Naumburg · Visitor map and site descriptions",
+      "url": "https://www.naumburg.de/de/datei/anzeigen/id/104192%2C1164/naumburg_stadtplanflyer_layout_englisch_02_2022_web.pdf"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Naumburg Cathedral",
+      "url": "https://whc.unesco.org/en/list/1470/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "City of Naumburg · Visitor map and site descriptions",
+      "url": "https://www.naumburg.de/de/datei/anzeigen/id/104192%2C1164/naumburg_stadtplanflyer_layout_englisch_02_2022_web.pdf"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Naumburg Cathedral",
+      "url": "https://whc.unesco.org/en/list/1470/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "City of Naumburg · Visitor map and site descriptions",
+      "url": "https://www.naumburg.de/de/datei/anzeigen/id/104192%2C1164/naumburg_stadtplanflyer_layout_englisch_02_2022_web.pdf"
+    },
+    {
+      "section": "chapter-3",
+      "label": "UNESCO · Naumburg Cathedral",
+      "url": "https://whc.unesco.org/en/list/1470/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "City of Naumburg · Visitor map and site descriptions",
+      "url": "https://www.naumburg.de/de/datei/anzeigen/id/104192%2C1164/naumburg_stadtplanflyer_layout_englisch_02_2022_web.pdf"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/naumburg-west-choir/",
+      "label": "Uta and the other founder figures of Naumburg"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/naumburg-market-and-town-gate/",
+      "label": "Naumburg beyond the cathedral: the market and Marientor"
+    }
+  ],
+  "city": "Naumburg"
+}

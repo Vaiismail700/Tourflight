@@ -1,0 +1,69 @@
+{
+  "heading": "Steyr",
+  "historyTitle": "An iron town at the meeting of two rivers",
+  "focus": "An iron town at the meeting of two rivers",
+  "seoTitle": "Steyr · An iron town at the meeting of two rivers",
+  "summary": "Explore the confluence, the long market square and the workshop quarter of Steyr.",
+  "history": [
+    "Explore the confluence, the long market square and the workshop quarter of Steyr."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Start where the rivers meet",
+      "text": "The Steyr flows into the Enns below Schloss Lamberg. From the riverside, look at the height difference between the water and the castle site. The elevated position and the meeting of two routes make a useful starting point for understanding where the town first concentrated activity."
+    },
+    {
+      "id": "part-2",
+      "title": "Iron and the merchant streets",
+      "text": "Steyr’s prosperity was tied to iron. Stadtplatz preserves burgher houses from several periods, including the late Gothic Bummerlhaus, beside the Rococo town hall. Walk along the sloping square to see how the buildings share a street while preserving distinct façades. The mixture records repeated building and investment in a town shaped by trade."
+    },
+    {
+      "id": "part-3",
+      "title": "Find the working fabric by the water",
+      "text": "Steyrdorf and Wehrgraben preserve traces of canals and workshops. Compare the narrow water routes with the public space of Stadtplatz. The change helps give the merchants’ houses an industrial context. Begin the exploration from public paths, since residential buildings and former works retain different kinds of access today."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Start at the confluence, walk Stadtplatz and leave a separate window for the canal-side quarters."
+  },
+  "stay": {
+    "title": "Allowing time",
+    "text": "Check interior access with the operator and leave time for the outdoor route between stops."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Visit Steyr · Independent guide to the town and its history",
+      "url": "https://visitsteyr.com/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Steyr · Independent guide to the town and its history",
+      "url": "https://visitsteyr.com/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Steyr · Independent guide to the town and its history",
+      "url": "https://visitsteyr.com/"
+    },
+    {
+      "section": "walk",
+      "label": "The Bummerlhaus and the changing façades of Stadtplatz",
+      "url": "/hotels/history/steyr-stadtplatz-bummerlhaus/"
+    },
+    {
+      "section": "walk",
+      "label": "Water and work in Steyr’s Wehrgraben",
+      "url": "/hotels/history/steyr-wehrgraben-workshops/"
+    }
+  ],
+  "city": "Steyr",
+  "sources": [
+    [
+      "Visit Steyr · Independent guide to the town and its history",
+      "https://visitsteyr.com/"
+    ]
+  ]
+}

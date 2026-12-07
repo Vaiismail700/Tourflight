@@ -1,0 +1,69 @@
+{
+  "heading": "Zagreb",
+  "historyTitle": "Gradec from its royal charter to the Stone Gate",
+  "focus": "Gradec from its royal charter to the Stone Gate",
+  "seoTitle": "Zagreb · Gradec from its royal charter to the Stone Gate",
+  "summary": "Explore Zagreb’s Upper Town through its medieval boundary, the chapel in its surviving gateway and St Mark’s Square.",
+  "history": [
+    "Explore Zagreb’s Upper Town through its medieval boundary, the chapel in its surviving gateway and St Mark’s Square."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "A free town on a hill",
+      "text": "Béla IV granted Gradec the status of a free royal town in 1242. Look at the hill as part of the history of that privileged settlement. On the way up, note when the streets narrow and the view back towards the lower city changes. Then use the plan to place yourself inside the earlier fortified area."
+    },
+    {
+      "id": "part-2",
+      "title": "A gateway that acquired a chapel",
+      "text": "The Stone Gate is the surviving entrance of four former gates. The small Baroque chapel in the passage dates to 1760. Its use as a place of prayer gives the route a purpose beyond entering the town. Walk through quietly and allow room for people using the chapel."
+    },
+    {
+      "id": "part-3",
+      "title": "A square within the Upper Town",
+      "text": "St Mark’s Square was the main square of Gradec and remains associated with important events and public institutions. A walk from the gate to the square shows the difference between a concentrated point of entry and an open place of gathering. The two make a compact introduction to the historic setting."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Begin at the Stone Gate and continue to St Mark’s Square, respecting any restrictions around the chapel and public buildings."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Visit Croatia · Zagreb’s Upper Town",
+      "url": "https://www.visit-croatia.hr/en/history-and-culture"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Croatia · Zagreb’s Upper Town",
+      "url": "https://www.visit-croatia.hr/en/history-and-culture"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Croatia · Zagreb’s Upper Town",
+      "url": "https://www.visit-croatia.hr/en/history-and-culture"
+    },
+    {
+      "section": "walk",
+      "label": "A medieval entrance and a Baroque chapel in one passage",
+      "url": "/hotels/history/zagreb-stone-gate-chapel/"
+    },
+    {
+      "section": "walk",
+      "label": "From Gradec’s 1242 charter to St Mark’s Square",
+      "url": "/hotels/history/zagreb-gradec-charter-and-square/"
+    }
+  ],
+  "city": "Zagreb",
+  "sources": [
+    [
+      "Visit Croatia · Zagreb’s Upper Town",
+      "https://www.visit-croatia.hr/en/history-and-culture"
+    ]
+  ]
+}

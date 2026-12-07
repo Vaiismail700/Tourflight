@@ -1,0 +1,69 @@
+{
+  "heading": "Celje",
+  "historyTitle": "Trade routes below the castle of the Counts of Celje",
+  "focus": "Trade routes below the castle of the Counts of Celje",
+  "seoTitle": "Celje · Trade routes below the castle of the Counts of Celje",
+  "summary": "Explore the relationship between Celje’s river setting and the hilltop castle above the town.",
+  "history": [
+    "Explore the relationship between Celje’s river setting and the hilltop castle above the town."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "The place where routes met",
+      "text": "Celje grew at a confluence on a route linking northern and southern Europe. Start in the lower town and locate the direction of the rivers and the castle hill. The difference in elevation helps explain why settlement and regional movement could be watched from a fort above the streets."
+    },
+    {
+      "id": "part-2",
+      "title": "An early fort and a later dynasty",
+      "text": "The first foundations of the Old Castle date to the second half of the twelfth century. Its best-known occupants, the Counts of Celje, belong to the later political story of the site. Keep the foundation date apart from the dynasty’s history when reading the visitor interpretation. A long-lived stronghold could pass through several kinds of use and ownership."
+    },
+    {
+      "id": "part-3",
+      "title": "What the hill adds to a visit",
+      "text": "Walk to a permitted viewpoint where the town and surrounding terrain can be seen together. The view helps explain the castle’s broad field of observation. Back among the buildings, use exhibitions to place the names and legends associated with the counts within a documented history of the site."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Begin in the lower town and check the castle approach and local exhibition access before the climb."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Visit Celje · The Counts and their castle",
+      "url": "https://www.visitcelje.eu/product/the-counts-and-their-castle-throughout-history/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Celje · The Counts and their castle",
+      "url": "https://www.visitcelje.eu/product/the-counts-and-their-castle-throughout-history/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Celje · The Counts and their castle",
+      "url": "https://www.visitcelje.eu/product/the-counts-and-their-castle-throughout-history/"
+    },
+    {
+      "section": "walk",
+      "label": "What the climb to Celje’s Old Castle reveals",
+      "url": "/hotels/history/celje-old-castle-approach/"
+    },
+    {
+      "section": "walk",
+      "label": "The Counts of Celje and the older building they occupied",
+      "url": "/hotels/history/celje-counts-and-castle/"
+    }
+  ],
+  "city": "Celje",
+  "sources": [
+    [
+      "Visit Celje · The Counts and their castle",
+      "https://www.visitcelje.eu/product/the-counts-and-their-castle-throughout-history/"
+    ]
+  ]
+}

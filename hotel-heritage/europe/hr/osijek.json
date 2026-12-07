@@ -1,0 +1,69 @@
+{
+  "heading": "Osijek",
+  "historyTitle": "A plague monument in the fortress district of Tvrđa",
+  "focus": "A plague monument in the fortress district of Tvrđa",
+  "seoTitle": "Osijek · A plague monument in the fortress district of Tvrđa",
+  "summary": "Explore Osijek’s eighteenth-century history through a square that combined military space and public commemoration.",
+  "history": [
+    "Explore Osijek’s eighteenth-century history through a square that combined military space and public commemoration."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Read the square within the fortress",
+      "text": "The main square of Tvrđa was part of the military fortress of Osijek. Begin at an approach to the square and notice the change from street to open space. The layout gives a civic and social scale to a precinct whose larger setting was shaped by defence."
+    },
+    {
+      "id": "part-2",
+      "title": "The plague and the commission",
+      "text": "The Holy Trinity Monument was erected in 1729–30. It was commissioned by the widow of General Maksimilijan Petraš, who died during the 1728 plague epidemic. The dates put the monument close to a specific event. Take a moment to connect the personal loss behind the commission with the public position chosen for it."
+    },
+    {
+      "id": "part-3",
+      "title": "A religious response made visible",
+      "text": "Plague monuments expressed religious responses to disease as well as preserving memories of an epidemic. Look at the monument from different sides of the square to see how it reaches a public audience. Its place within Tvrđa ties the history of the epidemic to a district usually approached through military architecture."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Approach on foot through Tvrđa and leave time for a walk around the square before examining the sculpture."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Bruno Atalić · Holy Trinity Monument in Osijek",
+      "url": "https://ojs.srce.hr/amha/article/download/19127/10375/68625"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Bruno Atalić · Holy Trinity Monument in Osijek",
+      "url": "https://ojs.srce.hr/amha/article/download/19127/10375/68625"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Bruno Atalić · Holy Trinity Monument in Osijek",
+      "url": "https://ojs.srce.hr/amha/article/download/19127/10375/68625"
+    },
+    {
+      "section": "walk",
+      "label": "From the 1728 plague to Osijek’s Trinity monument",
+      "url": "/hotels/history/osijek-trinity-monument-1728/"
+    },
+    {
+      "section": "walk",
+      "label": "How a fortress square became a setting for remembrance",
+      "url": "/hotels/history/osijek-tvrda-square-view/"
+    }
+  ],
+  "city": "Osijek",
+  "sources": [
+    [
+      "Bruno Atalić · Holy Trinity Monument in Osijek",
+      "https://ojs.srce.hr/amha/article/download/19127/10375/68625"
+    ]
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "heading": "Linz",
+  "historyTitle": "From a Danube marketplace to a centre for digital culture",
+  "focus": "From a Danube marketplace to a centre for digital culture",
+  "seoTitle": "Linz · From a Danube marketplace to a centre for digital culture",
+  "summary": "Walk from Hauptplatz to the Ars Electronica Center to compare two periods of public life in Linz.",
+  "history": [
+    "Walk from Hauptplatz to the Ars Electronica Center to compare two periods of public life in Linz."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "A market near the river",
+      "text": "Hauptplatz is a large enclosed square close to the Danube. Its old market function helps explain why a relatively open expanse remained important in the centre. Start by looking along the buildings that enclose it and then head towards the river. The short distance ties civic exchange to the geography of the town."
+    },
+    {
+      "id": "part-2",
+      "title": "A column of thanksgiving",
+      "text": "The white marble Holy Trinity Column was completed in 1723. Local interpretation links it to gratitude for surviving calamities and hopes for protection from future ones. The monument gave these concerns a visible place in the market. See how it functions as a point of reference when you cross the square in different directions."
+    },
+    {
+      "id": "part-3",
+      "title": "An institution for another period",
+      "text": "The original Ars Electronica Center opened in 1996. Its expanded building opened in 2009 at the beginning of Linz’s European Capital of Culture year. Visit it for a different view of how a city gives cultural activity a public address. The change in setting from the market square to a museum on the Danube is part of the experience."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "See Hauptplatz and the river before crossing to the Ars Electronica Center. Consult the current exhibition and booking information."
+  },
+  "stay": {
+    "title": "Allowing time",
+    "text": "Check interior access with the operator and leave time for the outdoor route between stops."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Linz Tourism · Main Square and city centre",
+      "url": "https://www.linztourismus.at/en/leisure/discover-linz/worth-seeing/top10/main-square-and-city-center"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Linz Tourism · Main Square and city centre",
+      "url": "https://www.linztourismus.at/en/leisure/discover-linz/worth-seeing/top10/main-square-and-city-center"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Ars Electronica · History of the Center",
+      "url": "https://ars.electronica.art/2026/en/"
+    },
+    {
+      "section": "walk",
+      "label": "The Holy Trinity Column as a landmark in Hauptplatz",
+      "url": "/hotels/history/linz-hauptplatz-trinity-column/"
+    },
+    {
+      "section": "walk",
+      "label": "Two dates in the making of the Ars Electronica Center",
+      "url": "/hotels/history/linz-ars-electronica-1996-2009/"
+    }
+  ],
+  "city": "Linz",
+  "sources": [
+    [
+      "Linz Tourism · Main Square and city centre",
+      "https://www.linztourismus.at/en/leisure/discover-linz/worth-seeing/top10/main-square-and-city-center"
+    ],
+    [
+      "Ars Electronica · History of the Center",
+      "https://ars.electronica.art/2026/en/"
+    ]
+  ]
+}

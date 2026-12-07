@@ -1,0 +1,69 @@
+{
+  "heading": "Banja Luka",
+  "historyTitle": "The Vrbas, Kastel and a reconstructed Ottoman mosque",
+  "focus": "The Vrbas, Kastel and a reconstructed Ottoman mosque",
+  "seoTitle": "Banja Luka · The Vrbas, Kastel and a reconstructed Ottoman mosque",
+  "summary": "Explore Banja Luka through a riverbank fortress, the Ferhadija Mosque and the streets of the later commercial centre.",
+  "history": [
+    "Explore Banja Luka through a riverbank fortress, the Ferhadija Mosque and the streets of the later commercial centre."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Begin beside the Vrbas",
+      "text": "Kastel occupies a riverbank site with several periods of fortification. Look from a public path at where the walls approach the water. This makes it possible to see how the setting served as a boundary and an approach. From the fortress, continue into the city instead of limiting the visit to the ramparts."
+    },
+    {
+      "id": "part-2",
+      "title": "An Ottoman mosque and its later history",
+      "text": "The Ferhadija Mosque dates to 1579 and reopened in 2016 after reconstruction. Surviving original stone was used where possible. View it as an active place of worship and give the reconstruction its own historical place. Its current appearance also tells a story of decisions about materials and what could be recovered."
+    },
+    {
+      "id": "part-3",
+      "title": "Continue to Gospodska Street",
+      "text": "The pedestrian street offers another chapter through façades from the Austro-Hungarian period. The Museum of Contemporary Art occupies a former railway station nearby. That combination adds work, commerce and museum use to a route otherwise focused on the fortress and mosque."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Walk from the fortress and river to Ferhadija and Gospodska Street. Check current access at the mosque and museum."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Visit Bosnia and Herzegovina · Banja Luka",
+      "url": "https://visitbosniaandherzegovina.ba/explore/places/cities/banja-luka/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Bosnia and Herzegovina · Banja Luka",
+      "url": "https://visitbosniaandherzegovina.ba/explore/places/cities/banja-luka/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Bosnia and Herzegovina · Banja Luka",
+      "url": "https://visitbosniaandherzegovina.ba/explore/places/cities/banja-luka/"
+    },
+    {
+      "section": "walk",
+      "label": "Read Kastel Fortress from the Vrbas bank",
+      "url": "/hotels/history/banja-luka-kastel-vrbas/"
+    },
+    {
+      "section": "walk",
+      "label": "What was preserved in the reconstruction of Ferhadija",
+      "url": "/hotels/history/banja-luka-ferhadija-reconstruction/"
+    }
+  ],
+  "city": "Banja Luka",
+  "sources": [
+    [
+      "Visit Bosnia and Herzegovina · Banja Luka",
+      "https://visitbosniaandherzegovina.ba/explore/places/cities/banja-luka/"
+    ]
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "heading": "Vichy",
+  "historyTitle": "The spa town on the Allier and its twentieth-century history",
+  "seoTitle": "Vichy — The spa town on the Allier and its twentieth-century history",
+  "focus": "The spa town on the Allier and its twentieth-century history",
+  "summary": "Follow Vichy’s spring halls and promenades, and set the resort’s architecture alongside the separate history of the wartime regime.",
+  "history": [
+    "Follow Vichy’s spring halls and promenades, and set the resort’s architecture alongside the separate history of the wartime regime."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "A spa arranged as a walk",
+      "text": "The Parc des Sources was created in 1812 by decree of Napoleon I. Begin there and follow the covered gallery to see how the grounds link places for exercise, gathering and taking water. The path is an attraction in its own right. It helps explain how a spa stay could be organised around a sequence that took visitors between outdoor exercise and sheltered stops."
+    },
+    {
+      "id": "part-2",
+      "title": "An imperial resort grows",
+      "text": "Under Napoleon III, Vichy expanded its spa setting with parks and promenades. The relationship between the Allier and the centre helps make sense of its development. Leave the spring quarter for the river instead of seeing each as an isolated stop. The walk shows how nineteenth-century urban planning broadened the setting of the cure beyond the rooms where treatments took place."
+    },
+    {
+      "id": "part-3",
+      "title": "Two kinds of thermal building",
+      "text": "The metal Hall des Sources dates to 1903 and was built around the Chomel and Grande Grille springs. The large bathing establishment opened the same year. Look at the locations of the drinking and bathing facilities on a plan before visiting. Their distinct purposes gave visitors different places to go even when the daily activities belonged to one course of treatment."
+    },
+    {
+      "id": "part-4",
+      "title": "The city and the regime of 1940–44",
+      "text": "The government headed by Marshal Pétain established itself at Vichy after France’s defeat in 1940. The authoritarian regime collaborated with Nazi Germany and persecuted Jews and political opponents. The city name became shorthand for that regime. Study this history through documentary sources as a distinct chapter, alongside the longer history of the streets and buildings of the resort."
+    }
+  ],
+  "walk": {
+    "title": "Planning your visit",
+    "text": "Walk from the Parc des Sources towards the Allier. Check current access to the Hall des Sources and reserve time to read about the wartime period."
+  },
+  "stay": {
+    "title": "Time for the site",
+    "text": "Check current access and keep time for an unhurried walk before or after your interior visit."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Vichy Tourism · Thermal quarter and visitor map",
+      "url": "https://vichymonamour.fr/app/uploads/vichy/2022/05/plan-touristique-vichy.pdf"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Great Spa Towns nomination dossier",
+      "url": "https://whc.unesco.org/document/172275"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Vichy Tourism · Thermal quarter and visitor map",
+      "url": "https://vichymonamour.fr/app/uploads/vichy/2022/05/plan-touristique-vichy.pdf"
+    },
+    {
+      "section": "chapter-3",
+      "label": "French Ministry of the Interior · The Vichy regime",
+      "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-regimes-politiques-depuis-1789/le-regime-de-vichy-1940-1944/"
+    },
+    {
+      "section": "walk",
+      "label": "A hall built around Vichy’s springs",
+      "url": "/hotels/history/vichy-hall-des-sources/"
+    },
+    {
+      "section": "walk",
+      "label": "Why Vichy’s parks are part of its spa history",
+      "url": "/hotels/history/vichy-parks-and-promenades/"
+    }
+  ],
+  "city": "Vichy",
+  "sources": [
+    [
+      "Vichy Tourism · Thermal quarter and visitor map",
+      "https://vichymonamour.fr/app/uploads/vichy/2022/05/plan-touristique-vichy.pdf"
+    ],
+    [
+      "French Ministry of the Interior · The Vichy regime",
+      "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-regimes-politiques-depuis-1789/le-regime-de-vichy-1940-1944/"
+    ],
+    [
+      "UNESCO · Great Spa Towns nomination dossier",
+      "https://whc.unesco.org/document/172275"
+    ]
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "base": "Tourflight_Checkpoint_31.zip",
+  "total_city_guides": 239,
+  "new_city_guides": 3,
+  "new_features": 7,
+  "city_guides_completed_since_checkpoint_07": 59,
+  "city_guides_remaining": 941,
+  "verified_routes": [
+    "/hotels/europe/si/Koper.html",
+    "/hotels/europe/si/Maribor.html",
+    "/hotels/europe/si/Piran.html",
+    "/hotels/history/koper-palace-civic-rooms/",
+    "/hotels/history/koper-palace-facade/",
+    "/hotels/history/maribor-lent-river-defences/",
+    "/hotels/history/maribor-old-vine-and-wall/",
+    "/hotels/history/maribor-water-tower-lift/",
+    "/hotels/history/piran-tartini-square-harbour/",
+    "/hotels/history/piran-tartini-statue-and-benecanka/"
+  ],
+  "legacy_rights_review": "Pending"
+}

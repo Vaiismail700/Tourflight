@@ -1,0 +1,74 @@
+{
+  "heading": "Hvar",
+  "historyTitle": "An arsenal below a Renaissance theatre",
+  "focus": "An arsenal below a Renaissance theatre",
+  "seoTitle": "Hvar · An arsenal below a Renaissance theatre",
+  "summary": "Explore Hvar’s port through a building that held maritime work, public storage and a theatre on different levels.",
+  "history": [
+    "Explore Hvar’s port through a building that held maritime work, public storage and a theatre on different levels."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Begin at the port",
+      "text": "The Arsenal stands opposite the City Lodge. Start across the open space to see how the frontage relates to the harbour. The building’s lower setting places its working purpose near the water. That location remains important when considering the very different uses added to the same complex."
+    },
+    {
+      "id": "part-2",
+      "title": "Repair and additions after 1571",
+      "text": "The earlier arsenal was damaged during the Ottoman attack in 1571. The ministry records completion of restoration work in 1607, with additions continuing afterwards. Use these dates to understand how the large building acquired several parts over time. One moment of damage led to a longer process than a simple rebuilding date suggests."
+    },
+    {
+      "id": "part-3",
+      "title": "A theatre above and storage nearby",
+      "text": "The 1612 inscription marks completion of the Renaissance theatre upstairs. The northern Fontik was a communal store for cereals and salt. Visiting the Arsenal through these uses gives a fuller picture of the building as a civic institution, where spaces for supplies and performance depended on different arrangements."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Start from the harbour and check separately whether the theatre and lower Arsenal are included in the available visit."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Croatian Ministry of Culture and Media · Arsenal and Theatre in Hvar",
+      "url": "https://min-kulture.gov.hr/the-arsenal-and-theatre-in-hvar-16940/16940"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Croatian Ministry of Culture and Media · Arsenal and Theatre in Hvar",
+      "url": "https://min-kulture.gov.hr/the-arsenal-and-theatre-in-hvar-16940/16940"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Croatian Ministry of Culture and Media · Arsenal and Theatre in Hvar",
+      "url": "https://min-kulture.gov.hr/the-arsenal-and-theatre-in-hvar-16940/16940"
+    },
+    {
+      "section": "walk",
+      "label": "From the 1571 attack to early seventeenth-century rebuilding",
+      "url": "/hotels/history/hvar-arsenal-restoration/"
+    },
+    {
+      "section": "walk",
+      "label": "What the 1612 inscription dates in Hvar’s theatre",
+      "url": "/hotels/history/hvar-theatre-1612/"
+    },
+    {
+      "section": "walk",
+      "label": "Cereals and salt beside Hvar’s Arsenal",
+      "url": "/hotels/history/hvar-fontik-communal-store/"
+    }
+  ],
+  "city": "Hvar",
+  "sources": [
+    [
+      "Croatian Ministry of Culture and Media · Arsenal and Theatre in Hvar",
+      "https://min-kulture.gov.hr/the-arsenal-and-theatre-in-hvar-16940/16940"
+    ]
+  ]
+}

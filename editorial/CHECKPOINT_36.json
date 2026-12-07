@@ -1,0 +1,21 @@
+{
+  "base": "Tourflight_Checkpoint_35.zip",
+  "total_city_guides": 251,
+  "new_city_guides": 3,
+  "new_features": 7,
+  "city_guides_completed_since_checkpoint_07": 71,
+  "city_guides_remaining": 929,
+  "verified_routes": [
+    "/hotels/europe/hr/Hvar.html",
+    "/hotels/europe/hr/Rijeka.html",
+    "/hotels/europe/hr/Zagreb.html",
+    "/hotels/history/hvar-arsenal-restoration/",
+    "/hotels/history/hvar-fontik-communal-store/",
+    "/hotels/history/hvar-theatre-1612/",
+    "/hotels/history/rijeka-city-tower-portal-and-clock/",
+    "/hotels/history/rijeka-trsat-lookout/",
+    "/hotels/history/zagreb-gradec-charter-and-square/",
+    "/hotels/history/zagreb-stone-gate-chapel/"
+  ],
+  "legacy_rights_review": "Pending"
+}

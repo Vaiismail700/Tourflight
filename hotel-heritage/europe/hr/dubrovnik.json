@@ -1,0 +1,74 @@
+{
+  "heading": "Dubrovnik",
+  "historyTitle": "A maritime city rebuilt across centuries",
+  "focus": "A maritime city rebuilt across centuries",
+  "seoTitle": "Dubrovnik · A maritime city rebuilt across centuries",
+  "summary": "Read Dubrovnik through its Adriatic position, its historic buildings and two periods of damage and repair.",
+  "history": [
+    "Read Dubrovnik through its Adriatic position, its historic buildings and two periods of damage and repair."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Begin at the edge of the old city",
+      "text": "From the thirteenth century Dubrovnik became an important maritime power. Approach the old city from a public route where its relationship to the Adriatic is visible. The proximity of the water gives context to urban buildings that can seem detached from maritime history once you are inside the streets."
+    },
+    {
+      "id": "part-2",
+      "title": "A severe earthquake in 1667",
+      "text": "The earthquake damaged the city extensively. UNESCO identifies surviving Gothic, Renaissance and Baroque churches, monasteries, palaces and fountains. Take a walk that includes several building types. Looking at them together helps keep later rebuilding in view alongside earlier surviving work."
+    },
+    {
+      "id": "part-3",
+      "title": "Another period of restoration",
+      "text": "Armed conflict damaged Dubrovnik in the 1990s. The city subsequently became the subject of restoration work coordinated by UNESCO. Give that recent history its own place during the visit. It explains why the preservation of the old city is also a story of repair and skilled work within a living urban centre."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Start near the city edge, continue through the old streets and check access before planning any monument or wall visit."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Old City of Dubrovnik",
+      "url": "https://whc.unesco.org/en/list/95/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Old City of Dubrovnik",
+      "url": "https://whc.unesco.org/en/list/95/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Old City of Dubrovnik",
+      "url": "https://whc.unesco.org/en/list/95/"
+    },
+    {
+      "section": "walk",
+      "label": "Reading Dubrovnik after the earthquake of 1667",
+      "url": "/hotels/history/dubrovnik-after-1667/"
+    },
+    {
+      "section": "walk",
+      "label": "Why recent restoration belongs in Dubrovnik’s history",
+      "url": "/hotels/history/dubrovnik-restoration-1990s/"
+    },
+    {
+      "section": "walk",
+      "label": "Reading a maritime city from the edge inward",
+      "url": "/hotels/history/dubrovnik-maritime-city-walk/"
+    }
+  ],
+  "city": "Dubrovnik",
+  "sources": [
+    [
+      "UNESCO · Old City of Dubrovnik",
+      "https://whc.unesco.org/en/list/95/"
+    ]
+  ]
+}

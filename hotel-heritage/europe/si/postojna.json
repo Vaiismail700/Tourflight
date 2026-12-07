@@ -1,0 +1,74 @@
+{
+  "heading": "Postojna",
+  "historyTitle": "From a torchlit show cave to an underground railway",
+  "focus": "From a torchlit show cave to an underground railway",
+  "seoTitle": "Postojna · From a torchlit show cave to an underground railway",
+  "summary": "Follow how Postojna adapted a cave for visitors, from its early tours to the railway opened in 1872.",
+  "history": [
+    "Follow how Postojna adapted a cave for visitors, from its early tours to the railway opened in 1872."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "The show cave began before the train",
+      "text": "Postojna Cave was set up for public visits in 1819. Early tours were long and used torchlight. Consider what that meant for a visitor’s pace and view of the passages. The history of tourism at Postojna is partly a story of how the route could be made easier to use without changing its underground setting."
+    },
+    {
+      "id": "part-2",
+      "title": "Visitors were already arriving by rail above ground",
+      "text": "The Southern Railway between Vienna and Trieste opened in 1857. In that year Franz Joseph and Elisabeth visited the cave and were provided with sedan chairs. This gives a glimpse of the difference between reaching Postojna and moving within the cave before a line was installed there."
+    },
+    {
+      "id": "part-3",
+      "title": "An underground opening in 1872",
+      "text": "The cave railway opened in 1872. The relatively horizontal passages made a railway possible. On a visit, notice the difference between moving through a long passage by train and walking slowly enough to study a single section. The two experiences give a way to understand the route as a designed visitor itinerary."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Check the operator’s tour details and leave time to read the railway history rather than treating the ride only as a transfer."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Postojna Cave Park · History of the cave railway",
+      "url": "https://www.postojnska-jama.eu/en/wonderland-stories/a-short-history-of-a-truly-unique-train/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Postojna Cave Park · History of the cave railway",
+      "url": "https://www.postojnska-jama.eu/en/wonderland-stories/a-short-history-of-a-truly-unique-train/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Postojna Cave Park · History of the cave railway",
+      "url": "https://www.postojnska-jama.eu/en/wonderland-stories/a-short-history-of-a-truly-unique-train/"
+    },
+    {
+      "section": "walk",
+      "label": "What an early tour of Postojna Cave demanded",
+      "url": "/hotels/history/postojna-show-cave-1819/"
+    },
+    {
+      "section": "walk",
+      "label": "Why a train could run inside Postojna Cave",
+      "url": "/hotels/history/postojna-underground-railway-1872/"
+    },
+    {
+      "section": "walk",
+      "label": "Two railways in the history of a Postojna visit",
+      "url": "/hotels/history/postojna-two-railways/"
+    }
+  ],
+  "city": "Postojna",
+  "sources": [
+    [
+      "Postojna Cave Park · History of the cave railway",
+      "https://www.postojnska-jama.eu/en/wonderland-stories/a-short-history-of-a-truly-unique-train/"
+    ]
+  ]
+}

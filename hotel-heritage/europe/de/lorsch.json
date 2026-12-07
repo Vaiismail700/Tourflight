@@ -1,0 +1,97 @@
+{
+  "heading": "Lorsch",
+  "historyTitle": "A Carolingian abbey remembered through two sites",
+  "seoTitle": "Lorsch: A Carolingian abbey remembered through two sites",
+  "focus": "A Carolingian abbey remembered through two sites",
+  "summary": "Explore the King’s Hall, the abbey grounds and Altenmünster to see what survives of a major early medieval monastery.",
+  "history": [
+    "Explore the King’s Hall, the abbey grounds and Altenmünster to see what survives of a major early medieval monastery."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "The early monastery",
+      "text": "The abbey was founded around 764. The UNESCO property brings the abbey and Altenmünster together, so a complete visit has two locations to consider. Start with the site plan to work out where the earlier monastic location lay in relation to the better-known buildings. A map is especially useful because the volume of surviving masonry varies so much across the property.",
+      "more": []
+    },
+    {
+      "id": "part-2",
+      "title": "Why the King’s Hall stands out",
+      "text": "The Königshalle is an unusually substantial survivor of Carolingian architecture. The elevations combine coloured masonry and a regular rhythm of openings. Begin with the shape of the hall and look at the spacing of its openings before examining smaller details. Later features, including the Gothic gables, belong to the history of the surviving structure as well.",
+      "more": []
+    },
+    {
+      "id": "part-3",
+      "title": "Burial and the abbey’s changing importance",
+      "text": "The abbey acquired a dynastic significance for Carolingian rulers of East Francia. UNESCO connects this phase with the death of Louis the German in 876. The presence of royal burials gives the monastery a political role alongside its religious history. Walking the grounds helps place that importance in a wider complex than the single building most visitors recognise.",
+      "more": []
+    },
+    {
+      "id": "part-4",
+      "title": "How to visit a site with few standing walls",
+      "text": "Pair the hall with the monastery grounds, the herb garden and the Altenmünster stop. A guided visit can connect the visible features with structures that survive only in part. For an independent walk, keep the map available and take one look back at the hall from farther away to understand the scale of the entire precinct.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Planning the walk",
+    "text": "Check the arrangements for the King’s Hall tour before making a route between the town centre and Altenmünster."
+  },
+  "stay": {
+    "title": "Organising a visit",
+    "text": "Check current access and allow separate time for indoor stops and the walk between them."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Abbey and Altenmünster of Lorsch",
+      "url": "https://whc.unesco.org/en/list/515/"
+    },
+    {
+      "section": "chapter-0",
+      "label": "Kloster Lorsch · Visitor information",
+      "url": "https://kloster-lorsch.de/en/planning-a-visit/opening-hours-tickets-info/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Abbey and Altenmünster of Lorsch",
+      "url": "https://whc.unesco.org/en/list/515/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Abbey and Altenmünster of Lorsch",
+      "url": "https://whc.unesco.org/en/list/515/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "UNESCO · Abbey and Altenmünster of Lorsch",
+      "url": "https://whc.unesco.org/en/list/515/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Kloster Lorsch · Visitor information",
+      "url": "https://kloster-lorsch.de/en/planning-a-visit/opening-hours-tickets-info/"
+    },
+    {
+      "section": "walk",
+      "label": "What to look for on the façade of the King’s Hall",
+      "url": "/hotels/history/lorsch-kings-hall/"
+    },
+    {
+      "section": "walk",
+      "label": "Why Lorsch’s abbey visit has two stops",
+      "url": "/hotels/history/lorsch-altenmunster/"
+    }
+  ],
+  "city": "Lorsch",
+  "sources": [
+    [
+      "UNESCO · Abbey and Altenmünster of Lorsch",
+      "https://whc.unesco.org/en/list/515/"
+    ],
+    [
+      "Kloster Lorsch · Visitor information",
+      "https://kloster-lorsch.de/en/planning-a-visit/opening-hours-tickets-info/"
+    ]
+  ]
+}

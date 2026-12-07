@@ -1,0 +1,69 @@
+{
+  "heading": "Banská Štiavnica",
+  "historyTitle": "Mining water, hillside defences and church buildings",
+  "focus": "Mining water, hillside defences and church buildings",
+  "seoTitle": "Banská Štiavnica · Mining water, hillside defences and church buildings",
+  "summary": "Follow Banská Štiavnica through its reused castle, mining reservoirs and hilltop Calvary.",
+  "history": [
+    "Follow Banská Štiavnica through its reused castle, mining reservoirs and hilltop Calvary."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "The Old Castle preserves a change of purpose",
+      "text": "The Old Castle began as a Romanesque church and was adapted for defence. Approach it with both uses in mind. Parts of the complex may make more sense when read as spaces once used for worship, while the fortified setting reflects later concerns. That sequence gives the town’s history a physical example of how existing buildings could be refashioned."
+    },
+    {
+      "id": "part-2",
+      "title": "A lookout changes the scale of the visit",
+      "text": "The New Castle was built as a Renaissance watchtower. Compare its setting with the Old Castle to see how the hills affected the tasks assigned to different buildings. The town tourism office also identifies St Catherine’s Church and the Baroque Calvary as important landmarks. Their positions make a walk around the town a way to study changes of level as well as changes of period."
+    },
+    {
+      "id": "part-3",
+      "title": "Reservoirs explain the mining landscape",
+      "text": "Artificial reservoirs called tajchy were built to supply water to mining operations. The surviving sites extend the story of extraction far beyond an individual tunnel. Visit one separately to visualise how storage and terrain made water available where the mining economy needed it. Many surviving reservoirs have later recreational uses, so present-day activity adds another chapter to the industrial history."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Explore the town centre and its fortifications first. Plan the Calvary or a reservoir as a distinct visit."
+  },
+  "stay": {
+    "title": "Allowing time",
+    "text": "Check interior access with the operator and leave time for the outdoor route between stops."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Banská Štiavnica Tourism · UNESCO heritage",
+      "url": "https://www.banskastiavnica.travel/en/unesco-heritage/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Banská Štiavnica Tourism · UNESCO heritage",
+      "url": "https://www.banskastiavnica.travel/en/unesco-heritage/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Banská Štiavnica Tourism · UNESCO heritage",
+      "url": "https://www.banskastiavnica.travel/en/unesco-heritage/"
+    },
+    {
+      "section": "walk",
+      "label": "Why Banská Štiavnica’s two castles look so different",
+      "url": "/hotels/history/banska-stiavnica-old-new-castle/"
+    },
+    {
+      "section": "walk",
+      "label": "How the tajchy supported the mining town",
+      "url": "/hotels/history/banska-stiavnica-tajchy/"
+    }
+  ],
+  "city": "Banska Stiavnica (Schemnitz)",
+  "sources": [
+    [
+      "Banská Štiavnica Tourism · UNESCO heritage",
+      "https://www.banskastiavnica.travel/en/unesco-heritage/"
+    ]
+  ]
+}

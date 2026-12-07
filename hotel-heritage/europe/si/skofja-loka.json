@@ -1,0 +1,73 @@
+{
+  "heading": "Škofja Loka",
+  "historyTitle": "From Capuchin Bridge to the castle above Škofja Loka",
+  "focus": "From Capuchin Bridge to the castle above Škofja Loka",
+  "seoTitle": "Škofja Loka · From Capuchin Bridge to the castle above Škofja Loka",
+  "summary": "Walk from the river crossing to the museum interpreting the former Freising dominion.",
+  "history": [
+    "Walk from the river crossing to the museum interpreting the former Freising dominion."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Begin with the lower town",
+      "text": "The visitor route starts with a view of Capuchin Bridge and continues through the main square. Looking at the crossing before entering the streets lets the river serve as an orientation point. Walk to the square and then look uphill for the castle. Each stop gives a different view of how movement through the town is organised."
+    },
+    {
+      "id": "part-2",
+      "title": "A long association with Freising",
+      "text": "The museum places the rivers Selška Sora and Poljanska Sora within the history of the dominion ruled by the Bishops of Freising from 973 to 1803. The castle gives visitors a place to examine that long history. Use the collections to connect the building above the town with communities across the wider territory."
+    },
+    {
+      "id": "part-3",
+      "title": "Collections with several scales",
+      "text": "The castle museum houses archaeology, history, art and ethnology alongside other collections. Choose one area to follow closely before taking in the views outside. This helps keep the account of rule and the account of ordinary life in the surrounding settlements in the same itinerary."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Walk from Capuchin Bridge through the main square and climb to the museum. Check access to the collections before travelling."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Enjoy Škofja Loka · Half-day town route",
+      "url": "https://www.enjoyskofjaloka.si/skofjaloka-%C2%BDday/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Škofja Loka Museum · About the museum",
+      "url": "https://www.loski-muzej.si/about/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Škofja Loka Museum · About the museum",
+      "url": "https://www.loski-muzej.si/about/"
+    },
+    {
+      "section": "walk",
+      "label": "How Capuchin Bridge leads into the old centre",
+      "url": "/hotels/history/skofja-loka-capuchin-bridge-walk/"
+    },
+    {
+      "section": "walk",
+      "label": "Reading the Freising dominion in the castle museum",
+      "url": "/hotels/history/skofja-loka-freising-museum/"
+    }
+  ],
+  "city": "Skofja Loka",
+  "sources": [
+    [
+      "Škofja Loka Museum · About the museum",
+      "https://www.loski-muzej.si/about/"
+    ],
+    [
+      "Enjoy Škofja Loka · Half-day town route",
+      "https://www.enjoyskofjaloka.si/skofjaloka-%C2%BDday/"
+    ]
+  ]
+}

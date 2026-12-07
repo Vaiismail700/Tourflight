@@ -1,0 +1,69 @@
+{
+  "heading": "Veszprém",
+  "historyTitle": "The Castle District through its gate and lookout tower",
+  "focus": "The Castle District through its gate and lookout tower",
+  "seoTitle": "Veszprém · The Castle District through its gate and lookout tower",
+  "summary": "Follow Veszprém’s hilltop district through places associated with entry, watchkeeping and civic remembrance.",
+  "history": [
+    "Follow Veszprém’s hilltop district through places associated with entry, watchkeeping and civic remembrance."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "A ceremonial threshold",
+      "text": "The Heroes’ Gate commemorates Hungarian victims of the First World War. It opened in connection with celebrations marking nine centuries since the death of King Stephen. That combination puts modern commemoration at the entrance to an older district. Pause before entering to see how the gate frames the route ahead."
+    },
+    {
+      "id": "part-2",
+      "title": "A new use for a lookout",
+      "text": "The Fire Tower was originally intended for watchkeeping and later adapted to monitor fires. Look towards the city from the public area nearby. The task of spotting danger required a line of sight beyond the walls, making the tower’s height and position part of its practical history."
+    },
+    {
+      "id": "part-3",
+      "title": "Public memory around the tower",
+      "text": "The roundel below the tower is also a setting for plaques honouring people connected to the city. Give this stop a moment after looking at the skyline. It brings local biography into an itinerary that otherwise tends to focus on grand buildings and views."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Begin at the Heroes’ Gate and give the Fire Tower area a separate stop. Check local entry and construction notices."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Veszprém Tourism · Castle District guide",
+      "url": "https://www.veszpreminfo.hu/public/media/content/documents/c7931758b6d46257cadafe2cc4f4ea31db1b9d27.pdf"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Veszprém Tourism · Castle District guide",
+      "url": "https://www.veszpreminfo.hu/public/media/content/documents/c7931758b6d46257cadafe2cc4f4ea31db1b9d27.pdf"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Veszprém Tourism · Castle District guide",
+      "url": "https://www.veszpreminfo.hu/public/media/content/documents/c7931758b6d46257cadafe2cc4f4ea31db1b9d27.pdf"
+    },
+    {
+      "section": "walk",
+      "label": "From watchtower to fire lookout in Veszprém",
+      "url": "/hotels/history/veszprem-fire-tower/"
+    },
+    {
+      "section": "walk",
+      "label": "What the Heroes’ Gate commemorates",
+      "url": "/hotels/history/veszprem-heroes-gate/"
+    }
+  ],
+  "city": "Veszprem",
+  "sources": [
+    [
+      "Veszprém Tourism · Castle District guide",
+      "https://www.veszpreminfo.hu/public/media/content/documents/c7931758b6d46257cadafe2cc4f4ea31db1b9d27.pdf"
+    ]
+  ]
+}

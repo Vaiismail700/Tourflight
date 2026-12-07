@@ -1,0 +1,131 @@
+{
+  "heading": "Speyer",
+  "historyTitle": "An imperial cathedral and the Jewish heritage of the Upper Rhine",
+  "seoTitle": "Speyer — An imperial cathedral and the Jewish heritage of the Upper Rhine",
+  "focus": "An imperial cathedral and the Jewish heritage of the Upper Rhine",
+  "summary": "Explore two medieval centres of community and learning in Speyer, then follow the civic streets that connect them.",
+  "history": [
+    "Explore two medieval centres of community and learning in Speyer, then follow the civic streets that connect them."
+  ],
+  "chapters": [
+    {
+      "id": "section-1",
+      "title": "What the Salian rulers built",
+      "text": "Conrad II founded the cathedral in 1030. The original basilica had a flat ceiling. Under Henry IV, later in the eleventh century, the building acquired a vaulted interior. Follow the rhythm of the supports along the nave to see the consequences of that decision. The investment in vaulting and in the scale of the church put imperial resources on public display.",
+      "more": []
+    },
+    {
+      "id": "section-2",
+      "title": "Death, fire and restoration",
+      "text": "The cathedral served as an imperial burial place for nearly three centuries. Fire damaged it in 1689, and the western nave bays were reconstructed in the eighteenth century. The west front belongs to another rebuilding campaign in the nineteenth century. Stand at the west end and then walk around the building before going inside. The change of viewpoint makes it easier to distinguish successive projects.",
+      "more": []
+    },
+    {
+      "id": "section-3",
+      "title": "The institutions around the Jewish courtyard",
+      "text": "The Judenhof preserves evidence of a medieval synagogue, a women’s prayer space, a religious school and an underground ritual bath. Together they tell a history of study, worship and communal life. The shared ShUM designation links Speyer with Worms and Mainz. It places local buildings within a regional tradition of Jewish religious scholarship and communal institutions.",
+      "more": []
+    },
+    {
+      "id": "section-4",
+      "title": "Connect the two sites on foot",
+      "text": "Maximilianstraße gives a route into the civic centre. Use the town hall area as a pause between cathedral and Judenhof. Seeing each religious precinct and the streets around it gives a fuller account of the town than a visit centred on cathedral scale alone.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "How to visit the sites",
+    "text": "Spend separate time at the cathedral and the Judenhof. Ask tourist information about entrances and access to underground areas."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "The central streets are a convenient base for a visit built around these two sites."
+  },
+  "sources": [
+    [
+      "UNESCO · Speyer Cathedral",
+      "https://whc.unesco.org/en/list/168/"
+    ],
+    [
+      "UNESCO · ShUM Sites of Speyer, Worms and Mainz",
+      "https://whc.unesco.org/en/list/1636/"
+    ],
+    [
+      "Visit Speyer · Tourist information",
+      "https://www.visitspeyer.de/en/contact-opening-hours"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Speyer Cathedral",
+      "url": "https://whc.unesco.org/en/list/168/"
+    },
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · ShUM Sites of Speyer, Worms and Mainz",
+      "url": "https://whc.unesco.org/en/list/1636/"
+    },
+    {
+      "section": "chapter-0",
+      "label": "Visit Speyer · Tourist information",
+      "url": "https://www.visitspeyer.de/en/contact-opening-hours"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Speyer Cathedral",
+      "url": "https://whc.unesco.org/en/list/168/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · ShUM Sites of Speyer, Worms and Mainz",
+      "url": "https://whc.unesco.org/en/list/1636/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Speyer · Tourist information",
+      "url": "https://www.visitspeyer.de/en/contact-opening-hours"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Speyer Cathedral",
+      "url": "https://whc.unesco.org/en/list/168/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · ShUM Sites of Speyer, Worms and Mainz",
+      "url": "https://whc.unesco.org/en/list/1636/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Speyer · Tourist information",
+      "url": "https://www.visitspeyer.de/en/contact-opening-hours"
+    },
+    {
+      "section": "chapter-3",
+      "label": "UNESCO · Speyer Cathedral",
+      "url": "https://whc.unesco.org/en/list/168/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "UNESCO · ShUM Sites of Speyer, Worms and Mainz",
+      "url": "https://whc.unesco.org/en/list/1636/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Visit Speyer · Tourist information",
+      "url": "https://www.visitspeyer.de/en/contact-opening-hours"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/speyer-cathedral-vaults/",
+      "label": "How to read Speyer Cathedral’s vaults and crypt"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/speyer-judenhof/",
+      "label": "Reading the Judenhof beyond the ritual bath"
+    }
+  ],
+  "city": "Speyer"
+}

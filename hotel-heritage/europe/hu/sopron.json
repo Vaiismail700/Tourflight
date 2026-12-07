@@ -1,0 +1,73 @@
+{
+  "heading": "Sopron",
+  "historyTitle": "The Fire Tower and a collector’s home on the Main Square",
+  "focus": "The Fire Tower and a collector’s home on the Main Square",
+  "seoTitle": "Sopron · The Fire Tower and a collector’s home on the Main Square",
+  "summary": "Discover Sopron through its old northern entrance, a later Baroque silhouette and the rooms of the Storno family.",
+  "history": [
+    "Discover Sopron through its old northern entrance, a later Baroque silhouette and the rooms of the Storno family."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "A gateway with several building dates",
+      "text": "The Fire Tower stands on Roman foundations and served as the northern gate tower. Its lower square section dates from the late thirteenth century and the cylindrical stage from the early fourteenth. Look at each level from the square before attempting a climb. The changes in shape are clues to different campaigns in the history of one structure."
+    },
+    {
+      "id": "part-2",
+      "title": "Fire and civic memory",
+      "text": "The tower acquired its Baroque balcony and spire after the fire of 1676. It also became associated with the December 1921 referendum in which Sopron and eight surrounding villages voted to remain in Hungary. These histories belong to different periods. The museum’s interpretation brings them together through the building residents recognise as a civic symbol."
+    },
+    {
+      "id": "part-3",
+      "title": "A house full of a family’s collection",
+      "text": "The Storno Collection occupies the second floor of a Baroque corner house. Ferenc Storno and his family assembled its collection and remodelled and decorated the interior from the nineteenth century onwards. See it after the tower for a change from civic history in a public landmark to historicism and collecting within a home."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Use the Main Square to link the tower and the Storno Collection. Check admission and accessibility for both separately."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Sopron Museum · Fire Tower",
+      "url": "https://sopronimuzeum.hu/en/locations/muzeumnegyed/programs/fire-tower"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Sopron Museum · Fire Tower",
+      "url": "https://sopronimuzeum.hu/en/locations/muzeumnegyed/programs/fire-tower"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Sopron Museum · Storno Collection",
+      "url": "https://sopronimuzeum.hu/en/programs/storno-collection"
+    },
+    {
+      "section": "walk",
+      "label": "How to read Sopron’s Fire Tower by looking up",
+      "url": "/hotels/history/sopron-fire-tower-layers/"
+    },
+    {
+      "section": "walk",
+      "label": "How the Storno family made its collecting visible",
+      "url": "/hotels/history/sopron-storno-house/"
+    }
+  ],
+  "city": "Sopron",
+  "sources": [
+    [
+      "Sopron Museum · Fire Tower",
+      "https://sopronimuzeum.hu/en/locations/muzeumnegyed/programs/fire-tower"
+    ],
+    [
+      "Sopron Museum · Storno Collection",
+      "https://sopronimuzeum.hu/en/programs/storno-collection"
+    ]
+  ]
+}

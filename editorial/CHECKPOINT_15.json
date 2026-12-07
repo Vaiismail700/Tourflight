@@ -1,0 +1,17 @@
+{
+  "base": "Tourflight_Checkpoint_14.zip",
+  "total_city_guides": 198,
+  "new_city_guides": 2,
+  "new_features": 4,
+  "city_guides_completed_since_checkpoint_07": 18,
+  "city_guides_remaining": 982,
+  "verified_routes": [
+    "/hotels/europe/cz/Olomouc.html",
+    "/hotels/europe/cz/Trebic.html",
+    "/hotels/history/olomouc-column-chapel/",
+    "/hotels/history/olomouc-render-two-squares/",
+    "/hotels/history/trebic-quarter-and-cemetery/",
+    "/hotels/history/trebic-st-procopius/"
+  ],
+  "legacy_rights_review": "Pending"
+}

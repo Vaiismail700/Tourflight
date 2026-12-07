@@ -1,0 +1,17 @@
+{
+  "base": "Tourflight_Checkpoint_19.zip",
+  "total_city_guides": 208,
+  "new_city_guides": 2,
+  "new_features": 4,
+  "city_guides_completed_since_checkpoint_07": 28,
+  "city_guides_remaining": 972,
+  "verified_routes": [
+    "/hotels/europe/at/Krems%20an%20der%20Donau.html",
+    "/hotels/europe/at/Melk.html",
+    "/hotels/history/krems-stein-and-art-mile/",
+    "/hotels/history/krems-wachau-vineyards/",
+    "/hotels/history/melk-abbey-1089-1702/",
+    "/hotels/history/melk-abbey-and-wachau/"
+  ],
+  "legacy_rights_review": "Pending"
+}

@@ -1,0 +1,17 @@
+{
+  "base": "Tourflight_Checkpoint_23.zip",
+  "total_city_guides": 216,
+  "new_city_guides": 2,
+  "new_features": 4,
+  "city_guides_completed_since_checkpoint_07": 36,
+  "city_guides_remaining": 964,
+  "verified_routes": [
+    "/hotels/europe/sk/Levo%C4%8Da.html",
+    "/hotels/europe/sk/Trencin.html",
+    "/hotels/history/levoca-master-paul-altarpiece/",
+    "/hotels/history/levoca-walls-and-spis/",
+    "/hotels/history/trencin-castle-upper-courtyard/",
+    "/hotels/history/trencin-laugaricio-inscription/"
+  ],
+  "legacy_rights_review": "Pending"
+}

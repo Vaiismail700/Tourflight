@@ -1,0 +1,21 @@
+{
+  "base": "Tourflight_Checkpoint_30.zip",
+  "total_city_guides": 236,
+  "new_city_guides": 3,
+  "new_features": 7,
+  "city_guides_completed_since_checkpoint_07": 56,
+  "city_guides_remaining": 944,
+  "verified_routes": [
+    "/hotels/europe/si/Bled.html",
+    "/hotels/europe/si/Ljubljana.html",
+    "/hotels/europe/si/Ptuj.html",
+    "/hotels/history/bled-castle-1004-1011/",
+    "/hotels/history/bled-castle-courtyards/",
+    "/hotels/history/ljubljana-plecnik-embankments/",
+    "/hotels/history/ljubljana-trnovo-bridge/",
+    "/hotels/history/ljubljana-vegova-promenade/",
+    "/hotels/history/ptuj-orpheus-monument/",
+    "/hotels/history/ptuj-povoden-open-air-museum/"
+  ],
+  "legacy_rights_review": "Pending"
+}

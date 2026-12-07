@@ -1,0 +1,73 @@
+{
+  "heading": "Baden-Baden",
+  "historyTitle": "How Baden-Baden built a nineteenth-century resort",
+  "seoTitle": "Baden-Baden — How Baden-Baden built a nineteenth-century resort",
+  "focus": "How Baden-Baden built a nineteenth-century resort",
+  "summary": "Trace the development of Baden-Baden’s public spa quarter through its conversation house, drinking hall and streets.",
+  "history": [
+    "Trace the development of Baden-Baden’s public spa quarter through its conversation house, drinking hall and streets."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "An urban pattern built around a stay",
+      "text": "Baden-Baden is one of the eleven towns in the Great Spa Towns of Europe. In such places, baths and drinking halls served the waters directly, while gardens and meeting rooms accommodated the way people spent the rest of a stay. Start by connecting the buildings on foot. Their positions show which parts of a visit could occur in quick succession and which invited a longer walk."
+    },
+    {
+      "id": "part-2",
+      "title": "The resort quarter takes shape",
+      "text": "The city chronology records plans for a new resort quarter in 1810 and construction of the new conversation house between 1821 and 1824. There was already a theatre and a casino in the evolving resort. These places show how treatment had become part of a wider attraction. A visitor arriving for a course of bathing or drinking could also take part in a public cultural season."
+    },
+    {
+      "id": "part-3",
+      "title": "A building for drinking and meeting",
+      "text": "The chronology associates Heinrich Hübsch with the Trinkhalle project in 1839. The drinking hall brings the practical use of mineral water into a public setting. Compare its form with that of the conversation house. Each supported a different activity and drew visitors together in a different way. The walk between them gives a short route through two of the institutions that defined the nineteenth-century town."
+    }
+  ],
+  "walk": {
+    "title": "Planning your visit",
+    "text": "See the Kurhaus and Trinkhalle on the same walk. Check current interior access and give yourself time to look at the approaches from outside."
+  },
+  "stay": {
+    "title": "Time for the site",
+    "text": "Check current access and keep time for an unhurried walk before or after your interior visit."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · The Great Spa Towns of Europe",
+      "url": "https://whc.unesco.org/en/list/1613/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "City of Baden-Baden · Historical chronology",
+      "url": "https://www.baden-baden.de/%2CLde/stadt-und-politik/stadtportraet/geschichte"
+    },
+    {
+      "section": "chapter-2",
+      "label": "City of Baden-Baden · Historical chronology",
+      "url": "https://www.baden-baden.de/%2CLde/stadt-und-politik/stadtportraet/geschichte"
+    },
+    {
+      "section": "walk",
+      "label": "What the Trinkhalle tells us about taking the waters",
+      "url": "/hotels/history/baden-baden-trinkhalle/"
+    },
+    {
+      "section": "walk",
+      "label": "Baden-Baden’s conversation house and the resort season",
+      "url": "/hotels/history/baden-baden-conversation-house/"
+    }
+  ],
+  "city": "Baden-Baden",
+  "sources": [
+    [
+      "UNESCO · The Great Spa Towns of Europe",
+      "https://whc.unesco.org/en/list/1613/"
+    ],
+    [
+      "City of Baden-Baden · Historical chronology",
+      "https://www.baden-baden.de/%2CLde/stadt-und-politik/stadtportraet/geschichte"
+    ]
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "heading": "Lübeck",
+  "historyTitle": "The merchant island on the Trave",
+  "seoTitle": "Lübeck — The merchant island on the Trave",
+  "focus": "The merchant island on the Trave",
+  "summary": "Follow Lübeck’s rise in the Hanseatic trading towns, from the Holsten Gate and salt warehouses to the civic square and the alleys behind merchant streets.",
+  "history": [
+    "Follow Lübeck’s rise in the Hanseatic trading towns, from the Holsten Gate and salt warehouses to the civic square and the alleys behind merchant streets."
+  ],
+  "chapters": [
+    {
+      "id": "section-1",
+      "title": "A trading city shaped by water",
+      "text": "Lübeck was founded in the twelfth century and grew into a leading city of the Hanseatic League. Its island plan still helps explain its commercial geography. Two main routes follow the higher ground while smaller streets connect that spine to the water. Walk down towards the Trave to see how a cargo could move between river landing, warehouse and market.",
+      "more": []
+    },
+    {
+      "id": "section-2",
+      "title": "Warehouses, gates and merchant houses",
+      "text": "The brick Holsten Gate marks the western approach. The salt warehouses beside the river show the storage needs of a city that dealt in commodities. Inside the island, the surviving merchant houses give trade a domestic scale. Their street fronts line routes whose hills and turns can be hard to imagine on a map. Follow a side street back uphill to connect the river and the merchants’ quarters.",
+      "more": []
+    },
+    {
+      "id": "section-3",
+      "title": "Wartime damage and the civic centre",
+      "text": "The market, town hall and St Mary’s Church occupy a close cluster. UNESCO identifies this area as one of the parts of Lübeck marked by heavy bombing in the Second World War. The continuity of the street plan helps orient a visitor through buildings that have different histories of survival and repair. Spend time on the church and market themselves before taking in the wider skyline of brick towers.",
+      "more": []
+    },
+    {
+      "id": "section-4",
+      "title": "Ways to read the city today",
+      "text": "The European Hansemuseum puts Lübeck’s commercial history into the context of the other towns in the league. The city is also associated with marzipan, which provides a different point of entry to its food culture. Leave time for a small shop or café after the museum and for ordinary residential alleys beyond the busiest attractions.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "How to visit the sites",
+    "text": "Begin west of the Trave at the Holsten Gate and warehouses, then cross towards the market and St Mary’s. Give the European Hansemuseum its own part of the day at the northern end of the island."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "A base on the island suits an itinerary divided between the western riverfront and the northern museum. Decide which places require indoor visiting time before planning a circuit of the island."
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Hanseatic City of Lübeck",
+      "https://whc.unesco.org/en/list/272"
+    ],
+    [
+      "The Hanse · Lübeck member city",
+      "https://www.hanse.org/en/discover-the-hanseatic-cities/hanseatic-city-of-luebeck"
+    ],
+    [
+      "Schleswig-Holstein Tourism · Lübeck",
+      "https://www.sh-tourismus.de/en/regions-and-cities/cities/luebeck"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO World Heritage Centre · Hanseatic City of Lübeck",
+      "url": "https://whc.unesco.org/en/list/272"
+    },
+    {
+      "section": "chapter-0",
+      "label": "The Hanse · Lübeck member city",
+      "url": "https://www.hanse.org/en/discover-the-hanseatic-cities/hanseatic-city-of-luebeck"
+    },
+    {
+      "section": "chapter-0",
+      "label": "Schleswig-Holstein Tourism · Lübeck",
+      "url": "https://www.sh-tourismus.de/en/regions-and-cities/cities/luebeck"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO World Heritage Centre · Hanseatic City of Lübeck",
+      "url": "https://whc.unesco.org/en/list/272"
+    },
+    {
+      "section": "chapter-1",
+      "label": "The Hanse · Lübeck member city",
+      "url": "https://www.hanse.org/en/discover-the-hanseatic-cities/hanseatic-city-of-luebeck"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Schleswig-Holstein Tourism · Lübeck",
+      "url": "https://www.sh-tourismus.de/en/regions-and-cities/cities/luebeck"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO World Heritage Centre · Hanseatic City of Lübeck",
+      "url": "https://whc.unesco.org/en/list/272"
+    },
+    {
+      "section": "chapter-2",
+      "label": "The Hanse · Lübeck member city",
+      "url": "https://www.hanse.org/en/discover-the-hanseatic-cities/hanseatic-city-of-luebeck"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Schleswig-Holstein Tourism · Lübeck",
+      "url": "https://www.sh-tourismus.de/en/regions-and-cities/cities/luebeck"
+    },
+    {
+      "section": "chapter-3",
+      "label": "UNESCO World Heritage Centre · Hanseatic City of Lübeck",
+      "url": "https://whc.unesco.org/en/list/272"
+    },
+    {
+      "section": "chapter-3",
+      "label": "The Hanse · Lübeck member city",
+      "url": "https://www.hanse.org/en/discover-the-hanseatic-cities/hanseatic-city-of-luebeck"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Schleswig-Holstein Tourism · Lübeck",
+      "url": "https://www.sh-tourismus.de/en/regions-and-cities/cities/luebeck"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/lubeck-gate-and-warehouses/",
+      "label": "From Holstentor to the salt warehouses"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/lubeck-market-and-st-marys/",
+      "label": "Lübeck’s market square and St Mary’s Church"
+    }
+  ],
+  "city": "Lübeck"
+}

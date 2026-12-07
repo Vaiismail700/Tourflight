@@ -1,0 +1,69 @@
+{
+  "heading": "Františkovy Lázně",
+  "historyTitle": "A spring town planned for long walks",
+  "seoTitle": "Frantiskovy Lazne — A spring town planned for long walks",
+  "focus": "A spring town planned for long walks",
+  "summary": "Explore the streets and landscaped parks that developed around the František Spring in western Bohemia.",
+  "history": [
+    "Explore the streets and landscaped parks that developed around the František Spring in western Bohemia."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "A town grows around an outlet",
+      "text": "Františkovy Lázně was founded in the late eighteenth century and grew close to the František Spring. Start there before walking the centre. The location makes it possible to see how a natural outlet became the point from which visitors could begin a daily routine and around which accommodation and services could develop."
+    },
+    {
+      "id": "part-2",
+      "title": "A central avenue and parallel streets",
+      "text": "Národní Avenue follows the alignment of the early Císařská Street. Three parallel streets were added in the first half of the nineteenth century. Use that pattern to orient yourself rather than concentrating only on major buildings. It reveals how a settlement initially focused on one line of development could gain room for more visitors and facilities while retaining a legible centre."
+    },
+    {
+      "id": "part-3",
+      "title": "Parks for visitors staying several weeks",
+      "text": "English-style parks formed part of the resort from early in its history. Patients and visitors could spend weeks in town. Walks provided variety over that length of stay, and the planted spaces gave the town a setting beyond the spring buildings and streets. The centre became an urban heritage reservation in 1992, recognising a townscape that includes the pattern of streets as well as individual monuments."
+    }
+  ],
+  "walk": {
+    "title": "Planning your visit",
+    "text": "Begin by the František Spring and use Národní Avenue to link the centre to a park walk."
+  },
+  "stay": {
+    "title": "Time for the site",
+    "text": "Check current access and keep time for an unhurried walk before or after your interior visit."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Great Spa Towns of Europe · Spa history of Františkovy Lázně",
+      "url": "https://www.greatspatownsofeurope.eu/discover-experience/frantiskovy-lazne/spa-history/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Great Spa Towns of Europe · Spa history of Františkovy Lázně",
+      "url": "https://www.greatspatownsofeurope.eu/discover-experience/frantiskovy-lazne/spa-history/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Great Spa Towns of Europe · Spa history of Františkovy Lázně",
+      "url": "https://www.greatspatownsofeurope.eu/discover-experience/frantiskovy-lazne/spa-history/"
+    },
+    {
+      "section": "walk",
+      "label": "The street plan behind Národní Avenue",
+      "url": "/hotels/history/frantiskovy-lazne-narodni-avenue/"
+    },
+    {
+      "section": "walk",
+      "label": "How parks became part of a long stay in Františkovy Lázně",
+      "url": "/hotels/history/frantiskovy-lazne-spa-parks/"
+    }
+  ],
+  "city": "Frantiskovy Lazne",
+  "sources": [
+    [
+      "Great Spa Towns of Europe · Spa history of Františkovy Lázně",
+      "https://www.greatspatownsofeurope.eu/discover-experience/frantiskovy-lazne/spa-history/"
+    ]
+  ]
+}

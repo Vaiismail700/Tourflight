@@ -1,0 +1,74 @@
+{
+  "heading": "Gödöllő",
+  "historyTitle": "A noble palace becomes a royal retreat",
+  "focus": "A noble palace becomes a royal retreat",
+  "seoTitle": "Gödöllő · A noble palace becomes a royal retreat",
+  "summary": "Follow Gödöllő Palace from the Grassalkovich commission to Queen Elisabeth’s residence and the building’s later restoration.",
+  "history": [
+    "Follow Gödöllő Palace from the Grassalkovich commission to Queen Elisabeth’s residence and the building’s later restoration."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "The eighteenth-century commission",
+      "text": "The palace was built in the mid-eighteenth century for Count Antal Grassalkovich I. Begin by reading the outside as a residence commissioned by a noble household. The original patron is important because he gives the building a history before its better-known royal occupants arrived."
+    },
+    {
+      "id": "part-2",
+      "title": "A gift to Franz Joseph and Elisabeth",
+      "text": "In 1867 the Hungarian National Assembly presented the palace to King Franz Joseph and Queen Elisabeth. It became a favourite residence of Elisabeth. Use the museum’s room interpretation to relate those occupants to the existing architecture. The transfer of an earlier building makes it possible to examine both continued use and changing needs."
+    },
+    {
+      "id": "part-3",
+      "title": "Disrepair and restoration",
+      "text": "After the Second World War, the building fell into serious disrepair. Restoration has proceeded gradually since 1996. Allow the restoration history space in the visit, since a present-day room may combine earlier evidence with recent work necessary to make that evidence visible."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Begin with the exterior and confirm which rooms or exhibitions are included in the palace visit."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Château de Versailles · Royal Palace of Gödöllő",
+      "url": "https://en.chateauversailles.fr/royal-silks-europe/royal-palace-godollo"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Château de Versailles · Royal Palace of Gödöllő",
+      "url": "https://en.chateauversailles.fr/royal-silks-europe/royal-palace-godollo"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Château de Versailles · Royal Palace of Gödöllő",
+      "url": "https://en.chateauversailles.fr/royal-silks-europe/royal-palace-godollo"
+    },
+    {
+      "section": "walk",
+      "label": "How Gödöllő passed from a count to a royal household",
+      "url": "/hotels/history/godollo-grassalkovich-to-royalty/"
+    },
+    {
+      "section": "walk",
+      "label": "Visiting Queen Elisabeth’s residence at Gödöllő",
+      "url": "/hotels/history/godollo-elisabeth-interiors/"
+    },
+    {
+      "section": "walk",
+      "label": "What the restoration adds to Gödöllő’s history",
+      "url": "/hotels/history/godollo-restoration-after-1996/"
+    }
+  ],
+  "city": "Gödöllö",
+  "sources": [
+    [
+      "Château de Versailles · Royal Palace of Gödöllő",
+      "https://en.chateauversailles.fr/royal-silks-europe/royal-palace-godollo"
+    ]
+  ]
+}

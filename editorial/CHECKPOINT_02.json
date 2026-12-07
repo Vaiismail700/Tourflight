@@ -1,0 +1,52 @@
+{
+  "base": "Tourflight_Checkpoint_01.zip",
+  "completed_new_city_guides": 3,
+  "pending_toward_1000_city_guides": 997,
+  "completed_new_feature_articles": 6,
+  "total_new_english_articles": 9,
+  "city_guides_before": 159,
+  "city_guides_after": 162,
+  "catalogue_destinations": 50359,
+  "catalogue_destinations_pending": 50197,
+  "existing_feature_articles_preserved": 9,
+  "new_urls": [
+    "/hotels/europe/de/Aachen.html",
+    "/hotels/europe/de/L%C3%BCbeck.html",
+    "/hotels/europe/de/Quedlinburg.html",
+    "/hotels/history/quedlinburg-timber-framed-streets/",
+    "/hotels/history/aachen-palace/",
+    "/hotels/history/quedlinburg-castle-hill/",
+    "/hotels/history/lubeck-gate-and-warehouses/",
+    "/hotels/history/aachen-treasury/",
+    "/hotels/history/lubeck-market-and-st-marys/"
+  ],
+  "checks": {
+    "renderer_canonical_sitemap_article_schema_and_links": "pass (catalogue fixture)",
+    "max_eight_word_sequence_overlap_against_other_english_articles_by_url": {
+      "/hotels/europe/de/Aachen.html": 0.0,
+      "/hotels/europe/de/L%C3%BCbeck.html": 0.0,
+      "/hotels/europe/de/Quedlinburg.html": 0.0,
+      "/hotels/history/quedlinburg-timber-framed-streets/": 0.0,
+      "/hotels/history/aachen-palace/": 0.0,
+      "/hotels/history/quedlinburg-castle-hill/": 0.0,
+      "/hotels/history/lubeck-gate-and-warehouses/": 0.0,
+      "/hotels/history/aachen-treasury/": 0.0,
+      "/hotels/history/lubeck-market-and-st-marys/": 0.0
+    },
+    "existing_files_with_modified_bytes": [
+      "hotel-heritage/features/history-topics.json",
+      "HISTORY_COVERAGE.csv"
+    ],
+    "existing_history_topics_preserved_as_identical_records": true,
+    "existing_jpeg_files": 399,
+    "distinct_jpegs_referenced_in_heritage_photo_metadata": 399,
+    "incomplete_credit_metadata": []
+  },
+  "limitations": [
+    "The requested 171-article baseline could not be reproduced from this ZIP. Existing records were retained.",
+    "Original English writing with source links. No exhaustive third-party plagiarism search.",
+    "No photos added. Existing photo license metadata is not proof of rights. Independent license and legacy text provenance review remains open. No confirmed unauthorized content removed.",
+    "English-only additions use the existing renderer without changing translation or ad code. Existing ZIP omits the production cities.json.gz, so renderer checks used a fixture. No live deployment or AdSense review.",
+    "Checkpoint 01 editorial drafts are retained as archival materials. Aachen was expanded for this batch."
+  ]
+}

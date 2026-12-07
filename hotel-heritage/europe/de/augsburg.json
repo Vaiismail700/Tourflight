@@ -1,0 +1,83 @@
+{
+  "heading": "Augsburg",
+  "historyTitle": "Canals, water towers and the Fuggerei",
+  "seoTitle": "Augsburg — Canals, water towers and the Fuggerei",
+  "focus": "Canals, water towers and the Fuggerei",
+  "summary": "Explore Augsburg through the infrastructure that supplied water and the foundation that provided housing.",
+  "history": [
+    "Explore Augsburg through the infrastructure that supplied water and the foundation that provided housing."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Water distributed across a city",
+      "text": "Augsburg’s recognised system developed in stages from the fourteenth century onwards. The canals carried water through the city and into settings that needed it for different purposes. Look at a channel in relation to the adjacent streets and buildings. The route of the water, as much as its presence at a particular landmark, explains why UNESCO treats the sites as elements of one system."
+    },
+    {
+      "id": "part-2",
+      "title": "From pumps to public fountains",
+      "text": "The water towers built between the fifteenth and seventeenth centuries housed machinery. Raising water provided a way to distribute it at useful heights. The monumental fountains gave the city conspicuous places where water could be seen. Compare the function of a tower that contains equipment with that of a fountain designed to address a public square."
+    },
+    {
+      "id": "part-3",
+      "title": "A different form of urban provision",
+      "text": "Jakob Fugger’s deed of 1521 established the foundation behind the Fuggerei. The Museum of History and Living traces the settlement through residents’ lives, the family’s decisions and the destruction it suffered in the Second World War. Use the foundation document and the inhabited setting to think about how a charitable commitment could continue through changes in the city around it."
+    },
+    {
+      "id": "part-4",
+      "title": "Why the system continued to grow",
+      "text": "The water-cooled butchers’ hall and the later hydroelectric stations illustrate uses beyond drinking water. Each had a different relationship to flow, temperature or power. A second visit focused on the canals gives these later uses room alongside the towers and fountains. It also helps connect technological changes with the practical requirements of businesses and households."
+    }
+  ],
+  "walk": {
+    "title": "Plan the visit",
+    "text": "Start with the public fountains and a canal-side walk. Set aside separate time for the Fuggerei exhibition and follow the foundation’s visitor rules in the residential settlement."
+  },
+  "stay": {
+    "title": "Timing the visit",
+    "text": "Give the principal indoor stop its own time and check the operator’s visitor information before setting out."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Water Management System of Augsburg",
+      "url": "https://whc.unesco.org/en/list/1580/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Water Management System of Augsburg",
+      "url": "https://whc.unesco.org/en/list/1580/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Fugger Foundations · Museum of History and Living",
+      "url": "https://www.fugger.de/en/fuggerei/museum/museum-of-history-and-living"
+    },
+    {
+      "section": "chapter-3",
+      "label": "UNESCO · Water Management System of Augsburg",
+      "url": "https://whc.unesco.org/en/list/1580/"
+    },
+    {
+      "section": "walk",
+      "label": "Reading Augsburg’s water towers and fountains",
+      "url": "/hotels/history/augsburg-water-towers/"
+    },
+    {
+      "section": "walk",
+      "label": "Reading the Fuggerei through its foundation deed",
+      "url": "/hotels/history/augsburg-fuggerei/"
+    }
+  ],
+  "city": "Augsburg",
+  "sources": [
+    [
+      "UNESCO · Water Management System of Augsburg",
+      "https://whc.unesco.org/en/list/1580/"
+    ],
+    [
+      "Fugger Foundations · Museum of History and Living",
+      "https://www.fugger.de/en/fuggerei/museum/museum-of-history-and-living"
+    ]
+  ]
+}

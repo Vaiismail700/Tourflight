@@ -1,0 +1,83 @@
+{
+  "heading": "Kutná Hora",
+  "historyTitle": "The silver town and its two great churches",
+  "focus": "The silver town and its two great churches",
+  "seoTitle": "Kutná Hora · The silver town and its two great churches",
+  "summary": "Follow Kutná Hora from its medieval mining economy to St Barbara’s and the cathedral at Sedlec.",
+  "history": [
+    "Follow Kutná Hora from its medieval mining economy to St Barbara’s and the cathedral at Sedlec."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Silver gives rise to a royal town",
+      "text": "Mining rich veins of silver ore drove the settlement’s growth from the end of the thirteenth century. Kutná Hora became a royal city in the fourteenth. Look at the surviving streets as well as the church buildings. Houses and routes of movement give a different scale to a story often told through the wealth visible in large monuments."
+    },
+    {
+      "id": "part-2",
+      "title": "St Barbara’s and the late Gothic town",
+      "text": "The Church of St Barbara represents the wealth and architectural ambition of the town. Approach it on foot and use the exterior to locate its major volumes before entering. The building can then be read in relation to the town that supported it, as well as through the forms of late Gothic church architecture."
+    },
+    {
+      "id": "part-3",
+      "title": "Sedlec and the architecture of rebuilding",
+      "text": "The Cathedral of Our Lady at Sedlec was restored in the early eighteenth century in a style shaped by Baroque taste. That history gives the church a different kind of relationship to the Middle Ages. Visit both churches with an eye to which parts of their appearance reflect a later period and how the earlier setting guided subsequent work."
+    },
+    {
+      "id": "part-4",
+      "title": "Two districts in a single itinerary",
+      "text": "The town centre and Sedlec are separate stops. The municipal travel guide maps routes between the centre, the monuments and the railway stations. Use that information to plan the two parts of the visit. Allow time in the old streets rather than moving directly from the station to a church and back."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Spend one part of the day in the historic centre and at St Barbara’s, then allow a separate visit to Sedlec."
+  },
+  "stay": {
+    "title": "Allowing time",
+    "text": "Check interior access with the operator and leave time for the outdoor route between stops."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Kutná Hora and Sedlec",
+      "url": "https://whc.unesco.org/en/list/732/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Kutná Hora and Sedlec",
+      "url": "https://whc.unesco.org/en/list/732/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Kutná Hora and Sedlec",
+      "url": "https://whc.unesco.org/en/list/732/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "City of Kutná Hora · Travel between the old town and Sedlec",
+      "url": "https://vhd.kutnahora.cz/jak-cestovat-po-kutne-hore/"
+    },
+    {
+      "section": "walk",
+      "label": "St Barbara’s and the streets of a silver town",
+      "url": "/hotels/history/kutna-hora-st-barbaras/"
+    },
+    {
+      "section": "walk",
+      "label": "What the restoration at Sedlec changed",
+      "url": "/hotels/history/kutna-hora-sedlec-cathedral/"
+    }
+  ],
+  "city": "Kutna Hora",
+  "sources": [
+    [
+      "UNESCO · Kutná Hora and Sedlec",
+      "https://whc.unesco.org/en/list/732/"
+    ],
+    [
+      "City of Kutná Hora · Travel between the old town and Sedlec",
+      "https://vhd.kutnahora.cz/jak-cestovat-po-kutne-hore/"
+    ]
+  ]
+}

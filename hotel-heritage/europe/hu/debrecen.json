@@ -1,0 +1,73 @@
+{
+  "heading": "Debrecen",
+  "historyTitle": "A Reformed church, a college and the events of 1849",
+  "focus": "A Reformed church, a college and the events of 1849",
+  "seoTitle": "Debrecen · A Reformed church, a college and the events of 1849",
+  "summary": "Explore two neighbouring institutions that tell Debrecen’s stories of worship, education and political assembly.",
+  "history": [
+    "Explore two neighbouring institutions that tell Debrecen’s stories of worship, education and political assembly."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "The Great Church after the fire",
+      "text": "The church’s familiar Classicist appearance developed after the fire of 1802. Look at its frontage from Kossuth Square before entering. The open ground puts the building at a scale that is hard to appreciate from its doorway. The rebuilding belongs to the architectural history of a congregation whose site had already seen several changes."
+    },
+    {
+      "id": "part-2",
+      "title": "A college with a longer educational history",
+      "text": "The Reformed College dates its establishment to 1538. Its museum follows education, student life and religious art. The library and oratory extend that account through rooms with distinct purposes. Start with the exhibits and then use the building to see how teaching and the keeping of books took shape in physical spaces."
+    },
+    {
+      "id": "part-3",
+      "title": "The events of 1849 took place in more than one room",
+      "text": "The National Assembly met in the college oratory in 1849. On April 14 of that year Lajos Kossuth read the Declaration of Independence in the Great Church. Walk between both settings before going farther through the city. The short route links an assembly room with a much larger place used for a public declaration."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Begin in Kossuth Square, then visit the Reformed College. Check opening arrangements and religious services separately."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Visit Debrecen · Reformed Great Church",
+      "url": "https://visitdebrecen.com/see-do/reformed-great-church/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Debrecen · Museum of the Reformed College",
+      "url": "https://visitdebrecen.com/see-do/museum-of-debrecen-reformed-college/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Debrecen · Reformed Great Church",
+      "url": "https://visitdebrecen.com/see-do/reformed-great-church/"
+    },
+    {
+      "section": "walk",
+      "label": "Two Debrecen rooms in the history of 1849",
+      "url": "/hotels/history/debrecen-kossuth-1849/"
+    },
+    {
+      "section": "walk",
+      "label": "Teaching, books and student life at Debrecen’s Reformed College",
+      "url": "/hotels/history/debrecen-reformed-college-library/"
+    }
+  ],
+  "city": "Debrecen",
+  "sources": [
+    [
+      "Visit Debrecen · Reformed Great Church",
+      "https://visitdebrecen.com/see-do/reformed-great-church/"
+    ],
+    [
+      "Visit Debrecen · Museum of the Reformed College",
+      "https://visitdebrecen.com/see-do/museum-of-debrecen-reformed-college/"
+    ]
+  ]
+}

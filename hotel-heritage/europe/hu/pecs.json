@@ -1,0 +1,78 @@
+{
+  "heading": "Pécs",
+  "historyTitle": "From painted Roman tombs to the Zsolnay ceramics tradition",
+  "focus": "From painted Roman tombs to the Zsolnay ceramics tradition",
+  "seoTitle": "Pécs · From painted Roman tombs to the Zsolnay ceramics tradition",
+  "summary": "Explore Pécs through two kinds of decorated surface separated by many centuries.",
+  "history": [
+    "Explore Pécs through two kinds of decorated surface separated by many centuries."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "A Roman cemetery beneath modern streets",
+      "text": "In the fourth century, decorated tombs were constructed at Sopianae, the Roman town on the site of modern Pécs. Some combined a burial chamber below ground with a memorial building above it. Begin by finding the site in the modern city. This change of level makes the ancient use easier to understand than an isolated view of the paintings."
+    },
+    {
+      "id": "part-2",
+      "title": "What the painted chambers preserve",
+      "text": "The murals are important evidence of early Christian visual culture in Roman Pannonia. Look at how imagery is distributed around a chamber and where it would have been visible to someone entering. The form of the room matters because the work was created to be seen within a burial setting."
+    },
+    {
+      "id": "part-3",
+      "title": "Ceramics in an industrial city",
+      "text": "Miklós Zsolnay founded the Pécs factory in 1853. His son Vilmos developed its international reputation through exhibitions. The iridescent Eosin finish appeared in 1893. Explore the ceramics separately from the necropolis, using changing reflections on the glaze as an entry point to the later history of materials and manufacture."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Visit the underground heritage site and a Zsolnay collection in separate parts of the day. Verify current access at each venue."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Early Christian Necropolis of Pécs",
+      "url": "https://whc.unesco.org/en/list/853/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Early Christian Necropolis of Pécs",
+      "url": "https://whc.unesco.org/en/list/853/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Zsolnay · History of the Pécs factory",
+      "url": "https://www.zsolnay.hu/pages/thehistory"
+    },
+    {
+      "section": "walk",
+      "label": "Why the painted tombs of Sopianae have two levels",
+      "url": "/hotels/history/pecs-sopianae-painted-tombs/"
+    },
+    {
+      "section": "walk",
+      "label": "How to look at Zsolnay’s iridescent Eosin glaze",
+      "url": "/hotels/history/pecs-zsolnay-eosin/"
+    },
+    {
+      "section": "walk",
+      "label": "Two ways to look at decorated surfaces in Pécs",
+      "url": "/hotels/history/pecs-painted-surface-and-glaze/"
+    }
+  ],
+  "city": "Pecs",
+  "sources": [
+    [
+      "UNESCO · Early Christian Necropolis of Pécs",
+      "https://whc.unesco.org/en/list/853/"
+    ],
+    [
+      "Zsolnay · History of the Pécs factory",
+      "https://www.zsolnay.hu/pages/thehistory"
+    ]
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "heading": "Budva",
+  "historyTitle": "A fortified peninsula on the Adriatic",
+  "focus": "A fortified peninsula on the Adriatic",
+  "seoTitle": "Budva · A fortified peninsula on the Adriatic",
+  "summary": "Explore Budva’s island origins, old walls and the history of earthquake damage to its compact centre.",
+  "history": [
+    "Explore Budva’s island origins, old walls and the history of earthquake damage to its compact centre."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "A former island becomes a peninsula",
+      "text": "The old town occupies ground once separated from the mainland. A sandy connection made it a peninsula. Start outside the centre and trace the old town outline from a public coastal viewpoint. The waterside setting explains why a short approach from land still leads to a distinct and compact townscape."
+    },
+    {
+      "id": "part-2",
+      "title": "The wall line and streets",
+      "text": "Budva’s walls retain features of the period of Venetian rule. Follow a public approach beside them before entering a smaller street. The change from an enclosing edge to narrow internal routes gives the settlement a scale that a view from the coast alone cannot supply."
+    },
+    {
+      "id": "part-3",
+      "title": "Two earthquake dates",
+      "text": "The old town was damaged by earthquakes in 1667 and 1979. Give this history a place when looking at buildings that appear to belong to a single period. Some sections reflect work made necessary by damage. Continue to the vicinity of the Citadel and churches to see the range of structures within the enclosure."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Take a public exterior walk before exploring the lanes and check access for any ticketed sites."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Visit Montenegro · Budva Old Town",
+      "url": "https://www.visit-montenegro.com/destinations/budva/attractions/old-town/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Montenegro · Budva Old Town",
+      "url": "https://www.visit-montenegro.com/destinations/budva/attractions/old-town/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Montenegro · Budva Old Town",
+      "url": "https://www.visit-montenegro.com/destinations/budva/attractions/old-town/"
+    },
+    {
+      "section": "walk",
+      "label": "How Budva’s old island remains visible",
+      "url": "/hotels/history/budva-old-town-peninsula/"
+    },
+    {
+      "section": "walk",
+      "label": "Reading Budva’s walls after two earthquakes",
+      "url": "/hotels/history/budva-earthquakes-and-walls/"
+    }
+  ],
+  "city": "Budva",
+  "sources": [
+    [
+      "Visit Montenegro · Budva Old Town",
+      "https://www.visit-montenegro.com/destinations/budva/attractions/old-town/"
+    ]
+  ]
+}

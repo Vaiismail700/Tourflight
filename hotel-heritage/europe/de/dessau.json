@@ -1,0 +1,131 @@
+{
+  "heading": "Dessau",
+  "historyTitle": "Bauhaus workshops and Enlightenment landscapes",
+  "seoTitle": "Dessau — Bauhaus workshops and Enlightenment landscapes",
+  "focus": "Bauhaus workshops and Enlightenment landscapes",
+  "summary": "Follow Dessau’s history from an eighteenth-century landscape project to the schools, houses and estates of twentieth-century design reform.",
+  "history": [
+    "Follow Dessau’s history from an eighteenth-century landscape project to the schools, houses and estates of twentieth-century design reform."
+  ],
+  "chapters": [
+    {
+      "id": "section-1",
+      "title": "Before the modernist school",
+      "text": "Prince Leopold III Friedrich Franz and Friedrich Wilhelm von Erdmannsdorff took an interest in English landscape design. Their Garden Kingdom placed new buildings, managed agricultural ground and landscaped parks in relation to one another. Its educational and economic ambitions make the parks part of a wider reform project. Begin with a local landscape such as Georgium and use Wörlitz to extend the visit outside Dessau.",
+      "more": []
+    },
+    {
+      "id": "section-2",
+      "title": "A new school building for the city",
+      "text": "The Bauhaus worked in Dessau from 1925 to 1932. Gropius’s new school building of 1925–26 made the workshops conspicuous in the architecture. Walk around the school to see how distinct wings serve different purposes. The street approach and views from each side reveal the way a school can give teaching, workshop production and circulation their own settings.",
+      "more": []
+    },
+    {
+      "id": "section-3",
+      "title": "Housing as a field of design",
+      "text": "The Masters’ Houses and the Törten housing estate show two sides of the Bauhaus interest in everyday life. At Törten, Gropius’s office developed repeatable housing between 1926 and 1928. The Houses with Balcony Access, designed under Hannes Meyer, followed in 1929–30. By visiting both, you can compare how different clients and budgets shaped the experiments.",
+      "more": []
+    },
+    {
+      "id": "section-4",
+      "title": "A museum and a set of lived-in places",
+      "text": "The Bauhaus museum provides a place to put objects and architectural work in context. The houses and estates take that history back into streets and residential neighbourhoods. Plan a school and museum visit separately from the housing itinerary. There is time to notice how ordinary doors, access routes and gardens work when the estate has a visit of its own.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "How to visit the sites",
+    "text": "Start with the museum, school and Masters’ Houses, then make a separate trip to Törten. Allow extra time for the Garden Kingdom sites."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "Choose accommodation with access to both the school quarter and Törten, especially if you plan an early tour."
+  },
+  "sources": [
+    [
+      "Bauhaus Dessau Foundation · Buildings and locations",
+      "https://bauhaus-dessau.de/en/venues/"
+    ],
+    [
+      "UNESCO · Bauhaus sites",
+      "https://whc.unesco.org/en/list/729/"
+    ],
+    [
+      "UNESCO · Garden Kingdom of Dessau-Wörlitz",
+      "https://whc.unesco.org/en/list/534/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Bauhaus Dessau Foundation · Buildings and locations",
+      "url": "https://bauhaus-dessau.de/en/venues/"
+    },
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Bauhaus sites",
+      "url": "https://whc.unesco.org/en/list/729/"
+    },
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Garden Kingdom of Dessau-Wörlitz",
+      "url": "https://whc.unesco.org/en/list/534/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Bauhaus Dessau Foundation · Buildings and locations",
+      "url": "https://bauhaus-dessau.de/en/venues/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Bauhaus sites",
+      "url": "https://whc.unesco.org/en/list/729/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Garden Kingdom of Dessau-Wörlitz",
+      "url": "https://whc.unesco.org/en/list/534/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Bauhaus Dessau Foundation · Buildings and locations",
+      "url": "https://bauhaus-dessau.de/en/venues/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Bauhaus sites",
+      "url": "https://whc.unesco.org/en/list/729/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Garden Kingdom of Dessau-Wörlitz",
+      "url": "https://whc.unesco.org/en/list/534/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Bauhaus Dessau Foundation · Buildings and locations",
+      "url": "https://bauhaus-dessau.de/en/venues/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "UNESCO · Bauhaus sites",
+      "url": "https://whc.unesco.org/en/list/729/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "UNESCO · Garden Kingdom of Dessau-Wörlitz",
+      "url": "https://whc.unesco.org/en/list/534/"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/dessau-bauhaus-school-and-masters-houses/",
+      "label": "From the Bauhaus workshop to the Masters’ Houses"
+    },
+    {
+      "section": "walk",
+      "url": "/hotels/history/dessau-toerten-housing/",
+      "label": "Two ideas about economical housing at Dessau-Törten"
+    }
+  ],
+  "city": "Dessau"
+}

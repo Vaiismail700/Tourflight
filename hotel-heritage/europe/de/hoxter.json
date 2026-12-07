@@ -1,0 +1,79 @@
+{
+  "heading": "Höxter",
+  "historyTitle": "From Höxter to the Carolingian abbey at Corvey",
+  "seoTitle": "Höxter — From Höxter to the Carolingian abbey at Corvey",
+  "focus": "From Höxter to the Carolingian abbey at Corvey",
+  "summary": "Walk from the town towards Corvey to read a surviving church entrance and the archaeological traces of an imperial abbey.",
+  "history": [
+    "Walk from the town towards Corvey to read a surviving church entrance and the archaeological traces of an imperial abbey."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "The Weser approach",
+      "text": "Corvey lies on the west side of the Weser, east of Höxter. The rural setting remains a significant part of what visitors see. Look for the stone towers as you approach. The first view gives a sense of the way an institution beyond the town could establish a distinct place in the landscape before its individual buildings become clear."
+    },
+    {
+      "id": "part-2",
+      "title": "An abbey within an empire",
+      "text": "The Carolingian foundation took shape in the ninth century. Imperial monasteries played roles in territorial administration and the spread of Christianity. Corvey gives those functions a physical setting. Think about the difference between the daily life of a monastery and the political purposes served by its association with imperial power."
+    },
+    {
+      "id": "part-3",
+      "title": "The surviving western structure",
+      "text": "The westwork, at the entrance end of the church, is the standing feature from the Carolingian period. Its towers and decorated spaces let visitors see a building type that is otherwise hard to encounter intact. Start with the outline outdoors and then use the interior interpretation to understand what the levels of the building held."
+    },
+    {
+      "id": "part-4",
+      "title": "Reading the part that survives underground",
+      "text": "The Civitas preserves archaeological evidence of a larger complex. Much of the site has only been partly excavated. A map helps place the building you can enter in relation to the rest of the designation. The difference between standing fabric and buried evidence gives a visitor two ways to understand the scale of early Corvey."
+    }
+  ],
+  "walk": {
+    "title": "Planning your visit",
+    "text": "Allow a separate trip out from central Höxter to the site and check which interiors and interpretive areas are open."
+  },
+  "stay": {
+    "title": "Time for the site",
+    "text": "Check current access and keep time for an unhurried walk before or after your interior visit."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Carolingian Westwork and Civitas Corvey",
+      "url": "https://whc.unesco.org/en/list/1447/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Carolingian Westwork and Civitas Corvey",
+      "url": "https://whc.unesco.org/en/list/1447/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Carolingian Westwork and Civitas Corvey",
+      "url": "https://whc.unesco.org/en/list/1447/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "UNESCO · Carolingian Westwork and Civitas Corvey",
+      "url": "https://whc.unesco.org/en/list/1447/"
+    },
+    {
+      "section": "walk",
+      "label": "How to look at the Carolingian westwork at Corvey",
+      "url": "/hotels/history/hoxter-corvey-westwork/"
+    },
+    {
+      "section": "walk",
+      "label": "The Corvey that survives as archaeology",
+      "url": "/hotels/history/hoxter-civitas-corvey/"
+    }
+  ],
+  "city": "Höxter",
+  "sources": [
+    [
+      "UNESCO · Carolingian Westwork and Civitas Corvey",
+      "https://whc.unesco.org/en/list/1447/"
+    ]
+  ]
+}

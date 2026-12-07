@@ -1,0 +1,17 @@
+{
+  "base": "Tourflight_Checkpoint_17.zip",
+  "total_city_guides": 204,
+  "new_city_guides": 2,
+  "new_features": 4,
+  "city_guides_completed_since_checkpoint_07": 24,
+  "city_guides_remaining": 976,
+  "verified_routes": [
+    "/hotels/europe/at/Graz.html",
+    "/hotels/europe/at/Linz.html",
+    "/hotels/history/graz-centre-and-eggenberg/",
+    "/hotels/history/graz-eggenberg-planetary-room/",
+    "/hotels/history/linz-ars-electronica-1996-2009/",
+    "/hotels/history/linz-hauptplatz-trinity-column/"
+  ],
+  "legacy_rights_review": "Pending"
+}

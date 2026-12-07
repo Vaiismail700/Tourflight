@@ -1,0 +1,74 @@
+{
+  "heading": "Esztergom",
+  "historyTitle": "An older Renaissance chapel inside Esztergom Basilica",
+  "focus": "An older Renaissance chapel inside Esztergom Basilica",
+  "seoTitle": "Esztergom · An older Renaissance chapel inside Esztergom Basilica",
+  "summary": "Follow the Bakócz Chapel from the former cathedral into the nineteenth-century basilica that now contains it.",
+  "history": [
+    "Follow the Bakócz Chapel from the former cathedral into the nineteenth-century basilica that now contains it."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Begin with the chapel’s intended purpose",
+      "text": "Archbishop Tamás Bakócz commissioned a burial chapel, begun in 1506. Its red marble came from Süttő and the basilica identifies Johannes Fiorentinus as its master builder. Looking closely at the material and the joints makes the small room worth a separate visit before returning to the larger church."
+    },
+    {
+      "id": "part-2",
+      "title": "How the chapel changed position",
+      "text": "During construction of the new basilica in 1822–23, János Packh had the chapel dismantled into around 1,600 pieces for reinstallation. That move helps explain why a Renaissance room survives within a much later church. Locate it on the basilica plan so its current relationship to the rest of the building is clear."
+    },
+    {
+      "id": "part-3",
+      "title": "Two scales of religious architecture",
+      "text": "After seeing the chapel, return to the main interior and compare the spaces. The room was made for a relatively focused use, while the basilica puts groups of visitors and worshippers within a large common setting. Give both their own time and read the installation history rather than assuming all the fabric belongs to the same project."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Locate the chapel before entering and check the basilica’s access information for your date."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Esztergom Basilica · Visitor attractions and chapel history",
+      "url": "https://bazilika-esztergom.hu/en/attractions"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Esztergom Basilica · Visitor attractions and chapel history",
+      "url": "https://bazilika-esztergom.hu/en/attractions"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Esztergom Basilica · Visitor attractions and chapel history",
+      "url": "https://bazilika-esztergom.hu/en/attractions"
+    },
+    {
+      "section": "walk",
+      "label": "The red marble of the Bakócz Chapel",
+      "url": "/hotels/history/esztergom-bakocz-material/"
+    },
+    {
+      "section": "walk",
+      "label": "How Esztergom’s Renaissance chapel was moved",
+      "url": "/hotels/history/esztergom-relocated-chapel/"
+    },
+    {
+      "section": "walk",
+      "label": "Reading the basilica plan before visiting",
+      "url": "/hotels/history/esztergom-basilica-plan/"
+    }
+  ],
+  "city": "Esztergom",
+  "sources": [
+    [
+      "Esztergom Basilica · Visitor attractions and chapel history",
+      "https://bazilika-esztergom.hu/en/attractions"
+    ]
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "base": "Tourflight_Checkpoint_06.zip",
+  "requested_english_articles": 100,
+  "completed_english_articles": 9,
+  "remaining_english_articles": 91,
+  "new_guides": 3,
+  "new_features": 6,
+  "total_city_guides": 180,
+  "verified_local_routes": [
+    "/hotels/europe/de/Dresden.html",
+    "/hotels/europe/de/Leipzig.html",
+    "/hotels/europe/de/Lorsch.html",
+    "/hotels/history/dresden-frauenkirche-reconstruction/",
+    "/hotels/history/dresden-zwinger-collections/",
+    "/hotels/history/leipzig-bach-two-churches/",
+    "/hotels/history/leipzig-nikolaikirche-1989/",
+    "/hotels/history/lorsch-altenmunster/",
+    "/hotels/history/lorsch-kings-hall/"
+  ],
+  "notes": [
+    "Legacy copyright review remains open.",
+    "Production deployment was not tested."
+  ]
+}

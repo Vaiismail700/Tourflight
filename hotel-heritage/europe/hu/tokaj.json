@@ -1,0 +1,69 @@
+{
+  "heading": "Tokaj",
+  "historyTitle": "A wine town at the meeting of the Bodrog and Tisza",
+  "focus": "A wine town at the meeting of the Bodrog and Tisza",
+  "seoTitle": "Tokaj · A wine town at the meeting of the Bodrog and Tisza",
+  "summary": "Explore Tokaj through the river confluence, hillside vineyards and the cellar network of the wider wine region.",
+  "history": [
+    "Explore Tokaj through the river confluence, hillside vineyards and the cellar network of the wider wine region."
+  ],
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "The river routes and the hills",
+      "text": "Tokaj sits at the confluence of the Bodrog and Tisza, where the foothills of the Zemplén Mountains meet lower ground. Begin beside the water and identify the direction of the slopes. The setting puts two distinct activities in view: growing vines on suitable land and moving people and goods through the settlements of the valley."
+    },
+    {
+      "id": "part-2",
+      "title": "A landscape with both fields and cellars",
+      "text": "The UNESCO designation treats farms, vineyards, settlements and deep cellars as parts of one cultural landscape. A cellar occupied a different part of the production cycle from a vineyard. Use an authorised visit to see the space set aside for storage, then return outdoors and examine how far the cultivated ground extends beyond the streets."
+    },
+    {
+      "id": "part-3",
+      "title": "A regional history beyond the name on a label",
+      "text": "Winemaking in Tokaj developed within a regional system of production whose management and quality were regulated for centuries. The town that gives the wine its familiar name offers a starting point. Follow the wider landscape on a map to understand why surrounding farms and villages matter alongside the principal visitor stops in town."
+    }
+  ],
+  "walk": {
+    "title": "Planning the visit",
+    "text": "Start at the rivers and arrange any cellar visit with its operator. Set a separate time for a public route near the vineyards."
+  },
+  "stay": {
+    "title": "Time for each stop",
+    "text": "Allow separate time for interiors and outdoor approaches."
+  },
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Tokaj Wine Region Historic Cultural Landscape",
+      "url": "https://whc.unesco.org/en/list/1063/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Tokaj Wine Region Historic Cultural Landscape",
+      "url": "https://whc.unesco.org/en/list/1063/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Tokaj Wine Region Historic Cultural Landscape",
+      "url": "https://whc.unesco.org/en/list/1063/"
+    },
+    {
+      "section": "walk",
+      "label": "What Tokaj’s cellars add to a vineyard visit",
+      "url": "/hotels/history/tokaj-cellar-landscape/"
+    },
+    {
+      "section": "walk",
+      "label": "Read Tokaj’s geography at the confluence",
+      "url": "/hotels/history/tokaj-bodrog-tisza/"
+    }
+  ],
+  "city": "Tokaj",
+  "sources": [
+    [
+      "UNESCO · Tokaj Wine Region Historic Cultural Landscape",
+      "https://whc.unesco.org/en/list/1063/"
+    ]
+  ]
+}
