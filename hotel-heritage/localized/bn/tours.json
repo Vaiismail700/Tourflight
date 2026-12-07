@@ -1,0 +1,91 @@
+{
+  "original": "/hotels/europe/fr/Tours.html",
+  "aliases": [
+    "Tours",
+    "তুর"
+  ],
+  "article": {
+    "heading": "তুর",
+    "historyTitle": "লোয়ারের সাঁ গাতিয়াঁ, সাঁ মার্তাঁ ও প্লাস প্লুমরোর শহর",
+    "summary": "তুরের দুই ধর্মীয় কেন্দ্র আর তাদের যাতায়াতের পথে গড়া বাড়ি ও বাজারের ইতিহাস।",
+    "history": [
+      "তুরের দুই ধর্মীয় কেন্দ্র আর তাদের যাতায়াতের পথে গড়া বাড়ি ও বাজারের ইতিহাস।"
+    ],
+    "chapters": [
+      {
+        "id": "cathedral",
+        "title": "কাইজারোদুনুম থেকে ক্যাথেড্রালের পাড়া",
+        "text": "রোমান কাইজারোদুনুম লোয়ারের ধারে ছিল এবং আশপাশের অঞ্চলের বড় কেন্দ্র হয়। নগরের ধর্ম ও শাসন বদলালেও পূর্ব দিকের সেই কেন্দ্রের কিছু অংশ পরের ক্যাথেড্রালপাড়ায় টিকে থাকে। সাঁ গাতিয়াঁ গির্জা কয়েক শতক ধরে তৈরি ও বদলেছে। গথিক ভবন আর সম্মুখভাগের ওপরের পরের কাজের পার্থক্য চোখে পড়ে। ক্যাথেড্রাল থেকে নদীর দিকে হাঁটুন। যার প্রধান যোগাযোগ নদীপথ, সেই নগরে ধর্মীয় পাড়া ও পুরোনো বসতির কেন্দ্র কীভাবে একসঙ্গে ছিল, তা বুঝতে সুবিধা হয়।",
+        "more": [],
+        "caption": "সাঁ গাতিয়াঁ ক্যাথেড্রাল"
+      },
+      {
+        "id": "martin",
+        "title": "সাঁ মার্তাঁর সমাধি ও তুরের দ্বিতীয় কেন্দ্র",
+        "text": "চতুর্থ শতকের শেষ দিকে তুরের মার্তাঁর মৃত্যুর পর তাঁর সমাধি তীর্থযাত্রীদের গুরুত্বপূর্ণ গন্তব্য হয়। ক্যাথেড্রালের পশ্চিমে তাকে ঘিরে ধর্মীয় ও বাণিজ্যিক পাড়া গড়ে। বিপ্লবের পর পুরোনো ব্যাসিলিকার অধিকাংশ হারিয়ে যায়। টিকে থাকা টাওয়ার আর স্থপতি ভিক্তর লালুর সঙ্গে যুক্ত পরের ব্যাসিলিকায় তাই একই ঐতিহ্যের দুই সময় দেখা যায়। শার্লমান টাওয়ার আর ব্যাসিলিকাকে আলাদা প্রমাণ ধরে দেখুন। একটি আগের চত্বরের অবস্থান রাখে, আরেকটি দেখায় আধুনিক শহরে সেই ভক্তির জন্য নতুন ভবন কীভাবে হয়েছিল।",
+        "more": [],
+        "caption": "তুরে সাঁ মার্তাঁ ব্যাসিলিকা"
+      },
+      {
+        "id": "markets",
+        "title": "প্লাস প্লুমরো ও পুরোনো তুরের দৈনন্দিন জীবন",
+        "text": "প্লাস প্লুমরোর আশপাশের রাস্তা পুরোনো কেন্দ্রের পশ্চিমে বাসার ঘর, নিচতলার কেনাবেচা ও সরু জমির সম্পর্ক দেখায়। আধুনিক ব্যবসার পাশে কাঠের কাঠামোর ঘর টিকে আছে। এক ভবনের ভিন্ন ব্যবহারের চিহ্নও মেলে। বর্তমান চত্বরে পুরোনো বাড়ি রক্ষা ও পুনর্ব্যবহারের সিদ্ধান্তের ছাপ আছে। শুধু খোলা চত্বর না দেখে গলি ধরে হাঁটুন। কাছে তীর্থযাত্রী টানত যে ধর্মীয় পাড়া, তার সঙ্গে পরিবার, বাজার আর অতিথিদের থাকার ও সেবার চাহিদার যোগ বোঝা যায়।",
+        "more": [],
+        "caption": "প্লাস প্লুমরোর পূর্ব দিকে পাথরের বাড়ি"
+      }
+    ],
+    "editorialLinks": [
+      {
+        "section": "chapter-0",
+        "label": "Tours Tourism · Cathedral of Saint-Gatien",
+        "url": "https://www.tours-tourisme.fr/preparez-votre-sejour/chateaux/cathedrale-saint-gatien/"
+      },
+      {
+        "section": "chapter-1",
+        "label": "Tours Tourism · Historic monuments of Tours",
+        "url": "https://www.tours-tourisme.fr/en/blog/se-cultiver/11-monuments-historiques-a-ne-pas-manquer-a-tours/"
+      },
+      {
+        "section": "chapter-2",
+        "label": "Tours Tourism · Historic streets of Old Tours",
+        "url": "https://www.tours-tourisme.fr/en/preparez-votre-sejour/visites-guidees/visite-guidee-nocturne/"
+      },
+      {
+        "section": "chapter-2",
+        "label": "রুয়াঁ শহরের ইতিহাস পড়ুন",
+        "url": "/hotels/europe/fr/Rouen.html"
+      },
+      {
+        "section": "walk",
+        "label": "শার্ত্রের ক্যাথেড্রাল ও রঙিন কাচের ইতিহাস পড়ুন",
+        "url": "/hotels/europe/fr/Chartres.html"
+      }
+    ],
+    "sources": [
+      [
+        "Tours Tourism · Cathedral of Saint-Gatien",
+        "https://www.tours-tourisme.fr/preparez-votre-sejour/chateaux/cathedrale-saint-gatien/"
+      ],
+      [
+        "Tours Tourism · Historic monuments of Tours",
+        "https://www.tours-tourisme.fr/en/blog/se-cultiver/11-monuments-historiques-a-ne-pas-manquer-a-tours/"
+      ],
+      [
+        "Tours Tourism · Historic streets of Old Tours",
+        "https://www.tours-tourisme.fr/en/preparez-votre-sejour/visites-guidees/visite-guidee-nocturne/"
+      ]
+    ],
+    "revised": "2026-12-07",
+    "hotels": [],
+    "walk": {
+      "title": "ঘুরে দেখার পথ",
+      "text": "ক্যাথেড্রাল থেকে লোয়ারের পাশের রাস্তা ধরে পুরোনো তুরে যান।"
+    },
+    "stay": {
+      "title": "কোথায় থাকবেন",
+      "text": "বাইরে যাত্রার জন্য স্টেশনের কাছে, সন্ধ্যার হাঁটার জন্য পুরোনো কেন্দ্রের কাছে থাকুন।"
+    },
+    "seoTitle": "তুর শহরের ইতিহাস ও ভ্রমণ গাইড",
+    "caption": "সাঁ গাতিয়াঁ ক্যাথেড্রাল"
+  }
+}

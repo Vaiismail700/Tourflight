@@ -1,0 +1,126 @@
+{
+  "heading": "Cuenca",
+  "historyTitle": "A town between two gorges, its cathedral and the hanging houses",
+  "summary": "Follow Cuenca’s fortified ridge, the city built after 1177 and houses adapted to a cliff edge.",
+  "history": [
+    "Follow Cuenca’s fortified ridge, the city built after 1177 and houses adapted to a cliff edge."
+  ],
+  "chapters": [
+    {
+      "id": "ridge",
+      "title": "The Júcar and Huécar around a fortified ridge",
+      "text": "Cuenca’s upper town stands between the gorges of the Júcar and Huécar. Under Muslim rule the site offered a defensible position. Its steep approaches continued to determine construction after Castile captured the town in 1177. A viewpoint on the far side of a gorge makes the limited building land visible. The upper town developed along narrow routes where dwellings and institutions needed to fit the ridge. Climb from below if the path suits you. The rise helps explain why control of the approaches was as important as walls in the defence of the settlement.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 498,
+        "author": "Nemo",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cuenca-casco_antiguo-Crestones_de_la_hoz_del_Huecar.jpg",
+        "file": "history-cuenca-es-0.jpg",
+        "alt": "Cuenca’s historic upper town",
+        "caption": "Cuenca’s historic upper town"
+      }
+    },
+    {
+      "id": "cathedral",
+      "title": "A cathedral beside the common square",
+      "text": "The cathedral took shape after Christian conquest and became a focal point in the upper town. Its Gothic fabric has been altered over centuries, and the current front reflects later work. Plaza Mayor beside it served an urban public beyond the church. Look at the cathedral from adjoining lanes as well as from the square. The short change in distance turns it from a major landmark to one wall of a lived-in place. That helps explain how a religious institution was fitted into a tightly constrained centre with other civic needs.",
+      "more": [],
+      "photo": {
+        "w": 750,
+        "h": 750,
+        "author": "Fernando",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cuenca_Cathedral_2020.jpg",
+        "file": "history-cuenca-es-1.jpg",
+        "alt": "Cuenca Cathedral at Plaza Mayor",
+        "caption": "Cuenca Cathedral at Plaza Mayor"
+      }
+    },
+    {
+      "id": "houses",
+      "title": "Cliff-edge houses and a modern art collection",
+      "text": "The Casas Colgadas preserve a way of fitting domestic buildings to the edge of the Huécar gorge, with projecting balconies extending towards the open drop. Their present use includes the Museum of Spanish Abstract Art, opened in 1966 on the initiative of Fernando Zóbel and other artists. The adaptation made a new public destination within residential fabric. View the houses from the bridge area before entering if possible. From across the gorge their position is the main evidence, while inside the route through rooms shows how an old arrangement could be reused rather than erased.",
+      "more": [],
+      "photo": {
+        "w": 500,
+        "h": 750,
+        "author": "Fernando",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Casas_Colgadas.jpg",
+        "file": "history-cuenca-es-2.jpg",
+        "alt": "The Casas Colgadas above the Huécar",
+        "caption": "The Casas Colgadas above the Huécar"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Historic Walled Town of Cuenca",
+      "url": "https://whc.unesco.org/en/list/781/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Spain Tourism · Old Cuenca and its cathedral",
+      "url": "https://www.spain.info/en/destination/cuenca/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Cuenca Tourism · Museum of Spanish Abstract Art",
+      "url": "https://www.visitcuenca.es/es/content/descubre-arte-contemporaneo-museos/museo-de-arte-abstracto-espanol"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Cáceres",
+      "url": "/hotels/europe/es/Caceres.html"
+    },
+    {
+      "section": "walk",
+      "label": "Compare Toledo’s rocky urban setting",
+      "url": "/hotels/europe/es/Toledo.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Historic Walled Town of Cuenca",
+      "https://whc.unesco.org/en/list/781/"
+    ],
+    [
+      "Spain Tourism · Old Cuenca and its cathedral",
+      "https://www.spain.info/en/destination/cuenca/"
+    ],
+    [
+      "Cuenca Tourism · Museum of Spanish Abstract Art",
+      "https://www.visitcuenca.es/es/content/descubre-arte-contemporaneo-museos/museo-de-arte-abstracto-espanol"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Walk through Plaza Mayor and then view the hanging houses from across the gorge."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Check gradients before choosing lodging in the upper town."
+  },
+  "seoTitle": "Cuenca history and travel guide",
+  "city": "Cuenca",
+  "focus": "A town between two gorges, its cathedral and the hanging houses",
+  "photo": {
+    "w": 980,
+    "h": 498,
+    "author": "Nemo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cuenca-casco_antiguo-Crestones_de_la_hoz_del_Huecar.jpg",
+    "file": "history-cuenca-es-0.jpg",
+    "alt": "Cuenca’s historic upper town",
+    "caption": "Cuenca’s historic upper town"
+  }
+}

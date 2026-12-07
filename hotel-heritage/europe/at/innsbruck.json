@@ -1,0 +1,135 @@
+{
+  "heading": "Innsbruck",
+  "historyTitle": "An Alpine river crossing, the Habsburg court and the Olympic city",
+  "summary": "Follow Innsbruck from the Inn crossing to Maximilian’s Golden Roof and the twentieth-century games on the mountain slopes.",
+  "history": [
+    "Follow Innsbruck from the Inn crossing to Maximilian’s Golden Roof and the twentieth-century games on the mountain slopes."
+  ],
+  "chapters": [
+    {
+      "id": "crossing",
+      "title": "The crossing that gave the city its name",
+      "text": "Innsbruck grew at a crossing of the Inn, where routes through the Alpine valleys met a river that could be a barrier as well as an avenue of travel. A bridge was important because traffic towards routes through the mountains, including the Brenner, needed a dependable place to cross. Markets, workshops and government developed close to that point. Begin on the bank opposite the old town to see how compact the original centre remains. The riverfront and mountains give a spatial explanation for a city that profited from moving people and goods through Tyrol.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 652,
+        "author": "Leonhard Lenz",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Mariahilfstra%C3%9Fe_and_Inn_in_Innsbruck_2026-05-07_02.jpg",
+        "file": "history-innsbruck-0.jpg",
+        "alt": "The Inn beside Innsbruck’s Mariahilfstraße",
+        "caption": "The Inn beside Innsbruck’s Mariahilfstraße"
+      }
+    },
+    {
+      "id": "court",
+      "title": "Maximilian and the public face of the Habsburg court",
+      "text": "Around 1500 Maximilian I commissioned the balcony known for its gilded roof. It looked over a public street where the court could observe festivities and present itself to the town. Nearby the Hofkirche houses the elaborate memorial of Maximilian, whose body was buried elsewhere. The balcony and the memorial answer two different questions about public power: how to be visibly present at a ceremony, and how to be represented after death. See both in the old centre and note the short distance from ordinary commercial streets to sites that stage imperial identity.",
+      "more": [],
+      "photo": {
+        "w": 562,
+        "h": 750,
+        "author": "Bbb",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:IA_GoldenesDachl-A.jpg",
+        "file": "history-innsbruck-1.jpg",
+        "alt": "The Golden Roof in the old town",
+        "caption": "The Golden Roof in the old town"
+      }
+    },
+    {
+      "id": "games",
+      "title": "Bergisel and two Winter Olympics",
+      "text": "Bergisel already had an important place in Tyrolean memory through the conflicts of 1809. In the twentieth century the slope became a venue in a different history, that of winter sport. Innsbruck hosted the Winter Olympics in 1964 and again in 1976. The games spread across facilities in and around the city rather than occupying only the jump. Looking down from the Bergisel area connects the old centre with the larger urban region and explains how nearby slopes became part of a city’s public infrastructure.",
+      "more": [],
+      "photo": {
+        "w": 562,
+        "h": 750,
+        "author": "Daniel Wagner at de.wikipedia",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bergiselschanze04.jpg",
+        "file": "history-innsbruck-2.jpg",
+        "alt": "The Bergisel ski jump",
+        "caption": "The Bergisel ski jump"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Innsbruck Tourism · City timeline",
+      "url": "https://www.innsbruck.info/en/sightseeing/history/history.html"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Innsbruck Tourism · The Golden Roof",
+      "url": "https://www.innsbruck.info/en/sightseeing/i/golden-roof.html"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Innsbruck Tourism · Imperial Court Church",
+      "url": "https://www.innsbruck.info/sehenswuerdigkeiten/i/kaiserliche-hofkirche.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "City of Innsbruck · Innsbruck’s second Winter Olympics",
+      "url": "https://www.innsbruck.gv.at/en/freizeit/sport/olympiastadt-innsbruck/olympia-1976-innsbruck-die-zweite"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Regensburg",
+      "url": "/hotels/europe/de/Regensburg.html"
+    },
+    {
+      "section": "walk",
+      "label": "Compare Salzburg’s river and mountain setting",
+      "url": "/hotels/europe/at/Salzburg.html"
+    }
+  ],
+  "sources": [
+    [
+      "Innsbruck Tourism · City timeline",
+      "https://www.innsbruck.info/en/sightseeing/history/history.html"
+    ],
+    [
+      "Innsbruck Tourism · The Golden Roof",
+      "https://www.innsbruck.info/en/sightseeing/i/golden-roof.html"
+    ],
+    [
+      "Innsbruck Tourism · Imperial Court Church",
+      "https://www.innsbruck.info/sehenswuerdigkeiten/i/kaiserliche-hofkirche.html"
+    ],
+    [
+      "City of Innsbruck · Innsbruck’s second Winter Olympics",
+      "https://www.innsbruck.gv.at/en/freizeit/sport/olympiastadt-innsbruck/olympia-1976-innsbruck-die-zweite"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Combine the Inn and the Golden Roof on a central walk, then visit Bergisel separately."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "A central room helps with both the riverside walk and tram travel toward Bergisel."
+  },
+  "seoTitle": "Innsbruck history and travel guide",
+  "city": "Innsbruck",
+  "focus": "An Alpine river crossing, the Habsburg court and the Olympic city",
+  "photo": {
+    "w": 980,
+    "h": 652,
+    "author": "Leonhard Lenz",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Mariahilfstra%C3%9Fe_and_Inn_in_Innsbruck_2026-05-07_02.jpg",
+    "file": "history-innsbruck-0.jpg",
+    "alt": "The Inn beside Innsbruck’s Mariahilfstraße",
+    "caption": "The Inn beside Innsbruck’s Mariahilfstraße"
+  }
+}

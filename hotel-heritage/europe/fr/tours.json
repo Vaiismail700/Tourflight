@@ -1,0 +1,126 @@
+{
+  "heading": "Tours",
+  "historyTitle": "The Loire town of Saint-Gatien, Saint Martin and Place Plumereau",
+  "summary": "Discover the two religious centres of Tours and the houses and markets that grew between their routes.",
+  "history": [
+    "Discover the two religious centres of Tours and the houses and markets that grew between their routes."
+  ],
+  "chapters": [
+    {
+      "id": "cathedral",
+      "title": "From Caesarodunum to the cathedral quarter",
+      "text": "Roman Caesarodunum occupied ground beside the Loire and became an important centre for the surrounding territory. The later cathedral quarter retained part of that eastern urban focus as the city’s religious and political institutions changed. Saint-Gatien Cathedral was built and altered over several centuries. Its different forms are visible in the contrast between the Gothic church and later work in the upper parts of the front. Walk from the cathedral toward the river. The route makes it easier to understand how a religious quarter and an older centre of settlement both belonged to a city whose main line of communication was water.",
+      "more": [],
+      "photo": {
+        "w": 499,
+        "h": 750,
+        "author": "Goldmund100",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tours_Cathedral_Saint-Gatian_adj.jpg",
+        "file": "history-tours-0.jpg",
+        "alt": "Saint-Gatien Cathedral",
+        "caption": "Saint-Gatien Cathedral"
+      }
+    },
+    {
+      "id": "martin",
+      "title": "Saint Martin’s tomb and a second centre of Tours",
+      "text": "After the death of Martin of Tours in the late fourth century, his tomb became an important destination for pilgrims. A religious and commercial district developed around it west of the cathedral. The older basilica was largely lost after the Revolution. Surviving towers and the later basilica associated with architect Victor Laloux therefore show different phases of the same tradition. See the Charlemagne Tower and the basilica as separate evidence. One preserves the position of an earlier complex while the other shows how devotion was given a new building in the modern city.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 735,
+        "author": "Parsifall",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tours,_Saint_Martin.JPG",
+        "file": "history-tours-1.jpg",
+        "alt": "Basilica of Saint Martin in Tours",
+        "caption": "Basilica of Saint Martin in Tours"
+      }
+    },
+    {
+      "id": "markets",
+      "title": "Place Plumereau and the daily life of Old Tours",
+      "text": "The streets around Place Plumereau show the relationship between domestic rooms, ground-floor trade and narrow plots in the western part of the historic centre. Timber-framed houses survive beside modern businesses, offering visible evidence of the mixed use of buildings. The present square also reflects decisions to preserve and reuse old properties. Walk along the lanes rather than looking only at the open space. The street grid helps relate households and market activity to the nearby religious district that drew pilgrims and added another source of demand for lodging and services.",
+      "more": [],
+      "photo": {
+        "w": 942,
+        "h": 750,
+        "author": "Desprez37",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Place_Plumereau_cot%C3%A9_est.jpg",
+        "file": "history-tours-2.jpg",
+        "alt": "Stone houses on the east side of Place Plumereau",
+        "caption": "Stone houses on the east side of Place Plumereau"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Tours Tourism · Cathedral of Saint-Gatien",
+      "url": "https://www.tours-tourisme.fr/preparez-votre-sejour/chateaux/cathedrale-saint-gatien/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Tours Tourism · Historic monuments of Tours",
+      "url": "https://www.tours-tourisme.fr/en/blog/se-cultiver/11-monuments-historiques-a-ne-pas-manquer-a-tours/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Tours Tourism · Historic streets of Old Tours",
+      "url": "https://www.tours-tourisme.fr/en/preparez-votre-sejour/visites-guidees/visite-guidee-nocturne/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Rouen",
+      "url": "/hotels/europe/fr/Rouen.html"
+    },
+    {
+      "section": "walk",
+      "label": "Read the cathedral and stained glass history of Chartres",
+      "url": "/hotels/europe/fr/Chartres.html"
+    }
+  ],
+  "sources": [
+    [
+      "Tours Tourism · Cathedral of Saint-Gatien",
+      "https://www.tours-tourisme.fr/preparez-votre-sejour/chateaux/cathedrale-saint-gatien/"
+    ],
+    [
+      "Tours Tourism · Historic monuments of Tours",
+      "https://www.tours-tourisme.fr/en/blog/se-cultiver/11-monuments-historiques-a-ne-pas-manquer-a-tours/"
+    ],
+    [
+      "Tours Tourism · Historic streets of Old Tours",
+      "https://www.tours-tourisme.fr/en/preparez-votre-sejour/visites-guidees/visite-guidee-nocturne/"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Begin at the cathedral and follow the Loire-side streets towards Old Tours."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Choose accommodation near the station for onward trips or near the old centre for evening walks."
+  },
+  "seoTitle": "Tours history and travel guide",
+  "city": "Tours",
+  "focus": "The Loire town of Saint-Gatien, Saint Martin and Place Plumereau",
+  "photo": {
+    "w": 499,
+    "h": 750,
+    "author": "Goldmund100",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tours_Cathedral_Saint-Gatian_adj.jpg",
+    "file": "history-tours-0.jpg",
+    "alt": "Saint-Gatien Cathedral",
+    "caption": "Saint-Gatien Cathedral"
+  }
+}

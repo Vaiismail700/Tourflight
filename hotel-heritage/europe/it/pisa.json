@@ -1,0 +1,133 @@
+{
+  "heading": "Pisa",
+  "historyTitle": "The maritime republic beyond the Leaning Tower",
+  "summary": "Follow Pisa from the Arno and the maritime republic to the cathedral ensemble and the Medici remaking of Knights’ Square.",
+  "history": [
+    "Follow Pisa from the Arno and the maritime republic to the cathedral ensemble and the Medici remaking of Knights’ Square."
+  ],
+  "chapters": [
+    {
+      "id": "arno",
+      "title": "The Arno and the maritime republic",
+      "text": "Medieval Pisa used the Arno and connections to the nearby coast to take part in Mediterranean trade and naval expansion. Its commercial reach helped support civic institutions and ambitious construction. The river streets in the present city offer a way to put that history back on the ground even though the position and use of ports changed over time. Start around a central crossing and look along the river rather than heading directly to the tower. The connection to the sea was made by a route serving merchants and urban neighbourhoods.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 654,
+        "author": "Luca Aless",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pisa_-_lungarni_e_ponte_di_mezzo.JPG",
+        "file": "history-pisa-0.jpg",
+        "alt": "The Arno and Ponte di Mezzo in Pisa",
+        "caption": "The Arno and Ponte di Mezzo in Pisa"
+      }
+    },
+    {
+      "id": "cathedral",
+      "title": "Cathedral, baptistery, tower and burial ground",
+      "text": "The cathedral square brings together buildings for worship, baptism, bells and burial. Construction of the cathedral began in the eleventh century, when Pisa’s maritime republic could command considerable resources. Work on the bell tower began in the twelfth century and its lean developed as foundations settled unevenly. Its later stages and modern interventions are part of a long response to that difficulty. Walk the edges of the whole square to compare the buildings. The open ensemble shows how the different institutions of medieval religious life were planned around each other.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 650,
+        "author": "Gerd Eichmann",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pisa-Piazza_dei_Miracoli-10-Totale_von_Baptisterium-1983-gje.jpg",
+        "file": "history-pisa-1.jpg",
+        "alt": "Pisa’s cathedral square",
+        "caption": "Pisa’s cathedral square"
+      }
+    },
+    {
+      "id": "medici",
+      "title": "Knights’ Square after the end of the republic",
+      "text": "Florence gained control of Pisa in the early fifteenth century. In the sixteenth, Cosimo I de’ Medici commissioned remodelling of the square now called Piazza dei Cavalieri and placed the Order of Saint Stephen there. Giorgio Vasari shaped the façades, adapting earlier urban fabric to new uses. The university, formally recognised in 1343, represents a different continuity of learning in the city. Walk between the square and the university streets. The route distinguishes the Medici display of governing power from the more dispersed work of teaching and scholarship.",
+      "more": [
+        "Vasari’s planning brought older properties into a new visual order around the square. Look for differences between a façade presented as a unified composition and the earlier street pattern beside it. That distinction shows how a new government could reuse medieval buildings while making their surroundings express different authority."
+      ],
+      "photo": {
+        "w": 980,
+        "h": 387,
+        "author": "Sailko",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pisa,_palazzo_della_carovana_00_piazza_dei_cavalieri.jpg",
+        "file": "history-pisa-2.jpg",
+        "alt": "Piazza dei Cavalieri in Pisa",
+        "caption": "Piazza dei Cavalieri in Pisa"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Piazza del Duomo, Pisa",
+      "url": "https://whc.unesco.org/en/list/395/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Piazza del Duomo, Pisa",
+      "url": "https://whc.unesco.org/en/list/395/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Pisa Tourism · Piazza dei Cavalieri",
+      "url": "https://turismo.pisa.it/en/cultura/dettaglio/piazza-dei-cavalieri/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "University of Pisa · History of the university",
+      "url": "https://www.unipi.it/en/about-us/about-us/history-of-the-university-of-pisa/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Trieste",
+      "url": "/hotels/europe/it/Trieste.html"
+    },
+    {
+      "section": "walk",
+      "label": "Florence and the Medici across the Arno valley",
+      "url": "/hotels/europe/it/Florence.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Piazza del Duomo, Pisa",
+      "https://whc.unesco.org/en/list/395/"
+    ],
+    [
+      "Pisa Tourism · Piazza dei Cavalieri",
+      "https://turismo.pisa.it/en/cultura/dettaglio/piazza-dei-cavalieri/"
+    ],
+    [
+      "University of Pisa · History of the university",
+      "https://www.unipi.it/en/about-us/about-us/history-of-the-university-of-pisa/"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Walk from the Arno through Knights’ Square to the cathedral and tower."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "A central room makes it easy to see the river before or after the busy cathedral hours."
+  },
+  "seoTitle": "Pisa history and travel guide",
+  "city": "Pisa",
+  "focus": "The maritime republic beyond the Leaning Tower",
+  "photo": {
+    "w": 980,
+    "h": 650,
+    "author": "Gerd Eichmann",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pisa-Piazza_dei_Miracoli-10-Totale_von_Baptisterium-1983-gje.jpg",
+    "file": "history-pisa-1.jpg",
+    "alt": "Pisa’s cathedral square",
+    "caption": "Pisa’s cathedral square"
+  }
+}

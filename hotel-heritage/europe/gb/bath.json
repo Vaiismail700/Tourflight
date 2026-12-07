@@ -1,0 +1,128 @@
+{
+  "heading": "Bath",
+  "historyTitle": "From Aquae Sulis to the Georgian spa city",
+  "summary": "Explore Bath’s hot spring and Roman sanctuary, the abbey and the streets built for Georgian visitors.",
+  "history": [
+    "Explore Bath’s hot spring and Roman sanctuary, the abbey and the streets built for Georgian visitors."
+  ],
+  "chapters": [
+    {
+      "id": "sulis",
+      "title": "The hot spring and the sanctuary of Sulis Minerva",
+      "text": "At Aquae Sulis, the Romans built baths and a temple around the natural hot spring. The temple honoured Sulis Minerva, linking a local deity with the Roman Minerva. Water gave the complex its public role in bathing and its importance as a sacred place. Objects recovered from the spring, including inscribed tablets, give evidence of what individual visitors hoped or asked for. See the remains beneath present street level as well as the open bath. The viewpoints distinguish excavated Roman fabric from elements added when the site was displayed to later visitors.",
+      "more": [],
+      "photo": {
+        "w": 862,
+        "h": 750,
+        "author": "Diliff",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Roman_Baths_in_Bath_Spa,_England_-_July_2006.jpg",
+        "file": "history-bath-0.jpg",
+        "alt": "The Great Bath at the Roman Baths",
+        "caption": "The Great Bath at the Roman Baths"
+      }
+    },
+    {
+      "id": "abbey",
+      "title": "The abbey and the medieval town",
+      "text": "The area beside the spring also became a Christian religious centre. Bath Abbey’s present late medieval structure was begun at the end of the fifteenth century and experienced interruptions and alterations. Its rebuilding and later restorations account for differences in the fabric seen today. The abbey square sits beside the Roman Baths, but the two institutions belong to different histories. Cross the square on foot and consider how a religious community, markets and visitors could use the same central ground in periods when the ancient complex lay largely below the surface.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 694,
+        "author": "GarfieldJAustin",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bath_Abbey_from_the_South_West.jpg",
+        "file": "history-bath-1.jpg",
+        "alt": "Bath Abbey",
+        "caption": "Bath Abbey"
+      }
+    },
+    {
+      "id": "georgian",
+      "title": "The Crescent and the streets of a Georgian resort",
+      "text": "In the eighteenth century Bath became a destination for visitors seeking the waters and the social life that surrounded them. Coordinated stone facades, long perspectives and public assembly rooms helped turn a town of springs into a planned resort. At the Royal Crescent a row of homes shares a monumental front while looking across open ground. Walk from the Pump Room towards the Circus and Crescent rather than seeing only a single facade. The uphill route connects the act of taking the waters with a larger economy of lodging, entertainment and social display.",
+      "more": [
+        "The Pump Room is a useful intermediate stop because drinking the waters was part of the public routine of a spa visit. The walk from there to the upper residential development crosses a town expanded to serve visitors with different means and ambitions. Its architecture records both the cure and the surrounding business."
+      ],
+      "photo": {
+        "w": 980,
+        "h": 747,
+        "author": "Public-domain photograph",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Royal.crescent.aerial.bath.arp.jpg",
+        "file": "history-bath-2.jpg",
+        "alt": "Bath’s Royal Crescent",
+        "caption": "Bath’s Royal Crescent"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "The Roman Baths · The Roman temple",
+      "url": "https://www.romanbaths.co.uk/roman-temple-0"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Bath Abbey · History of the abbey",
+      "url": "https://www.bathabbey.org/visiting/history/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · City of Bath",
+      "url": "https://whc.unesco.org/en/list/428/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of York",
+      "url": "/hotels/europe/gb/York.html"
+    },
+    {
+      "section": "walk",
+      "label": "Read another city’s Roman and later history in London",
+      "url": "/hotels/europe/gb/London.html"
+    }
+  ],
+  "sources": [
+    [
+      "The Roman Baths · The Roman temple",
+      "https://www.romanbaths.co.uk/roman-temple-0"
+    ],
+    [
+      "Bath Abbey · History of the abbey",
+      "https://www.bathabbey.org/visiting/history/"
+    ],
+    [
+      "UNESCO · City of Bath",
+      "https://whc.unesco.org/en/list/428/"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Pair the baths and abbey, then climb to the Circus and Royal Crescent."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Stay in the lower centre for shorter walks to the station and the springs."
+  },
+  "seoTitle": "Bath history and travel guide",
+  "city": "Bath",
+  "focus": "From Aquae Sulis to the Georgian spa city",
+  "photo": {
+    "w": 862,
+    "h": 750,
+    "author": "Diliff",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Roman_Baths_in_Bath_Spa,_England_-_July_2006.jpg",
+    "file": "history-bath-0.jpg",
+    "alt": "The Great Bath at the Roman Baths",
+    "caption": "The Great Bath at the Roman Baths"
+  }
+}

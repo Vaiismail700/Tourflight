@@ -1,0 +1,131 @@
+{
+  "heading": "Bamberg",
+  "historyTitle": "The cathedral hill, the river town hall and gardeners’ Bamberg",
+  "summary": "Read Bamberg through its episcopal hill, the civic buildings by the Regnitz and the plots of its gardeners’ quarter.",
+  "history": [
+    "Read Bamberg through its episcopal hill, the civic buildings by the Regnitz and the plots of its gardeners’ quarter."
+  ],
+  "chapters": [
+    {
+      "id": "bishop",
+      "title": "Henry II and the seat above the Regnitz",
+      "text": "Henry II founded the bishopric of Bamberg in 1007. Its cathedral hill developed as a seat of religious and political authority, from which surrounding settlements could be administered and resources gathered. The cathedral known today reflects later rebuilding, and its square brings it into contact with the residences and buildings of the institutions that governed there. Stand on the hill before descending. The walk makes it clear that bishops’ power occupied a distinct part of town, close enough to reach the places where merchants and craftspeople worked below.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 721,
+        "author": "Berthold Werner",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bamberger_Dom_BW_6.JPG",
+        "file": "history-bamberg-0.jpg",
+        "alt": "Bamberg Cathedral on the episcopal hill",
+        "caption": "Bamberg Cathedral on the episcopal hill"
+      }
+    },
+    {
+      "id": "rathaus",
+      "title": "The old town hall at a river crossing",
+      "text": "The Old Town Hall occupies a position in the Regnitz at a bridge crossing. It marks the civic life of an island district that developed beside the episcopal town, with shops, markets and routes linking the two sides. The building has a late medieval core and later decorative work. A story explaining its position through a dispute with the bishop is local tradition and should be read as such. The visible fact is the closeness of a major civic institution to the daily movement of goods and people across the river.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 735,
+        "author": "Chhelp",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Altes_Rathaus,_Bamberg.jpg",
+        "file": "history-bamberg-1.jpg",
+        "alt": "Bamberg’s Old Town Hall",
+        "caption": "Bamberg’s Old Town Hall"
+      }
+    },
+    {
+      "id": "gardens",
+      "title": "River households and the gardeners’ quarter",
+      "text": "Along the water, the houses known as Little Venice recall Bamberg’s river trades. The separate gardeners’ district preserves another source of livelihood, with cultivated strips within the urban area. The World Heritage listing includes that working landscape along with the hill and the island town. Allow separate time for the garden district even if the riverside houses are the principal photographic stop. The shift from floating goods and fishing to managing small plots helps explain why Bamberg’s history includes the production of food as well as the places where it was sold.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 656,
+        "author": "Ввласенко",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Klein_Venedig_in_Bamberg._Germany.jpg",
+        "file": "history-bamberg-2.jpg",
+        "alt": "Little Venice on the Regnitz",
+        "caption": "Little Venice on the Regnitz"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Town of Bamberg",
+      "url": "https://whc.unesco.org/en/list/624/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Bamberg Tourism · The Old Town Hall",
+      "url": "https://en.bamberg.info/poi/old_town_hall-4656/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Town of Bamberg",
+      "url": "https://whc.unesco.org/en/list/624/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Bamberg World Heritage · Conservation management and urban gardening",
+      "url": "https://welterbe.bamberg.de/images/pdf/Bamberg_WH-Management-Plan_web.pdf"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Regensburg",
+      "url": "/hotels/europe/de/Regensburg.html"
+    },
+    {
+      "section": "walk",
+      "label": "Read of another hill and river city in Heidelberg",
+      "url": "/hotels/europe/de/Heidelberg.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Town of Bamberg",
+      "https://whc.unesco.org/en/list/624/"
+    ],
+    [
+      "Bamberg Tourism · The Old Town Hall",
+      "https://en.bamberg.info/poi/old_town_hall-4656/"
+    ],
+    [
+      "Bamberg World Heritage · Conservation management and urban gardening",
+      "https://welterbe.bamberg.de/images/pdf/Bamberg_WH-Management-Plan_web.pdf"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Start above the cathedral square, cross the river by the old town hall and keep a separate walk for the gardeners’ quarter."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Check slopes when choosing between hill and riverside lodging."
+  },
+  "seoTitle": "Bamberg history and travel guide",
+  "city": "Bamberg",
+  "focus": "The cathedral hill, the river town hall and gardeners’ Bamberg",
+  "photo": {
+    "w": 980,
+    "h": 721,
+    "author": "Berthold Werner",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Bamberger_Dom_BW_6.JPG",
+    "file": "history-bamberg-0.jpg",
+    "alt": "Bamberg Cathedral on the episcopal hill",
+    "caption": "Bamberg Cathedral on the episcopal hill"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "heading": "Santiago de Compostela",
+  "historyTitle": "The pilgrim routes, the cathedral and the Obradoiro square",
+  "summary": "Read Santiago’s history through the growth of pilgrimage, the cathedral built around its shrine and the institutions that received travellers.",
+  "history": [
+    "Read Santiago’s history through the growth of pilgrimage, the cathedral built around its shrine and the institutions that received travellers."
+  ],
+  "chapters": [
+    {
+      "id": "pilgrims",
+      "title": "The shrine that brought journeys to Galicia",
+      "text": "A tradition that the tomb of the Apostle James had been identified in Galicia in the early Middle Ages gave Santiago a growing role as a destination. Pilgrimage developed into a network of routes, with travellers arriving from different directions and needing food, shelter and religious services. The old town’s sequence of streets and squares reflects that flow of arrivals. Follow one approach from outside the historic centre rather than beginning at the cathedral steps. The short distance between arrival streets and the shrine helps explain how a religious destination also supported trades and permanent settlement.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 653,
+        "author": "Fernando Pascullo",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Santiago_Cathedral_2021_-_west_panorama.jpg",
+        "file": "history-santiago-compostela-0.jpg",
+        "alt": "The cathedral in the old town of Santiago de Compostela",
+        "caption": "The cathedral in the old town of Santiago de Compostela"
+      }
+    },
+    {
+      "id": "cathedral",
+      "title": "The Romanesque cathedral within later additions",
+      "text": "Work on the present cathedral began in the late eleventh century. The design needed to accommodate worship, movement around the holy site and a growing number of visitors. Master Mateo’s Pórtico de la Gloria, completed in the late twelfth century, gives a sculptural account of entry into the church. The exterior seen from Obradoiro is strongly shaped by later baroque work. See both sides of this chronology. The famous facade gives the cathedral its present public face, while the earlier doorway carries evidence of what pilgrims encountered centuries before.",
+      "more": [],
+      "photo": {
+        "w": 600,
+        "h": 750,
+        "author": "Fernando",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Santiago_cathedral_2021.jpg",
+        "file": "history-santiago-compostela-1.jpg",
+        "alt": "The western facade of the Cathedral of Santiago",
+        "caption": "The western facade of the Cathedral of Santiago"
+      }
+    },
+    {
+      "id": "obradoiro",
+      "title": "Public institutions beside the cathedral",
+      "text": "Obradoiro gives a shared setting to buildings that served different institutions. The Hostal dos Reis Católicos began as a royal hospital for pilgrims rather than as an ordinary inn. Its position beside the cathedral helped connect reception and care to worship. The square also faces buildings associated with civic and academic life. Allow time to read it from several corners. A pilgrimage city depended on practical arrangements for travellers as much as on a religious landmark, and the buildings around the square give those arrangements visible form.",
+      "more": [],
+      "photo": {
+        "w": 627,
+        "h": 750,
+        "author": "Bjørn Christian Tørrissen",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Parador-de-Santiago-Entrance.jpg",
+        "file": "history-santiago-compostela-2.jpg",
+        "alt": "The entrance to the former royal pilgrims’ hospital",
+        "caption": "The entrance to the former royal pilgrims’ hospital"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Santiago de Compostela Old Town",
+      "url": "https://whc.unesco.org/en/list/347/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Cathedral of Santiago · History and art",
+      "url": "https://catedraldesantiago.es/en/cathedral/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Cathedral of Santiago · Pórtico de la Gloria",
+      "url": "https://catedraldesantiago.es/en/portico-de-la-gloria/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Paradores · Historic hostal and pilgrims’ hospital",
+      "url": "https://paradores.es/sites/default/files/2023-06/Parador%20Museo.pdf"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Braga",
+      "url": "/hotels/europe/pt/Braga.html"
+    },
+    {
+      "section": "walk",
+      "label": "Read about another western Iberian cathedral city",
+      "url": "/hotels/europe/es/Salamanca.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Santiago de Compostela Old Town",
+      "https://whc.unesco.org/en/list/347/"
+    ],
+    [
+      "Cathedral of Santiago · History and art",
+      "https://catedraldesantiago.es/en/cathedral/"
+    ],
+    [
+      "Cathedral of Santiago · Pórtico de la Gloria",
+      "https://catedraldesantiago.es/en/portico-de-la-gloria/"
+    ],
+    [
+      "Paradores · Historic hostal and pilgrims’ hospital",
+      "https://paradores.es/sites/default/files/2023-06/Parador%20Museo.pdf"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Follow one old approach toward the cathedral before crossing Obradoiro."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Choose a central stay for short walks and check vehicle access on narrow streets."
+  },
+  "seoTitle": "Santiago de Compostela history and travel guide",
+  "city": "Santiago de Compostela",
+  "focus": "The pilgrim routes, the cathedral and the Obradoiro square",
+  "photo": {
+    "w": 980,
+    "h": 653,
+    "author": "Fernando Pascullo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Santiago_Cathedral_2021_-_west_panorama.jpg",
+    "file": "history-santiago-compostela-0.jpg",
+    "alt": "The cathedral in the old town of Santiago de Compostela",
+    "caption": "The cathedral in the old town of Santiago de Compostela"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "heading": "Ghent",
+  "historyTitle": "The river ports, cloth makers and factories of Ghent",
+  "summary": "Explore Ghent through its medieval quays, the Count’s Castle and the workers’ history preserved in a former cotton mill.",
+  "history": [
+    "Explore Ghent through its medieval quays, the Count’s Castle and the workers’ history preserved in a former cotton mill."
+  ],
+  "chapters": [
+    {
+      "id": "quays",
+      "title": "Where the rivers brought business into town",
+      "text": "Ghent grew at the meeting of the Leie and Scheldt. Its merchants benefited from waterways that carried raw materials and finished products. Medieval cloth made commercial wealth visible in guild organisation, quays and public buildings. Graslei and Korenlei face each other across the Leie at a historic inland port. Look at both banks from Saint Michael’s Bridge, then go down to the water. From the quay, it is easier to see why narrow building fronts clustered by the river and why the main civic buildings could prosper only a short walk away.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 652,
+        "author": "Michiel Hendryckx",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Graslei_gent_avondlicht.jpg",
+        "file": "history-ghent-0.jpg",
+        "alt": "The Graslei quay seen from Korenlei",
+        "caption": "The Graslei quay seen from Korenlei"
+      }
+    },
+    {
+      "id": "counts",
+      "title": "The Count’s Castle and a city of powerful citizens",
+      "text": "The Gravensteen’s present medieval form owes much to Philip of Alsace, Count of Flanders, who rebuilt the castle in the late twelfth century. The fortress asserted one kind of power in a town where merchants and craft organisations possessed another. The belfry, with its civic bells, makes the distinction tangible. Walk from the castle towards the belfry and the cathedral. A small distance separates the fortified residence, the place from which the city could sound an alarm, and the setting of ecclesiastical power.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 706,
+        "author": "Marc Ryckaert ( MJJR )",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gent_Gravensteen_R01.jpg",
+        "file": "history-ghent-1.jpg",
+        "alt": "Gravensteen, the castle of the counts of Flanders",
+        "caption": "Gravensteen, the castle of the counts of Flanders"
+      }
+    },
+    {
+      "id": "mills",
+      "title": "Cotton factories and nineteenth-century work",
+      "text": "Ghent became an important centre of industrial textiles, building on connections to cloth but changing the scale and organisation of labour. Powered machinery brought workers together in mills, with factory hours and output governed differently from workshop production. The Museum of Industry, housed in a former cotton mill, brings that change into view through equipment and the stories of people who used it. Give this museum a separate visit after the medieval port. The factory building itself is evidence of how the city made room for industrial production.",
+      "more": [
+        "The mill’s large windows are worth looking at in relation to the machinery. Light, floor area and the grouping of workers were practical concerns when production moved to a factory. That change linked neighbourhood employment to machines and shifts, and it is part of why industrial buildings have a different footprint from the quayside houses."
+      ],
+      "photo": {
+        "w": 980,
+        "h": 735,
+        "author": "Geertivp",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Industriemuseum_Gent_frontaal_zicht.jpg",
+        "file": "history-ghent-2.jpg",
+        "alt": "Ghent’s Museum of Industry in a former mill",
+        "caption": "Ghent’s Museum of Industry in a former mill"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Visit Gent · Ghent through the ages",
+      "url": "https://visit.gent.be/en/ghent-through-ages"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Gent · Ghent through the ages",
+      "url": "https://visit.gent.be/en/ghent-through-ages"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Gent · Gravensteen",
+      "url": "https://visit.gent.be/de/staunen-erleben/die-grafenburg"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Gent · Museum of Industry",
+      "url": "https://visit.gent.be/en/see-do/museum-industry"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Liverpool",
+      "url": "/hotels/europe/gb/Liverpool.html"
+    },
+    {
+      "section": "walk",
+      "label": "Trade and civic life in Bruges",
+      "url": "/hotels/europe/be/Bruges.html"
+    }
+  ],
+  "sources": [
+    [
+      "Visit Gent · Ghent through the ages",
+      "https://visit.gent.be/en/ghent-through-ages"
+    ],
+    [
+      "Visit Gent · Gravensteen",
+      "https://visit.gent.be/de/staunen-erleben/die-grafenburg"
+    ],
+    [
+      "Visit Gent · Museum of Industry",
+      "https://visit.gent.be/en/see-do/museum-industry"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Follow the Leie through the medieval centre before visiting the Museum of Industry. A base near the centre gives easy access to the quays."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Check tram connections if arriving by train."
+  },
+  "seoTitle": "Ghent history and travel guide",
+  "city": "Ghent",
+  "focus": "The river ports, cloth makers and factories of Ghent",
+  "photo": {
+    "w": 980,
+    "h": 652,
+    "author": "Michiel Hendryckx",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Graslei_gent_avondlicht.jpg",
+    "file": "history-ghent-0.jpg",
+    "alt": "The Graslei quay seen from Korenlei",
+    "caption": "The Graslei quay seen from Korenlei"
+  }
+}

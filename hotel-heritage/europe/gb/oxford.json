@@ -1,0 +1,142 @@
+{
+  "heading": "Oxford",
+  "historyTitle": "The castle, colleges and wartime capital of Oxford",
+  "summary": "Walk Oxford’s Norman castle, medieval university streets and the civic and academic settings of the English Civil War.",
+  "history": [
+    "Walk Oxford’s Norman castle, medieval university streets and the civic and academic settings of the English Civil War."
+  ],
+  "chapters": [
+    {
+      "id": "castle",
+      "title": "A Norman castle beside an older trading town",
+      "text": "Oxford grew near river crossings and routes that served a market town. After the Norman Conquest, Robert d’Oilly built Oxford Castle in 1071. Its mound and surviving tower provide a way to read the new rulers’ position beside the existing town. The site subsequently served as a prison, so several phases of confinement and defence occupy the same area. Walk from the castle towards the centre to understand how the fortified precinct lay at the edge of routes used for everyday trade rather than isolated in the countryside.",
+      "more": [],
+      "photo": {
+        "w": 572,
+        "h": 750,
+        "author": "APK",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:St_Georges_Tower,_Oxford_Castle.jpg",
+        "file": "history-oxford-0.jpg",
+        "alt": "St George’s Tower at Oxford Castle",
+        "caption": "St George’s Tower at Oxford Castle"
+      }
+    },
+    {
+      "id": "university",
+      "title": "Medieval teaching and a library open to scholars",
+      "text": "Oxford had teaching by 1096, according to the university’s chronology, and grew substantially after the mid-twelfth century. The colleges developed as institutions for residence and study. They occupied blocks within a living town. The library Thomas Bodley rebuilt opened in 1602, giving students and scholars a durable central collection. See the Bodleian precinct and then the college street fronts. Library, college and city streets supplied distinct parts of a learning environment, within which relationships between townspeople and scholars were sometimes contentious.",
+      "more": [
+        "Walking between the buildings also reveals the amount of land learning acquired over time. The street remains public even where it is almost entirely lined by academic institutions. Seeing the college gates from the street gives a useful sense of where the town’s daily movement met rules about admission and residence."
+      ],
+      "photo": {
+        "w": 980,
+        "h": 721,
+        "author": "Honcques Laus",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Bibliotheca_Bodleiana.jpg",
+        "file": "history-oxford-1.jpg",
+        "alt": "The Bodleian Library, Oxford",
+        "caption": "The Bodleian Library, Oxford"
+      }
+    },
+    {
+      "id": "war",
+      "title": "From the Royalist headquarters to restored public ceremony",
+      "text": "When conflict between Charles I and Parliament turned to civil war, Oxford became a Royalist headquarters. The court occupied space in the university city, and the castle served as a prison. The episode brought the demands of royal administration, soldiers and prisoners into a compact settlement of colleges and shops. After the Restoration a building such as the Sheldonian Theatre gave the university a new setting for formal gatherings. Seeing castle and theatre on the same walk shows how different uses of authority left different kinds of urban space.",
+      "more": [],
+      "photo": {
+        "w": 743,
+        "h": 750,
+        "author": "The New Athens",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sheldonian_Theatre,_Oxford_University.jpg",
+        "file": "history-oxford-2.jpg",
+        "alt": "The front of the Sheldonian Theatre",
+        "caption": "The front of the Sheldonian Theatre"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Oxford Castle and Prison · History of the castle",
+      "url": "https://www.oxfordcastleandprison.co.uk/wp-content/uploads/2019-Press-Pack.pdf"
+    },
+    {
+      "section": "chapter-1",
+      "label": "University of Oxford · Our history",
+      "url": "https://www.ox.ac.uk/about/the-university/history"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Bodleian Libraries · History of the library",
+      "url": "https://visit.bodleian.ox.ac.uk/plan-your-visit/history-bodleian"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Oxford Castle and Prison · History of the castle",
+      "url": "https://www.oxfordcastleandprison.co.uk/wp-content/uploads/2019-Press-Pack.pdf"
+    },
+    {
+      "section": "chapter-2",
+      "label": "University of Oxford · The Sheldonian Theatre",
+      "url": "https://www.sheldonian.ox.ac.uk/building-history"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Bologna",
+      "url": "/hotels/europe/it/Bologna.html"
+    },
+    {
+      "section": "walk",
+      "label": "Royal government and public life in London",
+      "url": "/hotels/europe/gb/London.html"
+    }
+  ],
+  "sources": [
+    [
+      "Oxford Castle and Prison · History of the castle",
+      "https://www.oxfordcastleandprison.co.uk/wp-content/uploads/2019-Press-Pack.pdf"
+    ],
+    [
+      "University of Oxford · Our history",
+      "https://www.ox.ac.uk/about/the-university/history"
+    ],
+    [
+      "Bodleian Libraries · History of the library",
+      "https://visit.bodleian.ox.ac.uk/plan-your-visit/history-bodleian"
+    ],
+    [
+      "University of Oxford · The Sheldonian Theatre",
+      "https://www.sheldonian.ox.ac.uk/building-history"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Start by the castle, then walk towards the Bodleian and the High Street colleges."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Compare a central room with rail or coach access if you plan day trips."
+  },
+  "seoTitle": "Oxford history and travel guide",
+  "city": "Oxford",
+  "focus": "The castle, colleges and wartime capital of Oxford",
+  "photo": {
+    "w": 572,
+    "h": 750,
+    "author": "APK",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:St_Georges_Tower,_Oxford_Castle.jpg",
+    "file": "history-oxford-0.jpg",
+    "alt": "St George’s Tower at Oxford Castle",
+    "caption": "St George’s Tower at Oxford Castle"
+  }
+}

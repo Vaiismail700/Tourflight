@@ -1,0 +1,126 @@
+{
+  "heading": "Guimarães",
+  "historyTitle": "A castle, the origins of Portuguese kingship and a district of tanners",
+  "summary": "Explore Guimarães through its castle hill, the ducal palace and the Couros district where workers used the local streams.",
+  "history": [
+    "Explore Guimarães through its castle hill, the ducal palace and the Couros district where workers used the local streams."
+  ],
+  "chapters": [
+    {
+      "id": "castle",
+      "title": "The castle hill and the memory of early Portugal",
+      "text": "The fortified hill of Guimarães is associated with Mumadona Dias in the tenth century and with the later history of the county from which the Portuguese kingdom emerged. The present castle has been rebuilt and restored, so its standing appearance represents more than one moment. Afonso Henriques is closely linked to the city and to the struggle that established his power in the twelfth century. Look from the castle toward the town below. The distance makes clear why national memory has gathered around the hill but the settlement’s working history extends beyond it.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 708,
+        "author": "Hugo Ferreira",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Castelo_de_Guimar%C3%A3es1.jpg",
+        "file": "history-guimaraes-0.jpg",
+        "alt": "The medieval castle above Guimarães",
+        "caption": "The medieval castle above Guimarães"
+      }
+    },
+    {
+      "id": "palace",
+      "title": "A ducal residence beside a medieval town",
+      "text": "The palace of the Dukes of Braganza began in the fifteenth century for Afonso, first Duke of Braganza. Its chimneys and arrangement of large rooms evoke a substantial noble household. Restoration in the twentieth century is also part of the building’s history and explains some of its current coherence. Walk from the palace into the lower squares. Their smaller fronts and connected streets record a different scale of life than the ducal compound. Understanding both helps place aristocratic residence within an active town.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 735,
+        "author": "LUIS MIGUEL JORGE DUARTE",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:DJI_0156pa%C3%A7o_duques_bragan%C3%A7a.jpg",
+        "file": "history-guimaraes-1.jpg",
+        "alt": "The Palace of the Dukes of Braganza",
+        "caption": "The Palace of the Dukes of Braganza"
+      }
+    },
+    {
+      "id": "couros",
+      "title": "Water and work in the Couros district",
+      "text": "Couros developed with the processing of hides, using water in tanks and workshops below the old centre. Its inclusion in the Guimarães World Heritage property recognises the relation between the historic town and an industrial district that supported livelihoods over centuries. Look for the position of the tanks and channels rather than treating the area as a collection of individual buildings. Moving water, handling hides and making space for drying all had consequences for the layout. The work gives a second account of the city beside the much better-known story of its castle.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 655,
+        "author": "Halley Oliveira",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tanques_de_Couro_-_Curtume_(32922778568).jpg",
+        "file": "history-guimaraes-2.jpg",
+        "alt": "A tannery tank in the Couros district",
+        "caption": "A tannery tank in the Couros district"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Municipality of Guimarães · The castle",
+      "url": "https://www.cm-guimaraes.pt/pages/1458?poi_id=297"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Municipality of Guimarães · The city’s monuments",
+      "url": "https://www.cm-guimaraes.pt/pagina-inicial/monuments"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Historic Centre of Guimarães and Couros Zone",
+      "url": "https://whc.unesco.org/en/list/1031/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Tomar",
+      "url": "/hotels/europe/pt/Tomar.html"
+    },
+    {
+      "section": "walk",
+      "label": "Explore neighbouring Braga beyond its cathedral",
+      "url": "/hotels/europe/pt/Braga.html"
+    }
+  ],
+  "sources": [
+    [
+      "Municipality of Guimarães · The castle",
+      "https://www.cm-guimaraes.pt/pages/1458?poi_id=297"
+    ],
+    [
+      "Municipality of Guimarães · The city’s monuments",
+      "https://www.cm-guimaraes.pt/pagina-inicial/monuments"
+    ],
+    [
+      "UNESCO · Historic Centre of Guimarães and Couros Zone",
+      "https://whc.unesco.org/en/list/1031/"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "See the castle and palace together, then walk down through the market streets toward Couros."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Choose central lodging for this route and check rail transfer distances."
+  },
+  "seoTitle": "Guimarães history and travel guide",
+  "city": "Guimaraes",
+  "focus": "A castle, the origins of Portuguese kingship and a district of tanners",
+  "photo": {
+    "w": 980,
+    "h": 708,
+    "author": "Hugo Ferreira",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Castelo_de_Guimar%C3%A3es1.jpg",
+    "file": "history-guimaraes-0.jpg",
+    "alt": "The medieval castle above Guimarães",
+    "caption": "The medieval castle above Guimarães"
+  }
+}

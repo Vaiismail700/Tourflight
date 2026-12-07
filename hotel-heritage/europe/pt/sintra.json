@@ -1,0 +1,135 @@
+{
+  "heading": "Sintra",
+  "historyTitle": "A defended ridge, a royal town and the Romantic landscape",
+  "summary": "Trace Sintra’s hill fort, the National Palace below it and the nineteenth-century landscape of Pena.",
+  "history": [
+    "Trace Sintra’s hill fort, the National Palace below it and the nineteenth-century landscape of Pena."
+  ],
+  "chapters": [
+    {
+      "id": "castle",
+      "title": "The ridge above Sintra and the Moorish Castle",
+      "text": "The Moorish Castle occupied a high ridge from which approaches across the region could be watched. Early medieval builders used the irregular line of the rock rather than imposing a geometrical circuit on the summit. After the Christian conquest in the twelfth century the fortress passed into new hands. Later intervention, including work associated with Ferdinand II, also affected what visitors see. A walk along an accessible wall section draws attention to lines of vision and steep changes of level. The historical function was as much about the surrounding terrain as the visible stone.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 725,
+        "author": "Ввласенко",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Castelo_dos_Mouros._Sintra,_Portugal.jpg",
+        "file": "history-sintra-0.jpg",
+        "alt": "The Moorish Castle on the ridge above Sintra",
+        "caption": "The Moorish Castle on the ridge above Sintra"
+      }
+    },
+    {
+      "id": "national",
+      "title": "A royal palace embedded in the town",
+      "text": "The National Palace in the old centre developed over successive reigns. Its halls and courts were repeatedly adapted, and the tall conical kitchen chimneys make service functions visible in the skyline. Domestic work on a royal scale needed provisions, people and routes as much as formal rooms needed decoration. View the building from the square and give time to its less ceremonial spaces. The palace is a record of the way a royal household lived within and depended on an inhabited town, before Pena gave the ridge above it another kind of courtly landmark.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 653,
+        "author": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Palacio_Nacional,_Sintra,_Portugal,_2019-05-25,_DD_89.jpg",
+        "file": "history-sintra-1.jpg",
+        "alt": "The National Palace of Sintra in the old centre",
+        "caption": "The National Palace of Sintra in the old centre"
+      }
+    },
+    {
+      "id": "pena",
+      "title": "Pena Palace and the landscape around it",
+      "text": "In the nineteenth century Ferdinand II transformed the site of a former monastery into Pena Palace and developed an extensive park. The palace combines references to several historical styles, while the park uses steep paths, plantings and viewpoints to frame the building. Seen together, they explain why the UNESCO property is a cultural landscape. Start with a park viewpoint if access permits, then approach the palace. The visitor experiences deliberate changes in how the building appears, a part of the Romantic design that is missed if the visit begins and ends at the entrance.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 653,
+        "author": "Singa Hitam",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sintra_-_Palacio_da_Pena_(20332995770).jpg",
+        "file": "history-sintra-2.jpg",
+        "alt": "Pena Palace above Sintra",
+        "caption": "Pena Palace above Sintra"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Parques de Sintra · The Moorish Castle",
+      "url": "https://www.parquesdesintra.pt/en/parks-monuments/the-moorish-castle/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Parques de Sintra · History of the National Palace",
+      "url": "https://www.parquesdesintra.pt/en/parks-monuments/national-palace-of-sintra/history/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Parques de Sintra · Park and Palace of Pena",
+      "url": "https://www.parquesdesintra.pt/en/parks-monuments/park-and-national-palace-of-pena/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Cultural Landscape of Sintra",
+      "url": "https://whc.unesco.org/en/list/723/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Tomar",
+      "url": "/hotels/europe/pt/Tomar.html"
+    },
+    {
+      "section": "walk",
+      "label": "Read how royal and civic Lisbon developed",
+      "url": "/hotels/europe/pt/Lisbon.html"
+    }
+  ],
+  "sources": [
+    [
+      "Parques de Sintra · The Moorish Castle",
+      "https://www.parquesdesintra.pt/en/parks-monuments/the-moorish-castle/"
+    ],
+    [
+      "Parques de Sintra · History of the National Palace",
+      "https://www.parquesdesintra.pt/en/parks-monuments/national-palace-of-sintra/history/"
+    ],
+    [
+      "Parques de Sintra · Park and Palace of Pena",
+      "https://www.parquesdesintra.pt/en/parks-monuments/park-and-national-palace-of-pena/"
+    ],
+    [
+      "UNESCO · Cultural Landscape of Sintra",
+      "https://whc.unesco.org/en/list/723/"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Visit the town palace and plan a separate uphill route for the castle and Pena."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Check road or transit access rather than assuming lodging in the old town is close to the hilltops."
+  },
+  "seoTitle": "Sintra history and travel guide",
+  "city": "Sintra",
+  "focus": "A defended ridge, a royal town and the Romantic landscape",
+  "photo": {
+    "w": 980,
+    "h": 725,
+    "author": "Ввласенко",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Castelo_dos_Mouros._Sintra,_Portugal.jpg",
+    "file": "history-sintra-0.jpg",
+    "alt": "The Moorish Castle on the ridge above Sintra",
+    "caption": "The Moorish Castle on the ridge above Sintra"
+  }
+}

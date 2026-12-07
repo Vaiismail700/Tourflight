@@ -1,0 +1,128 @@
+{
+  "heading": "York",
+  "historyTitle": "The Roman garrison, Viking settlement and medieval Minster",
+  "summary": "Read York through its wall circuit, Coppergate’s archaeology and the centuries of construction at York Minster.",
+  "history": [
+    "Read York through its wall circuit, Coppergate’s archaeology and the centuries of construction at York Minster."
+  ],
+  "chapters": [
+    {
+      "id": "roman",
+      "title": "Eboracum at the rivers and the inherited walls",
+      "text": "The Roman army established Eboracum at a point with access to the Ouse and Foss. A garrison and civilian settlement grew in relation to those rivers. Medieval York later built a wall circuit that used parts of earlier defensive lines. The surviving walls consequently contain more than one historical period. Near the Museum Gardens the Multangular Tower offers a place to look at layered building before walking the later wall. Rivers and approaches help explain why the site stayed important as governments and street patterns changed.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 654,
+        "author": "Benjamin Smith",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:York_-_City_walls_-_2.jpg",
+        "file": "history-york-0.jpg",
+        "alt": "York’s city walls near the Minster",
+        "caption": "York’s city walls near the Minster"
+      }
+    },
+    {
+      "id": "jorvik",
+      "title": "Coppergate and the archaeology of Jorvik",
+      "text": "Scandinavian forces took York in 866. In the settlement known as Jorvik, craft and trade ran on connections across seas and rivers. Excavations at Coppergate in the late twentieth century recovered buildings and everyday objects preserved in waterlogged deposits. That evidence makes this period more than a chronology of kings. Give time to the tools, fabrics and other remains displayed at the visitor centre. The things people ate, made and used are evidence of routes and livelihoods that the medieval monuments above them cannot by themselves explain.",
+      "more": [
+        "The excavations are particularly useful because timber and other organic material often disappear from archaeological sites. At Coppergate surviving traces can be studied alongside more durable objects such as metal. Together they give a fuller record of houses and work than a collection of precious finds alone."
+      ],
+      "photo": {
+        "w": 640,
+        "h": 480,
+        "author": "Jeremy Bolwell",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_entrance_to_the_Jorvik_Viking_Centre,_York_-_geograph.org.uk_-_2521909.jpg",
+        "file": "history-york-1.jpg",
+        "alt": "The JORVIK Viking Centre at Coppergate",
+        "caption": "The JORVIK Viking Centre at Coppergate"
+      }
+    },
+    {
+      "id": "minster",
+      "title": "Building the Minster across centuries",
+      "text": "York Minster’s present Gothic fabric was built in stages from the thirteenth to the fifteenth century. Much of the work can be read in changes in stone construction and window design as you move through the building. Its size reflects the institutional role of an archbishop’s church and the resources needed to maintain skilled work across generations. Step back in the surrounding streets before going inside. The view shows how the Minster dominated the skyline of a city still organised around a wall circuit, narrow routes and small trading plots.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 735,
+        "author": "FEGreene",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:York_Minster_(2797690).jpg",
+        "file": "history-york-2.jpg",
+        "alt": "York Minster",
+        "caption": "York Minster"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "York Historic Environment Record · Roman York",
+      "url": "https://her.york.gov.uk/city-walls-history-roman"
+    },
+    {
+      "section": "chapter-1",
+      "label": "JORVIK Viking Centre · Coppergate excavations",
+      "url": "https://www.jorvikvikingcentre.co.uk/about/jorvik-story/coppergate-dig/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "York Minster · Short history through 1472",
+      "url": "https://yorkminster.org/app/uploads/2020/03/1-A-short-history-until-1472.pdf"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Bath",
+      "url": "/hotels/europe/gb/Bath.html"
+    },
+    {
+      "section": "walk",
+      "label": "From Roman Londinium to modern London",
+      "url": "/hotels/europe/gb/London.html"
+    }
+  ],
+  "sources": [
+    [
+      "York Historic Environment Record · Roman York",
+      "https://her.york.gov.uk/city-walls-history-roman"
+    ],
+    [
+      "JORVIK Viking Centre · Coppergate excavations",
+      "https://www.jorvikvikingcentre.co.uk/about/jorvik-story/coppergate-dig/"
+    ],
+    [
+      "York Minster · Short history through 1472",
+      "https://yorkminster.org/app/uploads/2020/03/1-A-short-history-until-1472.pdf"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Start on an accessible stretch of the walls, then visit Coppergate and the Minster separately."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Check steps if walking the walls from a hotel near the station."
+  },
+  "seoTitle": "York history and travel guide",
+  "city": "York",
+  "focus": "The Roman garrison, Viking settlement and medieval Minster",
+  "photo": {
+    "w": 980,
+    "h": 735,
+    "author": "FEGreene",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:York_Minster_(2797690).jpg",
+    "file": "history-york-2.jpg",
+    "alt": "York Minster",
+    "caption": "York Minster"
+  }
+}

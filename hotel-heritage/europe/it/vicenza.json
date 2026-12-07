@@ -1,0 +1,122 @@
+{
+  "heading": "Vicenza",
+  "historyTitle": "Palladio’s market square, theatre and villa landscape",
+  "summary": "Read Vicenza through the Basilica Palladiana, the Teatro Olimpico and the villa architecture beyond the central streets.",
+  "history": [
+    "Read Vicenza through the Basilica Palladiana, the Teatro Olimpico and the villa architecture beyond the central streets."
+  ],
+  "chapters": [
+    {
+      "id": "basilica",
+      "title": "The old civic hall behind a Renaissance facade",
+      "text": "In sixteenth-century Vicenza, Andrea Palladio reworked the public face of an existing civic building through the loggias now known as the Basilica Palladiana. The design brought a consistent rhythm to elevations where the older structure set constraints on each bay. The name basilica refers to the civic character of the building rather than a church congregation. Look along the arcades from Piazza dei Signori and then stand closer. Regular forms at a distance and variations between individual openings at close range show how a new design was fitted to an existing market and government space.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 603,
+        "author": "Didier Descouens",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Basilica_Palladiana_(Vicenza)_-_facade_on_Piazza_dei_signori.jpg",
+        "file": "history-vicenza-0.jpg",
+        "alt": "Palladio’s basilica facade on Piazza dei Signori",
+        "caption": "Palladio’s basilica facade on Piazza dei Signori"
+      }
+    },
+    {
+      "id": "theatre",
+      "title": "An ancient theatre idea made indoors",
+      "text": "The Accademia Olimpica commissioned Palladio to design a permanent theatre. After his death work continued, and the theatre opened in 1585 with settings by Vincenzo Scamozzi that create the illusion of streets receding beyond the stage. The scenery belongs to theatrical illusion rather than a practical extension of the building. Sit or stand at more than one allowed viewing point. Small shifts in perspective make visible how architecture and stage design were used together to suggest a city while keeping performers and spectators within a contained space.",
+      "more": [],
+      "photo": {
+        "w": 877,
+        "h": 750,
+        "author": "Didier Descouens",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Teatro_Olimpico_(Vicenza)_scena_.jpg",
+        "file": "history-vicenza-1.jpg",
+        "alt": "The interior of the Teatro Olimpico",
+        "caption": "The interior of the Teatro Olimpico"
+      }
+    },
+    {
+      "id": "villas",
+      "title": "A country house and the view in four directions",
+      "text": "The World Heritage site includes Palladian villas beyond Vicenza’s centre. Villa Almerico Capra, known as La Rotonda, uses four porches and a central plan that give the surrounding landscape a part in how the house is seen and used. Not every Palladian villa served the same combination of farming and elite residence. At La Rotonda, compare the building’s symmetry to its differing views. The experience shows how a patron’s suburban house could use an idealised plan while still responding to slopes and routes specific to its site.",
+      "more": [],
+      "photo": {
+        "w": 640,
+        "h": 480,
+        "author": "Marco Bagarella",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Larotonda2009.JPG",
+        "file": "history-vicenza-2.jpg",
+        "alt": "Villa La Rotonda outside the centre",
+        "caption": "Villa La Rotonda outside the centre"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Vicenza and the Palladian Villas of the Veneto",
+      "url": "https://whc.unesco.org/en/list/712/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Vicenza Tourism · Teatro Olimpico",
+      "url": "https://www.vicenza.eu/teatro-olimpico"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Vicenza and the Palladian Villas of the Veneto",
+      "url": "https://whc.unesco.org/en/list/712/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Urbino",
+      "url": "/hotels/europe/it/Urbino.html"
+    },
+    {
+      "section": "walk",
+      "label": "Read about the civic and university buildings of Padua",
+      "url": "/hotels/europe/it/Padua.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Vicenza and the Palladian Villas of the Veneto",
+      "https://whc.unesco.org/en/list/712/"
+    ],
+    [
+      "Vicenza Tourism · Teatro Olimpico",
+      "https://www.vicenza.eu/teatro-olimpico"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "See the basilica and theatre together, then plan separate travel to a villa."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "A hotel near the main square suits visits on foot, and a station-area base can be useful for onward transport."
+  },
+  "seoTitle": "Vicenza history and travel guide",
+  "city": "Vicenza",
+  "focus": "Palladio’s market square, theatre and villa landscape",
+  "photo": {
+    "w": 980,
+    "h": 603,
+    "author": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Basilica_Palladiana_(Vicenza)_-_facade_on_Piazza_dei_signori.jpg",
+    "file": "history-vicenza-0.jpg",
+    "alt": "Palladio’s basilica facade on Piazza dei Signori",
+    "caption": "Palladio’s basilica facade on Piazza dei Signori"
+  }
+}

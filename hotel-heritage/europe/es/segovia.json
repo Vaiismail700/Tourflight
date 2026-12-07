@@ -1,0 +1,133 @@
+{
+  "heading": "Segovia",
+  "historyTitle": "Water, royal power and the streets of Segovia",
+  "summary": "Follow the Roman aqueduct into a city of Castilian courts, medieval streets and a late Gothic cathedral.",
+  "history": [
+    "Follow the Roman aqueduct into a city of Castilian courts, medieval streets and a late Gothic cathedral."
+  ],
+  "chapters": [
+    {
+      "id": "aqueduct",
+      "title": "Roman water and the stones above Plaza del Azoguejo",
+      "text": "Segovia’s aqueduct brought water from higher ground to the settlement. Near today’s Plaza del Azoguejo the arches lift the channel across a depression. Granite blocks in the prominent arcade were fitted without mortar. The slope of the watercourse had to be maintained as the height of the supporting structure changed. See it first from the low plaza and again from a higher level. The two views distinguish the tower-like effect of the arches from the far more gradual descent of the water they carried.",
+      "more": [
+        "The aqueduct was one part of a system, and the most photographed section addresses the most dramatic change in ground level. Other lengths of its course were less conspicuous. Try tracing the line into the old town. It suggests where Roman infrastructure ended in a lived-in place with everyday demand for water."
+      ],
+      "photo": {
+        "w": 980,
+        "h": 735,
+        "author": "Bernard Gagnon",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Aqueduct_of_Segovia_08.jpg",
+        "file": "history-segovia-0.jpg",
+        "alt": "The Roman aqueduct in Segovia",
+        "caption": "The Roman aqueduct in Segovia"
+      }
+    },
+    {
+      "id": "alcazar",
+      "title": "A royal fortress at the end of the ridge",
+      "text": "The Alcázar occupies the tip of the rocky ridge between the Eresma and Clamores valleys. Its setting suited defence, and later Castilian monarchs used the building as a royal residence. Interiors and towers changed as uses and tastes changed. The silhouette familiar today also reflects rebuilding after a nineteenth-century fire. Approach from the town first and, if time permits, see the building from below. The ridge explains the military position, while the rooms give a view of the courtly life that later took place within defensive walls.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 653,
+        "author": "Rafa Esteve",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Segovia_-_Alc%C3%A1zar_de_Segovia_22_2017-10-24.jpg",
+        "file": "history-segovia-1.jpg",
+        "alt": "The Alcázar at the end of Segovia’s ridge",
+        "caption": "The Alcázar at the end of Segovia’s ridge"
+      }
+    },
+    {
+      "id": "cathedral",
+      "title": "A new cathedral beside the old market",
+      "text": "Segovia’s current cathedral rose near the Plaza Mayor in the sixteenth century. The cathedral’s late Gothic style belongs to a city already changing in the early modern period. Nearby routes lead to old residential areas, including streets of the historic Jewish quarter. Give the square and lanes time as well as the cathedral itself. From different approaches the building acts first as a distant landmark and then as an institution embedded in an occupied neighbourhood, rather than a religious monument standing alone.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 653,
+        "author": "Carlos Delgado",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Catedral_de_Santa_Mar%C3%ADa_de_Segovia_-_01.jpg",
+        "file": "history-segovia-2.jpg",
+        "alt": "Segovia Cathedral",
+        "caption": "Segovia Cathedral"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Segovia Tourism · The aqueduct",
+      "url": "https://turismodesegovia.com/en/arquitectura-civil/obras-de-ingenieria/aqueduct"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Old Town of Segovia and its Aqueduct",
+      "url": "https://whc.unesco.org/en/list/311/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Spain Tourism · Alcázar of Segovia",
+      "url": "https://www.spain.info/en/places-of-interest/alcazar-segovia/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Old Town of Segovia and its Aqueduct",
+      "url": "https://whc.unesco.org/en/list/311/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Toledo",
+      "url": "/hotels/europe/es/Toledo.html"
+    },
+    {
+      "section": "walk",
+      "label": "A second Roman crossing in Córdoba",
+      "url": "/hotels/europe/es/Cordoba.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Old Town of Segovia and its Aqueduct",
+      "https://whc.unesco.org/en/list/311/"
+    ],
+    [
+      "Segovia Tourism · The aqueduct",
+      "https://turismodesegovia.com/en/arquitectura-civil/obras-de-ingenieria/aqueduct"
+    ],
+    [
+      "Spain Tourism · Alcázar of Segovia",
+      "https://www.spain.info/en/places-of-interest/alcazar-segovia/"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Begin at the aqueduct and end at the Alcázar, allowing time for the market square."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "If visiting by train, check the city transfer and choose lodging according to the slopes you can manage."
+  },
+  "seoTitle": "Segovia history and travel guide",
+  "city": "Segovia",
+  "focus": "Water, royal power and the streets of Segovia",
+  "photo": {
+    "w": 980,
+    "h": 735,
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aqueduct_of_Segovia_08.jpg",
+    "file": "history-segovia-0.jpg",
+    "alt": "The Roman aqueduct in Segovia",
+    "caption": "The Roman aqueduct in Segovia"
+  }
+}

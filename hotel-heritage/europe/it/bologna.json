@@ -1,0 +1,137 @@
+{
+  "heading": "Bologna",
+  "historyTitle": "A medieval commune seen through towers, porticoes and lecture halls",
+  "summary": "Explore Bologna’s merchant towers, its network of covered streets and the university’s development from the Studium to the Archiginnasio.",
+  "history": [
+    "Explore Bologna’s merchant towers, its network of covered streets and the university’s development from the Studium to the Archiginnasio."
+  ],
+  "chapters": [
+    {
+      "id": "commune",
+      "title": "A commune under the towers",
+      "text": "Medieval Bologna developed institutions of communal government alongside a growing population of students and merchants. The Asinelli and Garisenda towers survive from a city with many such private structures. Height made families conspicuous and could serve protective purposes during disputes. The towers stand near routes connecting trade and government at the city centre. Walk from the towers toward Piazza Maggiore and compare the narrow streets with the civic square. Family position, market traffic and communal authority all shaped the same few blocks.",
+      "more": [],
+      "photo": {
+        "w": 573,
+        "h": 750,
+        "author": "Vanni Lazzari",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Asinelli_e_Garisenda.jpg",
+        "file": "history-bologna-0.jpg",
+        "alt": "Bologna’s Two Towers",
+        "caption": "Bologna’s Two Towers"
+      }
+    },
+    {
+      "id": "porticoes",
+      "title": "Why Bologna built room above its pavements",
+      "text": "Porticoes allowed space above street level to extend outward while keeping covered passages below. Bologna’s medieval growth encouraged the form, which local rules helped turn into a durable urban convention. The UNESCO listing includes groups built in different materials and periods as well as longer covered routes. Walk under several stretches instead of judging them by an isolated arch. A portico may front houses, shops or a path towards a sanctuary. Its changing dimensions show that a shared building form served uses specific to each street.",
+      "more": [
+        "The long path towards San Luca demonstrates that a covered route could also organise a journey beyond the densely built streets. Its function differs from a portico that shelters the customers of a shop. Bologna’s heritage recognition covers both, because the form was adapted to several relationships between public movement and building."
+      ],
+      "photo": {
+        "w": 980,
+        "h": 653,
+        "author": "Ivan Riccardi",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Portici-1.jpg",
+        "file": "history-bologna-1.jpg",
+        "alt": "Covered porticoes in Bologna",
+        "caption": "Covered porticoes in Bologna"
+      }
+    },
+    {
+      "id": "study",
+      "title": "From a dispersed Studium to the Archiginnasio",
+      "text": "Bologna University traditionally dates its origins to 1088. Medieval legal teaching and networks of scholars were central to the Studium’s growth. Teaching occupied different parts of the city until the sixteenth-century Archiginnasio brought major areas of study into a common building. Its courtyard and rooms preserve signs of university offices and student origins. See the courtyard and the anatomical theatre as distinct spaces. One makes an institution visible through its shared decoration, and the other reflects how a particular subject came to be taught to groups of students.",
+      "more": [],
+      "photo": {
+        "w": 562,
+        "h": 750,
+        "author": "sailko",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Bologna,_Archiginnasio_02.JPG",
+        "file": "history-bologna-2.jpg",
+        "alt": "The courtyard of the Archiginnasio",
+        "caption": "The courtyard of the Archiginnasio"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "University of Bologna · The Studium and the commune",
+      "url": "https://www.unibo.it/en/university/who-we-are/our-history/nine-centuries-of-history/the-birth-of-the-studium-and-the-commune"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · The Porticoes of Bologna",
+      "url": "https://whc.unesco.org/en/list/1650/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Bologna Welcome · Archiginnasio and Anatomical Theatre",
+      "url": "https://www.bolognawelcome.com/en/places/towers-historic-buildings/archiginnasio-eng"
+    },
+    {
+      "section": "chapter-2",
+      "label": "University of Bologna · History of the university",
+      "url": "https://www.unibo.it/en/university/who-we-are/our-history/our-history"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Oxford",
+      "url": "/hotels/europe/gb/Oxford.html"
+    },
+    {
+      "section": "walk",
+      "label": "The commune and the court in Florence",
+      "url": "/hotels/europe/it/Florence.html"
+    }
+  ],
+  "sources": [
+    [
+      "University of Bologna · The Studium and the commune",
+      "https://www.unibo.it/en/university/who-we-are/our-history/nine-centuries-of-history/the-birth-of-the-studium-and-the-commune"
+    ],
+    [
+      "UNESCO · The Porticoes of Bologna",
+      "https://whc.unesco.org/en/list/1650/"
+    ],
+    [
+      "Bologna Welcome · Archiginnasio and Anatomical Theatre",
+      "https://www.bolognawelcome.com/en/places/towers-historic-buildings/archiginnasio-eng"
+    ],
+    [
+      "University of Bologna · History of the university",
+      "https://www.unibo.it/en/university/who-we-are/our-history/our-history"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Walk from the Two Towers through the market to the Archiginnasio. For a longer outing, follow a section of the San Luca route."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "A centre or station base suits different lengths of walk."
+  },
+  "seoTitle": "Bologna history and travel guide",
+  "city": "Bologna",
+  "focus": "A medieval commune seen through towers, porticoes and lecture halls",
+  "photo": {
+    "w": 573,
+    "h": 750,
+    "author": "Vanni Lazzari",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Asinelli_e_Garisenda.jpg",
+    "file": "history-bologna-0.jpg",
+    "alt": "Bologna’s Two Towers",
+    "caption": "Bologna’s Two Towers"
+  }
+}

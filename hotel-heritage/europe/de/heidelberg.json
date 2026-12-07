@@ -1,0 +1,128 @@
+{
+  "heading": "Heidelberg",
+  "historyTitle": "The Neckar, the electoral castle and Germany’s oldest university",
+  "summary": "Discover the river crossing, university foundations and the layers of destruction and preservation visible at Heidelberg Castle.",
+  "history": [
+    "Discover the river crossing, university foundations and the layers of destruction and preservation visible at Heidelberg Castle."
+  ],
+  "chapters": [
+    {
+      "id": "neckar",
+      "title": "A city between the Neckar and the hill",
+      "text": "Heidelberg’s old town occupies the narrow ground between the Neckar and the slope below the castle. The river crossing brought travellers and goods into streets protected by the rulers of the Palatinate. The stone Old Bridge associated with Elector Karl Theodor dates to 1788. Earlier bridges occupied the crossing, and the present structure has also been repaired after destruction in the twentieth century. From the opposite bank you can see castle, town and crossing together. The view explains the relation between commerce at river level and the ruler’s higher seat.",
+      "more": [
+        "The bridge’s construction followed the loss of its wooden predecessor to a flood with ice in 1784. That history makes the crossing a record of risk as well as movement. The town depended on the river for access, while engineers also had to reckon with what the river could destroy."
+      ],
+      "photo": {
+        "w": 980,
+        "h": 481,
+        "author": "BishkekRocks",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Alte_Br%C3%BCcke_Heidelberg.JPG",
+        "file": "history-heidelberg-0.jpg",
+        "alt": "Heidelberg’s Old Bridge over the Neckar",
+        "caption": "Heidelberg’s Old Bridge over the Neckar"
+      }
+    },
+    {
+      "id": "university",
+      "title": "A university founded under the electors",
+      "text": "Elector Rupert I founded Heidelberg University in 1386 after papal approval. Its early faculties and teaching were shaped by medieval European universities. It later took part in the religious and intellectual changes of the Reformation. Institutional life also meant buildings, books, teachers and students finding a place in the town rather than a campus detached from it. Begin near Universitätsplatz and follow the nearby university streets. The concentration of halls and libraries within the old centre shows why the history of learning belongs to the city’s social history as well.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 735,
+        "author": "Ribax",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Universit%C3%A4tsplatz_Alte_Universit%C3%A4t_Heidelberg.jpg",
+        "file": "history-heidelberg-1.jpg",
+        "alt": "The Old University building on Universitätsplatz",
+        "caption": "The Old University building on Universitätsplatz"
+      }
+    },
+    {
+      "id": "castle",
+      "title": "The ruined palace and the decision to preserve it",
+      "text": "Heidelberg Castle acquired Renaissance palace wings as the electors reshaped a fortified seat into a residence. The ensemble suffered severe damage during the wars of the late seventeenth century. A lightning strike and fire in 1764 ended later efforts to make much of it habitable again. In the nineteenth century the ruins became an object of preservation and Romantic interest. Look at the openings in surviving walls and the decoration on the Ottheinrich wing. Together they show both the political ambition of the earlier court and the choices that kept damaged buildings standing.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 557,
+        "author": "Motatcho",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Heidelberg-2726936.jpg",
+        "file": "history-heidelberg-2.jpg",
+        "alt": "Heidelberg Castle above the old town",
+        "caption": "Heidelberg Castle above the old town"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "City of Heidelberg · Old Bridge",
+      "url": "https://ww2.heidelberg.de/Altstadt-Information/english/Sektor07/Sektor07_altebruecke.htm"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Heidelberg University · Historical chronology",
+      "url": "https://www.uni-heidelberg.de/en/university/history/chronology"
+    },
+    {
+      "section": "chapter-2",
+      "label": "State Palaces and Gardens · Heidelberg Castle",
+      "url": "https://www.schloss-heidelberg.de/en/castle"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Oxford",
+      "url": "/hotels/europe/gb/Oxford.html"
+    },
+    {
+      "section": "walk",
+      "label": "Berlin’s history through its streets and institutions",
+      "url": "/hotels/europe/de/Berlin.html"
+    }
+  ],
+  "sources": [
+    [
+      "City of Heidelberg · Old Bridge",
+      "https://ww2.heidelberg.de/Altstadt-Information/english/Sektor07/Sektor07_altebruecke.htm"
+    ],
+    [
+      "Heidelberg University · Historical chronology",
+      "https://www.uni-heidelberg.de/en/university/history/chronology"
+    ],
+    [
+      "State Palaces and Gardens · Heidelberg Castle",
+      "https://www.schloss-heidelberg.de/en/castle"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Walk the Old Bridge and university quarter before going to the castle. The old town is compact, but the climb is distinct."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Check the funicular approach if staying below the hill."
+  },
+  "seoTitle": "Heidelberg history and travel guide",
+  "city": "Heidelberg",
+  "focus": "The Neckar, the electoral castle and Germany’s oldest university",
+  "photo": {
+    "w": 980,
+    "h": 481,
+    "author": "BishkekRocks",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Alte_Br%C3%BCcke_Heidelberg.JPG",
+    "file": "history-heidelberg-0.jpg",
+    "alt": "Heidelberg’s Old Bridge over the Neckar",
+    "caption": "Heidelberg’s Old Bridge over the Neckar"
+  }
+}

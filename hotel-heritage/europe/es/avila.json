@@ -1,0 +1,128 @@
+{
+  "heading": "Ávila",
+  "historyTitle": "The wall circuit and the religious city of Ávila",
+  "summary": "Understand Ávila through its walls, churches inside and outside the gates, and the life of Teresa of Ávila.",
+  "history": [
+    "Understand Ávila through its walls, churches inside and outside the gates, and the life of Teresa of Ávila."
+  ],
+  "chapters": [
+    {
+      "id": "walls",
+      "title": "The stone circuit and the town within it",
+      "text": "The walls of Ávila form a near-continuous circuit around the old town. They belong to the medieval reorganisation of settlements on the Castilian plateau and used towers and gates to control access. Walls determined town life as well as wartime security. Supplies, travellers and processions went through specific openings. Look at the circuit first from outside, then pass through a gate on foot. The change in street width and visibility shows an effect of fortification that a single view of a tower can miss.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 653,
+        "author": "Pelayo2",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:%C3%81vila_24-8-2002.jpg",
+        "file": "history-avila-0.jpg",
+        "alt": "The medieval walls of Ávila",
+        "caption": "The medieval walls of Ávila"
+      }
+    },
+    {
+      "id": "churches",
+      "title": "Churches on both sides of the wall",
+      "text": "At Ávila the cathedral is tied closely to the defensive circuit, while the Basilica of San Vicente stands just outside. Other churches beyond the walls also belong to the World Heritage property. That distribution matters. Religious and residential activity extended outside the defended perimeter even though the walled part concentrates the best-known views. Walk from the cathedral to San Vicente and note the gates and spaces between them. The two churches show ways that worship could sit next to the defences or meet people arriving from beyond them.",
+      "more": [
+        "The choice of when to leave the walls has consequences for a modern walk as well. Churches outside the gates sit on approaches worth seeing in daylight if access matters to you. The World Heritage map names these properties individually and helps a visitor distinguish the wider religious town from the enclosed centre."
+      ],
+      "photo": {
+        "w": 750,
+        "h": 750,
+        "author": "Fernando",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Avila_Cathedral_2023_-_West_fa%C3%A7ade_angled.jpg",
+        "file": "history-avila-1.jpg",
+        "alt": "The west facade of Ávila Cathedral",
+        "caption": "The west facade of Ávila Cathedral"
+      }
+    },
+    {
+      "id": "teresa",
+      "title": "Teresa’s life and the city beyond the battlements",
+      "text": "Teresa of Ávila was born in the city in 1515 and entered the Monastery of the Incarnation. Her reform of Carmelite religious life later led to new communities and made Ávila a major place of remembrance. The convent church associated with her birthplace and the Incarnation tell different parts of her life. Visiting both gives the history a geography inside and outside the old wall circuit. Look for the details museums provide about communal life and reform, as well as the later architecture constructed to honour her.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 735,
+        "author": "Zarateman",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Avila_-_Convento_de_Santa_Teresa_01.jpg",
+        "file": "history-avila-2.jpg",
+        "alt": "The convent church of Santa Teresa",
+        "caption": "The convent church of Santa Teresa"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Old Town of Ávila and its churches",
+      "url": "https://whc.unesco.org/en/list/348/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Spain Tourism · Basilica of San Vicente",
+      "url": "https://www.spain.info/en/places-of-interest/san-vicente-basilica/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Spain Tourism · Monastery of the Incarnation",
+      "url": "https://www.spain.info/en/places-of-interest/monastery-encarnacion/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Segovia",
+      "url": "/hotels/europe/es/Segovia.html"
+    },
+    {
+      "section": "walk",
+      "label": "Compare the medieval streets of Córdoba",
+      "url": "/hotels/europe/es/Cordoba.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Old Town of Ávila and its churches",
+      "https://whc.unesco.org/en/list/348/"
+    ],
+    [
+      "Spain Tourism · Basilica of San Vicente",
+      "https://www.spain.info/en/places-of-interest/san-vicente-basilica/"
+    ],
+    [
+      "Spain Tourism · Monastery of the Incarnation",
+      "https://www.spain.info/en/places-of-interest/monastery-encarnacion/"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "See the wall from outside and then enter through a gate. Visit San Vicente and the Teresian sites separately."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Check hill and gate access when selecting accommodation."
+  },
+  "seoTitle": "Ávila history and travel guide",
+  "city": "Avila",
+  "focus": "The wall circuit and the religious city of Ávila",
+  "photo": {
+    "w": 980,
+    "h": 653,
+    "author": "Pelayo2",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%C3%81vila_24-8-2002.jpg",
+    "file": "history-avila-0.jpg",
+    "alt": "The medieval walls of Ávila",
+    "caption": "The medieval walls of Ávila"
+  }
+}

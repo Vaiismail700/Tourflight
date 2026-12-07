@@ -1,0 +1,124 @@
+{
+  "heading": "Verona",
+  "historyTitle": "The Adige crossing, the Scaliger court and the fortified city",
+  "summary": "Read Verona’s Roman arena, Scaliger monuments and the defensive systems inherited from Venetian and Austrian rule.",
+  "history": [
+    "Read Verona’s Roman arena, Scaliger monuments and the defensive systems inherited from Venetian and Austrian rule."
+  ],
+  "chapters": [
+    {
+      "id": "roman",
+      "title": "The Adige bend and the Roman arena",
+      "text": "Roman Verona occupied a strategic position on routes across northern Italy. The bend of the Adige framed much of the town, while bridges connected both sides. The arena’s large elliptical plan records a public gathering place which had to accommodate crowds arriving, sitting and leaving in a managed way. Walk from the arena into the denser streets and towards Ponte Pietra. The route makes the two parts of the Roman city visible: the large-scale organisation of spectators, and the street and river network that moved residents and trade.",
+      "more": [
+        "The river route also links the amphitheatre with a distinct Roman theatre on the far side of the Adige. The two venues relied on different designs and settings. Seeing the hillside theatre as well as the arena broadens the history of public performance beyond the monument for which Verona is best known."
+      ],
+      "photo": {
+        "w": 980,
+        "h": 551,
+        "author": "Claconvr",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Arena-XE3F2406a.jpg",
+        "file": "history-verona-0.jpg",
+        "alt": "Verona’s Roman arena",
+        "caption": "Verona’s Roman arena"
+      }
+    },
+    {
+      "id": "scaliger",
+      "title": "Scaliger rule in castle, bridge and tombs",
+      "text": "The Scaliger rulers made Verona a prominent regional power in the thirteenth and fourteenth centuries. Castelvecchio and its fortified bridge expressed control of the river and a need to defend the ruling household. Near Santa Maria Antica, the Scaliger tombs used Gothic sculpture for dynastic memory. These are not interchangeable examples of medieval building: one ensemble controlled movement, while the other represented the dead to the city. See both to understand how the same family left marks on the streets through defence and commemoration.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 710,
+        "author": "Didier Descouens",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Arche_scaligere_(Verona).jpg",
+        "file": "history-verona-1.jpg",
+        "alt": "The Scaliger tombs by Santa Maria Antica",
+        "caption": "The Scaliger tombs by Santa Maria Antica"
+      }
+    },
+    {
+      "id": "fortifications",
+      "title": "From Venetian gates to Austrian fortifications",
+      "text": "Verona came under Venice in 1405 and was later incorporated into the Austrian Empire before becoming part of Italy in 1866. City gates and fortifications show changes in military requirements across these governments. The Venetian Porta Nuova belongs to an earlier phase than the Austrian works which expanded the defensive landscape. Look at a gate from both sides. A building that welcomes modern traffic was once a point where authorities could control arrival, and its alignment preserves the relationship between the town, major roads and the defence of the region.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 653,
+        "author": "Jacopo Prisco",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Porta_Nuova_mod.jpg",
+        "file": "history-verona-2.jpg",
+        "alt": "Porta Nuova on Verona’s southern approach",
+        "caption": "Porta Nuova on Verona’s southern approach"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · City of Verona",
+      "url": "https://whc.unesco.org/en/list/797/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Italian Ministry of Culture · History and monuments of Verona",
+      "url": "https://unesco.cultura.gov.it/en/projects/city-of-verona/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Italian Ministry of Culture · History and monuments of Verona",
+      "url": "https://unesco.cultura.gov.it/en/projects/city-of-verona/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Arles",
+      "url": "/hotels/europe/fr/Arles.html"
+    },
+    {
+      "section": "walk",
+      "label": "Read about the Venetian republic and its city",
+      "url": "/hotels/europe/it/Venice.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · City of Verona",
+      "https://whc.unesco.org/en/list/797/"
+    ],
+    [
+      "Italian Ministry of Culture · History and monuments of Verona",
+      "https://unesco.cultura.gov.it/en/projects/city-of-verona/"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Combine the arena and medieval centre on foot, then follow the Adige to see the bridges."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Check walking and station access when choosing between gate-area and central lodging."
+  },
+  "seoTitle": "Verona history and travel guide",
+  "city": "Verona",
+  "focus": "The Adige crossing, the Scaliger court and the fortified city",
+  "photo": {
+    "w": 980,
+    "h": 551,
+    "author": "Claconvr",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arena-XE3F2406a.jpg",
+    "file": "history-verona-0.jpg",
+    "alt": "Verona’s Roman arena",
+    "caption": "Verona’s Roman arena"
+  }
+}

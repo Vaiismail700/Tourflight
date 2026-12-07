@@ -1,0 +1,135 @@
+{
+  "heading": "Rouen",
+  "historyTitle": "A Seine port, a civic clock and the memory of Joan of Arc",
+  "summary": "Walk Rouen’s cathedral quarter, the Gros-Horloge and the Old Market, where trade, public time and political memory meet.",
+  "history": [
+    "Walk Rouen’s cathedral quarter, the Gros-Horloge and the Old Market, where trade, public time and political memory meet."
+  ],
+  "chapters": [
+    {
+      "id": "seine",
+      "title": "The Seine and a cathedral in a working port",
+      "text": "Rouen developed where the Seine offered river access towards both the Channel and inland France. It became a political centre of Normandy and an important port. Trade and workshop activity helped support religious buildings over generations. Notre-Dame Cathedral bears the marks of several phases of construction, its varied towers and western front showing why a long chronology cannot be reduced to a single building date. Follow the streets towards the river after seeing the cathedral. The distance gives a sense of the proximity between the place of worship and the routes that sustained the urban economy.",
+      "more": [],
+      "photo": {
+        "w": 469,
+        "h": 750,
+        "author": "DXR",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rouen_Cathedral_as_seen_from_Gros_Horloge_140215_4.jpg",
+        "file": "history-rouen-0.jpg",
+        "alt": "Rouen Cathedral seen from the clock tower",
+        "caption": "Rouen Cathedral seen from the clock tower"
+      }
+    },
+    {
+      "id": "clock",
+      "title": "The Gros-Horloge and time in the business streets",
+      "text": "The clock mechanism of the Gros-Horloge goes back to the late fourteenth century. The Renaissance arch and dials made a visible public installation over an established street. A civic clock helped coordinate activity in a town of workshops, markets and institutions, and its position mattered as much as the object itself. Walk under the arch and look back along the street before looking up at the face. The sequence places the clock in the space where residents used it, alongside narrow plots and timber fronts characteristic of the older city.",
+      "more": [],
+      "photo": {
+        "w": 450,
+        "h": 750,
+        "author": "DXR",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gros-Horloge,_Rouen,_West_View_140215_2.jpg",
+        "file": "history-rouen-1.jpg",
+        "alt": "The Gros-Horloge over the street",
+        "caption": "The Gros-Horloge over the street"
+      }
+    },
+    {
+      "id": "memory",
+      "title": "The Old Market and a remembered execution",
+      "text": "In 1431 Joan of Arc was executed in the Old Market after a trial in Rouen, when the city was under English control. The square remained part of everyday city life even as it acquired importance as a site of memory. The modern Church of Saint Joan of Arc adds another historical layer. Its windows include glass saved from the former church of Saint-Vincent. Seen alongside the market and memorial, the church connects an event of the Hundred Years’ War with later decisions about which objects and places to preserve.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 653,
+        "author": "Fab5669",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rouen_-_place_du_Vieux-March%C3%A9_10.jpg",
+        "file": "history-rouen-2.jpg",
+        "alt": "Plaque commemorating Joan of Arc at the Old Market",
+        "caption": "Plaque commemorating Joan of Arc at the Old Market"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Rouen Tourism · City history",
+      "url": "https://en.visiterouen.com/heritages/history/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Rouen Tourism · The Gros-Horloge",
+      "url": "https://www.visiterouen.com/offres/le-gros-horloge-rouen-fr-3940868/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Rouen Tourism · Place du Vieux-Marché",
+      "url": "https://www.visiterouen.com/offres/place-du-vieux-marche-rouen-fr-3951584/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Rouen Tourism · The city’s stained glass heritage",
+      "url": "https://www.visiterouen.com/patrimoines/art/fer-aux-vitraux/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Tours",
+      "url": "/hotels/europe/fr/Tours.html"
+    },
+    {
+      "section": "walk",
+      "label": "Read how Lyon grew at two rivers",
+      "url": "/hotels/europe/fr/Lyon.html"
+    }
+  ],
+  "sources": [
+    [
+      "Rouen Tourism · City history",
+      "https://en.visiterouen.com/heritages/history/"
+    ],
+    [
+      "Rouen Tourism · The Gros-Horloge",
+      "https://www.visiterouen.com/offres/le-gros-horloge-rouen-fr-3940868/"
+    ],
+    [
+      "Rouen Tourism · Place du Vieux-Marché",
+      "https://www.visiterouen.com/offres/place-du-vieux-marche-rouen-fr-3951584/"
+    ],
+    [
+      "Rouen Tourism · The city’s stained glass heritage",
+      "https://www.visiterouen.com/patrimoines/art/fer-aux-vitraux/"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Start by Notre-Dame and follow the pedestrian route to the Old Market."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Choose accommodation in the old centre for short walks, or near the railway station if making day trips."
+  },
+  "seoTitle": "Rouen history and travel guide",
+  "city": "Rouen",
+  "focus": "A Seine port, a civic clock and the memory of Joan of Arc",
+  "photo": {
+    "w": 469,
+    "h": 750,
+    "author": "DXR",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rouen_Cathedral_as_seen_from_Gros_Horloge_140215_4.jpg",
+    "file": "history-rouen-0.jpg",
+    "alt": "Rouen Cathedral seen from the clock tower",
+    "caption": "Rouen Cathedral seen from the clock tower"
+  }
+}

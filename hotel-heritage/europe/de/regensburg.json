@@ -1,0 +1,126 @@
+{
+  "heading": "Regensburg",
+  "historyTitle": "Roman walls, Danube trade and the imperial assembly",
+  "summary": "Explore Regensburg’s Roman gate, Stone Bridge and old town hall, where the imperial representatives met.",
+  "history": [
+    "Explore Regensburg’s Roman gate, Stone Bridge and old town hall, where the imperial representatives met."
+  ],
+  "chapters": [
+    {
+      "id": "roman",
+      "title": "Castra Regina and a gate incorporated into the town",
+      "text": "At a meeting of routes near the Danube, the Roman garrison of Castra Regina formed a large enclosed base. Porta Praetoria survives as part of the later city rather than as a free-standing reconstruction of the whole camp. Its massive stones hint at the size of the infrastructure required for soldiers, administrative work and supplies. The distance from the gate to the active riverbank gives an idea of the camp’s position. Look for the point at which Roman masonry becomes part of later surroundings, a small example of how medieval Regensburg inherited a built landscape.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 735,
+        "author": "Raefael",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Regensburg_Porta_praetoria.jpg",
+        "file": "history-regensburg-0.jpg",
+        "alt": "The Porta Praetoria in Regensburg",
+        "caption": "The Porta Praetoria in Regensburg"
+      }
+    },
+    {
+      "id": "bridge",
+      "title": "The Stone Bridge and the northern bank",
+      "text": "The Stone Bridge built in the twelfth century gave Regensburg a permanent medieval passage over the Danube. It was important to trade and connected routes into town with the northern bank at Stadtamhof. A heavy masonry crossing needed foundations, maintenance and a way for people approaching from opposite directions to move through the ends. On the bridge, look back toward the warehouse and trading streets. The crossing is best understood as infrastructure linked to the city’s occupation of both banks rather than as an isolated work of engineering.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 376,
+        "author": "Hytrion at German Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Regensburg_-_Steinerne_Bruecke_ohne_Dom.jpg",
+        "file": "history-regensburg-1.jpg",
+        "alt": "The Stone Bridge from the southern bank",
+        "caption": "The Stone Bridge from the southern bank"
+      }
+    },
+    {
+      "id": "diet",
+      "title": "The perpetual Diet and the old town hall",
+      "text": "The Perpetual Imperial Diet met in Regensburg from 1663 until the end of the Holy Roman Empire in 1806. The old town hall housed deliberations of representatives rather than forming a royal court in its own right. Hostels, residences and routes through the city supported the meetings of an institution spread across many states and political interests. Visit the hall and walk the surrounding streets. The rooms show the work of negotiation, while the compact centre outside suggests how a continuing assembly made use of an existing city rather than a purpose-built capital.",
+      "more": [],
+      "photo": {
+        "w": 563,
+        "h": 750,
+        "author": "Rosa-Maria Rinkl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Altes_Rathaus_Regensburg.jpg",
+        "file": "history-regensburg-2.jpg",
+        "alt": "The imperial oriel of the Old Town Hall",
+        "caption": "The imperial oriel of the Old Town Hall"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Old Town of Regensburg with Stadtamhof",
+      "url": "https://whc.unesco.org/en/list/1155/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Regensburg Tourism · The Stone Bridge",
+      "url": "https://tourismus.regensburg.de/en/experience-discover/sightseeing-unesco-world-heritage/stone-bridge"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Regensburg Tourism · The Imperial Diet",
+      "url": "https://tourismus.regensburg.de/en/experience-discover/art-culture/document-imperial-diet"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Bamberg",
+      "url": "/hotels/europe/de/Bamberg.html"
+    },
+    {
+      "section": "walk",
+      "label": "Follow the Danube east to Budapest",
+      "url": "/hotels/europe/hu/Budapest.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Old Town of Regensburg with Stadtamhof",
+      "https://whc.unesco.org/en/list/1155/"
+    ],
+    [
+      "Regensburg Tourism · The Stone Bridge",
+      "https://tourismus.regensburg.de/en/experience-discover/sightseeing-unesco-world-heritage/stone-bridge"
+    ],
+    [
+      "Regensburg Tourism · The Imperial Diet",
+      "https://tourismus.regensburg.de/en/experience-discover/art-culture/document-imperial-diet"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Begin at the Roman gate before crossing the Stone Bridge to Stadtamhof."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Stay near the old centre if visiting the town hall, or consider the north bank for riverside walks."
+  },
+  "seoTitle": "Regensburg history and travel guide",
+  "city": "Regensburg",
+  "focus": "Roman walls, Danube trade and the imperial assembly",
+  "photo": {
+    "w": 980,
+    "h": 735,
+    "author": "Raefael",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Regensburg_Porta_praetoria.jpg",
+    "file": "history-regensburg-0.jpg",
+    "alt": "The Porta Praetoria in Regensburg",
+    "caption": "The Porta Praetoria in Regensburg"
+  }
+}

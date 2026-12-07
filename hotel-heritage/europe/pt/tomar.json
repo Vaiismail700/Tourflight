@@ -1,0 +1,122 @@
+{
+  "heading": "Tomar",
+  "historyTitle": "The Templar stronghold and the changing Convent of Christ",
+  "summary": "Explore the castle above Tomar, the round Charola and the Manueline and Renaissance additions of later centuries.",
+  "history": [
+    "Explore the castle above Tomar, the round Charola and the Manueline and Renaissance additions of later centuries."
+  ],
+  "chapters": [
+    {
+      "id": "fortress",
+      "title": "The castle above the Nabão and a twelfth-century frontier",
+      "text": "The Templars established a castle at Tomar in the twelfth century under Gualdim Pais. Its position on high ground relates to a landscape in which the early Portuguese kingdom secured routes and settlements. The town below the hill and the streams that sustained it formed part of the same geography. From the lower streets, the climb makes clear why controlling the approaches mattered. Only after seeing the defensive enclosure does the size of the religious additions make sense as a later phase of an institution that had begun with another kind of need.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 733,
+        "author": "João Carvalho",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tomar_Castelo_0244.jpg",
+        "file": "history-tomar-0.jpg",
+        "alt": "The Templar castle at Tomar",
+        "caption": "The Templar castle at Tomar"
+      }
+    },
+    {
+      "id": "charola",
+      "title": "The round church and the Order of Christ",
+      "text": "The round Charola was the Templars’ place of worship inside the fortress. Its central arrangement gave the interior a different logic from a long parish church. After the suppression of the Templars, the Portuguese Order of Christ was established in 1319 and later made Tomar its seat. New patrons changed and decorated the earlier structure rather than removing it. Move around the interior if access permits. The space helps distinguish an inherited form of worship from the successive programmes that made an older castle into a larger convent complex.",
+      "more": [],
+      "photo": {
+        "w": 563,
+        "h": 750,
+        "author": "Jl FilpoC",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Interior_de_la_Charola_del_Convento_de_Cristo,_Tomar.jpg",
+        "file": "history-tomar-1.jpg",
+        "alt": "Painted sculpture inside the Charola",
+        "caption": "Painted sculpture inside the Charola"
+      }
+    },
+    {
+      "id": "manueline",
+      "title": "The chapter-house window and the life of a larger convent",
+      "text": "Under Manuel I, work at Tomar included a richly carved chapter-house window combining motifs associated with the crown, the Order of Christ and seafaring. Sixteenth-century additions also expanded the cloisters and communal spaces. The window alone can show how patrons wanted to present their authority, but the sequence of courtyards records the practical organisation of a residential religious community. Walk beyond the famous exterior detail. The contrast between a display of emblems and the repeated rhythms of the cloisters helps make sense of a site serving several purposes at once.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 735,
+        "author": "Kent Wang",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Casa_do_Cap%C3%ADtulo,_Convento_de_Cristo_81.jpg",
+        "file": "history-tomar-2.jpg",
+        "alt": "The chapter house at the Convent of Christ",
+        "caption": "The chapter house at the Convent of Christ"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Municipality of Tomar · Templar Castle and Convent of Christ",
+      "url": "https://turismo.cm-tomar.pt/en/poi/convent-of-christ-and-templar-castle"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Convent of Christ in Tomar",
+      "url": "https://whc.unesco.org/en/list/265/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Convent of Christ in Tomar",
+      "url": "https://whc.unesco.org/en/list/265/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Guimarães",
+      "url": "/hotels/europe/pt/Guimaraes.html"
+    },
+    {
+      "section": "walk",
+      "label": "Read another city’s reuse of a historic institutional complex",
+      "url": "/hotels/europe/pt/Coimbra.html"
+    }
+  ],
+  "sources": [
+    [
+      "Municipality of Tomar · Templar Castle and Convent of Christ",
+      "https://turismo.cm-tomar.pt/en/poi/convent-of-christ-and-templar-castle"
+    ],
+    [
+      "UNESCO · Convent of Christ in Tomar",
+      "https://whc.unesco.org/en/list/265/"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Explore the town below before giving the hill complex a separate visit."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Check the climb from accommodation near the Nabão or choose a route with vehicle access to the entrance."
+  },
+  "seoTitle": "Tomar history and travel guide",
+  "city": "Tomar",
+  "focus": "The Templar stronghold and the changing Convent of Christ",
+  "photo": {
+    "w": 980,
+    "h": 733,
+    "author": "João Carvalho",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tomar_Castelo_0244.jpg",
+    "file": "history-tomar-0.jpg",
+    "alt": "The Templar castle at Tomar",
+    "caption": "The Templar castle at Tomar"
+  }
+}

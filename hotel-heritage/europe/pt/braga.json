@@ -1,0 +1,126 @@
+{
+  "heading": "Braga",
+  "historyTitle": "Bracara Augusta, an archbishop’s city and a hillside sanctuary",
+  "summary": "Read Braga through its Roman baths, cathedral district and the pilgrimage route at Bom Jesus do Monte.",
+  "history": [
+    "Read Braga through its Roman baths, cathedral district and the pilgrimage route at Bom Jesus do Monte."
+  ],
+  "chapters": [
+    {
+      "id": "baths",
+      "title": "Bracara Augusta at a junction of Roman routes",
+      "text": "Bracara Augusta was founded under Augustus and became an administrative centre for the region. At Alto da Cividade, excavated public baths reveal parts of a town with heating, water supply and planned spaces for shared activities. Those structures serve a different purpose from the churches that dominate the later city’s skyline. Begin with the archaeological remains and then make the short journey to the cathedral area. The two stops show that successive institutions took shape in a settlement already important to the movement of people through northwestern Iberia.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 651,
+        "author": "Joseolgon",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Termas_romanas_do_Alto_da_Cividade_01.JPG",
+        "file": "history-braga-0.jpg",
+        "alt": "Roman baths at Alto da Cividade",
+        "caption": "Roman baths at Alto da Cividade"
+      }
+    },
+    {
+      "id": "cathedral",
+      "title": "The cathedral and changing forms of church authority",
+      "text": "Braga’s cathedral took shape around the restoration of the bishopric in the medieval period. Its fabric includes Romanesque work and many later additions. Chapels, tombs and the decorated interior express what later clergy and patrons wanted to preserve or change. Follow the perimeter before going inside, where it is easier to see the cathedral in relation to the streets surrounding it. The building’s long chronology is also a history of the offices and people who helped make Braga a centre of religious authority.",
+      "more": [],
+      "photo": {
+        "w": 544,
+        "h": 750,
+        "author": "Krzysztof Golik",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Braga_Cathedral_(1).jpg",
+        "file": "history-braga-1.jpg",
+        "alt": "The Cathedral of Braga",
+        "caption": "The Cathedral of Braga"
+      }
+    },
+    {
+      "id": "sanctuary",
+      "title": "The hillside sanctuary as a journey on foot",
+      "text": "At Bom Jesus do Monte, chapels, fountains and terraces turn the ascent itself into part of the visit. Construction and reshaping through several periods produced a sanctuary in which height, water and views all have roles. The stairway of the Five Senses belongs to this designed sequence. If you use another way uphill, still allow time on one section of the route. The difference between a stop at the church and the gradual climb explains why the World Heritage property recognises a cultural landscape rather than a single building.",
+      "more": [],
+      "photo": {
+        "w": 750,
+        "h": 750,
+        "author": "Kent Wang",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Stairs_in_Bom_Jesus_from_miradouro_03.jpg",
+        "file": "history-braga-2.jpg",
+        "alt": "The steps of Bom Jesus do Monte",
+        "caption": "The steps of Bom Jesus do Monte"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Braga City Council · Roman Baths of Alto da Cividade",
+      "url": "https://www.cm-braga.pt/en/1201/conhecer/historia-e-patrimonio/museus/item/item-1-670"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Braga · Braga Cathedral",
+      "url": "https://visitbraga.travel/en/highlights/monumentos/se-de-braga/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Sanctuary of Bom Jesus do Monte",
+      "url": "https://whc.unesco.org/en/list/1590/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Santiago de Compostela",
+      "url": "/hotels/europe/es/Santiago%20de%20Compostela.html"
+    },
+    {
+      "section": "walk",
+      "label": "Read about the working districts of Guimarães",
+      "url": "/hotels/europe/pt/Guimaraes.html"
+    }
+  ],
+  "sources": [
+    [
+      "Braga City Council · Roman Baths of Alto da Cividade",
+      "https://www.cm-braga.pt/en/1201/conhecer/historia-e-patrimonio/museus/item/item-1-670"
+    ],
+    [
+      "Visit Braga · Braga Cathedral",
+      "https://visitbraga.travel/en/highlights/monumentos/se-de-braga/"
+    ],
+    [
+      "UNESCO · Sanctuary of Bom Jesus do Monte",
+      "https://whc.unesco.org/en/list/1590/"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "See the baths and cathedral on foot and schedule a separate trip uphill to Bom Jesus."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Choose a central stay if spending most time in the old city."
+  },
+  "seoTitle": "Braga history and travel guide",
+  "city": "Braga",
+  "focus": "Bracara Augusta, an archbishop’s city and a hillside sanctuary",
+  "photo": {
+    "w": 980,
+    "h": 651,
+    "author": "Joseolgon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Termas_romanas_do_Alto_da_Cividade_01.JPG",
+    "file": "history-braga-0.jpg",
+    "alt": "Roman baths at Alto da Cividade",
+    "caption": "Roman baths at Alto da Cividade"
+  }
+}

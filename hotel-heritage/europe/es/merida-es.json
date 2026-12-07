@@ -1,0 +1,126 @@
+{
+  "heading": "Mérida",
+  "historyTitle": "Augusta Emerita through its bridge, theatre and Alcazaba",
+  "summary": "Trace Mérida’s Roman foundation, theatres and the later fortress beside its Guadiana crossing.",
+  "history": [
+    "Trace Mérida’s Roman foundation, theatres and the later fortress beside its Guadiana crossing."
+  ],
+  "chapters": [
+    {
+      "id": "bridge",
+      "title": "A Roman colony on the Guadiana",
+      "text": "Augusta Emerita was founded in 25 BCE as a settlement for Roman military veterans. The bridge across the Guadiana connected it to regional roads and supported its later role as capital of Lusitania. The surviving structure was repaired many times, but the position of the crossing continued to matter. Look back from the far bank. The length of the bridge and its alignment with the city make visible the work needed to connect a new administrative settlement with an existing landscape of travel and trade.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 551,
+        "author": "Fernando",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Roman_Bridge_of_M%C3%A9rida_2023.jpg",
+        "file": "history-merida-es-0.jpg",
+        "alt": "The Roman bridge over the Guadiana in Mérida",
+        "caption": "The Roman bridge over the Guadiana in Mérida"
+      }
+    },
+    {
+      "id": "theatre",
+      "title": "The theatre, the amphitheatre and the public audience",
+      "text": "The Roman Theatre was commissioned under the patronage of Agrippa near the end of the first century BCE. The stage buildings seen today include later changes. The adjoining amphitheatre gave different kinds of spectacle their own oval enclosure. A comparison is useful because the buildings organised spectators and performances differently. At the theatre, read how the entrances and seats face a staged background. At the amphitheatre, sightlines surround a central space. Both draw attention to the importance of public life in the provincial capital.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 551,
+        "author": "Fernando",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ancient_Roman_theatre_in_M%C3%A9rida_2023.jpg",
+        "file": "history-merida-es-1.jpg",
+        "alt": "The Roman Theatre at Mérida",
+        "caption": "The Roman Theatre at Mérida"
+      }
+    },
+    {
+      "id": "alcazaba",
+      "title": "An Islamic fortress at the Roman bridgehead",
+      "text": "In the ninth century an Alcazaba was built to control the Mérida crossing under the Umayyad government of Córdoba. The proximity to the Roman bridge was useful, but the new fortress had different political and military purposes from the Roman colony. Reused stone and the cistern bring both continuity and change into view. Enter the enclosure after walking the riverbank. Its position is the argument: later governments invested again at the same point because the bridge went on governing the way people and supplies entered the town.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 651,
+        "author": "Lansbricae from España",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Alcazaba_de_Merida_Spain.jpg",
+        "file": "history-merida-es-2.jpg",
+        "alt": "Remains inside the Alcazaba of Mérida",
+        "caption": "Remains inside the Alcazaba of Mérida"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Archaeological Ensemble of Mérida",
+      "url": "https://whc.unesco.org/en/list/664/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Mérida Tourism · Roman Theatre",
+      "url": "https://turismomerida.org/what-to-see/roman-theatre/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Mérida Tourism · The Alcazaba",
+      "url": "https://turismomerida.org/what-to-see/arab-citadel/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Tarragona",
+      "url": "/hotels/europe/es/Tarragona.html"
+    },
+    {
+      "section": "walk",
+      "label": "Compare the Roman provincial centres of Mérida and Tarraco",
+      "url": "/hotels/europe/es/Tarragona.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Archaeological Ensemble of Mérida",
+      "https://whc.unesco.org/en/list/664/"
+    ],
+    [
+      "Mérida Tourism · Roman Theatre",
+      "https://turismomerida.org/what-to-see/roman-theatre/"
+    ],
+    [
+      "Mérida Tourism · The Alcazaba",
+      "https://turismomerida.org/what-to-see/arab-citadel/"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Pair the bridge and Alcazaba, then reserve a separate walk to the Roman Theatre and museum."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "A central base allows a rest between the river and archaeological sites."
+  },
+  "seoTitle": "Mérida history and travel guide",
+  "city": "Merida",
+  "focus": "Augusta Emerita through its bridge, theatre and Alcazaba",
+  "photo": {
+    "w": 980,
+    "h": 551,
+    "author": "Fernando",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Roman_Bridge_of_M%C3%A9rida_2023.jpg",
+    "file": "history-merida-es-0.jpg",
+    "alt": "The Roman bridge over the Guadiana in Mérida",
+    "caption": "The Roman bridge over the Guadiana in Mérida"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "heading": "Salamanca",
+  "historyTitle": "The Tormes crossing, the university and the Plaza Mayor",
+  "summary": "Follow Salamanca’s river approach, university streets and public square to understand three stages of its growth.",
+  "history": [
+    "Follow Salamanca’s river approach, university streets and public square to understand three stages of its growth."
+  ],
+  "chapters": [
+    {
+      "id": "crossing",
+      "title": "The Tormes beneath two cathedrals",
+      "text": "Salamanca grew near a Tormes crossing that linked routes across the western Iberian interior. The bridge includes Roman work and later rebuilding. Above the river the Old Cathedral preserves a Romanesque and early Gothic phase of the city, while the larger adjoining New Cathedral shows the demands of later centuries. They stand side by side because expansion did not require the complete removal of the earlier church. Look up from the bridge before walking into the quarter. River, slope and towers put civic growth into a geography that is hard to read from the cathedral square alone.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 636,
+        "author": "Alurín",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Catedral_y_Puente_Romano_(Slmnc).jpg",
+        "file": "history-salamanca-0.jpg",
+        "alt": "The bridge over the Tormes and Salamanca’s cathedrals",
+        "caption": "The bridge over the Tormes and Salamanca’s cathedrals"
+      }
+    },
+    {
+      "id": "university",
+      "title": "Classrooms, college streets and the university facade",
+      "text": "The University of Salamanca dates its foundation to 1218 under Alfonso IX. Teaching drew students and scholars into streets they shared with clergy, craftspeople and traders. The carved facade of the Escuelas Mayores is later than the founding and expresses the institution’s standing at a different moment. It is worth seeing it alongside adjoining courtyards rather than treating the ornament as the university’s beginning. The walk shows an institution assembled over generations, with spaces for teaching and residence as well as civic displays of prestige.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 672,
+        "author": "Nacaru",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fachada_escuelas_mayores_Universidad_de_Salamanca.jpg",
+        "file": "history-salamanca-1.jpg",
+        "alt": "The Escuelas Mayores facade at the University of Salamanca",
+        "caption": "The Escuelas Mayores facade at the University of Salamanca"
+      }
+    },
+    {
+      "id": "plaza",
+      "title": "An eighteenth-century square for a much older town",
+      "text": "Salamanca’s Plaza Mayor was built in the eighteenth century. Arcades shelter movement at ground level and the town hall gives the enclosure a civic focus. Its regular frontages belong to a later planning approach than the uneven routes through the university and cathedral streets. Enter from more than one side. Each approach shows how a major public room was inserted into an older town while still connecting with busy routes around it. The square’s history includes commerce and civic gatherings along with the baroque design visible above the shops.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 735,
+        "author": "Stef Mec",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Plaza_Mayor,_Salamanca.JPG",
+        "file": "history-salamanca-2.jpg",
+        "alt": "Plaza Mayor in Salamanca",
+        "caption": "Plaza Mayor in Salamanca"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Old City of Salamanca",
+      "url": "https://whc.unesco.org/en/list/381/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "University of Salamanca · History of the university",
+      "url": "https://usal.es/historia"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Salamanca Tourism · Plaza Mayor",
+      "url": "https://salamanca.es/en/see/monuments/plaza-mayor"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Coimbra",
+      "url": "/hotels/europe/pt/Coimbra.html"
+    },
+    {
+      "section": "walk",
+      "label": "Compare the Roman infrastructure of Segovia",
+      "url": "/hotels/europe/es/Segovia.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Old City of Salamanca",
+      "https://whc.unesco.org/en/list/381/"
+    ],
+    [
+      "University of Salamanca · History of the university",
+      "https://usal.es/historia"
+    ],
+    [
+      "Salamanca Tourism · Plaza Mayor",
+      "https://salamanca.es/en/see/monuments/plaza-mayor"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Start at the river, then make the cathedrals and university one walk."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Stay near Plaza Mayor for short evening walks or near the river for a quieter approach to the centre."
+  },
+  "seoTitle": "Salamanca history and travel guide",
+  "city": "Salamanca",
+  "focus": "The Tormes crossing, the university and the Plaza Mayor",
+  "photo": {
+    "w": 980,
+    "h": 636,
+    "author": "Alurín",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Catedral_y_Puente_Romano_(Slmnc).jpg",
+    "file": "history-salamanca-0.jpg",
+    "alt": "The bridge over the Tormes and Salamanca’s cathedrals",
+    "caption": "The bridge over the Tormes and Salamanca’s cathedrals"
+  }
+}

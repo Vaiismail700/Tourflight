@@ -1,0 +1,124 @@
+{
+  "heading": "Salzburg",
+  "historyTitle": "From the fortress above the Salzach to Mozart’s streets",
+  "summary": "See how the fortress, the cathedral precinct and Getreidegasse record the government and everyday life of Salzburg.",
+  "history": [
+    "See how the fortress, the cathedral precinct and Getreidegasse record the government and everyday life of Salzburg."
+  ],
+  "chapters": [
+    {
+      "id": "fortress",
+      "title": "The Salzach and the fortress above it",
+      "text": "Salzburg occupies a bend of the Salzach below a steep hill. Hohensalzburg Fortress commands the city from that height. Its medieval beginnings and later enlargements belong to the history of the archbishops, who exercised temporal government as well as church authority. The old centre developed below this defended position around crossings, churches and markets. Walk first by the river before going up to the fortress. The change in elevation explains how the rulers kept their fortified seat separate while remaining close to the town that supplied it.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 654,
+        "author": "C.Stadler/Bwag",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Salzburg_-_Festung_Hohensalzburg.JPG",
+        "file": "history-salzburg-0.jpg",
+        "alt": "Hohensalzburg Fortress from the south",
+        "caption": "Hohensalzburg Fortress from the south"
+      }
+    },
+    {
+      "id": "cathedral",
+      "title": "The prince-archbishops and the cathedral squares",
+      "text": "Salzburg’s cathedral and the adjoining residence belong to a different expression of the same rule. In the early modern period, the prince-archbishops sponsored a city of broad ceremonial squares and Baroque buildings. Italian influence is visible in the way streets give way to formal spaces around the cathedral. The residence and cathedral served different institutions, but together they made religious and civil government visible at the foot of the fortress. Cross successive squares rather than seeing only the cathedral facade. Their arrangement helps explain how processions and public gatherings could move between buildings.",
+      "more": [
+        "The open spaces around the cathedral also show a change in what a ruler could ask of the city. A hill fortress could be reached through controlled approaches. A cathedral precinct planned for gatherings needed sightlines, doors and connections usable by many people at once. That helps explain why both settings were maintained."
+      ],
+      "photo": {
+        "w": 502,
+        "h": 750,
+        "author": "Bede735c",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Salzburg_Cathedral_1.jpg",
+        "file": "history-salzburg-1.jpg",
+        "alt": "Salzburg Cathedral",
+        "caption": "Salzburg Cathedral"
+      }
+    },
+    {
+      "id": "mozart",
+      "title": "Getreidegasse and the world Mozart was born into",
+      "text": "Wolfgang Amadeus Mozart was born in 1756 in a house on Getreidegasse. The birthplace museum occupies an address on a busy commercial street, an important part of the story. Mozart was born in a city where court and church music were supported by institutions and where families lived above or alongside working premises. As you walk, look beyond the shopfronts for entrances and passages leading back into the blocks. The street preserves the relationship between commerce at ground level, domestic rooms above and the wider world of court service nearby.",
+      "more": [],
+      "photo": {
+        "w": 562,
+        "h": 750,
+        "author": "Snotty",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Getreidegasse_am_Nachmittag,_Salzburg.jpg",
+        "file": "history-salzburg-2.jpg",
+        "alt": "Getreidegasse in Salzburg",
+        "caption": "Getreidegasse in Salzburg"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Historic Centre of Salzburg",
+      "url": "https://whc.unesco.org/en/list/784/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Historic Centre of Salzburg",
+      "url": "https://whc.unesco.org/en/list/784/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "International Mozarteum Foundation · Mozart’s birthplace",
+      "url": "https://mozarteum.at/en/mozart-museums/mozarts-birthplace"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Heidelberg",
+      "url": "/hotels/europe/de/Heidelberg.html"
+    },
+    {
+      "section": "walk",
+      "label": "Vienna’s imperial and musical history",
+      "url": "/hotels/europe/at/Vienna.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Historic Centre of Salzburg",
+      "https://whc.unesco.org/en/list/784/"
+    ],
+    [
+      "International Mozarteum Foundation · Mozart’s birthplace",
+      "https://mozarteum.at/en/mozart-museums/mozarts-birthplace"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Take the fortress and cathedral in one half-day, then give the merchant streets time on foot."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "A stay near the old town makes both walks short, while accommodation across the Salzach offers a flatter approach to the river."
+  },
+  "seoTitle": "Salzburg history and travel guide",
+  "city": "Salzburg",
+  "focus": "From the fortress above the Salzach to Mozart’s streets",
+  "photo": {
+    "w": 980,
+    "h": 654,
+    "author": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Salzburg_-_Festung_Hohensalzburg.JPG",
+    "file": "history-salzburg-0.jpg",
+    "alt": "Hohensalzburg Fortress from the south",
+    "caption": "Hohensalzburg Fortress from the south"
+  }
+}

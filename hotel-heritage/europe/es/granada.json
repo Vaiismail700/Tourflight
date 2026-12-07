@@ -1,0 +1,133 @@
+{
+  "heading": "Granada",
+  "historyTitle": "The Nasrid city and Granada after 1492",
+  "summary": "Follow Granada’s Albayzín streets, the Nasrid palaces and the buildings commissioned after the Castilian conquest.",
+  "history": [
+    "Follow Granada’s Albayzín streets, the Nasrid palaces and the buildings commissioned after the Castilian conquest."
+  ],
+  "chapters": [
+    {
+      "id": "albayzin",
+      "title": "A residential quarter above the Darro",
+      "text": "The Albayzín occupies a hillside across the Darro valley from the Alhambra. Its narrow streets, small squares and enclosed houses grew through different periods. Their irregular plan reflects an older residential city whose routes worked with steep terrain and the needs of local neighbourhoods. The name also evokes an area where Islamic urban forms survived through later changes. Begin below and climb by a route you can manage. Looking across the valley helps keep the palace precinct and the residential quarter distinct while showing how close they were to one another.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 539,
+        "author": "Bert K.",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:El_Albayz%C3%ADn_panorama_(2010).jpg",
+        "file": "history-granada-0.jpg",
+        "alt": "Granada’s Albayzín neighbourhood",
+        "caption": "Granada’s Albayzín neighbourhood"
+      }
+    },
+    {
+      "id": "nasrid",
+      "title": "Palace life and the management of water",
+      "text": "Granada became the capital of the Nasrid kingdom. Its rulers developed the Alhambra as a fortified royal settlement with palaces and service spaces. Water reached the hill through engineered channels and shaped the experience of courts, fountains and gardens. The Generalife, used as a country residence by the rulers, links ornament with cultivated ground. Pause at the changes between enclosed rooms, open courts and planted space. Those transitions explain purposes that the surface decoration alone cannot show, including access, summer use and the supply of water.",
+      "more": [
+        "The Generalife’s water stairway preserves one visible meeting of engineering and design. Water runs by the route on which visitors climb. In the wider complex the same need to move water across uneven ground also governed irrigation and supply. A garden view is therefore a good place to look for a working system."
+      ],
+      "photo": {
+        "w": 980,
+        "h": 735,
+        "author": "Ismael zniber",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Alhambra_3.JPG",
+        "file": "history-granada-1.jpg",
+        "alt": "Nasrid decoration by the Court of the Lions",
+        "caption": "Nasrid decoration by the Court of the Lions"
+      }
+    },
+    {
+      "id": "conquest",
+      "title": "A changed capital and a new palace within the Alhambra",
+      "text": "In 1492 the Catholic Monarchs took Granada, ending the Nasrid kingdom. New rulers used parts of the former royal settlement and also built new statements of power. The Renaissance Palace of Charles V occupies ground within the Alhambra, with a circular court set inside a square building. Below the hill, the cathedral and Royal Chapel connect the conquest to new religious institutions and dynastic memory. Compare the different settings on separate visits. The survival of Nasrid spaces beside later commissions is evidence of appropriation and continued use as much as preservation.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 735,
+        "author": "Superchilum",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Palacio_de_Carlos_V_04.JPG",
+        "file": "history-granada-2.jpg",
+        "alt": "Palace of Charles V within the Alhambra",
+        "caption": "Palace of Charles V within the Alhambra"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Alhambra, Generalife and Albayzín",
+      "url": "https://whc.unesco.org/en/list/314/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Patronato de la Alhambra · Alhambra and Generalife",
+      "url": "https://www.alhambra-patronato.es/en/discover/alhambra-y-generalife"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Patronato de la Alhambra · Water stairway",
+      "url": "https://www.alhambra-patronato.es/en/edificios-lugares/the-water-stairway"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Patronato de la Alhambra · Alhambra and Generalife",
+      "url": "https://www.alhambra-patronato.es/en/discover/alhambra-y-generalife"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Seville",
+      "url": "/hotels/europe/es/Seville.html"
+    },
+    {
+      "section": "walk",
+      "label": "Read about the earlier caliphal city of Córdoba",
+      "url": "/hotels/europe/es/Cordoba.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Alhambra, Generalife and Albayzín",
+      "https://whc.unesco.org/en/list/314/"
+    ],
+    [
+      "Patronato de la Alhambra · Alhambra and Generalife",
+      "https://www.alhambra-patronato.es/en/discover/alhambra-y-generalife"
+    ],
+    [
+      "Patronato de la Alhambra · Water stairway",
+      "https://www.alhambra-patronato.es/en/edificios-lugares/the-water-stairway"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "See the Albayzín and Alhambra on separate walks. Check entry arrangements before fixing the route."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "A base in the lower city reduces steep walks to evening services."
+  },
+  "seoTitle": "Granada history and travel guide",
+  "city": "Granada",
+  "focus": "The Nasrid city and Granada after 1492",
+  "photo": {
+    "w": 980,
+    "h": 735,
+    "author": "Ismael zniber",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alhambra_3.JPG",
+    "file": "history-granada-1.jpg",
+    "alt": "Nasrid decoration by the Court of the Lions",
+    "caption": "Nasrid decoration by the Court of the Lions"
+  }
+}

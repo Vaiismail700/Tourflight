@@ -3,6 +3,104 @@ Tourflight Heritage: Expanded Destination Histories
 
 Europe update, December 7, 2026
 -------------------------------
+Eleven new English and Bengali city histories, with three credited section
+photos per city, contextual source links and related Tourflight articles:
+
+- Salamanca: /hotels/europe/es/Salamanca.html
+- Santiago de Compostela: /hotels/europe/es/Santiago%20de%20Compostela.html
+- Cuenca: /hotels/europe/es/Cuenca.html
+- Caceres: /hotels/europe/es/Caceres.html
+- Merida: /hotels/europe/es/Merida.html
+- Tarragona: /hotels/europe/es/Tarragona.html
+- Coimbra: /hotels/europe/pt/Coimbra.html
+- Guimaraes: /hotels/europe/pt/Guimaraes.html
+- Braga: /hotels/europe/pt/Braga.html
+- Sintra: /hotels/europe/pt/Sintra.html
+- Tomar: /hotels/europe/pt/Tomar.html
+
+Europe: 73 of 30,571 destination histories in this edition,
+with 30,498 pending. Worldwide: 159 of 50,359,
+with 50,200 pending. See HISTORY_COVERAGE.csv for destination status.
+Five-thousand-guide milestone (baseline: 44): 29 new in this edition,
+with 4,971 still needed to reach 5,044 total European guides.
+Hundred-guide milestone (baseline: 50): 23 new; 77 still to add.
+Thousand-guide milestone (baseline: 62): 11 new; 989 still to add.
+
+Europe update, December 7, 2026
+-------------------------------
+Twelve new English and Bengali city histories, with three credited section
+photos per city, contextual source links and related Tourflight articles:
+
+- Rouen: /hotels/europe/fr/Rouen.html
+- Chartres: /hotels/europe/fr/Chartres.html
+- Dijon: /hotels/europe/fr/Dijon.html
+- Innsbruck: /hotels/europe/at/Innsbruck.html
+- Bamberg: /hotels/europe/de/Bamberg.html
+- Regensburg: /hotels/europe/de/Regensburg.html
+- Mantua: /hotels/europe/it/Mantua.html
+- Urbino: /hotels/europe/it/Urbino.html
+- Vicenza: /hotels/europe/it/Vicenza.html
+- Genoa: /hotels/europe/it/Genoa.html
+- Tours: /hotels/europe/fr/Tours.html
+- Lucca: /hotels/europe/it/Lucca.html
+
+Europe: 62 of 30,571 destination histories in this edition,
+with 30,509 pending. Worldwide: 148 of 50,359,
+with 50,211 pending. See HISTORY_COVERAGE.csv for destination status.
+Five-thousand-guide milestone (baseline: 44): 18 new in this edition,
+with 4,982 still needed to reach 5,044 total European guides.
+Hundred-guide milestone (baseline: 50): 12 new; 88 still to add.
+
+Europe update, December 7, 2026
+-------------------------------
+Six new English and Bengali city histories, with three credited section
+photos per city, contextual source links and related Tourflight articles:
+
+- Avignon: /hotels/europe/fr/Avignon.html
+- Carcassonne: /hotels/europe/fr/Carcassonne.html
+- Nancy: /hotels/europe/fr/Nancy.html
+- Reims: /hotels/europe/fr/Reims.html
+- Ferrara: /hotels/europe/it/Ferrara.html
+- Padua: /hotels/europe/it/Padua.html
+
+Europe: 50 of 30,571 destination histories in this edition,
+with 30,521 pending. Worldwide: 136 of 50,359,
+with 50,223 pending. See HISTORY_COVERAGE.csv for destination status.
+Five-thousand-guide milestone (baseline: 44): 6 new in this edition,
+with 4,994 still needed to reach 5,044 total European guides.
+
+Europe update, December 7, 2026
+-------------------------------
+Twenty new English and Bengali city histories, with three credited section
+photos per city, contextual source links and related Tourflight articles:
+
+- Salzburg: /hotels/europe/at/Salzburg.html
+- Ghent: /hotels/europe/be/Ghent.html
+- Heidelberg: /hotels/europe/de/Heidelberg.html
+- Siena: /hotels/europe/it/Siena.html
+- Trieste: /hotels/europe/it/Trieste.html
+- Seville: /hotels/europe/es/Seville.html
+- Granada: /hotels/europe/es/Granada.html
+- Toledo: /hotels/europe/es/Toledo.html
+- Segovia: /hotels/europe/es/Segovia.html
+- Avila: /hotels/europe/es/Avila.html
+- Bath: /hotels/europe/gb/Bath.html
+- Liverpool: /hotels/europe/gb/Liverpool.html
+- Oxford: /hotels/europe/gb/Oxford.html
+- York: /hotels/europe/gb/York.html
+- Bologna: /hotels/europe/it/Bologna.html
+- Ravenna: /hotels/europe/it/Ravenna.html
+- Verona: /hotels/europe/it/Verona.html
+- Pisa: /hotels/europe/it/Pisa.html
+- Assisi: /hotels/europe/it/Assisi.html
+- Arles: /hotels/europe/fr/Arles.html
+
+Europe: 44 of 30,571 destination histories in this edition,
+with 30,527 pending. Worldwide: 130 of 50,359,
+with 50,229 pending. See HISTORY_COVERAGE.csv for destination status.
+
+Europe update, December 7, 2026
+-------------------------------
 This edition adds English and Bengali articles with credited section photos:
 - Budapest: /hotels/europe/hu/Budapest.html
 - Florence: /hotels/europe/it/Florence.html
@@ -236,9 +334,9 @@ This update rewrites Dhaka and Dubai, adds river, administrative and
 All five updates include English and Bengali versions. Sources are linked
 beside their relevant sections. Directory-only destinations do not yet
 have a researched city-history article. In the supplied directory snapshot,
-50,359 destinations are listed, of which 110 have a city history guide.
+50,359 destinations are listed, of which 159 have a city history guide.
 
-110 English destination guides and one separate Dagestan guide. There are also
+159 English destination guides and one separate Dagestan guide. There are also
 five detailed histories each in English and Bengali, as well as 56
 localized editions in Bengali, Arabic, Russian, French, Japanese and
 Spanish. There are 59 matched hotel profiles. The ZIP contains the

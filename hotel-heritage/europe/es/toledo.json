@@ -1,0 +1,133 @@
+{
+  "heading": "Toledo",
+  "historyTitle": "A city above the Tagus and the institutions of its communities",
+  "summary": "Explore the fortified Tagus bend, medieval Jewish heritage and Toledo’s cathedral and El Greco collections.",
+  "history": [
+    "Explore the fortified Tagus bend, medieval Jewish heritage and Toledo’s cathedral and El Greco collections."
+  ],
+  "chapters": [
+    {
+      "id": "tagus",
+      "title": "The Tagus bend and successive capitals",
+      "text": "The Tagus curls around the rocky site of Toledo and helped protect it while narrowing the routes of approach. The city served as a Roman municipality and later as a Visigothic capital. Under Muslim rule it retained strategic importance and eventually became the centre of a taifa. Alfonso VI took Toledo in 1085. Later rulers used the same hill and crossings even when the institutions within the walls changed. A view from across the river places the bridges, gates and high town in one frame before you enter its smaller streets.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 735,
+        "author": "Dmitry Dzhus from London",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Toledo_(37737041515).jpg",
+        "file": "history-toledo-0.jpg",
+        "alt": "The historic city of Toledo",
+        "caption": "The historic city of Toledo"
+      }
+    },
+    {
+      "id": "sephardic",
+      "title": "Jewish Toledo and the El Tránsito Synagogue",
+      "text": "The El Tránsito Synagogue was built in the fourteenth century with the patronage of Samuel ha-Levi, an official of Peter I of Castile. Its inscriptions and decorative plaster show a Jewish religious institution drawing on artistic practices shared across medieval Iberia. After the 1492 expulsion of Spain’s Jews, the building changed use. It now houses the Sephardic Museum. Give yourself time to read the museum’s account of religious life and displacement. Both explain why the survival of a building can coexist with a decisive break in its community’s history.",
+      "more": [
+        "The museum places inscriptions beside objects and records connected with communities beyond the city. This widens the visit from the interior of a single synagogue to the problem of where people went when forced to leave. The building is most useful as a starting point for that history."
+      ],
+      "photo": {
+        "w": 980,
+        "h": 649,
+        "author": "Selbymay",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Toledo_-_Sinagoga_El_Transito_01.jpg",
+        "file": "history-toledo-1.jpg",
+        "alt": "El Tránsito Synagogue in Toledo",
+        "caption": "El Tránsito Synagogue in Toledo"
+      }
+    },
+    {
+      "id": "cathedral",
+      "title": "The cathedral and the city that commissioned El Greco",
+      "text": "Toledo’s Gothic cathedral rose as the city became a major seat of church government under Castilian rule. Its interior reflects continued patronage over centuries. In the late sixteenth century El Greco settled in Toledo, where churches and patrons commissioned the works now strongly associated with the city. Visit the cathedral and find a separate setting for El Greco, such as Santo Tomé. A painting still associated with the place for which it was acquired connects the artist’s work to the lives and commemorative purposes of the people who paid for it.",
+      "more": [],
+      "photo": {
+        "w": 600,
+        "h": 750,
+        "author": "Fernando",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:FP_Toledo_Cathedral_2025_-_West_fa%C3%A7ade.jpg",
+        "file": "history-toledo-2.jpg",
+        "alt": "Toledo Cathedral",
+        "caption": "Toledo Cathedral"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Historic City of Toledo",
+      "url": "https://whc.unesco.org/en/list/379/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Spanish Ministry of Culture · Sephardic Museum and El Tránsito",
+      "url": "https://www.cultura.gob.es/msefardi/en/museo/museoenmonumento.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Historic City of Toledo",
+      "url": "https://whc.unesco.org/en/list/379/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Spain Tourism · Toledo",
+      "url": "https://www.spain.info/en/destination/toledo/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Ávila",
+      "url": "/hotels/europe/es/Avila.html"
+    },
+    {
+      "section": "walk",
+      "label": "Medieval communities and religious buildings in Córdoba",
+      "url": "/hotels/europe/es/Cordoba.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Historic City of Toledo",
+      "https://whc.unesco.org/en/list/379/"
+    ],
+    [
+      "Spanish Ministry of Culture · Sephardic Museum and El Tránsito",
+      "https://www.cultura.gob.es/msefardi/en/museo/museoenmonumento.html"
+    ],
+    [
+      "Spain Tourism · Toledo",
+      "https://www.spain.info/en/destination/toledo/"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Begin with a view of the river bend. Reserve separate time for the synagogue museum and cathedral."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Check vehicle access to old-town accommodation because streets are narrow."
+  },
+  "seoTitle": "Toledo history and travel guide",
+  "city": "Toledo",
+  "focus": "A city above the Tagus and the institutions of its communities",
+  "photo": {
+    "w": 980,
+    "h": 735,
+    "author": "Dmitry Dzhus from London",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Toledo_(37737041515).jpg",
+    "file": "history-toledo-0.jpg",
+    "alt": "The historic city of Toledo",
+    "caption": "The historic city of Toledo"
+  }
+}

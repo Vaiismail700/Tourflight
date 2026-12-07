@@ -1,0 +1,131 @@
+{
+  "heading": "Reims",
+  "historyTitle": "Baptism, coronation and wartime reconstruction in Reims",
+  "summary": "Read Reims through Saint-Rémi, the cathedral and Palace of Tau, and the city’s memories of two world wars.",
+  "history": [
+    "Read Reims through Saint-Rémi, the cathedral and Palace of Tau, and the city’s memories of two world wars."
+  ],
+  "chapters": [
+    {
+      "id": "saint-remi",
+      "title": "Saint Rémi and the memory of a Frankish baptism",
+      "text": "Reims was an important city in Roman Gaul and later became a major episcopal centre. The baptism of the Frankish ruler Clovis by Bishop Remigius belongs to the transition between late antiquity and the early medieval kingdom. The traditional date is around the end of the fifth century, although the exact year is debated. The present Saint-Rémi Basilica and former abbey preserve a later setting for the bishop’s memory and pilgrimage to his tomb. They are a separate visit from the Gothic cathedral. Following the distance between them helps explain how devotion to the bishop and the public ceremonies of kings occupied distinct parts of Reims.",
+      "more": [],
+      "photo": {
+        "w": 692,
+        "h": 750,
+        "author": "Gennadii Saus i Segura",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Saint-Remy_Basilica_in_Reims.jpg",
+        "file": "history-reims-0.jpg",
+        "alt": "The Basilica of Saint-Rémi in Reims",
+        "caption": "The Basilica of Saint-Rémi in Reims"
+      }
+    },
+    {
+      "id": "coronation",
+      "title": "Cathedral, Palace of Tau and the work of coronation",
+      "text": "The Gothic cathedral begun in the thirteenth century became closely associated with coronations of French kings. The Palace of Tau served the archbishop and had a practical role in these ceremonies, including the gathering that followed the crowning. In 1429 Charles VII was crowned at Reims in the presence of Joan of Arc. The event carried particular weight during the Hundred Years’ War, when rule was contested. Visit the cathedral and the palace precinct together. Building plans, entrances and ceremonial objects show that a coronation needed several settings and people performing different tasks, not only a central moment in front of the altar.",
+      "more": [],
+      "photo": {
+        "w": 482,
+        "h": 750,
+        "author": "Gennadii Saus i Segura",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_west_facade_of_Notre-Dame_Cathedral_in_Reims.jpg",
+        "file": "history-reims-1.jpg",
+        "alt": "The west front of Reims Cathedral",
+        "caption": "The west front of Reims Cathedral"
+      }
+    },
+    {
+      "id": "wars",
+      "title": "A damaged cathedral and another moment of European history",
+      "text": "German bombardment in September 1914 set the cathedral ablaze. Photographs help separate surviving stonework from the evidence of fires, lost roofs and subsequent reconstruction across the city. Reims also preserves a different wartime record in a school building where, on 7 May 1945, German representatives signed a surrender document at Allied headquarters. The two sites concern different wars and different kinds of evidence. Set separate time for the museum district and the cathedral. Restoration tells how a city repaired a public symbol, while the signing room and its documents show how political and military decisions could be taken in an ordinary building.",
+      "more": [],
+      "photo": {
+        "w": 541,
+        "h": 750,
+        "author": "Bain",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Reims_Cathedral_damaged_in_battle_on_20_September_1914.jpg",
+        "file": "history-reims-2.jpg",
+        "alt": "Reims Cathedral after the September 1914 bombardment",
+        "caption": "Reims Cathedral after the September 1914 bombardment"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Cathedral, former Abbey of Saint-Rémi and Palace of Tau",
+      "url": "https://whc.unesco.org/en/list/601/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Cathedral, former Abbey of Saint-Rémi and Palace of Tau",
+      "url": "https://whc.unesco.org/en/list/601/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "City of Reims · Reims and its reconstruction",
+      "url": "https://www.reims.fr/fileadmin/reims/MEDIA/08_La_ville_de_Reims/Reims_et_son_patrimoine/doc_patrimoine/LaissezVousConterLaReconstruction-WEB.pdf"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Reims Museums · Museum of the Surrender",
+      "url": "https://musees-reims.fr/reims-museums/article/museum-of-the-surrender"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Nancy",
+      "url": "/hotels/europe/fr/Nancy.html"
+    },
+    {
+      "section": "walk",
+      "label": "See how different eras shaped Strasbourg’s cathedral city",
+      "url": "/hotels/europe/fr/Strasbourg.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Cathedral, former Abbey of Saint-Rémi and Palace of Tau",
+      "https://whc.unesco.org/en/list/601/"
+    ],
+    [
+      "City of Reims · Reims and its reconstruction",
+      "https://www.reims.fr/fileadmin/reims/MEDIA/08_La_ville_de_Reims/Reims_et_son_patrimoine/doc_patrimoine/LaissezVousConterLaReconstruction-WEB.pdf"
+    ],
+    [
+      "Reims Museums · Museum of the Surrender",
+      "https://musees-reims.fr/reims-museums/article/museum-of-the-surrender"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Pair the cathedral and Palace of Tau, then set aside a separate walk for Saint-Rémi."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "A central base makes it easier to reach the cathedral and the railway district on different days."
+  },
+  "seoTitle": "Reims history and travel guide",
+  "city": "Reims",
+  "focus": "Baptism, coronation and wartime reconstruction in Reims",
+  "photo": {
+    "w": 692,
+    "h": 750,
+    "author": "Gennadii Saus i Segura",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Saint-Remy_Basilica_in_Reims.jpg",
+    "file": "history-reims-0.jpg",
+    "alt": "The Basilica of Saint-Rémi in Reims",
+    "caption": "The Basilica of Saint-Rémi in Reims"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "heading": "Nancy",
+  "historyTitle": "The Lorraine court, Stanislas’s squares and the Nancy School",
+  "summary": "Explore the ducal streets, the eighteenth-century link between two parts of Nancy and the Art Nouveau workshops and homes.",
+  "history": [
+    "Explore the ducal streets, the eighteenth-century link between two parts of Nancy and the Art Nouveau workshops and homes."
+  ],
+  "chapters": [
+    {
+      "id": "dukes",
+      "title": "The old town and the rulers of Lorraine",
+      "text": "Nancy developed as a centre of the Duchy of Lorraine. Its old quarter preserves traces of ducal residence and defence, with the Palace of the Dukes along the Grande Rue and the Porte de la Craffe at the northern end. The route between them makes it possible to read the court as part of a settlement that also had gates, ordinary houses and places of trade. A palace entrance presents rank to the street. A surviving gate, by contrast, shows where arrivals could be monitored. The two buildings represent complementary functions in a capital whose institutions long predated the better-known eighteenth-century squares.",
+      "more": [],
+      "photo": {
+        "w": 953,
+        "h": 750,
+        "author": "Davitof",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nancy_-_palais_ducal,_fa%C3%A7ade.jpg",
+        "file": "history-nancy-0.jpg",
+        "alt": "Palace of the Dukes of Lorraine on Grande Rue",
+        "caption": "Palace of the Dukes of Lorraine on Grande Rue"
+      }
+    },
+    {
+      "id": "squares",
+      "title": "How three squares connected an old and new town",
+      "text": "Stanisław Leszczyński, the former king of Poland and Duke of Lorraine, sponsored the eighteenth-century ensemble associated with Place Stanislas, Place de la Carrière and Place d’Alliance. Designed under Emmanuel Héré, the works helped join an older town to later urban development. The spaces do not simply repeat the same design. A long perspective, a ceremonial central square and a quieter adjoining place each handle movement and gathering differently. Walk through all three rather than stopping at the gilded gates. The route shows how urban planning could use sightlines and civic buildings to connect districts whose streets had grown in different centuries.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 577,
+        "author": "Nicolas Cornet",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Vue_de_nuit_de_la_Place_Stanislas_%C3%A0_Nancy.jpg",
+        "file": "history-nancy-1.jpg",
+        "alt": "Place Stanislas in Nancy at night",
+        "caption": "Place Stanislas in Nancy at night"
+      }
+    },
+    {
+      "id": "design",
+      "title": "Art Nouveau and the house of Louis Majorelle",
+      "text": "Around 1900 artists and manufacturers associated with the École de Nancy brought design into everyday surroundings through glass, furniture and other applied arts. Henri Sauvage designed the Villa Majorelle for cabinetmaker and manufacturer Louis Majorelle in 1901–1902. The house is useful because it shows design at the scale of rooms, stairs and furnishings rather than only in shop-window objects. A garden-facing opening and the furniture beside it belong to a shared domestic setting. See the villa or collection after the central squares. This later phase changes the question from how a city staged civic ceremony to how its industries shaped things used at home.",
+      "more": [],
+      "photo": {
+        "w": 500,
+        "h": 750,
+        "author": "cliché Damien Boyer",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Villa_Majorelle_Nancy_vue_g%C3%A9n%C3%A9rale_de_la_fa%C3%A7ade_Nord_r%C3%A9nov%C3%A9e_2020.jpg",
+        "file": "history-nancy-2.jpg",
+        "alt": "Villa Majorelle, designed by Henri Sauvage",
+        "caption": "Villa Majorelle, designed by Henri Sauvage"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Destination Nancy · Porte de la Craffe",
+      "url": "https://www.destination-nancy.com/en/patrimoine-culturel/porte-de-la-craffe/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Place Stanislas, Place de la Carrière and Place d’Alliance",
+      "url": "https://whc.unesco.org/en/list/229/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Musée de l’École de Nancy · The Villa Majorelle",
+      "url": "https://musee-ecole-de-nancy.nancy.fr/en/the-villa-majorelle"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Reims",
+      "url": "/hotels/europe/fr/Reims.html"
+    },
+    {
+      "section": "walk",
+      "label": "Compare the planning of Strasbourg’s Neustadt",
+      "url": "/hotels/europe/fr/Strasbourg.html"
+    }
+  ],
+  "sources": [
+    [
+      "Destination Nancy · Porte de la Craffe",
+      "https://www.destination-nancy.com/en/patrimoine-culturel/porte-de-la-craffe/"
+    ],
+    [
+      "UNESCO · Place Stanislas, Place de la Carrière and Place d’Alliance",
+      "https://whc.unesco.org/en/list/229/"
+    ],
+    [
+      "Musée de l’École de Nancy · The Villa Majorelle",
+      "https://musee-ecole-de-nancy.nancy.fr/en/the-villa-majorelle"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Walk from the ducal palace through Place de la Carrière to Place Stanislas."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Use a separate visit for the Villa Majorelle and compare nearby station access when choosing lodging."
+  },
+  "seoTitle": "Nancy history and travel guide",
+  "city": "Nancy",
+  "focus": "The Lorraine court, Stanislas’s squares and the Nancy School",
+  "photo": {
+    "w": 953,
+    "h": 750,
+    "author": "Davitof",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nancy_-_palais_ducal,_fa%C3%A7ade.jpg",
+    "file": "history-nancy-0.jpg",
+    "alt": "Palace of the Dukes of Lorraine on Grande Rue",
+    "caption": "Palace of the Dukes of Lorraine on Grande Rue"
+  }
+}

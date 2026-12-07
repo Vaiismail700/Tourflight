@@ -1,0 +1,126 @@
+{
+  "heading": "Genoa",
+  "historyTitle": "A narrow harbour city, the Rolli palaces and the Lanterna",
+  "summary": "Explore Genoa’s harbour neighbourhoods, the official palaces of the Rolli system and the lighthouse that marked the maritime approach.",
+  "history": [
+    "Explore Genoa’s harbour neighbourhoods, the official palaces of the Rolli system and the lighthouse that marked the maritime approach."
+  ],
+  "chapters": [
+    {
+      "id": "harbour",
+      "title": "The harbour and the streets compressed against the hills",
+      "text": "Genoa grew with the trade and finance of a maritime republic. The hills above the gulf limited building space immediately behind the quays. Houses, workshops, churches and stores developed along narrow lanes that linked the waterfront to higher streets. Modern work and recreation have changed the harbour’s use, but the sharp changes of direction along its approaches remain. Walk from the old port through the lanes toward a higher street. The difference between open quays and enclosed parcels brings the working scale of the historical port into view.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 651,
+        "author": "Daderot",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_-_Harbour_of_Genoa,_Italy_-_DSC01156.JPG",
+        "file": "history-genoa-0.jpg",
+        "alt": "The harbour of Genoa from above",
+        "caption": "The harbour of Genoa from above"
+      }
+    },
+    {
+      "id": "rolli",
+      "title": "Private palaces used for state hospitality",
+      "text": "In the sixteenth century Genoese elites built palaces on the Strade Nuove, including the street now called Via Garibaldi. In the Rolli system, lists classified private residences available for lodging important guests of the republic. Hosting duties connected public diplomacy with private wealth. The design of entrances, courtyards and stairs helped present family status to a visitor. Look at the streets as a sequence rather than as a single famous palace. The system explains why different houses on the same route could act as official reception spaces while remaining residences.",
+      "more": [],
+      "photo": {
+        "w": 562,
+        "h": 750,
+        "author": "Twice25 & Rinina25",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Genova-DSCF7468.JPG",
+        "file": "history-genoa-1.jpg",
+        "alt": "Palazzo Rosso on Via Garibaldi",
+        "caption": "Palazzo Rosso on Via Garibaldi"
+      }
+    },
+    {
+      "id": "lanterna",
+      "title": "A rebuilt lighthouse on the approach to Genoa",
+      "text": "The present Lanterna tower dates in large part to a sixteenth-century rebuilding on a promontory west of the old harbour. A recognisable light helped vessels identify the port alongside coastline landmarks that crews had to interpret. Seen from the city, the narrow tower announces the side from which the maritime approach can be read. A separate visit brings the industrial and transport spaces of the modern harbour into view too. The contrast gives a clearer sense of what has changed around a navigation point that continued to matter to the port.",
+      "more": [],
+      "photo": {
+        "w": 498,
+        "h": 750,
+        "author": "Carlo grifone",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Genova,_A_Lanterna.jpg",
+        "file": "history-genoa-2.jpg",
+        "alt": "The Lanterna lighthouse on its promontory",
+        "caption": "The Lanterna lighthouse on its promontory"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Genoa Tourism · Porto Antico",
+      "url": "https://www.visitgenoa.it/en/node/21381"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Genoa’s Strade Nuove and Palazzi dei Rolli",
+      "url": "https://whc.unesco.org/en/list/1211/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Genoa Tourism · The Lanterna",
+      "url": "https://www.visitgenoa.it/en/node/22048"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Vicenza",
+      "url": "/hotels/europe/it/Vicenza.html"
+    },
+    {
+      "section": "walk",
+      "label": "Compare the history of the Venetian maritime republic",
+      "url": "/hotels/europe/it/Venice.html"
+    }
+  ],
+  "sources": [
+    [
+      "Genoa Tourism · Porto Antico",
+      "https://www.visitgenoa.it/en/node/21381"
+    ],
+    [
+      "UNESCO · Genoa’s Strade Nuove and Palazzi dei Rolli",
+      "https://whc.unesco.org/en/list/1211/"
+    ],
+    [
+      "Genoa Tourism · The Lanterna",
+      "https://www.visitgenoa.it/en/node/22048"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Walk from the old port up toward Via Garibaldi and allow a separate visit to the lighthouse."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Compare hills and station access with the route from your preferred accommodation."
+  },
+  "seoTitle": "Genoa history and travel guide",
+  "city": "Genoa",
+  "focus": "A narrow harbour city, the Rolli palaces and the Lanterna",
+  "photo": {
+    "w": 980,
+    "h": 651,
+    "author": "Daderot",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_-_Harbour_of_Genoa,_Italy_-_DSC01156.JPG",
+    "file": "history-genoa-0.jpg",
+    "alt": "The harbour of Genoa from above",
+    "caption": "The harbour of Genoa from above"
+  }
+}

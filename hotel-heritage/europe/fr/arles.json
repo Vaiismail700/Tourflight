@@ -1,0 +1,124 @@
+{
+  "heading": "Arles",
+  "historyTitle": "A Rhône city from the Roman arena to Saint-Trophime",
+  "summary": "Read Arles through its Roman amphitheatre, the Alyscamps burial grounds and the medieval church of Saint-Trophime.",
+  "history": [
+    "Read Arles through its Roman amphitheatre, the Alyscamps burial grounds and the medieval church of Saint-Trophime."
+  ],
+  "chapters": [
+    {
+      "id": "arena",
+      "title": "A Roman port and a city of spectators",
+      "text": "Arles gained importance within Roman routes along the Rhône. A crossing and river traffic helped connect the settlement to the Mediterranean and inland communities. The amphitheatre and theatre record the scale of public entertainment in the urban centre. Later occupants used the arena precinct for housing and defensive purposes, adapting a large enclosure to very different needs. Walk around the arena before entering. From street level, its entrances and outer arches show how a Roman place of assembly could become part of the fabric of a later inhabited town.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 632,
+        "author": "Rolf Süssbrich",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:FranceArlesArenes_07-2010.jpg",
+        "file": "history-arles-0.jpg",
+        "alt": "The Roman amphitheatre of Arles",
+        "caption": "The Roman amphitheatre of Arles"
+      }
+    },
+    {
+      "id": "alyscamps",
+      "title": "A burial road from antiquity into Christian memory",
+      "text": "The Alyscamps lie outside the former centre, where burial took place along a route leading away from the town. The cemetery remained important in the Christian period and became associated with saints and pilgrimage. The stone sarcophagi now visible along the walk preserve the idea of a funerary landscape rather than just a single monument. Follow the route as a separate outing from the arena. A place serving the dead had a different relation to the town’s edges than a venue that drew crowds into its centre.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 701,
+        "author": "Jean-Pol GRANDMONT",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:0_Arles_-_Les_Alyscamps_(2).jpg",
+        "file": "history-arles-1.jpg",
+        "alt": "Sarcophagi along the Alyscamps promenade",
+        "caption": "Sarcophagi along the Alyscamps promenade"
+      }
+    },
+    {
+      "id": "trophime",
+      "title": "Saint-Trophime and a medieval place of arrival",
+      "text": "The church of Saint-Trophime marks Arles’s medieval ecclesiastical importance. Its Romanesque portal gives sculpture a public place on the square, where a person approaching the church could see religious narratives represented before entering. The cloister presents a different scale and function, with a series of galleries for the community using the complex. See the portal and cloister separately and compare how their sculpture meets the visitor. One faces the traffic of the civic square, and the other served an enclosed institutional space.",
+      "more": [
+        "The church’s sculpture was also encountered by people arriving from outside the city, including pilgrims. That helps account for the importance of the doorway as a place for teaching and recognition. Examination from the square, before stepping close, shows which figures and gestures could be read by a person still approaching."
+      ],
+      "photo": {
+        "w": 980,
+        "h": 653,
+        "author": "Jean-Christophe BENOIST",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Arles_St_Trophime_Portail.jpg",
+        "file": "history-arles-2.jpg",
+        "alt": "The sculpted portal of Saint-Trophime",
+        "caption": "The sculpted portal of Saint-Trophime"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Arles, Roman and Romanesque Monuments",
+      "url": "https://whc.unesco.org/en/list/164/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Arles, Roman and Romanesque Monuments",
+      "url": "https://whc.unesco.org/en/list/164/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Arles Tourism · Arles in the Middle Ages",
+      "url": "https://www.arlestourisme.com/moyen-age.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Verona",
+      "url": "/hotels/europe/it/Verona.html"
+    },
+    {
+      "section": "walk",
+      "label": "Roman Lugdunum and the river crossings of Lyon",
+      "url": "/hotels/europe/fr/Lyon.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Arles, Roman and Romanesque Monuments",
+      "https://whc.unesco.org/en/list/164/"
+    ],
+    [
+      "Arles Tourism · Arles in the Middle Ages",
+      "https://www.arlestourisme.com/moyen-age.html"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Pair the arena and Saint-Trophime in the centre."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Allow a separate walk to the Alyscamps, or use a riverfront base for routes around the old town."
+  },
+  "seoTitle": "Arles history and travel guide",
+  "city": "Arles",
+  "focus": "A Rhône city from the Roman arena to Saint-Trophime",
+  "photo": {
+    "w": 980,
+    "h": 632,
+    "author": "Rolf Süssbrich",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:FranceArlesArenes_07-2010.jpg",
+    "file": "history-arles-0.jpg",
+    "alt": "The Roman amphitheatre of Arles",
+    "caption": "The Roman amphitheatre of Arles"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "heading": "Urbino",
+  "historyTitle": "A hill town, a humanist court and Raphael’s workshop world",
+  "summary": "Explore Urbino’s steep medieval streets, Federico da Montefeltro’s palace and the artistic household where Raphael grew up.",
+  "history": [
+    "Explore Urbino’s steep medieval streets, Federico da Montefeltro’s palace and the artistic household where Raphael grew up."
+  ],
+  "chapters": [
+    {
+      "id": "hill",
+      "title": "Streets and institutions on two hills",
+      "text": "Urbino’s historic centre occupies steep ground in the Marche. Streets rise between slopes and collect near squares that offered room for government, worship and exchange. Most visitors first notice the Ducal Palace, but its scale makes more sense beside the smaller streets into which it was fitted. Approach from an overlook and then walk up from a lower gate. The settlement’s configuration helps explain why a relatively small centre could support a recognisable court culture while still requiring careful work to move people, materials and water across its hills.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 478,
+        "author": "Il conte di Luna",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Urbino-palazzo_e_borgo.jpg",
+        "file": "history-urbino-0.jpg",
+        "alt": "Urbino from the opposite hill",
+        "caption": "Urbino from the opposite hill"
+      }
+    },
+    {
+      "id": "court",
+      "title": "Federico’s palace and the work of a humanist court",
+      "text": "In the fifteenth century Federico da Montefeltro transformed Urbino into a centre of Renaissance patronage. Architects including Luciano Laurana worked on a palace that had a public courtyard, formal rooms and smaller spaces for reading and study. The studiolo’s inlaid wood turns books, instruments and cupboards into part of its decoration. It gives an idea of how the patron wanted scholarship to appear in his residence. Read the building in order from its public areas to the private rooms. Both learned work and representation were part of what the palace was built to support.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 653,
+        "author": "NikonZ7II",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Palazzo_Ducale_(Urbino).jpg",
+        "file": "history-urbino-1.jpg",
+        "alt": "The Ducal Palace of Urbino",
+        "caption": "The Ducal Palace of Urbino"
+      }
+    },
+    {
+      "id": "raphael",
+      "title": "Raphael’s birthplace and an artist’s household",
+      "text": "Raphael was born in Urbino in 1483. His father, Giovanni Santi, was a painter associated with the court. The house linked to Raphael’s early life helps place artistic training alongside paid commissions and family activity. An artist’s reputation later spread far beyond Urbino, but the building preserves the scale and position of a household in one steep street. Walk from the palace to the birthplace museum as two distinct visits. One shows the patron’s resources, the other a home from which an artist’s family worked in a city where court patronage shaped opportunities.",
+      "more": [],
+      "photo": {
+        "w": 513,
+        "h": 750,
+        "author": "Giuseppe Barberis",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Urbino_casa_ove_nacque_Raffaello_Sanzio.jpg",
+        "file": "history-urbino-2.jpg",
+        "alt": "Woodcut of the house where Raphael was born",
+        "caption": "Woodcut of the house where Raphael was born"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Historic Centre of Urbino",
+      "url": "https://whc.unesco.org/en/list/828/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Italian Ministry of Culture · Historic Centre of Urbino",
+      "url": "https://unesco.cultura.gov.it/en/projects/historic-centre-of-urbino/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Italia.it · Raphael’s birthplace",
+      "url": "https://www.italia.it/en/marche/pesaro-urbino/casa-natale-di-raffaello"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Vicenza",
+      "url": "/hotels/europe/it/Vicenza.html"
+    },
+    {
+      "section": "walk",
+      "label": "Compare the Gonzaga court and artistic work in Mantua",
+      "url": "/hotels/europe/it/Mantua.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Historic Centre of Urbino",
+      "https://whc.unesco.org/en/list/828/"
+    ],
+    [
+      "Italian Ministry of Culture · Historic Centre of Urbino",
+      "https://unesco.cultura.gov.it/en/projects/historic-centre-of-urbino/"
+    ],
+    [
+      "Italia.it · Raphael’s birthplace",
+      "https://www.italia.it/en/marche/pesaro-urbino/casa-natale-di-raffaello"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "See the ridge and streets around the palace before climbing to Raphael’s birthplace."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "A room in the centre is convenient on foot, but check steep access from bus stops and luggage drop-off points."
+  },
+  "seoTitle": "Urbino history and travel guide",
+  "city": "Urbino",
+  "focus": "A hill town, a humanist court and Raphael’s workshop world",
+  "photo": {
+    "w": 980,
+    "h": 478,
+    "author": "Il conte di Luna",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Urbino-palazzo_e_borgo.jpg",
+    "file": "history-urbino-0.jpg",
+    "alt": "Urbino from the opposite hill",
+    "caption": "Urbino from the opposite hill"
+  }
+}

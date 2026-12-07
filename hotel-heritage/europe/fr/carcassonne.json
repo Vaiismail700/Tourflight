@@ -1,0 +1,131 @@
+{
+  "heading": "Carcassonne",
+  "historyTitle": "The fortified Cité, the lower town and the restoration of the walls",
+  "summary": "Discover how Carcassonne’s upper stronghold, the Bastide across the Aude and nineteenth-century restoration give the city three historical viewpoints.",
+  "history": [
+    "Discover how Carcassonne’s upper stronghold, the Bastide across the Aude and nineteenth-century restoration give the city three historical viewpoints."
+  ],
+  "chapters": [
+    {
+      "id": "cite",
+      "title": "Ancient defensive lines and the medieval Cité",
+      "text": "The fortified upper town occupies high ground near the Aude River. Its inner line of defence incorporates work from late antiquity as well as medieval changes. The counts and viscounts who controlled the site used its position to oversee movement through the region. The Trencavel dynasty held Carcassonne before the city fell to crusaders in 1209. Later Capetian works strengthened the defensive system and altered its function within the French kingdom. From below, you can distinguish the hill and the outer circuit. A walk between the walls then makes it possible to compare two lines built and modified at different times.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 578,
+        "author": "Chensiyuan",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:1_carcassonne_aerial_2016.jpg",
+        "file": "history-carcassonne-0.jpg",
+        "alt": "The upper Cité of Carcassonne from above",
+        "caption": "The upper Cité of Carcassonne from above"
+      }
+    },
+    {
+      "id": "medieval",
+      "title": "From the stronghold to the Bastide Saint-Louis",
+      "text": "The castle within the Cité and the Basilica of Saint-Nazaire reveal different kinds of authority on the hill. After the royal takeover, the lower town known as the Bastide Saint-Louis developed across the river in the thirteenth century. Its more regular street plan and market spaces served a town organised around settlement and exchange. Cross the Pont Vieux between the two sides. The route makes the difference visible between a defensible enclosure and a lower district with a grid of streets. Each grew in relation to the other, and both are needed to understand why modern Carcassonne extends well beyond the walls.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 735,
+        "author": "Jean-Pol GRANDMONT",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Carcassonne_JPG04.jpg",
+        "file": "history-carcassonne-1.jpg",
+        "alt": "The Basilica of Saint-Nazaire inside the Cité",
+        "caption": "The Basilica of Saint-Nazaire inside the Cité"
+      }
+    },
+    {
+      "id": "restoration",
+      "title": "Viollet-le-Duc and the nineteenth-century Cité",
+      "text": "The fortified city’s current silhouette owes much to an extensive nineteenth-century restoration associated with Eugène Viollet-le-Duc. Archaeological observation, choices about earlier forms and new work were all part of the campaign. Preservation here did not freeze the site at a single medieval date. It made decisions about which layers a visitor should see and how to complete damaged or missing parts. Consider the Narbonne Gate and the roofs on the towers in this light. The stonework is evidence of both the societies that needed defences and later generations that decided to keep and interpret them.",
+      "more": [],
+      "photo": {
+        "w": 613,
+        "h": 750,
+        "author": "Eugène Viollet-le-Duc, 1856",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Porte.Narbonnaise.Carcassonne.png",
+        "file": "history-carcassonne-2.jpg",
+        "alt": "The Narbonne Gate in a drawing published by Viollet-le-Duc",
+        "caption": "The Narbonne Gate in a drawing published by Viollet-le-Duc"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Historic Fortified City of Carcassonne",
+      "url": "https://whc.unesco.org/en/list/345/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Carcassonne Tourism · Bastide Saint-Louis and the fortified city",
+      "url": "https://www.tourisme-carcassonne.fr/en/itinerary/from-the-bastide-saint-louis-to-the-medieval-city/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Historic Fortified City of Carcassonne",
+      "url": "https://whc.unesco.org/en/list/345/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Centre des monuments nationaux · Chronology of the castle and ramparts",
+      "url": "https://www.remparts-carcassonne.fr/content/download/9855638/file/Chronologie%20-%20Carcassonne%20%283%29.pdf?inLanguage=fre-FR&version=1"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Avignon",
+      "url": "/hotels/europe/fr/Avignon.html"
+    },
+    {
+      "section": "walk",
+      "label": "Read how Arles reused its Roman monuments",
+      "url": "/hotels/europe/fr/Arles.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Historic Fortified City of Carcassonne",
+      "https://whc.unesco.org/en/list/345/"
+    ],
+    [
+      "Carcassonne Tourism · Bastide Saint-Louis and the fortified city",
+      "https://www.tourisme-carcassonne.fr/en/itinerary/from-the-bastide-saint-louis-to-the-medieval-city/"
+    ],
+    [
+      "Centre des monuments nationaux · Chronology of the castle and ramparts",
+      "https://www.remparts-carcassonne.fr/content/download/9855638/file/Chronologie%20-%20Carcassonne%20%283%29.pdf?inLanguage=fre-FR&version=1"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "See the upper Cité from the lower town before crossing the river on foot."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Choose Bastide accommodation for more direct station access or the Cité area for early visits to the ramparts."
+  },
+  "seoTitle": "Carcassonne history and travel guide",
+  "city": "Carcassonne",
+  "focus": "The fortified Cité, the lower town and the restoration of the walls",
+  "photo": {
+    "w": 980,
+    "h": 578,
+    "author": "Chensiyuan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1_carcassonne_aerial_2016.jpg",
+    "file": "history-carcassonne-0.jpg",
+    "alt": "The upper Cité of Carcassonne from above",
+    "caption": "The upper Cité of Carcassonne from above"
+  }
+}

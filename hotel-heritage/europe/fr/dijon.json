@@ -1,0 +1,135 @@
+{
+  "heading": "Dijon",
+  "historyTitle": "The Burgundian court, merchant streets and the wine country",
+  "summary": "Read Dijon through the ducal palace, the historic streets around it and the city’s links to the vineyards of Burgundy.",
+  "history": [
+    "Read Dijon through the ducal palace, the historic streets around it and the city’s links to the vineyards of Burgundy."
+  ],
+  "chapters": [
+    {
+      "id": "dukes",
+      "title": "The palace and the power of the Burgundian dukes",
+      "text": "Dijon was the capital of the Duchy of Burgundy and the Valois dukes made it a place of government and cultural patronage. The ducal palace occupies the heart of the city, and parts of the site belong to different periods of rebuilding and civic use. The Museum of Fine Arts houses the tombs of Philip the Bold and John the Fearless, moved there after the suppression of the Chartreuse de Champmol. Their original and current locations illustrate how the Revolution and later collecting changed the setting in which people encounter memorials of dynastic rule.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 490,
+        "author": "Benjamin Smith",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dijon_-_Palais_des_Ducs_et_des_%C3%89tats_de_Bourgogne_-_01.jpg",
+        "file": "history-dijon-0.jpg",
+        "alt": "The ducal palace from Place de la Libération",
+        "caption": "The ducal palace from Place de la Libération"
+      }
+    },
+    {
+      "id": "merchants",
+      "title": "Townhouses and the wealth behind the town centre",
+      "text": "The social geography of Dijon extended far beyond the ducal residence. Around streets such as Rue des Forges, urban houses and courtyards preserve the imprint of merchants, officeholders and other wealthy families. A narrow street frontage can give access to a courtyard and stair on a larger scale than the facade suggests. This is one reason the town cannot be read from its squares alone. Walking through the linked streets helps place its civic and religious buildings beside the premises of families who took part in trade and government.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 655,
+        "author": "François de Dijon",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dijon_Hotel_Aubriot_04.jpg",
+        "file": "history-dijon-1.jpg",
+        "alt": "Facade detail of Hôtel Aubriot on Rue des Forges",
+        "caption": "Facade detail of Hôtel Aubriot on Rue des Forges"
+      }
+    },
+    {
+      "id": "climats",
+      "title": "Dijon and the named vineyard plots to its south",
+      "text": "The World Heritage property of the Burgundy Climats encompasses precisely delimited vineyard parcels and settlements associated with production. Its inclusion of Dijon reflects the city's role in the political and commercial organisation of the region. An urban visit and a separate journey towards the Clos de Vougeot reveal different sides of the system. Inside the city, institutions helped determine how a regional product was represented and traded. In the vineyards, boundaries, slopes and the relationship of a plot to its surroundings make clear why named parcels became central to Burgundy’s identity.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 732,
+        "author": "Jebulon",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Closvougeot.jpg",
+        "file": "history-dijon-2.jpg",
+        "alt": "The Clos de Vougeot vineyard in Burgundy",
+        "caption": "The Clos de Vougeot vineyard in Burgundy"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Musées Bourgogne–Franche-Comté · Dijon’s Museum of Fine Arts",
+      "url": "https://musees-bfc.fr/en/musee-des-beaux-arts-39"
+    },
+    {
+      "section": "chapter-0",
+      "label": "French Ministry of Culture · Tombs of the Dukes of Burgundy",
+      "url": "https://www.culture.gouv.fr/thematiques/musees/Les-musees-en-France/les-collections-des-musees-de-france/decouvrir-les-collections/les-tombeaux-des-ducs-de-bourgogne"
+    },
+    {
+      "section": "chapter-1",
+      "label": "City of Dijon · Dijon in the Middle Ages",
+      "url": "https://patrimoine.dijon.fr/wp-content/uploads/sites/20/2025/05/Dijon_dossier_moyen-age_2025.pdf"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · The Burgundy Climats",
+      "url": "https://whc.unesco.org/en/list/1425/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Mantua",
+      "url": "/hotels/europe/it/Mantua.html"
+    },
+    {
+      "section": "walk",
+      "label": "See Bordeaux’s different relationship with the wine trade",
+      "url": "/hotels/europe/fr/Bordeaux.html"
+    }
+  ],
+  "sources": [
+    [
+      "Musées Bourgogne–Franche-Comté · Dijon’s Museum of Fine Arts",
+      "https://musees-bfc.fr/en/musee-des-beaux-arts-39"
+    ],
+    [
+      "French Ministry of Culture · Tombs of the Dukes of Burgundy",
+      "https://www.culture.gouv.fr/thematiques/musees/Les-musees-en-France/les-collections-des-musees-de-france/decouvrir-les-collections/les-tombeaux-des-ducs-de-bourgogne"
+    ],
+    [
+      "City of Dijon · Dijon in the Middle Ages",
+      "https://patrimoine.dijon.fr/wp-content/uploads/sites/20/2025/05/Dijon_dossier_moyen-age_2025.pdf"
+    ],
+    [
+      "UNESCO · The Burgundy Climats",
+      "https://whc.unesco.org/en/list/1425/"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "See the palace and the adjoining lanes on foot before planning a separate vineyard visit."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Choose central accommodation for old-town walks, and check onward transport if heading into the Côte de Nuits."
+  },
+  "seoTitle": "Dijon history and travel guide",
+  "city": "Dijon",
+  "focus": "The Burgundian court, merchant streets and the wine country",
+  "photo": {
+    "w": 980,
+    "h": 490,
+    "author": "Benjamin Smith",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dijon_-_Palais_des_Ducs_et_des_%C3%89tats_de_Bourgogne_-_01.jpg",
+    "file": "history-dijon-0.jpg",
+    "alt": "The ducal palace from Place de la Libération",
+    "caption": "The ducal palace from Place de la Libération"
+  }
+}

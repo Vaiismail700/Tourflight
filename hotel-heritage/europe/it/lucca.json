@@ -1,0 +1,126 @@
+{
+  "heading": "Lucca",
+  "historyTitle": "A Roman arena reused, a merchant city and Renaissance ramparts",
+  "summary": "See how Lucca reused its amphitheatre, developed cathedral and merchant streets, and converted its defences into a public tree-lined walk.",
+  "history": [
+    "See how Lucca reused its amphitheatre, developed cathedral and merchant streets, and converted its defences into a public tree-lined walk."
+  ],
+  "chapters": [
+    {
+      "id": "arena",
+      "title": "A Roman amphitheatre turned into a square",
+      "text": "Lucca’s Roman amphitheatre once stood beyond the early core. In later centuries, houses and other buildings occupied its remains and retained its oval outline. From 1830 Lorenzo Nottolini reorganised the interior as a public square, removing some structures while leaving the inhabited perimeter. The site is thus neither an empty excavation nor a surviving ancient auditorium. Enter through one opening and leave through another. This reveals how a Roman shape constrained, and helped create, an ordinary part of the later city.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 653,
+        "author": "Kasa Fue",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lucca_Piazza_dell%E2%80%99Anfiteatro_2021.jpg",
+        "file": "history-lucca-0.jpg",
+        "alt": "Piazza dell’Anfiteatro in Lucca",
+        "caption": "Piazza dell’Anfiteatro in Lucca"
+      }
+    },
+    {
+      "id": "cathedral",
+      "title": "San Martino and the city’s commercial streets",
+      "text": "The cathedral of San Martino developed in a medieval town with strong trading and banking connections. Its facade and sculpture show investment in religious life, while the Volto Santo, a revered crucifix, made it a destination for pilgrims. Nearby streets preserve the small plots and towered houses within which merchants lived and worked. Visit the cathedral and then walk towards the Guinigi district. The religious monument and the private houses answer different questions about the same city, showing how resources could support both public devotion and family standing.",
+      "more": [],
+      "photo": {
+        "w": 552,
+        "h": 750,
+        "author": "Mongolo1984 , edited by MenkinAlRire",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lucca_-_Cattedrale_di_San_Martino_01-260.jpg",
+        "file": "history-lucca-1.jpg",
+        "alt": "The west facade of San Martino Cathedral",
+        "caption": "The west facade of San Martino Cathedral"
+      }
+    },
+    {
+      "id": "walls",
+      "title": "Bastions designed for defence and adapted for walking",
+      "text": "Lucca’s wide earth-filled ramparts took shape in the early modern period. Their bastions and broad platforms reflect the need to withstand artillery and control approaching ground. As military use receded, the tops became a tree-lined promenade. Walking part of the circuit brings the city’s roofs and the surrounding land into one view. Pause at a bastion to see how its angles work in relation to the next section. The same width and continuity that once helped defenders now make the perimeter usable as a public route.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 735,
+        "author": "No machine-readable author provided. JoJan assumed (based on copyright claims).",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Lucca.city_walls01.jpg",
+        "file": "history-lucca-2.jpg",
+        "alt": "Lucca’s city walls",
+        "caption": "Lucca’s city walls"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Lucca Tourism · Amphitheatre Square",
+      "url": "https://www.turismo.lucca.it/en/le-attrazioni-di-lucca/monumenti-e-piazze/piazza-anfiteatro/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Lucca Tourism · Cathedral of San Martino",
+      "url": "https://wwwold.turismo.lucca.it/en/cathedral-san-martino"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Lucca Tourism · History of the city walls",
+      "url": "https://turismo.lucca.it/en/the-Lucca-walls/the-history-of-the-walls-of-Lucca/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Genoa",
+      "url": "/hotels/europe/it/Genoa.html"
+    },
+    {
+      "section": "walk",
+      "label": "Compare a neighbouring Tuscan city in Pisa",
+      "url": "/hotels/europe/it/Pisa.html"
+    }
+  ],
+  "sources": [
+    [
+      "Lucca Tourism · Amphitheatre Square",
+      "https://www.turismo.lucca.it/en/le-attrazioni-di-lucca/monumenti-e-piazze/piazza-anfiteatro/"
+    ],
+    [
+      "Lucca Tourism · Cathedral of San Martino",
+      "https://wwwold.turismo.lucca.it/en/cathedral-san-martino"
+    ],
+    [
+      "Lucca Tourism · History of the city walls",
+      "https://turismo.lucca.it/en/the-Lucca-walls/the-history-of-the-walls-of-Lucca/"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "See the amphitheatre square and cathedral on foot, then allow longer for the rampart circuit."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Stay within a gate for easy walks and check station or luggage access before booking."
+  },
+  "seoTitle": "Lucca history and travel guide",
+  "city": "Lucca",
+  "focus": "A Roman arena reused, a merchant city and Renaissance ramparts",
+  "photo": {
+    "w": 980,
+    "h": 653,
+    "author": "Kasa Fue",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lucca_Piazza_dell%E2%80%99Anfiteatro_2021.jpg",
+    "file": "history-lucca-0.jpg",
+    "alt": "Piazza dell’Anfiteatro in Lucca",
+    "caption": "Piazza dell’Anfiteatro in Lucca"
+  }
+}

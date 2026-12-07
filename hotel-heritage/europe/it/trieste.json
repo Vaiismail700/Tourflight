@@ -1,0 +1,133 @@
+{
+  "heading": "Trieste",
+  "historyTitle": "A Roman hill, a Habsburg port and a contested border",
+  "summary": "Follow Trieste from Roman Tergeste to the Adriatic free port and the political changes of the twentieth century.",
+  "history": [
+    "Follow Trieste from Roman Tergeste to the Adriatic free port and the political changes of the twentieth century."
+  ],
+  "chapters": [
+    {
+      "id": "tergeste",
+      "title": "Roman Tergeste and the rise to San Giusto",
+      "text": "Trieste’s oldest monumental centre stands above the waterfront. Roman Tergeste left traces including the theatre on the slope and remains around San Giusto. The hill later acquired religious and defensive buildings, including the cathedral and castle. Its height helped keep watch on access by land and from the sea. Begin at the lower theatre and follow the climb to the cathedral. The route links the level where audiences gathered with the hill where later authorities planted churches and fortifications, and it gives a sense of the compactness of the older town.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 531,
+        "author": "Stefan Vladuck",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:San_Giusto_Cathedral_and_Roman_Forum,_Trieste.jpg",
+        "file": "history-trieste-0.jpg",
+        "alt": "San Giusto Cathedral and remains of the Roman forum",
+        "caption": "San Giusto Cathedral and remains of the Roman forum"
+      }
+    },
+    {
+      "id": "port",
+      "title": "The free port and the city built along the shore",
+      "text": "In 1719 Emperor Charles VI gave Trieste free-port status. Under Habsburg government the harbour took on importance as a maritime outlet for a large inland empire. Different merchant communities brought languages, religious institutions and commercial links. The Borgo Teresiano, the Canal Grande and the formal waterfront squares show the results in urban form. Walk from the canal to Piazza Unità d’Italia. Warehouses, quays and the offices facing the sea sit close enough to make clear how residence, trade and public administration came to occupy the new ground.",
+      "more": [
+        "The Habsburg harbour also faced a practical problem of connection. Seaborne cargo was useful to the inland empire only if it could pass through customs arrangements, reach warehouses, and continue overland. The city museum traces the role of later railway links. On the waterfront, the harbour is best read as one end of that inland route."
+      ],
+      "photo": {
+        "w": 980,
+        "h": 550,
+        "author": "Joergsam",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Triest_Piazza_dell%27Unita_d%27Italia.JPG",
+        "file": "history-trieste-1.jpg",
+        "alt": "Piazza Unità d’Italia in Trieste",
+        "caption": "Piazza Unità d’Italia in Trieste"
+      }
+    },
+    {
+      "id": "border",
+      "title": "Imperial Miramare and the border city after 1918",
+      "text": "Miramare Castle was built overlooking the Gulf for Archduke Maximilian and Charlotte in the nineteenth century. It preserves a courtly setting from the period when Trieste faced the Adriatic as a Habsburg city. The end of the empire in 1918 brought a change in sovereignty. The Second World War and the subsequent dispute over the port produced another transition, with Italian civil administration taking over the city in 1954. Give the Risiera di San Sabba memorial its own visit. Its record of Nazi persecution belongs to the history of a city whose border moved around the people living there.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 564,
+        "author": "Gmarell",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Trieste_-_castello_di_Miramare_-_202209132345.jpeg",
+        "file": "history-trieste-2.jpg",
+        "alt": "Miramare Castle beside the Gulf of Trieste",
+        "caption": "Miramare Castle beside the Gulf of Trieste"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Museo LETS · Chronological history of Trieste",
+      "url": "https://lets.trieste.it/the-newsstand-of-history/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Trieste Storica · History of the free port",
+      "url": "https://www.triestestorica.it/en/approfondimenti/porto-franco-trieste-storia"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Museo LETS · Chronological history of Trieste",
+      "url": "https://lets.trieste.it/the-newsstand-of-history/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Italian Ministry of Culture · Risiera di San Sabba museum",
+      "url": "https://cultura.gov.it/luogo/civico-museo-della-risiera-di-san-sabba-monumento-nazionale"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Arles",
+      "url": "/hotels/europe/fr/Arles.html"
+    },
+    {
+      "section": "walk",
+      "label": "Read the history of Adriatic Venice",
+      "url": "/hotels/europe/it/Venice.html"
+    }
+  ],
+  "sources": [
+    [
+      "Museo LETS · Chronological history of Trieste",
+      "https://lets.trieste.it/the-newsstand-of-history/"
+    ],
+    [
+      "Trieste Storica · History of the free port",
+      "https://www.triestestorica.it/en/approfondimenti/porto-franco-trieste-storia"
+    ],
+    [
+      "Italian Ministry of Culture · Risiera di San Sabba museum",
+      "https://cultura.gov.it/luogo/civico-museo-della-risiera-di-san-sabba-monumento-nazionale"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Walk from San Giusto to the waterfront. Set separate time for Miramare, or for the Risiera memorial away from the centre."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Compare rail and bus approaches when choosing a base."
+  },
+  "seoTitle": "Trieste history and travel guide",
+  "city": "Trieste",
+  "focus": "A Roman hill, a Habsburg port and a contested border",
+  "photo": {
+    "w": 980,
+    "h": 531,
+    "author": "Stefan Vladuck",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:San_Giusto_Cathedral_and_Roman_Forum,_Trieste.jpg",
+    "file": "history-trieste-0.jpg",
+    "alt": "San Giusto Cathedral and remains of the Roman forum",
+    "caption": "San Giusto Cathedral and remains of the Roman forum"
+  }
+}

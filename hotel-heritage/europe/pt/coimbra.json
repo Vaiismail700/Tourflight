@@ -1,0 +1,126 @@
+{
+  "heading": "Coimbra",
+  "historyTitle": "The Mondego, Portugal’s old royal seat and its university",
+  "summary": "Walk Coimbra’s old cathedral, university courtyards and library or river sites to see how its institutions changed.",
+  "history": [
+    "Walk Coimbra’s old cathedral, university courtyards and library or river sites to see how its institutions changed."
+  ],
+  "chapters": [
+    {
+      "id": "upper",
+      "title": "The hill and the Romanesque old cathedral",
+      "text": "Coimbra’s higher streets command the Mondego and the ways into the lower town. Under the early Portuguese monarchy it became a royal centre. Its twelfth-century Old Cathedral has a compact and imposing exterior that reflects the upper town’s restricted space and the institutional weight of its bishop. Climb from the lower streets and stop at Sé Velha before going farther uphill. The church stands between the commercial ground nearer the river and the former royal precinct above, which makes it easier to trace how authority occupied different heights.",
+      "more": [],
+      "photo": {
+        "w": 638,
+        "h": 750,
+        "author": "Kent Wang",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Main_facade_of_S%C3%A9_Velha_de_Coimbra_51.jpg",
+        "file": "history-coimbra-0.jpg",
+        "alt": "The main facade of the Old Cathedral of Coimbra",
+        "caption": "The main facade of the Old Cathedral of Coimbra"
+      }
+    },
+    {
+      "id": "university",
+      "title": "From a royal palace to a university precinct",
+      "text": "The Portuguese university founded in 1290 changed locations before it was permanently established in Coimbra in 1537. The former royal palace became the core of the upper university. The UNESCO property also includes buildings along Rua da Sofia, where colleges extended academic life beyond the main courtyard. Walk the palace precinct and then enter the ordinary streets around it. The conversion shows how an institution of learning could inherit spaces of government, while the colleges reveal the need for residences and teaching space outside the monumental centre.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 653,
+        "author": "Kent Wang",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Courtyard_of_Pa%C3%A7os_da_Universidade_89.jpg",
+        "file": "history-coimbra-1.jpg",
+        "alt": "The university courtyard in the former palace precinct",
+        "caption": "The university courtyard in the former palace precinct"
+      }
+    },
+    {
+      "id": "library",
+      "title": "The Joanina Library and collections built for study",
+      "text": "The Joanina Library was built early in the eighteenth century under João V. Its decorated reading rooms, shelving and provision for keeping books safe belong to a history of storing knowledge before research depended on digital access. It should be read as an institution with practical responsibilities as well as a statement of royal patronage. Planning the library as its own visit makes it easier to compare its controlled interior with the open university court. The two spaces had very different roles in presenting and supporting scholarly work.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 528,
+        "author": "Alvesgaspar",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Coimbra_November_2012-7.jpg",
+        "file": "history-coimbra-2.jpg",
+        "alt": "The Joanina Library at the University of Coimbra",
+        "caption": "The Joanina Library at the University of Coimbra"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Visit Portugal · The Old Cathedral of Coimbra",
+      "url": "https://www.visitportugal.com/en/content/se-velha-coimbra"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · University of Coimbra, Alta and Sofia",
+      "url": "https://whc.unesco.org/en/list/1387/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "University of Coimbra · Guide to the University Library",
+      "url": "https://www.uc.pt/site/assets/files/2608434/guia_bguc_en_online.pdf"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Salamanca",
+      "url": "/hotels/europe/es/Salamanca.html"
+    },
+    {
+      "section": "walk",
+      "label": "Read about Porto’s cathedral hill and river trade",
+      "url": "/hotels/europe/pt/Porto.html"
+    }
+  ],
+  "sources": [
+    [
+      "Visit Portugal · The Old Cathedral of Coimbra",
+      "https://www.visitportugal.com/en/content/se-velha-coimbra"
+    ],
+    [
+      "UNESCO · University of Coimbra, Alta and Sofia",
+      "https://whc.unesco.org/en/list/1387/"
+    ],
+    [
+      "University of Coimbra · Guide to the University Library",
+      "https://www.uc.pt/site/assets/files/2608434/guia_bguc_en_online.pdf"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "See the old cathedral on the way up to the university."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Reserve a separate walk across the Mondego and check the climb if staying in the lower town."
+  },
+  "seoTitle": "Coimbra history and travel guide",
+  "city": "Coimbra",
+  "focus": "The Mondego, Portugal’s old royal seat and its university",
+  "photo": {
+    "w": 638,
+    "h": 750,
+    "author": "Kent Wang",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Main_facade_of_S%C3%A9_Velha_de_Coimbra_51.jpg",
+    "file": "history-coimbra-0.jpg",
+    "alt": "The main facade of the Old Cathedral of Coimbra",
+    "caption": "The main facade of the Old Cathedral of Coimbra"
+  }
+}

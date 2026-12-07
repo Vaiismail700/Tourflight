@@ -1,0 +1,128 @@
+{
+  "heading": "Assisi",
+  "historyTitle": "Roman Asisium and the Franciscan landscape of Assisi",
+  "summary": "Explore Assisi’s Roman columns, the basilica built for Francis and the places that preserve the history of Clare.",
+  "history": [
+    "Explore Assisi’s Roman columns, the basilica built for Francis and the places that preserve the history of Clare."
+  ],
+  "chapters": [
+    {
+      "id": "roman",
+      "title": "The Roman temple at Piazza del Comune",
+      "text": "Assisi occupies the slope of Mount Subasio. Its Roman predecessor, Asisium, left remains beneath and within the present town. The columned facade usually called the Temple of Minerva survives at Piazza del Comune, where the old structure was adapted for Christian worship. This reuse put a recognisable piece of Roman building into the political and religious centre of the later town. Look at the column bases, the entrance and nearby civic buildings together. The same public ground served different institutions across changes of religion and government.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 742,
+        "author": "Georges Jansoone",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Temple.of.Minerva01.jpg",
+        "file": "history-assisi-0.jpg",
+        "alt": "Roman temple columns in Piazza del Comune",
+        "caption": "Roman temple columns in Piazza del Comune"
+      }
+    },
+    {
+      "id": "francis",
+      "title": "Francis and a church designed in two levels",
+      "text": "After Francis of Assisi died in 1226 and was canonised in 1228, a basilica was built to receive his remains and pilgrims. Its lower and upper churches use the slope and serve different needs within one complex. Fresco cycles recount religious stories and place episodes of Francis’s life in settings that medieval viewers could recognise. Allow time to experience the two interiors separately. Their different light, scale and circulation help explain the building’s work as burial place, destination and teaching space.",
+      "more": [
+        "The basilica also changed how pilgrims arrived and moved through Assisi. Coming from the main square on foot makes the distance visible between an older civic centre and the later focus of visitors on the slope. The two are now part of a single walk, but they grew around different needs."
+      ],
+      "photo": {
+        "w": 980,
+        "h": 654,
+        "author": "Berthold Werner",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Assisi_San_Francesco_BW_2.JPG",
+        "file": "history-assisi-1.jpg",
+        "alt": "The Basilica of Saint Francis in Assisi",
+        "caption": "The Basilica of Saint Francis in Assisi"
+      }
+    },
+    {
+      "id": "clare",
+      "title": "Clare and the religious communities around the town",
+      "text": "Clare of Assisi founded a religious community at San Damiano. Its history gives a view of women shaping a Franciscan form of community life in the thirteenth century. The Basilica of Saint Clare later gave her memory a prominent place within the town, while San Damiano remains outside the centre. Visit one after the other if the walk suits you. The route links a large public place of remembrance to the smaller sanctuary where the community’s daily religious life took shape.",
+      "more": [],
+      "photo": {
+        "w": 561,
+        "h": 750,
+        "author": "Gunnar Bach Pedersen",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Santa_Chiara_Assisi2.jpg",
+        "file": "history-assisi-2.jpg",
+        "alt": "The Basilica of Saint Clare",
+        "caption": "The Basilica of Saint Clare"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Visit Assisi · Heritage map and site history",
+      "url": "https://www.visit-assisi.it/wp-content/uploads/Mappa-2025-en-Visit-Assisi.pdf"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Assisi and the Franciscan Sites",
+      "url": "https://whc.unesco.org/en/list/990/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Assisi · Sanctuary of San Damiano",
+      "url": "https://www.visit-assisi.it/en/monuments/religious-buildings/sanctuary-of-san-damiano/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Siena",
+      "url": "/hotels/europe/it/Siena.html"
+    },
+    {
+      "section": "walk",
+      "label": "Ancient and Christian layers of Rome",
+      "url": "/hotels/europe/it/Rome.html"
+    }
+  ],
+  "sources": [
+    [
+      "Visit Assisi · Heritage map and site history",
+      "https://www.visit-assisi.it/wp-content/uploads/Mappa-2025-en-Visit-Assisi.pdf"
+    ],
+    [
+      "UNESCO · Assisi and the Franciscan Sites",
+      "https://whc.unesco.org/en/list/990/"
+    ],
+    [
+      "Visit Assisi · Sanctuary of San Damiano",
+      "https://www.visit-assisi.it/en/monuments/religious-buildings/sanctuary-of-san-damiano/"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Walk across the ridge between the central square and the two basilicas. Set separate time for San Damiano."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Check slopes from your accommodation to transport and the basilicas."
+  },
+  "seoTitle": "Assisi history and travel guide",
+  "city": "Assisi",
+  "focus": "Roman Asisium and the Franciscan landscape of Assisi",
+  "photo": {
+    "w": 980,
+    "h": 654,
+    "author": "Berthold Werner",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Assisi_San_Francesco_BW_2.JPG",
+    "file": "history-assisi-1.jpg",
+    "alt": "The Basilica of Saint Francis in Assisi",
+    "caption": "The Basilica of Saint Francis in Assisi"
+  }
+}

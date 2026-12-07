@@ -1,0 +1,135 @@
+{
+  "heading": "Padua",
+  "historyTitle": "Painted chapels, the university and a garden made for study",
+  "summary": "Follow Padua through Giotto’s frescoes, the University of Padua at Palazzo Bo and its historic botanical garden.",
+  "history": [
+    "Follow Padua through Giotto’s frescoes, the University of Padua at Palazzo Bo and its historic botanical garden."
+  ],
+  "chapters": [
+    {
+      "id": "frescoes",
+      "title": "A painted chapel in a city of many fresco cycles",
+      "text": "In the early fourteenth century Enrico Scrovegni commissioned Giotto to paint his chapel in Padua. The scenes form a connected account, designed to be seen in sequence and in relation to the walls around them. They are part of a broader city history that includes other fourteenth-century fresco cycles in both religious and civic settings. Do not hurry from one famous image to the next. Start with the arrangement of the room and then choose a sequence to follow. Comparing the chapel with a civic space such as Palazzo della Ragione makes the different tasks of painted interiors clearer.",
+      "more": [],
+      "photo": {
+        "w": 970,
+        "h": 750,
+        "author": "Zairon",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Padova_Cappella_degli_Scrovegni_Innen_Langhaus_West_5.jpg",
+        "file": "history-padua-0.jpg",
+        "alt": "Giotto’s frescoes inside the Scrovegni Chapel",
+        "caption": "Giotto’s frescoes inside the Scrovegni Chapel"
+      }
+    },
+    {
+      "id": "university",
+      "title": "From medieval scholars to Palazzo Bo",
+      "text": "The University of Padua dates its foundation to 1222. Over time it brought students and teachers into a city whose markets, religious institutions and civic government already competed for central space. Palazzo Bo became the university’s principal seat. Its courtyard and teaching rooms make it possible to see the university as a physical institution as well as a succession of scholars, including Galileo. Walking from the market squares to the palace makes its place in civic life particularly visible. A city block used for study acquired its own ceremonial entrances and gathering spaces while remaining part of ordinary movement through Padua.",
+      "more": [],
+      "photo": {
+        "w": 790,
+        "h": 750,
+        "author": "Didier Descouens",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Palazzo_Bo_(Padua).jpg",
+        "file": "history-padua-1.jpg",
+        "alt": "The old courtyard of Palazzo Bo",
+        "caption": "The old courtyard of Palazzo Bo"
+      }
+    },
+    {
+      "id": "garden",
+      "title": "A botanical garden established in 1545",
+      "text": "The university founded the botanical garden in 1545 for the study of plants, including those used in medicine. Plants could be grown, compared and identified in a setting built for observation rather than bought as material of uncertain origin. Its historic layout places beds within an enclosure organised by routes, so a visitor can see how order helped teaching. The modern collection extends the study beyond that early purpose, but the historic core remains on the original site. Give the garden a separate visit from the palace. The places complement one another, one showing how knowledge was brought into rooms and the other how it was cultivated outdoors.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 697,
+        "author": "A. Tosini and G. Agostini, reproduced by Roberto De Visiani",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Orto_dei_semplici_PD_01.jpg",
+        "file": "history-padua-2.jpg",
+        "alt": "A view of Padua’s botanical garden reproduced in an 1842 publication",
+        "caption": "A view of Padua’s botanical garden reproduced in an 1842 publication"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Padua’s fourteenth-century fresco cycles",
+      "url": "https://whc.unesco.org/en/list/1623/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "University of Padua · History and setting of Palazzo Bo",
+      "url": "https://www.unipd.it/en/padova"
+    },
+    {
+      "section": "chapter-1",
+      "label": "University of Padua · The university and its foundation",
+      "url": "https://www.unipd.it/en/ateneo-oggi"
+    },
+    {
+      "section": "chapter-2",
+      "label": "University of Padua · The Botanical Garden",
+      "url": "https://www.unipd.it/en/orto-botanico"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Ferrara",
+      "url": "/hotels/europe/it/Ferrara.html"
+    },
+    {
+      "section": "walk",
+      "label": "Read about the Studium and the university of Bologna",
+      "url": "/hotels/europe/it/Bologna.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Padua’s fourteenth-century fresco cycles",
+      "https://whc.unesco.org/en/list/1623/"
+    ],
+    [
+      "University of Padua · History and setting of Palazzo Bo",
+      "https://www.unipd.it/en/padova"
+    ],
+    [
+      "University of Padua · The university and its foundation",
+      "https://www.unipd.it/en/ateneo-oggi"
+    ],
+    [
+      "University of Padua · The Botanical Garden",
+      "https://www.unipd.it/en/orto-botanico"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Reserve time for the Scrovegni Chapel and then walk toward Palazzo Bo."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Stay near the centre to split those visits from a separate route through the botanical garden and nearby basilicas."
+  },
+  "seoTitle": "Padua history and travel guide",
+  "city": "Padua",
+  "focus": "Painted chapels, the university and a garden made for study",
+  "photo": {
+    "w": 970,
+    "h": 750,
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Padova_Cappella_degli_Scrovegni_Innen_Langhaus_West_5.jpg",
+    "file": "history-padua-0.jpg",
+    "alt": "Giotto’s frescoes inside the Scrovegni Chapel",
+    "caption": "Giotto’s frescoes inside the Scrovegni Chapel"
+  }
+}

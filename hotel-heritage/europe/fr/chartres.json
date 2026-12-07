@@ -1,0 +1,126 @@
+{
+  "heading": "Chartres",
+  "historyTitle": "A cathedral rebuilt in stone and glass, and a house remade in fragments",
+  "summary": "Explore Chartres through the fire of 1194, the cathedral’s stained glass and Raymond Isidore’s Maison Picassiette.",
+  "history": [
+    "Explore Chartres through the fire of 1194, the cathedral’s stained glass and Raymond Isidore’s Maison Picassiette."
+  ],
+  "chapters": [
+    {
+      "id": "fire",
+      "title": "The rebuilding after the fire of 1194",
+      "text": "Chartres was a religious centre before the present cathedral took shape. In 1194 a fire destroyed much of the earlier church. Parts including the crypt and elements of the west front survived, and the greater part of the present Gothic church rose in the following decades. The project brought resources and specialist work together around a continuing place of pilgrimage. Take a view of the towers and then enter through the west side. The changes in age and style are easier to understand when the fire is seen as a turning point in the life of an institution that was older than the rebuilt structure.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 748,
+        "author": "Olvr",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Notre_Dame_de_Chartres.jpg",
+        "file": "history-chartres-0.jpg",
+        "alt": "Chartres Cathedral from the southeast",
+        "caption": "Chartres Cathedral from the southeast"
+      }
+    },
+    {
+      "id": "glass",
+      "title": "Stories, trades and colour in the windows",
+      "text": "The cathedral retains a remarkable body of medieval stained glass, most of it from the period of rebuilding. The panels include scriptural and saints’ stories and representations of the people and trades associated with donations. The glass was made for a building where placement and light help determine what can be seen. Choose one window, read the panels slowly and then step back to see its relationship to the surrounding stonework. That change of distance connects the small decisions made by glassworkers with the way visitors experienced the much larger interior.",
+      "more": [],
+      "photo": {
+        "w": 634,
+        "h": 750,
+        "author": "MOSSOT",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chartres_-_Vie_de_Charlemagne.JPG",
+        "file": "history-chartres-1.jpg",
+        "alt": "The Charlemagne window in Chartres Cathedral",
+        "caption": "The Charlemagne window in Chartres Cathedral"
+      }
+    },
+    {
+      "id": "picassiette",
+      "title": "Raymond Isidore and a twentieth-century mosaic house",
+      "text": "In the twentieth century Raymond Isidore covered parts of his home and garden with mosaics made from discarded pieces of ceramics and glass. The Maison Picassiette records a private project undertaken over years, with a domestic setting and materials unlike those of the cathedral. It also offers an opportunity to read the city beyond its best-known medieval precinct. Look at the interior and garden as a continuous environment. A wall, piece of furniture or border of a path carries part of the design into the spaces of everyday life.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 653,
+        "author": "Julien Chatelain from Paris, France",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Maison_Picassiette_(30684640688).jpg",
+        "file": "history-chartres-2.jpg",
+        "alt": "The Maison Picassiette in Chartres",
+        "caption": "The Maison Picassiette in Chartres"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Chartres Cathedral",
+      "url": "https://whc.unesco.org/en/list/81/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Chartres Cathedral · Chronology of the stained-glass windows",
+      "url": "https://www.chartres-csm.org/en/the-cathedral/the-stained-glass-windows-of-chartres-cathedral/chronology/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Chartres Tourism · Maison Picassiette",
+      "url": "https://www.chartres-tourisme.com/les-incontournables/maison-picassiette"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Rouen",
+      "url": "/hotels/europe/fr/Rouen.html"
+    },
+    {
+      "section": "walk",
+      "label": "Read about another Gothic cathedral in Reims",
+      "url": "/hotels/europe/fr/Reims.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Chartres Cathedral",
+      "https://whc.unesco.org/en/list/81/"
+    ],
+    [
+      "Chartres Cathedral · Chronology of the stained-glass windows",
+      "https://www.chartres-csm.org/en/the-cathedral/the-stained-glass-windows-of-chartres-cathedral/chronology/"
+    ],
+    [
+      "Chartres Tourism · Maison Picassiette",
+      "https://www.chartres-tourisme.com/les-incontournables/maison-picassiette"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Give the cathedral its own visit before continuing to the decorated house farther from the centre."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "A base near the station or cathedral suits different walking routes."
+  },
+  "seoTitle": "Chartres history and travel guide",
+  "city": "Chartres",
+  "focus": "A cathedral rebuilt in stone and glass, and a house remade in fragments",
+  "photo": {
+    "w": 980,
+    "h": 748,
+    "author": "Olvr",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Notre_Dame_de_Chartres.jpg",
+    "file": "history-chartres-0.jpg",
+    "alt": "Chartres Cathedral from the southeast",
+    "caption": "Chartres Cathedral from the southeast"
+  }
+}

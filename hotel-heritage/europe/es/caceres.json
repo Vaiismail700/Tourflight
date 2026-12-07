@@ -1,0 +1,122 @@
+{
+  "heading": "Cáceres",
+  "historyTitle": "A Roman predecessor, Almohad defences and noble houses",
+  "summary": "Explore Cáceres through its walls, the towers above Plaza Mayor and the fortified homes of the Castilian old town.",
+  "history": [
+    "Explore Cáceres through its walls, the towers above Plaza Mayor and the fortified homes of the Castilian old town."
+  ],
+  "chapters": [
+    {
+      "id": "roman",
+      "title": "Norba Caesarina and the inherited site",
+      "text": "Cáceres occupies the site of the Roman colony Norba Caesarina. The walled centre took shape through later rebuilding. With reused material and new defensive works, the area retained its importance after Roman institutions had disappeared. The Arco del Cristo draws attention to the earlier history of an entrance incorporated into the later circuit. Follow the wall outside before entering the district. This shows where inherited terrain affected the choice of defensive lines without making every visible tower Roman.",
+      "more": [],
+      "photo": {
+        "w": 562,
+        "h": 750,
+        "author": "Caligatus",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:ArcodelCristo.JPG",
+        "file": "history-caceres-0.jpg",
+        "alt": "A gate of the historic city walls of Cáceres",
+        "caption": "A gate of the historic city walls of Cáceres"
+      }
+    },
+    {
+      "id": "bujaco",
+      "title": "The Almohad tower beside a market square",
+      "text": "The Almohad period left towers and sections of the medieval defences. Torre de Bujaco beside Plaza Mayor stands at the point where a more open commercial space meets protected streets. Cáceres came under the rule of Alfonso IX in 1229. The new political order retained and adapted the earlier fortifications. Walk from the square through the Arco de la Estrella and turn back to see how strongly the change in width defines the entrance. The movement from open space to narrow streets is evidence of the practical role of a gate.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 735,
+        "author": "Javi Guerra Hernando",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:C%C3%A1ceres-Torre_de_Bujaco.jpg",
+        "file": "history-caceres-1.jpg",
+        "alt": "The Torre de Bujaco in Cáceres",
+        "caption": "The Torre de Bujaco in Cáceres"
+      }
+    },
+    {
+      "id": "palaces",
+      "title": "Noble houses and the streets between them",
+      "text": "Cáceres’s aristocratic houses include fortified features as well as Renaissance ornament. The Palace of the Golfines de Abajo shows how decorated stonework could present status in streets where defensive towers remained conspicuous. Homes, religious buildings and public lanes stand close together. A palace visit and a walk between the small squares show the difference between what a household wanted to present at its entrance and the daily routes that organised the neighbourhood. Both are needed to understand the old town beyond its silhouette.",
+      "more": [],
+      "photo": {
+        "w": 750,
+        "h": 750,
+        "author": "Jl FilpoC",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fachada_del_Palacio_de_los_Golfines_de_Abajo,_C%C3%A1ceres.jpg",
+        "file": "history-caceres-2.jpg",
+        "alt": "The facade of the Palace of the Golfines de Abajo",
+        "caption": "The facade of the Palace of the Golfines de Abajo"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Old Town of Cáceres",
+      "url": "https://whc.unesco.org/en/list/384/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Cáceres Tourism · A walk through the city’s history",
+      "url": "https://turismo.caceres.es/sites/default/files/multimedia/54.%20F_ES.%20RUTA%20UN%20PASEO%20POR%20LA%20HISTORIA_WEB.pdf"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Old Town of Cáceres",
+      "url": "https://whc.unesco.org/en/list/384/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Cuenca",
+      "url": "/hotels/europe/es/Cuenca.html"
+    },
+    {
+      "section": "walk",
+      "label": "Compare Ávila’s wall circuit and gates",
+      "url": "/hotels/europe/es/Avila.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Old Town of Cáceres",
+      "https://whc.unesco.org/en/list/384/"
+    ],
+    [
+      "Cáceres Tourism · A walk through the city’s history",
+      "https://turismo.caceres.es/sites/default/files/multimedia/54.%20F_ES.%20RUTA%20UN%20PASEO%20POR%20LA%20HISTORIA_WEB.pdf"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Begin in Plaza Mayor, enter the old town through a gate and follow the upper lanes on foot."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Check vehicle access if your lodging is within the walls."
+  },
+  "seoTitle": "Cáceres history and travel guide",
+  "city": "Caceres",
+  "focus": "A Roman predecessor, Almohad defences and noble houses",
+  "photo": {
+    "w": 562,
+    "h": 750,
+    "author": "Caligatus",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:ArcodelCristo.JPG",
+    "file": "history-caceres-0.jpg",
+    "alt": "A gate of the historic city walls of Cáceres",
+    "caption": "A gate of the historic city walls of Cáceres"
+  }
+}

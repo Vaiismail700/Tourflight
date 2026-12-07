@@ -1,0 +1,137 @@
+{
+  "heading": "Siena",
+  "historyTitle": "The hill town, the medieval commune and the Palio",
+  "summary": "Read Siena through its cathedral, the government of the Nine and the neighbourhood traditions of Piazza del Campo.",
+  "history": [
+    "Read Siena through its cathedral, the government of the Nine and the neighbourhood traditions of Piazza del Campo."
+  ],
+  "chapters": [
+    {
+      "id": "cathedral",
+      "title": "A cathedral city across three ridges",
+      "text": "Siena grew across ridges in the Tuscan hills. Its streets follow the uneven ground, and a ridge near the cathedral became a prominent religious centre. The cathedral’s marble, sculpture and pavement reflect a concentration of resources over many generations. A much larger extension was attempted in the fourteenth century but left unfinished. The surviving walls and arches beside the cathedral show the intended scale more clearly than a description of the plan. Walk around the unfinished structure before descending to the Campo to see how each monumental precinct sits on different ground.",
+      "more": [
+        "The cathedral authority records a vote on the expansion in 1339. That date matters because the surviving masonry is evidence of a contested civic decision as well as a building project. The unfinished facade makes it possible to see where the intended scale exceeded the structure that was ultimately used."
+      ],
+      "photo": {
+        "w": 834,
+        "h": 750,
+        "author": "Raimond Spekking",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Duomo_di_Siena-9635.jpg",
+        "file": "history-siena-0.jpg",
+        "alt": "Siena Cathedral",
+        "caption": "Siena Cathedral"
+      }
+    },
+    {
+      "id": "commune",
+      "title": "The Nine and the painted responsibilities of government",
+      "text": "From the late thirteenth century Siena was governed for several decades by the Nine, drawn from its mercantile elite. The Palazzo Pubblico gave civic authority an address on the Campo. Inside, Ambrogio Lorenzetti’s frescoes of good and bad government show imagined consequences for town and countryside. They make sense as works made for officials who met in the building. View the paintings with the market square outside in mind. The contrast between safe streets and failed order was a political argument addressed to people making decisions about the city.",
+      "more": [],
+      "photo": {
+        "w": 844,
+        "h": 500,
+        "author": "Ricardo André Frantz ( User:Tetraktys )",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Siena5.jpg",
+        "file": "history-siena-1.jpg",
+        "alt": "Piazza del Campo in Siena",
+        "caption": "Piazza del Campo in Siena"
+      }
+    },
+    {
+      "id": "palio",
+      "title": "The Campo and the history of the contrade",
+      "text": "The Campo is a sloping public square shaped like a shell. It has served as a meeting place and as the setting of the Palio, whose riders represent Siena’s contrade, or historic neighbourhood associations. The event draws on commitments that continue beyond the race through neighbourhood institutions and local identity. Visit the square on an ordinary day to see how the slope carries people toward the civic palace. Then walk a nearby contrada and look for signs of affiliation in the streets. That helps explain how the shared civic centre and strong local identities coexist.",
+      "more": [],
+      "photo": {
+        "w": 640,
+        "h": 427,
+        "author": "Photojournalist Roberto Vicario",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Palio_di_Siena_2008_(2).jpg",
+        "file": "history-siena-2.jpg",
+        "alt": "A Palio trial on Piazza del Campo",
+        "caption": "A Palio trial on Piazza del Campo"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Historic Centre of Siena",
+      "url": "https://whc.unesco.org/en/list/717/"
+    },
+    {
+      "section": "chapter-0",
+      "label": "Opera Duomo Siena · The unfinished cathedral extension",
+      "url": "https://operaduomo.siena.it/en/panorama-and-new-cathedral/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "City of Siena · Civic Museum in Palazzo Pubblico",
+      "url": "https://tour.siena.it/it/siena/cosa-vedere/dettagli/museo-civico"
+    },
+    {
+      "section": "chapter-2",
+      "label": "City of Siena · The Palio of Siena",
+      "url": "https://palio.comune.siena.it/sites/default/files/2025-07/Brochure%20il%20palio%20di%20siena_ENG%20WEB.pdf"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Bologna",
+      "url": "/hotels/europe/it/Bologna.html"
+    },
+    {
+      "section": "walk",
+      "label": "The merchant commune of Florence",
+      "url": "/hotels/europe/it/Florence.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Historic Centre of Siena",
+      "https://whc.unesco.org/en/list/717/"
+    ],
+    [
+      "Opera Duomo Siena · The unfinished cathedral extension",
+      "https://operaduomo.siena.it/en/panorama-and-new-cathedral/"
+    ],
+    [
+      "City of Siena · Civic Museum in Palazzo Pubblico",
+      "https://tour.siena.it/it/siena/cosa-vedere/dettagli/museo-civico"
+    ],
+    [
+      "City of Siena · The Palio of Siena",
+      "https://palio.comune.siena.it/sites/default/files/2025-07/Brochure%20il%20palio%20di%20siena_ENG%20WEB.pdf"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Explore the cathedral and Campo from different sides of the ridge."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "A room near the centre saves time, but check slopes and access if arriving with luggage."
+  },
+  "seoTitle": "Siena history and travel guide",
+  "city": "Siena",
+  "focus": "The hill town, the medieval commune and the Palio",
+  "photo": {
+    "w": 834,
+    "h": 750,
+    "author": "Raimond Spekking",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Duomo_di_Siena-9635.jpg",
+    "file": "history-siena-0.jpg",
+    "alt": "Siena Cathedral",
+    "caption": "Siena Cathedral"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "heading": "Seville",
+  "historyTitle": "Almohad Seville, royal courtyards and an Atlantic archive",
+  "summary": "Read Seville’s transformation through the Giralda, the Royal Alcázar and the archive of Spain’s overseas empire.",
+  "history": [
+    "Read Seville’s transformation through the Giralda, the Royal Alcázar and the archive of Spain’s overseas empire."
+  ],
+  "chapters": [
+    {
+      "id": "giralda",
+      "title": "An Almohad tower in a later cathedral",
+      "text": "Seville was a major centre of Almohad rule. The Giralda began as the minaret of the main mosque and was later adapted as the cathedral bell tower. After Ferdinand III took Seville in 1248, the site changed use; a large Gothic cathedral eventually occupied much of the former mosque precinct. The lower tower and later belfry record different periods in one silhouette. See the tower from more than one of the surrounding streets, and consider its original relation to the courtyard before looking at its present place beside the cathedral.",
+      "more": [],
+      "photo": {
+        "w": 708,
+        "h": 750,
+        "author": "Ingo Mehling",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sevilla_Cathedral_-_Giralda.jpg",
+        "file": "history-seville-0.jpg",
+        "alt": "The Giralda tower at Seville Cathedral",
+        "caption": "The Giralda tower at Seville Cathedral"
+      }
+    },
+    {
+      "id": "alcazar",
+      "title": "A royal palace built across changes of rule",
+      "text": "The Alcázar preserves a sequence of fortified and residential spaces assembled under several rulers. The palace of Peter I in the fourteenth century employed forms and workmanship often described as Mudéjar. Its patterned surfaces, tiled walls and courtyards show how building skills continued across political and religious change. The palace is easiest to understand as a group of rooms around courts with different degrees of access. The gardens and water also mattered to how residents moved through and used the complex.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 735,
+        "author": "Ajay Suresh from New York, NY, USA. Edited by MenkinAlRire",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sevilla-2-2_(48040287512)-edit.jpg",
+        "file": "history-seville-1.jpg",
+        "alt": "The Hunting Courtyard at the Royal Alcázar",
+        "caption": "The Hunting Courtyard at the Royal Alcázar"
+      }
+    },
+    {
+      "id": "indies",
+      "title": "Port administration and the Archive of the Indies",
+      "text": "From 1503 Seville held a privileged place in Spain’s trade with the Americas. River access connected the city to Atlantic routes, while offices regulated ships, cargoes and movement of people. The building used for the Archive of the Indies was first built for merchants and later brought records of overseas administration together. Those documents make visible the business, coercion and government behind the port's prosperity. Go from the archive area toward the Guadalquivir. The short walk connects institutions that made decisions with the river by which people and goods left.",
+      "more": [
+        "The archive building also shows that records acquired a public home only after the trading institutions had already left generations of documents. In a visit, the sequence from a merchant exchange to a repository helps explain why a history of overseas empire can be studied in an office building well away from the open sea."
+      ],
+      "photo": {
+        "w": 980,
+        "h": 656,
+        "author": "Anual",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Archivo_de_Indias_002.jpg",
+        "file": "history-seville-2.jpg",
+        "alt": "Archive of the Indies in Seville",
+        "caption": "Archive of the Indies in Seville"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Cathedral, Alcázar and Archive of the Indies",
+      "url": "https://whc.unesco.org/en/list/383/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Royal Alcázar of Seville · Visitor history and map",
+      "url": "https://www.alcazarsevilla.org/wp-content/uploads/folleto_eng.pdf"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Cathedral, Alcázar and Archive of the Indies",
+      "url": "https://whc.unesco.org/en/list/383/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Granada",
+      "url": "/hotels/europe/es/Granada.html"
+    },
+    {
+      "section": "walk",
+      "label": "Córdoba’s mosque and historic quarters",
+      "url": "/hotels/europe/es/Cordoba.html"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Cathedral, Alcázar and Archive of the Indies",
+      "https://whc.unesco.org/en/list/383/"
+    ],
+    [
+      "Royal Alcázar of Seville · Visitor history and map",
+      "https://www.alcazarsevilla.org/wp-content/uploads/folleto_eng.pdf"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Set separate time for the cathedral and Alcázar before visiting the river quays."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "If staying in the old centre, check the distance to your rail or airport connection."
+  },
+  "seoTitle": "Seville history and travel guide",
+  "city": "Seville",
+  "focus": "Almohad Seville, royal courtyards and an Atlantic archive",
+  "photo": {
+    "w": 708,
+    "h": 750,
+    "author": "Ingo Mehling",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sevilla_Cathedral_-_Giralda.jpg",
+    "file": "history-seville-0.jpg",
+    "alt": "The Giralda tower at Seville Cathedral",
+    "caption": "The Giralda tower at Seville Cathedral"
+  }
+}

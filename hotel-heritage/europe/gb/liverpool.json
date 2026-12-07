@@ -1,0 +1,133 @@
+{
+  "heading": "Liverpool",
+  "historyTitle": "The Mersey docks and the people behind a maritime city",
+  "summary": "Trace Liverpool’s Old Dock, transatlantic slavery, the Albert Dock warehouses and the waterfront passenger gateway.",
+  "history": [
+    "Trace Liverpool’s Old Dock, transatlantic slavery, the Albert Dock warehouses and the waterfront passenger gateway."
+  ],
+  "chapters": [
+    {
+      "id": "old-dock",
+      "title": "A wet dock that changed a tidal port",
+      "text": "Liverpool’s Old Dock opened in 1715. By retaining water in an enclosed basin, dock operators could handle vessels with less dependence on the stage of the tide than at an exposed landing. This mattered to the speed and organisation of a port on the Mersey. A portion of dock wall survives below the modern city near Liverpool One. Its position shows that the shoreline and work of the port once lay farther within streets now used for shops and commuting.",
+      "more": [],
+      "photo": {
+        "w": 562,
+        "h": 750,
+        "author": "Bazonka",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Old_Dock_Liverpool.jpg",
+        "file": "history-liverpool-0.jpg",
+        "alt": "A surviving section of Liverpool’s Old Dock wall",
+        "caption": "A surviving section of Liverpool’s Old Dock wall"
+      }
+    },
+    {
+      "id": "slavery",
+      "title": "Slavery, commerce and the warehouses of Albert Dock",
+      "text": "By the late eighteenth century Liverpool had become a major British port in transatlantic slavery. Merchant networks fitted out voyages that carried enslaved Africans to the Americas. Their profits and commercial linkages are part of the city’s history. Albert Dock opened in 1846, decades after the British slave trade was abolished. Its surviving warehouses illustrate the later working port, so use the dock and museum area as a starting point for understanding different phases rather than assigning every building to the earlier traffic.",
+      "more": [
+        "National Museums Liverpool’s historical material also helps place ordinary work alongside merchant decisions. A voyage required sailors, supplies and ship services, while its purpose in this trade was to profit from forced transport and sale. Reading both parts together prevents the industrial skill of the port from obscuring the people it exploited."
+      ],
+      "photo": {
+        "w": 980,
+        "h": 735,
+        "author": "BCDS",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Royal_Albert_Dock_2023.jpg",
+        "file": "history-liverpool-1.jpg",
+        "alt": "Royal Albert Dock in Liverpool",
+        "caption": "Royal Albert Dock in Liverpool"
+      }
+    },
+    {
+      "id": "pier",
+      "title": "Pier Head and the public face of the port",
+      "text": "The Pier Head grew into a public gateway on the Mersey. Its early twentieth-century offices include the Royal Liver, Cunard and Port of Liverpool buildings. They represented shipping, port administration and financial institutions at a point where movement by water was central to the city’s identity. Walk from Albert Dock to Pier Head and look back. The former warehouse basins and the monumental offices served different sides of the same waterfront economy. The distance between them helps explain how cargo, institutional decisions and passenger movement shared the shore.",
+      "more": [],
+      "photo": {
+        "w": 980,
+        "h": 551,
+        "author": "The original uploader was Chowells at English Wikipedia .",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Liverpool_Pier_Head.jpg",
+        "file": "history-liverpool-2.jpg",
+        "alt": "The Pier Head and its waterfront offices",
+        "caption": "The Pier Head and its waterfront offices"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Visit Liverpool · Maritime history and the Old Dock",
+      "url": "https://www.visitliverpool.com/things-to-do-in-liverpool/attractions-in-liverpool/maritime-and-history/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "National Museums Liverpool · Liverpool: A History of a City",
+      "url": "https://images.liverpoolmuseums.org.uk/2020-01/history-of-a-city-fact-file.pdf"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Royal Albert Dock · History of the dock",
+      "url": "https://albertdock.com/history/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Liverpool · Maritime history and the Old Dock",
+      "url": "https://www.visitliverpool.com/things-to-do-in-liverpool/attractions-in-liverpool/maritime-and-history/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Ghent",
+      "url": "/hotels/europe/be/Ghent.html"
+    },
+    {
+      "section": "walk",
+      "label": "Another Atlantic trading city in Porto",
+      "url": "/hotels/europe/pt/Porto.html"
+    }
+  ],
+  "sources": [
+    [
+      "Visit Liverpool · Maritime history and the Old Dock",
+      "https://www.visitliverpool.com/things-to-do-in-liverpool/attractions-in-liverpool/maritime-and-history/"
+    ],
+    [
+      "National Museums Liverpool · Liverpool: A History of a City",
+      "https://images.liverpoolmuseums.org.uk/2020-01/history-of-a-city-fact-file.pdf"
+    ],
+    [
+      "Royal Albert Dock · History of the dock",
+      "https://albertdock.com/history/"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Start near the Old Dock site and walk to Albert Dock and Pier Head. A waterfront room makes the dock walks short."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Allow time separately for museum exhibitions."
+  },
+  "seoTitle": "Liverpool history and travel guide",
+  "city": "Liverpool",
+  "focus": "The Mersey docks and the people behind a maritime city",
+  "photo": {
+    "w": 980,
+    "h": 735,
+    "author": "BCDS",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Royal_Albert_Dock_2023.jpg",
+    "file": "history-liverpool-1.jpg",
+    "alt": "Royal Albert Dock in Liverpool",
+    "caption": "Royal Albert Dock in Liverpool"
+  }
+}

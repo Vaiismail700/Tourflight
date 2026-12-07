@@ -1,0 +1,133 @@
+{
+  "heading": "Ravenna",
+  "historyTitle": "A late Roman capital, Gothic court and Byzantine mosaic city",
+  "summary": "See how Ravenna’s mausoleums and churches preserve the political and religious changes of the fifth and sixth centuries.",
+  "history": [
+    "See how Ravenna’s mausoleums and churches preserve the political and religious changes of the fifth and sixth centuries."
+  ],
+  "chapters": [
+    {
+      "id": "court",
+      "title": "The Western Roman court and Galla Placidia",
+      "text": "Ravenna became the seat of the Western Roman court in the early fifth century. Its waterways and Adriatic connections helped make it a place from which a late imperial government could operate. The small building known as the Mausoleum of Galla Placidia is associated with the imperial family. Its comparatively plain exterior gives way to closely set mosaics and a ceiling that seems to open onto a field of stars. The contrast illustrates how patronage could concentrate costly work within a space intended for particular forms of worship and remembrance.",
+      "more": [],
+      "photo": {
+        "w": 923,
+        "h": 750,
+        "author": "Petar Milošević",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Galla_Placidia_in_Ravenna.JPG",
+        "file": "history-ravenna-0.jpg",
+        "alt": "The Mausoleum of Galla Placidia",
+        "caption": "The Mausoleum of Galla Placidia"
+      }
+    },
+    {
+      "id": "goths",
+      "title": "Theodoric and an Ostrogothic capital",
+      "text": "Under Theodoric, Ravenna became a centre of Ostrogothic rule in Italy. His mausoleum uses massive stones and a single great roof block, a construction problem very unlike covering the walls of a church in mosaics. The basilica now called Sant’Apollinare Nuovo also began under Theodoric. Later changes to its decoration tell of a shift in rulers and worship. Give the mausoleum and basilica time separately. One shows a king’s planned memorial, and the other preserves changes to a building that remained in religious use.",
+      "more": [],
+      "photo": {
+        "w": 703,
+        "h": 750,
+        "author": "ThePhotografer",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Theodoric_(Ravenna)_-_Exterior.jpg",
+        "file": "history-ravenna-1.jpg",
+        "alt": "Theodoric’s mausoleum in Ravenna",
+        "caption": "Theodoric’s mausoleum in Ravenna"
+      }
+    },
+    {
+      "id": "byzantine",
+      "title": "San Vitale and Ravenna’s Byzantine connections",
+      "text": "The armies of Justinian took Ravenna in 540. San Vitale was consecrated later in the sixth century, and its mosaics show Justinian and Theodora with members of their entourages. Portraits, garments and objects place imperial authority within a church’s liturgical space. They tell a story about who should be visible within the new political order. Visit San Vitale and compare the church at Classe if you can. The distance to the latter is a reminder that Ravenna’s Christian institutions developed across a wider landscape that once included a major port.",
+      "more": [
+        "The church’s images place the emperor and empress in the ceremony through representation. This is a reason to view the panels together with the altar and architecture that frame them. A museum reproduction shows the faces, while the room reveals the intended relationship between the figures and worshippers."
+      ],
+      "photo": {
+        "w": 819,
+        "h": 750,
+        "author": "Commonists",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Basilica_of_San_Vitale.jpg",
+        "file": "history-ravenna-2.jpg",
+        "alt": "The Basilica of San Vitale",
+        "caption": "The Basilica of San Vitale"
+      }
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Ravenna Tourism · Mausoleum of Galla Placidia",
+      "url": "https://www.turismo.ra.it/en/culture-and-history/unesco-world-heritage/mausoleum-of-galla-placidia/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Early Christian Monuments of Ravenna",
+      "url": "https://whc.unesco.org/en/list/788/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Early Christian Monuments of Ravenna",
+      "url": "https://whc.unesco.org/en/list/788/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Italian Ministry of Culture · Monuments of Ravenna",
+      "url": "https://unesco.cultura.gov.it/en/projects/early-christian-monuments-of-ravenna/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Read the history of Arles",
+      "url": "/hotels/europe/fr/Arles.html"
+    },
+    {
+      "section": "walk",
+      "label": "Read about the Roman capital and its later institutions",
+      "url": "/hotels/europe/it/Rome.html"
+    }
+  ],
+  "sources": [
+    [
+      "Ravenna Tourism · Mausoleum of Galla Placidia",
+      "https://www.turismo.ra.it/en/culture-and-history/unesco-world-heritage/mausoleum-of-galla-placidia/"
+    ],
+    [
+      "UNESCO · Early Christian Monuments of Ravenna",
+      "https://whc.unesco.org/en/list/788/"
+    ],
+    [
+      "Italian Ministry of Culture · Monuments of Ravenna",
+      "https://unesco.cultura.gov.it/en/projects/early-christian-monuments-of-ravenna/"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "See the Galla Placidia monument and San Vitale together, then reserve a second route for Theodoric’s mausoleum and the monuments around Classe."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "Check transport outside the centre."
+  },
+  "seoTitle": "Ravenna history and travel guide",
+  "city": "Ravenna",
+  "focus": "A late Roman capital, Gothic court and Byzantine mosaic city",
+  "photo": {
+    "w": 923,
+    "h": 750,
+    "author": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Galla_Placidia_in_Ravenna.JPG",
+    "file": "history-ravenna-0.jpg",
+    "alt": "The Mausoleum of Galla Placidia",
+    "caption": "The Mausoleum of Galla Placidia"
+  }
+}
