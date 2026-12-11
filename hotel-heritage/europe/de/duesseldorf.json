@@ -1,22 +1,67 @@
 {
   "city": "Düsseldorf",
   "heading": "Düsseldorf",
-  "historyTitle": "Burgplatz between the old town and the Rhine",
-  "focus": "Burgplatz between the old town and the Rhine",
-  "summary": "Plan a visit to Düsseldorf around its heritage sites and select a convenient area to stay.",
+  "historyTitle": "How Düsseldorf reconnected the Altstadt to the Rhine",
+  "focus": "How Düsseldorf reconnected the Altstadt to the Rhine",
+  "summary": "Follow the Rhine from Burgplatz to MedienHafen and explore the Altstadt, Carlsplatz, art museums and Little Tokyo.",
   "history": [
-    "Plan a visit to Düsseldorf around its heritage sites and select a convenient area to stay."
+    "Follow the Rhine from Burgplatz to MedienHafen and explore the Altstadt, Carlsplatz, art museums and Little Tokyo."
   ],
   "chapters": [
     {
+      "id": "feature-1",
+      "title": "Begin with the former palace site",
+      "text": "Burgplatz is where Düsseldorf’s riverbank and the Altstadt come into direct contact. Start on the side approached from the old town so the view of the Rhine opens gradually. The Schlossturm survives from the palace that once stood here and gives the square a different history from the leisure spaces around it. With the tower in sight, look for the paths that carry people between the square, the river and the neighbouring streets. If you intend to visit the tower’s shipping museum, check its current hours and access. You can complete the exterior walk independently, which also makes it a practical first outing when you arrive late in the day."
+    },
+    {
       "id": "stay-option-1",
-      "title": "The tower left by the palace",
-      "text": "The Schlossturm is a surviving part of a Baroque castle complex. It now houses the city’s maritime museum. Start on Burgplatz, where the tower’s position makes it possible to picture the older complex, then visit the collection to connect the square to a history of work and travel on the Rhine."
+      "title": "The view from the other bank",
+      "text": "The tower at Burgplatz is especially easy to recognise from the opposite side of the Rhine, as the photograph in this guide shows. From that distance its shape can be read against the line of the old town and the river. Once you cross back to the east bank, the details that mattered from afar give way to the dimensions of the square, the paving and the way the old streets come down to the water. The two views make good complements. Plan for a convenient crossing and take the look back from a public stretch of riverbank if you have time."
     },
     {
       "id": "stay-option-2",
-      "title": "Two different evening routes",
-      "text": "Follow the square from the Altstadt to the waterfront. The lanes offer a different walking experience from the open riverbank. Compare a hotel facing the old-town streets with an address convenient for the promenade. Check the exact room orientation if you want to sleep away from late-night activity."
+      "title": "What a shipping collection adds to the walk",
+      "text": "The tower’s maritime museum gives the visit a subject that extends beyond the former palace. Ask what the Rhine carried and how vessels had to adjust to the conditions of the river. A quay seen afterwards becomes easier to understand as the place where separate systems of movement met. The waterway took freight along the valley, while local streets carried goods inland. If you cannot go inside, make the setting itself the main attraction and keep time for the walk to the former harbour district."
+    },
+    {
+      "id": "expanded-3",
+      "title": "See the riverfront as a public project",
+      "text": "Düsseldorf’s Rhine bank tunnel opened in December 1993. Knowing the date makes it easier to read the promenade as the product of a late twentieth-century decision, even when the view contains the much older palace tower. Think about where movement happened at ground level before the tunnel and what the space can now accommodate at different times of day. The route is a good example of how a change in transport infrastructure can affect the everyday use of a historic city centre."
+    },
+    {
+      "id": "feature-2",
+      "title": "Follow the promenade south from Burgplatz",
+      "text": "The pedestrian route allows a long view down the Rhine and then a closer look at the activities along the bank. Think of it as a route between places to stop, with Burgplatz anchoring the part immediately beside the old town. Start near the tower and pay attention to where the broadest spaces make it possible to pause without blocking people passing through. Continue south if you want to see how the promenade meets the harbour district. On a shorter visit, use Burgplatz as the turning point between a section of the river walk and a loop through the old-town streets."
+    },
+    {
+      "id": "expanded-4",
+      "title": "Climb from the water towards the streets",
+      "text": "Compare the steps by Burgplatz with a passage leading back into the Altstadt. On the river side, broad steps give people room to sit and take in the view. Coming back inland, look at how quickly the experience changes as the river disappears from view. This part of the article’s route takes little time and does much to connect the cities visitors encounter at ground level: a set of narrow streets and a broad public riverfront."
+    },
+    {
+      "id": "feature-3",
+      "title": "Make time for the Altstadt and Carlstadt at different hours",
+      "text": "The lanes close to Burgplatz link the river to the social life of the old town. Düsseldorf’s altbier tradition is associated with the neighbourhood’s breweries and pubs. Follow the side streets in daylight if your interest is in buildings and the route between squares. Return later if you want a meal and the atmosphere around the pubs. To the south, Carlstadt and Carlsplatz offer a change of pace. Allow time to walk around the market area before choosing a lunch stop. A route between the two districts works particularly well when you want time by the river and an indoor break without a long transfer."
+    },
+    {
+      "id": "feature-4",
+      "title": "Turn the art collections into a deliberate outing",
+      "text": "Düsseldorf has enough art venues to fill several days, so begin by looking up a specific exhibition. The Kunstsammlung Nordrhein-Westfalen’s K20 at Grabbeplatz and K21 at the Ständehaus are different addresses. Confirm the venue when planning an appointment or saving a route. K20 can fit into an old-town day, while a visit to K21 offers a reason to explore the area farther south. Choose time for one exhibition and a place to talk about it afterwards. That can yield a better visit than joining several galleries together with little time inside. Check the particulars of any temporary installation you want to see."
+    },
+    {
+      "id": "feature-5",
+      "title": "Walk through MedienHafen with the old riverfront in mind",
+      "text": "Set out for MedienHafen after seeing Burgplatz so you have a point of comparison for how Düsseldorf meets its water. The harbour district brings former port land into contact with newer architecture. Walk far enough to view groups of buildings from across an open space, then move closer to see entrances and materials. Take the return by a different route if you are interested in how offices, places to eat and the promenade are connected. Everything looks different when approached from inland. If photography is a priority, begin in daylight and save the quieter part of the river walk for later if conditions allow."
+    },
+    {
+      "id": "expanded-5",
+      "title": "A longer trip down the history of the Rhine",
+      "text": "If you have an extra half-day, make an independent outing to Kaiserswerth. The former imperial palace site introduces a much older layer of the river’s history. See how the surviving remains relate to the water and the streets of the district. Compare this setting with Burgplatz, where the former palace survives in a different physical form. Use the tourism office’s information to confirm access to the ruins and the best current route from the area where you are staying."
+    },
+    {
+      "id": "feature-6",
+      "title": "Add Little Tokyo and plan the hotel around your return",
+      "text": "The area around Immermannstraße offers a view into the cultural life Düsseldorf shares with its Japanese community. Give it time for a meal or a stop in a food shop rather than treating it as a short diversion between the main station and the river. It combines well with a rail arrival or departure. An Altstadt address suits frequent walks to Burgplatz and the Rhine, while a room near the station makes early travel easier and brings Immermannstraße closer. Check the exact approach from the station or tram stop and allow for the times you will be walking. Give the river and the Japanese district separate outings if you want to eat and explore at an unhurried pace."
     }
   ],
   "editorialLinks": [
@@ -29,12 +74,77 @@
       "section": "chapter-1",
       "label": "Visit Düsseldorf · Burgplatz",
       "url": "https://www.visitduesseldorf.de/en/attractions/burgplatz-764bcaa200"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Düsseldorf · Burgplatz",
+      "url": "https://www.visitduesseldorf.de/en/attractions/burgplatz-764bcaa200"
+    },
+    {
+      "section": "chapter-3",
+      "label": "City of Düsseldorf · Rhine bank tunnel",
+      "url": "https://www.duesseldorf.de/amt-fuer-bruecken-tunnel-und-stadtbahnbau/tunnel/rheinufertunnel"
+    },
+    {
+      "section": "chapter-4",
+      "label": "City of Düsseldorf · Rhine bank tunnel",
+      "url": "https://www.duesseldorf.de/amt-fuer-bruecken-tunnel-und-stadtbahnbau/tunnel/rheinufertunnel"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Visit Düsseldorf · Burgplatz",
+      "url": "https://www.visitduesseldorf.de/en/attractions/burgplatz-764bcaa200"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Visit Düsseldorf · City itinerary",
+      "url": "https://www.visitduesseldorf.de/en/experience/sights/duesseldorf-in-48h"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Kunstsammlung Nordrhein-Westfalen · Museum addresses",
+      "url": "https://www.kunstsammlung.de/en/contact/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Visit Düsseldorf · City itinerary",
+      "url": "https://www.visitduesseldorf.de/en/experience/sights/duesseldorf-in-48h"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Visit Düsseldorf · Imperial palace at Kaiserswerth",
+      "url": "https://www.visitduesseldorf.de/en/attractions/kaiserpfalz-kaiserswerth-imperial-palace-kaiserswerth-b9ad56bf93"
+    },
+    {
+      "section": "chapter-10",
+      "label": "Visit Düsseldorf · Little Tokyo",
+      "url": "https://www.visitduesseldorf.de/en/experience/eating-and-going-out/little-tokyo"
     }
   ],
   "sources": [
     [
       "Visit Düsseldorf · Burgplatz",
       "https://www.visitduesseldorf.de/en/attractions/burgplatz-764bcaa200"
+    ],
+    [
+      "City of Düsseldorf · Rhine bank tunnel",
+      "https://www.duesseldorf.de/amt-fuer-bruecken-tunnel-und-stadtbahnbau/tunnel/rheinufertunnel"
+    ],
+    [
+      "Visit Düsseldorf · City itinerary",
+      "https://www.visitduesseldorf.de/en/experience/sights/duesseldorf-in-48h"
+    ],
+    [
+      "Kunstsammlung Nordrhein-Westfalen · Museum addresses",
+      "https://www.kunstsammlung.de/en/contact/"
+    ],
+    [
+      "Visit Düsseldorf · Little Tokyo",
+      "https://www.visitduesseldorf.de/en/experience/eating-and-going-out/little-tokyo"
+    ],
+    [
+      "Visit Düsseldorf · Imperial palace at Kaiserswerth",
+      "https://www.visitduesseldorf.de/en/attractions/kaiserpfalz-kaiserswerth-imperial-palace-kaiserswerth-b9ad56bf93"
     ]
   ],
   "walk": {
@@ -44,5 +154,19 @@
   "stay": {
     "title": "Comparing rates",
     "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
-  }
+  },
+  "seoTitle": "Düsseldorf Old Town, Rhine Promenade and Cultural Districts",
+  "photo": {
+    "file": "de-duesseldorf-heritage.jpg",
+    "alt": "Düsseldorf’s Schlossturm seen from across the Rhine",
+    "caption": "Düsseldorf’s Schlossturm seen from across the Rhine",
+    "w": 964,
+    "h": 1440,
+    "source": "https://commons.wikimedia.org/wiki/File:Schlossturm_D%C3%BCsseldorf.jpg",
+    "author": "Alice Wiegand",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "license": "CC BY-SA 3.0",
+    "coverOnly": true
+  },
+  "revised": "2026-12-12"
 }

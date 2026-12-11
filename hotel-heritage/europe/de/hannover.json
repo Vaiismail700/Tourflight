@@ -1,40 +1,142 @@
 {
   "city": "Hannover",
   "heading": "Hannover",
-  "historyTitle": "Herrenhausen and the shaping of the Great Garden",
-  "focus": "Herrenhausen and the shaping of the Great Garden",
-  "summary": "Plan a visit to Hannover around its heritage sites and select a convenient area to stay.",
+  "historyTitle": "The Great Garden from court project to walking itinerary",
+  "focus": "The Great Garden from court project to walking itinerary",
+  "summary": "Discover Herrenhausen’s Great Garden and Berggarten, then follow Hannover’s Red Thread to the old town, New Town Hall and Maschsee.",
   "history": [
-    "Plan a visit to Hannover around its heritage sites and select a convenient area to stay."
+    "Discover Herrenhausen’s Great Garden and Berggarten, then follow Hannover’s Red Thread to the old town, New Town Hall and Maschsee."
   ],
   "chapters": [
     {
       "id": "stay-option-1",
-      "title": "A garden grows beyond its first enclosure",
-      "text": "Johann Friedrich commissioned an early pleasure garden at Herrenhausen. The area occupied by the present Great Parterre was part of that early project. Under gardener Martin Charbonnier the Great Garden reached its current form and extent by 1714. Find the parterre before moving outward to appreciate the change in scale."
+      "title": "Why the medieval town and the gardens belong on separate walks",
+      "text": "Hannover’s old-town streets and the formal spaces at Herrenhausen create very different ways of moving through the city. A compact street can take you between a church, a square and a row of houses with little time to see the layout from above. In a large formal garden the relationships are easier to read from a plan, then to compare with what is visible along its paths. Give each setting a different part of your trip. Starting from the central streets on one day and from Herrenhausen on the next keeps one visit from becoming an afterthought."
+    },
+    {
+      "id": "expanded-3",
+      "title": "From a working estate to an ornamental garden",
+      "text": "The city’s chronology begins with an estate established in 1638 to supply the court. A visitor today can use that point of departure to consider what changed when the area acquired a formal pleasure garden. Part of the land took on a new role within the life of the court. Pay attention to how the grand space is divided, where work could take place and how movement along the paths would have shaped the experience of someone seeing the garden for the first time."
+    },
+    {
+      "id": "feature-2",
+      "title": "The change from palace grounds to a court setting",
+      "text": "The city’s garden history traces the first pleasure garden at Herrenhausen to Johann Friedrich and his gardener Michael Grosse. Under Electress Sophie, the grounds took on much of the scale and arrangement that gives them their identity. To understand that change, think about the garden as a place that could be used by a court as well as seen from its buildings. Different paths offered different kinds of encounter and display. A pattern that looks decorative from above also shapes who can see whom at ground level. Check the garden’s plan before visiting if you want to know where the historical axes will be easiest to recognise."
     },
     {
       "id": "stay-option-2",
-      "title": "Walk the axes and then change direction",
-      "text": "See how a long axis lines up parts of the garden and where crossing pathways offer a different view. Put the grounds into your itinerary as a dedicated stop. If staying near Hannover’s main station, confirm the connection to Herrenhausen and check the opening schedule for the individual garden sites."
+      "title": "Martin Charbonnier and the scale of the site",
+      "text": "The city credits garden designer Martin Charbonnier with work that brought the Great Garden to its present form and scale by 1714. A look at the official plan helps make sense of the space that his team and the court had to organise. Consider the garden as a place that required sustained care and management, in addition to an initial design. As you move around, see where clipped vegetation establishes a wall, divides a view or sets a pace for the route beyond it."
+    },
+    {
+      "id": "feature-1",
+      "title": "Read the Great Garden from the central axis",
+      "text": "At Herrenhausen, take the first long view before choosing a side path. The Great Garden gives visitors a chance to see how the court arranged a large outdoor space for movement and display. A central vista makes the layout legible. The smaller enclosures at either side offer different views and distances. When you reach a junction, turn back toward the buildings. The reversal makes it easier to see how the paths direct the eye. Later, pick a single feature such as a hedge, a basin or a line of statues and follow its relationship with its surroundings. That is a manageable way to absorb the planning without trying to catalogue everything."
+    },
+    {
+      "id": "feature-3",
+      "title": "Contrast the Great Garden with the Berggarten",
+      "text": "Make time for the Berggarten across Herrenhäuser Straße if plants interest you as much as the form of the Baroque garden. The two stops reward different habits of looking. In the Great Garden you can begin with space and symmetry. In the Berggarten you can approach smaller features closely and read about individual plants. Check what the site says about current sections, glasshouses and seasonal displays when choosing your visit. Set aside time for a break between the two gardens. Anyone who reads collection labels carefully is likely to use more time than the distances on a map suggest, especially when scenery and exhibitions compete for attention."
+    },
+    {
+      "id": "expanded-4",
+      "title": "Why Berggarten has that name",
+      "text": "The official account connects the name Berggarten to a former sand dune and says much of the dune was removed around 1700. The sand was used in Hanover’s buildings, and a modest rise survives between the garden entrance and the Orangerie. The story gives you something to look for before seeing the plant collections. It also makes an unexpected connection between the garden landscape and the older city, whose buildings were shaped in part by the resources available close by."
+    },
+    {
+      "id": "feature-4",
+      "title": "Use the Red Thread to navigate the centre",
+      "text": "Back in central Hannover, the Roter Faden gives you a marked route to a selection of sights. Pick it up near a part of town you already know and follow the section that suits the available time. The path links the historic centre and the area around the New Town Hall, making it useful for a self-guided visit. Examine the fronts around the old-town streets, then compare how the New Town Hall sits in more open ground. Check the official route map if you want the full circuit or need to avoid a particular crossing. Treat the marked line as a practical guide you can rejoin after an unplanned stop."
+    },
+    {
+      "id": "expanded-5",
+      "title": "A route through the centre for a rainy day",
+      "text": "Work out where you can leave and rejoin the Red Thread before setting off. Plan a route that passes one interior you actually want to see, keeping outdoor detours optional. If the weather improves, add a walk towards the New Town Hall. The marked route at street level and the visitor map are both useful when returning to the original plan. This is particularly handy for groups that want to divide their time between looking at façades, visiting a museum and sitting down for a longer break."
+    },
+    {
+      "id": "feature-5",
+      "title": "Give the New Town Hall and Maschsee their own outing",
+      "text": "The New Town Hall stands in a different setting from the dense old-town streets. Spend a few minutes outside considering how the building is presented from various sides before continuing towards Maschsee. The lake makes an easy place to change the pace after the built-up centre or after a visit to the Sprengel Museum. Decide on the part of the shore you want to see and set your turning point in advance if you have only one afternoon. You can make a short town-hall-to-lake walk without circling the whole lake. Indoor access at the town hall and exhibition openings are separate matters to confirm before a visit."
+    },
+    {
+      "id": "feature-6",
+      "title": "Base the stay on your two main journeys",
+      "text": "With two days, give Herrenhausen a substantial part of one day and use the other for the Red Thread, old town and either an art collection or the lake. Central hotels let you decide between these latter stops after looking at the weather. If you are coming primarily for the gardens, check the public transport journey from the actual accommodation rather than comparing addresses by straight-line distance. A room near the main station works well for late rail arrivals and onward travel. To make the visit easier with children or limited walking time, select a section of the gardens in advance and plan your central walks in short loops from known stops."
     }
   ],
   "editorialLinks": [
     {
       "section": "chapter-0",
-      "label": "City of Hannover · History of the Great Garden",
-      "url": "https://herrenhaeuser-gaerten.hannover.de/Herrenhausen-erleben/Gro%C3%9Fer-Garten/Geschichte"
+      "label": "Visit Hannover · Main sights",
+      "url": "https://www.visit-hannover.com/en/Kultur-Sehensw%C3%BCrdigkeiten/Sehensw%C3%BCrdigkeiten"
     },
     {
       "section": "chapter-1",
       "label": "City of Hannover · History of the Great Garden",
       "url": "https://herrenhaeuser-gaerten.hannover.de/Herrenhausen-erleben/Gro%C3%9Fer-Garten/Geschichte"
+    },
+    {
+      "section": "chapter-2",
+      "label": "City of Hannover · History of the Great Garden",
+      "url": "https://herrenhaeuser-gaerten.hannover.de/Herrenhausen-erleben/Gro%C3%9Fer-Garten/Geschichte"
+    },
+    {
+      "section": "chapter-3",
+      "label": "City of Hannover · History of the Great Garden",
+      "url": "https://herrenhaeuser-gaerten.hannover.de/Herrenhausen-erleben/Gro%C3%9Fer-Garten/Geschichte"
+    },
+    {
+      "section": "chapter-4",
+      "label": "City of Hannover · History of the Great Garden",
+      "url": "https://herrenhaeuser-gaerten.hannover.de/Herrenhausen-erleben/Gro%C3%9Fer-Garten/Geschichte"
+    },
+    {
+      "section": "chapter-5",
+      "label": "City of Hannover · Berggarten",
+      "url": "https://herrenhaeuser-gaerten.hannover.de/Herrenhausen-erleben/Berggarten"
+    },
+    {
+      "section": "chapter-6",
+      "label": "City of Hannover · Berggarten",
+      "url": "https://herrenhaeuser-gaerten.hannover.de/Herrenhausen-erleben/Berggarten"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Visit Hannover · Red Thread walk",
+      "url": "https://www.visit-hannover.com/en/Kultur-Sehensw%C3%BCrdigkeiten/Stadttouren/Der-Rote-Faden-Hannover"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Visit Hannover · Red Thread walk",
+      "url": "https://www.visit-hannover.com/en/Kultur-Sehensw%C3%BCrdigkeiten/Stadttouren/Der-Rote-Faden-Hannover"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Visit Hannover · Main sights",
+      "url": "https://www.visit-hannover.com/en/Kultur-Sehensw%C3%BCrdigkeiten/Sehensw%C3%BCrdigkeiten"
+    },
+    {
+      "section": "chapter-10",
+      "label": "Visit Hannover · Main sights",
+      "url": "https://www.visit-hannover.com/en/Kultur-Sehensw%C3%BCrdigkeiten/Sehensw%C3%BCrdigkeiten"
     }
   ],
   "sources": [
     [
       "City of Hannover · History of the Great Garden",
       "https://herrenhaeuser-gaerten.hannover.de/Herrenhausen-erleben/Gro%C3%9Fer-Garten/Geschichte"
+    ],
+    [
+      "Visit Hannover · Main sights",
+      "https://www.visit-hannover.com/en/Kultur-Sehensw%C3%BCrdigkeiten/Sehensw%C3%BCrdigkeiten"
+    ],
+    [
+      "Visit Hannover · Red Thread walk",
+      "https://www.visit-hannover.com/en/Kultur-Sehensw%C3%BCrdigkeiten/Stadttouren/Der-Rote-Faden-Hannover"
+    ],
+    [
+      "City of Hannover · Berggarten",
+      "https://herrenhaeuser-gaerten.hannover.de/Herrenhausen-erleben/Berggarten"
     ]
   ],
   "walk": {
@@ -44,5 +146,19 @@
   "stay": {
     "title": "Comparing rates",
     "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
-  }
+  },
+  "seoTitle": "Hannover Herrenhausen Gardens, Old Town and Maschsee",
+  "photo": {
+    "file": "de-hannover-heritage.jpg",
+    "alt": "The formal parterre of Hannover’s Great Garden at Herrenhausen",
+    "caption": "The formal parterre of Hannover’s Great Garden at Herrenhausen",
+    "w": 1440,
+    "h": 843,
+    "source": "https://commons.wikimedia.org/wiki/File:Hannover-Herrenhausen-Gro%C3%9Fer-Garten-Parterre.JPG",
+    "author": "Misburg3014",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "license": "CC BY-SA 3.0",
+    "coverOnly": true
+  },
+  "revised": "2026-12-12"
 }

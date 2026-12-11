@@ -1,10 +1,9 @@
 {
   "city": "Jakarta",
-  "summary": "Visit Kota Tua and the early trading districts, then look for a later period of Jakarta's architecture in Menteng.",
-  "historyTitle": "The port behind the old city hall",
+  "summary": "Explore Jakarta’s harbour and Kota Tua, visit Monas and Menteng, and set aside time for Betawi culture at Setu Babakan.",
+  "historyTitle": "Kota Tua, Betawi heritage and the modern city",
   "history": [
-    "Jakarta’s old town is easier to understand if you see Fatahillah Square as part of a port city rather than a stand-alone monument. The former town hall sits inland of Sunda Kelapa and its warehouses. Menteng gives you a later chapter, when parts of the city took on a more residential character and buildings such as the 1920s one housing The Hermitage were built.",
-    "The Fatahillah Museum occupies the former city hall. Its position between the old civic district and the approach to Sunda Kelapa connects the story of government to the working port. Start in the square to orient yourself, then plan whether to add the harbour area or head separately to Menteng for a later period of the city’s architecture."
+    "Explore Jakarta’s harbour and Kota Tua, visit Monas and Menteng, and set aside time for Betawi culture at Setu Babakan."
   ],
   "hotels": [
     {
@@ -30,16 +29,36 @@
       "https://www.indonesia.travel/id/en/travel-ideas/heritage/cruise-around-kota-tua-old-batavia-of-dutch-east-india-company-heydays"
     ],
     [
-      "The Hermitage, a Tribute Portfolio Hotel, Jakarta",
+      "Marriott · The Hermitage in Menteng",
       "https://www.marriott.com/en-us/hotels/jkttx-the-hermitage-a-tribute-portfolio-hotel-jakarta/overview/"
     ],
     [
-      "dki jakarta - fatahilah museum",
+      "Indonesia Travel · Fatahillah Museum",
       "https://www.indonesia.travel/id/id/destination/java/jakarta/dki-jakarta---fatahilah-museum"
+    ],
+    [
+      "Jakarta Tourism · Official city guidebook",
+      "https://iffinaindonesia.com/wp-content/uploads/2025/05/THE-OFFICIAL-JAKARTA-TOURISM-GUIDEBOOK-ENGLISH.pdf#page=34"
+    ],
+    [
+      "Indonesia Travel · Wayang traditions and museums",
+      "https://www.indonesia.travel/id/en/travel-ideas/culture/wayang-kulitt"
+    ],
+    [
+      "Indonesia Travel · National Monument",
+      "https://www.indonesia.travel/id/id/destination/java/jakarta/dki-jakarta---national-monument"
+    ],
+    [
+      "Indonesia Travel · Cathedral and Istiqlal Mosque",
+      "https://www.indonesia.travel/gb/en/travel-ideas/pilgrimage/katedral-jakarta"
+    ],
+    [
+      "Jakarta Tourism · Betawi food and Setu Babakan",
+      "https://enjoy.jakarta.go.id/article/kue-rangi-betawi"
     ]
   ],
-  "focus": "Kota Tua, Menteng & The Hermitage",
-  "revised": "2026-12-06",
+  "focus": "Kota Tua, Betawi heritage and the modern city",
+  "revised": "2026-12-12",
   "photo": {
     "file": "jakarta.jpg",
     "w": 1133,
@@ -49,7 +68,8 @@
     "author": "Chainwit.",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Batavia_City_Hall_(Jakarta_History_Museum)_Fatahillah_Square_(2025)_-_img_01.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Batavia_City_Hall_(Jakarta_History_Museum)_Fatahillah_Square_(2025)_-_img_01.jpg",
+    "coverOnly": true
   },
   "walk": {
     "title": "Kota Tua and Menteng in two outings",
@@ -61,8 +81,12 @@
   },
   "chapters": [
     {
-      "title": "The business of government in old Batavia",
-      "text": "The former city hall at Fatahillah Square was built in 1710. It housed the Dutch East India Company’s administration and later served the colonial government. The building’s relationship to Sunda Kelapa is central to its story. Ships and warehouses provided the material reason for a civic centre to grow inland, while offices, courts and detention spaces tell how trade was governed.",
+      "id": "city-history",
+      "title": "The port and civic square of old Batavia",
+      "text": "Begin in Fatahillah Square in Kota Tua, with the former town hall in view. The building was completed in 1710 and now houses the Jakarta History Museum. Its position inland from the old waterfront tells you something important about Batavia. The Dutch East India Company’s administration depended on routes bringing goods, ships and people between the harbour and the urban centre. The square gives that administration a physical setting. The buildings along the harbour show a different side of the same system.",
+      "more": [
+        "Before entering the museum, look at the distance from the centre of the square to the doors and windows of the former hall. A public building addresses an open space differently from a warehouse or a house. Inside, pay attention to the interpretation of municipal and judicial functions as well as the objects on display. The visit leaves a clearer impression if you connect a specific room with the work done there, then return outside to see the relationship between the building and the city around it."
+      ],
       "photo": {
         "file": "jakarta.jpg",
         "w": 1133,
@@ -76,8 +100,44 @@
       }
     },
     {
-      "title": "From the port city to the residential city",
-      "text": "Save time to see the former city hall in relation to the buildings around the square before leaving Kota Tua. Menteng’s later streets and the building that became The Hermitage represent a different phase of Jakarta, with a residential district and its own architectural character. Travel between the two with time to spare so the newer part does not become an afterthought.",
+      "id": "heritage-2",
+      "title": "Sunda Kelapa and the warehouses of the waterfront",
+      "text": "Give Sunda Kelapa and the warehouse district a longer slot than the distance from the square might suggest. At the harbour, watch from areas open to the public and leave cargo handling clear. The connection with Kota Tua becomes easier to imagine when you have seen where vessels and stores were situated. The Maritime Museum occupies former warehouse buildings of the Dutch East India Company. Its setting prompts a good question before you even enter: how would a building be arranged for goods arriving from another port, before they were sold or sent onward?",
+      "more": [
+        "When the museum is part of your itinerary, compare the usable space within a warehouse with the size and layout of the former city hall. A vessel carried goods between places, while a building of this kind made it possible to hold stock in one place. Then study how the galleries place Jakarta within a wider maritime region. If you have a limited morning, choose the city hall and one waterfront stop. Confirm access to the places you want to see before relying on an uninterrupted walk between them."
+      ]
+    },
+    {
+      "id": "heritage-3",
+      "title": "See how a wayang figure was made to move",
+      "text": "The Wayang Museum near Fatahillah Square gives you a reason to return to the square after looking at the buildings associated with government and trade. Start with a single figure. Notice how its outline, movable parts and painted details would be read in performance. With shadow puppets, think about the relation between the object the puppeteer handles and the image a spectator sees on the screen. This difference helps visitors understand why a museum display and a performance offer different kinds of information.",
+      "more": [
+        "Allow time to look at the labels for where figures came from and how they were used. Traditions represented in the collection reach beyond Jakarta, and the museum is a chance to place the city within a broader cultural network. If you want to see a performance, check the museum’s programme for your actual day. An exhibition visit can fit into a Kota Tua outing even when there is no performance scheduled."
+      ]
+    },
+    {
+      "id": "heritage-4",
+      "title": "Monas and the civic geography of independence",
+      "text": "Make Merdeka Square a separate stop after the old town. At its centre, the National Monument, known as Monas, commemorates independence. Begin outside if you want to understand its place within the city. The size of the square and the way people approach the monument from different directions are part of the experience. The site also gives you a way to move from the colonial setting of the first day to questions about how an independent state chose to represent itself.",
+      "more": [
+        "Check independently which parts of the monument you can visit and whether viewing, admission or lift arrangements matter for your group. On a hot afternoon, allow enough time to cross the square comfortably. A short visit can focus on the setting and the view from ground level. A longer one can include the history displays or observation areas if access is available."
+      ]
+    },
+    {
+      "id": "heritage-5",
+      "title": "Istiqlal Mosque and Jakarta Cathedral",
+      "text": "Istiqlal Mosque and Jakarta Cathedral stand across from each other near Monas. The relationship is especially apparent from the street. Stand where you can see both approaches, then compare the public space around the mosque with the cathedral frontage. This is a compact second outing after the monument, with a distinct subject from the civic history of the square.",
+      "more": [
+        "Both buildings are places of worship. Treat a visit inside as subject to local guidance about timings, dress and photography. Visitors interested in objects and institutional history can look up the small cathedral museum and check its separate hours. Even an exterior walk can be rewarding if you give attention to how the buildings fit their streets. Save an alternative stop for the day if worship or an event limits entry."
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "title": "Menteng and the architecture of the residential city",
+      "text": "Menteng presents a later phase of Jakarta’s urban history. Use Taman Suropati as a place to pause and consider the relationship between a park and the buildings around it. Streets laid out as part of a residential district give a different account of how the city expanded from the one told by the commercial waterfront. The hotel now called The Hermitage occupies a building Marriott describes as a 1920s Art Deco property. Its presence helps place that period in a landscape people still use.",
+      "more": [
+        "If your schedule is tight, visit Menteng on the same day as your central Jakarta stops. Give Kota Tua and the harbour a different day. Compare addresses by the journeys you will actually make, especially if you are choosing a hotel for several early starts or evening returns."
+      ],
       "photo": {
         "file": "history-jakarta-2.jpg",
         "w": 960,
@@ -89,6 +149,14 @@
         "caption": "Taman Suropati in Menteng, Jakarta",
         "alt": "Taman Suropati in Menteng, Jakarta"
       }
+    },
+    {
+      "id": "heritage-7",
+      "title": "Betawi culture by the water at Setu Babakan",
+      "text": "Setu Babakan, in southern Jakarta, offers a separate outing shaped around Betawi culture. The city’s tourism office describes a lakeside setting with traditional houses, cultural events and places to try local foods. Spend time with the buildings and any exhibitions first. Then try a snack such as kue rangi and pay attention to what ingredients and cooking methods the vendor uses. This helps connect the displays with a living practice rather than assuming a meal and a museum address are interchangeable ways of learning.",
+      "more": [
+        "Allow enough time for the trip south and confirm whether any cultural performance is on your visit date. Give Setu Babakan part of a dedicated day if the goal is to walk, eat and see what is open. A central stay makes the national monument and Menteng easier to group, while a base near the old town is better suited to repeated visits to the museums around Fatahillah Square."
+      ]
     }
   ],
   "explore": [
@@ -99,18 +167,57 @@
     [
       "Menteng",
       "Twentieth-century buildings"
+    ],
+    [
+      "Gambir",
+      "Monas, Istiqlal Mosque and Jakarta Cathedral"
+    ],
+    [
+      "South Jakarta",
+      "Setu Babakan Betawi Cultural Village"
     ]
   ],
   "editorialLinks": [
     {
-      "section": "chapter-0",
-      "label": "Explore the Fatahillah Museum in the former Batavia city hall",
-      "url": "https://www.indonesia.travel/id/id/destination/java/jakarta/dki-jakarta---fatahilah-museum"
-    },
-    {
       "section": "walk",
       "label": "Compare Jakarta’s trading quarter with Hoi An’s merchant town",
       "url": "/hotels/asia/vn/Hoi%20An.html"
+    },
+    {
+      "section": "chapter-0",
+      "label": "Indonesia Travel · Fatahillah Museum",
+      "url": "https://www.indonesia.travel/id/id/destination/java/jakarta/dki-jakarta---fatahilah-museum"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Jakarta Tourism · Official city guidebook",
+      "url": "https://iffinaindonesia.com/wp-content/uploads/2025/05/THE-OFFICIAL-JAKARTA-TOURISM-GUIDEBOOK-ENGLISH.pdf#page=34"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Indonesia Travel · Wayang traditions and museums",
+      "url": "https://www.indonesia.travel/id/en/travel-ideas/culture/wayang-kulitt"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Indonesia Travel · National Monument",
+      "url": "https://www.indonesia.travel/id/id/destination/java/jakarta/dki-jakarta---national-monument"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Indonesia Travel · Cathedral and Istiqlal Mosque",
+      "url": "https://www.indonesia.travel/gb/en/travel-ideas/pilgrimage/katedral-jakarta"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Marriott · The Hermitage in Menteng",
+      "url": "https://www.marriott.com/en-us/hotels/jkttx-the-hermitage-a-tribute-portfolio-hotel-jakarta/overview/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Jakarta Tourism · Betawi food and Setu Babakan",
+      "url": "https://enjoy.jakarta.go.id/article/kue-rangi-betawi"
     }
-  ]
+  ],
+  "seoTitle": "Jakarta Travel Guide: Kota Tua, Monas and Betawi Heritage"
 }

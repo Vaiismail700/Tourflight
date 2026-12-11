@@ -1,40 +1,150 @@
 {
   "city": "Dortmund",
   "heading": "Dortmund",
-  "historyTitle": "Zeche Zollern and the work behind its Art Nouveau doorway",
-  "focus": "Zeche Zollern and the work behind its Art Nouveau doorway",
-  "summary": "Plan a visit to Dortmund around its heritage sites and select a convenient area to stay.",
+  "historyTitle": "The machine hall and the preservation of Zeche Zollern",
+  "focus": "The machine hall and the preservation of Zeche Zollern",
+  "summary": "Explore Zeche Zollern’s machine hall, Dortmund’s old centre and football heritage, and the former steelworks landscape of Phoenix See.",
   "history": [
-    "Plan a visit to Dortmund around its heritage sites and select a convenient area to stay."
+    "Explore Zeche Zollern’s machine hall, Dortmund’s old centre and football heritage, and the former steelworks landscape of Phoenix See."
   ],
   "chapters": [
     {
+      "id": "feature-1",
+      "title": "Start in the city before going to the colliery",
+      "text": "A central walk around Reinoldikirche gives Dortmund’s history a point of reference before the mines. Look at how the church and the busy streets meet, then continue through the old centre towards the principal shopping streets. A short walk is enough if your afternoon belongs to Zeche Zollern. The sites are in different parts of the city, so treat the transfer as an actual part of the itinerary. Arrive at the colliery with time to follow the museum route before closing. The central walk and the mine present different environments that help explain how a city with an older commercial centre acquired a much wider industrial footprint."
+    },
+    {
       "id": "stay-option-1",
-      "title": "Start outside the engine house",
-      "text": "The colliery was built between 1898 and 1904. The engine house entrance uses stained glass in an Art Nouveau design. See it after taking in the surrounding industrial buildings so the contrast between decoration and the everyday requirements of the works has a setting."
+      "title": "When the buildings and machines were designed together",
+      "text": "Zeche Zollern was developed at the turn of the twentieth century. The machine hall dates to 1902–03, within the period when the colliery complex was taking shape. Stand in the open space before approaching the main entrance. The arrangement of the complex offers a chance to look at several industrial buildings together and think about how a large employer expressed its presence. The hall’s portal and its interior machinery deserve separate attention. The former gives a public face to the complex. The latter helped answer practical questions about raising and lowering loads between the surface and the workings."
+    },
+    {
+      "id": "feature-2",
+      "title": "The mine was a workplace above ground too",
+      "text": "At Zollern, begin with the relationship between the buildings. Try to identify from the museum map where people entered, where machinery was housed and where shafts connected the surface to workings below. The distances matter. A mine required an above-ground network for equipment, movement and supervision. Think about which journeys in that network a worker repeated every day and which were reserved for specialists or managers. The architecture itself can take the story only so far. Use the site interpretation for the places and tasks you cannot see directly, and give yourself time for a discussion afterwards if you are travelling with children."
+    },
+    {
+      "id": "expanded-3",
+      "title": "Read the engineering above the machine",
+      "text": "In the hall, look up to see where steel trusses span the working area and trace the lines back to their supports. Then look down to see how access around the equipment is arranged. The building had to accommodate very large components, which makes scale a part of its engineering story. The coloured glazing of the portal can be compared with this structure on the way out. The hall was intended to have a visible architectural presence as well as to shelter and support equipment."
+    },
+    {
+      "id": "feature-3",
+      "title": "From the shaft to the surface",
+      "text": "On the visitor route, look for the relationship between the hoist and its location within the building. Find the direction of the shaft on the museum plan and consider where loads went when they reached the surface. The hoist makes more sense when you can connect its mechanical movement to tasks performed in more than one part of the colliery. A preserved machine makes more sense when you can imagine the line of movement it once controlled. Then read the interpretation on the campaign to preserve the hall and ask what additional evidence would have disappeared if only individual objects had been kept."
+    },
+    {
+      "id": "expanded-4",
+      "title": "What a coal heritage museum can explain about working life",
+      "text": "After the machinery, see what the exhibitions say about the experiences of mineworkers. Read around one task or object long enough to ask who used it, when it was needed and how it fitted into the working day. It may help to compare information in a label about procedure with a testimony or photograph about individual circumstances. Coal was an economic resource, and earning a living from it created particular working conditions and communities. Those are part of the reason the site has been saved for public visits."
     },
     {
       "id": "stay-option-2",
-      "title": "A building that helped save the site",
-      "text": "The museum associates recognition of the engine house in the 1960s with the survival of the larger complex. Make a second stop at the exhibitions about miners to connect architecture with working life. Compare a central hotel with accommodation closer to your planned museum route, especially for an early or late arrival."
+      "title": "What preservation kept in place",
+      "text": "By the 1960s, the machine hall had become the focus of efforts to recognise industrial architecture as heritage. The survival of the building helped keep the connection between equipment and setting available to later visitors. Today the museum can explain a shift in thinking through the buildings themselves. Leave time for displays about work and working lives elsewhere on the site. These show what the preserved portal can only suggest about the people whose livelihoods were bound up with coal production."
+    },
+    {
+      "id": "expanded-5",
+      "title": "Beer as a second industrial history",
+      "text": "The city’s brewing museum gives scale and machinery a role in the history of a familiar local product. Consider putting it on a separate day if you want to compare production methods across two industries. At Zollern, the central question is how material was brought out of the ground. In the brewing collection, look for the steps that turned ingredients into something people could buy and drink. Current exhibition listings and opening arrangements can help you decide how much of the day to give this second industrial story."
+    },
+    {
+      "id": "feature-4",
+      "title": "Football as a second way to understand the city",
+      "text": "Use the German Football Museum near the central station if you want a perspective on supporters, clubs and the national game. A person arriving by train can build this into a short first or last day. If your trip centres on Borussia Dortmund, check the dates and public access at the stadium independently of the museum. The institutions answer different questions and occupy different locations. Planning for a fixture also means allowing time for a large crowd and changing transport conditions. If you have time for only one indoor attraction after Zollern, decide whether the story you want to pursue next is a local match-day experience or football’s wider history."
+    },
+    {
+      "id": "feature-5",
+      "title": "A former industrial landscape at Phoenix See",
+      "text": "Hörde and Phoenix See make a separate circuit for visitors interested in changes to the Ruhr’s physical landscape. Take time near the lake to see how housing, public spaces and the water now meet. The history of steelmaking is an important reason to visit, and the new shoreline itself is evidence of how extensively the former works area has been altered. Begin with a city or tourism map to place the lake in relation to Hörde. A walk that passes through the district gives more context than seeing the waterfront in isolation. Allow a separate visit from Zollern, especially when travelling with a group that likes a slower pace."
+    },
+    {
+      "id": "feature-6",
+      "title": "Divide a short stay between the centre and one outer district",
+      "text": "With a single full day, make the central walk and Zeche Zollern the main sequence. Check the last entry at the museum and your return connection before you leave. With two days, give Hörde or football a half-day of its own. A room near the main station is practical for early rail arrivals and a visit to the Football Museum. A location near the specific tram or rail line you want may be more useful for an evening event. Compare the address to the stops you will actually use, and check any match-day changes before choosing a route or a time to leave."
     }
   ],
   "editorialLinks": [
     {
       "section": "chapter-0",
+      "label": "Dortmund public transport · Visitor guide",
+      "url": "https://www.bus-und-bahn.de/fileadmin/user_upload/dokumente_2025/dortmund_entdecken/tourismusflyer/tourismusflyer_en_web_neu.pdf"
+    },
+    {
+      "section": "chapter-1",
+      "label": "LWL Museum · Machine hall",
+      "url": "https://zeche-zollern.lwl.org/en/exhibitions/machine-hall/"
+    },
+    {
+      "section": "chapter-2",
       "label": "LWL Museum · Zollern Colliery",
       "url": "https://zeche-zollern.lwl.org/en/"
     },
     {
-      "section": "chapter-1",
+      "section": "chapter-3",
+      "label": "LWL Museum · Machine hall",
+      "url": "https://zeche-zollern.lwl.org/en/exhibitions/machine-hall/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "LWL Museum · Machine hall",
+      "url": "https://zeche-zollern.lwl.org/en/exhibitions/machine-hall/"
+    },
+    {
+      "section": "chapter-5",
       "label": "LWL Museum · Zollern Colliery",
       "url": "https://zeche-zollern.lwl.org/en/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "LWL Museum · Zollern Colliery",
+      "url": "https://zeche-zollern.lwl.org/en/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "City of Dortmund · Museum guide",
+      "url": "https://www.dortmund.de/dortmund/projekte/rathaus/verwaltung/kulturbetriebe/museen/02_2025_me_web.pdf"
+    },
+    {
+      "section": "chapter-8",
+      "label": "German Football Museum · Visitor information",
+      "url": "https://www.fussballmuseum.de/en/visit/prices-information/opening-hours"
+    },
+    {
+      "section": "chapter-9",
+      "label": "City of Dortmund · Phoenix See",
+      "url": "https://www.dortmund.de/themen/freizeit-und-kultur/parks-seen-und-zoo/phoenix-see/"
+    },
+    {
+      "section": "chapter-10",
+      "label": "Dortmund public transport · Visitor guide",
+      "url": "https://www.bus-und-bahn.de/fileadmin/user_upload/dokumente_2025/dortmund_entdecken/tourismusflyer/tourismusflyer_en_web_neu.pdf"
     }
   ],
   "sources": [
     [
       "LWL Museum · Zollern Colliery",
       "https://zeche-zollern.lwl.org/en/"
+    ],
+    [
+      "LWL Museum · Machine hall",
+      "https://zeche-zollern.lwl.org/en/exhibitions/machine-hall/"
+    ],
+    [
+      "Dortmund public transport · Visitor guide",
+      "https://www.bus-und-bahn.de/fileadmin/user_upload/dokumente_2025/dortmund_entdecken/tourismusflyer/tourismusflyer_en_web_neu.pdf"
+    ],
+    [
+      "German Football Museum · Visitor information",
+      "https://www.fussballmuseum.de/en/visit/prices-information/opening-hours"
+    ],
+    [
+      "City of Dortmund · Phoenix See",
+      "https://www.dortmund.de/themen/freizeit-und-kultur/parks-seen-und-zoo/phoenix-see/"
+    ],
+    [
+      "City of Dortmund · Museum guide",
+      "https://www.dortmund.de/dortmund/projekte/rathaus/verwaltung/kulturbetriebe/museen/02_2025_me_web.pdf"
     ]
   ],
   "walk": {
@@ -44,5 +154,19 @@
   "stay": {
     "title": "Comparing rates",
     "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
-  }
+  },
+  "seoTitle": "Dortmund Mining Heritage, Football and Phoenix See",
+  "photo": {
+    "file": "de-dortmund-heritage.jpg",
+    "alt": "The machine hall at Zeche Zollern in Dortmund",
+    "caption": "The machine hall at Zeche Zollern in Dortmund",
+    "w": 1440,
+    "h": 806,
+    "source": "https://commons.wikimedia.org/wiki/File:Zeche_Zollern_Dortmund_-_Maschinenhalle.jpg",
+    "author": "Raimond Spekking",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "CC BY-SA 4.0",
+    "coverOnly": true
+  },
+  "revised": "2026-12-12"
 }

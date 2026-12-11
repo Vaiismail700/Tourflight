@@ -1,36 +1,143 @@
 {
   "city": "Bremerhaven",
   "heading": "Bremerhaven",
-  "focus": "Following the stages of emigration at the old harbour",
-  "historyTitle": "Following the stages of emigration at the old harbour",
-  "seoTitle": "Bremerhaven heritage guide · Following the stages of emigration at the old harbour",
-  "summary": "Following the stages of emigration at the old harbour. Discover the local history and plan where to stay in Bremerhaven.",
+  "focus": "Departing from the harbour and arriving in a new country",
+  "historyTitle": "Departing from the harbour and arriving in a new country",
+  "seoTitle": "Bremerhaven Port History and the German Emigration Center",
+  "summary": "Trace migration through Bremerhaven, visit the harbour museums and plan time for Klimahaus, the Geeste and the fishing district.",
   "history": [
-    "Following the stages of emigration at the old harbour. Discover the local history and plan where to stay in Bremerhaven."
+    "Trace migration through Bremerhaven, visit the harbour museums and plan time for Klimahaus, the Geeste and the fishing district."
   ],
   "sources": [
     [
       "City of Bremerhaven · German Emigration Center",
       "https://www.bremerhaven.de/en/leisure-culture/city-archive/city-districts-history/old-harbor-new-harbor-city-center/german-emigration-center-bremerhaven.51899.html"
+    ],
+    [
+      "German National Tourist Board · Bremerhaven",
+      "https://www.germany.travel/en/cities-culture/bremerhaven.html"
+    ],
+    [
+      "German Emigration Center · Visitor information",
+      "https://dah-bremerhaven.de/en/prices-info/"
+    ],
+    [
+      "City of Bremerhaven · Local history museum",
+      "https://www.bremerhaven.de/de/verwaltung-politik-sicherheit/buergerservice/adressen-oeffnungszeiten/historisches-museum-bremerhaven.22525.html"
     ]
   ],
   "chapters": [
     {
+      "id": "feature-1",
+      "title": "Why Bremen needed a harbour closer to the sea",
+      "text": "Begin with a map of the Weser. Bremen lies upriver, and Bremerhaven’s establishment as a seaport gave it a position closer to the river’s mouth. This geographical relationship explains why the two places are linked and why the waterfront occupies so much of Bremerhaven’s history. On a visit, start around the Old Harbour and New Harbour before looking farther along the shore. Quays, basins and crossings show how much ground a port’s activities can occupy. The modern Havenwelten district brings several museums near these former working spaces, so you can move between a waterfront walk and an exhibition without losing sight of why the museums are here."
+    },
+    {
       "id": "history",
-      "title": "The site and its history",
-      "text": "More than seven million people left Bremerhaven for overseas destinations between 1830 and 1974, according to the city. The German Emigration Center stands at the departure site. Begin on the harbour side to understand the setting for departure, then follow a documented individual story inside. The two perspectives connect the large total with the decisions of particular travellers."
+      "title": "What the port records can tell you",
+      "text": "Bremerhaven’s municipal history records that more than seven million people left the port for overseas destinations between 1830 and 1974. The period extends well beyond the nineteenth-century scenes often associated with Atlantic migration. Give the dates some weight when viewing personal records in the Emigration Center. A journey made before the First World War belongs to a different setting from one undertaken decades later, even if both began from the same city. The records give visitors a way to follow changes in a route that connected decisions made inland with fares, schedules and inspections at the harbour."
+    },
+    {
+      "id": "feature-2",
+      "title": "Give the Emigration Center unhurried time",
+      "text": "At the German Emigration Center, spend time with one individual or family history. Notice what the person could carry, which decisions had to be made before departure and what the surviving documents can actually establish. A passenger record might tell you about a route or departure date, while a letter can offer a view of the people waiting for news. Consider what the museum knows from those sources and what it represents through exhibition design. If you arrive with family research in mind, bring the spellings, dates and places you already have. That preparation helps you distinguish a lead worth recording from a familiar surname that happens to appear in the same city."
+    },
+    {
+      "id": "expanded-3",
+      "title": "The Atlantic crossing and inspection at arrival",
+      "text": "Exhibition scenes set on board and at Ellis Island distinguish the crossing from the arrival. Use the accompanying interpretation to ask which decisions passengers could make themselves at each stage and which were made by officials or operators. As you move, look for the details that distinguish the ship’s compartments, inspection areas and papers. A reconstructed scene is valuable because it draws those daily experiences together, while records let you trace a particular person’s journey across the separate stages."
     },
     {
       "id": "visit",
-      "title": "From the landmark to your itinerary",
-      "text": "The exhibition interprets stages including embarkation, the Atlantic passage and arrival at Ellis Island. Give the museum enough time to follow one complete journey rather than skipping between rooms. For a short break built around the waterfront, compare the walk from a harbour hotel with the connections from a station-area room."
+      "title": "More than one direction of travel",
+      "text": "When you reach the museum’s treatment of arrivals in Germany, consider how the same practical questions change from the other side. Where can a newcomer find work, learn what documents are needed or speak a language familiar to them? The transition between galleries helps make that change of perspective deliberate. Take time to notice how individual testimony is used in these sections. A museum can describe the scale of a movement through figures, but only a particular person’s experience can tell you what changed for a household."
+    },
+    {
+      "id": "expanded-4",
+      "title": "How an exhibition changed as the museum grew",
+      "text": "The museum’s 2012 extension made the immigration side of the story a more substantial part of a modern visit. In the earlier galleries, an individual biography can establish which documents people needed when leaving Europe. Later, consider the ways that a chance to settle, keep in touch or find familiar services mattered when someone arrived in Germany. The periods and experiences vary. Ask which comparisons the museum invites you to make and give yourself time to read the dates attached to the examples."
+    },
+    {
+      "id": "feature-3",
+      "title": "Connect the voyages with the streets around the harbour",
+      "text": "Look again at the location when you leave the museum. The journey out across the ocean was only one leg in a migration that could begin well away from the port. Take a walk that gives you views of the harbour and then turns back toward the town. As you walk, picture the practical steps between arrival and boarding. Travellers needed directions and places to wait, while operators needed to check people and luggage. The museum helps place those stages in individual journeys. The walk gives them a physical setting, including the short distances across which people, goods and information had to move before a ship departed."
+    },
+    {
+      "id": "feature-4",
+      "title": "Compare shipbuilding, navigation and the waterfront",
+      "text": "The German Maritime Museum gives a second window onto the port. Use it to ask how the design of a vessel reflects the job it had to do. In a display, look at the space for cargo, the position of working areas and the way people moved between levels. Then look from the quay at the vessels you can see there and ask the same questions, keeping in mind that a maritime collection can span technologies and periods beyond Bremerhaven. Check the museum’s current exhibition and vessel access before setting out. Harbour and outdoor displays can have different arrangements from indoor galleries, so the order of your visit may depend on what is available."
+    },
+    {
+      "id": "feature-5",
+      "title": "See how the city interprets the world beyond the port",
+      "text": "At Klimahaus, the theme is the variety of climates and lives encountered along a route around the eighth meridian east. It is a different way to think about connections beyond the city. Try pairing it with an outdoor walk when you have an entire day, or give it the second morning if migration history is your main interest. A family can choose a small set of questions, such as how people adapt buildings or work to a climate, then discuss the answers after the visit. Keeping the itinerary to one major indoor venue in each half-day leaves room for a meal and the short journeys between attractions."
+    },
+    {
+      "id": "expanded-5",
+      "title": "A different historical collection on the Geeste",
+      "text": "The Historisches Museum Bremerhaven has a location on the Geeste. It is a useful extra stop for a town-and-port perspective if you are staying beyond the flagship attractions. Begin by seeing where the site sits on the river, then check the collections currently available for local history. A separate outing on the Geeste is an easy way to widen a trip otherwise spent around the Old and New Harbours and gives you a change of scenery on the way to an indoor visit."
+    },
+    {
+      "id": "feature-6",
+      "title": "Decide between the central harbours and the fishing district",
+      "text": "A central room near Havenwelten makes sense if most of your plans involve the Emigration Center, Klimahaus and the maritime collections. If the fishing harbour and a meal there are part of your plans, check the connection to the district before treating it as another stop on the same waterfront stroll. Rail travellers should compare the transfer from Bremerhaven’s main station to the precise hotel address. If you have a full weekend, put the personal histories of migration on one day and the maritime or fishing heritage on the other. That spacing gives each topic time and makes it easier to adapt when weather shapes what you can do outdoors."
     }
   ],
   "editorialLinks": [
     {
       "section": "chapter-0",
+      "label": "German National Tourist Board · Bremerhaven",
+      "url": "https://www.germany.travel/en/cities-culture/bremerhaven.html"
+    },
+    {
+      "section": "chapter-1",
       "label": "City of Bremerhaven · German Emigration Center",
       "url": "https://www.bremerhaven.de/en/leisure-culture/city-archive/city-districts-history/old-harbor-new-harbor-city-center/german-emigration-center-bremerhaven.51899.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "City of Bremerhaven · German Emigration Center",
+      "url": "https://www.bremerhaven.de/en/leisure-culture/city-archive/city-districts-history/old-harbor-new-harbor-city-center/german-emigration-center-bremerhaven.51899.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "City of Bremerhaven · German Emigration Center",
+      "url": "https://www.bremerhaven.de/en/leisure-culture/city-archive/city-districts-history/old-harbor-new-harbor-city-center/german-emigration-center-bremerhaven.51899.html"
+    },
+    {
+      "section": "chapter-4",
+      "label": "City of Bremerhaven · German Emigration Center",
+      "url": "https://www.bremerhaven.de/en/leisure-culture/city-archive/city-districts-history/old-harbor-new-harbor-city-center/german-emigration-center-bremerhaven.51899.html"
+    },
+    {
+      "section": "chapter-5",
+      "label": "City of Bremerhaven · German Emigration Center",
+      "url": "https://www.bremerhaven.de/en/leisure-culture/city-archive/city-districts-history/old-harbor-new-harbor-city-center/german-emigration-center-bremerhaven.51899.html"
+    },
+    {
+      "section": "chapter-6",
+      "label": "City of Bremerhaven · German Emigration Center",
+      "url": "https://www.bremerhaven.de/en/leisure-culture/city-archive/city-districts-history/old-harbor-new-harbor-city-center/german-emigration-center-bremerhaven.51899.html"
+    },
+    {
+      "section": "chapter-7",
+      "label": "German National Tourist Board · Bremerhaven",
+      "url": "https://www.germany.travel/en/cities-culture/bremerhaven.html"
+    },
+    {
+      "section": "chapter-8",
+      "label": "German National Tourist Board · Bremerhaven",
+      "url": "https://www.germany.travel/en/cities-culture/bremerhaven.html"
+    },
+    {
+      "section": "chapter-9",
+      "label": "City of Bremerhaven · Local history museum",
+      "url": "https://www.bremerhaven.de/de/verwaltung-politik-sicherheit/buergerservice/adressen-oeffnungszeiten/historisches-museum-bremerhaven.22525.html"
+    },
+    {
+      "section": "chapter-10",
+      "label": "German National Tourist Board · Bremerhaven",
+      "url": "https://www.germany.travel/en/cities-culture/bremerhaven.html"
     }
   ],
   "walk": {
@@ -40,5 +147,18 @@
   "stay": {
     "title": "Compare accommodation",
     "text": "Check the exact address, check-in time and cancellation terms before booking."
-  }
+  },
+  "photo": {
+    "file": "de-bremerhaven-heritage.jpg",
+    "alt": "The German Emigration Center in Bremerhaven",
+    "caption": "The German Emigration Center in Bremerhaven",
+    "w": 1440,
+    "h": 1034,
+    "source": "https://commons.wikimedia.org/wiki/File:Deutsches_Auswandererhaus_Bremerhaven.jpg",
+    "author": "Stahlkocher",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "license": "CC BY-SA 3.0",
+    "coverOnly": true
+  },
+  "revised": "2026-12-12"
 }

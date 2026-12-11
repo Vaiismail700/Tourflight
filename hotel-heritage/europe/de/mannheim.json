@@ -12,6 +12,10 @@
     [
       "Mannheim Baroque Palace · Palace history",
       "https://www.schloss-mannheim.de/en/visitor-experience/palace"
+    ],
+    [
+      "Mannheim Baroque Palace · Building history",
+      "https://www.schloss-mannheim.de/en/visitor-experience/palace"
     ]
   ],
   "chapters": [
@@ -24,12 +28,42 @@
       "id": "visit",
       "title": "From the landmark to your itinerary",
       "text": "Once you have seen the courtyard, use the museum visit to compare rooms made for receiving visitors with the exterior built to impress arrivals. Check which route includes the rooms you want. For a rail trip, compare the walk from the main station with the route from a planned hotel, particularly if carrying luggage."
+    },
+    {
+      "id": "detail-1",
+      "title": "A fortress preceded the electoral residence",
+      "text": "The palace history traces the site to Friedrichsburg, the fortress founded by Prince-Elector Friedrich IV in 1606. A palace at the earlier site was destroyed during the Nine Years’ War. The Baroque project begun by Carl Philipp therefore belongs to a later phase. Put the dates in order before trying to interpret the present building: they describe institutions and structures that occupied the ground at different times."
+    },
+    {
+      "id": "detail-2",
+      "title": "How to see the ceremonial scale",
+      "text": "The palace’s display frontage extends some 440 metres. You can understand its length by walking across the courtyard and changing your angle instead of photographing the building from a single point. Notice how arriving from the city differs from standing between the wings. The long frontage gives the court a public face, while the enclosed approach directs attention to selected entrances and parts of the residence."
+    },
+    {
+      "id": "detail-3",
+      "title": "Allow time for the rooms as well as the exterior",
+      "text": "Use the operator’s list of rooms to decide which route suits you. If the interior is the main reason for the trip, schedule it first and keep the courtyard visit flexible. Railway travellers can compare an address around the main station with one closer to their other appointments. Before booking, map the specific entrance you will use and the evening route back to the hotel."
     }
   ],
   "editorialLinks": [
     {
       "section": "chapter-0",
       "label": "Mannheim Baroque Palace · Palace history",
+      "url": "https://www.schloss-mannheim.de/en/visitor-experience/palace"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Mannheim Baroque Palace · Building history",
+      "url": "https://www.schloss-mannheim.de/en/visitor-experience/palace"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Mannheim Baroque Palace · Building history",
+      "url": "https://www.schloss-mannheim.de/en/visitor-experience/palace"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Mannheim Baroque Palace · Building history",
       "url": "https://www.schloss-mannheim.de/en/visitor-experience/palace"
     }
   ],

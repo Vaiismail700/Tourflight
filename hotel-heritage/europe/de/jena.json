@@ -17,6 +17,26 @@
       "id": "stay-option-2",
       "title": "Put the workshop in a university town",
       "text": "Jena’s university attracted scholars and helped make the town an intellectual centre. Walk the central streets and consider the proximity of teaching and workshop activity. If the trip is tied to a university department or business address, choose accommodation using that specific destination."
+    },
+    {
+      "id": "detailed-2",
+      "title": "What changed when a workshop met a university",
+      "text": "Carl Zeiss began working from Neugasse 7 in 1846. The address is a useful reminder of the modest scale at which the business started. The university’s account links the subsequent growth of optics in Jena with Zeiss, physicist Ernst Abbe and glass specialist Otto Schott. Read them through the work each contributed. A workshop could learn from making and testing instruments, while research and the development of optical glass opened up other ways to improve them."
+    },
+    {
+      "id": "detailed-3",
+      "title": "From a sharper image to a repeatable design",
+      "text": "Abbe’s work addressed how lenses form images and how optical imperfections affect the result. In a museum display, look through the lens of that practical problem: what could the instrument show reliably, and what would prevent it from showing more? Improving a single instrument is one achievement. Developing a design that can be built and used repeatedly gives the research a much wider role. The collaboration among theory, manufacturing and materials explains why Jena’s contribution extends beyond the story of a famous brand."
+    },
+    {
+      "id": "detailed-4",
+      "title": "Keep the academic and industrial histories together",
+      "text": "The university was already part of Jena’s identity before the optical workshop opened. Make time for a central walk before looking for exhibitions about research or industry. Use the early workshop address as a marker in the story, and consult current visitor information before assuming a historical address is itself a museum. If a science venue is closed or being redeveloped, the university’s published history can still connect the streets to the later work that took place in laboratories and factories."
+    },
+    {
+      "id": "detailed-5",
+      "title": "How to choose an overnight base",
+      "text": "For a visit focused on science history, locate the particular exhibition or institution first. If attending a university event, obtain the building address before booking accommodation, since the name of the university alone does not identify the daily route. Give yourself one block of time for the historic streets and another for an exhibition or appointment. Check which rail station your service uses and compare the real journey from it to the accommodation."
     }
   ],
   "editorialLinks": [
@@ -29,12 +49,36 @@
       "section": "chapter-1",
       "label": "ZEISS · History of the Jena locations",
       "url": "https://www.zeiss.com/corporate/en/about-zeiss/past/history/locations.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Friedrich Schiller University Jena · History of photonics",
+      "url": "https://www.acp.uni-jena.de/1782/jena-s-history-of-photonics"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Friedrich Schiller University Jena · History of photonics",
+      "url": "https://www.acp.uni-jena.de/1782/jena-s-history-of-photonics"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Friedrich Schiller University Jena · History of photonics",
+      "url": "https://www.acp.uni-jena.de/1782/jena-s-history-of-photonics"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Friedrich Schiller University Jena · History of photonics",
+      "url": "https://www.acp.uni-jena.de/1782/jena-s-history-of-photonics"
     }
   ],
   "sources": [
     [
       "ZEISS · History of the Jena locations",
       "https://www.zeiss.com/corporate/en/about-zeiss/past/history/locations.html"
+    ],
+    [
+      "Friedrich Schiller University Jena · History of photonics",
+      "https://www.acp.uni-jena.de/1782/jena-s-history-of-photonics"
     ]
   ],
   "walk": {

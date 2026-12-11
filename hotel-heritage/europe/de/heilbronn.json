@@ -12,6 +12,10 @@
     [
       "City of Heilbronn · experimenta",
       "https://www.heilbronn.de/bildung/lebenslanges-lernen/experimenta.html"
+    ],
+    [
+      "Heilbronn City Archive · Kilianskirche",
+      "https://stadtarchiv.heilbronn.de/stadtgeschichte/geschichte-a-z/k/kilianskirche.html?tx_contrast=1"
     ]
   ],
   "chapters": [
@@ -24,6 +28,21 @@
       "id": "visit",
       "title": "From the landmark to your itinerary",
       "text": "Choose the activities that suit your group before booking, particularly if visiting with children who may want longer at individual exhibits. Allow a separate outdoor walk so the visit is not limited to the galleries. When choosing a hotel, check the actual pedestrian route to the science centre from your accommodation."
+    },
+    {
+      "id": "detail-1",
+      "title": "A tower with its own building history",
+      "text": "Hans Schweiner built the tower of St Kilian’s Church between 1507 and 1529. The city archive distinguishes that early Renaissance work from an earlier Romanesque predecessor and later medieval development of the church. Look at the tower before entering the surrounding streets. Its distinctive design helps visitors see how a church could acquire a new public profile well after the earliest building on the site."
+    },
+    {
+      "id": "detail-2",
+      "title": "A second architectural stop at experimenta",
+      "text": "Set the church beside the buildings of experimenta, where a historic storehouse and a modern science centre stand together. Give each exterior its own time before comparing it with the other. At the church the question is how a fresh element joined a long building history. At the science centre the question is how an older building can be reused alongside a new one."
+    },
+    {
+      "id": "detail-3",
+      "title": "Build the itinerary around your group",
+      "text": "If the interactive galleries are the main attraction, choose a museum slot that leaves time to walk to the church before or afterwards. With children, a short outdoor break can be more useful than a second long interior visit. Compare hotel locations by the real walk to both stops as well as to your transport, and check church entry around services."
     }
   ],
   "editorialLinks": [
@@ -31,6 +50,21 @@
       "section": "chapter-0",
       "label": "City of Heilbronn · experimenta",
       "url": "https://www.heilbronn.de/bildung/lebenslanges-lernen/experimenta.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Heilbronn City Archive · Kilianskirche",
+      "url": "https://stadtarchiv.heilbronn.de/stadtgeschichte/geschichte-a-z/k/kilianskirche.html?tx_contrast=1"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Heilbronn City Archive · Kilianskirche",
+      "url": "https://stadtarchiv.heilbronn.de/stadtgeschichte/geschichte-a-z/k/kilianskirche.html?tx_contrast=1"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Heilbronn City Archive · Kilianskirche",
+      "url": "https://stadtarchiv.heilbronn.de/stadtgeschichte/geschichte-a-z/k/kilianskirche.html?tx_contrast=1"
     }
   ],
   "walk": {

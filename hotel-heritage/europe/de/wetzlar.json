@@ -12,6 +12,10 @@
     [
       "City of Wetzlar · Lottehof and Lottehaus",
       "https://wetzlar.de/tourismus/entdecken-und-erleben/sehenswertes-in-wetzlar/altstadt-und-dom/lottestrasse-8-10.php"
+    ],
+    [
+      "City of Wetzlar · Former Imperial Chamber of Justice",
+      "https://www.wetzlar.de/microsite/en/Discovering/seat-imperial-chamber-court.php"
     ]
   ],
   "chapters": [
@@ -24,6 +28,21 @@
       "id": "visit",
       "title": "From the landmark to your itinerary",
       "text": "The Lottehaus has commemorated that encounter since 1922, and the town museum occupies the former main building. Check which exhibitions are open before planning the two stops together. An old-town hotel suits a short literary walk, while a station-area stay may work better when you have a tight travel connection."
+    },
+    {
+      "id": "detail-1",
+      "title": "The imperial court at another old-town address",
+      "text": "The former town hall became the seat of the Imperial Chamber of Justice in 1690. The building was subsequently used as the court’s registry from 1756 until dissolution in 1806. Take in the exterior and its emblem before going back towards the Lottehof. The former court adds a legal and administrative history that is easy to overlook on a walk focused on Goethe alone."
+    },
+    {
+      "id": "detail-2",
+      "title": "Read the literary setting through the lived town",
+      "text": "Charlotte Buff’s encounter with Goethe in 1772 is best approached through the people and places described in the Lottehaus. The surrounding courtyard had a much older institutional history. Once you have seen it, walk through the old streets towards the former court building. Rather than treating the whole centre as a literary exhibit, use the two sites to see how people, institutions and later commemoration occupied neighbouring ground."
+    },
+    {
+      "id": "detail-3",
+      "title": "Allow a pause between museums",
+      "text": "Begin with the Lottehof if the literary history is your priority. Check current access to the house and the town museum separately. After the indoor visit, give the former court address an exterior stop. If travelling onwards by rail, decide whether a hotel near the old centre is worth the extra transfer with luggage, especially when you have an early departure."
     }
   ],
   "editorialLinks": [
@@ -31,6 +50,21 @@
       "section": "chapter-0",
       "label": "City of Wetzlar · Lottehof and Lottehaus",
       "url": "https://wetzlar.de/tourismus/entdecken-und-erleben/sehenswertes-in-wetzlar/altstadt-und-dom/lottestrasse-8-10.php"
+    },
+    {
+      "section": "chapter-2",
+      "label": "City of Wetzlar · Former Imperial Chamber of Justice",
+      "url": "https://www.wetzlar.de/microsite/en/Discovering/seat-imperial-chamber-court.php"
+    },
+    {
+      "section": "chapter-3",
+      "label": "City of Wetzlar · Former Imperial Chamber of Justice",
+      "url": "https://www.wetzlar.de/microsite/en/Discovering/seat-imperial-chamber-court.php"
+    },
+    {
+      "section": "chapter-4",
+      "label": "City of Wetzlar · Former Imperial Chamber of Justice",
+      "url": "https://www.wetzlar.de/microsite/en/Discovering/seat-imperial-chamber-court.php"
     }
   ],
   "walk": {

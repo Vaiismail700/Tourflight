@@ -17,6 +17,26 @@
       "id": "stay-option-2",
       "title": "Read the site before leaving the district",
       "text": "Give the former industrial grounds a separate visit from central Essen. Look for the relationships between production buildings and the streets of the surrounding district. For a trip that combines the site with rail journeys elsewhere, compare door-to-door travel from central Essen with a hotel nearer Zollverein."
+    },
+    {
+      "id": "detailed-2",
+      "title": "A mine concentrated around a new shaft",
+      "text": "Coal extraction at Zollverein spanned 1847 to 1986. Shaft XII opened in 1932 and concentrated work that had previously taken place across separate facilities. Walk far enough from the headframe to see adjacent buildings with it. Its significance extends beyond the tower used as a landmark: the arrangement of buildings shows how a large operation organised activity above ground. Try following the route of coal on the site plan to see why concentrating hoisting at one point changed the way the site worked."
+    },
+    {
+      "id": "detailed-3",
+      "title": "Read the architecture through the work",
+      "text": "Architects Fritz Schupp and Martin Kremmer designed Shaft XII in the style of New Objectivity. The repeated shapes and clear arrangement give the complex a visual order tied to its purpose. Start by identifying which parts housed moving equipment and where the surface processes took place. Then return to the architecture. That order makes it easier to understand why the design is discussed as both industrial engineering and modern architecture. A guided tour can help where building functions are hard to infer from the outside."
+    },
+    {
+      "id": "detailed-4",
+      "title": "The coking plant was a later addition",
+      "text": "Built between 1957 and 1961 to the west of Shaft XII, the coking plant belonged to a later phase of the complex. It is worth treating the walk to it as part of the visit. Coal extraction brought material to the surface; coking processed coal for use as fuel in industry. Seeing the two areas separately makes their locations and purposes clearer. The coal mine closed in December 1986. Keep that closure date distinct from the history of the coking plant and from the preservation of the site as a whole."
+    },
+    {
+      "id": "detailed-5",
+      "title": "Plan the visit as a district, not a single exhibit",
+      "text": "For a short visit, give Shaft XII and its surrounding buildings most of your time. For a longer visit, add a separate stretch for the coking plant and choose one indoor exhibition or guided route. Use the estate map to locate entrances, especially when booking a timed visit. If you are based near Essen’s main station, check the return trip after the exhibitions close. A hotel closer to the industrial site is most useful when Zollverein is the main reason for your stay."
     }
   ],
   "editorialLinks": [
@@ -29,12 +49,36 @@
       "section": "chapter-1",
       "label": "UNESCO · Zollverein nomination dossier",
       "url": "https://whc.unesco.org/uploads/nominations/975.pdf#page=46"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Zollverein Foundation · Industrial monument and chronology",
+      "url": "https://www.zollverein.de/app/uploads/2026/02/260110_Basic_Press_Release_Summary.pdf#page=2"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Zollverein Foundation · Industrial monument and chronology",
+      "url": "https://www.zollverein.de/app/uploads/2026/02/260110_Basic_Press_Release_Summary.pdf#page=2"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Zollverein Foundation · Industrial monument and chronology",
+      "url": "https://www.zollverein.de/app/uploads/2026/02/260110_Basic_Press_Release_Summary.pdf#page=2"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Zollverein Foundation · Industrial monument and chronology",
+      "url": "https://www.zollverein.de/app/uploads/2026/02/260110_Basic_Press_Release_Summary.pdf#page=2"
     }
   ],
   "sources": [
     [
       "UNESCO · Zollverein nomination dossier",
       "https://whc.unesco.org/uploads/nominations/975.pdf#page=46"
+    ],
+    [
+      "Zollverein Foundation · Industrial monument and chronology",
+      "https://www.zollverein.de/app/uploads/2026/02/260110_Basic_Press_Release_Summary.pdf#page=2"
     ]
   ],
   "walk": {

@@ -12,6 +12,10 @@
     [
       "City of Krefeld · Discover Linn",
       "https://www.krefeld.de/C1257CBD001F275F/files/kr_stadtteil-linn2018_rz_web.pdf/%24file/kr_stadtteil-linn2018_rz_web.pdf?OpenElement="
+    ],
+    [
+      "Museum Burg Linn · Castle, hunting lodge and archaeology",
+      "https://www.museumburglinn.de/"
     ]
   ],
   "chapters": [
@@ -24,6 +28,21 @@
       "id": "visit",
       "title": "From the landmark to your itinerary",
       "text": "Continue on foot to Burg Linn, where the moat and the buildings around the castle offer a second way to read the district. The cobbled lanes connect the market and castle, so allow time for the walk. Compare a hotel convenient to Linn with one in central Krefeld if your plans also involve the main railway station."
+    },
+    {
+      "id": "detail-1",
+      "title": "Beyond the moat at Burg Linn",
+      "text": "The museum group contains a medieval castle, a Baroque hunting lodge and an archaeological museum. On arrival, take in the relationship between the castle and the open ground around it. Then give the hunting lodge a separate look. It belongs to another period and use. This sequence helps you distinguish changes in the site from the broader archaeological history of the Lower Rhine represented in the museum."
+    },
+    {
+      "id": "detail-2",
+      "title": "Choose what to see indoors",
+      "text": "The textile collections and the Burg Linn complex give a visitor two different kinds of material to study. At the textile museum, attention can go to weave, construction and wear. At the castle complex, the buildings and the archaeological objects reward different questions. Decide which display you want to spend longer with and use Andreasmarkt for a break between visits. Check both programmes before setting out."
+    },
+    {
+      "id": "detail-3",
+      "title": "Plan by district rather than city name",
+      "text": "Linn is the focus of this itinerary. If your other plans are in central Krefeld, map the journeys separately before reserving a hotel. For an afternoon in Linn, allow time for the old-town lanes and paths around the castle. Cobblestones can make a short route slower with luggage or a pushchair, so judge the visit by the actual approaches rather than the distance between map pins."
     }
   ],
   "editorialLinks": [
@@ -31,6 +50,21 @@
       "section": "chapter-0",
       "label": "City of Krefeld · Discover Linn",
       "url": "https://www.krefeld.de/C1257CBD001F275F/files/kr_stadtteil-linn2018_rz_web.pdf/%24file/kr_stadtteil-linn2018_rz_web.pdf?OpenElement="
+    },
+    {
+      "section": "chapter-2",
+      "label": "Museum Burg Linn · Castle, hunting lodge and archaeology",
+      "url": "https://www.museumburglinn.de/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Museum Burg Linn · Castle, hunting lodge and archaeology",
+      "url": "https://www.museumburglinn.de/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Museum Burg Linn · Castle, hunting lodge and archaeology",
+      "url": "https://www.museumburglinn.de/"
     }
   ],
   "walk": {

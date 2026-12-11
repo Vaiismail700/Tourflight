@@ -17,6 +17,31 @@
       "id": "stay-option-2",
       "title": "Two scenes and two reasons to linger",
       "text": "One Glockenspiel scene depicts the 1568 wedding of Duke Wilhelm V and Renata of Lorraine. Another presents the Coopers’ Dance. Check the city’s programme before arranging a visit around a performance. Compare an old-town room for evening walks with a station-area address if onward rail travel takes priority."
+    },
+    {
+      "id": "detailed-2",
+      "title": "The square has a landmark at ground level too",
+      "text": "After looking up at the Glockenspiel, cross towards the Mariensäule. The column was erected in 1638 in thanksgiving for Munich’s deliverance during the Thirty Years’ War. The gilded Marian figure is visible across the square. Its base rewards a closer view. Approach it from another side after watching the clock performance so you have time to compare the monument with the much larger frontage of the New Town Hall."
+    },
+    {
+      "id": "detailed-3",
+      "title": "Read the stories at the foot of the column",
+      "text": "The bronze figures around the base represent threats that the people of the period recognised: war, famine, plague and religious conflict. The city’s interpretation lets you identify them without guessing from the animals alone. Seeing those small figures after the large gilded statue helps explain how one monument could work as a distant landmark and tell a more detailed story to someone standing close by."
+    },
+    {
+      "id": "detailed-4",
+      "title": "Two public monuments tell different stories",
+      "text": "Set the column beside the two scenes represented by the Glockenspiel. The wedding scene remembers a particular court event in 1568, while the Coopers’ Dance brings a city tradition into the performance. The column expresses religious thanksgiving rather than recreating an episode with moving figures. A visitor can see both within a few minutes, but the different purposes of the monuments deserve time to register independently."
+    },
+    {
+      "id": "detailed-5",
+      "title": "A short city-centre itinerary with room to spare",
+      "text": "Begin with a circuit of Marienplatz before you stop to watch a performance. Move across the square to the column rather than staying in one viewing position throughout. Leave by a different street and give the surrounding old town a second block of time. If the square is busy, split the visits between morning and evening. Check the current performance times with the city rather than assuming the clock is active whenever you arrive."
+    },
+    {
+      "id": "detailed-6",
+      "title": "Choose which entrance you want to walk home to",
+      "text": "An old-town hotel is convenient when you expect to spend several evenings near Marienplatz. A room by the main station suits a trip with substantial day travel by rail. Compare the late walk back to each candidate, and ask how the room faces if street noise matters. If mobility is a concern, check the actual hotel entrance and the station exit you would use. A central address alone cannot tell you how easy those approaches will be."
     }
   ],
   "editorialLinks": [
@@ -29,12 +54,41 @@
       "section": "chapter-1",
       "label": "City of Munich · Marienplatz and the Old Town",
       "url": "https://www.muenchen.de/en/sights/attractions/marienplatz-munichs-old-town"
+    },
+    {
+      "section": "chapter-2",
+      "label": "City of Munich · The Mariensäule and the history of Marienplatz",
+      "url": "https://www.muenchen.de/sehenswuerdigkeiten/bauwerke-und-denkmaeler/mariensaeule"
+    },
+    {
+      "section": "chapter-3",
+      "label": "City of Munich · The Mariensäule and the history of Marienplatz",
+      "url": "https://www.muenchen.de/sehenswuerdigkeiten/bauwerke-und-denkmaeler/mariensaeule"
+    },
+    {
+      "section": "chapter-4",
+      "label": "City of Munich · The Mariensäule and the history of Marienplatz",
+      "url": "https://www.muenchen.de/sehenswuerdigkeiten/bauwerke-und-denkmaeler/mariensaeule"
+    },
+    {
+      "section": "chapter-5",
+      "label": "City of Munich · The Mariensäule and the history of Marienplatz",
+      "url": "https://www.muenchen.de/sehenswuerdigkeiten/bauwerke-und-denkmaeler/mariensaeule"
+    },
+    {
+      "section": "chapter-6",
+      "label": "City of Munich · The Mariensäule and the history of Marienplatz",
+      "url": "https://www.muenchen.de/sehenswuerdigkeiten/bauwerke-und-denkmaeler/mariensaeule"
     }
   ],
   "sources": [
     [
       "City of Munich · Marienplatz and the Old Town",
       "https://www.muenchen.de/en/sights/attractions/marienplatz-munichs-old-town"
+    ],
+    [
+      "City of Munich · The Mariensäule and the history of Marienplatz",
+      "https://www.muenchen.de/sehenswuerdigkeiten/bauwerke-und-denkmaeler/mariensaeule"
     ]
   ],
   "walk": {

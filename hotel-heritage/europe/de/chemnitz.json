@@ -1,36 +1,143 @@
 {
   "city": "Chemnitz",
   "heading": "Chemnitz",
-  "focus": "Industrial design inside a former factory hall",
-  "historyTitle": "Industrial design inside a former factory hall",
-  "seoTitle": "Chemnitz heritage guide · Industrial design inside a former factory hall",
-  "summary": "Industrial design inside a former factory hall. Discover the local history and plan where to stay in Chemnitz.",
+  "focus": "How factory work shaped Chemnitz",
+  "historyTitle": "How factory work shaped Chemnitz",
+  "seoTitle": "Chemnitz Industrial History, Kaßberg and Art Museums",
+  "summary": "Explore Chemnitz from the Red Tower to the Industrial Museum, the former Karl-Marx-Stadt centre, the Kaßberg and Museum Gunzenhauser.",
   "history": [
-    "Industrial design inside a former factory hall. Discover the local history and plan where to stay in Chemnitz."
+    "Explore Chemnitz from the Red Tower to the Industrial Museum, the former Karl-Marx-Stadt centre, the Kaßberg and Museum Gunzenhauser."
   ],
   "sources": [
     [
       "City of Chemnitz · Industrial Museum",
       "https://www.chemnitz.de/en/culture/museums/museums_museums_facilities/industrial_museum_chemnitz"
+    ],
+    [
+      "City of Chemnitz · City history",
+      "https://www.chemnitz.de/en/our-city/history"
+    ],
+    [
+      "Chemnitz Tourism · City sights and museums",
+      "https://www.chemnitz.travel/chemnitz-entdecken/sehenswertes-kultur"
+    ],
+    [
+      "City of Chemnitz · City portrait",
+      "https://www.chemnitz.de/en/our-town/city-portrait"
     ]
   ],
   "chapters": [
     {
       "id": "history",
-      "title": "The site and its history",
-      "text": "The Chemnitz Industrial Museum occupies a hall built in 1907 by Hermann and Alfred Escher in a historic manufacturing district. Take in the hall before choosing an object to study. The building gives the exhibition a sense of scale and lets a visitor think about how much room industrial production needed."
+      "title": "Before and after industrialisation",
+      "text": "The municipality’s history presents industrial growth as a major turning point in Chemnitz. Manufacturing drew the city into wider markets and helped change its physical scale. The old town, the factory district and the residential neighbourhoods consequently make three complementary visits. Begin with a mental map of those areas so the exercise of moving between them forms part of the visit itself. The industrial collection is a way to understand how people worked and what households bought. The city centre and the Kaßberg, with different buildings and street patterns, provide a way to see how a growing city accommodated people and institutions."
+    },
+    {
+      "id": "feature-1",
+      "title": "A Saxon city before the factory boom",
+      "text": "Start the historical walk at the Roter Turm. The brick tower is a visible reminder of the older town and its defences, surrounded today by the very different scale of central Chemnitz. It provides a point of departure for explaining why the Industrial Museum covers changes in the city as well as changes in machines. Head toward the Markt, where the historic town halls give another view of public life before and during the era of industrial growth. Watch how quickly the streets alternate between these older landmarks and much larger buildings. The differences become easier to interpret once you have seen photographs of the city during its expansion."
+    },
+    {
+      "id": "expanded-3",
+      "title": "From hosiery to locomotives",
+      "text": "Chemnitz’s city portrait uses hosiery and locomotives as examples of goods that found markets well beyond Saxony. The industries involved very different scales of assembly and distribution. A piece of hosiery ends up in a wardrobe, while a locomotive has to fit railway tracks and long-established ways of running trains. Compare what a museum label can tell you about the market for one object and the work needed to make the other. That gives you a practical way to understand why several sorts of manufacturing prospered in the same city."
     },
     {
       "id": "visit",
-      "title": "From the landmark to your itinerary",
-      "text": "The museum follows production, consumption and technical change in Saxony. Pick an exhibit and trace how it connects the work of making a product with the people who used it. The museum is on Zwickauer Straße, so plot the trip from your chosen hotel rather than assuming it is on the same walking route as every central attraction."
+      "title": "A factory hall with a precise address",
+      "text": "The museum’s hall on Zwickauer Straße was built by Hermann and Alfred Escher in 1907. Keep that concrete date in view as you look at the building. The museum inside covers a much wider span of Saxon industrial development than any one factory could have witnessed. In that context the hall is both a surviving workplace and a setting for a regional collection. A walk around the public exterior helps put the exhibition into proportion before you read about the industries and people it represents."
+    },
+    {
+      "id": "feature-2",
+      "title": "From manufactured goods to the streets workers knew",
+      "text": "For the industrial part of the visit, take a separate outing to Zwickauer Straße. At the museum, choose related objects from different stages of manufacturing and see what the labels tell you about their users. A production tool raises questions about the skill and conditions of the person on the factory floor. An advertisement or finished item connects the factory to a wider market. Afterwards, take time to look at the building from the street again. Its scale became possible because a company could organise the movement of raw materials, parts and people. It is an architectural counterpart to the systems you have just seen inside."
+    },
+    {
+      "id": "expanded-4",
+      "title": "What objects can tell you about consumption",
+      "text": "The Industrial Museum uses the history of consumption to give context to production. After looking at something designed to last, choose an item or an example of packaging associated with frequent purchases. Consider what the two kinds of object suggest about materials, price and the people expected to use them. The exercise works even if the objects represent different eras. Look for links between new production techniques and new expectations about how goods would be made available to households."
+    },
+    {
+      "id": "feature-3",
+      "title": "Karl-Marx-Stadt and the rebuilding of the centre",
+      "text": "Chemnitz carried the name Karl-Marx-Stadt between 1953 and 1990. The city’s own history sets that period alongside wartime damage and the rebuilding that followed. On Brückenstraße the Karl Marx Monument brings the name and the period into the present-day streetscape. Allow enough space around the monument to take in the composition and the breadth of the street. Then return to the Markt or the Red Tower and compare the scale of the spaces. This is a short walk with a substantial change in the age and purpose of its landmarks, an efficient use of time for anyone curious about how the centre was reworked."
+    },
+    {
+      "id": "feature-4",
+      "title": "Read the façades on the Kaßberg",
+      "text": "The Kaßberg is a separate neighbourhood walk, suited to a morning when you can slow down and look above shopfront level. Its late nineteenth- and early twentieth-century buildings let you see a side of an industrial city beyond the factory and the civic square. Compare a corner house with the row alongside it. Changes in windows, projecting bays and decoration show the attention paid to a residential street. Since these buildings are part of a lived-in district, keep to the public pavement and leave private entrances clear. If your main interest is architecture, pair this walk with the Industrial Museum to cover both workplaces and housing."
+    },
+    {
+      "id": "expanded-5",
+      "title": "Chemnitz after its year as European Capital of Culture",
+      "text": "Chemnitz was a European Capital of Culture in 2025. The city’s description of that year focused attention on local people and on stories that a short visit might miss. One way to use that theme is to make time beyond the major monuments. Choose a neighbourhood street or an exhibition that gives you a second view of a period already represented elsewhere in the itinerary. Check current cultural listings for active venues and exhibitions when planning the trip. The programme for the title year is useful historical context for the city’s cultural development."
+    },
+    {
+      "id": "feature-5",
+      "title": "Give the art museums a separate place in the itinerary",
+      "text": "Museum Gunzenhauser offers a route into the city through modern art. Check the collection programme and current exhibitions when deciding how much time to allow. You can make a useful pairing with the Industrial Museum over two days. Spend one day considering what people produced and how goods circulated, then choose a few paintings the next day and see how the artists represented people, rooms or streets. If you prefer to spend your time on visual culture, the Kunstsammlungen Chemnitz can anchor a longer visit. Look up the specific museum address attached to the exhibition, because the collections operate across more than one venue."
+    },
+    {
+      "id": "feature-6",
+      "title": "Organise a two-day route around three different settings",
+      "text": "Use a morning in the centre for the Red Tower, Markt and Karl Marx Monument, keeping an afternoon for the industrial collection. Put Kaßberg and an art museum on the second day, with time between them to eat and walk. That sequence lets you absorb the distinct periods at a comfortable pace. A hotel near the station suits an early start on the railway. A central room makes it easy to return after dinner or a museum stop. Check the current connections for Zwickauer Straße and the particular Kaßberg streets you plan to walk, especially if you are travelling with children or going on a day with reduced museum hours."
     }
   ],
   "editorialLinks": [
     {
       "section": "chapter-0",
+      "label": "City of Chemnitz · City history",
+      "url": "https://www.chemnitz.de/en/our-city/history"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Chemnitz Tourism · City sights and museums",
+      "url": "https://www.chemnitz.travel/chemnitz-entdecken/sehenswertes-kultur"
+    },
+    {
+      "section": "chapter-2",
+      "label": "City of Chemnitz · City portrait",
+      "url": "https://www.chemnitz.de/en/our-town/city-portrait"
+    },
+    {
+      "section": "chapter-3",
       "label": "City of Chemnitz · Industrial Museum",
       "url": "https://www.chemnitz.de/en/culture/museums/museums_museums_facilities/industrial_museum_chemnitz"
+    },
+    {
+      "section": "chapter-4",
+      "label": "City of Chemnitz · Industrial Museum",
+      "url": "https://www.chemnitz.de/en/culture/museums/museums_museums_facilities/industrial_museum_chemnitz"
+    },
+    {
+      "section": "chapter-5",
+      "label": "City of Chemnitz · Industrial Museum",
+      "url": "https://www.chemnitz.de/en/culture/museums/museums_museums_facilities/industrial_museum_chemnitz"
+    },
+    {
+      "section": "chapter-6",
+      "label": "City of Chemnitz · City history",
+      "url": "https://www.chemnitz.de/en/our-city/history"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Chemnitz Tourism · City sights and museums",
+      "url": "https://www.chemnitz.travel/chemnitz-entdecken/sehenswertes-kultur"
+    },
+    {
+      "section": "chapter-8",
+      "label": "City of Chemnitz · City portrait",
+      "url": "https://www.chemnitz.de/en/our-town/city-portrait"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Chemnitz Tourism · City sights and museums",
+      "url": "https://www.chemnitz.travel/chemnitz-entdecken/sehenswertes-kultur"
+    },
+    {
+      "section": "chapter-10",
+      "label": "Chemnitz Tourism · City sights and museums",
+      "url": "https://www.chemnitz.travel/chemnitz-entdecken/sehenswertes-kultur"
     }
   ],
   "walk": {
@@ -40,5 +147,18 @@
   "stay": {
     "title": "Compare accommodation",
     "text": "Check the exact address, check-in time and cancellation terms before booking."
-  }
+  },
+  "photo": {
+    "file": "de-chemnitz-heritage.jpg",
+    "alt": "The Industrial Museum in Chemnitz",
+    "caption": "The Industrial Museum in Chemnitz",
+    "w": 1440,
+    "h": 1084,
+    "source": "https://commons.wikimedia.org/wiki/File:2-Industriemuseum_Chemnitz.jpg",
+    "author": "Elmschrat",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "license": "CC BY 4.0",
+    "coverOnly": true
+  },
+  "revised": "2026-12-12"
 }

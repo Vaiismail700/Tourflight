@@ -17,6 +17,31 @@
       "id": "stay-option-2",
       "title": "Make room for a second kind of exhibit",
       "text": "Choose a few vehicles and compare them with the documents and objects presented alongside them. A visit centred on design can have a different pace from one following production history. If you also have plans in central Stuttgart, map the journey to the museum separately before choosing accommodation."
+    },
+    {
+      "id": "detailed-2",
+      "title": "Where the manufacturing story begins",
+      "text": "The exhibition starts in 1886 with the Benz Patent Motor Car. Take time to look at the proportions before considering the later cars. The early vehicle can be read in relation to a carriage as well as to the automobile it helped establish. At later exhibits, compare what happened to the space for driver and passengers and the way major components were arranged. A few stops selected in this way make the technical changes easier to retain than a long succession of model names."
+    },
+    {
+      "id": "detailed-3",
+      "title": "Why the museum starts at the top",
+      "text": "The museum opened in 2006 beside the main plant in Untertürkheim. An elevator takes visitors to the upper level, from which the exhibition routes descend through the building. This makes the order of the visit part of the architecture. Take in the exterior before entering, and notice inside how the curved paths give a gradual transition between levels. If you arrive with someone who needs regular rests, check which seats, lifts and shorter routes suit them before relying on the full descent."
+    },
+    {
+      "id": "detailed-4",
+      "title": "A chronology and a collection route",
+      "text": "The city’s visitor description distinguishes a historical route from displays organised around different kinds of vehicles. Take the chronology when your main question is what changed over time. Follow the collection displays when you want to compare vehicles designed for a particular kind of work. Look at where luggage, goods or passengers would go and how those requirements affect a vehicle’s shape. Switching questions during the visit gives commercial and everyday uses room alongside the more conspicuous objects."
+    },
+    {
+      "id": "detailed-5",
+      "title": "Pair the museum with a separate city visit",
+      "text": "Untertürkheim is the specific destination for the museum. Leave enough time to reach it from the address where you are staying. If you also want to see central Stuttgart, give the city centre a separate block instead of squeezing it into the end of a long exhibition visit. Check whether your hotel choice gives you a practical journey in both directions. Travellers primarily visiting the museum can spend longer there, while those attending appointments elsewhere should compare the return trip before booking."
+    },
+    {
+      "id": "detailed-6",
+      "title": "A useful plan for a repeat visit",
+      "text": "If you have seen the headline exhibits before, choose a narrower subject such as the evolution of space for passengers or the visual differences between vehicles made for work and leisure. Make a short list of objects to compare. At the end, return to one representative exhibit and decide what you can now see in it that was hard to notice at the beginning."
     }
   ],
   "editorialLinks": [
@@ -29,11 +54,40 @@
       "section": "chapter-1",
       "label": "City of Stuttgart · Mercedes-Benz Museum",
       "url": "https://www.stuttgart.de/en/tourismus/sehenswuerdigkeiten/mercedes-benz-museum"
+    },
+    {
+      "section": "chapter-2",
+      "label": "City of Stuttgart · Mercedes-Benz Museum and visitor routes",
+      "url": "https://www.stuttgart.de/en/tourismus/sehenswuerdigkeiten/mercedes-benz-museum"
+    },
+    {
+      "section": "chapter-3",
+      "label": "City of Stuttgart · Mercedes-Benz Museum and visitor routes",
+      "url": "https://www.stuttgart.de/en/tourismus/sehenswuerdigkeiten/mercedes-benz-museum"
+    },
+    {
+      "section": "chapter-4",
+      "label": "City of Stuttgart · Mercedes-Benz Museum and visitor routes",
+      "url": "https://www.stuttgart.de/en/tourismus/sehenswuerdigkeiten/mercedes-benz-museum"
+    },
+    {
+      "section": "chapter-5",
+      "label": "City of Stuttgart · Mercedes-Benz Museum and visitor routes",
+      "url": "https://www.stuttgart.de/en/tourismus/sehenswuerdigkeiten/mercedes-benz-museum"
+    },
+    {
+      "section": "chapter-6",
+      "label": "City of Stuttgart · Mercedes-Benz Museum and visitor routes",
+      "url": "https://www.stuttgart.de/en/tourismus/sehenswuerdigkeiten/mercedes-benz-museum"
     }
   ],
   "sources": [
     [
       "City of Stuttgart · Mercedes-Benz Museum",
+      "https://www.stuttgart.de/en/tourismus/sehenswuerdigkeiten/mercedes-benz-museum"
+    ],
+    [
+      "City of Stuttgart · Mercedes-Benz Museum and visitor routes",
       "https://www.stuttgart.de/en/tourismus/sehenswuerdigkeiten/mercedes-benz-museum"
     ]
   ],

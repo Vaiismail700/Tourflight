@@ -17,6 +17,31 @@
       "id": "stay-option-2",
       "title": "Make your hotel choice by station",
       "text": "Find the nearest stop to your hotel and compare it with the stop for the venue you will use. If your plans include the historic Stadthalle, plot its approach separately. Check current operation and accessibility before making the railway the main connection in your itinerary."
+    },
+    {
+      "id": "detailed-2",
+      "title": "The railway opened in stages",
+      "text": "Public operation began on 1 March 1901 between Kluse and the Zoo. The section from the Zoo to Vohwinkel followed in May that year. The extension eastwards to the station now called Oberbarmen opened in June 1903. Put these places on the current map before riding. The dates show how a single line grew through several decisions and construction phases. They also explain why historical accounts can give more than one opening date without referring to different railways."
+    },
+    {
+      "id": "detailed-3",
+      "title": "Start above the water and finish over a street",
+      "text": "Choose a ride that gives you both the river section and the approach to Vohwinkel. Looking down at the river lets you see why an overhead line could make use of space already occupied at ground level. Where it leaves the river, look for what changes in the position of the street, supports and buildings. On a return journey, you can pick one section to watch more closely instead of trying to see all the details on a first crossing."
+    },
+    {
+      "id": "detailed-4",
+      "title": "Vohwinkel as more than a terminus",
+      "text": "The western end has housed the railway depot since the extension reached Vohwinkel in 1901. Make that history the focus of a stop in the district. The end of the line provides a place to consider the work needed to keep a transport system operating beyond the time spent carrying visitors. Use public streets and station areas for your visit. Check the operator’s programme if you are interested in any special access or heritage services."
+    },
+    {
+      "id": "detailed-5",
+      "title": "Break the ride with a stop in Elberfeld",
+      "text": "Use a current city map to choose an exit for central Elberfeld. If the historic Stadthalle is part of your plans, map the ground-level approach from the stop instead of estimating the distance from the railway above. A walk between venues helps make the difference between the line as a visitor attraction and the line as transport for a city. Save a second neighbourhood stop for a longer visit or a return journey."
+    },
+    {
+      "id": "detailed-6",
+      "title": "Stay by the route you will actually use",
+      "text": "Start with the venue where you expect to finish in the evening and work backwards to a room. If your plans stretch across the valley, a hotel near a suspension railway stop may simplify several journeys. Look at station access, the height changes on the way and the alternatives if the train is suspended. Check current services, particularly where a late arrival or an early onward train leaves little time for a change of plans."
     }
   ],
   "editorialLinks": [
@@ -29,12 +54,41 @@
       "section": "chapter-1",
       "label": "Wuppertal Marketing · Schwebebahn city guide",
       "url": "https://www.wuppertal.de/microsite/WMG/touristische-broschueren/WMG_-Schwebebahn-Plan-Cityguide-2025-DE_web-PDF.pdf"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Schwebebahn · History of the suspension railway",
+      "url": "https://schwebebahn.de/en/geschichte-der-schwebebahn"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Schwebebahn · History of the suspension railway",
+      "url": "https://schwebebahn.de/en/geschichte-der-schwebebahn"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Schwebebahn · History of the suspension railway",
+      "url": "https://schwebebahn.de/en/geschichte-der-schwebebahn"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Schwebebahn · History of the suspension railway",
+      "url": "https://schwebebahn.de/en/geschichte-der-schwebebahn"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Schwebebahn · History of the suspension railway",
+      "url": "https://schwebebahn.de/en/geschichte-der-schwebebahn"
     }
   ],
   "sources": [
     [
       "Wuppertal Marketing · Schwebebahn city guide",
       "https://www.wuppertal.de/microsite/WMG/touristische-broschueren/WMG_-Schwebebahn-Plan-Cityguide-2025-DE_web-PDF.pdf"
+    ],
+    [
+      "Schwebebahn · History of the suspension railway",
+      "https://schwebebahn.de/en/geschichte-der-schwebebahn"
     ]
   ],
   "walk": {

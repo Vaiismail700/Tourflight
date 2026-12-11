@@ -1,58 +1,167 @@
 {
   "city": "Medan",
   "heading": "Medan",
-  "historyTitle": "Where to stay for the centre or Kualanamu Airport",
-  "focus": "Where to stay for the centre or Kualanamu Airport",
-  "summary": "Compare a stay near Medan Station with a hotel selected around your plans in the city or a flight from Kualanamu.",
+  "historyTitle": "Deli heritage, Kesawan and where to stay",
+  "focus": "Deli heritage, Kesawan and where to stay",
+  "summary": "Explore Medan’s Deli Sultanate landmarks and Kesawan, then choose where to stay for heritage walks, Medan Station or Kualanamu Airport.",
   "history": [
-    "Compare a stay near Medan Station with a hotel selected around your plans in the city or a flight from Kualanamu."
+    "Explore Medan’s Deli Sultanate landmarks and Kesawan, then choose where to stay for heritage walks, Medan Station or Kualanamu Airport."
   ],
   "chapters": [
     {
-      "id": "stay-option-1",
-      "title": "Medan Station for a rail arrival",
-      "text": "The Kualanamu airport rail link connects with Medan Station. If you plan to arrive on that train, look at the actual street route from its exit to your hotel. A short distance on a map may still mean a busy crossing with luggage. If you want a central stay, map the station, your hotel and your first stop together before choosing a room."
+      "id": "heritage-1",
+      "title": "Medan, the Deli Sultanate and the tobacco trade",
+      "text": "Medan’s transformation into a commercial centre is visible in two groups of buildings. Maimun Palace and the Grand Mosque reflect the position of the Malay rulers of Deli. In Kesawan, former commercial premises and the townhouse of a prominent Chinese businessman tell a different part of the story. Start with one district and then visit the other. Seeing both helps explain how several communities made a city whose growth was closely connected with trade in East Sumatra.",
+      "more": [
+        "The Medan tourism department identifies the establishment of Jacob Nienhuys’s tobacco plantation in 1863 as a turning point. Plantations grew alongside transport infrastructure reaching towards the port at Belawan. The city’s importance came from organising the movement of a crop as well as growing it. When you look at a palace, merchant’s house or station, ask whose decisions were made there and who did the work that made trade possible. The buildings that survived show certain parts of this system in more detail than others."
+      ]
     },
     {
-      "id": "stay-option-2",
-      "title": "Choose a city hotel around your itinerary",
-      "text": "For a stay mainly in Medan, compare addresses around the station and Merdeka Square with ones nearer your meetings or evening plans. Ask where a car can pick you up and check whether the room faces a busy road. The useful comparison is the door-to-door trip you will make repeatedly, including your return after dinner."
+      "id": "heritage-2",
+      "title": "Read the façade and reception rooms of Maimun Palace",
+      "text": "Construction of Maimun Palace began in 1888 under Sultan Ma’mun Al Rasyid, and the palace was inaugurated in 1891. On Jalan Brigadir Jenderal Katamso, begin with the view across the grounds. Look for the shape of the roofs, the repetition of openings and the effect of the yellow façade. The national tourism board identifies Malay, Indian, Middle Eastern and European influences in the design. Approach that mix through the details you can see, from carved ornament to the proportions of doors and windows.",
+      "more": [
+        "Inside the visitor area, give the reception space a moment before looking at individual objects. The throne, furnishings and family photographs provide clues about how the court presented itself. Think about where a visitor would have stood and what that person could see. The palace remains associated with the sultan’s descendants, so follow local instructions about access and photography. Leave time to look back at the building after your visit, when the arrangement of its public rooms makes more sense in relation to its exterior."
+      ]
+    },
+    {
+      "id": "heritage-3",
+      "title": "Give the Grand Mosque its own visit",
+      "text": "The Grand Mosque, also called Masjid Raya Al-Mashun, makes a natural second stop in the palace district. Medan’s tourism department dates its construction to 1906–1909. A view from the outside gives you a sense of the domes and the arrangement of the entrance before you work out where visitors may go. This is an active place of worship. Ask about visitor access on arrival, dress appropriately and allow congregants space, particularly around prayer.",
+      "more": [
+        "Pairing the buildings makes it easier to distinguish two ways in which the Deli court expressed its authority. The palace includes rooms for formal reception and the presentation of family history. The mosque has its own relationship to a congregation and to the rhythm of daily worship. If your timing only permits an exterior view, stand in a lawful public area and observe how the building’s outline changes as you approach from the street."
+      ]
+    },
+    {
+      "id": "heritage-4",
+      "title": "What Tjong A Fie’s house adds to the Kesawan walk",
+      "text": "On Jalan Ahmad Yani, the Tjong A Fie Mansion was the home of a businessman, banker and philanthropist prominent in the city’s growth. Medan’s tourism department describes it as a two-storey house dating from 1895. Give the museum time enough to see the relationship between rooms and the objects placed inside them. Photographs and furnishings can help explain how business connections, family life and community standing were expressed through a private residence.",
+      "more": [
+        "Afterwards, step back onto the street and look at how this substantial house sits within Kesawan’s commercial frontage. Notice the difference in scale between its entrance and the narrower premises around it. The visit gives a point of comparison with the sultan’s palace. Both places used rooms to receive guests and make an impression, but a merchant family and a court used them for different purposes. Look for the evidence of those differences in the spaces that are open to view."
+      ]
+    },
+    {
+      "id": "heritage-5",
+      "title": "Make time for Medan’s food culture in Kesawan",
+      "text": "Use Kesawan to put a meal or a café stop into the same outing as the mansion. Medan’s tourism department includes the Tip Top restaurant on Jalan Ahmad Yani in its culinary directory. The location works as a pause during a heritage walk and as a way to see how food businesses inhabit the older commercial streets. Check the menu and opening arrangements before deciding where to stop, especially if you want a sit-down lunch during a short visit.",
+      "more": [
+        "A meal also gives time to discuss how Medan’s communities appear in the city through more than monumental buildings. Notice the languages used for menus and which dishes are described by ingredients, preparation or place of origin. Ask a vendor about an unfamiliar dish if the setting is quiet enough. This can offer a better introduction to local tastes than trying to cover a long list of establishments in one afternoon."
+      ]
+    },
+    {
+      "id": "stay-option-1",
+      "title": "Medan Station and a hotel for the historic centre",
+      "text": "A station-area hotel is practical when arriving on the rail service from Kualanamu and spending the next day around Kesawan. Check the walking approach between Medan Station and the hotel with your likely luggage. A busy crossing or different station exit can affect how easy that short distance feels. Then map your hotel against the actual places you intend to visit, including the point where you expect to have dinner. If most visits are around the palace and mosque, an address closer to that district can make sense even when you arrive by train."
     },
     {
       "id": "stay-option-3",
-      "title": "When an airport stay saves a transfer",
-      "text": "For a very early flight, compare a property near Kualanamu with a city hotel and a prearranged ride. Search results for Medan can cover both places. Verify the property’s actual address and ask whether any advertised shuttle runs at your departure time."
+      "title": "When to stay closer to Kualanamu Airport",
+      "text": "Keep the airport leg separate when arranging a short stay. A property marketed under Medan may be near the airport, while the main heritage stops are in the city. For an early flight, compare the timetable, travel to the terminal and any shuttle details before paying for a room. If you have only a single full day, give the palace and mosque the first block and make Kesawan the second. With two days, split the districts and spend longer inside the mansion or palace. The order can be reversed if it better suits the day’s opening arrangements. Avoid planning an airport connection around a final attraction with uncertain exit or pickup time."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "A second day for the places you passed quickly",
+      "text": "If you stay longer, revisit one central street after seeing the main interiors. Look for how it connects to the station, market area or neighbouring blocks. Photographs and exhibition labels often make more sense once you have walked through the places they describe. Keep a few notes on building names in Indonesian, such as Istana Maimun for the palace and Masjid Raya for the Grand Mosque. Using the names shown locally helps distinguish the buildings from other places with similar English names as you plan directions or ask where to enter."
     }
   ],
   "editorialLinks": [
     {
       "section": "chapter-0",
-      "label": "KAI Bandara · Medan airport rail link",
-      "url": "https://www.railink.co.id/news-event/U2FsdGVkX19ltg6EP3nn6Qx9zfr5w1dTlSmoT7dRtmw%3D"
+      "label": "Medan Tourism · City history",
+      "url": "https://medantourism.medan.go.id/sejarah"
     },
     {
       "section": "chapter-1",
+      "label": "Indonesia Travel · Maimun Palace",
+      "url": "https://www.indonesia.travel/id/id/travel-ideas/heritage/istana-maimun"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Medan Tourism · Grand Mosque",
+      "url": "https://medantourism.medan.go.id/destinasi_wisata/public/detail/3"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Medan Tourism · Tjong A Fie Mansion",
+      "url": "https://medantourism.medan.go.id/destinasi_wisata/public/detail/4"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Medan Tourism · Tip Top and Kesawan",
+      "url": "https://medantourism.medan.go.id/kuliner/public/detail/17"
+    },
+    {
+      "section": "chapter-5",
       "label": "KAI Bandara · Medan airport rail link",
       "url": "https://www.railink.co.id/news-event/U2FsdGVkX19ltg6EP3nn6Qx9zfr5w1dTlSmoT7dRtmw%3D"
     },
     {
-      "section": "chapter-2",
+      "section": "chapter-6",
       "label": "KAI Bandara · Medan airport rail link",
       "url": "https://www.railink.co.id/news-event/U2FsdGVkX19ltg6EP3nn6Qx9zfr5w1dTlSmoT7dRtmw%3D"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Medan Tourism · City history",
+      "url": "https://medantourism.medan.go.id/sejarah"
     }
   ],
   "sources": [
     [
       "KAI Bandara · Medan airport rail link",
       "https://www.railink.co.id/news-event/U2FsdGVkX19ltg6EP3nn6Qx9zfr5w1dTlSmoT7dRtmw%3D"
+    ],
+    [
+      "Medan Tourism · City history",
+      "https://medantourism.medan.go.id/sejarah"
+    ],
+    [
+      "Indonesia Travel · Maimun Palace",
+      "https://www.indonesia.travel/id/id/travel-ideas/heritage/istana-maimun"
+    ],
+    [
+      "Medan Tourism · Grand Mosque",
+      "https://medantourism.medan.go.id/destinasi_wisata/public/detail/3"
+    ],
+    [
+      "Medan Tourism · Tjong A Fie Mansion",
+      "https://medantourism.medan.go.id/destinasi_wisata/public/detail/4"
+    ],
+    [
+      "Medan Tourism · Tip Top and Kesawan",
+      "https://medantourism.medan.go.id/kuliner/public/detail/17"
     ]
   ],
   "walk": {
-    "title": "Planning your arrival",
-    "text": "Check the rail timetable for the date of arrival. If your flight lands after the last suitable train, arrange an onward connection before booking a station-area room."
+    "title": "Two heritage walks in Medan",
+    "text": "Pair Maimun Palace with the Grand Mosque. Use a separate half-day for Tjong A Fie Mansion and the streets around Kesawan."
   },
   "stay": {
     "title": "Comparing rates",
     "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
-  }
+  },
+  "seoTitle": "Medan Travel Guide: Maimun Palace, Kesawan and Hotels",
+  "revised": "2026-12-12",
+  "photo": {
+    "file": "medan-maimun-palace.jpg",
+    "w": 1440,
+    "h": 1080,
+    "caption": "The front façade and grounds of Maimun Palace in Medan",
+    "alt": "The front façade and grounds of Maimun Palace in Medan",
+    "author": "Herryz",
+    "source": "https://commons.wikimedia.org/wiki/File:Istana_Maimoon_Medan.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  },
+  "explore": [
+    [
+      "Medan Maimun",
+      "Maimun Palace and Masjid Raya Al-Mashun"
+    ],
+    [
+      "Kesawan",
+      "Tjong A Fie Mansion and Jalan Ahmad Yani"
+    ]
+  ]
 }

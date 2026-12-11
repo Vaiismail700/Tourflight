@@ -1,22 +1,67 @@
 {
   "city": "Braunschweig",
   "heading": "Braunschweig",
-  "historyTitle": "Dankwarderode Castle and two periods of building",
-  "focus": "Dankwarderode Castle and two periods of building",
-  "summary": "Plan a visit to Braunschweig around its heritage sites and select a convenient area to stay.",
+  "historyTitle": "Henry the Lion’s square, cathedral and reconstructed palace",
+  "focus": "Henry the Lion’s square, cathedral and reconstructed palace",
+  "summary": "Explore Braunschweig’s castle and cathedral exteriors, Altstadtmarkt and Magniviertel, with practical notes on the city’s art collections.",
   "history": [
-    "Plan a visit to Braunschweig around its heritage sites and select a convenient area to stay."
+    "Explore Braunschweig’s castle and cathedral exteriors, Altstadtmarkt and Magniviertel, with practical notes on the city’s art collections."
   ],
   "chapters": [
     {
       "id": "stay-option-1",
-      "title": "A residence for Henry the Lion",
-      "text": "Henry the Lion had a residence built between 1160 and 1175, drawing on imperial palace models. Begin outside at Burgplatz and look at the position of the residence on the square. The setting helps distinguish the public role of the site from the dating of individual parts."
+      "title": "A Welf residence in a civic square",
+      "text": "The city dates Henry the Lion’s residence at Burgplatz to roughly 1160–1175 and connects its design with imperial palace models. Look at the position of the hall to see how a royal or ducal residence once projected authority into a compact public space. The nearby cathedral gives that authority another setting. Walking between the two buildings makes the relationship tangible in a way a list of dates cannot. Read the square from one side at a time and take note of the different ways the castle and cathedral meet the open ground around the lion."
+    },
+    {
+      "id": "feature-1",
+      "title": "Start with the buildings around the lion",
+      "text": "Burgplatz makes a strong introduction to Braunschweig because the buildings around it once served different purposes within a small area. Take in the cathedral, the castle and the lion before choosing which door to enter. Compare how the different façades address the same space. A walk around the perimeter also lets you compare the view from the older streets with the view from the middle of the square. The lion is closely associated with Henry the Lion and the city’s public identity. The history of the object and the history of the buildings can be easier to follow if you keep track of which one you are looking at."
+    },
+    {
+      "id": "expanded-3",
+      "title": "Look at the lion in the right context",
+      "text": "The outdoor lion is a version of the historic sculpture, and a city guide is the best source for distinguishing it from the original. Before looking more closely, see how the figure is turned and elevated within Burgplatz. It is visible from several directions and links the castle and cathedral in what has become a well-known city view. When exploring beyond the square, notice where the animal reappears as a symbol. That is one way a medieval association entered the modern city’s public identity."
+    },
+    {
+      "id": "expanded-4",
+      "title": "A cathedral with a dynastic connection",
+      "text": "The city’s tour describes St Blasii as a foundation of Henry the Lion in 1173 and identifies the church as the burial place of Henry and his wife Mathilde. That association gives concrete meaning to the proximity of residence and church. If you visit the interior, use the church’s own guidance to place the memorials in their historical context. Make the entrance and the cathedral’s relation to the square part of the exterior route when the building is in use for worship."
+    },
+    {
+      "id": "feature-2",
+      "title": "Put the castle and the cathedral on separate timelines",
+      "text": "Dankwarderode Castle bears the name of a residence associated with Henry the Lion. What a visitor sees today also reflects a later reconstruction that drew on Romanesque forms. Use the city’s map of the square to find which side gives the best view of the castle exterior. Then turn to the cathedral. Here the connections with Henry and the Welf dynasty can be considered through a religious building with its own history. Look up public entry at each venue, especially if you want time inside the cathedral. The two stops are close together, so a change in opening arrangements can be accommodated by swapping the order."
     },
     {
       "id": "stay-option-2",
-      "title": "A later interpretation of the Romanesque",
-      "text": "Ludwig Winter directed the Neo-Romanesque rebuilding between 1887 and 1906. The city currently lists the castle interior as closed until further notice. Plan around the exterior and confirm status if an interior visit matters. A central stay is useful if you want to make the square one stop in a longer old-town walk."
+      "title": "What later builders made of the medieval site",
+      "text": "Ludwig Winter led a Neo-Romanesque reconstruction of the castle between 1887 and 1906. This adds a period of its own to any reading of the exterior. Try to imagine which forms the later builders selected to make the site recognisable as a medieval residence to people of their own time. The museum operator lists the castle as closed until further notice. Use the plan of the square and the public exterior, and consult the operator for any future change before counting on a castle interior visit."
+    },
+    {
+      "id": "feature-3",
+      "title": "Follow the city’s commercial history to Altstadtmarkt",
+      "text": "From Burgplatz, make a second stop at Altstadtmarkt and compare it with the first square. The Old Town Hall, Martinikirche and Gewandhaus give the market a distinct architectural identity. The historic cloth hall is a reminder of the place of trade in civic life. From outside, look at how the major buildings frame the market and where the side streets give access. The stop adds the perspective of a commercial and civic centre to the story introduced at the castle. If the square is in use, take the scene in from its edges before crossing. A market day can make the old relationship between buildings and open space particularly easy to see."
+    },
+    {
+      "id": "feature-4",
+      "title": "Explore the Magniviertel at street scale",
+      "text": "The Magniviertel is a good place to slow the pace after the larger central squares. Look for the changes in building width and frontage along the streets of half-timbered houses. The quarter offers a view of the city through shops, cafés and residential buildings at a smaller scale than the castle precinct. A few short streets are enough for a first look if you also want to spend time at an art museum. The area around the church gives the walk a clear orientation point. Choose public streets and courtyards, enjoying the detail visible from the pavement without treating occupied houses as exhibits."
+    },
+    {
+      "id": "expanded-5",
+      "title": "An art museum rooted in court collections",
+      "text": "The Herzog Anton Ulrich Museum traces its roots to collections formed by the dukes of Brunswick. The museum group dates the opening to 1754. Seeing the items in a public collection today gives a chance to ask how tastes and resources shaped what the city inherited. Look for labels that trace where an object passed through before entering the collection. This is particularly relevant in a city where the ducal residence still anchors the main walk even when access to the historic building is restricted."
+    },
+    {
+      "id": "feature-5",
+      "title": "Use the collection to add depth to the architecture walk",
+      "text": "The Herzog Anton Ulrich Museum gives the city itinerary an art-history perspective. Plan a visit around a few objects or rooms, checking the museum’s current guide before building the whole day around a particular work. Pick a material, such as painted panel or metal, and see how its use changes across the collection. This gives a starting point for an independent visit and a thread to follow with others. The museum and castle are distinct stops, even when publications connect the collections. Check which site houses what you want to see. A session in the collections and a city walk make a good pairing if the streets have already brought several periods of the city’s history into view."
+    },
+    {
+      "id": "feature-6",
+      "title": "Decide which part of the centre to use as your base",
+      "text": "For a one-day visit, make the walk from Burgplatz to Altstadtmarkt the backbone and give the Magniviertel or a museum the second half of the day. A second day allows a longer look at the art collection and a return to the square when it is quieter. A city-centre address is convenient if you expect to walk to meals and the heritage sights. An early train may make proximity to the main station more useful. Check your route from the room to the square and the stop you will actually use, especially if you want to avoid cobbles or have luggage."
     }
   ],
   "editorialLinks": [
@@ -27,14 +72,71 @@
     },
     {
       "section": "chapter-1",
+      "label": "City of Braunschweig · Discover Braunschweig",
+      "url": "https://www.braunschweig.de/tourismus/touristinfo/prospekte/katalog/Discover-Braunschweig_a-walk-in-the-city.pdf"
+    },
+    {
+      "section": "chapter-2",
+      "label": "City of Braunschweig · Discover Braunschweig",
+      "url": "https://www.braunschweig.de/tourismus/touristinfo/prospekte/katalog/Discover-Braunschweig_a-walk-in-the-city.pdf"
+    },
+    {
+      "section": "chapter-3",
+      "label": "City of Braunschweig · Discover Braunschweig",
+      "url": "https://www.braunschweig.de/tourismus/touristinfo/prospekte/katalog/Discover-Braunschweig_a-walk-in-the-city.pdf"
+    },
+    {
+      "section": "chapter-4",
       "label": "City of Braunschweig · Dankwarderode Castle",
       "url": "https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_burg_dankwarderode.php"
+    },
+    {
+      "section": "chapter-5",
+      "label": "3Landesmuseen · Museum history and visitor notices",
+      "url": "https://3landesmuseen-braunschweig.de/ueber-uns"
+    },
+    {
+      "section": "chapter-6",
+      "label": "City of Braunschweig · Sightseeing guide",
+      "url": "https://www.braunschweig.de/tourismus/touristinfo/prospekte/katalog/Braunschweig-Imagebroschuere-Webversion.pdf#page=14"
+    },
+    {
+      "section": "chapter-7",
+      "label": "City of Braunschweig · Sightseeing guide",
+      "url": "https://www.braunschweig.de/tourismus/touristinfo/prospekte/katalog/Braunschweig-Imagebroschuere-Webversion.pdf#page=14"
+    },
+    {
+      "section": "chapter-8",
+      "label": "3Landesmuseen · Museum history and visitor notices",
+      "url": "https://3landesmuseen-braunschweig.de/ueber-uns"
+    },
+    {
+      "section": "chapter-9",
+      "label": "3Landesmuseen · Museum history and visitor notices",
+      "url": "https://3landesmuseen-braunschweig.de/ueber-uns"
+    },
+    {
+      "section": "chapter-10",
+      "label": "City of Braunschweig · Sightseeing guide",
+      "url": "https://www.braunschweig.de/tourismus/touristinfo/prospekte/katalog/Braunschweig-Imagebroschuere-Webversion.pdf#page=14"
     }
   ],
   "sources": [
     [
       "City of Braunschweig · Dankwarderode Castle",
       "https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_burg_dankwarderode.php"
+    ],
+    [
+      "City of Braunschweig · Discover Braunschweig",
+      "https://www.braunschweig.de/tourismus/touristinfo/prospekte/katalog/Discover-Braunschweig_a-walk-in-the-city.pdf"
+    ],
+    [
+      "City of Braunschweig · Sightseeing guide",
+      "https://www.braunschweig.de/tourismus/touristinfo/prospekte/katalog/Braunschweig-Imagebroschuere-Webversion.pdf#page=14"
+    ],
+    [
+      "3Landesmuseen · Museum history and visitor notices",
+      "https://3landesmuseen-braunschweig.de/ueber-uns"
     ]
   ],
   "walk": {
@@ -44,5 +146,19 @@
   "stay": {
     "title": "Comparing rates",
     "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
-  }
+  },
+  "seoTitle": "Braunschweig Burgplatz, Medieval Heritage and Art",
+  "photo": {
+    "file": "de-braunschweig-heritage.jpg",
+    "alt": "Burgplatz in Braunschweig with Dankwarderode Castle and the Brunswick Lion",
+    "caption": "Burgplatz in Braunschweig with Dankwarderode Castle and the Brunswick Lion",
+    "w": 1024,
+    "h": 768,
+    "source": "https://commons.wikimedia.org/wiki/File:Burgplatz_Braunschweig.jpg",
+    "author": "Amelie Fiedler",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "CC BY-SA 4.0",
+    "coverOnly": true
+  },
+  "revised": "2026-12-12"
 }

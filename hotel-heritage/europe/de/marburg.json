@@ -12,6 +12,10 @@
     [
       "Visit Marburg · City landmarks",
       "https://visitmarburg.com/discover/landmarks/"
+    ],
+    [
+      "Elisabethkirche · Church history and visitor notices",
+      "https://www.elisabethkirche.de/"
     ]
   ],
   "chapters": [
@@ -24,6 +28,21 @@
       "id": "visit",
       "title": "From the landmark to your itinerary",
       "text": "Then walk back to the lower town by an open public route. The slopes matter when choosing accommodation: an Upper Town address puts you near the old streets but may involve a climb from the station. Compare the actual elevation and accessibility of the route if travelling with luggage or a pushchair."
+    },
+    {
+      "id": "detail-1",
+      "title": "A church built over Elisabeth’s grave",
+      "text": "The Elisabethkirche was built from 1235 to 1283 over the grave of St Elisabeth. Give that dedication a place in the visit before climbing to the castle. The church grew around a religious focus distinct from the administration and ceremony associated with a landgrave’s residence. Find the church on the lower part of your route and look at the whole exterior before concentrating on individual windows or entrances."
+    },
+    {
+      "id": "detail-2",
+      "title": "Read the hill in stages",
+      "text": "A climb from the church towards the Oberstadt and castle provides several changes of level. Stop at public viewpoints and look back at your earlier route. Near the castle, use the interpretation to put the Princes’ Hall and the 1529 discussion between reformers in context. A hilltop visit can otherwise become all about the skyline, leaving too little time for what happened inside the residence."
+    },
+    {
+      "id": "detail-3",
+      "title": "Match access to your travel plan",
+      "text": "The church’s website reports renovation work affecting access to some areas. Check its notices before planning around a particular part of the interior. For lodging, weigh the steep approaches of the Upper Town against the easier start offered by a lower address. If you need a step-free route, confirm the hotel entrance and the route to the church and castle separately."
     }
   ],
   "editorialLinks": [
@@ -31,6 +50,21 @@
       "section": "chapter-0",
       "label": "Visit Marburg · City landmarks",
       "url": "https://visitmarburg.com/discover/landmarks/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Elisabethkirche · Church history and visitor notices",
+      "url": "https://www.elisabethkirche.de/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Elisabethkirche · Church history and visitor notices",
+      "url": "https://www.elisabethkirche.de/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Elisabethkirche · Church history and visitor notices",
+      "url": "https://www.elisabethkirche.de/"
     }
   ],
   "walk": {

@@ -12,6 +12,10 @@
     [
       "City of Neuss · Minster interpretation panel",
       "https://www.neuss.de/fileadmin/Redaktion/downloads/themen/erleben/geschichte/neuss-historisch/quirinus-muenster/neuss-historisch_quirinus-muenster_info-en.pdf"
+    ],
+    [
+      "Clemens Sels Museum · Cultural history of Neuss",
+      "https://clemens-sels-museum-neuss.de/en/ausstellungen/cultural-history"
     ]
   ],
   "chapters": [
@@ -24,6 +28,21 @@
       "id": "visit",
       "title": "From the landmark to your itinerary",
       "text": "Use the city’s interpretation panel before entering and check visiting times around services. If staying overnight, compare your walk to the minster with the journey to any regional train you need. Choose by the route you will actually make rather than by a hotel description that simply says central."
+    },
+    {
+      "id": "detail-1",
+      "title": "Meet Roman Novaesium in the museum",
+      "text": "The museum’s cultural history displays include finds from the Roman garrison of Novaesium. Weapons and other military equipment take their place alongside the kinds of objects used to eat and drink. Read two groups together. One gives evidence for the presence of troops, while the other helps a visitor think about routines in a settlement that had to support people as well as a military institution."
+    },
+    {
+      "id": "detail-2",
+      "title": "Keep the Roman and medieval stories distinct",
+      "text": "The Roman collections provide a much earlier starting point than the foundation stone of St Quirinus’ Minster. Walk between the museum and the church with both histories in mind. The exhibits put ancient Neuss into view through portable objects. The medieval church, by contrast, gives the town a standing landmark whose scale and layout can be studied directly from the streets."
+    },
+    {
+      "id": "detail-3",
+      "title": "Two stops with separate opening rhythms",
+      "text": "Allow enough time to read the archaeological labels before going to the minster. Make the exterior walk flexible around worship and check museum access independently. An overnight stay in central Neuss makes the old-town destinations easier to combine. If you also need regional rail, compare the walk to the station from the particular street where you will stay."
     }
   ],
   "editorialLinks": [
@@ -31,6 +50,21 @@
       "section": "chapter-0",
       "label": "City of Neuss · Minster interpretation panel",
       "url": "https://www.neuss.de/fileadmin/Redaktion/downloads/themen/erleben/geschichte/neuss-historisch/quirinus-muenster/neuss-historisch_quirinus-muenster_info-en.pdf"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Clemens Sels Museum · Cultural history of Neuss",
+      "url": "https://clemens-sels-museum-neuss.de/en/ausstellungen/cultural-history"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Clemens Sels Museum · Cultural history of Neuss",
+      "url": "https://clemens-sels-museum-neuss.de/en/ausstellungen/cultural-history"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Clemens Sels Museum · Cultural history of Neuss",
+      "url": "https://clemens-sels-museum-neuss.de/en/ausstellungen/cultural-history"
     }
   ],
   "walk": {

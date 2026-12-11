@@ -1,36 +1,151 @@
 {
   "city": "Zwickau",
   "heading": "Zwickau",
-  "focus": "From Audi to Trabant through the former factory halls",
-  "historyTitle": "From Audi to Trabant through the former factory halls",
-  "seoTitle": "Zwickau heritage guide · From Audi to Trabant through the former factory halls",
-  "summary": "From Audi to Trabant through the former factory halls. Discover the local history and plan where to stay in Zwickau.",
+  "focus": "From Horch’s workshops to Auto Union and the Trabant",
+  "historyTitle": "From Horch’s workshops to Auto Union and the Trabant",
+  "seoTitle": "Zwickau Automotive Heritage, Schumann and the Old Town",
+  "summary": "Follow Horch, Audi and the Trabant at the August Horch Museum, then explore Zwickau’s cathedral quarter, Priesterhäuser and Schumann House.",
   "history": [
-    "From Audi to Trabant through the former factory halls. Discover the local history and plan where to stay in Zwickau."
+    "Follow Horch, Audi and the Trabant at the August Horch Museum, then explore Zwickau’s cathedral quarter, Priesterhäuser and Schumann House."
   ],
   "sources": [
     [
       "August Horch Museum",
       "https://www.horch-museum.de/en/"
+    ],
+    [
+      "City of Zwickau · Automotive chronology",
+      "https://www.zwickau.de/media/downloads/image/01_buerger/emobilitaet/02_Zeitstrahl.pdf"
+    ],
+    [
+      "City of Zwickau · Culture and tourism",
+      "https://www.zwickau.de/en/tourismus/tourismus_mehr.php"
+    ],
+    [
+      "August Horch Museum · Auto Union exhibition",
+      "https://www.horch-museum.de/auto-union-museum.php"
+    ],
+    [
+      "City of Zwickau · Automotive history",
+      "https://www.zwickau.de/en/industry/standort/unternehmen/geschichtliches/zwickauer_autos.php"
+    ],
+    [
+      "Priesterhäuser Museum · Building history",
+      "https://www.priesterhaeuser.de/en/priesterhaeuser/bedeutung-historie.php"
     ]
   ],
   "chapters": [
     {
+      "id": "feature-1",
+      "title": "Read the city as several histories in one visit",
+      "text": "Zwickau’s historic centre gives a visitor a place to begin before seeing the former car works. Start near Hauptmarkt and St Mary’s Cathedral. The market’s public buildings provide context for a town shaped by trade, mining and religion over centuries. The automotive industry later gave Zwickau a different kind of importance, with its own buildings and routes beyond the old core. On a short visit, an hour in the centre before leaving for the museum is enough to see how far apart these settings feel. If you stay two days, give the older streets time of their own, with a stop at the Priesterhäuser or the Schumann House."
+    },
+    {
+      "id": "expanded-4",
+      "title": "Bring older urban history to the foreground",
+      "text": "The Priesterhäuser museum dates its oldest surviving building to 1264, drawing on tree-ring evidence and archaeology. This offers a particular object of attention between the market and the cathedral. Read the museum’s interpretation for how the dating was established, then look at the way spaces were used in the homes. It adds physical evidence about the city long before motor manufacturing. That perspective makes the distance between Zwickau’s historic centre and the factory setting more than a practical detail of the day."
+    },
+    {
       "id": "history",
-      "title": "The site and its history",
-      "text": "The August Horch Museum stands at a site central to Audi’s early history. DKW cars and Trabants were later made in the same halls. Start by arranging those names in sequence. The shared workplace makes the changes in the city’s manufacturing history more concrete than a row of cars grouped only by their outward appearance."
+      "title": "A former works site tells more than a collection of vehicles",
+      "text": "The August Horch Museum on Audistraße occupies a location associated with Audi’s early manufacturing. Later vehicles built in the halls included DKW models and Trabants. The sequence gives you good reason to look around the premises before examining any badge or engine. A car can be exhibited in many places, but here you can also see something of the dimensions and arrangement of a former place of production. Read the interpretation for changes to the building and note where a period is represented by the original setting and where a reconstruction supplies details that are harder to see today."
+    },
+    {
+      "id": "feature-2",
+      "title": "Look for the practical challenges early cars needed to solve",
+      "text": "August Horch moved his enterprise to Zwickau in 1904. At the museum, begin with an early car and see how its makers arranged seats, controls and the engine. Read the label after looking, so you can compare your first impression with the vehicle’s intended use. The oldest cars offer a view of a period when designers were still settling questions about shape and layout. Then find a later model and compare the ease of entry or the protection provided for passengers. This gives families a way to use the exhibits without relying on knowledge of specifications, and helps explain why manufacturing and design changed together."
     },
     {
       "id": "visit",
-      "title": "From the landmark to your itinerary",
-      "text": "Choose one or two exhibits that show how vehicles were produced as well as how they looked when finished. The museum is on Audistraße. If it is the main reason for your visit, check the route there from the station and the town centre before choosing a room. Verify special closures with the museum before setting off."
+      "title": "A second company and a later combination",
+      "text": "Horch established a new company in Zwickau in 1909 after a disagreement with his first firm’s supervisory board. That sequence helps explain why his name and the Audi name need separate lines in a visitor’s notes. In 1932, four Saxon car businesses came together in Auto Union. The museum’s automobiles and the municipality’s chronology let you compare the dates against particular models. Start with where the individual brands worked, then ask what changed when they became part of a single organisation."
+    },
+    {
+      "id": "expanded-3",
+      "title": "When a person’s name became two brands",
+      "text": "The city’s account notes that after Horch left his first business, his new enterprise could not simply take the same name. Audi used a Latin rendering of the command to listen. Keep that connection in mind if you visit the museum as someone more familiar with modern cars than their predecessors. Starting with a familiar name gives you a question to take into the older displays: how did these manufacturers define themselves through the language and appearance of their products?"
+    },
+    {
+      "id": "feature-3",
+      "title": "Put names and badges in the right order",
+      "text": "Horch and Audi both belong to Zwickau’s motoring story, and the four rings connect them to the wider history of Auto Union. The four constituent brands were Audi, DKW, Horch and Wanderer. Take note of which marque appears on each exhibit rather than treating the badges as interchangeable. A look at the museum’s chronology also helps place this consolidation within Saxony, alongside the vehicles and companies that developed in different towns. Ask which features were characteristic of the individual maker and what changed when businesses combined. If you are sharing the visit with a group, following the brands in order makes it easy to meet again at a recognisable point."
+    },
+    {
+      "id": "expanded-5",
+      "title": "The later factory and a question about continuity",
+      "text": "After tracing Auto Union, consider whether a brand name, a factory site and a workforce all follow the same timeline. At Zwickau, the use of the former factory halls across different periods makes it possible to see that buildings can remain while organisations and products change. Find an example from the museum’s later displays that relates directly to production rather than to a finished vehicle. This gives a different kind of ending to the visit from looking at the newest car in a row."
+    },
+    {
+      "id": "feature-4",
+      "title": "Find out what the Trabant meant in daily life",
+      "text": "Put aside time for the museum’s later vehicles. The Trabant belongs to a period when buying, using and repairing a car took place within the economy of East Germany. Look for displays that show who used the cars, how they were made and what their design meant for journeys and routine maintenance. Allow time to compare a family vehicle with an earlier car made for a different market. That comparison can make the differences in intended buyers and production clearer than a list of model names alone. The city also connects the museum’s story to Volkswagen, giving a later point of reference for the continuing importance of carmaking in the region."
+    },
+    {
+      "id": "feature-5",
+      "title": "Explore the Schumann House and the Priesterhäuser",
+      "text": "Robert Schumann’s association with Zwickau gives the centre an attraction with a focus far removed from the car works. Visit the Schumann House to see how the city tells the story of the composer’s life, and check the museum’s listings if you are interested in a performance or listening activity. Near the cathedral, the Priesterhäuser offer another scale of exploration. Look at what the historic interiors and building arrangement tell you about how people shared space. If you would prefer a visual-arts visit, the city highlights the Max Pechstein Museum within its art collections. Choose the stop that fits your interest and allow time for it beyond the initial walk around Hauptmarkt."
+    },
+    {
+      "id": "feature-6",
+      "title": "Plan the connection from the centre to the car museum",
+      "text": "The August Horch Museum deserves its own block of time. Before booking, compare the trip between the museum and a specific room with the route from the railway or your parking location. A stay near the centre gives you access to the cathedral area and evening meals. If you are building a day around arrival or departure by rail, leave a margin for transferring to the museum and returning. Openings at the smaller cultural sites can determine which part of the visit goes first. With a second day, put automotive history on one day and the composer, collections and older town on the other."
     }
   ],
   "editorialLinks": [
     {
       "section": "chapter-0",
+      "label": "City of Zwickau · Culture and tourism",
+      "url": "https://www.zwickau.de/en/tourismus/tourismus_mehr.php"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Priesterhäuser Museum · Building history",
+      "url": "https://www.priesterhaeuser.de/en/priesterhaeuser/bedeutung-historie.php"
+    },
+    {
+      "section": "chapter-2",
       "label": "August Horch Museum",
       "url": "https://www.horch-museum.de/en/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "August Horch Museum · Auto Union exhibition",
+      "url": "https://www.horch-museum.de/auto-union-museum.php"
+    },
+    {
+      "section": "chapter-4",
+      "label": "City of Zwickau · Automotive history",
+      "url": "https://www.zwickau.de/en/industry/standort/unternehmen/geschichtliches/zwickauer_autos.php"
+    },
+    {
+      "section": "chapter-5",
+      "label": "City of Zwickau · Automotive history",
+      "url": "https://www.zwickau.de/en/industry/standort/unternehmen/geschichtliches/zwickauer_autos.php"
+    },
+    {
+      "section": "chapter-6",
+      "label": "City of Zwickau · Automotive history",
+      "url": "https://www.zwickau.de/en/industry/standort/unternehmen/geschichtliches/zwickauer_autos.php"
+    },
+    {
+      "section": "chapter-7",
+      "label": "August Horch Museum",
+      "url": "https://www.horch-museum.de/en/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "August Horch Museum",
+      "url": "https://www.horch-museum.de/en/"
+    },
+    {
+      "section": "chapter-9",
+      "label": "City of Zwickau · Culture and tourism",
+      "url": "https://www.zwickau.de/en/tourismus/tourismus_mehr.php"
+    },
+    {
+      "section": "chapter-10",
+      "label": "City of Zwickau · Culture and tourism",
+      "url": "https://www.zwickau.de/en/tourismus/tourismus_mehr.php"
     }
   ],
   "walk": {
@@ -40,5 +155,18 @@
   "stay": {
     "title": "Compare accommodation",
     "text": "Check the exact address, check-in time and cancellation terms before booking."
-  }
+  },
+  "photo": {
+    "file": "de-zwickau-heritage.jpg",
+    "alt": "A 1951 Horch H3A truck at the August Horch Museum in Zwickau",
+    "caption": "A 1951 Horch H3A truck at the August Horch Museum in Zwickau",
+    "w": 1440,
+    "h": 1080,
+    "source": "https://commons.wikimedia.org/wiki/File:LKW_Horch_H3A_Horch_Museum.jpg",
+    "author": "Rainerhaufe",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "CC BY-SA 4.0",
+    "coverOnly": true
+  },
+  "revised": "2026-12-12"
 }

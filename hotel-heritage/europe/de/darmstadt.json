@@ -3,20 +3,50 @@
   "heading": "Darmstadt",
   "historyTitle": "Artists’ houses and exhibitions at Mathildenhöhe",
   "focus": "Artists’ houses and exhibitions at Mathildenhöhe",
-  "summary": "Plan a visit to Darmstadt around its heritage sites and select a convenient area to stay.",
+  "summary": "Explore Darmstadt’s Mathildenhöhe artists’ colony through its studios, exhibition buildings, Wedding Tower, Russian Chapel and gardens.",
   "history": [
-    "Plan a visit to Darmstadt around its heritage sites and select a convenient area to stay."
+    "Explore Darmstadt’s Mathildenhöhe artists’ colony through its studios, exhibition buildings, Wedding Tower, Russian Chapel and gardens."
   ],
   "chapters": [
     {
-      "id": "stay-option-1",
-      "title": "Start with a neighbourhood of experiments",
-      "text": "Grand Duke Ernst Ludwig supported an artists’ colony on Mathildenhöhe. Its members designed spaces for both work and domestic life. Walk among the buildings and compare the entry and window arrangements. Those practical details make the designs legible as proposals for how people might live and work."
+      "id": "mathildenhoehe-1",
+      "title": "Why artists built homes on Mathildenhöhe",
+      "text": "At the turn of the twentieth century, Grand Duke Ernst Ludwig of Hesse supported a colony where architects, designers and artists could test ideas at the scale of a whole building. The hill became a place to ask what might happen if the planning of rooms, furniture, decoration and outdoor space were treated as related decisions. Start the visit among the houses. A residence puts this ambition into familiar terms: someone has to enter it, work in it and live there, even when it is also intended to show what design can achieve. Look for the position of the entrance and the way the building meets its plot before you concentrate on its ornament. This gives the colony a practical side that is easy to overlook on a visit centred on the skyline."
     },
     {
-      "id": "stay-option-2",
-      "title": "See the role of exhibitions",
-      "text": "Successive international exhibitions expanded the colony. Separate the buildings you can view from public space from the venues that need an interior visit. A central hotel can work for several city stops, while an uphill visit to Mathildenhöhe is best planned around the route from your particular address."
+      "id": "mathildenhoehe-2",
+      "title": "From arts and crafts to an architectural experiment",
+      "text": "UNESCO identifies influences from the Arts and Crafts movement and the Vienna Secession. Those connections can sound abstract until you compare the work of particular people. Joseph Maria Olbrich and Peter Behrens were among the designers involved. Instead of looking for a single recognisable style across the hill, choose two buildings and compare how each handles an ordinary architectural question. How does a visitor find the door? Where does light enter a room? How do details at hand height relate to the outline seen from across the street? Mathildenhöhe is particularly rewarding when these practical observations come before the labels. Several houses are best studied from public ground, where the relation to the street and garden is part of what you can see."
+    },
+    {
+      "id": "mathildenhoehe-3",
+      "title": "The Ernst Ludwig House and the place of work",
+      "text": "Use the Ernst Ludwig House as a stop between the private houses and the exhibition buildings. Its place in the colony helps a visitor distinguish where artists worked from the residences and public spaces around them. The later Studio Building, completed in 1914, makes it possible to follow that question beyond the earliest phase of the settlement. On a plan, identify the houses, studios and exhibition hall before walking between them. A studio needs light and usable working space, while a venue for exhibitions also has to accommodate an audience and a route through a display. The relative distances between these buildings give the place a scale that photographs of individual façades cannot supply. Confirm which interiors are included in any museum or guided visit."
+    },
+    {
+      "id": "mathildenhoehe-4",
+      "title": "Four exhibitions over thirteen years",
+      "text": "The international exhibitions took place in 1901, 1904, 1908 and 1914. Read those dates as a sequence rather than assigning the entire hill a single opening year. An exhibition creates a deadline for finishing buildings and a reason to present ideas to an audience. A later exhibition can add spaces for activities that did not have a dedicated setting earlier. On a first walk, find a structure associated with the early colony, then continue to the major buildings dating from 1908. Keep the 1914 studio in mind as a final point in the timeline. This order gives you a way to imagine how a visitor to each exhibition would have seen a different group of buildings in the same place."
+    },
+    {
+      "id": "mathildenhoehe-5",
+      "title": "The Wedding Tower and the Exhibition Hall",
+      "text": "The Wedding Tower and Exhibition Hall both date to 1908. Look at the two from farther down the approach and then from nearby. At a distance the tower makes the hill recognisable. At close range, the exhibition building draws attention to how a larger number of people could arrive and move around. The relationship between the two is more informative than a single photograph of the tower. It shows how a distinctive vertical landmark and a public exhibition venue can make different contributions to one ensemble. Allow time to examine the position of each building from the outdoor paths even if you have reserved an interior visit. Check tower access separately if an ascent is important to your plans."
+    },
+    {
+      "id": "mathildenhoehe-6",
+      "title": "The Russian Chapel belongs to a different story",
+      "text": "The Russian Chapel was consecrated in 1899. Tsar Nicholas II commissioned it, and architect Louis Benois designed it. Nicholas had married Princess Alix in 1894, linking the Russian imperial family with the Hessian household of Grand Duke Ernst Ludwig, her brother. The chapel gives that family connection a visible place on the hill. It predates the first colony exhibition and has a continuing role as a Russian Orthodox church. On a walk from the artists’ houses, notice how quickly the purpose of the buildings changes. Check current entry arrangements around worship and give the exterior time of its own. This encounter adds a religious and dynastic chapter to the story of a district frequently associated with modern design."
+    },
+    {
+      "id": "mathildenhoehe-7",
+      "title": "Open space is part of the route",
+      "text": "The Plane Tree Grove and Lily Basin give the buildings a setting that changes as you cross the hill. The grove has an earlier history than the exhibitions, with later work overlapping the colony years. Begin with a view that includes the trees and a building rather than treating the planted area as a shortcut. At the basin, look at how open ground gives you room to turn and see the built ensemble from another direction. Paths, water and planting also affect the pace of a visit. They create places to pause between a small house and a prominent tower. These details explain why the World Heritage designation accounts for landscape design alongside individual buildings."
+    },
+    {
+      "id": "mathildenhoehe-8",
+      "title": "A half-day plan and a practical overnight base",
+      "text": "For a first visit, begin with the outdoor route among the houses, then spend time around the Ernst Ludwig House, the Wedding Tower and the Exhibition Hall. Finish at the chapel and grove, or reverse the order if a timed entry makes that easier. Before leaving the hotel, check the current museum programme and whether the spaces you want are open. Darmstadt Tourism identifies a bus connection from the main station towards Lucasweg and the Wedding Tower. Verify the current timetable for your dates. If most of your trip is in central Darmstadt, compare hotels by the actual connection up to the hill. For a trip centred on Mathildenhöhe, prioritise an uncomplicated approach to the precinct and enough time to explore the grounds after your indoor visit. If you have a second morning in Darmstadt, return before the museum opens to study the houses and their garden approaches in quieter streets."
     }
   ],
   "editorialLinks": [
@@ -29,20 +59,54 @@
       "section": "chapter-1",
       "label": "UNESCO · Mathildenhöhe Darmstadt",
       "url": "https://whc.unesco.org/en/list/1614/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Mathildenhöhe Darmstadt",
+      "url": "https://whc.unesco.org/en/list/1614/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "UNESCO · Mathildenhöhe Darmstadt",
+      "url": "https://whc.unesco.org/en/list/1614/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "UNESCO · Mathildenhöhe Darmstadt",
+      "url": "https://whc.unesco.org/en/list/1614/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Darmstadt Tourism · Mathildenhöhe visitor guide",
+      "url": "https://www.darmstadt-tourismus.de/besuch/mathildenhoehe-darmstadt.html"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Darmstadt Tourism · Mathildenhöhe visitor guide",
+      "url": "https://www.darmstadt-tourismus.de/besuch/mathildenhoehe-darmstadt.html"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Darmstadt Tourism · Mathildenhöhe visitor guide",
+      "url": "https://www.darmstadt-tourismus.de/besuch/mathildenhoehe-darmstadt.html"
     }
   ],
   "sources": [
     [
       "UNESCO · Mathildenhöhe Darmstadt",
       "https://whc.unesco.org/en/list/1614/"
+    ],
+    [
+      "Darmstadt Tourism · Mathildenhöhe visitor guide",
+      "https://www.darmstadt-tourismus.de/besuch/mathildenhoehe-darmstadt.html"
     ]
   ],
   "walk": {
-    "title": "Planning your arrival",
-    "text": "Check the venue’s current visitor information and map your route from the chosen accommodation."
+    "title": "Getting to Mathildenhöhe",
+    "text": "Map the route from Darmstadt Hauptbahnhof to Lucasweg and check the current transport and museum information together."
   },
   "stay": {
-    "title": "Comparing rates",
-    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+    "title": "Where to stay",
+    "text": "Compare a central Darmstadt address for a wider city itinerary with a location that makes it convenient to return to Mathildenhöhe."
   }
 }

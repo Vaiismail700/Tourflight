@@ -12,6 +12,10 @@
     [
       "German Leather Museum · Museum history",
       "https://www.ledermuseum.de/en/museum/history"
+    ],
+    [
+      "City of Offenbach · Historic trade fair warehouse",
+      "https://www.offenbach.de/verzeichnisse/yellowpages/common/rdi-messelagerhaus-dlm.php?loc=en"
     ]
   ],
   "chapters": [
@@ -24,6 +28,21 @@
       "id": "visit",
       "title": "From the landmark to your itinerary",
       "text": "Read the collection as evidence of design and manufacture as well as the finished material. Confirm the exhibitions on your dates before choosing a visit around a particular object. If your itinerary includes both Offenbach and Frankfurt, check the journey to the museum and your other destinations from the individual hotel address."
+    },
+    {
+      "id": "detail-1",
+      "title": "The museum building had a commercial purpose",
+      "text": "The city links the former warehouse to trading opportunities after Hesse-Darmstadt entered a customs union with Prussia in 1828. Part of Frankfurt’s fair business moved to Offenbach for a time, and the municipality built a warehouse to support trade. The building remained in use as a customs warehouse until its conversion in 1936. This gives the museum an architectural history distinct from the collection founded in 1917."
+    },
+    {
+      "id": "detail-2",
+      "title": "Follow the material through one object",
+      "text": "Choose an object and follow the label from material to form and use. The institution’s educational beginnings help explain why construction and finish deserve attention alongside the object’s appearance. Then consider the contrast between a building designed for the movement and storage of merchandise and a visitor route intended to slow people down enough to study individual pieces."
+    },
+    {
+      "id": "detail-3",
+      "title": "Make Offenbach a stop of its own",
+      "text": "For a day that includes Frankfurt as well, give Offenbach a named destination rather than treating it as a hotel search label. Plan from the museum address, confirm the current exhibition and compare the return trip to your next appointment. If arriving with luggage, map the route to your lodging before assuming that a short cross-city ride gives you an equally convenient walk at both ends."
     }
   ],
   "editorialLinks": [
@@ -31,6 +50,21 @@
       "section": "chapter-0",
       "label": "German Leather Museum · Museum history",
       "url": "https://www.ledermuseum.de/en/museum/history"
+    },
+    {
+      "section": "chapter-2",
+      "label": "City of Offenbach · Historic trade fair warehouse",
+      "url": "https://www.offenbach.de/verzeichnisse/yellowpages/common/rdi-messelagerhaus-dlm.php?loc=en"
+    },
+    {
+      "section": "chapter-3",
+      "label": "City of Offenbach · Historic trade fair warehouse",
+      "url": "https://www.offenbach.de/verzeichnisse/yellowpages/common/rdi-messelagerhaus-dlm.php?loc=en"
+    },
+    {
+      "section": "chapter-4",
+      "label": "City of Offenbach · Historic trade fair warehouse",
+      "url": "https://www.offenbach.de/verzeichnisse/yellowpages/common/rdi-messelagerhaus-dlm.php?loc=en"
     }
   ],
   "walk": {

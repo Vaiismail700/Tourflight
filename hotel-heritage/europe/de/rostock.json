@@ -1,22 +1,67 @@
 {
   "city": "Rostock",
   "heading": "Rostock",
-  "historyTitle": "A Hanseatic city centre and a separate day by the Baltic",
-  "focus": "A Hanseatic city centre and a separate day by the Baltic",
-  "summary": "Visit Rostock and use its local history to plan your route and choose a practical place to stay.",
+  "historyTitle": "A Hanseatic town walk from St Mary’s to the Baltic",
+  "focus": "A Hanseatic town walk from St Mary’s to the Baltic",
+  "summary": "Explore Rostock’s Hanseatic squares, St Mary’s Church and city harbour, then follow Alter Strom to the lighthouse and coast at Warnemünde.",
   "history": [
-    "Visit Rostock and use its local history to plan your route and choose a practical place to stay."
+    "Explore Rostock’s Hanseatic squares, St Mary’s Church and city harbour, then follow Alter Strom to the lighthouse and coast at Warnemünde."
   ],
   "chapters": [
     {
       "id": "stay-option-1",
-      "title": "Start near the university",
-      "text": "Rostock’s university dates to 1419. Walk along Kröpeliner Straße past the square associated with its main building and give the old centre time for a street-level view. The gabled fronts and brick buildings give the Hanseatic city a setting distinct from the open waterfront."
+      "title": "Look for the route freight took from the water to the town",
+      "text": "Rostock’s place in the Hanse points to trade far beyond the modern centre. The city harbour and the sites around Neuer Markt allow you to explore the relationship at street level. Between the two, stop at changes in height or street width and think about where the traffic between water and markets could fit. The exact use of individual buildings is best checked against the city’s guide. There is also value in seeing the whole pattern, since the distances between institutions and waterfront helped determine where merchants, officials and people doing manual work met."
+    },
+    {
+      "id": "feature-1",
+      "title": "Set the Hanseatic story in the streets",
+      "text": "Rostock’s Hanseatic heritage makes more sense when the buildings of trade, worship and civic government are seen in relation to each other. Start on Neuer Markt near the Town Hall, then move between the square and the streets leading toward the old town’s waterfront. Look at what the different frontages suggest about the uses of the ground floor and the building behind it. Surviving historic fabric and reconstructed buildings occupy the same streets. The city’s tourism map can help place individual buildings in context. Take time to read names and dates on site before assuming that the building in front of you is as old as the plot on which it stands."
+    },
+    {
+      "id": "expanded-3",
+      "title": "Read the frontage of the Town Hall from across the market",
+      "text": "The city map identifies a medieval core within the Town Hall and an exterior with a later Baroque frontage. See what is prominent from the opposite side of Neuer Markt, where the shape and setting of the building are clearer. Then move closer to notice how decorative features change what you see first. Comparing views across the square with views beside the building makes it easier to appreciate the stages of construction and the lasting place of the market in civic life."
+    },
+    {
+      "id": "feature-2",
+      "title": "Discover the layers inside St Mary’s",
+      "text": "St Mary’s Church contains the astronomical clock built in 1472. Its face invites you to slow down and look beyond the reading of the hour. Start with the largest features and use the church’s interpretation to identify what the different indicators represent. Then take a step back to see where the clock sits within the architectural space. A complex public instrument makes a distinctive point of comparison with the church’s other objects and its tall brick interior. Verify the church’s visitor arrangements and leave time for the setting as well as the clock. The market square gives you an outdoor alternative if worship or an event temporarily limits access."
+    },
+    {
+      "id": "expanded-4",
+      "title": "A church furnishing made for a different purpose",
+      "text": "St Mary’s also has a bronze baptismal font dated to 1290. Look at the position and form of this object after taking in the astronomical clock. Their functions give two routes into a single interior. One concerns a rite conducted in the church, and the other records a way of presenting time and calendrical information. Confirm the visitor arrangements if you want to allow enough time for both. When entry is restricted, the neighbouring square and streets still give context for the church’s place in the town."
+    },
+    {
+      "id": "feature-3",
+      "title": "Follow the university into the western part of the centre",
+      "text": "The university was founded in 1419. Universitätsplatz is a useful place to consider the institution’s long connection to a trading city, especially after seeing the town hall and church. Allow time to look at the historic façades around the square, keeping in mind that the founding date belongs to the institution rather than to every building it occupies. Nearby, you can continue towards the monastery complex associated with the cultural history museum. Check what is currently on view before planning the rest of the afternoon. This walk brings built heritage and a museum option into the same outing, with little need to return to the station between stops."
+    },
+    {
+      "id": "expanded-5",
+      "title": "From the gates to the gabled houses",
+      "text": "Use the city map to locate Kröpeliner Tor and Steintor if you want the old town’s defensive history to be part of your walk. The two gates give you points from which to imagine routes in and out of the earlier town. The gabled properties around Wokrenterstraße can fit into a second leg of the day. Consulting the visitor map there will help you identify which examples are historic and which take the form of reconstructions, even where the street gives an impression of continuity."
     },
     {
       "id": "stay-option-2",
-      "title": "Choose between the city and Warnemünde",
-      "text": "Warnemünde offers the pier, lighthouse and beach in a different setting from central Rostock. Treat it as a separate outing when planning your time. Compare the journey between the two from any hotel you are considering. A seaside address suits early waterfront walks, while a central base makes the university streets easier to revisit."
+      "title": "Compare brickwork, gables and civic spaces",
+      "text": "In the central streets, look up at the way fronts are divided and step back where there is room to see several buildings together. Merchant houses are often recognised by their gables, but viewing a row makes it easier to spot the differences between one property and another. Use the seafront district for a separate comparison with another type of waterfront architecture. Houses alongside Warnemünde’s Alter Strom occupy a different setting from the taller fronts and church structures encountered in the old city."
+    },
+    {
+      "id": "feature-4",
+      "title": "See a different side of the city at the Warnow",
+      "text": "Choose a public route towards the city harbour after visiting the main squares. As the building line opens out to the Warnow, the relation between the river and the centre becomes visible. Take a short walk beside the water and look back towards the town before moving on. This stretch of river helps explain the city’s connections to sea trade and gives visitors a better sense of distance before travelling to Warnemünde. If time is short, the harbour is a way to add a waterside outing to an old-town visit. Save Warnemünde for a day when you can give the resort and its harbour time of their own."
+    },
+    {
+      "id": "feature-5",
+      "title": "Spend separate time in Warnemünde",
+      "text": "At Warnemünde, follow Alter Strom past the waterfront business and fishing area, then continue toward the lighthouse and the seafront. The walk takes you from a sheltered waterside setting to the open coast. Give yourself a chance to see both, since a beach visit alone leaves out the side of the district that grew around the harbour. The visitor map also identifies its local museum and church. These can give the walk a different focus if the weather changes. Check transport between the central city and Warnemünde for the time you intend to return, especially if your stay starts with a train journey or you are connecting to another service."
+    },
+    {
+      "id": "feature-6",
+      "title": "Choose the old town or coast for the kind of evening you want",
+      "text": "A room near the old town supports short outings to Neuer Markt, the university area and the city harbour. Warnemünde makes more sense if evening walks by the water and an early start on the coast are your priorities. Use the address, not the city name alone, to see what is within walking distance. With one full day, explore the Rostock centre and see one indoor site thoroughly. With two days, add a distinct seaside route rather than combining both districts into a single hurried circuit. The comparison is worth the time, because a Hanseatic city walk and a day at the river mouth reveal different parts of Rostock’s relationship with water."
     }
   ],
   "editorialLinks": [
@@ -27,14 +72,75 @@
     },
     {
       "section": "chapter-1",
+      "label": "Rostock Tourism · City map and historic sights",
+      "url": "https://www.rostock.de/files/rostock_de/downloads/stadtplan-rostock-warnemuende-de-en.pdf"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Rostock Tourism · City map and historic sights",
+      "url": "https://www.rostock.de/files/rostock_de/downloads/stadtplan-rostock-warnemuende-de-en.pdf"
+    },
+    {
+      "section": "chapter-3",
+      "label": "University of Rostock · Astronomical clock",
+      "url": "https://www.aur.uni-rostock.de/en/general-information/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Rostock Tourism · City map and historic sights",
+      "url": "https://www.rostock.de/files/rostock_de/downloads/stadtplan-rostock-warnemuende-de-en.pdf"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Rostock Tourism · Hanseatic history and Warnemünde",
+      "url": "https://www.rostock.de/files/rostock_de/downloads/kreuzfahrerbroschuere-de-en.pdf"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Rostock Tourism · City map and gates",
+      "url": "https://www.rostock.de/files/rostock_de/downloads/stadtplan/Stadtplan-2025-visit-Rostock-de-web.pdf"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Rostock Tourism · City map and historic sights",
+      "url": "https://www.rostock.de/files/rostock_de/downloads/stadtplan-rostock-warnemuende-de-en.pdf"
+    },
+    {
+      "section": "chapter-8",
       "label": "The Hanse · City of Rostock",
       "url": "https://www.hanse.org/en/tourist/rostock"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Rostock Tourism · Hanseatic history and Warnemünde",
+      "url": "https://www.rostock.de/files/rostock_de/downloads/kreuzfahrerbroschuere-de-en.pdf"
+    },
+    {
+      "section": "chapter-10",
+      "label": "Rostock Tourism · Hanseatic history and Warnemünde",
+      "url": "https://www.rostock.de/files/rostock_de/downloads/kreuzfahrerbroschuere-de-en.pdf"
     }
   ],
   "sources": [
     [
       "The Hanse · City of Rostock",
       "https://www.hanse.org/en/tourist/rostock"
+    ],
+    [
+      "Rostock Tourism · City map and historic sights",
+      "https://www.rostock.de/files/rostock_de/downloads/stadtplan-rostock-warnemuende-de-en.pdf"
+    ],
+    [
+      "University of Rostock · Astronomical clock",
+      "https://www.aur.uni-rostock.de/en/general-information/"
+    ],
+    [
+      "Rostock Tourism · Hanseatic history and Warnemünde",
+      "https://www.rostock.de/files/rostock_de/downloads/kreuzfahrerbroschuere-de-en.pdf"
+    ],
+    [
+      "Rostock Tourism · City map and gates",
+      "https://www.rostock.de/files/rostock_de/downloads/stadtplan/Stadtplan-2025-visit-Rostock-de-web.pdf"
     ]
   ],
   "walk": {
@@ -44,5 +150,19 @@
   "stay": {
     "title": "Comparing rates",
     "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
-  }
+  },
+  "seoTitle": "Rostock Hanseatic Old Town and Warnemünde",
+  "photo": {
+    "file": "de-rostock-heritage.jpg",
+    "alt": "St Mary’s Church and Neuer Markt in Rostock",
+    "caption": "St Mary’s Church and Neuer Markt in Rostock",
+    "w": 1440,
+    "h": 960,
+    "source": "https://commons.wikimedia.org/wiki/File:Marienkirche-Rostock-2026-09-msu-11212-1055.jpg",
+    "author": "Matthias Süßen",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "CC BY-SA 4.0",
+    "coverOnly": true
+  },
+  "revised": "2026-12-12"
 }

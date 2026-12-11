@@ -12,6 +12,10 @@
     [
       "City of Hanau · Brothers Grimm National Monument",
       "https://www.gude-hanau.de/ausgehen/146105/index.html"
+    ],
+    [
+      "City of Hanau · Philippsruhe Palace and Grimm museum",
+      "https://www.hanau.de/mam/sehenswertes/museen/maerchenreich/pressemappe_br__der-grimm-mitmach-museum.pdf#page=3"
     ]
   ],
   "chapters": [
@@ -24,6 +28,21 @@
       "id": "visit",
       "title": "From the landmark to your itinerary",
       "text": "The square marks the start of the German Fairy Tale Route towards Bremen. For a short Hanau visit, give the monument and streets around the market their own walk before deciding whether to follow the longer route. A room near the square will suit this visit, while early rail departures are best planned using the exact station on your ticket."
+    },
+    {
+      "id": "detail-1",
+      "title": "Add a second chapter at Philippsruhe",
+      "text": "Philippsruhe Palace was built between 1701 and 1712 for Count Philipp Reinhard of Hanau-Lichtenberg. It belongs to an earlier history than the bronze figures in the centre. Start with the palace exterior before looking for the Grimm exhibition. The architecture explains how the site began as a courtly residence, while the programme inside shows how a later city found a new public use for it."
+    },
+    {
+      "id": "detail-2",
+      "title": "Two different ways to remember the Grimms",
+      "text": "At the market, the brothers are named and represented through a permanent civic monument. At the palace, visitors can approach the subject through a museum programme. Give the market time as a public square and the exhibition time as an indoor visit. If visiting with children, choose one story or activity to follow rather than attempting every part of the programme before going outdoors."
+    },
+    {
+      "id": "detail-3",
+      "title": "How to build the day",
+      "text": "Begin at the Neustadt Town Hall and monument if arriving in central Hanau. Treat Philippsruhe as a distinct stop and check the route between the two before setting a museum entry time. A central hotel puts the square within reach for a second walk. If the palace is your main destination, compare the time spent reaching it from different addresses and make room for a break between stops."
     }
   ],
   "editorialLinks": [
@@ -31,6 +50,21 @@
       "section": "chapter-0",
       "label": "City of Hanau · Brothers Grimm National Monument",
       "url": "https://www.gude-hanau.de/ausgehen/146105/index.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "City of Hanau · Philippsruhe Palace and Grimm museum",
+      "url": "https://www.hanau.de/mam/sehenswertes/museen/maerchenreich/pressemappe_br__der-grimm-mitmach-museum.pdf#page=3"
+    },
+    {
+      "section": "chapter-3",
+      "label": "City of Hanau · Philippsruhe Palace and Grimm museum",
+      "url": "https://www.hanau.de/mam/sehenswertes/museen/maerchenreich/pressemappe_br__der-grimm-mitmach-museum.pdf#page=3"
+    },
+    {
+      "section": "chapter-4",
+      "label": "City of Hanau · Philippsruhe Palace and Grimm museum",
+      "url": "https://www.hanau.de/mam/sehenswertes/museen/maerchenreich/pressemappe_br__der-grimm-mitmach-museum.pdf#page=3"
     }
   ],
   "walk": {

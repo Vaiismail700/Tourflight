@@ -248,7 +248,8 @@ function page({title,summary,url,crumbs,content,region='',intro='',index=true,gu
     '<title>'+escape(pageTitle)+'</title><meta name="description" content="'+escape(summary)+'">'+
     (!index?'<meta name="robots" content="noindex,follow">':guide?.photo?'<meta name="robots" content="max-image-preview:large">':'')+
     '<link rel="canonical" href="'+escape(home+url)+'"><link rel="stylesheet" href="'+root+'directory.css">'+
-    alternatives+social+'<script type="application/ld+json">'+structured+'</script>'+(guide?adSense:'')+
+    alternatives+social+'<script type="application/ld+json">'+structured+'</script>'+
+    (guide?adSense+'<script src="/article-engagement.js" defer></script>':'')+
     '</head><body class="'+escape(region+(guide?' city-guide':''))+'">'+
     '<header class="site"><div class="wrap"><a class="brand" href="/">'+
     '<img src="/logo.png" alt="" width="512" height="506"><span>Tourflight</span></a><nav aria-label="'+escape(labels.main)+'">'+
@@ -324,7 +325,31 @@ function continueReading(guide,locale,localized) {
     link(url,label)+note+'</li>').join('')+'</ul></nav>';
 }
 
-function heritage(guide, names, searchLink, locale='en', localized=null) {
+function articleEngagement(guide, url, labels) {
+  const canonical=home+url;
+  const title=(guide.heading || guide.city)+' — '+guide.historyTitle;
+  const shareLinks=[
+    ['WhatsApp','https://wa.me/?'+new URLSearchParams({text:title+' '+canonical})],
+    ['Facebook','https://www.facebook.com/sharer/sharer.php?'+new URLSearchParams({u:canonical})],
+    ['X','https://twitter.com/intent/tweet?'+new URLSearchParams({text:title,url:canonical})],
+    ['Telegram','https://t.me/share/url?'+new URLSearchParams({url:canonical,text:title})]
+  ];
+  return '<section class="article-engagement" aria-label="'+escape(labels.shareArticle)+'"'+
+    ' data-article-url="'+escape(canonical)+'" data-article-title="'+escape(title)+'"'+
+    ' data-copied="'+escape(labels.linkCopied)+'" data-copy-failed="'+escape(labels.copyFailed)+'">'+
+    '<h2>'+escape(labels.shareArticle)+'</h2><div class="engagement-buttons">'+
+    shareLinks.map(([name,href])=>'<a href="'+escape(href)+'" rel="nofollow noreferrer">'+escape(name)+'</a>').join('')+
+    '<button type="button" data-copy-link hidden>'+escape(labels.copyLink)+'</button>'+
+    '<button type="button" data-native-share hidden>'+escape(labels.nativeShare)+'</button></div>'+
+    '<p role="status" data-share-status></p>'+
+    '<div data-article-reactions hidden><h3>'+escape(labels.reactionPrompt)+'</h3>'+
+    '<div class="engagement-buttons" role="group" aria-label="'+escape(labels.reactionPrompt)+'">'+
+    '<button type="button" data-reaction="like" aria-pressed="false">'+escape(labels.like)+'</button>'+
+    '<button type="button" data-reaction="dislike" aria-pressed="false">'+escape(labels.dislike)+'</button>'+
+    '</div><p class="reaction-note">'+escape(labels.reactionNote)+'</p></div></section>';
+}
+
+function heritage(guide, url, names, searchLink, locale='en', localized=null) {
   const labels=language[locale];
   const listed = new Set(names);
   const hotels = (guide.hotels || []).filter(hotel=>listed.has(hotel.listing));
@@ -352,7 +377,8 @@ function heritage(guide, names, searchLink, locale='en', localized=null) {
   const stayTitle = guide.stay?.title || labels.stay;
   const stayText = guide.stay ? '<p>'+escape(guide.stay.text)+contextual('stay')+'</p>' : '';
   const storyChapters = guide.chapters || [];
-  const openingPhoto = storyChapters.some(chapter=>(chapter.photo || guide.photo)?.file===guide.photo?.file)
+  const chapterFallbackPhoto = guide.photo?.coverOnly ? undefined : guide.photo;
+  const openingPhoto = storyChapters.some(chapter=>(chapter.photo || chapterFallbackPhoto)?.file===guide.photo?.file)
     ? '' : photograph(guide.photo,labels);
   const chapters = storyChapters.map((chapter,index)=>{
     const id=chapterId(chapter,index);
@@ -362,7 +388,7 @@ function heritage(guide, names, searchLink, locale='en', localized=null) {
     return '<section class="history-feature" id="'+escape(id)+'" aria-labelledby="'+escape(id+'-title')+'">'+
       '<h2 id="'+escape(id+'-title')+'">'+escape(chapter.title)+'</h2>'+
       paragraphs.map(paragraph=>'<p>'+escape(paragraph)+'</p>').join('')+
-      photograph(chapter.photo || guide.photo,labels,true,!chapter.photo || Boolean(chapter.photo.context))+
+      photograph(chapter.photo || chapterFallbackPhoto,labels,true,!chapter.photo || Boolean(chapter.photo.context))+
       '<footer class="history-feature-links">'+(related?'<p><strong>'+escape(labels.onThisTopic)+'</strong>'+related+'</p>':'')+
       '<ul><li>'+link('#what-to-see',labels.planVisit)+'</li><li>'+link('#article-sources',labels.readSources)+
       '</li><li>'+link('#'+id,labels.sectionLink)+'</li></ul>'+
@@ -384,7 +410,8 @@ function heritage(guide, names, searchLink, locale='en', localized=null) {
     continueReading(guide,locale,localized)+
     '<details class="article-sources" id="article-sources"><summary>'+escape(labels.sources)+'</summary>'+
     '<ul class="sources">'+[...sources].map(([url,label])=>'<li>'+link(url,label)+'</li>').join('')+
-    '</ul></details><p class="article-top">'+link('#article-top',labels.backToTop)+'</p></article>';
+    '</ul></details><p class="article-top">'+link('#article-top',labels.backToTop)+'</p>'+
+    articleEngagement(guide,url,labels)+'</article>';
 }
 
 function historyCards(topics,properties=false) {
@@ -467,7 +494,7 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames) {
       const ancestors=locale==='en'?[...crumb,section]:
         [['/',labels.home],[languagePath(locale),labels.guides]];
       return send(200,page({title:guide.seoTitle,summary:guide.summary,url,crumbs:ancestors,guide,
-        locale,region:guide.region,content:heritage(guide,[],'',locale,localized),variants:localized.byOriginal.get(original)}));
+        locale,region:guide.region,content:heritage(guide,url,[],'',locale,localized),variants:localized.byOriginal.get(original)}));
     }
     if (route==='history') return redirect(historyPath);
     if (route==='history/') {
@@ -496,7 +523,7 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames) {
         const counterpartGuide=localized.byPath.get(counterpartPath)?.guide;
         const followUp=(guide.city?'<p>'+link(original+'#places-to-stay',labels.directory)+'</p>':'')+
           (counterpartGuide?'<p>'+link(counterpartPath,counterpartGuide.heading)+'</p>':'');
-        const content=heritage(guide,names,searchLink,locale,localized)+(followUp?'<section>'+followUp+'</section>':'');
+        const content=heritage(guide,canonical,names,searchLink,locale,localized)+(followUp?'<section>'+followUp+'</section>':'');
         return send(200,page({title:guide.seoTitle,summary:guide.summary,url:canonical,crumbs:ancestors,
           guide,region:guide.region,content,locale,variants:localized.byOriginal.get(original)}));
       }
@@ -514,7 +541,7 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames) {
     if (route==='dagestan/') {
       const cityGuide = link(cityPath(regionByCountry.get('RU'),'RU','Makhachkala'),'Read the Makhachkala museum and hotel guide');
       return send(200,page({title:dagestan.seoTitle,summary:dagestan.summary,url:dagestanPath,crumbs:crumb,
-        guide:dagestan,region:'europe',content:heritage(dagestan,[],cityGuide,'en',localized),variants:localized.byOriginal.get(dagestanPath)}));
+        guide:dagestan,region:'europe',content:heritage(dagestan,dagestanPath,[],cityGuide,'en',localized),variants:localized.byOriginal.get(dagestanPath)}));
     }
     const legacySitemap=/^sitemap-([a-z]{2})\.xml$/.exec(route);
     if (legacySitemap) {
@@ -576,7 +603,7 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames) {
       const search=new URLSearchParams({stay:city+' · '+country});
       const searchLink=link('/?'+search+'#hotels','Search hotels in '+heading);
       if (articleGuide) {
-        content=heritage(articleGuide,names,searchLink,'en',localized)+
+        content=heritage(articleGuide,url,names,searchLink,'en',localized)+
           '<details id="places-to-stay" class="hotel-directory"><summary>Browse all '+formatNumber(count)+
           ' listed places to stay in '+escape(heading)+'</summary>';
         directoryEnd='</details>';

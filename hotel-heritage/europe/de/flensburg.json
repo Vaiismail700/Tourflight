@@ -1,36 +1,147 @@
 {
   "city": "Flensburg",
   "heading": "Flensburg",
-  "focus": "A harbour walk to the former customs warehouse",
-  "historyTitle": "A harbour walk to the former customs warehouse",
-  "seoTitle": "Flensburg heritage guide · A harbour walk to the former customs warehouse",
-  "summary": "A harbour walk to the former customs warehouse. Discover the local history and plan where to stay in Flensburg.",
+  "focus": "Harbour trade and life on the Flensburg Fjord",
+  "historyTitle": "Harbour trade and life on the Flensburg Fjord",
+  "seoTitle": "Flensburg Old Town, Harbour and Danish Heritage",
+  "summary": "Walk from Rote Straße to Flensburg Harbour, explore the rum trade and maritime museum, and see how Danish heritage shapes the border city.",
   "history": [
-    "A harbour walk to the former customs warehouse. Discover the local history and plan where to stay in Flensburg."
+    "Walk from Rote Straße to Flensburg Harbour, explore the rum trade and maritime museum, and see how Danish heritage shapes the border city."
   ],
   "sources": [
     [
       "Visit Flensburg · Historic harbour",
       "https://visitflensburg.de/things-to-do/flensburg-harbour-the-historic-hafen/"
+    ],
+    [
+      "City of Flensburg · Danish minority",
+      "https://www.flensburg.de/Leben-Soziales/Freizeit-Kultur/Stadtportrait/D%C3%A4nische-Minderheit-in-Flensburg.php?FID=2306.63117.1&ModID=7&NavID=2306.12&object=tx%7C4204.5.1"
+    ],
+    [
+      "Visit Flensburg · Old town",
+      "https://visitflensburg.de/things-to-do/flensburg-old-town/"
+    ],
+    [
+      "Visit Flensburg · City history and the rum trade",
+      "https://visitflensburg.de/flensburg-history/"
+    ],
+    [
+      "Flensburg local history series · Alexandra",
+      "https://www.stadtgeschichte-flensburg.de/arbeitshefte/Alexandra.pdf"
     ]
   ],
   "chapters": [
     {
       "id": "history",
-      "title": "The site and its history",
-      "text": "Start at Schiffbrücke and follow the harbour before entering the maritime museum. The museum occupies a former customs warehouse dating to the 1840s. The setting gives a practical context to trade: goods, their records and the officials responsible for them had to share a working waterfront."
+      "title": "A border established by a vote",
+      "text": "Flensburg’s location in Schleswig has put it within overlapping German and Danish histories. The municipality records that the border was redrawn following plebiscites in 1920, after the First World War. About three quarters of voters in Flensburg supported remaining with Germany. That decision established the city’s national position and left a Danish minority whose cultural life can still be encountered there. For a visitor, the history gives a reason to walk through the town as a place where a political boundary and a lived cultural region have different extents. The city’s account of the minority is a starting point for identifying organisations and venues beyond the harbour."
+    },
+    {
+      "id": "feature-1",
+      "title": "Follow Flensburg’s old commercial street",
+      "text": "Start on Rote Straße at the southern end of the old town. The street’s courtyards are easy to miss from the pavement, which is precisely what makes them worth looking for. A narrow entrance opens onto spaces that once gave businesses room behind their street-facing properties. Today you can browse the courtyards that are open to visitors before walking north through Südermarkt. Continue along Holm and Große Straße toward Nordermarkt. These streets make a coherent walk because each has a different relationship with the waterfront. Keep the harbour as a destination for the second half of the outing, so you can see how the walks through town and along the quay fit together."
+    },
+    {
+      "id": "feature-2",
+      "title": "From the market to the North Gate",
+      "text": "Nordermarkt is a good point to pause between the busier shopping streets and the northern end of the historic centre. From here, follow Norderstraße towards Nordertor. The surviving gate dates to 1595 and gives the walk a clear historical endpoint. Stand where you can see the shape of the passage and the buildings around it. Then retrace enough of your route to find a street running down to the quay. Crossing from the old inland street to the water lets you see the geography behind Flensburg’s commercial history in a few minutes. If you are short of time, do this loop and leave the southern courtyards for a return visit."
+    },
+    {
+      "id": "feature-3",
+      "title": "Read the Danish connection at street level",
+      "text": "Flensburg’s position near Denmark is visible in ordinary city life as well as in its institutional history. While walking through the north of the old town, look at signs, shop names and cultural listings, and notice where German and Danish appear together. Take a moment to see which language the venue itself uses before deciding which events or exhibitions to visit. For a trip that crosses the border, set aside a distinct half-day and check your onward transport in advance. You can learn much about the exchange between the two places by spending time in Flensburg itself, especially around the northern end of the old town."
     },
     {
       "id": "visit",
-      "title": "From the landmark to your itinerary",
-      "text": "The museum interprets Flensburg’s rum trade through objects such as ship instruments, logs and a recreated merchant’s office. Look at how the office and navigation displays tell different parts of a voyage and its business. If choosing a hotel, compare a harbour address for walks along the water with a location that makes the onward journey easier."
+      "title": "A warehouse that explains the shape of the quay",
+      "text": "The former customs building at Schiffbrücke gives the maritime museum a setting associated with the work it describes. Its nineteenth-century warehouse had to be within easy reach of the space where goods arrived. Before going in, trace the short distance between the water and the building and see how the frontage fits into the line of the quay. The building’s practical position helps explain why stores, records, merchants and vessels formed a single neighbourhood rather than a collection of isolated workplaces."
+    },
+    {
+      "id": "expanded-4",
+      "title": "Documents, instruments and the merchant’s office",
+      "text": "An instrument used aboard a vessel records a practical need of the crew. The pages of a log give separate evidence of events and decisions over time. A merchant’s office turns attention to the contracts, stocks and prices that shaped decisions ashore. Look for examples of all three during the visit. Together they give you a way to discuss a trade route from the perspective of both a person at sea and someone with goods or money tied up in a voyage."
+    },
+    {
+      "id": "feature-4",
+      "title": "Rum, trade and the people behind it",
+      "text": "A bottle or a merchant’s advertisement can make the rum industry look like a story of branding. The material in the maritime museum makes it possible to follow the business further back. Ask where the sugar came from, whose labour produced it and how colonial systems governed that labour. The Danish West Indies were part of a plantation economy sustained by enslavement. In Flensburg, the merchants, shipping crews and warehouses were on another part of the same commercial route. Keep those two places in view when reading the displays. The history of an individual local firm becomes more intelligible once you understand where the ingredients, capital and labour entered the supply chain."
+    },
+    {
+      "id": "expanded-3",
+      "title": "Before you go aboard Alexandra",
+      "text": "The archives document that the steamship Alexandra was built in Hamburg and christened in 1908. Its presence gives the harbour a twentieth-century layer alongside the older warehouse. Look from the quay at the deck arrangement and the relationship between the vessel and the public landing area. For a closer visit, use the operator’s current sailing or event information. If there is no sailing on your dates, the ship and its setting still provide an outdoor continuation to the maritime museum."
+    },
+    {
+      "id": "expanded-5",
+      "title": "A short route with a sheltered stop",
+      "text": "When strong wind makes the shore less comfortable, use the museum as the longest stop and walk only the section of quay near it. Then turn inland for a look at the buildings around Nordermarkt. This short route puts the former work of the harbour, the experience of a waterfront and the town square within one half-day. Check where you can sit or get out of the weather if someone in the group needs a rest before continuing."
+    },
+    {
+      "id": "feature-5",
+      "title": "Spend time on both views of the fjord",
+      "text": "The main waterfront walk offers close views of the old harbour and its vessels. If you have a second outing, use it to find a public viewpoint across the water or farther along the shore. The perspective changes how you see the town. Its buildings step up away from the water, and the docks and quays fill in the strip between the fjord and the commercial streets. Take any photographs from the public paths, leaving space for loading and waterfront activity. In poor weather the same comparison is possible on a shorter walk between waterside viewpoints. Finish at the museum or a sheltered courtyard rather than making the full shoreline route compulsory."
+    },
+    {
+      "id": "feature-6",
+      "title": "Choose a stay around the walks you want to take",
+      "text": "An address near the central shopping streets makes it easy to split the old-town walk over two days, with the harbour in one direction and Rote Straße in the other. A room near the water is convenient if you want a short outing by the quay in the evening. Rail travellers with an early departure may prefer to check the route from the station to the specific accommodation before deciding. Look at the actual entrance and walking route if steps, slopes or cobbles matter to you. Check museum opening information and any vessel sailings separately, since a waterfront walk and a boat trip have different practical requirements."
     }
   ],
   "editorialLinks": [
     {
       "section": "chapter-0",
+      "label": "City of Flensburg · Danish minority",
+      "url": "https://www.flensburg.de/Leben-Soziales/Freizeit-Kultur/Stadtportrait/D%C3%A4nische-Minderheit-in-Flensburg.php?FID=2306.63117.1&ModID=7&NavID=2306.12&object=tx%7C4204.5.1"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Flensburg · Old town",
+      "url": "https://visitflensburg.de/things-to-do/flensburg-old-town/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Flensburg · Old town",
+      "url": "https://visitflensburg.de/things-to-do/flensburg-old-town/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "City of Flensburg · Danish minority",
+      "url": "https://www.flensburg.de/Leben-Soziales/Freizeit-Kultur/Stadtportrait/D%C3%A4nische-Minderheit-in-Flensburg.php?FID=2306.63117.1&ModID=7&NavID=2306.12&object=tx%7C4204.5.1"
+    },
+    {
+      "section": "chapter-4",
       "label": "Visit Flensburg · Historic harbour",
       "url": "https://visitflensburg.de/things-to-do/flensburg-harbour-the-historic-hafen/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Visit Flensburg · Historic harbour",
+      "url": "https://visitflensburg.de/things-to-do/flensburg-harbour-the-historic-hafen/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Visit Flensburg · City history and the rum trade",
+      "url": "https://visitflensburg.de/flensburg-history/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Flensburg local history series · Alexandra",
+      "url": "https://www.stadtgeschichte-flensburg.de/arbeitshefte/Alexandra.pdf"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Visit Flensburg · Historic harbour",
+      "url": "https://visitflensburg.de/things-to-do/flensburg-harbour-the-historic-hafen/"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Visit Flensburg · Historic harbour",
+      "url": "https://visitflensburg.de/things-to-do/flensburg-harbour-the-historic-hafen/"
+    },
+    {
+      "section": "chapter-10",
+      "label": "Visit Flensburg · Old town",
+      "url": "https://visitflensburg.de/things-to-do/flensburg-old-town/"
     }
   ],
   "walk": {
@@ -40,5 +151,18 @@
   "stay": {
     "title": "Compare accommodation",
     "text": "Check the exact address, check-in time and cancellation terms before booking."
-  }
+  },
+  "photo": {
+    "file": "de-flensburg-heritage.jpg",
+    "alt": "The entrance to Flensburg Harbour",
+    "caption": "The entrance to Flensburg Harbour",
+    "w": 1440,
+    "h": 960,
+    "source": "https://commons.wikimedia.org/wiki/File:Flensburger_Hafeneinfahrt.jpg",
+    "author": "Soenke Rahn",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "license": "CC BY-SA 3.0",
+    "coverOnly": true
+  },
+  "revised": "2026-12-12"
 }

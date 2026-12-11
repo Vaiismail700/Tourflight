@@ -189,3 +189,36 @@ html[lang="bn"] .article-contents, html[lang="ar"] .article-contents { font-fami
 .history-feature .heritage-photo img { max-height: 36rem; width: auto; max-width: 100%; object-fit: contain; }
 .history-feature .context-photo { max-width: 30rem; }
 .history-feature .context-photo figcaption strong { color: var(--ink); }
+
+.heritage .article-engagement {
+  margin-block-start: 1.5rem;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid var(--line);
+  border-radius: .7rem;
+  background: var(--white);
+}
+.article-engagement h2 { font-size: 1.45rem; }
+.article-engagement [data-article-reactions] { margin-block-start: 1rem; }
+.engagement-buttons { display: flex; flex-wrap: wrap; gap: .55rem; }
+.engagement-buttons a, .engagement-buttons button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .35rem .8rem;
+  border: 1px solid var(--teal);
+  border-radius: .45rem;
+  background: var(--white);
+  color: var(--teal);
+  font: 600 .9rem/1.35 system-ui, sans-serif;
+  text-decoration: none;
+}
+.engagement-buttons button { cursor: pointer; }
+.engagement-buttons button[hidden] { display: none; }
+.engagement-buttons a:hover, .engagement-buttons button:hover { background: var(--wash); }
+.engagement-buttons button:focus-visible { outline: 3px solid #b4672c; outline-offset: 4px; }
+.engagement-buttons button[aria-pressed="true"] { background: var(--teal); color: white; }
+.article-engagement .reaction-note, .article-engagement [role="status"] {
+  color: var(--muted);
+  font-size: .9rem;
+}
+.article-engagement [role="status"]:empty { margin: 0; }

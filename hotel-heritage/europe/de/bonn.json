@@ -1,22 +1,67 @@
 {
   "city": "Bonn",
   "heading": "Bonn",
-  "historyTitle": "Beethoven’s birthplace and the streets of central Bonn",
-  "focus": "Beethoven’s birthplace and the streets of central Bonn",
-  "summary": "Explore Bonn through its historic sites and plan a hotel base around the places you want to visit.",
+  "historyTitle": "Beethoven’s birthplace through the rooms, objects and music",
+  "focus": "Beethoven’s birthplace through the rooms, objects and music",
+  "summary": "Visit Beethoven House, walk Bonn’s historic centre and explore the former government quarter, Museum Mile and Poppelsdorf.",
   "history": [
-    "Explore Bonn through its historic sites and plan a hotel base around the places you want to visit."
+    "Visit Beethoven House, walk Bonn’s historic centre and explore the former government quarter, Museum Mile and Poppelsdorf."
   ],
   "chapters": [
     {
+      "id": "feature-1",
+      "title": "Begin at Bonngasse with the evidence about Beethoven’s birth",
+      "text": "Look at the entrance to Beethoven House before going inside, and allow a few minutes to see how the building sits along Bonngasse. The date Bonn can document is Beethoven’s baptism on 17 December 1770. The city places his presumed birthday on 16 December. Keep that distinction in mind when discussing the house and its rooms. The museum interprets a family home using documents, objects and later research. Its materials make an opportunity to ask how a date enters the historical record and why another, closely related event can have a different level of certainty. A short street walk afterwards gives you time to think through those details."
+    },
+    {
       "id": "stay-option-1",
-      "title": "A baptism date and a probable birthday",
-      "text": "Bonn records Beethoven’s baptism on 17 December 1770. His birth is generally placed on the previous day at his parents’ home on Bonngasse. Distinguishing the documented baptism from the inferred birth date is useful when visiting a museum centred on the start of his life."
+      "title": "The difference between electoral Bonn and Beethoven’s later career",
+      "text": "The Beethoven family’s association with court music puts the Bonn years in a distinctive setting. It connects the household on Bonngasse with an employer whose musicians worked within an established institution. In the museum, make a note of which parts of the exhibitions explain his family and early training and which cover the much wider span of his career. The distinction helps if the famous later compositions are already familiar. For a visitor walking around Bonn, it gives the city a more concrete place in the timeline and makes the ordinary scale of the house part of its interest."
+    },
+    {
+      "id": "feature-2",
+      "title": "Listen for the place of music in the young Beethoven’s household",
+      "text": "Bonn’s account of the family points to a grandfather who led music at the electoral court and a father who sang there. This gives the story an institutional context beyond the idea of a talented child in a famous house. Read the exhibits for clues about how musical work was organised, how training could start and what opportunities were available in the city. Set aside time for any listening stations included in the exhibition route. Listening to even one early piece can help attach something audible to the names and dates. If you are interested in a performance, check the chamber music programme separately from the museum’s ordinary visitor information."
+    },
+    {
+      "id": "expanded-3",
+      "title": "Three different ways to interpret the rear building",
+      "text": "The city describes a diorama presenting Beethoven’s Bonn, a listening room where early pieces can be heard and an installation in the parents’ bedroom. Consider how each space communicates evidence. The diorama helps you picture a place at a certain time. The listening room gives you access to some of the compositions, while the bedroom connects biography to a location. If time inside is limited, choose one of the three to experience fully and use the others to support that perspective."
+    },
+    {
+      "id": "feature-3",
+      "title": "Extend the walk from the house to Bonn’s public spaces",
+      "text": "After Bonngasse, continue through the market area towards Münsterplatz. The monuments and public buildings give a wider view of Bonn than a single address can provide. Pause with time to notice how the space is used today and how it differs from the narrow approach to the museum. A walk through the centre makes a good buffer between exhibitions and is especially useful if you arrive before your museum visit. If an interior visit to the Minster matters to you, verify its visitor information independently. Travellers can combine the old town and a short Rhine outing without spending the whole afternoon moving between distant sites."
+    },
+    {
+      "id": "expanded-4",
+      "title": "A palace linked to the life of the university",
+      "text": "Poppelsdorf Palace offers a view of a different side of Bonn’s history. The city identifies the building as a former pleasure palace of the archbishops and electors of Cologne, now used by the University of Bonn for scientific collections and work. The associated botanical gardens give visitors a reason to walk out from the older central streets. Check the university’s visitor details for the specific part of the gardens or collection you want to see, since their arrangements may differ."
     },
     {
       "id": "stay-option-2",
-      "title": "A residence read through a museum",
-      "text": "The Bonngasse house is now Beethoven-Haus. Locate it within the city streets before entering. The domestic setting gives a different scale to the account of a composer whose music is usually heard in performance venues. For a concert trip, map the birthplace and your actual venue separately before settling on a hotel."
+      "title": "Bonn as a federal capital",
+      "text": "The municipality describes Bonn as the Federal Republic’s capital for forty years and as a seat of government for roughly half a century. The former parliamentary and government quarter gives those years a physical setting. Compare the map for the former quarter with your own route so you know whether you are approaching from the centre or coming straight to the area by public transport. A walk past the sites works especially well alongside an exhibition on postwar history, since the institutions on the map then have dates and stories attached to them."
+    },
+    {
+      "id": "feature-4",
+      "title": "Follow the history of the Federal Republic south of the centre",
+      "text": "The former government district offers a second reason to give Bonn two days. Use the city’s map to find the buildings associated with the federal government and parliament. Comparing the low-rise public setting of the district with the older squares around the centre helps explain how Bonn’s political role added another geography to the city. Give time to reading on site where visitor interpretation is available. For the broader story of democracy and social change after 1945, include the Haus der Geschichte. Think about pairing one set of objects inside the museum with a place you can see outside. This keeps the relationship between documents and physical locations clear."
+    },
+    {
+      "id": "expanded-5",
+      "title": "Keep the documents and the view of the Rhine together",
+      "text": "Use the city’s path through the former government quarter to connect political institutions with locations by the Rhine. Decide which stops matter to your visit before setting off, especially if you are also allocating time to the Haus der Geschichte. The path is most rewarding when a specific site can be related to an exhibit or event already encountered inside. Take a break where you can see the river and think about how differently this district reads from the squares and narrow streets around Bonngasse."
+    },
+    {
+      "id": "feature-5",
+      "title": "Choose one theme for the Museum Mile",
+      "text": "Museum Mile includes venues with different collections, so start with what you actually want to explore. For modern German history, let the Haus der Geschichte take up most of the available time. For an art-focused visit, look up what is on at the Kunstmuseum Bonn or the Bundeskunsthalle and confirm the venue on the map. If you walk from one site to another, notice how close the museums are to parts of the former government district. The relationship between the two makes this a useful base for an afternoon, with room to move between exhibition time and the outdoor route suggested by the city’s guide."
+    },
+    {
+      "id": "feature-6",
+      "title": "Pick a hotel around either the older centre or the museum district",
+      "text": "A room near the station or centre makes Bonn’s old-town walks and a Beethoven House visit straightforward. If your main purpose is the Museum Mile or meetings nearby, look at the local connection from a hotel farther south. Split a two-day visit into music and the older streets on the first day and postwar history or the museum collections on the second. If you have only one day, choose the subject you most want time to consider and let that decide your main location. Save a short Rhine walk or time in a square as breathing room between stops and confirm any entry requirements with the relevant institution."
     }
   ],
   "editorialLinks": [
@@ -29,12 +74,77 @@
       "section": "chapter-1",
       "label": "City of Bonn · Beethoven and Bonn",
       "url": "https://www.bonn.de/en/service-bieten/aktuelles-zahlen-fakten/beethoven-und-bonn?loc=en"
+    },
+    {
+      "section": "chapter-2",
+      "label": "City of Bonn · Beethoven House",
+      "url": "https://www.bonn.de/bonn-erleben/beethoven/beethoven-haus-bonn?loc=en"
+    },
+    {
+      "section": "chapter-3",
+      "label": "City of Bonn · Beethoven House",
+      "url": "https://www.bonn.de/bonn-erleben/beethoven/beethoven-haus-bonn?loc=en"
+    },
+    {
+      "section": "chapter-4",
+      "label": "City of Bonn · Beethoven and Bonn",
+      "url": "https://www.bonn.de/en/service-bieten/aktuelles-zahlen-fakten/beethoven-und-bonn?loc=en"
+    },
+    {
+      "section": "chapter-5",
+      "label": "City of Bonn · Poppelsdorf Palace",
+      "url": "https://www.bonn.de/en/bonn-erleben/besichtigen-entdecken/poppelsdorfer-schloss"
+    },
+    {
+      "section": "chapter-6",
+      "label": "City of Bonn · Former government quarter",
+      "url": "https://www.bonn.de/en/bonn-erleben/besichtigen-entdecken/politisches-bonn"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Haus der Geschichte · Bonn museum",
+      "url": "https://www.hdg.de/en/haus-der-geschichte"
+    },
+    {
+      "section": "chapter-8",
+      "label": "City of Bonn · Former government quarter",
+      "url": "https://www.bonn.de/en/bonn-erleben/besichtigen-entdecken/politisches-bonn"
+    },
+    {
+      "section": "chapter-9",
+      "label": "City of Bonn · Museum Mile and government quarter map",
+      "url": "https://www.bonn.de/medien-global/amt-03/bonn-info/stadtplan_bonn_DGB_web_2024.pdf.media/232546/stadtplan_bonn_DGB_web_2024.pdf"
+    },
+    {
+      "section": "chapter-10",
+      "label": "City of Bonn · Museum Mile and government quarter map",
+      "url": "https://www.bonn.de/medien-global/amt-03/bonn-info/stadtplan_bonn_DGB_web_2024.pdf.media/232546/stadtplan_bonn_DGB_web_2024.pdf"
     }
   ],
   "sources": [
     [
       "City of Bonn · Beethoven and Bonn",
       "https://www.bonn.de/en/service-bieten/aktuelles-zahlen-fakten/beethoven-und-bonn?loc=en"
+    ],
+    [
+      "City of Bonn · Beethoven House",
+      "https://www.bonn.de/bonn-erleben/beethoven/beethoven-haus-bonn?loc=en"
+    ],
+    [
+      "City of Bonn · Former government quarter",
+      "https://www.bonn.de/en/bonn-erleben/besichtigen-entdecken/politisches-bonn"
+    ],
+    [
+      "Haus der Geschichte · Bonn museum",
+      "https://www.hdg.de/en/haus-der-geschichte"
+    ],
+    [
+      "City of Bonn · Museum Mile and government quarter map",
+      "https://www.bonn.de/medien-global/amt-03/bonn-info/stadtplan_bonn_DGB_web_2024.pdf.media/232546/stadtplan_bonn_DGB_web_2024.pdf"
+    ],
+    [
+      "City of Bonn · Poppelsdorf Palace",
+      "https://www.bonn.de/en/bonn-erleben/besichtigen-entdecken/poppelsdorfer-schloss"
     ]
   ],
   "walk": {
@@ -44,5 +154,19 @@
   "stay": {
     "title": "Comparing rates",
     "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
-  }
+  },
+  "seoTitle": "Bonn Beethoven House, Former Capital and Museum Mile",
+  "photo": {
+    "file": "de-bonn-heritage.jpg",
+    "alt": "The façade of Beethoven House on Bonngasse in Bonn",
+    "caption": "The façade of Beethoven House on Bonngasse in Bonn",
+    "w": 1440,
+    "h": 960,
+    "source": "https://commons.wikimedia.org/wiki/File:Beethoven-Haus_in_Bonn_-_Fassade.jpg",
+    "author": "Asif Masimov",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "license": "CC BY-SA 3.0",
+    "coverOnly": true
+  },
+  "revised": "2026-12-12"
 }

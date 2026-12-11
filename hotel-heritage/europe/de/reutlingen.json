@@ -12,6 +12,10 @@
     [
       "City of Reutlingen · Old town sights",
       "https://www.reutlingen.de/de/Leben/Unsere-Stadt/Sehenswertes/Sehenswuerdigkeiten-in-der-Altstadt"
+    ],
+    [
+      "Reutlingen City Archive · Market rights, siege and St Mary’s Church",
+      "https://www.reutlingen.de/de/Kultur/Stadtarchiv/Stadtgeschichte/Streifzug-durch-die-Stadtgeschichte/Stadterhebung-und-Reichsstadt"
     ]
   ],
   "chapters": [
@@ -24,6 +28,21 @@
       "id": "visit",
       "title": "From the landmark to your itinerary",
       "text": "Continue to the surviving sections of the main wall and outer wall around the Zwinger. This second stop puts the narrow lane alongside ground shaped by defence rather than by rebuilding after the fire. If choosing a room for a walking visit, map both stops and the arrival route before booking. Keep the lane clear if it is busy."
+    },
+    {
+      "id": "detail-1",
+      "title": "St Mary’s and the memory of a medieval siege",
+      "text": "The city archive links the beginnings of St Mary’s Church to gratitude after the siege of 1247 and dates completion to 1343. The resulting timeline is longer than the episode that inspired it. Start at the church and identify the public spaces around it. A large medieval building lets you see one way citizens marked a shared experience long before the fire that reshaped other parts of the town."
+    },
+    {
+      "id": "detail-2",
+      "title": "From the church to the town walls",
+      "text": "Walk towards the Zwinger to see the relationship between the main wall and the outer defensive line. Their surviving sections illustrate how much ground could be set aside to protect a town. Continue to Spreuerhofstraße for a striking change in scale. The narrow lane belongs to the period after the 1726 fire, so the walk connects physical traces left by very different events."
+    },
+    {
+      "id": "detail-3",
+      "title": "A short circuit that rewards more time",
+      "text": "Start with the church, take an outdoor break and continue to the walls before seeing the lane. Avoid letting the unusually narrow street become the whole visit. If staying nearby, compare accommodation by the route to the centre and the station. A short distance does not always make for an easy route with a suitcase, especially where older streets narrow."
     }
   ],
   "editorialLinks": [
@@ -31,6 +50,21 @@
       "section": "chapter-0",
       "label": "City of Reutlingen · Old town sights",
       "url": "https://www.reutlingen.de/de/Leben/Unsere-Stadt/Sehenswertes/Sehenswuerdigkeiten-in-der-Altstadt"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Reutlingen City Archive · Market rights, siege and St Mary’s Church",
+      "url": "https://www.reutlingen.de/de/Kultur/Stadtarchiv/Stadtgeschichte/Streifzug-durch-die-Stadtgeschichte/Stadterhebung-und-Reichsstadt"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Reutlingen City Archive · Market rights, siege and St Mary’s Church",
+      "url": "https://www.reutlingen.de/de/Kultur/Stadtarchiv/Stadtgeschichte/Streifzug-durch-die-Stadtgeschichte/Stadterhebung-und-Reichsstadt"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Reutlingen City Archive · Market rights, siege and St Mary’s Church",
+      "url": "https://www.reutlingen.de/de/Kultur/Stadtarchiv/Stadtgeschichte/Streifzug-durch-die-Stadtgeschichte/Stadterhebung-und-Reichsstadt"
     }
   ],
   "walk": {

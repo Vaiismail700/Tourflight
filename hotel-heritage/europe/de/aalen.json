@@ -12,6 +12,10 @@
     [
       "Limesmuseum Aalen · Roman clothing programme",
       "https://www.limesmuseum.de/angebot/wie-kleiden-sich-die-roemer"
+    ],
+    [
+      "Limesmuseum · Museum and archaeological park",
+      "https://www.limesmuseum.de/angebot/fuehrung-durch-das-museum-und-den-archaeologischen-park"
     ]
   ],
   "chapters": [
@@ -24,6 +28,21 @@
       "id": "visit",
       "title": "From the landmark to your itinerary",
       "text": "The clothing activity is a specific programme, so consult the museum for availability and the regular exhibition route before travelling. If Aalen is one stop on a longer trip, choose accommodation by the route from the station to St.-Johann-Straße and by whether the museum or your onward departure is the priority."
+    },
+    {
+      "id": "detail-1",
+      "title": "What survives of the headquarters",
+      "text": "The archaeological park preserves foundation walls of the Roman headquarters. Read them from the site plan before standing beside the masonry. The foundations tell you where walls ran and how large the spaces were. Reconstructions in the museum help supply the missing height and suggest how people used those rooms. Seeing the displays first gives you features to look for outdoors, especially where a low wall is easy to pass without noticing its place in the plan."
+    },
+    {
+      "id": "detail-2",
+      "title": "A visit in two parts",
+      "text": "Allow an indoor block for excavated objects and reconstructed scenes, then reserve time for the park. Pick one subject to follow through both, such as the difference between the work of soldiers and the lives of civilians. In the museum you can examine items at close range. Outdoors you can judge how much ground the fort occupied. If the weather changes, continue the main visit indoors and keep the park as a shorter second stop."
+    },
+    {
+      "id": "detail-3",
+      "title": "Planning the museum around an arrival in Aalen",
+      "text": "Use the museum’s St.-Johann-Straße address to plan from your actual arrival point. When comparing rooms, consider whether you are staying for the museum or using Aalen as a rail stop on a wider trip. A museum-first itinerary benefits from a relaxed morning and time for the outdoor remains. A rail-first itinerary benefits from a straightforward luggage route and accommodation with check-in times that suit your connection."
     }
   ],
   "editorialLinks": [
@@ -31,6 +50,21 @@
       "section": "chapter-0",
       "label": "Limesmuseum Aalen · Roman clothing programme",
       "url": "https://www.limesmuseum.de/angebot/wie-kleiden-sich-die-roemer"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Limesmuseum · Museum and archaeological park",
+      "url": "https://www.limesmuseum.de/angebot/fuehrung-durch-das-museum-und-den-archaeologischen-park"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Limesmuseum · Museum and archaeological park",
+      "url": "https://www.limesmuseum.de/angebot/fuehrung-durch-das-museum-und-den-archaeologischen-park"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Limesmuseum · Museum and archaeological park",
+      "url": "https://www.limesmuseum.de/angebot/fuehrung-durch-das-museum-und-den-archaeologischen-park"
     }
   ],
   "walk": {
