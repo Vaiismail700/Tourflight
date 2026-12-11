@@ -325,28 +325,46 @@ function continueReading(guide,locale,localized) {
     link(url,label)+note+'</li>').join('')+'</ul></nav>';
 }
 
+const engagementIcons={
+  share:'<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10 6-3m-6 7 6 3"/>',
+  copy:'<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/>',
+  like:'<path d="M7 10v10m0-10 5-7a3 3 0 0 1 2 3l-1 4h5a2 2 0 0 1 2 2l-1 6a2 2 0 0 1-2 2H7m0-10H4v10h3"/>',
+  dislike:'<path transform="rotate(180 12 12)" d="M7 10v10m0-10 5-7a3 3 0 0 1 2 3l-1 4h5a2 2 0 0 1 2 2l-1 6a2 2 0 0 1-2 2H7m0-10H4v10h3"/>',
+  whatsapp:'<path d="M4 20l1-4a8 8 0 1 1 3 3z"/><path d="M9 9c0 3 3 6 6 6l1-2-2-1-1 1-2-2 1-1-1-2z"/>',
+  facebook:'<path d="M14 21v-8h3l.5-3H14V8c0-1 .5-2 2-2h2V3h-3c-3 0-5 2-5 5v2H7v3h3v8"/>',
+  x:'<path d="M4 4h4l12 16h-4zM19 4l-6 7m-2 2-6 7"/>',
+  telegram:'<path d="m3 11 18-7-4 16-5-5-4 3v-5zm5 2 9-6-5 8"/>',
+  check:'<path d="m5 12 4 4L19 6"/>'
+};
+function engagementIcon(name) {
+  return '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'+engagementIcons[name]+'</svg>';
+}
+
 function articleEngagement(guide, url, labels) {
   const canonical=home+url;
   const title=(guide.heading || guide.city)+' — '+guide.historyTitle;
   const shareLinks=[
-    ['WhatsApp','https://wa.me/?'+new URLSearchParams({text:title+' '+canonical})],
-    ['Facebook','https://www.facebook.com/sharer/sharer.php?'+new URLSearchParams({u:canonical})],
-    ['X','https://twitter.com/intent/tweet?'+new URLSearchParams({text:title,url:canonical})],
-    ['Telegram','https://t.me/share/url?'+new URLSearchParams({url:canonical,text:title})]
+    ['whatsapp','WhatsApp','https://wa.me/?'+new URLSearchParams({text:title+' '+canonical})],
+    ['facebook','Facebook','https://www.facebook.com/sharer/sharer.php?'+new URLSearchParams({u:canonical})],
+    ['x','X','https://twitter.com/intent/tweet?'+new URLSearchParams({text:title,url:canonical})],
+    ['telegram','Telegram','https://t.me/share/url?'+new URLSearchParams({url:canonical,text:title})]
   ];
-  return '<section class="article-engagement" aria-label="'+escape(labels.shareArticle)+'"'+
+  const reactionButton=(kind,label)=>'<button type="button" data-reaction="'+kind+
+    '" aria-pressed="false" disabled>'+engagementIcon(kind)+'<span>'+escape(label)+
+    '</span><span class="reaction-check">'+engagementIcon('check')+'</span></button>';
+  return '<section class="article-engagement" aria-labelledby="article-share-heading"'+
     ' data-article-url="'+escape(canonical)+'" data-article-title="'+escape(title)+'"'+
     ' data-copied="'+escape(labels.linkCopied)+'" data-copy-failed="'+escape(labels.copyFailed)+'">'+
-    '<h2>'+escape(labels.shareArticle)+'</h2><div class="engagement-buttons">'+
-    shareLinks.map(([name,href])=>'<a href="'+escape(href)+'" rel="nofollow noreferrer">'+escape(name)+'</a>').join('')+
-    '<button type="button" data-copy-link hidden>'+escape(labels.copyLink)+'</button>'+
-    '<button type="button" data-native-share hidden>'+escape(labels.nativeShare)+'</button></div>'+
-    '<p role="status" data-share-status></p>'+
-    '<div data-article-reactions hidden><h3>'+escape(labels.reactionPrompt)+'</h3>'+
-    '<div class="engagement-buttons" role="group" aria-label="'+escape(labels.reactionPrompt)+'">'+
-    '<button type="button" data-reaction="like" aria-pressed="false">'+escape(labels.like)+'</button>'+
-    '<button type="button" data-reaction="dislike" aria-pressed="false">'+escape(labels.dislike)+'</button>'+
-    '</div><p class="reaction-note">'+escape(labels.reactionNote)+'</p></div></section>';
+    '<div class="article-share"><h2 id="article-share-heading">'+engagementIcon('share')+'<span>'+escape(labels.shareArticle)+'</span></h2>'+
+    '<div class="share-options">'+shareLinks.map(([service,name,href])=>
+      '<a class="share-'+service+'" href="'+escape(href)+'" rel="nofollow noreferrer">'+engagementIcon(service)+'<span>'+escape(name)+'</span></a>').join('')+
+    '<button type="button" data-copy-link hidden>'+engagementIcon('copy')+'<span>'+escape(labels.copyLink)+'</span></button>'+
+    '<button type="button" data-native-share hidden>'+engagementIcon('share')+'<span>'+escape(labels.nativeShare)+'</span></button></div>'+
+    '<p role="status" data-share-status></p></div>'+
+    '<div class="article-reactions" data-article-reactions><h2 id="article-reaction-heading">'+escape(labels.reactionPrompt)+'</h2>'+
+    '<div class="reaction-options" role="group" aria-labelledby="article-reaction-heading">'+
+    reactionButton('like',labels.like)+reactionButton('dislike',labels.dislike)+
+    '</div><p class="reaction-note" hidden>'+escape(labels.reactionNote)+'</p></div></section>';
 }
 
 function heritage(guide, url, names, searchLink, locale='en', localized=null) {

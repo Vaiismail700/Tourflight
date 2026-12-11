@@ -35,12 +35,14 @@ for (const panel of document.querySelectorAll('[data-article-url]')) {
   const reactions = panel.querySelector('[data-article-reactions]');
   const buttons = reactions.querySelectorAll('[data-reaction]');
   const storageKey = 'tourflight:article-reaction:' + articleUrl;
-  let choice;
+  const note = reactions.querySelector('.reaction-note');
+  let choice = null;
+  let storageAvailable = true;
 
   try {
     choice = localStorage.getItem(storageKey);
   } catch {
-    continue;
+    storageAvailable = false;
   }
 
   function displayReaction() {
@@ -50,17 +52,21 @@ for (const panel of document.querySelectorAll('[data-article-url]')) {
   }
 
   displayReaction();
-  reactions.hidden = false;
+  note.hidden = !storageAvailable || !choice;
+  for (const button of buttons) button.disabled = false;
   reactions.addEventListener('click', event => {
     const button = event.target.closest('[data-reaction]');
     if (!button) return;
     const next = button.dataset.reaction === choice ? null : button.dataset.reaction;
     try {
-      if (next) localStorage.setItem(storageKey, next);
-      else localStorage.removeItem(storageKey);
+      if (storageAvailable) {
+        if (next) localStorage.setItem(storageKey, next);
+        else localStorage.removeItem(storageKey);
+      }
     } catch {
-      return;
+      storageAvailable = false;
     }
+    note.hidden = !storageAvailable || !next;
     choice = next;
     displayReaction();
   });
