@@ -1,0 +1,48 @@
+{
+  "city": "Frankfurt",
+  "heading": "Frankfurt",
+  "historyTitle": "From the Römerberg to Germany’s first national assembly",
+  "focus": "From the Römerberg to Germany’s first national assembly",
+  "summary": "Explore Frankfurt through its historic sites and plan a hotel base around the places you want to visit.",
+  "history": [
+    "Explore Frankfurt through its historic sites and plan a hotel base around the places you want to visit."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "Between the Römer and Paulsplatz",
+      "text": "Walk from the Römerberg towards the red sandstone Paulskirche. The short route makes it possible to compare the public setting around the Römer with that of a building associated with a national event. Look back from Paulsplatz before going inside to see how the two squares fit into the old centre."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "The assembly of 1848–49",
+      "text": "St Paul’s Church housed the first German national assembly in 1848–49. Read the civic interpretation to connect the building with the attempt to establish representative national government. When comparing hotels, check the trip to the specific venue you are visiting, since a stay near the old town serves different plans from one focused on the airport."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "City of Frankfurt · St Paul’s Church",
+      "url": "https://frankfurt.de/english/discover-and-experience/sightseeing/online-city-tour/st-pauls-church"
+    },
+    {
+      "section": "chapter-1",
+      "label": "City of Frankfurt · St Paul’s Church",
+      "url": "https://frankfurt.de/english/discover-and-experience/sightseeing/online-city-tour/st-pauls-church"
+    }
+  ],
+  "sources": [
+    [
+      "City of Frankfurt · St Paul’s Church",
+      "https://frankfurt.de/english/discover-and-experience/sightseeing/online-city-tour/st-pauls-church"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Confirm current visitor access and map the journey from your accommodation to the stops in this guide."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

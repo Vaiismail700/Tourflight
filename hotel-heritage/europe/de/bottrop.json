@@ -1,0 +1,48 @@
+{
+  "city": "Bottrop",
+  "heading": "Bottrop",
+  "historyTitle": "The Tetraeder and a mining landscape seen from above",
+  "focus": "The Tetraeder and a mining landscape seen from above",
+  "summary": "Visit Bottrop and use its local history to plan your route and choose a practical place to stay.",
+  "history": [
+    "Visit Bottrop and use its local history to plan your route and choose a practical place to stay."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "Find the Beckstraße spoil heap",
+      "text": "The municipal planning document records the installation of the Tetraeder on the Beckstraße heap in 1995. Begin by looking at the rise from a public approach. The sculpture stands on ground shaped by industrial activity, so the hill is as important to the visit as the structure on top."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "Read the view in relation to the climb",
+      "text": "An elevated platform makes the surrounding districts visible together. Use the official route and check access before setting out. If you are staying elsewhere in the Ruhr, plan the trip to the Beckstraße approach and back as one journey. The nearest room in a straight line is only useful if it has a practical walking or transit connection."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "City of Bottrop · Planning document for the Tetraeder area",
+      "url": "https://www.o-sp.de/download/bottrop/143035#page=3"
+    },
+    {
+      "section": "chapter-1",
+      "label": "City of Bottrop · Planning document for the Tetraeder area",
+      "url": "https://www.o-sp.de/download/bottrop/143035#page=3"
+    }
+  ],
+  "sources": [
+    [
+      "City of Bottrop · Planning document for the Tetraeder area",
+      "https://www.o-sp.de/download/bottrop/143035#page=3"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Check current visitor access and the specific route from your hotel before setting out."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

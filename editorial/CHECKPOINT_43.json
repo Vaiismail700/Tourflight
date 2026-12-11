@@ -1,0 +1,21 @@
+{
+  "base": "Tourflight_Checkpoint_42.zip",
+  "new_destination_guides": 10,
+  "revised_existing_guides": 0,
+  "validated_local_routes": [
+    "/hotels/europe/de/Braunschweig.html",
+    "/hotels/europe/de/D%C3%BCsseldorf.html",
+    "/hotels/europe/de/Darmstadt.html",
+    "/hotels/europe/de/Dortmund.html",
+    "/hotels/europe/de/Erfurt.html",
+    "/hotels/europe/de/Hannover.html",
+    "/hotels/europe/de/Jena.html",
+    "/hotels/europe/de/Kassel.html",
+    "/hotels/europe/de/Stuttgart.html",
+    "/hotels/europe/de/Ulm.html"
+  ],
+  "live_deployment": false,
+  "notes": [
+    "Catalogue fixture used for local validation."
+  ]
+}

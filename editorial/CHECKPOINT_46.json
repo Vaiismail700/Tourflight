@@ -1,0 +1,18 @@
+{
+  "base": "Tourflight_Checkpoint_45.zip",
+  "new_german_guides": 10,
+  "total_guides": 320,
+  "locally_verified_routes": [
+    "/hotels/europe/de/Aalen.html",
+    "/hotels/europe/de/Hanau.html",
+    "/hotels/europe/de/Heilbronn.html",
+    "/hotels/europe/de/Krefeld.html",
+    "/hotels/europe/de/Mannheim.html",
+    "/hotels/europe/de/Marburg.html",
+    "/hotels/europe/de/Neuss.html",
+    "/hotels/europe/de/Offenbach.html",
+    "/hotels/europe/de/Reutlingen.html",
+    "/hotels/europe/de/Wetzlar.html"
+  ],
+  "live_deployment": false
+}

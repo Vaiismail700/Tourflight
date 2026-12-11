@@ -1,0 +1,44 @@
+{
+  "city": "Celle",
+  "heading": "Celle",
+  "focus": "A castle visit through the rooms of the former residence",
+  "historyTitle": "A castle visit through the rooms of the former residence",
+  "seoTitle": "Celle heritage guide · A castle visit through the rooms of the former residence",
+  "summary": "A castle visit through the rooms of the former residence. Discover the local history and plan where to stay in Celle.",
+  "history": [
+    "A castle visit through the rooms of the former residence. Discover the local history and plan where to stay in Celle."
+  ],
+  "sources": [
+    [
+      "Celle Tourism",
+      "https://www.celle-tourismus.de/erleben-entdecken/schloss"
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "history",
+      "title": "The site and its history",
+      "text": "Start with a circuit of the castle to see the scale of the residence before entering the museum. The Residenzmuseum gives the building a historical setting through the lives of its former occupants and the rooms in which they received visitors. Use the official tour description to see which rooms belong to the route you are considering."
+    },
+    {
+      "id": "visit",
+      "title": "From the landmark to your itinerary",
+      "text": "Plan the museum and a guided tour separately because the visitor information lists different arrangements for them. Leave time afterwards to walk from the castle into the centre. An old-town hotel helps if you want to make several short outings during the day. If arriving late by rail, compare that benefit with the actual walk from the station and the property’s check-in arrangements."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Celle Tourism",
+      "url": "https://www.celle-tourismus.de/erleben-entdecken/schloss"
+    }
+  ],
+  "walk": {
+    "title": "Plan the visit",
+    "text": "Check venue access and transport before setting out in Celle."
+  },
+  "stay": {
+    "title": "Compare accommodation",
+    "text": "Check the exact address, check-in time and cancellation terms before booking."
+  }
+}

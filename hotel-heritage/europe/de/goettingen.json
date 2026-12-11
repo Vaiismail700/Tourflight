@@ -1,0 +1,48 @@
+{
+  "city": "Göttingen",
+  "heading": "Göttingen",
+  "historyTitle": "A university town from its market fountain to its research buildings",
+  "focus": "A university town from its market fountain to its research buildings",
+  "summary": "Visit Göttingen and use its local history to plan your route and choose a practical place to stay.",
+  "history": [
+    "Visit Göttingen and use its local history to plan your route and choose a practical place to stay."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "Begin with a public landmark",
+      "text": "The Gänseliesel fountain is an easy point from which to orient a walk. Spend time in the surrounding streets before heading to a university building. Starting with the town gives the university a civic setting and lets you see how academic destinations fit into existing routes used by residents."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "Plan around the named campus address",
+      "text": "The university dates its foundation to 1737. A present-day visit for a conference or research appointment can involve a particular department rather than one central destination. Map your building before choosing a hotel. For a short trip that combines the historic centre and academic work, compare the first morning journey and the walk back after dinner."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "University of Göttingen · City and university",
+      "url": "https://www.uni-goettingen.de/en/420824.html"
+    },
+    {
+      "section": "chapter-1",
+      "label": "University of Göttingen · City and university",
+      "url": "https://www.uni-goettingen.de/en/420824.html"
+    }
+  ],
+  "sources": [
+    [
+      "University of Göttingen · City and university",
+      "https://www.uni-goettingen.de/en/420824.html"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Check current visitor access and the specific route from your hotel before setting out."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "city": "Hannover",
+  "heading": "Hannover",
+  "historyTitle": "Herrenhausen and the shaping of the Great Garden",
+  "focus": "Herrenhausen and the shaping of the Great Garden",
+  "summary": "Plan a visit to Hannover around its heritage sites and select a convenient area to stay.",
+  "history": [
+    "Plan a visit to Hannover around its heritage sites and select a convenient area to stay."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "A garden grows beyond its first enclosure",
+      "text": "Johann Friedrich commissioned an early pleasure garden at Herrenhausen. The area occupied by the present Great Parterre was part of that early project. Under gardener Martin Charbonnier the Great Garden reached its current form and extent by 1714. Find the parterre before moving outward to appreciate the change in scale."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "Walk the axes and then change direction",
+      "text": "See how a long axis lines up parts of the garden and where crossing pathways offer a different view. Put the grounds into your itinerary as a dedicated stop. If staying near Hannover’s main station, confirm the connection to Herrenhausen and check the opening schedule for the individual garden sites."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "City of Hannover · History of the Great Garden",
+      "url": "https://herrenhaeuser-gaerten.hannover.de/Herrenhausen-erleben/Gro%C3%9Fer-Garten/Geschichte"
+    },
+    {
+      "section": "chapter-1",
+      "label": "City of Hannover · History of the Great Garden",
+      "url": "https://herrenhaeuser-gaerten.hannover.de/Herrenhausen-erleben/Gro%C3%9Fer-Garten/Geschichte"
+    }
+  ],
+  "sources": [
+    [
+      "City of Hannover · History of the Great Garden",
+      "https://herrenhaeuser-gaerten.hannover.de/Herrenhausen-erleben/Gro%C3%9Fer-Garten/Geschichte"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Check the venue’s current visitor information and map your route from the chosen accommodation."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

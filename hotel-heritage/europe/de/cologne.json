@@ -1,0 +1,48 @@
+{
+  "city": "Cologne",
+  "heading": "Cologne",
+  "historyTitle": "The cathedral, its long construction and the Rhine",
+  "focus": "The cathedral, its long construction and the Rhine",
+  "summary": "Explore Cologne through its historic sites and plan a hotel base around the places you want to visit.",
+  "history": [
+    "Explore Cologne through its historic sites and plan a hotel base around the places you want to visit."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "From 1248 to 1880",
+      "text": "Building began in 1248, but the cathedral reached completion only in 1880. Those dates bracket distinct generations of work. Stand back in the cathedral square to see the twin towers as part of the finished composition, then use the interpretation inside to trace how the earlier Gothic project continued across centuries."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "Walk from the cathedral to the river",
+      "text": "After the cathedral, head towards the Rhine and look back at the skyline. The riverbank gives the building a different scale from the close view at its entrance. For an overnight stay, a station-area room suits a rail arrival. Compare it with an old-town address if evening walks along the river are a priority."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Cologne Cathedral",
+      "url": "https://whc.unesco.org/en/list/292/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Cologne Cathedral",
+      "url": "https://whc.unesco.org/en/list/292/"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Cologne Cathedral",
+      "https://whc.unesco.org/en/list/292/"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Confirm current visitor access and map the journey from your accommodation to the stops in this guide."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

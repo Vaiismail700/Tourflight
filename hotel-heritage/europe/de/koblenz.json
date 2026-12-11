@@ -1,0 +1,48 @@
+{
+  "city": "Koblenz",
+  "heading": "Koblenz",
+  "historyTitle": "A riverside walk to the monument at Deutsches Eck",
+  "focus": "A riverside walk to the monument at Deutsches Eck",
+  "summary": "Visit Koblenz and use its local history to plan your route and choose a practical place to stay.",
+  "history": [
+    "Visit Koblenz and use its local history to plan your route and choose a practical place to stay."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "Approach from one river and leave along the other",
+      "text": "At Deutsches Eck the Moselle meets the Rhine. Walking in from one bank and departing on the other helps distinguish the directions shown on a street map. Give yourself time to stop at the confluence before concentrating on the monument. The meeting of the rivers is the reason the site reads differently from other squares in the centre."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "Place the inauguration in the record",
+      "text": "The city archive dates the monument’s inauguration to 31 August 1897. Its inventory also records work on riverside public space and other proposed monuments. Those records offer a way to study the site as part of a changing waterfront. For a hotel stay, decide whether the riverside walk or an early railway departure is the more regular journey."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Koblenz City Archive · Monument records",
+      "url": "https://www.koblenz.de/leben-in-koblenz/kultur/stadtarchiv/bestaende/stadtarchiv-findbuch-6.pdf#page=16"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Koblenz City Archive · Monument records",
+      "url": "https://www.koblenz.de/leben-in-koblenz/kultur/stadtarchiv/bestaende/stadtarchiv-findbuch-6.pdf#page=16"
+    }
+  ],
+  "sources": [
+    [
+      "Koblenz City Archive · Monument records",
+      "https://www.koblenz.de/leben-in-koblenz/kultur/stadtarchiv/bestaende/stadtarchiv-findbuch-6.pdf#page=16"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Check current visitor access and the specific route from your hotel before setting out."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

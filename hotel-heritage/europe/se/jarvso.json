@@ -1,0 +1,62 @@
+{
+  "city": "Järvsö",
+  "heading": "Järvsö",
+  "historyTitle": "Helsingegården hotel and hostel: what is verified",
+  "focus": "Helsingegården hotel and hostel: what is verified",
+  "summary": "Helsingegården in Järvsö operates as a hotel and hostel in a former rural household school. Its own site and the regional tourism listing do not identify a hotel chain.",
+  "history": [
+    "Helsingegården in Järvsö operates as a hotel and hostel in a former rural household school. Its own site and the regional tourism listing do not identify a hotel chain."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "Does Helsingegården belong to a hotel chain?",
+      "text": "A chain affiliation could not be verified from the property’s own website or the regional tourism listing. The sources present the property as Helsingegården, a hotel and hostel in Järvsö. If you are trying to use points, a voucher or a corporate rate, ask the property directly before booking."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "Check the category before comparing prices",
+      "text": "The official site describes a main building and two other houses with guest rooms, as well as apartments. Compare the exact category offered for your dates. Ask about private or shared facilities, linen and breakfast rather than assuming hotel and hostel terms are interchangeable."
+    },
+    {
+      "id": "stay-option-3",
+      "title": "Match the address to your arrival plan",
+      "text": "The regional tourism listing gives Helsingegården 6, Järvsö. Use that address when checking the trip from your station or activity. Confirm how you will get the keys if you expect to arrive late, and check which building your booking is in if stairs or walking distance matter."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Helsingegården · Official accommodation site",
+      "url": "https://helsingegarden.se/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Helsingegården · Official accommodation site",
+      "url": "https://helsingegarden.se/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Destination Hälsingland · Helsingegården listing",
+      "url": "https://visit.destinationhalsingland.se/sv/boende/1534951/helsingeg%C3%A5rden/detaljer"
+    }
+  ],
+  "sources": [
+    [
+      "Helsingegården · Official accommodation site",
+      "https://helsingegarden.se/"
+    ],
+    [
+      "Destination Hälsingland · Helsingegården listing",
+      "https://visit.destinationhalsingland.se/sv/boende/1534951/helsingeg%C3%A5rden/detaljer"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Use the official property contact for current availability, room arrangements and any chain or loyalty-program question."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

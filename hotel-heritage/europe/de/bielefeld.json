@@ -1,0 +1,48 @@
+{
+  "city": "Bielefeld",
+  "heading": "Bielefeld",
+  "historyTitle": "Sparrenburg and the route through the Teutoburg Forest",
+  "focus": "Sparrenburg and the route through the Teutoburg Forest",
+  "summary": "Visit Bielefeld and use its local history to plan your route and choose a practical place to stay.",
+  "history": [
+    "Visit Bielefeld and use its local history to plan your route and choose a practical place to stay."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "A castle with two responsibilities",
+      "text": "Sparrenburg is first documented in 1256, although its exact building date is uncertain. The Counts of Ravensberg used it as an administrative seat. The location also protected the developing town and the pass through the Teutoburg Forest. Look towards the slope on your approach: the fortification’s position makes better sense in relation to the pass than it does from the courtyard alone."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "From the town to the ridge",
+      "text": "Visit the lower streets first and leave a separate block of time for the climb. The walk clarifies how close the administrative centre was to the town without being part of its everyday street network. If arriving by rail, choose accommodation for the journeys you will repeat. Check the walking gradient before treating a hotel near the castle as the easiest base."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Verkehrsverein Bielefeld · Sparrenburg",
+      "url": "https://www.verkehrsverein-bielefeld.de/sparrenburg"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Verkehrsverein Bielefeld · Sparrenburg",
+      "url": "https://www.verkehrsverein-bielefeld.de/sparrenburg"
+    }
+  ],
+  "sources": [
+    [
+      "Verkehrsverein Bielefeld · Sparrenburg",
+      "https://www.verkehrsverein-bielefeld.de/sparrenburg"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Check current visitor access and the specific route from your hotel before setting out."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

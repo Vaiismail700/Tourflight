@@ -1,0 +1,48 @@
+{
+  "city": "Duisburg",
+  "heading": "Duisburg",
+  "historyTitle": "An ironworks becomes a public landscape",
+  "focus": "An ironworks becomes a public landscape",
+  "summary": "Visit Duisburg and use its local history to plan your route and choose a practical place to stay.",
+  "history": [
+    "Visit Duisburg and use its local history to plan your route and choose a practical place to stay."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "The last tapping at Blast Furnace 5",
+      "text": "Production at the Thyssen ironworks in Duisburg-Meiderich ended on 4 April 1985 with Blast Furnace 5’s final tapping. Start with the furnace in view and consult the park map. The industrial buildings were designed to move materials in a particular order across land that is now experienced by visitors on foot."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "A park made with the existing site",
+      "text": "The landscape park was developed to designs by Peter Latz and Partner. Compare a route through the former works with one through its open areas. The layout gives both industrial preservation and the reuse of land their own place. If this is your main destination, check connections to Duisburg-Nord before selecting a hotel near the main station."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Landschaftspark Duisburg-Nord · Background",
+      "url": "https://www.landschaftspark.de/en/background-knowledge/introduction/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Landschaftspark Duisburg-Nord · Background",
+      "url": "https://www.landschaftspark.de/en/background-knowledge/introduction/"
+    }
+  ],
+  "sources": [
+    [
+      "Landschaftspark Duisburg-Nord · Background",
+      "https://www.landschaftspark.de/en/background-knowledge/introduction/"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Check current visitor access and the specific route from your hotel before setting out."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

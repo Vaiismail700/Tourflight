@@ -1,0 +1,58 @@
+{
+  "city": "Neu-Ulm",
+  "heading": "Neu-Ulm",
+  "historyTitle": "Where to stay on either side of the Danube",
+  "focus": "Where to stay on either side of the Danube",
+  "summary": "Compare central Neu-Ulm with accommodation across the Danube in Ulm, based on the trips you will make each day.",
+  "history": [
+    "Compare central Neu-Ulm with accommodation across the Danube in Ulm, based on the trips you will make each day."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "Central Neu-Ulm for plans on the Bavarian side",
+      "text": "Start with the exact address of your meeting, venue or family visit. A central Neu-Ulm room is practical when most of those trips stay on the same riverbank. Glacis Park occupies parts of the former federal fortifications and can be a useful landmark when orienting yourself in the centre."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "Compare Ulm by the actual crossing",
+      "text": "Search results can bring up both Neu-Ulm and Ulm. If your hotel and destination are on opposite banks, compare the route via a bridge instead of relying on the distance between the two map pins. Check the journey at arrival time and for your evening return, especially if you will use public transport."
+    },
+    {
+      "id": "stay-option-3",
+      "title": "Parking and check-in can decide a short stay",
+      "text": "A late arrival or early departure may make parking and entry more important than being close to a sightseeing landmark. Request the garage entrance and clearance if relevant. For furnished apartments, check whether keys are collected on site and how the final price compares with a hotel for the same stay."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Tourism Ulm and Neu-Ulm · Glacis Park",
+      "url": "https://tourismus.ulm.de/en/discover/ulm-and-neu-ulm/sights/federal-fortifications/glacis-anlagen"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Tourism Ulm and Neu-Ulm · Glacis Park",
+      "url": "https://tourismus.ulm.de/en/discover/ulm-and-neu-ulm/sights/federal-fortifications/glacis-anlagen"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Tourism Ulm and Neu-Ulm · Glacis Park",
+      "url": "https://tourismus.ulm.de/en/discover/ulm-and-neu-ulm/sights/federal-fortifications/glacis-anlagen"
+    }
+  ],
+  "sources": [
+    [
+      "Tourism Ulm and Neu-Ulm · Glacis Park",
+      "https://tourismus.ulm.de/en/discover/ulm-and-neu-ulm/sights/federal-fortifications/glacis-anlagen"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Compare the crossing and the station or car park you will actually use before choosing between Ulm and Neu-Ulm."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

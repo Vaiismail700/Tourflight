@@ -1,0 +1,44 @@
+{
+  "city": "Zwickau",
+  "heading": "Zwickau",
+  "focus": "From Audi to Trabant through the former factory halls",
+  "historyTitle": "From Audi to Trabant through the former factory halls",
+  "seoTitle": "Zwickau heritage guide · From Audi to Trabant through the former factory halls",
+  "summary": "From Audi to Trabant through the former factory halls. Discover the local history and plan where to stay in Zwickau.",
+  "history": [
+    "From Audi to Trabant through the former factory halls. Discover the local history and plan where to stay in Zwickau."
+  ],
+  "sources": [
+    [
+      "August Horch Museum",
+      "https://www.horch-museum.de/en/"
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "history",
+      "title": "The site and its history",
+      "text": "The August Horch Museum stands at a site central to Audi’s early history. DKW cars and Trabants were later made in the same halls. Start by arranging those names in sequence. The shared workplace makes the changes in the city’s manufacturing history more concrete than a row of cars grouped only by their outward appearance."
+    },
+    {
+      "id": "visit",
+      "title": "From the landmark to your itinerary",
+      "text": "Choose one or two exhibits that show how vehicles were produced as well as how they looked when finished. The museum is on Audistraße. If it is the main reason for your visit, check the route there from the station and the town centre before choosing a room. Verify special closures with the museum before setting off."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "August Horch Museum",
+      "url": "https://www.horch-museum.de/en/"
+    }
+  ],
+  "walk": {
+    "title": "Plan the visit",
+    "text": "Check venue access and transport before setting out in Zwickau."
+  },
+  "stay": {
+    "title": "Compare accommodation",
+    "text": "Check the exact address, check-in time and cancellation terms before booking."
+  }
+}

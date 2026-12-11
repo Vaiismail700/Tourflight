@@ -1,0 +1,48 @@
+{
+  "city": "Münster",
+  "heading": "Münster",
+  "historyTitle": "The Hall of Peace and the reconstructed Prinzipalmarkt",
+  "focus": "The Hall of Peace and the reconstructed Prinzipalmarkt",
+  "summary": "Explore Münster through its historic sites and plan a hotel base around the places you want to visit.",
+  "history": [
+    "Explore Münster through its historic sites and plan a hotel base around the places you want to visit."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "A Gothic town hall with a later rebuilding",
+      "text": "The town hall dates to the mid-fourteenth century. Its high-gabled exterior was reconstructed in the 1950s. View it from Prinzipalmarkt before entering, so that the public frontage and the room for diplomacy can be understood as different parts of a building with several historical phases."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "Place the treaty precisely",
+      "text": "The Spanish–Dutch treaty, part of the Peace of Westphalia, was confirmed here in 1648. The Hall of Peace gives that event a particular address within the city. Stay near the old centre if the museums and civic buildings are the focus. Check access to the hall separately from your plans for the surrounding streets."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Museums in Münster · Hall of Peace",
+      "url": "https://www.museen-in-muenster.de/en/details/en-hall-of-peace"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Museums in Münster · Hall of Peace",
+      "url": "https://www.museen-in-muenster.de/en/details/en-hall-of-peace"
+    }
+  ],
+  "sources": [
+    [
+      "Museums in Münster · Hall of Peace",
+      "https://www.museen-in-muenster.de/en/details/en-hall-of-peace"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Confirm current visitor access and map the journey from your accommodation to the stops in this guide."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

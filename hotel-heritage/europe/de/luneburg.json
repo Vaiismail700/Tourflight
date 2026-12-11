@@ -1,0 +1,44 @@
+{
+  "city": "Lüneburg",
+  "heading": "Lüneburg",
+  "focus": "From salt boiling to a museum at the former works",
+  "historyTitle": "From salt boiling to a museum at the former works",
+  "seoTitle": "Lüneburg heritage guide · From salt boiling to a museum at the former works",
+  "summary": "From salt boiling to a museum at the former works. Discover the local history and plan where to stay in Lüneburg.",
+  "history": [
+    "From salt boiling to a museum at the former works. Discover the local history and plan where to stay in Lüneburg."
+  ],
+  "sources": [
+    [
+      "German Salt Museum",
+      "https://www.salzmuseum.de/de/museum"
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "history",
+      "title": "The site and its history",
+      "text": "The German Salt Museum occupies the former Lüneburg saltworks. Boiled salt was produced at the site for more than a millennium, and its trade brought wealth to the Hanseatic town. Begin with the process of making salt: the museum lets you connect the material people bought with the sustained work of producing it at one location."
+    },
+    {
+      "id": "visit",
+      "title": "From the landmark to your itinerary",
+      "text": "The works closed in 1980. Local campaigning helped bring the museum into being in 1989. Set aside time for that chapter, since the survival of an industrial place depended on people deciding what to preserve after production stopped. Combine the museum with an old-town walk and compare your accommodation options by the route to both stops."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "German Salt Museum",
+      "url": "https://www.salzmuseum.de/de/museum"
+    }
+  ],
+  "walk": {
+    "title": "Plan the visit",
+    "text": "Check venue access and transport before setting out in Lüneburg."
+  },
+  "stay": {
+    "title": "Compare accommodation",
+    "text": "Check the exact address, check-in time and cancellation terms before booking."
+  }
+}

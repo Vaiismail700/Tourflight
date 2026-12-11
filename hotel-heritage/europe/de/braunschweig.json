@@ -1,0 +1,48 @@
+{
+  "city": "Braunschweig",
+  "heading": "Braunschweig",
+  "historyTitle": "Dankwarderode Castle and two periods of building",
+  "focus": "Dankwarderode Castle and two periods of building",
+  "summary": "Plan a visit to Braunschweig around its heritage sites and select a convenient area to stay.",
+  "history": [
+    "Plan a visit to Braunschweig around its heritage sites and select a convenient area to stay."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "A residence for Henry the Lion",
+      "text": "Henry the Lion had a residence built between 1160 and 1175, drawing on imperial palace models. Begin outside at Burgplatz and look at the position of the residence on the square. The setting helps distinguish the public role of the site from the dating of individual parts."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "A later interpretation of the Romanesque",
+      "text": "Ludwig Winter directed the Neo-Romanesque rebuilding between 1887 and 1906. The city currently lists the castle interior as closed until further notice. Plan around the exterior and confirm status if an interior visit matters. A central stay is useful if you want to make the square one stop in a longer old-town walk."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "City of Braunschweig · Dankwarderode Castle",
+      "url": "https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_burg_dankwarderode.php"
+    },
+    {
+      "section": "chapter-1",
+      "label": "City of Braunschweig · Dankwarderode Castle",
+      "url": "https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_burg_dankwarderode.php"
+    }
+  ],
+  "sources": [
+    [
+      "City of Braunschweig · Dankwarderode Castle",
+      "https://www.braunschweig.de/tourismus/ihr-besuch-in-braunschweig/sehenswuerdigkeiten/eintraege-sehenswuerdigkeiten/_burg_dankwarderode.php"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Check the venue’s current visitor information and map your route from the chosen accommodation."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

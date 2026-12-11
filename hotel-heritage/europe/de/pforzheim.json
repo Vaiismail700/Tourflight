@@ -1,0 +1,48 @@
+{
+  "city": "Pforzheim",
+  "heading": "Pforzheim",
+  "historyTitle": "Inside Pforzheim’s jewellery and watchmaking workshops",
+  "focus": "Inside Pforzheim’s jewellery and watchmaking workshops",
+  "summary": "Visit Pforzheim and use its local history to plan your route and choose a practical place to stay.",
+  "history": [
+    "Visit Pforzheim and use its local history to plan your route and choose a practical place to stay."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "From finished pieces to machinery",
+      "text": "The city dates its jewellery and watch industries to 1767. The Technical Museum has occupied the former Kollmar and Jourdan jewellery factory since 1983. Start by looking at the building as a place of work. Then use the exhibits to trace how different tools shaped successive stages of a piece of jewellery or a watch."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "Make time for demonstrations",
+      "text": "The museum describes demonstrations of some of its machines. Check the current programme if seeing equipment in motion matters to you. Compare what a machine does with what is visible on a finished object. For an overnight stay, map the museum on Bleichstraße along with any other exhibition and your onward transport."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "City of Pforzheim · Technical Museum",
+      "url": "https://www.pforzheim.de/buerger/buergerservice/pf0/service-bw/organisationseinheiten/show/6021837-technisches-museum-der-pforzheimer-schmuck-und-uhrenindustrie.html?cont=1"
+    },
+    {
+      "section": "chapter-1",
+      "label": "City of Pforzheim · Technical Museum",
+      "url": "https://www.pforzheim.de/buerger/buergerservice/pf0/service-bw/organisationseinheiten/show/6021837-technisches-museum-der-pforzheimer-schmuck-und-uhrenindustrie.html?cont=1"
+    }
+  ],
+  "sources": [
+    [
+      "City of Pforzheim · Technical Museum",
+      "https://www.pforzheim.de/buerger/buergerservice/pf0/service-bw/organisationseinheiten/show/6021837-technisches-museum-der-pforzheimer-schmuck-und-uhrenindustrie.html?cont=1"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Check current visitor access and the specific route from your hotel before setting out."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

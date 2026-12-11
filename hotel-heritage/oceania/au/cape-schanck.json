@@ -1,0 +1,62 @@
+{
+  "city": "Cape Schanck, Victoria",
+  "heading": "Cape Schanck",
+  "historyTitle": "Resort stays and the lighthouse coast",
+  "focus": "Resort stays and the lighthouse coast",
+  "summary": "Compare a Cape Schanck resort stay with a base elsewhere on the Mornington Peninsula for a visit to the lighthouse reserve.",
+  "history": [
+    "Compare a Cape Schanck resort stay with a base elsewhere on the Mornington Peninsula for a visit to the lighthouse reserve."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "Choose around the part of the peninsula you will use",
+      "text": "The lighthouse reserve makes sense as the focus of a coastal itinerary. If you also plan to spend time in other peninsula towns, plot the drives to all your destinations before choosing a resort. Check the actual entrance rather than using the name Cape Schanck as a distance estimate."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "Check where your room is within the resort",
+      "text": "RACV lists accommodation at its Cape Schanck Resort and identifies some ocean-view rooms as separate from the main building. If you expect to use the restaurant or spa, ask how your specific room connects to those facilities. For a mobility requirement, request a description of the whole route from parking to your room."
+    },
+    {
+      "id": "stay-option-3",
+      "title": "Plan reserve access separately",
+      "text": "Parks Victoria describes an accessible path from adjacent parking into the reserve and an all-abilities toilet at the Cape Schanck car park. Look up the individual lookout or trail you intend to visit as conditions and accessibility can differ. Reserve access is a separate question from resort availability."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Parks Victoria · Cape Schanck Lighthouse Reserve",
+      "url": "https://www.parks.vic.gov.au/places-to-see/parks/cape-schanck-lighthouse-reserve"
+    },
+    {
+      "section": "chapter-1",
+      "label": "RACV · Cape Schanck Resort accommodation",
+      "url": "https://www.racv.com.au/travel-experiences/resorts/search.html?adults=2&kids=0&resortIds=72448"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Parks Victoria · Cape Schanck Lighthouse Reserve",
+      "url": "https://www.parks.vic.gov.au/places-to-see/parks/cape-schanck-lighthouse-reserve"
+    }
+  ],
+  "sources": [
+    [
+      "Parks Victoria · Cape Schanck Lighthouse Reserve",
+      "https://www.parks.vic.gov.au/places-to-see/parks/cape-schanck-lighthouse-reserve"
+    ],
+    [
+      "RACV · Cape Schanck Resort accommodation",
+      "https://www.racv.com.au/travel-experiences/resorts/search.html?adults=2&kids=0&resortIds=72448"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Check the reserve’s latest notices, then confirm the room location and any dining reservations with the resort."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

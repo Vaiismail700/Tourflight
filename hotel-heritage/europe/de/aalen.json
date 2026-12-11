@@ -1,0 +1,44 @@
+{
+  "city": "Aalen",
+  "heading": "Aalen",
+  "focus": "Discovering Roman frontier life at the Limesmuseum",
+  "historyTitle": "Discovering Roman frontier life at the Limesmuseum",
+  "seoTitle": "Aalen heritage guide · Discovering Roman frontier life at the Limesmuseum",
+  "summary": "Discovering Roman frontier life at the Limesmuseum. Discover the local history and plan where to stay in Aalen.",
+  "history": [
+    "Discovering Roman frontier life at the Limesmuseum. Discover the local history and plan where to stay in Aalen."
+  ],
+  "sources": [
+    [
+      "Limesmuseum Aalen · Roman clothing programme",
+      "https://www.limesmuseum.de/angebot/wie-kleiden-sich-die-roemer"
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "history",
+      "title": "The site and its history",
+      "text": "Start at the Limesmuseum on St.-Johann-Straße with a question about the people on the Roman frontier: what would distinguish a cavalry soldier from someone going about a civilian day? The museum’s clothing programme uses the outfits of mounted soldiers and civilians to make that distinction tangible. Compare what a person wore with what an exhibit can tell you about their work."
+    },
+    {
+      "id": "visit",
+      "title": "From the landmark to your itinerary",
+      "text": "The clothing activity is a specific programme, so consult the museum for availability and the regular exhibition route before travelling. If Aalen is one stop on a longer trip, choose accommodation by the route from the station to St.-Johann-Straße and by whether the museum or your onward departure is the priority."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Limesmuseum Aalen · Roman clothing programme",
+      "url": "https://www.limesmuseum.de/angebot/wie-kleiden-sich-die-roemer"
+    }
+  ],
+  "walk": {
+    "title": "Plan the visit",
+    "text": "Check venue access and transport before setting out in Aalen."
+  },
+  "stay": {
+    "title": "Compare accommodation",
+    "text": "Check the exact address, check-in time and cancellation terms before booking."
+  }
+}

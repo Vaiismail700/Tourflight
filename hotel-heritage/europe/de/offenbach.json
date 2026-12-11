@@ -1,0 +1,44 @@
+{
+  "city": "Offenbach",
+  "heading": "Offenbach",
+  "focus": "Leather, design education and a museum founded in 1917",
+  "historyTitle": "Leather, design education and a museum founded in 1917",
+  "seoTitle": "Offenbach heritage guide · Leather, design education and a museum founded in 1917",
+  "summary": "Leather, design education and a museum founded in 1917. Discover the local history and plan where to stay in Offenbach.",
+  "history": [
+    "Leather, design education and a museum founded in 1917. Discover the local history and plan where to stay in Offenbach."
+  ],
+  "sources": [
+    [
+      "German Leather Museum · Museum history",
+      "https://www.ledermuseum.de/en/museum/history"
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "history",
+      "title": "The site and its history",
+      "text": "Architect Hugo Eberhardt established the German Leather Museum in Offenbach in 1917. Its early collection supported the education of artisans and designers at the local technical school. Begin with an object you recognise and consider which choices about its form, finish and use might have been worth teaching."
+    },
+    {
+      "id": "visit",
+      "title": "From the landmark to your itinerary",
+      "text": "Read the collection as evidence of design and manufacture as well as the finished material. Confirm the exhibitions on your dates before choosing a visit around a particular object. If your itinerary includes both Offenbach and Frankfurt, check the journey to the museum and your other destinations from the individual hotel address."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "German Leather Museum · Museum history",
+      "url": "https://www.ledermuseum.de/en/museum/history"
+    }
+  ],
+  "walk": {
+    "title": "Plan the visit",
+    "text": "Check venue access and transport before setting out in Offenbach."
+  },
+  "stay": {
+    "title": "Compare accommodation",
+    "text": "Check the exact address, check-in time and cancellation terms before booking."
+  }
+}

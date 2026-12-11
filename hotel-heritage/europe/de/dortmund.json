@@ -1,0 +1,48 @@
+{
+  "city": "Dortmund",
+  "heading": "Dortmund",
+  "historyTitle": "Zeche Zollern and the work behind its Art Nouveau doorway",
+  "focus": "Zeche Zollern and the work behind its Art Nouveau doorway",
+  "summary": "Plan a visit to Dortmund around its heritage sites and select a convenient area to stay.",
+  "history": [
+    "Plan a visit to Dortmund around its heritage sites and select a convenient area to stay."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "Start outside the engine house",
+      "text": "The colliery was built between 1898 and 1904. The engine house entrance uses stained glass in an Art Nouveau design. See it after taking in the surrounding industrial buildings so the contrast between decoration and the everyday requirements of the works has a setting."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "A building that helped save the site",
+      "text": "The museum associates recognition of the engine house in the 1960s with the survival of the larger complex. Make a second stop at the exhibitions about miners to connect architecture with working life. Compare a central hotel with accommodation closer to your planned museum route, especially for an early or late arrival."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "LWL Museum · Zollern Colliery",
+      "url": "https://zeche-zollern.lwl.org/en/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "LWL Museum · Zollern Colliery",
+      "url": "https://zeche-zollern.lwl.org/en/"
+    }
+  ],
+  "sources": [
+    [
+      "LWL Museum · Zollern Colliery",
+      "https://zeche-zollern.lwl.org/en/"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Check the venue’s current visitor information and map your route from the chosen accommodation."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

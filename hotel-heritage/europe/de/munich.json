@@ -1,0 +1,48 @@
+{
+  "city": "Munich",
+  "heading": "Munich",
+  "historyTitle": "Marienplatz and the stories told by the Glockenspiel",
+  "focus": "Marienplatz and the stories told by the Glockenspiel",
+  "summary": "Explore Munich through its historic sites and plan a hotel base around the places you want to visit.",
+  "history": [
+    "Explore Munich through its historic sites and plan a hotel base around the places you want to visit."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "Read the square before looking up",
+      "text": "Start across Marienplatz from the New Town Hall to see how its façade addresses the square. The Glockenspiel sits high on the building. Give yourself a view clear enough to watch the figures before stepping closer to consider the detailing on the town hall itself."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "Two scenes and two reasons to linger",
+      "text": "One Glockenspiel scene depicts the 1568 wedding of Duke Wilhelm V and Renata of Lorraine. Another presents the Coopers’ Dance. Check the city’s programme before arranging a visit around a performance. Compare an old-town room for evening walks with a station-area address if onward rail travel takes priority."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "City of Munich · Marienplatz and the Old Town",
+      "url": "https://www.muenchen.de/en/sights/attractions/marienplatz-munichs-old-town"
+    },
+    {
+      "section": "chapter-1",
+      "label": "City of Munich · Marienplatz and the Old Town",
+      "url": "https://www.muenchen.de/en/sights/attractions/marienplatz-munichs-old-town"
+    }
+  ],
+  "sources": [
+    [
+      "City of Munich · Marienplatz and the Old Town",
+      "https://www.muenchen.de/en/sights/attractions/marienplatz-munichs-old-town"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Confirm current visitor access and map the journey from your accommodation to the stops in this guide."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "city": "Flensburg",
+  "heading": "Flensburg",
+  "focus": "A harbour walk to the former customs warehouse",
+  "historyTitle": "A harbour walk to the former customs warehouse",
+  "seoTitle": "Flensburg heritage guide · A harbour walk to the former customs warehouse",
+  "summary": "A harbour walk to the former customs warehouse. Discover the local history and plan where to stay in Flensburg.",
+  "history": [
+    "A harbour walk to the former customs warehouse. Discover the local history and plan where to stay in Flensburg."
+  ],
+  "sources": [
+    [
+      "Visit Flensburg · Historic harbour",
+      "https://visitflensburg.de/things-to-do/flensburg-harbour-the-historic-hafen/"
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "history",
+      "title": "The site and its history",
+      "text": "Start at Schiffbrücke and follow the harbour before entering the maritime museum. The museum occupies a former customs warehouse dating to the 1840s. The setting gives a practical context to trade: goods, their records and the officials responsible for them had to share a working waterfront."
+    },
+    {
+      "id": "visit",
+      "title": "From the landmark to your itinerary",
+      "text": "The museum interprets Flensburg’s rum trade through objects such as ship instruments, logs and a recreated merchant’s office. Look at how the office and navigation displays tell different parts of a voyage and its business. If choosing a hotel, compare a harbour address for walks along the water with a location that makes the onward journey easier."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Visit Flensburg · Historic harbour",
+      "url": "https://visitflensburg.de/things-to-do/flensburg-harbour-the-historic-hafen/"
+    }
+  ],
+  "walk": {
+    "title": "Plan the visit",
+    "text": "Check venue access and transport before setting out in Flensburg."
+  },
+  "stay": {
+    "title": "Compare accommodation",
+    "text": "Check the exact address, check-in time and cancellation terms before booking."
+  }
+}

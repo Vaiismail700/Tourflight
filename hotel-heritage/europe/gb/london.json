@@ -1,6 +1,6 @@
 {
   "city": "London",
-  "summary": "Walk from the Thames to Covent Garden and discover the different histories of The Savoy and Claridge's.",
+  "summary": "Choose a London hotel by neighbourhood and transport, then explore the existing heritage guide to The Savoy, Claridge’s and the Strand.",
   "historyTitle": "Where the river meets the theatre district",
   "history": [
     "Stand on Waterloo Bridge and the reason to stay near the Strand starts to make sense. On one side of the river is the South Bank. On the north side, Somerset House sits between the water and the road that leads toward Covent Garden. Government offices once occupied the neoclassical complex. A century later, theatre producer Richard D’Oyly Carte brought a new kind of hotel to the same stretch of the city when The Savoy opened in 1889. The neighbourhood gets its character from those overlapping histories.",
@@ -58,9 +58,17 @@
     [
       "Somerset House Trust · History of Somerset House",
       "https://www.somersethouse.org.uk/about-us/history"
+    ],
+    [
+      "Visit London · Where to stay",
+      "https://www.visitlondon.com/where-to-stay"
+    ],
+    [
+      "Transport for London · Elizabeth line and Heathrow",
+      "https://tfl.gov.uk/help-with-travel/ways-to-travel/getting-to-and-from-heathrow-on-the-elizabeth-line"
     ]
   ],
-  "focus": "The Strand, The Savoy & Claridge’s",
+  "focus": "Hotels by neighbourhood, The Savoy and Claridge’s",
   "revised": "2026-12-06",
   "photo": {
     "file": "london.jpg",
@@ -78,8 +86,8 @@
     "text": "Begin in the courtyard at Somerset House, then walk toward Covent Garden for its market streets and theatres. Return by the Strand or continue toward Trafalgar Square. If the river is your focus, cross Waterloo Bridge and look back at the buildings from the South Bank. Choose one of those directions each time you leave the hotel and the area works well over several short outings."
   },
   "stay": {
-    "title": "The Strand or Mayfair?",
-    "text": "Choose the Strand if theatre plans, Somerset House or daily walks by the Thames will anchor the visit. Choose Mayfair for quieter streets around Brook Street and easy walks toward Bond Street and Burlington Arcade. The Savoy and Claridge’s reflect different stories and suit different London stays, even though both are in the centre."
+    "title": "Choose a London base",
+    "text": "Choose the neighbourhood closest to the trips you will make most. Compare the final price and the room type before booking. The Strand and Mayfair heritage stops remain useful if you are considering The Savoy or Claridge’s."
   },
   "chapters": [
     {
@@ -109,6 +117,21 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "author": "CVB, edited by Cart"
       }
+    },
+    {
+      "id": "stay-option-1",
+      "title": "Covent Garden and the Strand for evening plans",
+      "text": "Consider Covent Garden or the Strand if several nights end in the West End. Map the walk back from the theatre you are actually attending. Ask whether your room faces a main road if you want a quieter stay. A cheaper room farther from the theatre can still make sense if the late return route is straightforward."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "South Bank or Westminster for a sightseeing base",
+      "text": "Compare the bank of the Thames where most of your plans fall. A South Bank hotel can suit a riverside itinerary, while Westminster can suit days starting near its sights. If you expect to cross regularly, map the crossing you will actually use and check lift access if needed."
+    },
+    {
+      "id": "stay-option-3",
+      "title": "Paddington for a Heathrow arrival",
+      "text": "The Elizabeth line connects Paddington with Heathrow and continues through central London. Use TfL to check your terminal and weekend service before treating the airport link as the deciding factor. Compare the airport transfer with your daily route to attractions so you can tell which location saves more journeys."
     }
   ],
   "explore": [
@@ -136,6 +159,21 @@
       "section": "chapter-1",
       "url": "/hotels/history/savoy-strand/",
       "label": "Read the history of The Savoy and its Strand address"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit London · Where to stay",
+      "url": "https://www.visitlondon.com/where-to-stay"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Visit London · Where to stay",
+      "url": "https://www.visitlondon.com/where-to-stay"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Transport for London · Elizabeth line and Heathrow",
+      "url": "https://tfl.gov.uk/help-with-travel/ways-to-travel/getting-to-and-from-heathrow-on-the-elizabeth-line"
     }
   ]
 }

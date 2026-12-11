@@ -1,0 +1,44 @@
+{
+  "city": "Heilbronn",
+  "heading": "Heilbronn",
+  "focus": "Science in a former warehouse and a purpose-built extension",
+  "historyTitle": "Science in a former warehouse and a purpose-built extension",
+  "seoTitle": "Heilbronn heritage guide · Science in a former warehouse and a purpose-built extension",
+  "summary": "Science in a former warehouse and a purpose-built extension. Discover the local history and plan where to stay in Heilbronn.",
+  "history": [
+    "Science in a former warehouse and a purpose-built extension. Discover the local history and plan where to stay in Heilbronn."
+  ],
+  "sources": [
+    [
+      "City of Heilbronn · experimenta",
+      "https://www.heilbronn.de/bildung/lebenslanges-lernen/experimenta.html"
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "history",
+      "title": "The site and its history",
+      "text": "Experimenta brings hands-on science into the historic Hagenbucher warehouse and a newer building designed by Sauerbruch Hutton. Approach the complex from a point where the different buildings can be seen together. Their juxtaposition makes the reuse of the older structure as visible as the exhibition inside."
+    },
+    {
+      "id": "visit",
+      "title": "From the landmark to your itinerary",
+      "text": "Choose the activities that suit your group before booking, particularly if visiting with children who may want longer at individual exhibits. Allow a separate outdoor walk so the visit is not limited to the galleries. When choosing a hotel, check the actual pedestrian route to the science centre from your accommodation."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "City of Heilbronn · experimenta",
+      "url": "https://www.heilbronn.de/bildung/lebenslanges-lernen/experimenta.html"
+    }
+  ],
+  "walk": {
+    "title": "Plan the visit",
+    "text": "Check venue access and transport before setting out in Heilbronn."
+  },
+  "stay": {
+    "title": "Compare accommodation",
+    "text": "Check the exact address, check-in time and cancellation terms before booking."
+  }
+}

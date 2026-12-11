@@ -1,0 +1,48 @@
+{
+  "city": "Kassel",
+  "heading": "Kassel",
+  "historyTitle": "Why the water runs downhill at Bergpark Wilhelmshöhe",
+  "focus": "Why the water runs downhill at Bergpark Wilhelmshöhe",
+  "summary": "Plan a visit to Kassel around its heritage sites and select a convenient area to stay.",
+  "history": [
+    "Plan a visit to Kassel around its heritage sites and select a convenient area to stay."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "Follow the difference in elevation",
+      "text": "The historic water displays work by gravity, moving water from the foot of the Hercules monument towards the palace pond without pumps. On a map, find where the route starts and ends. The height difference helps explain why the park can use the landscape itself as part of the mechanism."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "Visit with or without a display",
+      "text": "The water displays run on scheduled days. Check the current programme before making them the centre of the day. A walk at another time still lets you study the course of the water and the relationship of the monuments to the slope. Factor the park approach into your hotel choice if it is the principal visit."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Visit Kassel · Bergpark water features",
+      "url": "https://visit.kassel.de/en/poi/water-features"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Kassel · Bergpark water features",
+      "url": "https://visit.kassel.de/en/poi/water-features"
+    }
+  ],
+  "sources": [
+    [
+      "Visit Kassel · Bergpark water features",
+      "https://visit.kassel.de/en/poi/water-features"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Check the venue’s current visitor information and map your route from the chosen accommodation."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

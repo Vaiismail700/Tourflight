@@ -1,0 +1,48 @@
+{
+  "city": "Darmstadt",
+  "heading": "Darmstadt",
+  "historyTitle": "Artists’ houses and exhibitions at Mathildenhöhe",
+  "focus": "Artists’ houses and exhibitions at Mathildenhöhe",
+  "summary": "Plan a visit to Darmstadt around its heritage sites and select a convenient area to stay.",
+  "history": [
+    "Plan a visit to Darmstadt around its heritage sites and select a convenient area to stay."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "Start with a neighbourhood of experiments",
+      "text": "Grand Duke Ernst Ludwig supported an artists’ colony on Mathildenhöhe. Its members designed spaces for both work and domestic life. Walk among the buildings and compare the entry and window arrangements. Those practical details make the designs legible as proposals for how people might live and work."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "See the role of exhibitions",
+      "text": "Successive international exhibitions expanded the colony. Separate the buildings you can view from public space from the venues that need an interior visit. A central hotel can work for several city stops, while an uphill visit to Mathildenhöhe is best planned around the route from your particular address."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Mathildenhöhe Darmstadt",
+      "url": "https://whc.unesco.org/en/list/1614/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Mathildenhöhe Darmstadt",
+      "url": "https://whc.unesco.org/en/list/1614/"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Mathildenhöhe Darmstadt",
+      "https://whc.unesco.org/en/list/1614/"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Check the venue’s current visitor information and map your route from the chosen accommodation."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

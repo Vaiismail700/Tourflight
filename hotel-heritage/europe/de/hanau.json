@@ -1,0 +1,44 @@
+{
+  "city": "Hanau",
+  "heading": "Hanau",
+  "focus": "The Brothers Grimm in the market square",
+  "historyTitle": "The Brothers Grimm in the market square",
+  "seoTitle": "Hanau heritage guide · The Brothers Grimm in the market square",
+  "summary": "The Brothers Grimm in the market square. Discover the local history and plan where to stay in Hanau.",
+  "history": [
+    "The Brothers Grimm in the market square. Discover the local history and plan where to stay in Hanau."
+  ],
+  "sources": [
+    [
+      "City of Hanau · Brothers Grimm National Monument",
+      "https://www.gude-hanau.de/ausgehen/146105/index.html"
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "history",
+      "title": "The site and its history",
+      "text": "Jacob and Wilhelm Grimm appear together in bronze in front of the Neustadt Town Hall. Jacob stands and Wilhelm sits. Take in the monument from across the market square first: its location shows how Hanau placed two scholars and tale collectors within a space used for everyday civic life."
+    },
+    {
+      "id": "visit",
+      "title": "From the landmark to your itinerary",
+      "text": "The square marks the start of the German Fairy Tale Route towards Bremen. For a short Hanau visit, give the monument and streets around the market their own walk before deciding whether to follow the longer route. A room near the square will suit this visit, while early rail departures are best planned using the exact station on your ticket."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "City of Hanau · Brothers Grimm National Monument",
+      "url": "https://www.gude-hanau.de/ausgehen/146105/index.html"
+    }
+  ],
+  "walk": {
+    "title": "Plan the visit",
+    "text": "Check venue access and transport before setting out in Hanau."
+  },
+  "stay": {
+    "title": "Compare accommodation",
+    "text": "Check the exact address, check-in time and cancellation terms before booking."
+  }
+}

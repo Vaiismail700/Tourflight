@@ -1,0 +1,48 @@
+{
+  "city": "Ulm",
+  "heading": "Ulm",
+  "historyTitle": "Ulm Minster from the square to the Danube skyline",
+  "focus": "Ulm Minster from the square to the Danube skyline",
+  "summary": "Plan a visit to Ulm around its heritage sites and select a convenient area to stay.",
+  "history": [
+    "Plan a visit to Ulm around its heritage sites and select a convenient area to stay."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "Begin with the work of 1377",
+      "text": "The foundation stone was laid in 1377. From the square, look at the tower in relation to the body of the church. Its prominence makes the Minster a reference point around Ulm, but the space at its base also lets you see how the church fits the streets and buildings of the centre."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "Compare two views of the river city",
+      "text": "A tower ascent, where available, gives a view towards the Danube and Neu-Ulm. The river walk offers a useful alternative and a different perspective on the spire. Confirm tower access first, then compare hotels by the bank on which your main destinations lie and the crossing you will need."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Tourism Ulm and Neu-Ulm · Ulm Minster",
+      "url": "https://gruppen.ulm.de/en/discover/ulm-and-neu-ulm/sights/historical-sights/muenster-ulm"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Tourism Ulm and Neu-Ulm · Ulm Minster",
+      "url": "https://gruppen.ulm.de/en/discover/ulm-and-neu-ulm/sights/historical-sights/muenster-ulm"
+    }
+  ],
+  "sources": [
+    [
+      "Tourism Ulm and Neu-Ulm · Ulm Minster",
+      "https://gruppen.ulm.de/en/discover/ulm-and-neu-ulm/sights/historical-sights/muenster-ulm"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Check the venue’s current visitor information and map your route from the chosen accommodation."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

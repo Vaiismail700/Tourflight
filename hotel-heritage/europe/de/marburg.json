@@ -1,0 +1,44 @@
+{
+  "city": "Marburg",
+  "heading": "Marburg",
+  "focus": "The Oberstadt and a castle above the Lahn",
+  "historyTitle": "The Oberstadt and a castle above the Lahn",
+  "seoTitle": "Marburg heritage guide · The Oberstadt and a castle above the Lahn",
+  "summary": "The Oberstadt and a castle above the Lahn. Discover the local history and plan where to stay in Marburg.",
+  "history": [
+    "The Oberstadt and a castle above the Lahn. Discover the local history and plan where to stay in Marburg."
+  ],
+  "sources": [
+    [
+      "Visit Marburg · City landmarks",
+      "https://visitmarburg.com/discover/landmarks/"
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "history",
+      "title": "The site and its history",
+      "text": "Visit St Elizabeth’s Church before ascending to the Oberstadt and landgraves’ castle. The route gives the church, old streets and hilltop residence distinct settings. At the castle, look for the Gothic Princes’ Hall in the interpretation and place the 1529 meeting between Martin Luther and Huldrych Zwingli within the building’s history."
+    },
+    {
+      "id": "visit",
+      "title": "From the landmark to your itinerary",
+      "text": "Then walk back to the lower town by an open public route. The slopes matter when choosing accommodation: an Upper Town address puts you near the old streets but may involve a climb from the station. Compare the actual elevation and accessibility of the route if travelling with luggage or a pushchair."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Visit Marburg · City landmarks",
+      "url": "https://visitmarburg.com/discover/landmarks/"
+    }
+  ],
+  "walk": {
+    "title": "Plan the visit",
+    "text": "Check venue access and transport before setting out in Marburg."
+  },
+  "stay": {
+    "title": "Compare accommodation",
+    "text": "Check the exact address, check-in time and cancellation terms before booking."
+  }
+}

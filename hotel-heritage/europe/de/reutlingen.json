@@ -1,0 +1,44 @@
+{
+  "city": "Reutlingen",
+  "heading": "Reutlingen",
+  "focus": "The lane after the fire and the surviving town defences",
+  "historyTitle": "The lane after the fire and the surviving town defences",
+  "seoTitle": "Reutlingen heritage guide · The lane after the fire and the surviving town defences",
+  "summary": "The lane after the fire and the surviving town defences. Discover the local history and plan where to stay in Reutlingen.",
+  "history": [
+    "The lane after the fire and the surviving town defences. Discover the local history and plan where to stay in Reutlingen."
+  ],
+  "sources": [
+    [
+      "City of Reutlingen · Old town sights",
+      "https://www.reutlingen.de/de/Leben/Unsere-Stadt/Sehenswertes/Sehenswuerdigkeiten-in-der-Altstadt"
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "history",
+      "title": "The site and its history",
+      "text": "Spreuerhofstraße took shape after the city fire of 1726. Look at it from a public approach first so you can see how little space lies between the buildings. Its narrowness is a useful introduction to the way a city street can record the circumstances of rebuilding long after an event."
+    },
+    {
+      "id": "visit",
+      "title": "From the landmark to your itinerary",
+      "text": "Continue to the surviving sections of the main wall and outer wall around the Zwinger. This second stop puts the narrow lane alongside ground shaped by defence rather than by rebuilding after the fire. If choosing a room for a walking visit, map both stops and the arrival route before booking. Keep the lane clear if it is busy."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "City of Reutlingen · Old town sights",
+      "url": "https://www.reutlingen.de/de/Leben/Unsere-Stadt/Sehenswertes/Sehenswuerdigkeiten-in-der-Altstadt"
+    }
+  ],
+  "walk": {
+    "title": "Plan the visit",
+    "text": "Check venue access and transport before setting out in Reutlingen."
+  },
+  "stay": {
+    "title": "Compare accommodation",
+    "text": "Check the exact address, check-in time and cancellation terms before booking."
+  }
+}

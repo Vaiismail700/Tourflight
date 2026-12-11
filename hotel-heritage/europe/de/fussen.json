@@ -1,0 +1,44 @@
+{
+  "city": "Füssen",
+  "heading": "Füssen",
+  "focus": "Painted façades at the High Castle",
+  "historyTitle": "Painted façades at the High Castle",
+  "seoTitle": "Füssen heritage guide · Painted façades at the High Castle",
+  "summary": "Painted façades at the High Castle. Discover the local history and plan where to stay in Füssen.",
+  "history": [
+    "Painted façades at the High Castle. Discover the local history and plan where to stay in Füssen."
+  ],
+  "sources": [
+    [
+      "Füssen Tourism",
+      "https://www.fuessen.de/en/culture/castles-museums/high-castle/"
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "history",
+      "title": "The site and its history",
+      "text": "The High Castle served as a summer residence of the prince-bishops of Augsburg. Look at the late Gothic complex from below before climbing to its courtyard. In the courtyard, compare the painted details with the real openings and edges of the building. The decoration can suggest depth from a distance, so moving closer changes how clearly you can tell paint from architecture."
+    },
+    {
+      "id": "visit",
+      "title": "From the landmark to your itinerary",
+      "text": "The castle also houses art galleries, including the municipal collection of late Gothic work. The gallery visit has a different focus from the exterior walk and is worth planning separately. For a stay centred on Füssen itself, compare old-town accommodation with an address closer to the station and check how the uphill route fits your plans."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Füssen Tourism",
+      "url": "https://www.fuessen.de/en/culture/castles-museums/high-castle/"
+    }
+  ],
+  "walk": {
+    "title": "Plan the visit",
+    "text": "Check venue access and transport before setting out in Füssen."
+  },
+  "stay": {
+    "title": "Compare accommodation",
+    "text": "Check the exact address, check-in time and cancellation terms before booking."
+  }
+}

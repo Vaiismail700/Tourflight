@@ -1,0 +1,48 @@
+{
+  "city": "Karlsruhe",
+  "heading": "Karlsruhe",
+  "historyTitle": "Tracing the fan-shaped city from Karlsruhe Palace",
+  "focus": "Tracing the fan-shaped city from Karlsruhe Palace",
+  "summary": "Visit Karlsruhe and use its local history to plan your route and choose a practical place to stay.",
+  "history": [
+    "Visit Karlsruhe and use its local history to plan your route and choose a practical place to stay."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "Start with the tower on the map",
+      "text": "Margrave Karl Wilhelm founded the palace and town in 1715. The palace tower anchors a plan with 32 radiating axes. Follow one straight approach towards the palace and leave it by another route. The change in direction makes the plan easier to see than standing at the end of a single avenue."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "A residence becomes a museum",
+      "text": "The palace ceased to serve as a ducal residence after the events of 1918 and became the home of the Badisches Landesmuseum in 1919. Consult the museum’s renovation information for access and exhibition locations. A central stay makes sense for a walk based on the street plan, while the venue list should guide your plans for museum interiors."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Badisches Landesmuseum · Karlsruhe Palace",
+      "url": "https://www.landesmuseum.de/en/renovation/information"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Badisches Landesmuseum · Karlsruhe Palace",
+      "url": "https://www.landesmuseum.de/en/renovation/information"
+    }
+  ],
+  "sources": [
+    [
+      "Badisches Landesmuseum · Karlsruhe Palace",
+      "https://www.landesmuseum.de/en/renovation/information"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Check current visitor access and the specific route from your hotel before setting out."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

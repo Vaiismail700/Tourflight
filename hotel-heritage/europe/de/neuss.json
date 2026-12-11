@@ -1,0 +1,44 @@
+{
+  "city": "Neuss",
+  "heading": "Neuss",
+  "focus": "Reading the late Romanesque Minster of St Quirinus",
+  "historyTitle": "Reading the late Romanesque Minster of St Quirinus",
+  "seoTitle": "Neuss heritage guide · Reading the late Romanesque Minster of St Quirinus",
+  "summary": "Reading the late Romanesque Minster of St Quirinus. Discover the local history and plan where to stay in Neuss.",
+  "history": [
+    "Reading the late Romanesque Minster of St Quirinus. Discover the local history and plan where to stay in Neuss."
+  ],
+  "sources": [
+    [
+      "City of Neuss · Minster interpretation panel",
+      "https://www.neuss.de/fileadmin/Redaktion/downloads/themen/erleben/geschichte/neuss-historisch/quirinus-muenster/neuss-historisch_quirinus-muenster_info-en.pdf"
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "history",
+      "title": "The site and its history",
+      "text": "The foundation stone of St Quirinus’ Minster was laid on 9 October 1209 under master builder Wolbero. Take a distant view where the dome helps locate the church, then go around the outside. That approach gives a sense of how the late Romanesque building registers both as a landmark and as a structure in the streets."
+    },
+    {
+      "id": "visit",
+      "title": "From the landmark to your itinerary",
+      "text": "Use the city’s interpretation panel before entering and check visiting times around services. If staying overnight, compare your walk to the minster with the journey to any regional train you need. Choose by the route you will actually make rather than by a hotel description that simply says central."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "City of Neuss · Minster interpretation panel",
+      "url": "https://www.neuss.de/fileadmin/Redaktion/downloads/themen/erleben/geschichte/neuss-historisch/quirinus-muenster/neuss-historisch_quirinus-muenster_info-en.pdf"
+    }
+  ],
+  "walk": {
+    "title": "Plan the visit",
+    "text": "Check venue access and transport before setting out in Neuss."
+  },
+  "stay": {
+    "title": "Compare accommodation",
+    "text": "Check the exact address, check-in time and cancellation terms before booking."
+  }
+}

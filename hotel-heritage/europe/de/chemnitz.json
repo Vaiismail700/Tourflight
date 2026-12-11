@@ -1,0 +1,44 @@
+{
+  "city": "Chemnitz",
+  "heading": "Chemnitz",
+  "focus": "Industrial design inside a former factory hall",
+  "historyTitle": "Industrial design inside a former factory hall",
+  "seoTitle": "Chemnitz heritage guide · Industrial design inside a former factory hall",
+  "summary": "Industrial design inside a former factory hall. Discover the local history and plan where to stay in Chemnitz.",
+  "history": [
+    "Industrial design inside a former factory hall. Discover the local history and plan where to stay in Chemnitz."
+  ],
+  "sources": [
+    [
+      "City of Chemnitz · Industrial Museum",
+      "https://www.chemnitz.de/en/culture/museums/museums_museums_facilities/industrial_museum_chemnitz"
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "history",
+      "title": "The site and its history",
+      "text": "The Chemnitz Industrial Museum occupies a hall built in 1907 by Hermann and Alfred Escher in a historic manufacturing district. Take in the hall before choosing an object to study. The building gives the exhibition a sense of scale and lets a visitor think about how much room industrial production needed."
+    },
+    {
+      "id": "visit",
+      "title": "From the landmark to your itinerary",
+      "text": "The museum follows production, consumption and technical change in Saxony. Pick an exhibit and trace how it connects the work of making a product with the people who used it. The museum is on Zwickauer Straße, so plot the trip from your chosen hotel rather than assuming it is on the same walking route as every central attraction."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "City of Chemnitz · Industrial Museum",
+      "url": "https://www.chemnitz.de/en/culture/museums/museums_museums_facilities/industrial_museum_chemnitz"
+    }
+  ],
+  "walk": {
+    "title": "Plan the visit",
+    "text": "Check venue access and transport before setting out in Chemnitz."
+  },
+  "stay": {
+    "title": "Compare accommodation",
+    "text": "Check the exact address, check-in time and cancellation terms before booking."
+  }
+}

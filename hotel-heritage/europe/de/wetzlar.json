@@ -1,0 +1,44 @@
+{
+  "city": "Wetzlar",
+  "heading": "Wetzlar",
+  "focus": "A literary address in the former Teutonic Order courtyard",
+  "historyTitle": "A literary address in the former Teutonic Order courtyard",
+  "seoTitle": "Wetzlar heritage guide · A literary address in the former Teutonic Order courtyard",
+  "summary": "A literary address in the former Teutonic Order courtyard. Discover the local history and plan where to stay in Wetzlar.",
+  "history": [
+    "A literary address in the former Teutonic Order courtyard. Discover the local history and plan where to stay in Wetzlar."
+  ],
+  "sources": [
+    [
+      "City of Wetzlar · Lottehof and Lottehaus",
+      "https://wetzlar.de/tourismus/entdecken-und-erleben/sehenswertes-in-wetzlar/altstadt-und-dom/lottestrasse-8-10.php"
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "history",
+      "title": "The site and its history",
+      "text": "The Lottehof dates to a Teutonic Order establishment recorded from 1285. The same courtyard offers a later story through Charlotte Buff and her encounter with Goethe in summer 1772. Begin with the layout of the courtyard, then visit the Lottehaus to distinguish the historical person from the literary fame attached to Werther."
+    },
+    {
+      "id": "visit",
+      "title": "From the landmark to your itinerary",
+      "text": "The Lottehaus has commemorated that encounter since 1922, and the town museum occupies the former main building. Check which exhibitions are open before planning the two stops together. An old-town hotel suits a short literary walk, while a station-area stay may work better when you have a tight travel connection."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "City of Wetzlar · Lottehof and Lottehaus",
+      "url": "https://wetzlar.de/tourismus/entdecken-und-erleben/sehenswertes-in-wetzlar/altstadt-und-dom/lottestrasse-8-10.php"
+    }
+  ],
+  "walk": {
+    "title": "Plan the visit",
+    "text": "Check venue access and transport before setting out in Wetzlar."
+  },
+  "stay": {
+    "title": "Compare accommodation",
+    "text": "Check the exact address, check-in time and cancellation terms before booking."
+  }
+}

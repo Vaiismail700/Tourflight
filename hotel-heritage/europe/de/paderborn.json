@@ -1,0 +1,48 @@
+{
+  "city": "Paderborn",
+  "heading": "Paderborn",
+  "historyTitle": "The Pader springs and the site of Charlemagne’s palace",
+  "focus": "The Pader springs and the site of Charlemagne’s palace",
+  "summary": "Visit Paderborn and use its local history to plan your route and choose a practical place to stay.",
+  "history": [
+    "Visit Paderborn and use its local history to plan your route and choose a practical place to stay."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "Two early dates beside the springs",
+      "text": "Paderborn’s visitor guide associates Charlemagne with a castle near the Pader springs in 777. In 799 he received Pope Leo III at Paderborn. Put those dates in order before interpreting the surviving sites. An early building project and a recorded royal meeting establish different parts of the history of the precinct."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "Walk the lower ground as well as the centre",
+      "text": "Link a public path near the springs with the palace area. From the lower paths you can see how closely flowing water and the historic centre are situated. The walk also helps when choosing a base: check the route from your accommodation to the station and the centre individually instead of assuming both are equally convenient."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Paderborn visitor guide · City history",
+      "url": "https://traveller-eu.ru/sites/default/files/2019-09/Welcome_Internet.pdf#page=2"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Paderborn visitor guide · City history",
+      "url": "https://traveller-eu.ru/sites/default/files/2019-09/Welcome_Internet.pdf#page=2"
+    }
+  ],
+  "sources": [
+    [
+      "Paderborn visitor guide · City history",
+      "https://traveller-eu.ru/sites/default/files/2019-09/Welcome_Internet.pdf#page=2"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Check current visitor access and the specific route from your hotel before setting out."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

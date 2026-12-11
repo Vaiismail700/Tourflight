@@ -1,0 +1,58 @@
+{
+  "city": "Medan",
+  "heading": "Medan",
+  "historyTitle": "Where to stay for the centre or Kualanamu Airport",
+  "focus": "Where to stay for the centre or Kualanamu Airport",
+  "summary": "Compare a stay near Medan Station with a hotel selected around your plans in the city or a flight from Kualanamu.",
+  "history": [
+    "Compare a stay near Medan Station with a hotel selected around your plans in the city or a flight from Kualanamu."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "Medan Station for a rail arrival",
+      "text": "The Kualanamu airport rail link connects with Medan Station. If you plan to arrive on that train, look at the actual street route from its exit to your hotel. A short distance on a map may still mean a busy crossing with luggage. If you want a central stay, map the station, your hotel and your first stop together before choosing a room."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "Choose a city hotel around your itinerary",
+      "text": "For a stay mainly in Medan, compare addresses around the station and Merdeka Square with ones nearer your meetings or evening plans. Ask where a car can pick you up and check whether the room faces a busy road. The useful comparison is the door-to-door trip you will make repeatedly, including your return after dinner."
+    },
+    {
+      "id": "stay-option-3",
+      "title": "When an airport stay saves a transfer",
+      "text": "For a very early flight, compare a property near Kualanamu with a city hotel and a prearranged ride. Search results for Medan can cover both places. Verify the property’s actual address and ask whether any advertised shuttle runs at your departure time."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "KAI Bandara · Medan airport rail link",
+      "url": "https://www.railink.co.id/news-event/U2FsdGVkX19ltg6EP3nn6Qx9zfr5w1dTlSmoT7dRtmw%3D"
+    },
+    {
+      "section": "chapter-1",
+      "label": "KAI Bandara · Medan airport rail link",
+      "url": "https://www.railink.co.id/news-event/U2FsdGVkX19ltg6EP3nn6Qx9zfr5w1dTlSmoT7dRtmw%3D"
+    },
+    {
+      "section": "chapter-2",
+      "label": "KAI Bandara · Medan airport rail link",
+      "url": "https://www.railink.co.id/news-event/U2FsdGVkX19ltg6EP3nn6Qx9zfr5w1dTlSmoT7dRtmw%3D"
+    }
+  ],
+  "sources": [
+    [
+      "KAI Bandara · Medan airport rail link",
+      "https://www.railink.co.id/news-event/U2FsdGVkX19ltg6EP3nn6Qx9zfr5w1dTlSmoT7dRtmw%3D"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Check the rail timetable for the date of arrival. If your flight lands after the last suitable train, arrange an onward connection before booking a station-area room."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

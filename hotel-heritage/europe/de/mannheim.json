@@ -1,0 +1,44 @@
+{
+  "city": "Mannheim",
+  "heading": "Mannheim",
+  "focus": "A Baroque palace built to express electoral power",
+  "historyTitle": "A Baroque palace built to express electoral power",
+  "seoTitle": "Mannheim heritage guide · A Baroque palace built to express electoral power",
+  "summary": "A Baroque palace built to express electoral power. Discover the local history and plan where to stay in Mannheim.",
+  "history": [
+    "A Baroque palace built to express electoral power. Discover the local history and plan where to stay in Mannheim."
+  ],
+  "sources": [
+    [
+      "Mannheim Baroque Palace · Palace history",
+      "https://www.schloss-mannheim.de/en/visitor-experience/palace"
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "history",
+      "title": "The site and its history",
+      "text": "Prince-Elector Carl Philipp laid the foundation stone in 1720. From the main courtyard, look at how the wings and long façade frame the approach. Their size was part of the palace’s public role: the residence gave the rulers of the Palatinate a setting in which to display political standing."
+    },
+    {
+      "id": "visit",
+      "title": "From the landmark to your itinerary",
+      "text": "Once you have seen the courtyard, use the museum visit to compare rooms made for receiving visitors with the exterior built to impress arrivals. Check which route includes the rooms you want. For a rail trip, compare the walk from the main station with the route from a planned hotel, particularly if carrying luggage."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Mannheim Baroque Palace · Palace history",
+      "url": "https://www.schloss-mannheim.de/en/visitor-experience/palace"
+    }
+  ],
+  "walk": {
+    "title": "Plan the visit",
+    "text": "Check venue access and transport before setting out in Mannheim."
+  },
+  "stay": {
+    "title": "Compare accommodation",
+    "text": "Check the exact address, check-in time and cancellation terms before booking."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "base": "Tourflight_Checkpoint_44.zip",
+  "new_german_guides": 10,
+  "total_guides": 310,
+  "locally_verified_routes": [
+    "/hotels/europe/de/Bremerhaven.html",
+    "/hotels/europe/de/Celle.html",
+    "/hotels/europe/de/Chemnitz.html",
+    "/hotels/europe/de/F%C3%BCssen.html",
+    "/hotels/europe/de/Flensburg.html",
+    "/hotels/europe/de/Freiburg.html",
+    "/hotels/europe/de/Konstanz.html",
+    "/hotels/europe/de/L%C3%BCneburg.html",
+    "/hotels/europe/de/Passau.html",
+    "/hotels/europe/de/Zwickau.html"
+  ],
+  "live_deployment": false
+}

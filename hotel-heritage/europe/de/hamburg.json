@@ -1,0 +1,48 @@
+{
+  "city": "Hamburg",
+  "heading": "Hamburg",
+  "historyTitle": "Canal warehouses and the offices of Hamburg’s port",
+  "focus": "Canal warehouses and the offices of Hamburg’s port",
+  "summary": "Explore Hamburg through its historic sites and plan a hotel base around the places you want to visit.",
+  "history": [
+    "Explore Hamburg through its historic sites and plan a hotel base around the places you want to visit."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "The port at warehouse scale",
+      "text": "The Speicherstadt developed from 1885 to 1927 on narrow islands in the Elbe. Parts were rebuilt after the Second World War. From a bridge, compare the warehouse entrances to the canal and the street. The two approaches show how one row of buildings could face both water transport and traffic on land."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "From goods to administration",
+      "text": "Continue to the Kontorhaus district and look at the Chilehaus in its street setting. Office buildings give the port’s commercial history an architectural form distinct from storage blocks. If choosing accommodation, decide whether proximity to the warehouse district or an easier journey to the city’s rail connections matters more for your plans."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Speicherstadt and Kontorhaus District",
+      "url": "https://whc.unesco.org/en/list/1467/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Speicherstadt and Kontorhaus District",
+      "url": "https://whc.unesco.org/en/list/1467/"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Speicherstadt and Kontorhaus District",
+      "https://whc.unesco.org/en/list/1467/"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Confirm current visitor access and map the journey from your accommodation to the stops in this guide."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "city": "Bonn",
+  "heading": "Bonn",
+  "historyTitle": "Beethoven’s birthplace and the streets of central Bonn",
+  "focus": "Beethoven’s birthplace and the streets of central Bonn",
+  "summary": "Explore Bonn through its historic sites and plan a hotel base around the places you want to visit.",
+  "history": [
+    "Explore Bonn through its historic sites and plan a hotel base around the places you want to visit."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "A baptism date and a probable birthday",
+      "text": "Bonn records Beethoven’s baptism on 17 December 1770. His birth is generally placed on the previous day at his parents’ home on Bonngasse. Distinguishing the documented baptism from the inferred birth date is useful when visiting a museum centred on the start of his life."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "A residence read through a museum",
+      "text": "The Bonngasse house is now Beethoven-Haus. Locate it within the city streets before entering. The domestic setting gives a different scale to the account of a composer whose music is usually heard in performance venues. For a concert trip, map the birthplace and your actual venue separately before settling on a hotel."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "City of Bonn · Beethoven and Bonn",
+      "url": "https://www.bonn.de/en/service-bieten/aktuelles-zahlen-fakten/beethoven-und-bonn?loc=en"
+    },
+    {
+      "section": "chapter-1",
+      "label": "City of Bonn · Beethoven and Bonn",
+      "url": "https://www.bonn.de/en/service-bieten/aktuelles-zahlen-fakten/beethoven-und-bonn?loc=en"
+    }
+  ],
+  "sources": [
+    [
+      "City of Bonn · Beethoven and Bonn",
+      "https://www.bonn.de/en/service-bieten/aktuelles-zahlen-fakten/beethoven-und-bonn?loc=en"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Confirm current visitor access and map the journey from your accommodation to the stops in this guide."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

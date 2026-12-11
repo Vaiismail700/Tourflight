@@ -1,0 +1,48 @@
+{
+  "city": "Wuppertal",
+  "heading": "Wuppertal",
+  "historyTitle": "Reading the valley from the suspended railway",
+  "focus": "Reading the valley from the suspended railway",
+  "summary": "Explore Wuppertal through its historic sites and plan a hotel base around the places you want to visit.",
+  "history": [
+    "Explore Wuppertal through its historic sites and plan a hotel base around the places you want to visit."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "Use the stops as a map of the city",
+      "text": "The municipal city guide describes the railway through twenty stops. Pick two areas rather than making the entire trip without getting out. The view from the train and the short walk from a station help explain how a long valley city works at two scales."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "Make your hotel choice by station",
+      "text": "Find the nearest stop to your hotel and compare it with the stop for the venue you will use. If your plans include the historic Stadthalle, plot its approach separately. Check current operation and accessibility before making the railway the main connection in your itinerary."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Wuppertal Marketing · Schwebebahn city guide",
+      "url": "https://www.wuppertal.de/microsite/WMG/touristische-broschueren/WMG_-Schwebebahn-Plan-Cityguide-2025-DE_web-PDF.pdf"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Wuppertal Marketing · Schwebebahn city guide",
+      "url": "https://www.wuppertal.de/microsite/WMG/touristische-broschueren/WMG_-Schwebebahn-Plan-Cityguide-2025-DE_web-PDF.pdf"
+    }
+  ],
+  "sources": [
+    [
+      "Wuppertal Marketing · Schwebebahn city guide",
+      "https://www.wuppertal.de/microsite/WMG/touristische-broschueren/WMG_-Schwebebahn-Plan-Cityguide-2025-DE_web-PDF.pdf"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Confirm current visitor access and map the journey from your accommodation to the stops in this guide."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

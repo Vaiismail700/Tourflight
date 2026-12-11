@@ -1,0 +1,48 @@
+{
+  "city": "Nuremberg",
+  "heading": "Nuremberg",
+  "historyTitle": "A walk from the old town to the Imperial Castle",
+  "focus": "A walk from the old town to the Imperial Castle",
+  "summary": "Explore Nuremberg through its historic sites and plan a hotel base around the places you want to visit.",
+  "history": [
+    "Explore Nuremberg through its historic sites and plan a hotel base around the places you want to visit."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "Approach the castle on foot",
+      "text": "Begin below the Imperial Castle and allow time for the climb. The sequence of streets, slope and castle entrance gives a sense of the site’s position relative to the town. Decide whether your visit centres on the interiors or the exterior route, since the two call for different amounts of time."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "Keep the gardens on a separate schedule",
+      "text": "The palace administration lists separate seasonal access for the castle gardens and the Maria Sibylla Merian Garden. Verify these before planning a visit around them. An old-town hotel can suit a walking itinerary, while a room near the station may be more convenient for an early onward journey."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Bavarian Palace Administration · Imperial Castle visitor information",
+      "url": "https://www.kaiserburg-nuernberg.de/englisch/tourist/opening.htm"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Bavarian Palace Administration · Imperial Castle visitor information",
+      "url": "https://www.kaiserburg-nuernberg.de/englisch/tourist/opening.htm"
+    }
+  ],
+  "sources": [
+    [
+      "Bavarian Palace Administration · Imperial Castle visitor information",
+      "https://www.kaiserburg-nuernberg.de/englisch/tourist/opening.htm"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Confirm current visitor access and map the journey from your accommodation to the stops in this guide."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

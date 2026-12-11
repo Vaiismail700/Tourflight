@@ -1,0 +1,48 @@
+{
+  "city": "Rostock",
+  "heading": "Rostock",
+  "historyTitle": "A Hanseatic city centre and a separate day by the Baltic",
+  "focus": "A Hanseatic city centre and a separate day by the Baltic",
+  "summary": "Visit Rostock and use its local history to plan your route and choose a practical place to stay.",
+  "history": [
+    "Visit Rostock and use its local history to plan your route and choose a practical place to stay."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "Start near the university",
+      "text": "Rostock’s university dates to 1419. Walk along Kröpeliner Straße past the square associated with its main building and give the old centre time for a street-level view. The gabled fronts and brick buildings give the Hanseatic city a setting distinct from the open waterfront."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "Choose between the city and Warnemünde",
+      "text": "Warnemünde offers the pier, lighthouse and beach in a different setting from central Rostock. Treat it as a separate outing when planning your time. Compare the journey between the two from any hotel you are considering. A seaside address suits early waterfront walks, while a central base makes the university streets easier to revisit."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "The Hanse · City of Rostock",
+      "url": "https://www.hanse.org/en/tourist/rostock"
+    },
+    {
+      "section": "chapter-1",
+      "label": "The Hanse · City of Rostock",
+      "url": "https://www.hanse.org/en/tourist/rostock"
+    }
+  ],
+  "sources": [
+    [
+      "The Hanse · City of Rostock",
+      "https://www.hanse.org/en/tourist/rostock"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Check current visitor access and the specific route from your hotel before setting out."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

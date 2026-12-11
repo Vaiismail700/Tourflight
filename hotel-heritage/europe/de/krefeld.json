@@ -1,0 +1,44 @@
+{
+  "city": "Krefeld",
+  "heading": "Krefeld",
+  "focus": "Textiles and the streets of historic Linn",
+  "historyTitle": "Textiles and the streets of historic Linn",
+  "seoTitle": "Krefeld heritage guide · Textiles and the streets of historic Linn",
+  "summary": "Textiles and the streets of historic Linn. Discover the local history and plan where to stay in Krefeld.",
+  "history": [
+    "Textiles and the streets of historic Linn. Discover the local history and plan where to stay in Krefeld."
+  ],
+  "sources": [
+    [
+      "City of Krefeld · Discover Linn",
+      "https://www.krefeld.de/C1257CBD001F275F/files/kr_stadtteil-linn2018_rz_web.pdf/%24file/kr_stadtteil-linn2018_rz_web.pdf?OpenElement="
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "history",
+      "title": "The site and its history",
+      "text": "Begin at Andreasmarkt, near the German Textile Museum in Linn. Its changing exhibitions bring clothing and textiles from different places and periods into a historic district. Choose one object and look at how it was made and worn. Check the current exhibition before making any specific textile the reason for your visit."
+    },
+    {
+      "id": "visit",
+      "title": "From the landmark to your itinerary",
+      "text": "Continue on foot to Burg Linn, where the moat and the buildings around the castle offer a second way to read the district. The cobbled lanes connect the market and castle, so allow time for the walk. Compare a hotel convenient to Linn with one in central Krefeld if your plans also involve the main railway station."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "City of Krefeld · Discover Linn",
+      "url": "https://www.krefeld.de/C1257CBD001F275F/files/kr_stadtteil-linn2018_rz_web.pdf/%24file/kr_stadtteil-linn2018_rz_web.pdf?OpenElement="
+    }
+  ],
+  "walk": {
+    "title": "Plan the visit",
+    "text": "Check venue access and transport before setting out in Krefeld."
+  },
+  "stay": {
+    "title": "Compare accommodation",
+    "text": "Check the exact address, check-in time and cancellation terms before booking."
+  }
+}

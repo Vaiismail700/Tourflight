@@ -1,0 +1,48 @@
+{
+  "city": "Essen",
+  "heading": "Essen",
+  "historyTitle": "Zollverein and the industrial scale of the Ruhr",
+  "focus": "Zollverein and the industrial scale of the Ruhr",
+  "summary": "Explore Essen through its historic sites and plan a hotel base around the places you want to visit.",
+  "history": [
+    "Explore Essen through its historic sites and plan a hotel base around the places you want to visit."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "Why Shaft 12 mattered",
+      "text": "In 1932 the Zollverein operation concentrated coal hoisting at Shaft 12. Begin by identifying the headframe, then use the site map to place the surrounding buildings. The layout records an organisation of work across the surface complex as well as activity underground."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "Read the site before leaving the district",
+      "text": "Give the former industrial grounds a separate visit from central Essen. Look for the relationships between production buildings and the streets of the surrounding district. For a trip that combines the site with rail journeys elsewhere, compare door-to-door travel from central Essen with a hotel nearer Zollverein."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Zollverein nomination dossier",
+      "url": "https://whc.unesco.org/uploads/nominations/975.pdf#page=46"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Zollverein nomination dossier",
+      "url": "https://whc.unesco.org/uploads/nominations/975.pdf#page=46"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Zollverein nomination dossier",
+      "https://whc.unesco.org/uploads/nominations/975.pdf#page=46"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Confirm current visitor access and map the journey from your accommodation to the stops in this guide."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

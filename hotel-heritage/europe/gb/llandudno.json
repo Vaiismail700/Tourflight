@@ -1,0 +1,62 @@
+{
+  "city": "Llandudno",
+  "heading": "Llandudno",
+  "historyTitle": "North Shore or West Shore for a seaside stay",
+  "focus": "North Shore or West Shore for a seaside stay",
+  "summary": "Choose between Llandudno’s Victorian promenade and the quieter West Shore, with location and room questions to settle before booking.",
+  "history": [
+    "Choose between Llandudno’s Victorian promenade and the quieter West Shore, with location and room questions to settle before booking."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "North Shore for the Victorian promenade",
+      "text": "Choose North Shore if your plans centre on the promenade and traditional seafront. Confirm that sea view applies to your specific room category, since a promenade address does not settle where the room faces. Ask whether the entrance and lift serve the relevant floor if you need step-free access."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "West Shore for a quieter beach setting",
+      "text": "Visit Conwy describes West Shore as quieter than the more popular North Shore. Compare the route to the restaurants or venues you will use in the evening. A quieter position can be a good fit for a walking holiday, while a trip centred on the promenade may favour an address nearer North Shore."
+    },
+    {
+      "id": "stay-option-3",
+      "title": "Match parking and arrival plans to the property",
+      "text": "Check whether parking is reserved, limited or off site before choosing between two similarly priced rooms. For a rail arrival, map the route to the individual hotel with luggage and check whether late check-in requires contacting the property first."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Visit Conwy · Hotels and spas",
+      "url": "https://www.visitconwy.org.uk/accommodation/hotels/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Conwy · Llandudno West Shore Beach",
+      "url": "https://www.visitconwy.org.uk/listing/llandudno-west-shore-beach/29702101/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Conwy · Hotels and spas",
+      "url": "https://www.visitconwy.org.uk/accommodation/hotels/"
+    }
+  ],
+  "sources": [
+    [
+      "Visit Conwy · Hotels and spas",
+      "https://www.visitconwy.org.uk/accommodation/hotels/"
+    ],
+    [
+      "Visit Conwy · Llandudno West Shore Beach",
+      "https://www.visitconwy.org.uk/listing/llandudno-west-shore-beach/29702101/"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Check the room-facing direction, parking arrangements and the route to your preferred shore on the same map."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

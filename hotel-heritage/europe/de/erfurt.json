@@ -1,0 +1,48 @@
+{
+  "city": "Erfurt",
+  "heading": "Erfurt",
+  "historyTitle": "The Old Synagogue, Mikveh and Stone House",
+  "focus": "The Old Synagogue, Mikveh and Stone House",
+  "summary": "Plan a visit to Erfurt around its heritage sites and select a convenient area to stay.",
+  "history": [
+    "Plan a visit to Erfurt around its heritage sites and select a convenient area to stay."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "Three buildings with different uses",
+      "text": "Erfurt’s UNESCO property brings together a synagogue, a ritual bath and a stone house. Make room for each in the route. Worship, ritual and domestic architecture preserve different parts of the medieval Jewish community’s history within a town shaped by trade."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "Follow the sites through the old town",
+      "text": "Use the heritage map to trace the three sites in relation to the surrounding streets. Check each site’s visiting arrangements. If choosing a room for an old-town itinerary, use the actual entrances and walking routes when comparing addresses rather than relying only on a city-centre label."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Jewish-Medieval Heritage of Erfurt",
+      "url": "https://whc.unesco.org/en/list/1656/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Jewish-Medieval Heritage of Erfurt",
+      "url": "https://whc.unesco.org/en/list/1656/"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Jewish-Medieval Heritage of Erfurt",
+      "https://whc.unesco.org/en/list/1656/"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Check the venue’s current visitor information and map your route from the chosen accommodation."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

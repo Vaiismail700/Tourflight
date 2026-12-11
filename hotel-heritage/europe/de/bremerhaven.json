@@ -1,0 +1,44 @@
+{
+  "city": "Bremerhaven",
+  "heading": "Bremerhaven",
+  "focus": "Following the stages of emigration at the old harbour",
+  "historyTitle": "Following the stages of emigration at the old harbour",
+  "seoTitle": "Bremerhaven heritage guide · Following the stages of emigration at the old harbour",
+  "summary": "Following the stages of emigration at the old harbour. Discover the local history and plan where to stay in Bremerhaven.",
+  "history": [
+    "Following the stages of emigration at the old harbour. Discover the local history and plan where to stay in Bremerhaven."
+  ],
+  "sources": [
+    [
+      "City of Bremerhaven · German Emigration Center",
+      "https://www.bremerhaven.de/en/leisure-culture/city-archive/city-districts-history/old-harbor-new-harbor-city-center/german-emigration-center-bremerhaven.51899.html"
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "history",
+      "title": "The site and its history",
+      "text": "More than seven million people left Bremerhaven for overseas destinations between 1830 and 1974, according to the city. The German Emigration Center stands at the departure site. Begin on the harbour side to understand the setting for departure, then follow a documented individual story inside. The two perspectives connect the large total with the decisions of particular travellers."
+    },
+    {
+      "id": "visit",
+      "title": "From the landmark to your itinerary",
+      "text": "The exhibition interprets stages including embarkation, the Atlantic passage and arrival at Ellis Island. Give the museum enough time to follow one complete journey rather than skipping between rooms. For a short break built around the waterfront, compare the walk from a harbour hotel with the connections from a station-area room."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "City of Bremerhaven · German Emigration Center",
+      "url": "https://www.bremerhaven.de/en/leisure-culture/city-archive/city-districts-history/old-harbor-new-harbor-city-center/german-emigration-center-bremerhaven.51899.html"
+    }
+  ],
+  "walk": {
+    "title": "Plan the visit",
+    "text": "Check venue access and transport before setting out in Bremerhaven."
+  },
+  "stay": {
+    "title": "Compare accommodation",
+    "text": "Check the exact address, check-in time and cancellation terms before booking."
+  }
+}

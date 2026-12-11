@@ -1,0 +1,62 @@
+{
+  "city": "Fuengirola",
+  "heading": "Fuengirola",
+  "historyTitle": "Hotel Monarque Torreblanca and what to check before booking",
+  "focus": "Hotel Monarque Torreblanca and what to check before booking",
+  "summary": "Looking for Torreblanca Hotel in Fuengirola? The Monarque Hotels property is on Calle Torreblanca del Sol. Confirm that it is accepting guests for your dates before booking.",
+  "history": [
+    "Looking for Torreblanca Hotel in Fuengirola? The Monarque Hotels property is on Calle Torreblanca del Sol. Confirm that it is accepting guests for your dates before booking."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "Match the property name and address",
+      "text": "Torreblanca is also an area of Fuengirola, so check both the operator and the street. Monarque lists Hotel Monarque Torreblanca at Calle Torreblanca del Sol, s/n. The municipal directory lists Monarque Fuengirola Park separately. Verify the address on your reservation so you know which hotel you will arrive at."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "Confirm current operating status",
+      "text": "The 2025 municipal directory marked Monarque Torreblanca temporarily closed. The operator still provides a property contact page. That page gives you a way to check directly, while the older directory has a dated status. Ask for written confirmation that the hotel is welcoming guests on your exact dates before making a non-refundable payment."
+    },
+    {
+      "id": "stay-option-3",
+      "title": "Compare a nearby alternative on the same terms",
+      "text": "If the operator cannot confirm a stay, compare another Torreblanca-area property by entrance location and cancellation terms. Map your route to the beach and transport from that specific address. If step-free access matters, request details for both the hotel entrance and the room type."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Monarque Hotels · Hotel Monarque Torreblanca contact",
+      "url": "https://www.monarquehotels.com/en/hotel-monarque-torreblanca/contact/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Fuengirola Tourism · 2025 hotel directory",
+      "url": "https://turismo.fuengirola.es/wp-content/uploads/2025/11/251025-HOTELES-2025.pdf"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Monarque Hotels · Hotel Monarque Torreblanca contact",
+      "url": "https://www.monarquehotels.com/en/hotel-monarque-torreblanca/contact/"
+    }
+  ],
+  "sources": [
+    [
+      "Monarque Hotels · Hotel Monarque Torreblanca contact",
+      "https://www.monarquehotels.com/en/hotel-monarque-torreblanca/contact/"
+    ],
+    [
+      "Fuengirola Tourism · 2025 hotel directory",
+      "https://turismo.fuengirola.es/wp-content/uploads/2025/11/251025-HOTELES-2025.pdf"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Confirm the exact property name, entrance, availability and deposit terms directly with the operator."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

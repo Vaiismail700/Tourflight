@@ -1,0 +1,44 @@
+{
+  "city": "Konstanz",
+  "heading": "Konstanz",
+  "focus": "A harbour warehouse and the election of Martin V",
+  "historyTitle": "A harbour warehouse and the election of Martin V",
+  "seoTitle": "Konstanz heritage guide · A harbour warehouse and the election of Martin V",
+  "summary": "A harbour warehouse and the election of Martin V. Discover the local history and plan where to stay in Konstanz.",
+  "history": [
+    "A harbour warehouse and the election of Martin V. Discover the local history and plan where to stay in Konstanz."
+  ],
+  "sources": [
+    [
+      "Konzil Konstanz · History of the building",
+      "https://www.konzil-konstanz.de/en/history-of-the-house/"
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "history",
+      "title": "The site and its history",
+      "text": "Konstanz built the harbour warehouse between 1388 and 1391 as a centre for handling goods and trade with Italy. Start on the waterfront to see why a substantial building at this address made sense. Consider how goods could move between the water and the streets before turning to the later history of the upper hall."
+    },
+    {
+      "id": "visit",
+      "title": "From the landmark to your itinerary",
+      "text": "During the Council of Constance, Otto von Colonna was elected Pope Martin V in that hall on 11 November 1417. The election brought an international ecclesiastical event into a building made for trade. After seeing the exterior, compare a hotel near the harbour with one suited to the other routes in your trip and verify any access to the historic rooms."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Konzil Konstanz · History of the building",
+      "url": "https://www.konzil-konstanz.de/en/history-of-the-house/"
+    }
+  ],
+  "walk": {
+    "title": "Plan the visit",
+    "text": "Check venue access and transport before setting out in Konstanz."
+  },
+  "stay": {
+    "title": "Compare accommodation",
+    "text": "Check the exact address, check-in time and cancellation terms before booking."
+  }
+}

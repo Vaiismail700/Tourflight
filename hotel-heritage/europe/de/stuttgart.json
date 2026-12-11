@@ -1,0 +1,48 @@
+{
+  "city": "Stuttgart",
+  "heading": "Stuttgart",
+  "historyTitle": "Automotive history in Untertürkheim",
+  "focus": "Automotive history in Untertürkheim",
+  "summary": "Plan a visit to Stuttgart around its heritage sites and select a convenient area to stay.",
+  "history": [
+    "Plan a visit to Stuttgart around its heritage sites and select a convenient area to stay."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "Two dates anchor the visit",
+      "text": "The museum’s timeline begins with the 1886 automobile. The museum itself opened in 2006 beside the main plant in Untertürkheim. Keep both dates in mind when entering its spiral-shaped building. That layout is a contemporary interpretation of a much longer manufacturing history."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "Make room for a second kind of exhibit",
+      "text": "Choose a few vehicles and compare them with the documents and objects presented alongside them. A visit centred on design can have a different pace from one following production history. If you also have plans in central Stuttgart, map the journey to the museum separately before choosing accommodation."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "City of Stuttgart · Mercedes-Benz Museum",
+      "url": "https://www.stuttgart.de/en/tourismus/sehenswuerdigkeiten/mercedes-benz-museum"
+    },
+    {
+      "section": "chapter-1",
+      "label": "City of Stuttgart · Mercedes-Benz Museum",
+      "url": "https://www.stuttgart.de/en/tourismus/sehenswuerdigkeiten/mercedes-benz-museum"
+    }
+  ],
+  "sources": [
+    [
+      "City of Stuttgart · Mercedes-Benz Museum",
+      "https://www.stuttgart.de/en/tourismus/sehenswuerdigkeiten/mercedes-benz-museum"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Check the venue’s current visitor information and map your route from the chosen accommodation."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

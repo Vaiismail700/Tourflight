@@ -1,0 +1,48 @@
+{
+  "city": "Bochum",
+  "heading": "Bochum",
+  "historyTitle": "Mining history above and below ground",
+  "focus": "Mining history above and below ground",
+  "summary": "Visit Bochum and use its local history to plan your route and choose a practical place to stay.",
+  "history": [
+    "Visit Bochum and use its local history to plan your route and choose a practical place to stay."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "What the museum was set up to study",
+      "text": "Established in 1930, the German Mining Museum covers extraction, processing and the use of mineral resources. In the permanent galleries, follow one material beyond the point at which it was extracted. That gives the displays a larger purpose than a tour of objects arranged by size or age."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "Two directions from the museum floor",
+      "text": "The visitor mine introduces the underground working environment, while a headframe visit puts the scale of surface equipment into view. The museum lists different access arrangements for these experiences. Check both before booking your day. A central Bochum base suits a wider Ruhr itinerary if the connections to your other stops work from your actual hotel."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "German Mining Museum Bochum · Visitor information",
+      "url": "https://www.bergbaumuseum.de/en/visitors"
+    },
+    {
+      "section": "chapter-1",
+      "label": "German Mining Museum Bochum · Visitor information",
+      "url": "https://www.bergbaumuseum.de/en/visitors"
+    }
+  ],
+  "sources": [
+    [
+      "German Mining Museum Bochum · Visitor information",
+      "https://www.bergbaumuseum.de/en/visitors"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Check current visitor access and the specific route from your hotel before setting out."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

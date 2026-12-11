@@ -1,0 +1,48 @@
+{
+  "city": "Jena",
+  "heading": "Jena",
+  "historyTitle": "From a precision workshop to an optics city",
+  "focus": "From a precision workshop to an optics city",
+  "summary": "Plan a visit to Jena around its heritage sites and select a convenient area to stay.",
+  "history": [
+    "Plan a visit to Jena around its heritage sites and select a convenient area to stay."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "Begin with Neugasse",
+      "text": "Carl Zeiss opened his optical workshop at Neugasse 7 in 1846. The address gives a useful starting point for understanding the difference between a small workshop and later industrial production. Consult the company history for the subsequent moves rather than assuming they took place in one building."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "Put the workshop in a university town",
+      "text": "Jena’s university attracted scholars and helped make the town an intellectual centre. Walk the central streets and consider the proximity of teaching and workshop activity. If the trip is tied to a university department or business address, choose accommodation using that specific destination."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "ZEISS · History of the Jena locations",
+      "url": "https://www.zeiss.com/corporate/en/about-zeiss/past/history/locations.html"
+    },
+    {
+      "section": "chapter-1",
+      "label": "ZEISS · History of the Jena locations",
+      "url": "https://www.zeiss.com/corporate/en/about-zeiss/past/history/locations.html"
+    }
+  ],
+  "sources": [
+    [
+      "ZEISS · History of the Jena locations",
+      "https://www.zeiss.com/corporate/en/about-zeiss/past/history/locations.html"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Check the venue’s current visitor information and map your route from the chosen accommodation."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

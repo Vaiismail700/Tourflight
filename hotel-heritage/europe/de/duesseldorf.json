@@ -1,0 +1,48 @@
+{
+  "city": "Düsseldorf",
+  "heading": "Düsseldorf",
+  "historyTitle": "Burgplatz between the old town and the Rhine",
+  "focus": "Burgplatz between the old town and the Rhine",
+  "summary": "Plan a visit to Düsseldorf around its heritage sites and select a convenient area to stay.",
+  "history": [
+    "Plan a visit to Düsseldorf around its heritage sites and select a convenient area to stay."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "The tower left by the palace",
+      "text": "The Schlossturm is a surviving part of a Baroque castle complex. It now houses the city’s maritime museum. Start on Burgplatz, where the tower’s position makes it possible to picture the older complex, then visit the collection to connect the square to a history of work and travel on the Rhine."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "Two different evening routes",
+      "text": "Follow the square from the Altstadt to the waterfront. The lanes offer a different walking experience from the open riverbank. Compare a hotel facing the old-town streets with an address convenient for the promenade. Check the exact room orientation if you want to sleep away from late-night activity."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Visit Düsseldorf · Burgplatz",
+      "url": "https://www.visitduesseldorf.de/en/attractions/burgplatz-764bcaa200"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Visit Düsseldorf · Burgplatz",
+      "url": "https://www.visitduesseldorf.de/en/attractions/burgplatz-764bcaa200"
+    }
+  ],
+  "sources": [
+    [
+      "Visit Düsseldorf · Burgplatz",
+      "https://www.visitduesseldorf.de/en/attractions/burgplatz-764bcaa200"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Check the venue’s current visitor information and map your route from the chosen accommodation."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "city": "Calgary, Alberta",
+  "heading": "Calgary",
+  "historyTitle": "Downtown, East Village or near the airport",
+  "focus": "Downtown, East Village or near the airport",
+  "summary": "Choose a Calgary hotel by comparing downtown plans, East Village attractions and a stay near Calgary International Airport.",
+  "history": [
+    "Choose a Calgary hotel by comparing downtown plans, East Village attractions and a stay near Calgary International Airport."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "Downtown for a city-centred itinerary",
+      "text": "If you are spending several days in the core, compare hotels against the venue you will visit most. Shortlist rooms by how you will travel in the morning and evening, including winter conditions if relevant. If driving, compare the total with parking added rather than deciding by the room rate alone."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "East Village for the library and Studio Bell",
+      "text": "Tourism Calgary identifies hotels near the Central Library, Studio Bell and City Hall station. East Village fits an itinerary that spends time around those stops. Check which side of the neighbourhood your hotel occupies and how you would return after an evening event."
+    },
+    {
+      "id": "stay-option-3",
+      "title": "Near YYC for an early departure",
+      "text": "An airport-area room can shorten the morning transfer, especially if your plans do not include downtown that day. Verify whether the address is at the terminal or elsewhere near the airport and whether a shuttle suits your flight time. Compare a possible transfer downtown against any extra trip the airport stay would add to your itinerary."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Tourism Calgary · East Village neighbourhood guide",
+      "url": "https://www.visitcalgary.com/plan-and-stay/itineraries-and-travel-inspiration/east-village-neighbourhood-guide"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Tourism Calgary · East Village neighbourhood guide",
+      "url": "https://www.visitcalgary.com/plan-and-stay/itineraries-and-travel-inspiration/east-village-neighbourhood-guide"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Calgary Transit · Trip planning",
+      "url": "https://www.calgarytransit.com/"
+    }
+  ],
+  "sources": [
+    [
+      "Tourism Calgary · East Village neighbourhood guide",
+      "https://www.visitcalgary.com/plan-and-stay/itineraries-and-travel-inspiration/east-village-neighbourhood-guide"
+    ],
+    [
+      "Calgary Transit · Trip planning",
+      "https://www.calgarytransit.com/"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Use Calgary Transit or the property’s confirmed shuttle information to plan the actual trip before booking."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

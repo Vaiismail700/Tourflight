@@ -650,7 +650,7 @@ Australia,AU,Canungra,history_pending,/hotels/oceania/au/Canungra.html
 Australia,AU,"Cape Bridgewater, Victoria",history_pending,/hotels/oceania/au/Cape%20Bridgewater%2C%20Victoria.html
 Australia,AU,"Cape Jervis, South Australia",history_pending,/hotels/oceania/au/Cape%20Jervis%2C%20South%20Australia.html
 Australia,AU,"Cape Otway, Victoria",history_pending,/hotels/oceania/au/Cape%20Otway%2C%20Victoria.html
-Australia,AU,"Cape Schanck, Victoria",history_pending,/hotels/oceania/au/Cape%20Schanck%2C%20Victoria.html
+Australia,AU,"Cape Schanck, Victoria",article_in_package,/hotels/oceania/au/Cape%20Schanck%2C%20Victoria.html
 Australia,AU,"Cape Tribulation, Queensland",history_pending,/hotels/oceania/au/Cape%20Tribulation%2C%20Queensland.html
 Australia,AU,Capella,history_pending,/hotels/oceania/au/Capella.html
 Australia,AU,Carcoar,history_pending,/hotels/oceania/au/Carcoar.html
@@ -4963,7 +4963,7 @@ Canada,CA,Cabot Trail,history_pending,/hotels/north-america/ca/Cabot%20Trail.htm
 Canada,CA,"Cache Creek, British Columbia",history_pending,/hotels/north-america/ca/Cache%20Creek%2C%20British%20Columbia.html
 Canada,CA,"Calabogie, Ontario",history_pending,/hotels/north-america/ca/Calabogie%2C%20Ontario.html
 Canada,CA,"Caledonia, Ontario",history_pending,/hotels/north-america/ca/Caledonia%2C%20Ontario.html
-Canada,CA,"Calgary, Alberta",history_pending,/hotels/north-america/ca/Calgary%2C%20Alberta.html
+Canada,CA,"Calgary, Alberta",article_in_package,/hotels/north-america/ca/Calgary%2C%20Alberta.html
 Canada,CA,"Cambridge Bay, Nunavut",history_pending,/hotels/north-america/ca/Cambridge%20Bay%2C%20Nunavut.html
 Canada,CA,"Cambridge, Nova Scotia",history_pending,/hotels/north-america/ca/Cambridge%2C%20Nova%20Scotia.html
 Canada,CA,"Cambridge, Ontario",history_pending,/hotels/north-america/ca/Cambridge%2C%20Ontario.html
@@ -14261,7 +14261,7 @@ Gambia,GM,Brufut,history_pending,/hotels/africa/gm/Brufut.html
 Gambia,GM,Kerr Serign,history_pending,/hotels/africa/gm/Kerr%20Serign.html
 Georgia,GE,Borjomi,history_pending,/hotels/asia/ge/Borjomi.html
 Germany,DE,Aachen,article_in_package,/hotels/europe/de/Aachen.html
-Germany,DE,Aalen,history_pending,/hotels/europe/de/Aalen.html
+Germany,DE,Aalen,article_in_package,/hotels/europe/de/Aalen.html
 Germany,DE,Abenberg,history_pending,/hotels/europe/de/Abenberg.html
 Germany,DE,Abensberg,history_pending,/hotels/europe/de/Abensberg.html
 Germany,DE,Abstatt,history_pending,/hotels/europe/de/Abstatt.html
@@ -14753,7 +14753,7 @@ Germany,DE,Biebesheim am Rhein,history_pending,/hotels/europe/de/Biebesheim%20am
 Germany,DE,Biedenkopf,history_pending,/hotels/europe/de/Biedenkopf.html
 Germany,DE,Biederbach,history_pending,/hotels/europe/de/Biederbach.html
 Germany,DE,Bielatal,history_pending,/hotels/europe/de/Bielatal.html
-Germany,DE,Bielefeld,history_pending,/hotels/europe/de/Bielefeld.html
+Germany,DE,Bielefeld,article_in_package,/hotels/europe/de/Bielefeld.html
 Germany,DE,Biendorf,history_pending,/hotels/europe/de/Biendorf.html
 Germany,DE,Bienenbüttel,history_pending,/hotels/europe/de/Bienenb%C3%BCttel.html
 Germany,DE,Bierdoirf / Biersdorf am See,history_pending,/hotels/europe/de/Bierdoirf%20%2F%20Biersdorf%20am%20See.html
@@ -14810,7 +14810,7 @@ Germany,DE,Blunk,history_pending,/hotels/europe/de/Blunk.html
 Germany,DE,Bobenheim am Berg,history_pending,/hotels/europe/de/Bobenheim%20am%20Berg.html
 Germany,DE,"Bobingen, Bavaria",history_pending,/hotels/europe/de/Bobingen%2C%20Bavaria.html
 Germany,DE,Bocholt,history_pending,/hotels/europe/de/Bocholt.html
-Germany,DE,Bochum,history_pending,/hotels/europe/de/Bochum.html
+Germany,DE,Bochum,article_in_package,/hotels/europe/de/Bochum.html
 Germany,DE,Bockenem,history_pending,/hotels/europe/de/Bockenem.html
 Germany,DE,Bockhorn,history_pending,/hotels/europe/de/Bockhorn.html
 Germany,DE,Bodelshausen,history_pending,/hotels/europe/de/Bodelshausen.html
@@ -14835,7 +14835,7 @@ Germany,DE,Bollschweil,history_pending,/hotels/europe/de/Bollschweil.html
 Germany,DE,Bolsterlang,history_pending,/hotels/europe/de/Bolsterlang.html
 Germany,DE,Boltenhagen,history_pending,/hotels/europe/de/Boltenhagen.html
 Germany,DE,Bomlitz,history_pending,/hotels/europe/de/Bomlitz.html
-Germany,DE,Bonn,history_pending,/hotels/europe/de/Bonn.html
+Germany,DE,Bonn,article_in_package,/hotels/europe/de/Bonn.html
 Germany,DE,Bonndorf im Schwarzwald,history_pending,/hotels/europe/de/Bonndorf%20im%20Schwarzwald.html
 Germany,DE,Bopfingen,history_pending,/hotels/europe/de/Bopfingen.html
 Germany,DE,Boppard,history_pending,/hotels/europe/de/Boppard.html
@@ -14853,7 +14853,7 @@ Germany,DE,Borstel,history_pending,/hotels/europe/de/Borstel.html
 Germany,DE,Bosau,history_pending,/hotels/europe/de/Bosau.html
 Germany,DE,Bosse,history_pending,/hotels/europe/de/Bosse.html
 Germany,DE,Bothfeld,history_pending,/hotels/europe/de/Bothfeld.html
-Germany,DE,Bottrop,history_pending,/hotels/europe/de/Bottrop.html
+Germany,DE,Bottrop,article_in_package,/hotels/europe/de/Bottrop.html
 Germany,DE,Bottrop-Kirchhellen,history_pending,/hotels/europe/de/Bottrop-Kirchhellen.html
 Germany,DE,Bous (Saar),history_pending,/hotels/europe/de/Bous%20(Saar).html
 Germany,DE,Brachenfeld-Ruthenberg,history_pending,/hotels/europe/de/Brachenfeld-Ruthenberg.html
@@ -14874,7 +14874,7 @@ Germany,DE,Brauneberg,history_pending,/hotels/europe/de/Brauneberg.html
 Germany,DE,Braunfels,history_pending,/hotels/europe/de/Braunfels.html
 Germany,DE,Braunlage,history_pending,/hotels/europe/de/Braunlage.html
 Germany,DE,Braunsbach,history_pending,/hotels/europe/de/Braunsbach.html
-Germany,DE,Braunschweig,history_pending,/hotels/europe/de/Braunschweig.html
+Germany,DE,Braunschweig,article_in_package,/hotels/europe/de/Braunschweig.html
 Germany,DE,Breckerfeld,history_pending,/hotels/europe/de/Breckerfeld.html
 Germany,DE,Bredenfelde,history_pending,/hotels/europe/de/Bredenfelde.html
 Germany,DE,Bredstedt,history_pending,/hotels/europe/de/Bredstedt.html
@@ -14893,7 +14893,7 @@ Germany,DE,Breitnau,history_pending,/hotels/europe/de/Breitnau.html
 Germany,DE,Breitnau - Höllsteig,history_pending,/hotels/europe/de/Breitnau%20-%20H%C3%B6llsteig.html
 Germany,DE,Breitungen/Werra,history_pending,/hotels/europe/de/Breitungen%2FWerra.html
 Germany,DE,Bremen,article_in_package,/hotels/europe/de/Bremen.html
-Germany,DE,Bremerhaven,history_pending,/hotels/europe/de/Bremerhaven.html
+Germany,DE,Bremerhaven,article_in_package,/hotels/europe/de/Bremerhaven.html
 Germany,DE,Bremervörde,history_pending,/hotels/europe/de/Bremerv%C3%B6rde.html
 Germany,DE,Bremm,history_pending,/hotels/europe/de/Bremm.html
 Germany,DE,Brensbach,history_pending,/hotels/europe/de/Brensbach.html
@@ -15024,10 +15024,10 @@ Germany,DE,Carlsberg,history_pending,/hotels/europe/de/Carlsberg.html
 Germany,DE,Carolinensiel,history_pending,/hotels/europe/de/Carolinensiel.html
 Germany,DE,Castrop-Rauxel,history_pending,/hotels/europe/de/Castrop-Rauxel.html
 Germany,DE,Cavertitz,history_pending,/hotels/europe/de/Cavertitz.html
-Germany,DE,Celle,history_pending,/hotels/europe/de/Celle.html
+Germany,DE,Celle,article_in_package,/hotels/europe/de/Celle.html
 Germany,DE,Cham,history_pending,/hotels/europe/de/Cham.html
 Germany,DE,Chamerau,history_pending,/hotels/europe/de/Chamerau.html
-Germany,DE,Chemnitz,history_pending,/hotels/europe/de/Chemnitz.html
+Germany,DE,Chemnitz,article_in_package,/hotels/europe/de/Chemnitz.html
 Germany,DE,Chieming,history_pending,/hotels/europe/de/Chieming.html
 Germany,DE,Chorin,history_pending,/hotels/europe/de/Chorin.html
 Germany,DE,Christes,history_pending,/hotels/europe/de/Christes.html
@@ -15042,7 +15042,7 @@ Germany,DE,Coesfeld,history_pending,/hotels/europe/de/Coesfeld.html
 Germany,DE,Colbitz,history_pending,/hotels/europe/de/Colbitz.html
 Germany,DE,Colditz,history_pending,/hotels/europe/de/Colditz.html
 Germany,DE,Colmberg,history_pending,/hotels/europe/de/Colmberg.html
-Germany,DE,Cologne,history_pending,/hotels/europe/de/Cologne.html
+Germany,DE,Cologne,article_in_package,/hotels/europe/de/Cologne.html
 Germany,DE,Coppenbrügge,history_pending,/hotels/europe/de/Coppenbr%C3%BCgge.html
 Germany,DE,Coswig,history_pending,/hotels/europe/de/Coswig.html
 Germany,DE,Coswig - Buro,history_pending,/hotels/europe/de/Coswig%20-%20Buro.html
@@ -15086,7 +15086,7 @@ Germany,DE,Dangenstorf,history_pending,/hotels/europe/de/Dangenstorf.html
 Germany,DE,Dankmarshausen,history_pending,/hotels/europe/de/Dankmarshausen.html
 Germany,DE,Dannenfels,history_pending,/hotels/europe/de/Dannenfels.html
 Germany,DE,Dargun,history_pending,/hotels/europe/de/Dargun.html
-Germany,DE,Darmstadt,history_pending,/hotels/europe/de/Darmstadt.html
+Germany,DE,Darmstadt,article_in_package,/hotels/europe/de/Darmstadt.html
 Germany,DE,Darscheid,history_pending,/hotels/europe/de/Darscheid.html
 Germany,DE,Dasing,history_pending,/hotels/europe/de/Dasing.html
 Germany,DE,Dassel,history_pending,/hotels/europe/de/Dassel.html
@@ -15180,7 +15180,7 @@ Germany,DE,Dornstetten,history_pending,/hotels/europe/de/Dornstetten.html
 Germany,DE,Dornum,history_pending,/hotels/europe/de/Dornum.html
 Germany,DE,Dorsten,history_pending,/hotels/europe/de/Dorsten.html
 Germany,DE,Dorstfeld,history_pending,/hotels/europe/de/Dorstfeld.html
-Germany,DE,Dortmund,history_pending,/hotels/europe/de/Dortmund.html
+Germany,DE,Dortmund,article_in_package,/hotels/europe/de/Dortmund.html
 Germany,DE,Dorum,history_pending,/hotels/europe/de/Dorum.html
 Germany,DE,Dossenheim,history_pending,/hotels/europe/de/Dossenheim.html
 Germany,DE,Drachselried,history_pending,/hotels/europe/de/Drachselried.html
@@ -15201,7 +15201,7 @@ Germany,DE,Duderstadt,history_pending,/hotels/europe/de/Duderstadt.html
 Germany,DE,Dueren,history_pending,/hotels/europe/de/Dueren.html
 Germany,DE,Duggendorf,history_pending,/hotels/europe/de/Duggendorf.html
 Germany,DE,Duingen,history_pending,/hotels/europe/de/Duingen.html
-Germany,DE,Duisburg,history_pending,/hotels/europe/de/Duisburg.html
+Germany,DE,Duisburg,article_in_package,/hotels/europe/de/Duisburg.html
 Germany,DE,Durach,history_pending,/hotels/europe/de/Durach.html
 Germany,DE,Durbach,history_pending,/hotels/europe/de/Durbach.html
 Germany,DE,Duvenstedt,history_pending,/hotels/europe/de/Duvenstedt.html
@@ -15217,7 +15217,7 @@ Germany,DE,Döttingen,history_pending,/hotels/europe/de/D%C3%B6ttingen.html
 Germany,DE,Dülmen,history_pending,/hotels/europe/de/D%C3%BClmen.html
 Germany,DE,Dürrwangen,history_pending,/hotels/europe/de/D%C3%BCrrwangen.html
 Germany,DE,Düsedau,history_pending,/hotels/europe/de/D%C3%BCsedau.html
-Germany,DE,Düsseldorf,history_pending,/hotels/europe/de/D%C3%BCsseldorf.html
+Germany,DE,Düsseldorf,article_in_package,/hotels/europe/de/D%C3%BCsseldorf.html
 Germany,DE,Ebeleben,history_pending,/hotels/europe/de/Ebeleben.html
 Germany,DE,Ebelsbach,history_pending,/hotels/europe/de/Ebelsbach.html
 Germany,DE,Ebendorf,history_pending,/hotels/europe/de/Ebendorf.html
@@ -15355,7 +15355,7 @@ Germany,DE,Erbenhausen,history_pending,/hotels/europe/de/Erbenhausen.html
 Germany,DE,Erden,history_pending,/hotels/europe/de/Erden.html
 Germany,DE,Erding,history_pending,/hotels/europe/de/Erding.html
 Germany,DE,Erftstadt,history_pending,/hotels/europe/de/Erftstadt.html
-Germany,DE,Erfurt,history_pending,/hotels/europe/de/Erfurt.html
+Germany,DE,Erfurt,article_in_package,/hotels/europe/de/Erfurt.html
 Germany,DE,Eriskirch,history_pending,/hotels/europe/de/Eriskirch.html
 Germany,DE,Erkelenz,history_pending,/hotels/europe/de/Erkelenz.html
 Germany,DE,Erkner,history_pending,/hotels/europe/de/Erkner.html
@@ -15385,7 +15385,7 @@ Germany,DE,Eslohe,history_pending,/hotels/europe/de/Eslohe.html
 Germany,DE,Espelkamp,history_pending,/hotels/europe/de/Espelkamp.html
 Germany,DE,Essel,history_pending,/hotels/europe/de/Essel.html
 Germany,DE,Esselbach,history_pending,/hotels/europe/de/Esselbach.html
-Germany,DE,Essen,history_pending,/hotels/europe/de/Essen.html
+Germany,DE,Essen,article_in_package,/hotels/europe/de/Essen.html
 Germany,DE,"Essen, North Rhine-Westphalia",history_pending,/hotels/europe/de/Essen%2C%20North%20Rhine-Westphalia.html
 Germany,DE,Essenheim,history_pending,/hotels/europe/de/Essenheim.html
 Germany,DE,Essing,history_pending,/hotels/europe/de/Essing.html
@@ -15453,7 +15453,7 @@ Germany,DE,Fischerbach,history_pending,/hotels/europe/de/Fischerbach.html
 Germany,DE,Fladungen,history_pending,/hotels/europe/de/Fladungen.html
 Germany,DE,Flecken Zechlin,history_pending,/hotels/europe/de/Flecken%20Zechlin.html
 Germany,DE,Flein,history_pending,/hotels/europe/de/Flein.html
-Germany,DE,Flensburg,history_pending,/hotels/europe/de/Flensburg.html
+Germany,DE,Flensburg,article_in_package,/hotels/europe/de/Flensburg.html
 Germany,DE,Fleringen,history_pending,/hotels/europe/de/Fleringen.html
 Germany,DE,Flessenow,history_pending,/hotels/europe/de/Flessenow.html
 Germany,DE,Flieth-Stegelitz,history_pending,/hotels/europe/de/Flieth-Stegelitz.html
@@ -15482,7 +15482,7 @@ Germany,DE,Frankenried,history_pending,/hotels/europe/de/Frankenried.html
 Germany,DE,Frankenroda,history_pending,/hotels/europe/de/Frankenroda.html
 Germany,DE,Frankenthal,history_pending,/hotels/europe/de/Frankenthal.html
 Germany,DE,"Frankenthal, Rheinland-Pfalz",history_pending,/hotels/europe/de/Frankenthal%2C%20Rheinland-Pfalz.html
-Germany,DE,Frankfurt,history_pending,/hotels/europe/de/Frankfurt.html
+Germany,DE,Frankfurt,article_in_package,/hotels/europe/de/Frankfurt.html
 Germany,DE,Frankfurt am Main,history_pending,/hotels/europe/de/Frankfurt%20am%20Main.html
 Germany,DE,Frankfurt on the Oder,history_pending,/hotels/europe/de/Frankfurt%20on%20the%20Oder.html
 Germany,DE,Frasdorf,history_pending,/hotels/europe/de/Frasdorf.html
@@ -15496,7 +15496,7 @@ Germany,DE,Freest,history_pending,/hotels/europe/de/Freest.html
 Germany,DE,Freiamt,history_pending,/hotels/europe/de/Freiamt.html
 Germany,DE,Freiberg,history_pending,/hotels/europe/de/Freiberg.html
 Germany,DE,Freiberg am Neckar,history_pending,/hotels/europe/de/Freiberg%20am%20Neckar.html
-Germany,DE,Freiburg,history_pending,/hotels/europe/de/Freiburg.html
+Germany,DE,Freiburg,article_in_package,/hotels/europe/de/Freiburg.html
 Germany,DE,Freiburg-Elbe,history_pending,/hotels/europe/de/Freiburg-Elbe.html
 Germany,DE,Freidorf,history_pending,/hotels/europe/de/Freidorf.html
 Germany,DE,Freiensteinau,history_pending,/hotels/europe/de/Freiensteinau.html
@@ -15557,7 +15557,7 @@ Germany,DE,Fürstenzell,history_pending,/hotels/europe/de/F%C3%BCrstenzell.html
 Germany,DE,Fürstlich Drehna,history_pending,/hotels/europe/de/F%C3%BCrstlich%20Drehna.html
 Germany,DE,Fürth,history_pending,/hotels/europe/de/F%C3%BCrth.html
 Germany,DE,"Fürth, Bavaria",history_pending,/hotels/europe/de/F%C3%BCrth%2C%20Bavaria.html
-Germany,DE,Füssen,history_pending,/hotels/europe/de/F%C3%BCssen.html
+Germany,DE,Füssen,article_in_package,/hotels/europe/de/F%C3%BCssen.html
 Germany,DE,Gadebusch,history_pending,/hotels/europe/de/Gadebusch.html
 Germany,DE,Gadeland,history_pending,/hotels/europe/de/Gadeland.html
 Germany,DE,Gager,history_pending,/hotels/europe/de/Gager.html
@@ -15835,7 +15835,7 @@ Germany,DE,"Görlitz, South Australia",history_pending,/hotels/europe/de/G%C3%B6
 Germany,DE,Görwihl,history_pending,/hotels/europe/de/G%C3%B6rwihl.html
 Germany,DE,Göschwitz,history_pending,/hotels/europe/de/G%C3%B6schwitz.html
 Germany,DE,Gößweinstein,history_pending,/hotels/europe/de/G%C3%B6%C3%9Fweinstein.html
-Germany,DE,Göttingen,history_pending,/hotels/europe/de/G%C3%B6ttingen.html
+Germany,DE,Göttingen,article_in_package,/hotels/europe/de/G%C3%B6ttingen.html
 Germany,DE,"Göttingen, Lower Saxony",history_pending,/hotels/europe/de/G%C3%B6ttingen%2C%20Lower%20Saxony.html
 Germany,DE,Güby,history_pending,/hotels/europe/de/G%C3%BCby.html
 Germany,DE,Güglingen,history_pending,/hotels/europe/de/G%C3%BCglingen.html
@@ -15883,7 +15883,7 @@ Germany,DE,Hallstadt,history_pending,/hotels/europe/de/Hallstadt.html
 Germany,DE,Halsenbach,history_pending,/hotels/europe/de/Halsenbach.html
 Germany,DE,Haltern,history_pending,/hotels/europe/de/Haltern.html
 Germany,DE,Halver,history_pending,/hotels/europe/de/Halver.html
-Germany,DE,Hamburg,history_pending,/hotels/europe/de/Hamburg.html
+Germany,DE,Hamburg,article_in_package,/hotels/europe/de/Hamburg.html
 Germany,DE,Hambühren,history_pending,/hotels/europe/de/Hamb%C3%BChren.html
 Germany,DE,Hameln,history_pending,/hotels/europe/de/Hameln.html
 Germany,DE,Hamm,history_pending,/hotels/europe/de/Hamm.html
@@ -15891,13 +15891,13 @@ Germany,DE,Hamm (Sieg),history_pending,/hotels/europe/de/Hamm%20(Sieg).html
 Germany,DE,"Hamm, North Rhine-Westphalia",history_pending,/hotels/europe/de/Hamm%2C%20North%20Rhine-Westphalia.html
 Germany,DE,Hammelburg,history_pending,/hotels/europe/de/Hammelburg.html
 Germany,DE,Hamminkeln,history_pending,/hotels/europe/de/Hamminkeln.html
-Germany,DE,Hanau,history_pending,/hotels/europe/de/Hanau.html
+Germany,DE,Hanau,article_in_package,/hotels/europe/de/Hanau.html
 Germany,DE,Hanau am Main,history_pending,/hotels/europe/de/Hanau%20am%20Main.html
 Germany,DE,Handeloh,history_pending,/hotels/europe/de/Handeloh.html
 Germany,DE,Handewitt,history_pending,/hotels/europe/de/Handewitt.html
 Germany,DE,Hanerau-Hademarschen,history_pending,/hotels/europe/de/Hanerau-Hademarschen.html
 Germany,DE,Hann. Münden,history_pending,/hotels/europe/de/Hann.%20M%C3%BCnden.html
-Germany,DE,Hannover,history_pending,/hotels/europe/de/Hannover.html
+Germany,DE,Hannover,article_in_package,/hotels/europe/de/Hannover.html
 Germany,DE,Hansestadt Stade,history_pending,/hotels/europe/de/Hansestadt%20Stade.html
 Germany,DE,Hanstedt,history_pending,/hotels/europe/de/Hanstedt.html
 Germany,DE,Happurg,history_pending,/hotels/europe/de/Happurg.html
@@ -15958,7 +15958,7 @@ Germany,DE,Heidweiler,history_pending,/hotels/europe/de/Heidweiler.html
 Germany,DE,Heigenbrücken,history_pending,/hotels/europe/de/Heigenbr%C3%BCcken.html
 Germany,DE,Heikendorf,history_pending,/hotels/europe/de/Heikendorf.html
 Germany,DE,Heilbad Heiligenstadt,history_pending,/hotels/europe/de/Heilbad%20Heiligenstadt.html
-Germany,DE,Heilbronn,history_pending,/hotels/europe/de/Heilbronn.html
+Germany,DE,Heilbronn,article_in_package,/hotels/europe/de/Heilbronn.html
 Germany,DE,Heiligenberg,history_pending,/hotels/europe/de/Heiligenberg.html
 Germany,DE,Heiligendamm,history_pending,/hotels/europe/de/Heiligendamm.html
 Germany,DE,Heiligengrabe,history_pending,/hotels/europe/de/Heiligengrabe.html
@@ -16238,7 +16238,7 @@ Germany,DE,Jahnsbach,history_pending,/hotels/europe/de/Jahnsbach.html
 Germany,DE,Jahnsdorf,history_pending,/hotels/europe/de/Jahnsdorf.html
 Germany,DE,Jarmen,history_pending,/hotels/europe/de/Jarmen.html
 Germany,DE,Jemgum,history_pending,/hotels/europe/de/Jemgum.html
-Germany,DE,Jena,history_pending,/hotels/europe/de/Jena.html
+Germany,DE,Jena,article_in_package,/hotels/europe/de/Jena.html
 Germany,DE,Jerichow,history_pending,/hotels/europe/de/Jerichow.html
 Germany,DE,Jessen (Elster),history_pending,/hotels/europe/de/Jessen%20(Elster).html
 Germany,DE,Jesteburg,history_pending,/hotels/europe/de/Jesteburg.html
@@ -16299,13 +16299,13 @@ Germany,DE,Karlsbad,history_pending,/hotels/europe/de/Karlsbad.html
 Germany,DE,Karlsdorf-Neuthard,history_pending,/hotels/europe/de/Karlsdorf-Neuthard.html
 Germany,DE,Karlsfeld,history_pending,/hotels/europe/de/Karlsfeld.html
 Germany,DE,Karlshagen,history_pending,/hotels/europe/de/Karlshagen.html
-Germany,DE,Karlsruhe,history_pending,/hotels/europe/de/Karlsruhe.html
+Germany,DE,Karlsruhe,article_in_package,/hotels/europe/de/Karlsruhe.html
 Germany,DE,Karlstadt,history_pending,/hotels/europe/de/Karlstadt.html
 Germany,DE,Karlstein am Main,history_pending,/hotels/europe/de/Karlstein%20am%20Main.html
 Germany,DE,Karolinenkoog,history_pending,/hotels/europe/de/Karolinenkoog.html
 Germany,DE,Karow,history_pending,/hotels/europe/de/Karow.html
 Germany,DE,Kasseedorf,history_pending,/hotels/europe/de/Kasseedorf.html
-Germany,DE,Kassel,history_pending,/hotels/europe/de/Kassel.html
+Germany,DE,Kassel,article_in_package,/hotels/europe/de/Kassel.html
 Germany,DE,Kastellaun,history_pending,/hotels/europe/de/Kastellaun.html
 Germany,DE,Kastl,history_pending,/hotels/europe/de/Kastl.html
 Germany,DE,Katlenburg-Lindau,history_pending,/hotels/europe/de/Katlenburg-Lindau.html
@@ -16423,7 +16423,7 @@ Germany,DE,Kluis,history_pending,/hotels/europe/de/Kluis.html
 Germany,DE,Klötze,history_pending,/hotels/europe/de/Kl%C3%B6tze.html
 Germany,DE,Knüllwald,history_pending,/hotels/europe/de/Kn%C3%BCllwald.html
 Germany,DE,Kobern-Gondorf,history_pending,/hotels/europe/de/Kobern-Gondorf.html
-Germany,DE,Koblenz,history_pending,/hotels/europe/de/Koblenz.html
+Germany,DE,Koblenz,article_in_package,/hotels/europe/de/Koblenz.html
 Germany,DE,Kochel am See,history_pending,/hotels/europe/de/Kochel%20am%20See.html
 Germany,DE,Kolbermoor,history_pending,/hotels/europe/de/Kolbermoor.html
 Germany,DE,Kolitzheim,history_pending,/hotels/europe/de/Kolitzheim.html
@@ -16432,7 +16432,7 @@ Germany,DE,Kollig,history_pending,/hotels/europe/de/Kollig.html
 Germany,DE,Kollmar,history_pending,/hotels/europe/de/Kollmar.html
 Germany,DE,Kollnburg,history_pending,/hotels/europe/de/Kollnburg.html
 Germany,DE,Konnersreuth,history_pending,/hotels/europe/de/Konnersreuth.html
-Germany,DE,Konstanz,history_pending,/hotels/europe/de/Konstanz.html
+Germany,DE,Konstanz,article_in_package,/hotels/europe/de/Konstanz.html
 Germany,DE,Konstanz/Constance,history_pending,/hotels/europe/de/Konstanz%2FConstance.html
 Germany,DE,Konz,history_pending,/hotels/europe/de/Konz.html
 Germany,DE,Konzell,history_pending,/hotels/europe/de/Konzell.html
@@ -16454,7 +16454,7 @@ Germany,DE,Kratzeburg,history_pending,/hotels/europe/de/Kratzeburg.html
 Germany,DE,Krausnick,history_pending,/hotels/europe/de/Krausnick.html
 Germany,DE,Krautheim,history_pending,/hotels/europe/de/Krautheim.html
 Germany,DE,Krautscheid,history_pending,/hotels/europe/de/Krautscheid.html
-Germany,DE,Krefeld,history_pending,/hotels/europe/de/Krefeld.html
+Germany,DE,Krefeld,article_in_package,/hotels/europe/de/Krefeld.html
 Germany,DE,Kreien,history_pending,/hotels/europe/de/Kreien.html
 Germany,DE,Kreiensen,history_pending,/hotels/europe/de/Kreiensen.html
 Germany,DE,Kreipitzsch,history_pending,/hotels/europe/de/Kreipitzsch.html
@@ -16773,7 +16773,7 @@ Germany,DE,Lüdersdorf,history_pending,/hotels/europe/de/L%C3%BCdersdorf.html
 Germany,DE,Lüdersfeld,history_pending,/hotels/europe/de/L%C3%BCdersfeld.html
 Germany,DE,Lüdinghausen,history_pending,/hotels/europe/de/L%C3%BCdinghausen.html
 Germany,DE,Lügde,history_pending,/hotels/europe/de/L%C3%BCgde.html
-Germany,DE,Lüneburg,history_pending,/hotels/europe/de/L%C3%BCneburg.html
+Germany,DE,Lüneburg,article_in_package,/hotels/europe/de/L%C3%BCneburg.html
 Germany,DE,"Lüneburg, Lower Saxony",history_pending,/hotels/europe/de/L%C3%BCneburg%2C%20Lower%20Saxony.html
 Germany,DE,Lürschau,history_pending,/hotels/europe/de/L%C3%BCrschau.html
 Germany,DE,Lütgendortmund,history_pending,/hotels/europe/de/L%C3%BCtgendortmund.html
@@ -16794,7 +16794,7 @@ Germany,DE,Maikammer,history_pending,/hotels/europe/de/Maikammer.html
 Germany,DE,Mainhardt,history_pending,/hotels/europe/de/Mainhardt.html
 Germany,DE,Mainleus,history_pending,/hotels/europe/de/Mainleus.html
 Germany,DE,Maintal,history_pending,/hotels/europe/de/Maintal.html
-Germany,DE,Mainz,history_pending,/hotels/europe/de/Mainz.html
+Germany,DE,Mainz,article_in_package,/hotels/europe/de/Mainz.html
 Germany,DE,Maisach,history_pending,/hotels/europe/de/Maisach.html
 Germany,DE,Malberg,history_pending,/hotels/europe/de/Malberg.html
 Germany,DE,Malchin,history_pending,/hotels/europe/de/Malchin.html
@@ -16808,9 +16808,9 @@ Germany,DE,Manching,history_pending,/hotels/europe/de/Manching.html
 Germany,DE,Mandelbachtal,history_pending,/hotels/europe/de/Mandelbachtal.html
 Germany,DE,Manderscheid,history_pending,/hotels/europe/de/Manderscheid.html
 Germany,DE,Manebach,history_pending,/hotels/europe/de/Manebach.html
-Germany,DE,Mannheim,history_pending,/hotels/europe/de/Mannheim.html
+Germany,DE,Mannheim,article_in_package,/hotels/europe/de/Mannheim.html
 Germany,DE,Marbach am Neckar,history_pending,/hotels/europe/de/Marbach%20am%20Neckar.html
-Germany,DE,Marburg,history_pending,/hotels/europe/de/Marburg.html
+Germany,DE,Marburg,article_in_package,/hotels/europe/de/Marburg.html
 Germany,DE,Marburg an der Lahn,history_pending,/hotels/europe/de/Marburg%20an%20der%20Lahn.html
 Germany,DE,March,history_pending,/hotels/europe/de/March.html
 Germany,DE,Mardorf,history_pending,/hotels/europe/de/Mardorf.html
@@ -16979,7 +16979,7 @@ Germany,DE,Muggensturm,history_pending,/hotels/europe/de/Muggensturm.html
 Germany,DE,Muldenhammer,history_pending,/hotels/europe/de/Muldenhammer.html
 Germany,DE,Mulfingen,history_pending,/hotels/europe/de/Mulfingen.html
 Germany,DE,Munderkingen,history_pending,/hotels/europe/de/Munderkingen.html
-Germany,DE,Munich,history_pending,/hotels/europe/de/Munich.html
+Germany,DE,Munich,article_in_package,/hotels/europe/de/Munich.html
 Germany,DE,Munkmarsch (Sylt),history_pending,/hotels/europe/de/Munkmarsch%20(Sylt).html
 Germany,DE,Munster (Örtze),history_pending,/hotels/europe/de/Munster%20(%C3%96rtze).html
 Germany,DE,Murg,history_pending,/hotels/europe/de/Murg.html
@@ -17032,7 +17032,7 @@ Germany,DE,Mündling-Harburg,history_pending,/hotels/europe/de/M%C3%BCndling-Har
 Germany,DE,Münnerstadt,history_pending,/hotels/europe/de/M%C3%BCnnerstadt.html
 Germany,DE,Münsing,history_pending,/hotels/europe/de/M%C3%BCnsing.html
 Germany,DE,Münsingen,history_pending,/hotels/europe/de/M%C3%BCnsingen.html
-Germany,DE,Münster,history_pending,/hotels/europe/de/M%C3%BCnster.html
+Germany,DE,Münster,article_in_package,/hotels/europe/de/M%C3%BCnster.html
 Germany,DE,"Münster, North Rhine-Westphalia",history_pending,/hotels/europe/de/M%C3%BCnster%2C%20North%20Rhine-Westphalia.html
 Germany,DE,Münster-Sarmsheim,history_pending,/hotels/europe/de/M%C3%BCnster-Sarmsheim.html
 Germany,DE,Münstermaifeld,history_pending,/hotels/europe/de/M%C3%BCnstermaifeld.html
@@ -17085,7 +17085,7 @@ Germany,DE,Neu Wulmstorf,history_pending,/hotels/europe/de/Neu%20Wulmstorf.html
 Germany,DE,Neu Zauche,history_pending,/hotels/europe/de/Neu%20Zauche.html
 Germany,DE,Neu-Anspach,history_pending,/hotels/europe/de/Neu-Anspach.html
 Germany,DE,Neu-Isenburg,history_pending,/hotels/europe/de/Neu-Isenburg.html
-Germany,DE,Neu-Ulm,history_pending,/hotels/europe/de/Neu-Ulm.html
+Germany,DE,Neu-Ulm,article_in_package,/hotels/europe/de/Neu-Ulm.html
 Germany,DE,Neualbenreuth,history_pending,/hotels/europe/de/Neualbenreuth.html
 Germany,DE,Neuastenberg,history_pending,/hotels/europe/de/Neuastenberg.html
 Germany,DE,Neuberg,history_pending,/hotels/europe/de/Neuberg.html
@@ -17158,7 +17158,7 @@ Germany,DE,Neusalza-Spremberg,history_pending,/hotels/europe/de/Neusalza-Sprembe
 Germany,DE,Neuschönau,history_pending,/hotels/europe/de/Neusch%C3%B6nau.html
 Germany,DE,Neusitz,history_pending,/hotels/europe/de/Neusitz.html
 Germany,DE,Neusorg,history_pending,/hotels/europe/de/Neusorg.html
-Germany,DE,Neuss,history_pending,/hotels/europe/de/Neuss.html
+Germany,DE,Neuss,article_in_package,/hotels/europe/de/Neuss.html
 Germany,DE,Neustadt (Dosse),history_pending,/hotels/europe/de/Neustadt%20(Dosse).html
 Germany,DE,Neustadt (Wied),history_pending,/hotels/europe/de/Neustadt%20(Wied).html
 Germany,DE,Neustadt am Rennsteig,history_pending,/hotels/europe/de/Neustadt%20am%20Rennsteig.html
@@ -17255,7 +17255,7 @@ Germany,DE,Northeim,history_pending,/hotels/europe/de/Northeim.html
 Germany,DE,Nortorf,history_pending,/hotels/europe/de/Nortorf.html
 Germany,DE,Nottuln,history_pending,/hotels/europe/de/Nottuln.html
 Germany,DE,Nufringen,history_pending,/hotels/europe/de/Nufringen.html
-Germany,DE,Nuremberg,history_pending,/hotels/europe/de/Nuremberg.html
+Germany,DE,Nuremberg,article_in_package,/hotels/europe/de/Nuremberg.html
 Germany,DE,Nuremburg,history_pending,/hotels/europe/de/Nuremburg.html
 Germany,DE,Nußdorf am Inn,history_pending,/hotels/europe/de/Nu%C3%9Fdorf%20am%20Inn.html
 Germany,DE,Nußdorf im Chiemgau,history_pending,/hotels/europe/de/Nu%C3%9Fdorf%20im%20Chiemgau.html
@@ -17352,7 +17352,7 @@ Germany,DE,Oespel,history_pending,/hotels/europe/de/Oespel.html
 Germany,DE,Oetzen,history_pending,/hotels/europe/de/Oetzen.html
 Germany,DE,Oevenum,history_pending,/hotels/europe/de/Oevenum.html
 Germany,DE,Oeversee,history_pending,/hotels/europe/de/Oeversee.html
-Germany,DE,Offenbach,history_pending,/hotels/europe/de/Offenbach.html
+Germany,DE,Offenbach,article_in_package,/hotels/europe/de/Offenbach.html
 Germany,DE,Offenbach am Main,history_pending,/hotels/europe/de/Offenbach%20am%20Main.html
 Germany,DE,Offenburg,history_pending,/hotels/europe/de/Offenburg.html
 Germany,DE,Offenheim,history_pending,/hotels/europe/de/Offenheim.html
@@ -17431,7 +17431,7 @@ Germany,DE,Owschlag,history_pending,/hotels/europe/de/Owschlag.html
 Germany,DE,Oy-Mittelberg,history_pending,/hotels/europe/de/Oy-Mittelberg.html
 Germany,DE,Oybin,history_pending,/hotels/europe/de/Oybin.html
 Germany,DE,Oyten,history_pending,/hotels/europe/de/Oyten.html
-Germany,DE,Paderborn,history_pending,/hotels/europe/de/Paderborn.html
+Germany,DE,Paderborn,article_in_package,/hotels/europe/de/Paderborn.html
 Germany,DE,Panker,history_pending,/hotels/europe/de/Panker.html
 Germany,DE,Panketal,history_pending,/hotels/europe/de/Panketal.html
 Germany,DE,Panschwitz-Kuckau,history_pending,/hotels/europe/de/Panschwitz-Kuckau.html
@@ -17443,7 +17443,7 @@ Germany,DE,Parchtitz,history_pending,/hotels/europe/de/Parchtitz.html
 Germany,DE,Parsberg,history_pending,/hotels/europe/de/Parsberg.html
 Germany,DE,Pasewalk,history_pending,/hotels/europe/de/Pasewalk.html
 Germany,DE,Passade,history_pending,/hotels/europe/de/Passade.html
-Germany,DE,Passau,history_pending,/hotels/europe/de/Passau.html
+Germany,DE,Passau,article_in_package,/hotels/europe/de/Passau.html
 Germany,DE,Passow,history_pending,/hotels/europe/de/Passow.html
 Germany,DE,Paterzell,history_pending,/hotels/europe/de/Paterzell.html
 Germany,DE,Pattensen,history_pending,/hotels/europe/de/Pattensen.html
@@ -17476,7 +17476,7 @@ Germany,DE,Pfarrweisach,history_pending,/hotels/europe/de/Pfarrweisach.html
 Germany,DE,Pfedelbach,history_pending,/hotels/europe/de/Pfedelbach.html
 Germany,DE,Pfinztal,history_pending,/hotels/europe/de/Pfinztal.html
 Germany,DE,Pfofeld,history_pending,/hotels/europe/de/Pfofeld.html
-Germany,DE,Pforzheim,history_pending,/hotels/europe/de/Pforzheim.html
+Germany,DE,Pforzheim,article_in_package,/hotels/europe/de/Pforzheim.html
 Germany,DE,Pfreimd,history_pending,/hotels/europe/de/Pfreimd.html
 Germany,DE,Pfronten,history_pending,/hotels/europe/de/Pfronten.html
 Germany,DE,Pfullendorf,history_pending,/hotels/europe/de/Pfullendorf.html
@@ -17670,7 +17670,7 @@ Germany,DE,Rettenberg,history_pending,/hotels/europe/de/Rettenberg.html
 Germany,DE,Rettert,history_pending,/hotels/europe/de/Rettert.html
 Germany,DE,Reute (Breisgau),history_pending,/hotels/europe/de/Reute%20(Breisgau).html
 Germany,DE,Reuterstadt Stavenhagen,history_pending,/hotels/europe/de/Reuterstadt%20Stavenhagen.html
-Germany,DE,Reutlingen,history_pending,/hotels/europe/de/Reutlingen.html
+Germany,DE,Reutlingen,article_in_package,/hotels/europe/de/Reutlingen.html
 Germany,DE,Rhauderfehn,history_pending,/hotels/europe/de/Rhauderfehn.html
 Germany,DE,Rheda-Wiedenbrück,history_pending,/hotels/europe/de/Rheda-Wiedenbr%C3%BCck.html
 Germany,DE,Rhede,history_pending,/hotels/europe/de/Rhede.html
@@ -17756,7 +17756,7 @@ Germany,DE,Rossau,history_pending,/hotels/europe/de/Rossau.html
 Germany,DE,Roßbach (Wied),history_pending,/hotels/europe/de/Ro%C3%9Fbach%20(Wied).html
 Germany,DE,Roßdorf,history_pending,/hotels/europe/de/Ro%C3%9Fdorf.html
 Germany,DE,Roßhaupten,history_pending,/hotels/europe/de/Ro%C3%9Fhaupten.html
-Germany,DE,Rostock,history_pending,/hotels/europe/de/Rostock.html
+Germany,DE,Rostock,article_in_package,/hotels/europe/de/Rostock.html
 Germany,DE,Rot am See,history_pending,/hotels/europe/de/Rot%20am%20See.html
 Germany,DE,Rotenburg (Wümme),history_pending,/hotels/europe/de/Rotenburg%20(W%C3%BCmme).html
 Germany,DE,Rotenburg an der Fulda,history_pending,/hotels/europe/de/Rotenburg%20an%20der%20Fulda.html
@@ -18267,7 +18267,7 @@ Germany,DE,Struth-Helmershof,history_pending,/hotels/europe/de/Struth-Helmershof
 Germany,DE,Stubbendorf (bei Tessin),history_pending,/hotels/europe/de/Stubbendorf%20(bei%20Tessin).html
 Germany,DE,Stubenberg,history_pending,/hotels/europe/de/Stubenberg.html
 Germany,DE,Stuhr,history_pending,/hotels/europe/de/Stuhr.html
-Germany,DE,Stuttgart,history_pending,/hotels/europe/de/Stuttgart.html
+Germany,DE,Stuttgart,article_in_package,/hotels/europe/de/Stuttgart.html
 Germany,DE,Stäbelow,history_pending,/hotels/europe/de/St%C3%A4below.html
 Germany,DE,Stühlingen,history_pending,/hotels/europe/de/St%C3%BChlingen.html
 Germany,DE,Stützerbach,history_pending,/hotels/europe/de/St%C3%BCtzerbach.html
@@ -18452,7 +18452,7 @@ Germany,DE,Uffenheim,history_pending,/hotels/europe/de/Uffenheim.html
 Germany,DE,Uffing am Staffelsee,history_pending,/hotels/europe/de/Uffing%20am%20Staffelsee.html
 Germany,DE,Uhingen,history_pending,/hotels/europe/de/Uhingen.html
 Germany,DE,Uhldingen,history_pending,/hotels/europe/de/Uhldingen.html
-Germany,DE,Ulm,history_pending,/hotels/europe/de/Ulm.html
+Germany,DE,Ulm,article_in_package,/hotels/europe/de/Ulm.html
 Germany,DE,Ulmen,history_pending,/hotels/europe/de/Ulmen.html
 Germany,DE,Ulmet,history_pending,/hotels/europe/de/Ulmet.html
 Germany,DE,Ulrichshusen,history_pending,/hotels/europe/de/Ulrichshusen.html
@@ -18773,7 +18773,7 @@ Germany,DE,Wettbergen,history_pending,/hotels/europe/de/Wettbergen.html
 Germany,DE,Wettenberg,history_pending,/hotels/europe/de/Wettenberg.html
 Germany,DE,Wetter,history_pending,/hotels/europe/de/Wetter.html
 Germany,DE,Wettringen,history_pending,/hotels/europe/de/Wettringen.html
-Germany,DE,Wetzlar,history_pending,/hotels/europe/de/Wetzlar.html
+Germany,DE,Wetzlar,article_in_package,/hotels/europe/de/Wetzlar.html
 Germany,DE,Weyarn,history_pending,/hotels/europe/de/Weyarn.html
 Germany,DE,Weyerbusch,history_pending,/hotels/europe/de/Weyerbusch.html
 Germany,DE,Weyhausen,history_pending,/hotels/europe/de/Weyhausen.html
@@ -18896,7 +18896,7 @@ Germany,DE,Wremen,history_pending,/hotels/europe/de/Wremen.html
 Germany,DE,Wrixum,history_pending,/hotels/europe/de/Wrixum.html
 Germany,DE,Wunsiedel,history_pending,/hotels/europe/de/Wunsiedel.html
 Germany,DE,Wunstorf,history_pending,/hotels/europe/de/Wunstorf.html
-Germany,DE,Wuppertal,history_pending,/hotels/europe/de/Wuppertal.html
+Germany,DE,Wuppertal,article_in_package,/hotels/europe/de/Wuppertal.html
 Germany,DE,Wurmlingen,history_pending,/hotels/europe/de/Wurmlingen.html
 Germany,DE,Wurzbach,history_pending,/hotels/europe/de/Wurzbach.html
 Germany,DE,Wurzen/Nischwitz,history_pending,/hotels/europe/de/Wurzen%2FNischwitz.html
@@ -18968,7 +18968,7 @@ Germany,DE,Zusmarshausen,history_pending,/hotels/europe/de/Zusmarshausen.html
 Germany,DE,Zuzenhausen,history_pending,/hotels/europe/de/Zuzenhausen.html
 Germany,DE,Zweibrücken,history_pending,/hotels/europe/de/Zweibr%C3%BCcken.html
 Germany,DE,Zwenkau,history_pending,/hotels/europe/de/Zwenkau.html
-Germany,DE,Zwickau,history_pending,/hotels/europe/de/Zwickau.html
+Germany,DE,Zwickau,article_in_package,/hotels/europe/de/Zwickau.html
 Germany,DE,Zwiefalten,history_pending,/hotels/europe/de/Zwiefalten.html
 Germany,DE,Zwiesel,history_pending,/hotels/europe/de/Zwiesel.html
 Germany,DE,Zwingenberg,history_pending,/hotels/europe/de/Zwingenberg.html
@@ -21706,7 +21706,7 @@ Indonesia,ID,Mansuar,history_pending,/hotels/asia/id/Mansuar.html
 Indonesia,ID,Martapura,history_pending,/hotels/asia/id/Martapura.html
 Indonesia,ID,Mataram,history_pending,/hotels/asia/id/Mataram.html
 Indonesia,ID,Maumere,history_pending,/hotels/asia/id/Maumere.html
-Indonesia,ID,Medan,history_pending,/hotels/asia/id/Medan.html
+Indonesia,ID,Medan,article_in_package,/hotels/asia/id/Medan.html
 Indonesia,ID,Medana Beach,history_pending,/hotels/asia/id/Medana%20Beach.html
 Indonesia,ID,Melinggih,history_pending,/hotels/asia/id/Melinggih.html
 Indonesia,ID,Mengwi,history_pending,/hotels/asia/id/Mengwi.html
@@ -34995,7 +34995,7 @@ Spain,ES,Frontera,history_pending,/hotels/europe/es/Frontera.html
 Spain,ES,Fuencaliente,history_pending,/hotels/europe/es/Fuencaliente.html
 Spain,ES,Fuencaliente de la Palma,history_pending,/hotels/europe/es/Fuencaliente%20de%20la%20Palma.html
 Spain,ES,Fuendetodos,history_pending,/hotels/europe/es/Fuendetodos.html
-Spain,ES,Fuengirola,history_pending,/hotels/europe/es/Fuengirola.html
+Spain,ES,Fuengirola,article_in_package,/hotels/europe/es/Fuengirola.html
 Spain,ES,Fuenlabrada,history_pending,/hotels/europe/es/Fuenlabrada.html
 Spain,ES,Fuenmayor,history_pending,/hotels/europe/es/Fuenmayor.html
 Spain,ES,Fuensanta,history_pending,/hotels/europe/es/Fuensanta.html
@@ -37281,7 +37281,7 @@ Sweden,SE,Jokkmokk,history_pending,/hotels/europe/se/Jokkmokk.html
 Sweden,SE,Jukkasjärvi,history_pending,/hotels/europe/se/Jukkasj%C3%A4rvi.html
 Sweden,SE,Järfälla,history_pending,/hotels/europe/se/J%C3%A4rf%C3%A4lla.html
 Sweden,SE,Järpen,history_pending,/hotels/europe/se/J%C3%A4rpen.html
-Sweden,SE,Järvsö,history_pending,/hotels/europe/se/J%C3%A4rvs%C3%B6.html
+Sweden,SE,Järvsö,article_in_package,/hotels/europe/se/J%C3%A4rvs%C3%B6.html
 Sweden,SE,Jättendal,history_pending,/hotels/europe/se/J%C3%A4ttendal.html
 Sweden,SE,Jönaker,history_pending,/hotels/europe/se/J%C3%B6naker.html
 Sweden,SE,Jönköping,history_pending,/hotels/europe/se/J%C3%B6nk%C3%B6ping.html
@@ -41176,7 +41176,7 @@ United Kingdom,GB,Llandeilo,history_pending,/hotels/europe/gb/Llandeilo.html
 United Kingdom,GB,Llandovery,history_pending,/hotels/europe/gb/Llandovery.html
 United Kingdom,GB,Llandrillo,history_pending,/hotels/europe/gb/Llandrillo.html
 United Kingdom,GB,Llandrindod Wells,history_pending,/hotels/europe/gb/Llandrindod%20Wells.html
-United Kingdom,GB,Llandudno,history_pending,/hotels/europe/gb/Llandudno.html
+United Kingdom,GB,Llandudno,article_in_package,/hotels/europe/gb/Llandudno.html
 United Kingdom,GB,Llandybie,history_pending,/hotels/europe/gb/Llandybie.html
 United Kingdom,GB,Llanelli,history_pending,/hotels/europe/gb/Llanelli.html
 United Kingdom,GB,Llanfair,history_pending,/hotels/europe/gb/Llanfair.html

@@ -1,0 +1,48 @@
+{
+  "city": "Mainz",
+  "heading": "Mainz",
+  "historyTitle": "Jewish Mainz and the Judensand cemetery",
+  "focus": "Jewish Mainz and the Judensand cemetery",
+  "summary": "Explore Mainz through its historic sites and plan a hotel base around the places you want to visit.",
+  "history": [
+    "Explore Mainz through its historic sites and plan a hotel base around the places you want to visit."
+  ],
+  "chapters": [
+    {
+      "id": "stay-option-1",
+      "title": "Three cities in a shared history",
+      "text": "Mainz, Worms and Speyer formed the communities collectively known as SchUM. The 2021 World Heritage inscription recognises sites connected with this medieval Jewish heritage. Begin with the city’s historical account so that the cemetery at Mainz can be understood in relation to living communities and scholarship."
+    },
+    {
+      "id": "stay-option-2",
+      "title": "Give the cemetery a dedicated visit",
+      "text": "Judensand is the key monument of the inscription in Mainz. Check the city’s guidance for access and conduct. If you plan to combine the visit with the old centre, map both places from your hotel. An itinerary that leaves room for interpretation is more useful than a quick pass between unrelated attractions."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "City of Mainz · SchUM World Heritage sites",
+      "url": "https://mainz.de/en/angebote-entdecken/kultur/stadtgeschichte/magenza/unesco-welterbe-schum"
+    },
+    {
+      "section": "chapter-1",
+      "label": "City of Mainz · SchUM World Heritage sites",
+      "url": "https://mainz.de/en/angebote-entdecken/kultur/stadtgeschichte/magenza/unesco-welterbe-schum"
+    }
+  ],
+  "sources": [
+    [
+      "City of Mainz · SchUM World Heritage sites",
+      "https://mainz.de/en/angebote-entdecken/kultur/stadtgeschichte/magenza/unesco-welterbe-schum"
+    ]
+  ],
+  "walk": {
+    "title": "Planning your arrival",
+    "text": "Confirm current visitor access and map the journey from your accommodation to the stops in this guide."
+  },
+  "stay": {
+    "title": "Comparing rates",
+    "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "city": "Freiburg",
+  "heading": "Freiburg",
+  "focus": "Market stalls, city gates and the Bächle",
+  "historyTitle": "Market stalls, city gates and the Bächle",
+  "seoTitle": "Freiburg heritage guide · Market stalls, city gates and the Bächle",
+  "summary": "Market stalls, city gates and the Bächle. Discover the local history and plan where to stay in Freiburg.",
+  "history": [
+    "Market stalls, city gates and the Bächle. Discover the local history and plan where to stay in Freiburg."
+  ],
+  "sources": [
+    [
+      "Visit Freiburg",
+      "https://visit.freiburg.de/en/discover/sightseeing/top-10-sightseeing"
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "history",
+      "title": "The site and its history",
+      "text": "Begin at the Minster and walk around Münsterplatz before entering the church. The square holds the cathedral market and the historic Merchants’ Hall. See them together to understand how trade occupied the same public ground as worship. On a market day, allow more time to cross the square and leave the church interior for a quieter part of your visit."
+    },
+    {
+      "id": "visit",
+      "title": "From the landmark to your itinerary",
+      "text": "Continue towards Martinstor or Schwabentor and look for the narrow Bächle channels along the streets. They sit low in the pavement, in contrast to the gates that mark the old centre from above. If choosing a hotel, compare an address near the market with one that makes an early railway departure easier. Look at the actual walking route with luggage."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Visit Freiburg",
+      "url": "https://visit.freiburg.de/en/discover/sightseeing/top-10-sightseeing"
+    }
+  ],
+  "walk": {
+    "title": "Plan the visit",
+    "text": "Check venue access and transport before setting out in Freiburg."
+  },
+  "stay": {
+    "title": "Compare accommodation",
+    "text": "Check the exact address, check-in time and cancellation terms before booking."
+  }
+}

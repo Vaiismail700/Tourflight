@@ -1,0 +1,44 @@
+{
+  "city": "Passau",
+  "heading": "Passau",
+  "focus": "Reading the old town at the meeting of three rivers",
+  "historyTitle": "Reading the old town at the meeting of three rivers",
+  "seoTitle": "Passau heritage guide · Reading the old town at the meeting of three rivers",
+  "summary": "Reading the old town at the meeting of three rivers. Discover the local history and plan where to stay in Passau.",
+  "history": [
+    "Reading the old town at the meeting of three rivers. Discover the local history and plan where to stay in Passau."
+  ],
+  "sources": [
+    [
+      "Passau Tourism",
+      "https://tourism.passau.de/discover-passau/passau-with-kids/three-rivers-sightseeing-tour"
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "history",
+      "title": "The site and its history",
+      "text": "Begin where the Danube, Inn and Ilz come together. Mark their directions on a map before setting off through the old town. The confluence gives you a reference point for placing St Stephen’s Cathedral, the Oberhaus fortress and the monastery of Maria Hilf. These landmarks are easier to locate together from an open viewpoint than from the lanes immediately around the cathedral."
+    },
+    {
+      "id": "visit",
+      "title": "From the landmark to your itinerary",
+      "text": "Walk from the cathedral towards the river and consider a sightseeing boat if it runs on your dates. The boat adds views of the slopes and opposite banks without requiring a second hill climb. Compare an old-town room for evening walks with a station-area address for onward travel, and check the real route to the landing stage you plan to use."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Passau Tourism",
+      "url": "https://tourism.passau.de/discover-passau/passau-with-kids/three-rivers-sightseeing-tour"
+    }
+  ],
+  "walk": {
+    "title": "Plan the visit",
+    "text": "Check venue access and transport before setting out in Passau."
+  },
+  "stay": {
+    "title": "Compare accommodation",
+    "text": "Check the exact address, check-in time and cancellation terms before booking."
+  }
+}
