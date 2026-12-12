@@ -9,4 +9,25 @@
   <sitemap>
     <loc>https://tourflight.fly/flights/flight-routes-sitemap.xml</loc>
   </sitemap>
+  <sitemap>
+    <loc>https://tourflight.fly/hotels/sitemap-destinations-middle-east.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://tourflight.fly/hotels/sitemap-destinations-asia.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://tourflight.fly/hotels/sitemap-destinations-europe.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://tourflight.fly/hotels/sitemap-destinations-africa.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://tourflight.fly/hotels/sitemap-destinations-north-america.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://tourflight.fly/hotels/sitemap-destinations-south-america.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://tourflight.fly/hotels/sitemap-destinations-oceania.xml</loc>
+  </sitemap>
 </sitemapindex>

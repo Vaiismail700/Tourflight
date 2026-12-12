@@ -18,16 +18,35 @@ const hotelDataDir = path.join(__dirname, 'hotel-data');
 const {gunzip} = require('zlib');
 const unzipData = require('util').promisify(gunzip);
 const hotelShards = new Map();
+const hotelShardCount = 32;
+async function readHotelShard(shard) {
+  const bytes = await fs.promises.readFile(path.join(hotelDataDir, shard + '.json.gz'));
+  return JSON.parse(await unzipData(bytes));
+}
+
 async function hotelNames(id) {
-  const shard = Number(id) % 32;
+  const shard = Number(id) % hotelShardCount;
   if (!hotelShards.has(shard)) {
     if (hotelShards.size >= 3) hotelShards.delete(hotelShards.keys().next().value);
-    const pending = fs.promises.readFile(path.join(hotelDataDir, shard + '.json.gz'))
-      .then(unzipData).then(bytes => JSON.parse(bytes.toString()));
+    const pending = readHotelShard(shard);
     hotelShards.set(shard, pending);
     pending.catch(() => { if(hotelShards.get(shard)===pending) hotelShards.delete(shard); });
   }
-  return (await hotelShards.get(shard))[id];
+  return (await hotelShards.get(shard))[id] ?? [];
+}
+
+let listingIds;
+function hotelListingIds() {
+  if (!listingIds) listingIds = (async () => {
+    const ids = new Set();
+    for (let shard = 0; shard < hotelShardCount; shard++) {
+      for (const [id, names] of Object.entries(await readHotelShard(shard))) {
+        if (Array.isArray(names) && names.length) ids.add(Number(id));
+      }
+    }
+    return ids;
+  })().catch(error => { listingIds = null; throw error; });
+  return listingIds;
 }
 const MIME = {
   '.html': 'text/html; charset=utf-8',
@@ -421,7 +440,7 @@ http.createServer(async (req, res) => {
 
   if (u.pathname.startsWith('/hotels/') &&
       !['/hotels/directory.css','/hotels/sources.txt'].includes(u.pathname)) {
-    return hotelGuides(u,res,hotelDataDir,hotelNames);
+    return hotelGuides(u,res,hotelDataDir,hotelNames,hotelListingIds);
   }
   const ip = clientIp(req);
 

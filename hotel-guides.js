@@ -483,7 +483,7 @@ function sitemap(urls) {
     urls.map(url=>'<url><loc>'+escape(home+url)+'</loc></url>').join('')+'</urlset>';
 }
 
-module.exports = async function hotelGuides(u,res,dir,hotelNames) {
+module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds) {
   const send=(status,body,type='text/html')=>{
     res.writeHead(status,{'Content-Type':type+'; charset=utf-8'});
     res.end(body);
@@ -494,6 +494,19 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames) {
     const {countries,groups,byCountryName,guides,featured,localized}=await load(dir);
     const route=u.pathname.slice(root.length);
     const crumb=[['/','Home'],[root,'Hotel destinations']];
+    const destinationSitemap = /^sitemap-destinations-([a-z-]+)\.xml$/.exec(route);
+    if (destinationSitemap) {
+      const region = destinationSitemap[1];
+      if (!Object.hasOwn(regions,region)) return missing();
+      const ids = await hotelListingIds();
+      const urls = [];
+      for (const code of regions[region].countries.split(' ')) {
+        for (const [city,id] of groups.get(code) || []) {
+          if (ids.has(id) && !guides.has(id)) urls.push(cityPath(region,code,city));
+        }
+      }
+      return send(200,sitemap(urls),'application/xml');
+    }
     if (route==='sitemap-guides.xml') {
       const urls = [root,dagestanPath,...Object.keys(regions).map(regionPath),
         ...new Set(featured.map(g=>countryPath(g.region,g.code))),
@@ -633,7 +646,7 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames) {
         content='<section id="places-to-stay"><h2>Tourflight hotel directory</h2>';
       }
       content+='<p class="directory-note">Select dates in hotel search to check offers for these properties.</p>';
-      index=Boolean(guide) && num===1;
+      index=count>0 && num===1;
     } else {
       url=countryUrl;
       if (legacy) return redirect(paged(url,num));
