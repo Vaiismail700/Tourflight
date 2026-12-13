@@ -1,6 +1,6 @@
 {
   "city": "Hoi An",
-  "summary": "Follow Hoi An’s history as a port, see what survives in its shop houses and choose between an old-town, riverside or coastal stay.",
+  "summary": "Plan a trip to Hoi An around its merchant houses, assembly halls and river crossings, with time for crafts, local food and nearby villages.",
   "focus": "The Thu Bon River, Merchant Houses & Riverside Stays",
   "historyTitle": "A trading town on a river",
   "history": [
@@ -36,6 +36,41 @@
         "caption": "Japanese Covered Bridge",
         "alt": "Japanese Covered Bridge"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Begin along the Thu Bồn before turning into the old streets",
+      "text": "Use a public stretch of riverfront to see how the water and buildings meet. Hội An was a trading port, so a walk from the river into the street network gives concrete meaning to the idea of exchange. Look at the distances between a place where goods could arrive and the routes into groups of houses and businesses. Then notice what each frontage offers when you move close. The walk can be arranged in a short loop with a known return route. Save time to see the river again after looking at one of the historic interiors, when the relation between its work and the setting is clearer."
+    },
+    {
+      "id": "extended-2",
+      "title": "Approach the Japanese Covered Bridge from both directions",
+      "text": "The bridge is easiest to consider when you see the streets that meet it. Give room to see where its ends reach different parts of the old town. Check current public access and any arrangements around heritage tickets before expecting to use it as a crossing. The best-known explanations of its history connect the bridge with the trading port’s Japanese community. Read the site’s account of changes and restoration to distinguish different phases. A careful look from nearby gives more context than treating one recognisable feature as a summary of the whole port. Leave a short interval for both entrances if the pedestrian route allows."
+    },
+    {
+      "id": "extended-3",
+      "title": "Choose one assembly hall and read its purpose",
+      "text": "The assembly halls associated with Chinese communities are buildings with specific histories and religious or social functions. Identify which hall you plan to visit and use its interpretation to learn whom it served. In a courtyard, give attention to the arrangement of the buildings, where a guest can enter and which parts carry meaningful decoration. A visitor can understand much of the hall by choosing a small group of features to compare. Check accessible areas and requirements if an active worship space is included. Seeing one building closely gives a strong point of comparison with the merchant houses in the surrounding lanes."
+    },
+    {
+      "id": "extended-4",
+      "title": "Read a merchant house from front to back",
+      "text": "A narrow frontage and several connected spaces behind it help explain a form of architecture adapted to business and family life. At a house open for visits, look at how public reception, storage or other activities could be arranged. Think about how light and air reach the interior and how the house relates to the street. Check the available ticket and venue information before deciding which indoor route to take. The house gives evidence of trades and domestic needs at a smaller scale than the port as a whole. A walk past the entrance afterwards helps you recognise why this form made practical sense."
+    },
+    {
+      "id": "extended-5",
+      "title": "Return at a different hour for food and street life",
+      "text": "Plan a meal or a market visit so you have time to see a part of the town used for work, leisure and visitors. Look for a dish or preparation you can learn about from someone with time to explain. An evening return can show lights and reflections at the river, while daylight is better for seeing what is made of wood, stone or other materials. Confirm which activities are on the dates of your trip instead of assuming a well-known lantern event occurs whenever you are there. Allow room for residents and working businesses to use the same streets."
+    },
+    {
+      "id": "extended-6",
+      "title": "Give the surrounding area a separate part of the stay",
+      "text": "A river trip, beach outing or craft village involves its own route and opening information. Choose a named destination before deciding which form of transport will be useful. In a one-day visit, keep the ancient town and river as the main itinerary. A second day offers room to see another place without taking time from the interior you were most interested in. A hotel near the old streets simplifies returning after an evening walk, while a coast-focused address involves checking the actual journeys into town. Give each part of the trip a clear starting point and enough time for a return."
+    },
+    {
+      "id": "extended-7",
+      "title": "Look across the water towards working settlements",
+      "text": "Allow time to think about the surrounding villages and river channels that connected the trading town to its region. A visit connected to woodworking or pottery can make the relationship between finished goods and production visible. Decide whether your interest is the craft process, the river landscape or the opportunity to buy something and choose an activity accordingly. At a workshop, ask before photographing working hands or equipment. Write down a few details that were specific to the demonstration and its location. On returning to the old town, see how those details change the way you read doorways, vessels or market displays."
     }
   ],
   "walk": {
@@ -68,9 +103,13 @@
     [
       "UNESCO · Hoi An Ancient Town",
       "https://whc.unesco.org/en/list/948"
+    ],
+    [
+      "Vietnam Tourism · Hoi An visitor guide",
+      "https://www.vietnamtourism.com/en/visiting-hoi-an-the-complete-travel-guide-to-vietnam-s-lantern-city"
     ]
   ],
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "hoi-an.jpg",
     "w": 1200,
@@ -80,7 +119,8 @@
     "author": "Dennis G. Jarvis",
     "license": "CC BY-SA 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Waterfront_of_Hoi_An_on_the_Thu_Bon_River.jpg",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "coverOnly": true
   },
   "explore": [
     [
@@ -106,6 +146,42 @@
       "section": "walk",
       "label": "Read Hanoi’s guide to merchant streets and public buildings",
       "url": "/hotels/asia/vn/Hanoi.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Vietnam Tourism · Hoi An visitor guide",
+      "url": "https://www.vietnamtourism.com/en/visiting-hoi-an-the-complete-travel-guide-to-vietnam-s-lantern-city"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Vietnam Tourism · Hoi An visitor guide",
+      "url": "https://www.vietnamtourism.com/en/visiting-hoi-an-the-complete-travel-guide-to-vietnam-s-lantern-city"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Vietnam Tourism · Hoi An visitor guide",
+      "url": "https://www.vietnamtourism.com/en/visiting-hoi-an-the-complete-travel-guide-to-vietnam-s-lantern-city"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Vietnam Tourism · Hoi An visitor guide",
+      "url": "https://www.vietnamtourism.com/en/visiting-hoi-an-the-complete-travel-guide-to-vietnam-s-lantern-city"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Vietnam Tourism · Hoi An visitor guide",
+      "url": "https://www.vietnamtourism.com/en/visiting-hoi-an-the-complete-travel-guide-to-vietnam-s-lantern-city"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Vietnam Tourism · Hoi An visitor guide",
+      "url": "https://www.vietnamtourism.com/en/visiting-hoi-an-the-complete-travel-guide-to-vietnam-s-lantern-city"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Vietnam Tourism · Hoi An visitor guide",
+      "url": "https://www.vietnamtourism.com/en/visiting-hoi-an-the-complete-travel-guide-to-vietnam-s-lantern-city"
     }
-  ]
+  ],
+  "seoTitle": "Hoi An Travel Guide: Ancient Town, Crafts and River"
 }

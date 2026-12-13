@@ -1,7 +1,7 @@
 {
   "city": "Sydney, New South Wales",
   "heading": "Sydney",
-  "summary": "See Sydney from the harbour and walk inland to Martin Place, where a hotel occupies the former General Post Office.",
+  "summary": "Explore Sydney's harbour, The Rocks and its cultural landmarks, and plan coastal outings and ferry journeys around a practical base.",
   "historyTitle": "From a harbour cottage to a civic landmark",
   "history": [
     "The Rocks preserves the scale of an early harbour settlement. Cadmans Cottage, built in 1816, is a good place to see it through a surviving building used later for work on the water. Farther inland, the former General Post Office records a city confident enough to build civic architecture on a much larger scale. Its reuse as a hotel gives visitors a direct way to see the change.",
@@ -40,10 +40,14 @@
     [
       "City of Sydney · Martin Place and the General Post Office",
       "https://meetings.cityofsydney.nsw.gov.au/documents/s50934/Attachment%20K%20-%20Martin%20Place.pdf#page=19"
+    ],
+    [
+      "Destination NSW · Sydney visitor guide",
+      "https://www.sydney.com/"
     ]
   ],
   "focus": "The Rocks, Martin Place & The Fullerton",
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "sydney.jpg",
     "w": 1185,
@@ -53,7 +57,8 @@
     "author": "Maksym Kozlenko",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:General_Post_Office,_Sydney.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:General_Post_Office,_Sydney.jpg",
+    "coverOnly": true
   },
   "walk": {
     "title": "From Circular Quay to Martin Place",
@@ -93,6 +98,41 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "source": "https://commons.wikimedia.org/wiki/File:General_Post_Office,_Sydney.jpg"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Start with the harbour at Circular Quay",
+      "text": "The public routes around Circular Quay divide towards the Opera House, the Rocks and ferry departures. Pick a vantage point with room to place each approach before committing to a crossing or reserved visit. A short walk along the water gives a clearer idea of how the city’s transport and public life gather near the harbour. Keep access for ferry travellers and people working around the quay clear. If you plan a separate river or harbour trip, identify the correct service and wharf and plan the rest of the day around current timetables. The public shoreline works independently on a day without a suitable sailing."
+    },
+    {
+      "id": "extended-2",
+      "title": "See the Opera House as a building and a working venue",
+      "text": "Approach the Sydney Opera House with time to see how the shells and raised platform relate to the end of the headland. A view from farther away gives the size and position of the complex, while a walk closer introduces the stairs and different ways to enter. If you want a performance or guided tour, verify the date and exact venue independently of a walk outdoors. The building’s role in public life is easier to see when you consider the movement of audiences and staff. A morning walk around it is a different visit from arriving for a booked performance after dark."
+    },
+    {
+      "id": "extended-3",
+      "title": "Read the Rocks as a set of streets by the port",
+      "text": "Turn inland from the quay and give the buildings and lanes in the Rocks a different pace. Read the interpretation for the work, trade and settlement that have occupied this part of Sydney and consider what later preservation and redevelopment changed. A visit can include a short exterior route with a clear point for discussion rather than covering every laneway. Look for how the sections of rock, changes of level and approaches to the water affected construction. Check the current exhibition or opening if planning a particular indoor stop. Give enough time for the public streets, which raise questions not obvious from a single heritage interior."
+    },
+    {
+      "id": "extended-4",
+      "title": "Include recognition of Aboriginal connections and history",
+      "text": "Sydney Harbour and the surrounding area have living Aboriginal histories. Choose a recognised tour, cultural institution or interpretation to learn the names and connections relevant to the places you will actually visit. Give time to listen to how different histories are presented rather than taking the visible buildings of colonial Sydney as the beginning of the area’s story. Read who is providing the interpretation and the particular site or experience it addresses. This visit can bring a more informed context to an outdoor walk along the harbour, especially if the day also looks at imperial institutions or early port infrastructure."
+    },
+    {
+      "id": "extended-5",
+      "title": "Use the Botanic Garden or Barangaroo as an independent shore walk",
+      "text": "Decide which side of the city’s public waterfront you want to explore. From the Royal Botanic Garden, check the route and hours for an approach that shows the harbour in relation to planting and open ground. Barangaroo Reserve provides a different waterfront route away from the Opera House frontage. A short defined walk in one of these areas works well after an indoor visit. It also gives an alternative for a group that would prefer to spend time outdoors instead of committing to another reserved venue. Check conditions and the actual return point before heading across the broader area."
+    },
+    {
+      "id": "extended-6",
+      "title": "Choose a room for the transport and performances you will use",
+      "text": "A Circular Quay or nearby central address suits evenings and repeat walks close to the harbour. A room elsewhere may help with a conference, early flight or several journeys to a specific district. Check the whole route, including the actual station or wharf and the approach to the hotel entrance. Give a first day a walk among central waterfront settings and choose a second for an island, ferry or cultural visit. Scheduling fewer fixed points in one block makes the city’s connection to the water more visible and leaves time to see the historical areas along the route."
+    },
+    {
+      "id": "extended-7",
+      "title": "Choose a route across land and water",
+      "text": "Treat a short public ferry journey as a way to understand where districts sit around the harbour. Check which wharf serves your chosen route and work out where to continue on foot on arrival. On the water, watch how distance and harbour bends alter the relationship between buildings that appear adjacent on photographs. Bring an extra layer if you plan to spend time on an open deck. On a time-limited day, choose a segment with a straightforward onward connection and give yourself space to explore the shore before returning."
     }
   ],
   "explore": [
@@ -115,6 +155,42 @@
       "section": "stay",
       "label": "Compare a historic transport-side stay in the Toronto guide",
       "url": "/hotels/north-america/ca/Toronto%2C%20Ontario.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Destination NSW · Sydney visitor guide",
+      "url": "https://www.sydney.com/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Destination NSW · Sydney visitor guide",
+      "url": "https://www.sydney.com/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Destination NSW · Sydney visitor guide",
+      "url": "https://www.sydney.com/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Destination NSW · Sydney visitor guide",
+      "url": "https://www.sydney.com/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Destination NSW · Sydney visitor guide",
+      "url": "https://www.sydney.com/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Destination NSW · Sydney visitor guide",
+      "url": "https://www.sydney.com/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Destination NSW · Sydney visitor guide",
+      "url": "https://www.sydney.com/"
     }
-  ]
+  ],
+  "seoTitle": "Sydney Travel Guide: Harbour, History and Coastal Walks"
 }

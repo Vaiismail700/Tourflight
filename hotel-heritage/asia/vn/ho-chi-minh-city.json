@@ -1,6 +1,6 @@
 {
   "city": "Ho Chi Minh City",
-  "summary": "Walk Dong Khoi and the civic centre, learn how the streets changed from colonial Saigon to Ho Chi Minh City, and choose where to stay.",
+  "summary": "Explore Ho Chi Minh City's civic buildings, history museums, Chợ Lớn and market streets, with tips for planning a visit by neighbourhood.",
   "focus": "Old Saigon, the Palace & the Rex Hotel",
   "historyTitle": "How one set of streets held several cities",
   "history": [
@@ -36,6 +36,41 @@
         "caption": "Independence Palace",
         "alt": "Independence Palace"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Begin between the Post Office and the cathedral precinct",
+      "text": "Give the public approaches around the Central Post Office time of their own. The building’s frontage is easier to read from a point where you can see the adjacent streets and institutional buildings together. The Notre-Dame Cathedral Basilica belongs to the same walk but has its own access and maintenance arrangements. Check current information if an interior visit is particularly important. A short approach through the district gives visitors a way to see how different public functions gathered in the colonial centre. Make room for the everyday use of each building and for queues or traffic before setting your next appointment."
+    },
+    {
+      "id": "extended-2",
+      "title": "Read the Independence Palace as a site of government",
+      "text": "The Independence Palace, also known as the Reunification Palace, gives a specific setting for the closing years of the Republic of Vietnam and the events of 1975. A visitor can consider public rooms, internal circulation and the facilities below ground in relation to the work each part was intended to serve. Check the official visitor route and leave enough time to read the historical interpretation before moving from area to area. The site presents a phase of national history at architectural scale. A more focused visit may be more informative than scheduling an immediate third or fourth attraction in the centre."
+    },
+    {
+      "id": "extended-3",
+      "title": "Set aside time for the War Remnants Museum",
+      "text": "An exhibition on war should have an uncrowded place in the itinerary with time to reflect afterwards. At the War Remnants Museum, read where a photograph or record came from and what was known about the circumstances in which it was made. Some galleries contain difficult material. Allow the rest of your group to choose the length of their visit, with a clear place to rejoin afterwards. This stop answers questions that the reception rooms and official buildings cannot answer on their own. Check where the museum stands in relation to the palace and plan a pause before going to a market or another appointment."
+    },
+    {
+      "id": "extended-4",
+      "title": "See Chợ Lớn as a district rather than a single stop",
+      "text": "Give Chợ Lớn a separate block if you want to explore the city’s Chinese-Vietnamese commercial and cultural history. Choose a market, temple or association building and identify the actual location before setting out. Inside a religious space, respect worship and ask before photographing where appropriate. Look at which institutions serve a community and what the streets tell you about how commerce grew around them. A few stops are enough for a half-day if the route lets you pause, eat and find your return. The experience is distinct from a walk among larger official buildings closer to the river."
+    },
+    {
+      "id": "extended-5",
+      "title": "Connect Nguyễn Huệ with the Saigon River",
+      "text": "Look for a comfortable route from the pedestrian area around Nguyễn Huệ towards the waterfront. The length and openness of the street offers a different experience from a covered or tightly packed commercial route. Walk as far as suits your plans and check how to cross busy roads at the river end. Time to look away from the public buildings towards the river can help a visitor understand the scale of the modern city. If an evening performance or dinner is part of your schedule, check its actual location and how you will get back rather than relying on a broad District 1 address."
+    },
+    {
+      "id": "extended-6",
+      "title": "Choose where to stay by the next day’s travel",
+      "text": "A room near the central museums and administrative sites can be convenient for early visits and short returns. A different address may work better for plans based on Chợ Lớn, restaurants or onward travel. Verify the airport or railway journey independently. On a two-day trip, make one sequence around the palace, Post Office and nearby streets. Reserve another block for a museum, the river or Chợ Lớn. Leave enough time to consider how the historical sites and present-day city connect rather than driving across several districts for short stops at entrances."
+    },
+    {
+      "id": "extended-7",
+      "title": "A longer look at the city's history museum",
+      "text": "Consider the Museum of Vietnamese History for a visit that reaches further back than the wars and urban development of the twentieth century. Its presentation of art and archaeology offers context for histories often encountered on separate journeys across Vietnam. Pick a group of objects that share a material and look at where they were found, what they were used for and which period they represent. This is a manageable way into a large collection if you have a short afternoon. When you go back into the city, think about which parts of its history are apparent from architecture and which become visible only through artifacts. Make this a dedicated stop if your other activities are concentrated among the well-known civic buildings."
     }
   ],
   "walk": {
@@ -68,9 +103,13 @@
     [
       "Vietnam National Authority of Tourism · Ho Chi Minh City",
       "https://vietnam.travel/things-to-do/ho-chi-minh-city-itinerary/"
+    ],
+    [
+      "Vietnam National Authority of Tourism · Ho Chi Minh City attractions",
+      "https://vietnam.travel/things-to-do/7-must-see-attractions-hcmc/"
     ]
   ],
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "ho-chi-minh-city.jpg",
     "w": 1200,
@@ -80,7 +119,8 @@
     "author": "Kevin Rutherford",
     "license": "CC BY-SA 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Saigon_Central_Post_Office_(52681461470).jpg",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "coverOnly": true
   },
   "explore": [
     [
@@ -102,6 +142,42 @@
       "section": "walk",
       "label": "Compare Hanoi’s old trading streets and former imperial citadel",
       "url": "/hotels/asia/vn/Hanoi.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Vietnam National Authority of Tourism · Ho Chi Minh City attractions",
+      "url": "https://vietnam.travel/things-to-do/7-must-see-attractions-hcmc/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Vietnam National Authority of Tourism · Ho Chi Minh City attractions",
+      "url": "https://vietnam.travel/things-to-do/7-must-see-attractions-hcmc/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Vietnam National Authority of Tourism · Ho Chi Minh City attractions",
+      "url": "https://vietnam.travel/things-to-do/7-must-see-attractions-hcmc/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Vietnam National Authority of Tourism · Ho Chi Minh City attractions",
+      "url": "https://vietnam.travel/things-to-do/7-must-see-attractions-hcmc/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Vietnam National Authority of Tourism · Ho Chi Minh City attractions",
+      "url": "https://vietnam.travel/things-to-do/7-must-see-attractions-hcmc/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Vietnam National Authority of Tourism · Ho Chi Minh City attractions",
+      "url": "https://vietnam.travel/things-to-do/7-must-see-attractions-hcmc/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Vietnam National Authority of Tourism · Ho Chi Minh City attractions",
+      "url": "https://vietnam.travel/things-to-do/7-must-see-attractions-hcmc/"
     }
-  ]
+  ],
+  "seoTitle": "Ho Chi Minh City Travel Guide: History, Markets and Food"
 }

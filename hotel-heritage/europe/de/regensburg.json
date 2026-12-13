@@ -1,7 +1,7 @@
 {
   "heading": "Regensburg",
   "historyTitle": "Roman walls, Danube trade and the imperial assembly",
-  "summary": "Explore Regensburg’s Roman gate, Stone Bridge and old town hall, where the imperial representatives met.",
+  "summary": "Explore Regensburg’s Stone Bridge, Old Town Hall, St Peter’s Cathedral and Roman gateway, then cross the Danube to Stadtamhof.",
   "history": [
     "Explore Regensburg’s Roman gate, Stone Bridge and old town hall, where the imperial representatives met."
   ],
@@ -56,6 +56,41 @@
         "alt": "The imperial oriel of the Old Town Hall",
         "caption": "The imperial oriel of the Old Town Hall"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Cross the Stone Bridge with time to look back",
+      "text": "Start on the edge of the old town and use the Stone Bridge as a way to see how Regensburg relates to the Danube. On the bridge, look back towards the larger church and civic buildings. Notice how a crossing offers a view of the city arranged across the opposite bank rather than a line of individual streets. Take in the older relationship between travel and commerce and then continue to Stadtamhof if that suits your route. A quiet pause on the available public paths across the river can provide a useful comparison with the narrower views that greet visitors within the old centre."
+    },
+    {
+      "id": "extended-2",
+      "title": "Look at St Peter’s Cathedral from two sides",
+      "text": "Before entering the Cathedral, take in the position of the towers from an open part of the streets. Then move to a closer view where details of stonework can be seen properly. The cathedral’s Gothic character becomes easier to appreciate when the building is seen as a whole and as a series of work areas and surfaces. If the interior is open, select a subject such as the stained glass and give it time under the lighting conditions on the day. Check worship and access independently. A short route that gives you more than one exterior approach is an option even when an interior visit cannot fit."
+    },
+    {
+      "id": "extended-3",
+      "title": "Read the Old Town Hall as a place for public business",
+      "text": "The Old Town Hall is associated with the Imperial Diet, which met permanently in Regensburg from 1663 until the end of the Holy Roman Empire. Start in the surrounding streets to place the building within the commercial town before looking up a guided visit. Think about what the meeting spaces and entrances tell you about the public life of a city that regularly accommodated representatives and negotiations. Check what part of the building is included in a tour. The history of local civic government and that of an imperial institution met in the same location but are best understood as distinct functions."
+    },
+    {
+      "id": "extended-4",
+      "title": "Use the remains of Porta Praetoria for a much longer timeline",
+      "text": "Find out where the surviving Roman gateway can be seen in the modern streets rather than looking for a large open archaeological park. The stones belong to a period when the area held the legionary camp known as Castra Regina. The difference between an original gate and what can be seen within later construction makes the site useful for thinking about which parts of a city survive in place. Compare the base of the Roman remains with what has been built beside and above the streets since. A short stop adds a much earlier date to a route often read principally through medieval buildings."
+    },
+    {
+      "id": "extended-5",
+      "title": "Give St Emmeram a visit separate from the Danube walk",
+      "text": "For a heritage stop away from the bridge, seek out St Emmeram and verify access to the church or separately operated palace rooms before going. The precinct introduces a different history from the city hall and Cathedral, with several phases of religious and later residential use. Look at how the individual buildings relate to the street and which entrances serve different operations now. Plan the trip as its own route if a particular collection or tour is the reason you wish to go. A public exterior stop makes a shorter alternative when you have already chosen a longer visit at the Cathedral or Town Hall."
+    },
+    {
+      "id": "extended-6",
+      "title": "Make room for a Danube-side meal or walk",
+      "text": "The river is a useful place to pause between interior visits. Choose a day when you can combine a short stretch along the bank with time to see the relationship between water, buildings and the foot of the bridge. Check opening if a particular restaurant is important. A shorter route on one bank lets you return to the centre without committing to a longer crossing and return. The water and the buildings close to it have supported different activities across time, so a stop beside it gives perspective before you return to narrow streets and the stone fronts of the civic buildings."
+    },
+    {
+      "id": "extended-7",
+      "title": "Choose an address by the river or the station",
+      "text": "An old-town address simplifies evening walks to the Stone Bridge and streets around the Cathedral. A room selected for rail may be easier for an early train. Check whether a place in Stadtamhof requires a crossing for the majority of your plans. With two days, keep the Cathedral, Roman remains and Town Hall on the main city walk and choose a second day for the farther bank or St Emmeram. A visit with time for an exterior circuit as well as one or two interiors gives the river and older streets space to explain their own histories."
     }
   ],
   "editorialLinks": [
@@ -83,6 +118,41 @@
       "section": "walk",
       "label": "Follow the Danube east to Budapest",
       "url": "/hotels/europe/hu/Budapest.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Bavaria Tourism · Regensburg sights and city map",
+      "url": "https://tourismus.bayern/wp-content/uploads/2026/02/Regensburg_22Highlights_2026.pdf"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Bavaria Tourism · Regensburg sights and city map",
+      "url": "https://tourismus.bayern/wp-content/uploads/2026/02/Regensburg_22Highlights_2026.pdf"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Bavaria Tourism · Regensburg sights and city map",
+      "url": "https://tourismus.bayern/wp-content/uploads/2026/02/Regensburg_22Highlights_2026.pdf"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Bavaria Tourism · Regensburg sights and city map",
+      "url": "https://tourismus.bayern/wp-content/uploads/2026/02/Regensburg_22Highlights_2026.pdf"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Bavaria Tourism · Regensburg sights and city map",
+      "url": "https://tourismus.bayern/wp-content/uploads/2026/02/Regensburg_22Highlights_2026.pdf"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Bavaria Tourism · Regensburg sights and city map",
+      "url": "https://tourismus.bayern/wp-content/uploads/2026/02/Regensburg_22Highlights_2026.pdf"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Bavaria Tourism · Regensburg sights and city map",
+      "url": "https://tourismus.bayern/wp-content/uploads/2026/02/Regensburg_22Highlights_2026.pdf"
     }
   ],
   "sources": [
@@ -97,9 +167,13 @@
     [
       "Regensburg Tourism · The Imperial Diet",
       "https://tourismus.regensburg.de/en/experience-discover/art-culture/document-imperial-diet"
+    ],
+    [
+      "Bavaria Tourism · Regensburg sights and city map",
+      "https://tourismus.bayern/wp-content/uploads/2026/02/Regensburg_22Highlights_2026.pdf"
     ]
   ],
-  "revised": "2026-12-07",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Planning a historical visit",
@@ -109,7 +183,7 @@
     "title": "Choosing where to stay",
     "text": "Stay near the old centre if visiting the town hall, or consider the north bank for riverside walks."
   },
-  "seoTitle": "Regensburg history and travel guide",
+  "seoTitle": "Regensburg Travel Guide: Stone Bridge, Cathedral and Danube",
   "city": "Regensburg",
   "focus": "Roman walls, Danube trade and the imperial assembly",
   "photo": {
@@ -121,6 +195,7 @@
     "source": "https://commons.wikimedia.org/wiki/File:Regensburg_Porta_praetoria.jpg",
     "file": "history-regensburg-0.jpg",
     "alt": "The Porta Praetoria in Regensburg",
-    "caption": "The Porta Praetoria in Regensburg"
+    "caption": "The Porta Praetoria in Regensburg",
+    "coverOnly": true
   }
 }

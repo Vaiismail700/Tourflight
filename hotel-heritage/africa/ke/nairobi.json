@@ -1,6 +1,6 @@
 {
   "city": "Nairobi",
-  "summary": "Explore the origins of Nairobi as a railway centre, visit the National Museum and choose a place to stay near the areas you want to see.",
+  "summary": "Explore Nairobi's civic history, national museum and green spaces, with suggestions for linking city walks and excursions across the capital.",
   "focus": "The Railway, Museum Hill & Fairmont The Norfolk",
   "historyTitle": "A town that grew along an inland railway",
   "history": [
@@ -36,6 +36,41 @@
         "source": "https://commons.wikimedia.org/wiki/File:The_National_Museums_of_Kenya_-_Nairobi_02.jpg",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Follow the railway story from station to collection",
+      "text": "Nairobi’s beginnings as a railway settlement help explain why transport belongs in any history of the city. If the Railway Museum is open, start with the actual venue and check whether current visitor routes include the rolling stock you want to see. Consider what it took to run the line through the region and what the maintenance and movement of trains required beyond an engine. A vehicle, map or tool can give evidence of work at a scale that is not immediately visible in a photograph of a station. Save time to consider how the concentration of travel influenced the early streets around the museum."
+    },
+    {
+      "id": "extended-2",
+      "title": "Choose a subject at the Nairobi National Museum",
+      "text": "The National Museum presents histories, natural environments and cultural material from much more than the capital. Start with an exhibit or subject that you can follow for part of the visit. Read where objects were collected and what is known about the people who used them. This gives substance to a comparison with the site around the railway, where the geographical story concerns a particular network. Check current access to any gallery or outdoor collection. A large museum is a good fixed point for an itinerary if you leave enough time to get there and avoid squeezing it between activities that need a reservation elsewhere."
+    },
+    {
+      "id": "extended-3",
+      "title": "Make a central architecture walk an independent outing",
+      "text": "Select a public route around one civic or commercial part of the centre rather than intending to walk between all the major locations in one day. Note the actual entrances to the buildings or public areas you want to see. An exterior circuit can give you a measure of the city centre’s offices, transport and public institutions even if one of the buildings has limited visiting arrangements. Choose a place to stop for a meal and the point from which you will travel to the next part of the visit. The city’s districts often require more time between them than you would predict from their positions on a map."
+    },
+    {
+      "id": "extended-4",
+      "title": "Treat Nairobi National Park as its own journey",
+      "text": "If the park is part of your trip, check the official entry information, operating hours and route for the gate you will actually use. A visit planned around wildlife observation is different from arranging a walk among streets or an appointment in a museum. Give attention to the landscape and what its proximity to the built city means for both places. Allow enough time for the return and avoid making an evening appointment depend on leaving at an exact minute. On a very short visit, choose between the exceptional geographical setting offered by the park and more time in the city’s collections and streets."
+    },
+    {
+      "id": "extended-5",
+      "title": "Plan a forest or cultural venue separately",
+      "text": "Karura Forest or a programmed cultural venue offers another independent part of the visit. If you choose a forest walk, use the operator’s current access information and choose a marked route compatible with your time and walking needs. If a performance is your focus, confirm which venue and programme you are attending. Both experiences operate on a different schedule from central shops and museum halls. Work out the actual approach and return before promising a group that all of the places can be reached in one afternoon. A walk or performance given a clear space in the itinerary will add more than an uncertain last stop."
+    },
+    {
+      "id": "extended-6",
+      "title": "Select a hotel by the venue you need most",
+      "text": "Choose the area of your room around the trips you will make repeatedly. A city-centre address can be useful for some meetings and museum visits, while another part of Nairobi might suit a location for a conference or a specific outdoor outing. Confirm airport travel and arrival hours separately. With two days, put the railway history and a national collection into a full city day. Keep the park or another independent place for the second. A realistic plan has a named pickup or entrance for each stop and a little space between them, giving you the time to see the places you came for carefully."
+    },
+    {
+      "id": "extended-7",
+      "title": "Trace two stories at the National Museum",
+      "text": "Pick a pair of themes at the National Museum and give each a fair share of the visit. A sequence through archaeology or human origins poses different questions from a collection on natural history. Use the labels to keep track of which discoveries come from Nairobi itself and which come from other regions of Kenya. This distinction can help put both the city and national collections in perspective. An afternoon in a park or garden provides a way to compare what you read indoors with the character of outdoor places in the capital. Check the actual route between the sites so that the trip fits the time you have."
     }
   ],
   "walk": {
@@ -72,9 +107,13 @@
     [
       "IGAD · Historical development of Nairobi",
       "https://land.igad.int/index.php/documents-1/countries/kenya/urbanization-3/824-enhancing-housing-development-and-ownership-prospects-for-individual-housing-development-in-nairobi-kenya/file#page=43"
+    ],
+    [
+      "Kenya Tourism · Nairobi City Circuit",
+      "https://tourkenya.go.ke/tourism/circuits/nairobi-city-circuit/"
     ]
   ],
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "nairobi.jpg",
     "w": 1200,
@@ -84,7 +123,8 @@
     "author": "KeMang??",
     "license": "CC BY 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:The_National_Museums_of_Kenya_-_Nairobi_02.jpg",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "coverOnly": true
   },
   "explore": [
     [
@@ -106,6 +146,42 @@
       "section": "walk",
       "label": "Continue to Cape Town for another port and museum itinerary",
       "url": "/hotels/africa/za/Cape%20Town.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Kenya Tourism · Nairobi City Circuit",
+      "url": "https://tourkenya.go.ke/tourism/circuits/nairobi-city-circuit/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Kenya Tourism · Nairobi City Circuit",
+      "url": "https://tourkenya.go.ke/tourism/circuits/nairobi-city-circuit/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Kenya Tourism · Nairobi City Circuit",
+      "url": "https://tourkenya.go.ke/tourism/circuits/nairobi-city-circuit/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Kenya Tourism · Nairobi City Circuit",
+      "url": "https://tourkenya.go.ke/tourism/circuits/nairobi-city-circuit/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Kenya Tourism · Nairobi City Circuit",
+      "url": "https://tourkenya.go.ke/tourism/circuits/nairobi-city-circuit/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Kenya Tourism · Nairobi City Circuit",
+      "url": "https://tourkenya.go.ke/tourism/circuits/nairobi-city-circuit/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Kenya Tourism · Nairobi City Circuit",
+      "url": "https://tourkenya.go.ke/tourism/circuits/nairobi-city-circuit/"
     }
-  ]
+  ],
+  "seoTitle": "Nairobi Travel Guide: History, Museums and Green Spaces"
 }

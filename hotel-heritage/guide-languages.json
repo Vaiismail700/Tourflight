@@ -44,7 +44,9 @@
     "sectionLink": "Section link",
     "nextHistory": "Next history",
     "contextPhoto": "Context photo",
-    "hotelHistory": "Read this hotel’s history"
+    "hotelHistory": "Read this hotel’s history",
+    "shareClicks": "Share button clicks",
+    "browserTranslation": "If Google Translate fails, open the original page and use your browser’s Translate option."
   },
   "bn": {
     "shareArticle": "আর্টিকেলটি শেয়ার করুন",
@@ -98,7 +100,9 @@
     "sectionLink": "এই অংশের লিংক",
     "nextHistory": "পরের ইতিহাস",
     "contextPhoto": "প্রাসঙ্গিক ছবি",
-    "hotelHistory": "এই হোটেলের ইতিহাস পড়ুন"
+    "hotelHistory": "এই হোটেলের ইতিহাস পড়ুন",
+    "shareClicks": "শেয়ার বাটনের ক্লিক",
+    "browserTranslation": "Google Translate না খুললে মূল পেজে ফিরে ব্রাউজারের Translate অপশন ব্যবহার করুন।"
   },
   "ru": {
     "shareArticle": "Поделиться статьёй",
@@ -152,7 +156,9 @@
     "sectionLink": "Ссылка на раздел",
     "nextHistory": "Следующий сюжет",
     "contextPhoto": "Фото для контекста",
-    "hotelHistory": "Читать историю этого отеля"
+    "hotelHistory": "Читать историю этого отеля",
+    "shareClicks": "Нажатия на кнопки «Поделиться»",
+    "browserTranslation": "Если Google Переводчик не открывается, переведите исходную страницу в браузере."
   },
   "ar": {
     "shareArticle": "مشاركة المقال",
@@ -206,7 +212,9 @@
     "sectionLink": "رابط القسم",
     "nextHistory": "الموضوع التاريخي التالي",
     "contextPhoto": "صورة توضيحية للمحيط",
-    "hotelHistory": "اقرأ تاريخ هذا الفندق"
+    "hotelHistory": "اقرأ تاريخ هذا الفندق",
+    "shareClicks": "نقرات أزرار المشاركة",
+    "browserTranslation": "إذا تعذّر استخدام ترجمة Google، افتح الصفحة الأصلية واستخدم خيار الترجمة في المتصفح."
   },
   "fr": {
     "shareArticle": "Partager cet article",
@@ -260,7 +268,9 @@
     "sectionLink": "Lien vers la section",
     "nextHistory": "Sujet historique suivant",
     "contextPhoto": "Photo du contexte local",
-    "hotelHistory": "Lire l’histoire de cet hôtel"
+    "hotelHistory": "Lire l’histoire de cet hôtel",
+    "shareClicks": "Clics sur les boutons de partage",
+    "browserTranslation": "Si Google Traduction échoue, ouvrez la page d’origine et utilisez la traduction du navigateur."
   },
   "ja": {
     "shareArticle": "この記事を共有",
@@ -314,7 +324,9 @@
     "sectionLink": "この節へのリンク",
     "nextHistory": "次の歴史トピック",
     "contextPhoto": "周辺の参考写真",
-    "hotelHistory": "このホテルの歴史を読む"
+    "hotelHistory": "このホテルの歴史を読む",
+    "shareClicks": "共有ボタンのクリック数",
+    "browserTranslation": "Google 翻訳が開かない場合は、元のページでブラウザーの翻訳機能をお試しください。"
   },
   "es": {
     "shareArticle": "Compartir este artículo",
@@ -368,6 +380,8 @@
     "sectionLink": "Enlace a la sección",
     "nextHistory": "Siguiente tema histórico",
     "contextPhoto": "Foto de contexto",
-    "hotelHistory": "Lee la historia de este hotel"
+    "hotelHistory": "Lee la historia de este hotel",
+    "shareClicks": "Clics en los botones de compartir",
+    "browserTranslation": "Si Google Translate falla, abre la página original y usa la traducción del navegador."
   }
 }

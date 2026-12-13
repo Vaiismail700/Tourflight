@@ -1,7 +1,7 @@
 {
   "city": "Delhi",
   "heading": "Delhi",
-  "summary": "Visit Humayun's Tomb and explore central New Delhi from the area around Connaught Place and The Imperial.",
+  "summary": "Explore Delhi's markets, Mughal sites, gardens and civic districts, with advice on linking visits by metro and finding a practical base.",
   "historyTitle": "The garden that reordered a capital’s architecture",
   "history": [
     "Delhi’s monuments come from many periods, but Humayun’s Tomb makes a particularly clear starting point. The tomb and its garden were planned together, and the paths give you time to see the relationship before reaching the main building. Much later, central New Delhi grew around planned boulevards and commercial spaces. The contrast between those two eras is easier to read when they are given separate visits.",
@@ -36,10 +36,14 @@
     [
       "UNESCO World Heritage Centre · Site history",
       "https://whc.unesco.org/archive/advisory_body_evaluation/232.pdf#page=1"
+    ],
+    [
+      "Delhi Directorate of Education · Historic monuments",
+      "https://sites.google.com/doe.delhi.gov.in/historical-monumentss/delhi"
     ]
   ],
   "focus": "Humayun’s Tomb, Janpath & The Imperial",
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "delhi.jpg",
     "w": 1129,
@@ -49,7 +53,8 @@
     "author": "Komal Sambhudas",
     "license": "CC0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Humayun%27s_Tomb-Delhi_front_view.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Humayun%27s_Tomb-Delhi_front_view.jpg",
+    "coverOnly": true
   },
   "walk": {
     "title": "A garden visit and a walk through central New Delhi",
@@ -89,6 +94,41 @@
         "caption": "Rashtrapati Bhavan",
         "alt": "Rashtrapati Bhavan"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Begin with the connection between the Red Fort and Chandni Chowk",
+      "text": "Set the Red Fort beside the roads and public movement that face it. Its position matters to the history of Shahjahanabad, the Mughal city formed around court and market activity. Check which entrance and areas of the fort are open. Give the visit enough time to distinguish protected entry, courtly spaces and present-day exhibition uses. A walk back towards the older commercial streets provides a different perspective on the city from staying only within the walls. Pick a known departure or meeting point before entering the busy area. The distances among the sites can take longer when shared with other people travelling or trading."
+    },
+    {
+      "id": "extended-2",
+      "title": "Let Chandni Chowk and the mosque have their own rhythms",
+      "text": "Choose one market lane or a clear destination for a short walk. This makes it easier to notice where different goods and services gather along a route. If you are interested in Jama Masjid, check the current rules for visitors and arrangements around worship. A visit to the mosque and a market outing have different purposes and need separate time. Standing in a public space with room to look can make it easier to see how the place fits into the older city. Leave room for others at entrances and set a meeting point outside the tightest parts of the route."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give Humayun’s Tomb a full garden approach",
+      "text": "Allow time to see how water channels, paths and gates organise the approach to Humayun’s Tomb. A first view from a distance helps you read the raised form of the building and its relationship to the ordered space. Then look at a view from a different public position rather than limiting yourself to the main axis. Checking the site’s interpretation is useful when comparing the complex with other Mughal buildings. Give the place an independent transfer and enough time for the actual visitor circuit. This approach makes it easier to appreciate what the garden and architecture do together rather than treating the site as an isolated dome."
+    },
+    {
+      "id": "extended-4",
+      "title": "Read the Qutb complex within the history of Mehrauli",
+      "text": "Give the complex a focused route, paying attention to how the minaret relates to nearby ruins and structures. The different buildings represent varied functions and periods. Use the interpretation to distinguish them before assigning a date or origin to any feature. Look at the size of the space and think about which remains show an earlier layout and which are preserved at greater height. Confirm which areas you can walk in and how you will get back from the site. For a visit concerned with the history of Delhi’s settlements, this area deserves more than a short photo stop after a longer journey across the city."
+    },
+    {
+      "id": "extended-5",
+      "title": "Compare the planned views around India Gate",
+      "text": "From a public approach, the vista around India Gate gives a distinct view of planning and public commemoration. Use a map to understand what can be seen in each direction and check current public access if there are events or work on the route. The width of the road and spaces for walking differ greatly from the street pattern around Chandni Chowk. Plan a daylight view for looking at that contrast and allow specific travel time to and from this district. An independent walk here can show a later phase of Delhi even if you are otherwise concentrating on older religious and court buildings."
+    },
+    {
+      "id": "extended-6",
+      "title": "Choose accommodation by the distances in your own itinerary",
+      "text": "A central hotel may simplify visits that begin in more than one district, provided its actual metro or road connections work for the places you need. A room near a station helps for that particular railway only once you confirm which station is on your ticket. For two days, keep Old Delhi and its sequence of public places together and let one major tomb or archaeological complex have a generous second block. A longer stay gives time for another museum or planned district. Choose a clear starting point for each day so a valuable visit is not reduced to checking addresses while you are already on the way."
+    },
+    {
+      "id": "extended-7",
+      "title": "Use the garden setting at a tomb complex",
+      "text": "At Humayun's Tomb, walk far enough along a path to see how the axis of the garden directs the view toward the main structure. Notice where walls, gateways and subsidiary buildings change the sense of enclosure. The sequence from outside to inside helps explain the place even before a detailed look at decoration. Leave time to walk back toward the original entrance at a comfortable pace. Add a separate outing for nearby religious and neighbourhood streets when you have time to handle their different rhythms."
     }
   ],
   "explore": [
@@ -111,6 +151,42 @@
       "section": "chapter-1",
       "label": "Follow Mughal garden-tomb design onward to Agra",
       "url": "/hotels/asia/in/Agra%2C%20Uttar%20Pradesh.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Delhi Directorate of Education · Historic monuments",
+      "url": "https://sites.google.com/doe.delhi.gov.in/historical-monumentss/delhi"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Delhi Directorate of Education · Historic monuments",
+      "url": "https://sites.google.com/doe.delhi.gov.in/historical-monumentss/delhi"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Delhi Directorate of Education · Historic monuments",
+      "url": "https://sites.google.com/doe.delhi.gov.in/historical-monumentss/delhi"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Delhi Directorate of Education · Historic monuments",
+      "url": "https://sites.google.com/doe.delhi.gov.in/historical-monumentss/delhi"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Delhi Directorate of Education · Historic monuments",
+      "url": "https://sites.google.com/doe.delhi.gov.in/historical-monumentss/delhi"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Delhi Directorate of Education · Historic monuments",
+      "url": "https://sites.google.com/doe.delhi.gov.in/historical-monumentss/delhi"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Delhi Directorate of Education · Historic monuments",
+      "url": "https://sites.google.com/doe.delhi.gov.in/historical-monumentss/delhi"
     }
-  ]
+  ],
+  "seoTitle": "Delhi Travel Guide: Old Delhi, Tombs and Neighbourhoods"
 }

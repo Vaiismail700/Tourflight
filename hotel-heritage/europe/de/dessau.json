@@ -1,9 +1,9 @@
 {
   "heading": "Dessau",
   "historyTitle": "Bauhaus workshops and Enlightenment landscapes",
-  "seoTitle": "Dessau — Bauhaus workshops and Enlightenment landscapes",
+  "seoTitle": "Dessau Travel Guide: Bauhaus Buildings, Museum and Garden Kingdom",
   "focus": "Bauhaus workshops and Enlightenment landscapes",
-  "summary": "Follow Dessau’s history from an eighteenth-century landscape project to the schools, houses and estates of twentieth-century design reform.",
+  "summary": "Explore the Bauhaus Building, Masters' Houses and modernist housing, and plan a separate visit to the Dessau-Wörlitz Garden Kingdom.",
   "history": [
     "Follow Dessau’s history from an eighteenth-century landscape project to the schools, houses and estates of twentieth-century design reform."
   ],
@@ -31,6 +31,41 @@
       "title": "A museum and a set of lived-in places",
       "text": "The Bauhaus museum provides a place to put objects and architectural work in context. The houses and estates take that history back into streets and residential neighbourhoods. Plan a school and museum visit separately from the housing itinerary. There is time to notice how ordinary doors, access routes and gardens work when the estate has a visit of its own.",
       "more": []
+    },
+    {
+      "id": "extended-1",
+      "title": "See what moved from Weimar to Dessau",
+      "text": "Dessau became the Bauhaus school's home in 1925. Begin with the main Bauhaus building and consider the variety of activities its wings had to serve. Their relationship becomes visible from the street as you walk around it. Look for the glass treatment and the changes that indicate different uses behind the exterior. The current foundation gives directions for tours, visits and exhibitions. Choose what interests you most and account for the separate times. You can make a useful first visit from the outside if you know where to look back across the road safely. Try to identify how a student working there would have moved between an entrance, a workshop and a shared space during an ordinary day."
+    },
+    {
+      "id": "extended-2",
+      "title": "Compare the Masters' Houses with the school",
+      "text": "Set aside time to see the group of residential buildings known as the Masters' Houses. Read the visitor material to learn which parts have been refashioned or reconstructed. Their scale and the placement of windows make a contrast with the collective space at the school. A favourite exterior can be a useful beginning for a practical exercise. Imagine arranging the kinds of work, visits and daily activity the buildings had to accommodate, then compare your first reading with what the interpretation says. Be prepared to change the order of these visits in response to tickets. A public walk between them helps put modernism in the context of street life and land use, even if you enter only one of the sites."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give objects a visit apart from famous buildings",
+      "text": "At the Bauhaus Museum Dessau, look for examples that show a practical workshop decision, such as use of a material, attention to assembly or a choice of type. The collection and temporary programme can help put the school in a history that includes people who worked there and the tasks they thought design should address. Plan this as a separate stop from the architectural tour if time allows. In the galleries it is worthwhile to focus on just one design problem across several cases or displays. That gives a way to compare the objects instead of treating each display as a new subject. Check specific claims about a designer or piece against the museum's own interpretation."
+    },
+    {
+      "id": "extended-4",
+      "title": "Decide whether a housing or labour story suits your trip",
+      "text": "Other modernist locations around Dessau bring the history of housing and work into view. Use the foundation's published list of sites to see which are open and whether access is possible without a tour. A walk at the Törten settlement can provide an idea of the way homes were laid out at the scale of a neighbourhood. Pay attention to residential privacy and stay on ordinary public routes. Select one feature to look for, such as entrances, daylight or the spacing between buildings. City transport information will help you work out the onward trip. If your time is short, link this part of the day to what you observed before rather than trying to see every surviving building in one excursion."
+    },
+    {
+      "id": "extended-5",
+      "title": "Set part of a day aside for the Garden Kingdom",
+      "text": "Dessau also belongs to a much earlier landscape programme associated with the Garden Kingdom of Dessau-Wörlitz. Use a published site plan and choose a single section you have time to explore. A route beside water, across an open view or among garden structures gives practical evidence of how a planned landscape directs movement. The older designers in the region had their own purposes, independent of the modernist school. Seeing the garden before or after the Bauhaus stops can be rewarding when you give it a clear role in the itinerary. Decide in advance how you will return to Dessau and what you will do if a garden visit is shorter than expected because of the weather."
+    },
+    {
+      "id": "extended-6",
+      "title": "Base the stay around entrances and district links",
+      "text": "Pick accommodation by the routes you will actually take. The main Bauhaus area, museum and some architectural sites are reached from different stops and a Garden Kingdom outing can take you farther away. Check which entrance a ticket names and allow time to get there. If you have one full day, give yourself three meaningful blocks at most, such as school, housing and collection. Plan the landscape as a separate day when possible. Visitors arriving with luggage should check access to the property from the station and leave time to get to the onward tour. The value of this subdivision is a clearer picture of relationships across sites and periods."
+    },
+    {
+      "id": "extended-7",
+      "title": "Look for modernism in a public route",
+      "text": "On a walk past Bauhaus buildings, observe how a corner window, door or entrance canopy marks a change from street to interior. Look for a comparable detail on a photograph in the museum. This adds a small exercise in observation to the route between institutions."
     }
   ],
   "walk": {
@@ -125,7 +160,55 @@
       "section": "walk",
       "url": "/hotels/history/dessau-toerten-housing/",
       "label": "Two ideas about economical housing at Dessau-Törten"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Bauhaus Dessau Foundation · Buildings and locations",
+      "url": "https://bauhaus-dessau.de/en/venues/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Bauhaus Dessau Foundation · Buildings and locations",
+      "url": "https://bauhaus-dessau.de/en/venues/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Bauhaus Dessau Foundation · Buildings and locations",
+      "url": "https://bauhaus-dessau.de/en/venues/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Bauhaus Dessau Foundation · Buildings and locations",
+      "url": "https://bauhaus-dessau.de/en/venues/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Bauhaus Dessau Foundation · Buildings and locations",
+      "url": "https://bauhaus-dessau.de/en/venues/"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Bauhaus Dessau Foundation · Buildings and locations",
+      "url": "https://bauhaus-dessau.de/en/venues/"
+    },
+    {
+      "section": "chapter-10",
+      "label": "Bauhaus Dessau Foundation · Buildings and locations",
+      "url": "https://bauhaus-dessau.de/en/venues/"
     }
   ],
-  "city": "Dessau"
+  "city": "Dessau",
+  "photo": {
+    "file": "tf66-dessau-heritage.jpg",
+    "w": 960,
+    "h": 720,
+    "caption": "The Bauhaus Building in Dessau (resized)",
+    "alt": "The Bauhaus Building in Dessau",
+    "author": "Lelikron",
+    "source": "https://commons.wikimedia.org/wiki/File:Dessau_Bauhaus_neu.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "coverOnly": true
+  },
+  "revised": "2026-12-14"
 }

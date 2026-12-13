@@ -1,6 +1,6 @@
 {
   "city": "Istanbul",
-  "summary": "Visit the historic peninsula and cross the Golden Horn for Beyoğlu's streets and the hotel associated with the Orient Express.",
+  "summary": "Explore Hagia Sophia, the Sultan Ahmed Mosque, Topkapı and the Basilica Cistern, then plan a market walk or a ferry crossing.",
   "historyTitle": "Two Istanbul histories across the Golden Horn",
   "history": [
     "The Golden Horn is a useful place to begin reading Istanbul. On one side, Sultanahmet concentrates the monuments of a capital that changed hands and religions. Across the water, Pera offers the streets, commercial buildings and hotels of a later cosmopolitan city. A single hotel choice can decide which of those stories sits just outside your door each morning.",
@@ -51,10 +51,18 @@
     [
       "Türkiye Ministry of Culture and Tourism · Hagia Sophia",
       "https://www.ktb.gov.tr/EN-113776/ayasofya-hagia-sophia.html"
+    ],
+    [
+      "Istanbul itinerary · Sultanahmet and city districts",
+      "https://visit-turkey.co.uk/3-days-in-istanbul-itinerary/"
+    ],
+    [
+      "GoTürkiye · Historic places of worship in Istanbul",
+      "https://goturkiye.com/tr/faith/istanbulun-manevi-basyapitlari"
     ]
   ],
   "focus": "Sultanahmet, Pera & Historic Hotels",
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "istanbul.jpg",
     "w": 1133,
@@ -64,7 +72,8 @@
     "author": "qwesy qwesy",
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Pera_Palace_Hotel_Jumeirah_-_panoramio.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Pera_Palace_Hotel_Jumeirah_-_panoramio.jpg",
+    "coverOnly": true
   },
   "walk": {
     "title": "Pair a monument day with a hill walk",
@@ -104,6 +113,41 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
         "source": "https://commons.wikimedia.org/wiki/File:Pera_Palace_Hotel_Jumeirah_-_panoramio.jpg"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Begin around the public spaces of Sultanahmet",
+      "text": "Start near the former Hippodrome and look at where the surviving monuments stand in relation to the street and the worship sites around the square. The public ground is a practical starting point because it separates several attractions that require different kinds of visit. Mark the right entrances for Hagia Sophia, the Sultan Ahmed Mosque, the Cistern or Topkapı if they all matter to you. Walking the area first gives a clear idea of distances, approaches and where you can pause comfortably. Keep worship schedules and timed access separate from parts of the visit that consist simply of looking at the exterior."
+    },
+    {
+      "id": "extended-2",
+      "title": "Approach Hagia Sophia with distinct historical periods in mind",
+      "text": "The building that survives from Justinian’s reign has been adapted for different religious and institutional uses. Give the outside a moment before focusing on the parts of the interior that are accessible under current visitor arrangements. Confirm the relevant area and entry route, especially if you are interested in a particular view or some of the surviving mosaics. The shape and scale of the building can be understood best by keeping decoration and later additions in relation to the larger structure. Moving between the public square and the building also gives context for the way it continues to occupy the centre of a busy district."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give the Sultan Ahmed Mosque the rhythm of a worship visit",
+      "text": "Check when the mosque is open to visitors and what appropriate dress and conduct are required. From the approach, use the open court and domes to see how the complex relates to the buildings across the square. Give time to look without blocking the routes used by people attending prayers. If you are able to enter, take a moment to see how light and position affect the main space. A short exterior comparison with Hagia Sophia gives a coherent visit when other forms of access are unavailable. Allow the two religious buildings to be seen as separate stops even when their positions make a strong visual pair."
+    },
+    {
+      "id": "extended-4",
+      "title": "Treat Topkapı as a series of courts and choices",
+      "text": "At Topkapı Palace, decide what you want to see within the time allowed. The project occupies a series of courts and buildings that served different roles in the Ottoman state and household. Check whether any area you want needs distinct admission. Follow one aspect such as the transition from public to protected space or the arrangement of views towards the water. This route can make a sprawling complex feel comprehensible without trying to see every room. Leave time before closing for the walk back towards Sultanahmet or Gülhane so the last part of the visit is not driven entirely by the timetable."
+    },
+    {
+      "id": "extended-5",
+      "title": "Look at the Basilica Cistern as infrastructure",
+      "text": "The Basilica Cistern gives a way to think about the work behind a large city. Use the interpretation to see why water stored below ground mattered and how the supports organised the interior space. Look at the pattern of columns as a whole before choosing particular stones or details to examine. A visit involves an interior with its own capacity, access and lighting conditions, so check how the day’s entrance works. Give it a place in the itinerary that suits the rest of your group. The cistern provides a distinct historical subject beside the religious and court buildings in the streets above it."
+    },
+    {
+      "id": "extended-6",
+      "title": "Put a public crossing between the bazaars and an evening walk",
+      "text": "Choose one market experience and give it time instead of crossing several different markets in a hurry. The Grand Bazaar and Spice Bazaar have distinct locations and layouts. If you want to continue towards Karaköy or take a public ferry, identify the route to the bridge or pier first. A crossing gives a second view of the city, adding the water as a way to see how its districts are connected. Confirm the route and time of your return if your day includes an evening event. A shorter walk at the Golden Horn works if a longer ferry outing will no longer fit."
+    },
+    {
+      "id": "extended-7",
+      "title": "Pick a base around the last journey of the day",
+      "text": "A room in Sultanahmet can simplify an early start among major historical sites. An address closer to a station, ferry or evening outing may suit a different itinerary. Check the actual slope and route with luggage as well as what you need for the airport journey. With two days, let the Sultanahmet sites have a substantial block and reserve the second day for market streets and a water crossing or independent collection. Allow room to adjust visits with worship, reservations and public transport so that each part of the city has more than a short look between destinations."
     }
   ],
   "explore": [
@@ -126,6 +170,42 @@
       "section": "walk",
       "label": "Compare the streets and waterways of Venice",
       "url": "/hotels/europe/it/Venice.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Istanbul itinerary · Sultanahmet and city districts",
+      "url": "https://visit-turkey.co.uk/3-days-in-istanbul-itinerary/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "GoTürkiye · Historic places of worship in Istanbul",
+      "url": "https://goturkiye.com/tr/faith/istanbulun-manevi-basyapitlari"
+    },
+    {
+      "section": "chapter-4",
+      "label": "GoTürkiye · Historic places of worship in Istanbul",
+      "url": "https://goturkiye.com/tr/faith/istanbulun-manevi-basyapitlari"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Istanbul itinerary · Sultanahmet and city districts",
+      "url": "https://visit-turkey.co.uk/3-days-in-istanbul-itinerary/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Istanbul itinerary · Sultanahmet and city districts",
+      "url": "https://visit-turkey.co.uk/3-days-in-istanbul-itinerary/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Istanbul itinerary · Sultanahmet and city districts",
+      "url": "https://visit-turkey.co.uk/3-days-in-istanbul-itinerary/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Istanbul itinerary · Sultanahmet and city districts",
+      "url": "https://visit-turkey.co.uk/3-days-in-istanbul-itinerary/"
     }
-  ]
+  ],
+  "seoTitle": "Istanbul Travel Guide: Sultanahmet, Bazaars and the Water"
 }

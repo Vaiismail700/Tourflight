@@ -1,7 +1,7 @@
 {
   "heading": "Liverpool",
   "historyTitle": "The Mersey docks and the people behind a maritime city",
-  "summary": "Trace Liverpool’s Old Dock, transatlantic slavery, the Albert Dock warehouses and the waterfront passenger gateway.",
+  "summary": "Explore Liverpool’s Pier Head, Royal Albert Dock and maritime history, then visit St George’s Hall or plan a music outing.",
   "history": [
     "Trace Liverpool’s Old Dock, transatlantic slavery, the Albert Dock warehouses and the waterfront passenger gateway."
   ],
@@ -58,6 +58,41 @@
         "alt": "The Pier Head and its waterfront offices",
         "caption": "The Pier Head and its waterfront offices"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Start at the Pier Head rather than with a list of buildings",
+      "text": "The Pier Head gives a clear view of the waterfront from a public space shared by several prominent buildings. Look first at the relationships among the Royal Liver Building, Cunard Building and Port of Liverpool Building, collectively the Three Graces. The frontage expresses activities that depended on shipping, including administration and commercial services. Then look at the Mersey and ask where vessels and passengers could reach the waterfront. Taking in both orientations helps connect the facades with the working river. A clear day can also provide a view of the far bank, which makes the size of the estuary easier to appreciate."
+    },
+    {
+      "id": "extended-2",
+      "title": "Read the Royal Albert Dock as a system of storage and transfer",
+      "text": "Walk around more than one side of the dock before choosing a building to visit. Look at the distances between water, warehouse front and public route and consider what was needed to keep goods available for shipping or onward movement. Modern restaurants, museums and other uses occupy the same buildings in different ways. Compare an existing opening near the water with the entrances used by visitors now. A relatively short circuit lets you see the organising role of the dock without needing to complete every museum visit around it. Leave room to stop on the public paths, especially near busy entries."
+    },
+    {
+      "id": "extended-3",
+      "title": "Find where maritime history and slavery history are on view now",
+      "text": "Liverpool’s maritime wealth and its role in the transatlantic slave trade should be considered together. Check National Museums Liverpool’s current notices for the Maritime Museum and International Slavery Museum, including any closures for redevelopment or temporary programmes elsewhere. A permanent address on a map can be misleading during construction. Ask what the available displays tell you about how people were moved by force, how the trade was organised and which businesses profited. These questions give necessary context to the celebrated warehouse and office architecture. If a gallery you intended to see is closed, use published museum interpretation rather than expecting the river buildings alone to tell this history."
+    },
+    {
+      "id": "extended-4",
+      "title": "Give the Museum of Liverpool an independent visit",
+      "text": "The Museum of Liverpool offers a way to trace how people have lived and worked in the city beyond its status as a port. Pick one subject you can follow through the exhibits and connect to a place you have already seen. A display about transport or a neighbourhood creates a different approach to urban history from a dock architecture walk. Check the current programme if you are hoping to see a particular object. Put a break after the visit so you can return to the waterfront and see how much more of the modern city is visible once the collection has provided context."
+    },
+    {
+      "id": "extended-5",
+      "title": "Walk inland to St George’s Hall",
+      "text": "St George’s Hall and its nearby public spaces give the day an additional urban setting beyond the river. Approach from the side where you can take in the main form without having to look directly up. Decide whether an interior tour is something you want to plan before expecting access on the day. The surrounding streets and institutions offer a comparison with the specifically maritime frontage of the Pier Head. Look at which entrances meet people arriving from the railway and from the centre. The area works as a first or last walk when travelling by train, so it need not be squeezed between two waterfront museum visits."
+    },
+    {
+      "id": "extended-6",
+      "title": "Put a music outing in a separate part of the day",
+      "text": "Give the Beatles sites and local music venues an independent place in your itinerary if they are a main reason for visiting. A museum, a walking route and an evening performance work in different ways, so select the one you actually want to experience. Check the programme, entry and evening return. A short tour of the streets followed by enough time for a performance may be preferable to a long list of attractions tightly scheduled between the station and dock. The waterfront can be returned to at another time if music takes up most of the evening."
+    },
+    {
+      "id": "extended-7",
+      "title": "Base your hotel on the waterfront or rail route",
+      "text": "A room near the docks helps if you expect to return several times, while a location around Lime Street can simplify an early railway journey. Compare the routes to the venues you have booked rather than assuming one part of town is convenient for every trip. With two days, keep the Pier Head, dock and one museum together. Give music, St George’s Hall or a longer art or history visit the second block. Reserve time for the walk between districts so the visit can reveal the connection between the port and the larger city that developed behind it."
     }
   ],
   "editorialLinks": [
@@ -90,6 +125,41 @@
       "section": "walk",
       "label": "Another Atlantic trading city in Porto",
       "url": "/hotels/europe/pt/Porto.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Visit Liverpool · Waterfront",
+      "url": "https://www.visitliverpool.com/explore/liverpool-city-centre/waterfront/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Visit Liverpool · Waterfront",
+      "url": "https://www.visitliverpool.com/explore/liverpool-city-centre/waterfront/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Visit Liverpool · Waterfront",
+      "url": "https://www.visitliverpool.com/explore/liverpool-city-centre/waterfront/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Visit Liverpool · Waterfront",
+      "url": "https://www.visitliverpool.com/explore/liverpool-city-centre/waterfront/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Visit Liverpool · Waterfront",
+      "url": "https://www.visitliverpool.com/explore/liverpool-city-centre/waterfront/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Visit Liverpool · Waterfront",
+      "url": "https://www.visitliverpool.com/explore/liverpool-city-centre/waterfront/"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Visit Liverpool · Waterfront",
+      "url": "https://www.visitliverpool.com/explore/liverpool-city-centre/waterfront/"
     }
   ],
   "sources": [
@@ -104,9 +174,13 @@
     [
       "Royal Albert Dock · History of the dock",
       "https://albertdock.com/history/"
+    ],
+    [
+      "Visit Liverpool · Waterfront",
+      "https://www.visitliverpool.com/explore/liverpool-city-centre/waterfront/"
     ]
   ],
-  "revised": "2026-12-07",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Planning a historical visit",
@@ -116,7 +190,7 @@
     "title": "Choosing where to stay",
     "text": "Allow time separately for museum exhibitions."
   },
-  "seoTitle": "Liverpool history and travel guide",
+  "seoTitle": "Liverpool Travel Guide: Docks, Museums and Music",
   "city": "Liverpool",
   "focus": "The Mersey docks and the people behind a maritime city",
   "photo": {

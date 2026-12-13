@@ -1,7 +1,7 @@
 {
   "city": "Jaipur, Rajasthan",
   "heading": "Jaipur",
-  "summary": "Read Jaipur’s planned streets, find what to see around the City Palace and compare palace stays with hotels near the bazaars.",
+  "summary": "Explore Jaipur's walled city, royal architecture, observatory and craft traditions, with suggested routes for a first Rajasthan visit.",
   "focus": "City Palace, Hawa Mahal & Rambagh Palace",
   "historyTitle": "The capital built on a plan",
   "history": [
@@ -38,6 +38,41 @@
         "caption": "Jantar Mantar, Jaipur",
         "alt": "Jantar Mantar, Jaipur"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Begin with the streets around the City Palace",
+      "text": "A first walk in Jaipur works well if it connects the palace precinct with the streets and gates of the planned city. The buildings are close enough to see within one part of the day, but decide what time is available for each interior. On a public approach, look for the change from a street used for selling and passage to a more controlled entrance. The change helps explain why the palace, market and observatory give distinct evidence about a court town. Read the visitor information for current access and leave enough time to go back into the streets afterwards, when the buildings can be seen as parts of the same city plan."
+    },
+    {
+      "id": "extended-2",
+      "title": "Read Hawa Mahal from its street side",
+      "text": "The Hawa Mahal offers one famous view from the street. Examine the arrangement and scale of the openings before deciding whether to enter. The facade and the experience of visitors inside answer different questions about how a palace structure addressed a public route. Move back when there is safe space and see how the top levels sit relative to the buildings nearby. Allow enough time for a change of viewpoint rather than taking a photograph and moving straight to another appointment. This part of Jaipur’s commercial centre can be active throughout the day, so use a public place where you can stop without obstructing entrances or traffic."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give Jantar Mantar one instrument at a time",
+      "text": "Jantar Mantar is an observatory made up of instruments on an architectural scale. Select a few objects and use their descriptions to understand what a person would have observed and how a reading was taken. The clearest explanation often comes from the relation between a surface and a shadow, or a sightline and another part of the instrument. Think about why a court invested in these constructions and how a working instrument differs from a building made mainly for residence or reception. Check access and conditions before visiting. Leave enough time to compare two instruments rather than simply noting their shapes from a quick walk."
+    },
+    {
+      "id": "extended-4",
+      "title": "Plan Amber as a distinct half-day",
+      "text": "Amber Fort and palace require a separate approach from central Jaipur. Verify the route and how much climbing is involved for the entry you intend to use. Take an exterior view from a permitted position before focusing on one or two interior courts. The changes from defended entry to spaces for reception or residence tell visitors more than a long list of room names might suggest. If a particular section matters, check whether it is available before building the rest of the day around it. An independently timed visit can leave room to consider how the fort occupies and looks out over its landscape."
+    },
+    {
+      "id": "extended-5",
+      "title": "Give a market enough time for a local craft",
+      "text": "A Jaipur market outing can be built around textiles, jewellery or a meal, depending on the part of the city and the hours. Choose a stretch where you can look without blocking the routes used by businesses and customers. Ask about a process or material when the person offering it has time to explain. The market gives a contemporary view of the work suggested by some exhibits in the palaces and museums. Keep a known public meeting place if your group splits up, and leave time to decide how much to see after the earlier visits. Old-city streets are easier to enjoy when they have a place of their own in the plan."
+    },
+    {
+      "id": "extended-6",
+      "title": "Choose accommodation around the actual circuit",
+      "text": "An address inside or near the old centre makes short returns between market walks and palace appointments easier. Check the hotel approach with luggage as well as the journey to Amber or another major destination outside the centre. A room selected for rail travel has a different set of advantages. Give a full first day to the planned city and a specific interior or collection, then allow Amber or another fort a separate block. Check festival schedules, relevant opening times and traffic conditions before assuming both journeys will fit into one short day. A smaller group of well connected places gives time to look carefully."
+    },
+    {
+      "id": "extended-7",
+      "title": "Look at a craft from material to finish",
+      "text": "Use a focused demonstration or museum display to understand one of Jaipur's crafts in detail. With printed textiles, identify the cloth, the wooden blocks, the sequence of colours and the decisions that keep a repeated design aligned. Allow time to ask how printing, washing and drying fit together. The resulting understanding makes the market portion of a visit more informative. It also helps you distinguish an explanation of a process from broad sales claims about provenance. If you leave the main city for an appointment, confirm the location and organize the return before arranging a second activity for the afternoon."
     }
   ],
   "walk": {
@@ -70,9 +105,13 @@
     [
       "UNESCO · Jaipur City",
       "https://whc.unesco.org/en/list/1605/"
+    ],
+    [
+      "Rajasthan Tourism · Jaipur and its landmarks",
+      "https://www.tourism.rajasthan.gov.in/travel-diaries/vikramsthan.html"
     ]
   ],
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "jaipur.jpg",
     "w": 1133,
@@ -82,7 +121,8 @@
     "author": "Chainwit.",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_(July_2022)_-_img_01.jpg",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "coverOnly": true
   },
   "explore": [
     [
@@ -104,6 +144,42 @@
       "section": "walk",
       "label": "Plan the Agra stop on a wider northern India itinerary",
       "url": "/hotels/asia/in/Agra%2C%20Uttar%20Pradesh.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Rajasthan Tourism · Jaipur and its landmarks",
+      "url": "https://www.tourism.rajasthan.gov.in/travel-diaries/vikramsthan.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Rajasthan Tourism · Jaipur and its landmarks",
+      "url": "https://www.tourism.rajasthan.gov.in/travel-diaries/vikramsthan.html"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Rajasthan Tourism · Jaipur and its landmarks",
+      "url": "https://www.tourism.rajasthan.gov.in/travel-diaries/vikramsthan.html"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Rajasthan Tourism · Jaipur and its landmarks",
+      "url": "https://www.tourism.rajasthan.gov.in/travel-diaries/vikramsthan.html"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Rajasthan Tourism · Jaipur and its landmarks",
+      "url": "https://www.tourism.rajasthan.gov.in/travel-diaries/vikramsthan.html"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Rajasthan Tourism · Jaipur and its landmarks",
+      "url": "https://www.tourism.rajasthan.gov.in/travel-diaries/vikramsthan.html"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Rajasthan Tourism · Jaipur and its landmarks",
+      "url": "https://www.tourism.rajasthan.gov.in/travel-diaries/vikramsthan.html"
     }
-  ]
+  ],
+  "seoTitle": "Jaipur Travel Guide: Walled City, Amber and Crafts"
 }

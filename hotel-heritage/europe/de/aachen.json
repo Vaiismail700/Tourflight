@@ -1,9 +1,9 @@
 {
   "heading": "Aachen",
   "historyTitle": "A spa town, a royal court and a city rebuilt",
-  "seoTitle": "Aachen — A spa town, a royal court and a city rebuilt",
+  "seoTitle": "Aachen Travel Guide: Cathedral, Charlemagne and Thermal Springs",
   "focus": "A spa town, a royal court and a city rebuilt",
-  "summary": "Follow Aachen from Roman bathing through Charlemagne’s court and medieval coronations to the rebuilt spa landmarks and museums of the modern city.",
+  "summary": "Explore Aachen Cathedral, the former palace precinct, thermal springs and city museums, with routes for a central stay and a border excursion.",
   "history": [
     "Follow Aachen from Roman bathing through Charlemagne’s court and medieval coronations to the rebuilt spa landmarks and museums of the modern city."
   ],
@@ -31,6 +31,36 @@
       "title": "From spa society to European reconciliation",
       "text": "The Centre Charlemagne exhibition follows Aachen into the age of fashionable bathing and nineteenth-century industrialisation, then through the wars of the twentieth century. The Elisenbrunnen was rebuilt in the 1950s after wartime destruction. At the Couven Museum, rooms furnished in styles from Rococo to Biedermeier show the history of domestic taste. The local museum also connects the city’s recovery with the European reconciliation commemorated through the Charlemagne Prize.",
       "more": []
+    },
+    {
+      "id": "extended-1",
+      "title": "Let the cathedral and town hall establish the centre",
+      "text": "Approach Aachen Cathedral without hurrying through the little squares around it. The form of the Carolingian core becomes more apparent when compared with the other parts built around it. The town hall occupies another part of the old palace precinct, and the short walk between their approaches gives a view of how an imperial centre passed into the life of a city. Look for the relevant outside interpretation before booking a particular treasury or interior route. Church services and civic use can change access. Give the first visit a flexible interval for seeing how towers, entrances and windows fit the close streets. Then use the town hall square to look at the centre from a slightly wider distance."
+    },
+    {
+      "id": "extended-2",
+      "title": "Give the Palatine Chapel and treasury different time",
+      "text": "The chapel's architectural design makes sense from both outside and inside. On a suitable visit, ask where the space privileged a high or long view and what the proportions communicate about ceremony. Read the cathedral's information about separate admission or tours for the spaces that matter to you. The treasury brings visitors closer to small objects and materials, while architecture gives scale to the activity that surrounded them. Study a few works in detail rather than trying to give every case limited attention. After visiting, return briefly to the exterior and see where you can identify a building phase or spatial feature you first noticed indoors. This is a compact circuit that still requires unhurried time."
+    },
+    {
+      "id": "extended-3",
+      "title": "Read Elisenbrunnen and the city's spa geography",
+      "text": "Elisenbrunnen gives a public face to Aachen's association with hot springs. Use the municipal description to understand what the fountain represents and see how it sits within a route through central public spaces. Bathing venues today have their own visitor rules and opening arrangements. Keep any booked session distinct from the shorter visit to the central fountain. There is a useful geographical question at this point: how did the use of water bring visitors or activity to certain parts of the city? Check where continuing through the centre or towards another spa site takes you before starting. A street-level visit makes the water story feel separate from the imperial and ecclesiastical details of the cathedral encounter."
+    },
+    {
+      "id": "extended-4",
+      "title": "Follow a collection that broadens the urban story",
+      "text": "At Centre Charlemagne or the Couven Museum, choose a subject that complements your early visits. A city history exhibition may help connect successive institutions to the same ground. A collection connected with domestic life can put room decoration and materials in a less ceremonial setting. Verify the programme and access for the day. A brief stop outside the museum afterwards gives time to identify where the district continues to look familiar and where you have entered a different period of building. Aachen also has a more recent university and technical identity. If that is part of your trip, look up the exact campus and programme; these locations can belong to a longer route than the compact cathedral walk."
+    },
+    {
+      "id": "extended-5",
+      "title": "Choose what a border outing adds before departing",
+      "text": "Aachen sits near the Netherlands and Belgium. A planned excursion to the border area can bring that geography into view but should be arranged with a particular path or settlement in mind. Use the actual public transport on the date, including the return, and check where borders and trail networks change on the map. For a visit based mainly around the centre, the market squares and nearby parks offer a quicker outdoor alternative. This gives the cathedral and a collection time on their own before a separate journey. A cross-border outing is useful because it shows the wider setting of a city whose importance has often come from its connections."
+    },
+    {
+      "id": "extended-6",
+      "title": "Book with the central walk and station both in view",
+      "text": "Check the route from Aachen Hauptbahnhof to your accommodation, and from there to the entrance of your first timed visit. A central stay may be convenient for a cathedral tour and an evening meal, while a location near a transport hub can help with a later excursion. Ask about access at the property if its position within older streets makes you uncertain. Organize a day to see the imperial church and civic buildings clearly, then give the springs or a museum a separate stretch. If a ticketed visit moves, the town remains navigable with a map based on the cathedral, Elisenbrunnen and the market."
     }
   ],
   "walk": {
@@ -197,7 +227,50 @@
       "section": "walk",
       "url": "/hotels/history/aachen-treasury/",
       "label": "Three objects in Aachen Cathedral Treasury"
+    },
+    {
+      "section": "chapter-4",
+      "label": "UNESCO World Heritage Centre · Aachen Cathedral",
+      "url": "https://whc.unesco.org/en/list/3/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "UNESCO World Heritage Centre · Aachen Cathedral",
+      "url": "https://whc.unesco.org/en/list/3/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "UNESCO World Heritage Centre · Aachen Cathedral",
+      "url": "https://whc.unesco.org/en/list/3/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "UNESCO World Heritage Centre · Aachen Cathedral",
+      "url": "https://whc.unesco.org/en/list/3/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "UNESCO World Heritage Centre · Aachen Cathedral",
+      "url": "https://whc.unesco.org/en/list/3/"
+    },
+    {
+      "section": "chapter-9",
+      "label": "UNESCO World Heritage Centre · Aachen Cathedral",
+      "url": "https://whc.unesco.org/en/list/3/"
     }
   ],
-  "city": "Aachen"
+  "city": "Aachen",
+  "photo": {
+    "file": "tf66-aachen-heritage.jpg",
+    "w": 960,
+    "h": 540,
+    "caption": "The Elisenbrunnen in Aachen in the blue hour (resized)",
+    "alt": "The Elisenbrunnen in Aachen in the blue hour",
+    "author": "Sascha Faber",
+    "source": "https://commons.wikimedia.org/wiki/File:Elisenbrunnen_Aachen_zur_blauen_Stunde.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  },
+  "revised": "2026-12-14"
 }

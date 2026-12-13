@@ -1,6 +1,6 @@
 {
   "city": "Sylhet",
-  "summary": "Visit the Shah Jalal shrine in the city and the Malnichhara tea landscape beyond the central streets.",
+  "summary": "Explore Sylhet’s river landmarks, Shah Jalal and Shah Paran shrines, then plan a separate outing to a tea landscape or Ratargul.",
   "historyTitle": "A shrine city at the edge of tea country",
   "history": [
     "In central Sylhet, the shrine of Shah Jalal is woven into the life of the city. Devotees visit it throughout the year, and the roads around it have their own pace. The landscape changes again on the way to the tea gardens. Malnichhara makes a good second chapter for a visitor who wants to see the region beyond the centre.",
@@ -39,10 +39,14 @@
     [
       "Bangladesh Tourism Board · History of Sylhet",
       "https://www.beautifulbangladesh.gov.bd/district/sylhet"
+    ],
+    [
+      "Visit Sylhet · Sylhet City sights",
+      "https://visitsylhet.bd/en/places?area=sylhet-city"
     ]
   ],
   "focus": "Shah Jalal’s Shrine, Tea Gardens & Stays",
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "sylhet.jpg",
     "w": 1200,
@@ -52,7 +56,8 @@
     "author": "Abu Hasan Mehedi",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Tea_garden_in_Sylhet_(40349163252).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Tea_garden_in_Sylhet_(40349163252).jpg",
+    "coverOnly": true
   },
   "walk": {
     "title": "An old city outing and a greener one",
@@ -92,6 +97,41 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
         "source": "https://commons.wikimedia.org/wiki/File:Tea_garden_in_Sylhet_(40349163252).jpg"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Put the Surma into your first visit",
+      "text": "Begin with a short public walk where you can see the Surma and a route into central Sylhet. The river provides a way to understand the city beyond its reputation for shrines and tea. Choose a place to cross or turn with time to see the ground leading away from the bank. This section can pair with an independent visit to the central streets or start a later daylight outing. A short walk that allows you to look at the movement along the bank is valuable in its own right, especially if you have limited time to travel to places outside the city."
+    },
+    {
+      "id": "extended-2",
+      "title": "See the Keane Bridge with Ali Amjad’s Clock in view",
+      "text": "The Keane Bridge and the clock tower close to it bring two landmarks from different periods into a small area. The steel bridge belongs to the twentieth century, while the clock is from the nineteenth. Begin from a public position where you can understand the scale of the bridge and its approach. Then look at where the clock stands relative to the area used for transport and trade. The crossing and the landmark play different roles even when they appear together in a familiar city view. Confirm public access and travel conditions before deciding to go beyond the shorter riverside route."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give the Shah Jalal shrine respectful time",
+      "text": "The shrine of Shah Jalal provides a central point for understanding Sylhet’s long association with Sufi tradition. Check local guidance on access, appropriate dress and photography before approaching. Allow time to see how people move through the surrounding streets and public spaces. Parts of a religious precinct may have different arrangements than those of a monument visited for general sightseeing. The historical importance of the place becomes clearer when the purpose of a visit for worship or commemoration can be considered. Keep an alternative route for the rest of your day if a gathering affects access."
+    },
+    {
+      "id": "extended-4",
+      "title": "Treat the Shah Paran shrine as a distinct outing",
+      "text": "The shrine associated with Shah Paran lies near the eastern part of the city and has its own approach. Check how to reach the exact entrance and whether the climb and public arrangements suit your visit. Use the site’s interpretation and local information before drawing links between practices or particular features at the two shrines. They belong in the same history of the wider region but involve different experiences of the city. An itinerary that has room for each can spend time with the setting, including the ground and views on the approach. Keep alternative sightseeing nearby if access changes."
+    },
+    {
+      "id": "extended-5",
+      "title": "Go towards Malnichhara with a clear understanding of access",
+      "text": "The tea landscape near the city brings a history of estate work and industry to a trip that might otherwise be focused on the shrines. Check what is designated for public visits and where access is restricted on a working estate. If your route permits a view, pay attention to the shape of the land and the separation between areas used for planting and the places where work or processing occurs. Local tourism information describes Malnichhara as among the earliest commercial tea gardens in Bangladesh, with historical sources giving different start dates. The experience of a visit can be grounded in the landscape and work without needing to claim a particular first planting date."
+    },
+    {
+      "id": "extended-6",
+      "title": "Plan a meal within the central route",
+      "text": "Make time to eat at a place you can reach from the sites you have chosen, particularly on a first day following the river and shrine circuit. Look for dishes you want to try and ask about ingredients or how they are served if you are unsure. The streets around public attractions can change with the hour. Confirm where to meet if you are moving with a group and see whether a planned pickup or return should be made from a less crowded point. A break around a meal can help you see the centre as a place for ordinary activity too."
+    },
+    {
+      "id": "extended-7",
+      "title": "Give Ratargul and rural outings more time than a city stop",
+      "text": "Ratargul or another independent outing outside central Sylhet should have its own route, practical enquiries and time for the return. Check conditions, access and current community or operator arrangements before deciding whether the trip fits the hours you have. A water-based excursion can change with season or weather. A town day centred on the river and shrines remains a full itinerary if a longer outing is not possible. Choose accommodation by the actual train, coach or airport transfer for your stay. With two days, give the surrounding landscape a clear slot on the second one rather than shortening every part of the first day to fit it in."
     }
   ],
   "explore": [
@@ -114,6 +154,42 @@
       "section": "walk",
       "label": "Plan a separate visit to Dhaka’s historic city",
       "url": "/hotels/asia/bd/Dhaka.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Sylhet · Sylhet City sights",
+      "url": "https://visitsylhet.bd/en/places?area=sylhet-city"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Visit Sylhet · Sylhet City sights",
+      "url": "https://visitsylhet.bd/en/places?area=sylhet-city"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Visit Sylhet · Sylhet City sights",
+      "url": "https://visitsylhet.bd/en/places?area=sylhet-city"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Visit Sylhet · Sylhet City sights",
+      "url": "https://visitsylhet.bd/en/places?area=sylhet-city"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Visit Sylhet · Sylhet City sights",
+      "url": "https://visitsylhet.bd/en/places?area=sylhet-city"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Visit Sylhet · Sylhet City sights",
+      "url": "https://visitsylhet.bd/en/places?area=sylhet-city"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Visit Sylhet · Sylhet City sights",
+      "url": "https://visitsylhet.bd/en/places?area=sylhet-city"
     }
-  ]
+  ],
+  "seoTitle": "Sylhet Travel Guide: Surma River, Shrines and Tea Country"
 }

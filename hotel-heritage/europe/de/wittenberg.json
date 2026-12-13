@@ -1,9 +1,9 @@
 {
   "heading": "Wittenberg",
   "historyTitle": "The Reformation in houses and churches",
-  "seoTitle": "Wittenberg — The Reformation in houses and churches",
+  "seoTitle": "Wittenberg Travel Guide: Luther, Cranach and Reformation Sites",
   "focus": "The Reformation in houses and churches",
-  "summary": "Follow Wittenberg’s Reformation history through its university households, preaching church and the Castle Church associated with the Ninety-Five Theses.",
+  "summary": "Walk the Reformation route through Wittenberg's Castle Church, market, Town Church, museum houses and sites associated with Lucas Cranach.",
   "history": [
     "Follow Wittenberg’s Reformation history through its university households, preaching church and the Castle Church associated with the Ninety-Five Theses."
   ],
@@ -31,6 +31,41 @@
       "title": "Remembering the Reformation",
       "text": "The churches and houses have been restored and altered at different times. Some interventions sought an earlier historical appearance. Others made the buildings stronger public statements about the Reformation. UNESCO recognises later historicist works as part of the group’s significance. Ask which features tell a sixteenth-century story and which show an era retelling it.",
       "more": []
+    },
+    {
+      "id": "extended-1",
+      "title": "Follow the main street between castle and university quarter",
+      "text": "Wittenberg's historic centre makes a clear walk from the Castle Church area through the market towards the Luther and Melanchthon houses. Walk one direction deliberately, then take a moment to recognize which streets allow a return by a parallel route. The familiar story of Martin Luther and the Ninety-five Theses gives the Castle Church's doors symbolic importance. Use the information at the site to distinguish that association from the later doors and present building. Give time to the setting around the church. Its scale, entrances and the streets leading towards it let you compare a public landmark with the more intimate spaces associated with study, teaching and household life along the same route."
+    },
+    {
+      "id": "extended-2",
+      "title": "Visit the market as a civic centre",
+      "text": "The market gives a view of how political and religious memory sits within an ordinary town. Look at the town hall and the public statues near it, and think about who was represented there in later periods. Move onward to the Town Church of St Mary and allow time for its setting and visual culture. If the interior is open, use the interpretation to look at the Reformation altarpiece and ask how its scenes communicated to people in the congregation. Religious use can change visitor hours, so build an outside walk into the same part of the day. The market makes a useful midpoint for lunch or for deciding how many interiors to see."
+    },
+    {
+      "id": "extended-3",
+      "title": "Bring the scale of a household into the story",
+      "text": "Luther House connects the public events with a domestic and scholarly setting. Melanchthon House offers another view of teaching, household life and the intellectual relationships around the Reformation. Check the museums' current listings for opening arrangements because the two sites can operate on different schedules or have work in progress. Read an exhibit carefully enough to see which account is based on surviving items and which comes from later public memory. A walk from the market toward these houses is an opportunity to look at how a university town fitted spaces of study into a narrow street system. Spend a separate interval in each exhibition you choose."
+    },
+    {
+      "id": "extended-4",
+      "title": "Think about workshops and the circulation of ideas",
+      "text": "Use the sites associated with Lucas Cranach to understand a world of work and images alongside the churches' theological story. A painting or print involves drawing, materials, repeated production and distribution. Pick one step in that sequence and see which clues the venue gives you. A visitor interested in craft may want to leave time for details such as tools, type and methods of display. It is worth returning to one of the church artworks after looking at workshops or printed material if you can fit both visits. The two stops together can help you notice the practical decisions that shaped a form of expression in a period of religious change."
+    },
+    {
+      "id": "extended-5",
+      "title": "Separate religious history from later commemoration",
+      "text": "The UNESCO listing covers Luther memorials in Wittenberg and Eisleben. In Wittenberg, make time to see how the people, buildings and later monuments fit together, recognizing that you can only see a portion of that history during a town walk. Look for dates on interpretive panels and ask which dates refer to a historical event or building and which refer to the particular object you are looking at. This distinction helps with statues and reconstructed or restored spaces. When your attention begins to flag, look for a public stretch of the street where you can sit and compare notes on the visits. Stopping for a few minutes makes it easier to keep the different layers straight."
+    },
+    {
+      "id": "extended-6",
+      "title": "Locate the station and the first church visit",
+      "text": "Account for the distance from the station to the historic centre and identify the actual entrance of the venue you will see first. A central room may suit a stay based around an evening walk and one or two specialist museums. If the itinerary includes Eisleben or another destination, check transport to it separately and give the excursion enough time. Build a Wittenberg day around a church, a house and an open stretch at the market. Add a second exhibition if its hours line up. A well-paced visit leaves room to make sense of the connections between religion, workshop practice and urban life without pushing them into a single hour."
+    },
+    {
+      "id": "extended-7",
+      "title": "Ask where a printed text travelled after leaving town",
+      "text": "Bring one question about distribution to a visit associated with Cranach or the Reformation. Who could have carried or read a printed page, and what other towns would it need to reach? An exhibit can put a network of production and readers around a place now remembered chiefly through individual people and public memorials. Keep the question in mind on the route back along the principal street."
     }
   ],
   "walk": {
@@ -125,7 +160,55 @@
       "section": "walk",
       "url": "/hotels/history/wittenberg-castle-and-town-churches/",
       "label": "Why Wittenberg’s two Reformation churches tell different stories"
+    },
+    {
+      "section": "chapter-4",
+      "label": "UNESCO · Luther Memorials",
+      "url": "https://whc.unesco.org/en/list/783/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "UNESCO · Luther Memorials",
+      "url": "https://whc.unesco.org/en/list/783/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "UNESCO · Luther Memorials",
+      "url": "https://whc.unesco.org/en/list/783/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "UNESCO · Luther Memorials",
+      "url": "https://whc.unesco.org/en/list/783/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "UNESCO · Luther Memorials",
+      "url": "https://whc.unesco.org/en/list/783/"
+    },
+    {
+      "section": "chapter-9",
+      "label": "UNESCO · Luther Memorials",
+      "url": "https://whc.unesco.org/en/list/783/"
+    },
+    {
+      "section": "chapter-10",
+      "label": "UNESCO · Luther Memorials",
+      "url": "https://whc.unesco.org/en/list/783/"
     }
   ],
-  "city": "Wittenberg"
+  "city": "Wittenberg",
+  "photo": {
+    "file": "tf66-wittenberg-heritage.jpg",
+    "w": 1280,
+    "h": 854,
+    "caption": "Aerial view of Wittenberg's market and historic churches (resized)",
+    "alt": "Aerial view of Wittenberg's market and historic churches",
+    "author": "Toniklemm",
+    "source": "https://commons.wikimedia.org/wiki/File:Stadtkirche_Marktplatz_Schlosskirche_Wittenberg_Luftbild_2024_Toni_Klemm.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  },
+  "revised": "2026-12-14"
 }

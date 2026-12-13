@@ -1,8 +1,8 @@
 {
   "heading": "Accra",
   "historyTitle": "Ga settlements, coastal forts and the capital of Ghana",
-  "summary": "Read Accra through its Ga coastal communities, Osu and the forts, the 1877 government transfer and independence in 1957.",
-  "revised": "2026-12-06",
+  "summary": "Explore coastal Accra, Black Star Square, the Nkrumah Memorial Park, Makola Market and Ghana’s National Museum.",
+  "revised": "2026-12-14",
   "history": [
     "Read Accra through its Ga coastal communities, Osu and the forts, the 1877 government transfer and independence in 1957."
   ],
@@ -65,6 +65,36 @@
         "alt": "Independence Arch in Accra",
         "caption": "Independence Arch in Accra"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Link Black Star Square to the independence story",
+      "text": "Black Star Square gives visitors an open civic setting for a history often told through dates and portraits. Start where you can look at the Independence Arch in relation to the ground around it, using public paths. The scale of the space has a purpose when large ceremonies take place. It also offers a contrast with the compact streets of the city’s coastal communities. Check public access if preparations for an event are visible. Much of the meaning of the site can be read from its layout and symbols, even when there is no gathering. Save time to consider how the site relates to the nearby coast and streets of Osu."
+    },
+    {
+      "id": "extended-2",
+      "title": "Give the Nkrumah Memorial Park a separate visit",
+      "text": "The Kwame Nkrumah Memorial Park commemorates Ghana’s first president and provides a place to explore the independence period in greater depth. The monument, park and exhibition spaces reward a visit that gives them time beyond a quick photograph. Check the park’s opening and visitor information for your date and allow enough time to see how its presentation connects biography with events in Ghana and elsewhere. The Arts Centre nearby can extend the outing if you want to see crafts and textiles. Ask vendors about a material or method if they have time to explain it and decide what kind of stop will fit into the rest of your day."
+    },
+    {
+      "id": "extended-3",
+      "title": "Read Jamestown through the coast and streets together",
+      "text": "Make the lighthouse and streets around Jamestown part of a deliberate walk rather than a short stop at an isolated landmark. Look at the scale of the buildings, the position of the seafront and the routes people take from one to the other. A local guide can help relate a building to the community that uses it and advise on which places can be entered. Ask before photographing people at work or a private home. The Ga coastal history that underlies Accra is easier to recognise when you make time for the everyday streets alongside the former forts that once concentrated outside political and commercial power."
+    },
+    {
+      "id": "extended-4",
+      "title": "Make time for a market in the working city",
+      "text": "Makola is a useful place to consider modern exchange in a city shaped by trade. Pick a manageable part of the market rather than trying to cover every lane. Pay attention to the kinds of shops that cluster together and the different ways goods are displayed, prepared and moved. Plan a meeting point outside the busiest passages if you are travelling with a group. A market outing works best as an independent visit with a little spare time for a meal. It contrasts with the space reserved for ceremonies at Black Star Square and adds a view of the work that supports everyday life in the capital."
+    },
+    {
+      "id": "extended-5",
+      "title": "Return to the National Museum with one question in mind",
+      "text": "After seeing a coastal setting or independence site, choose a question to take into the National Museum. For example, which objects have a strong connection to a place and which describe a practice that crosses modern borders? Give time to the materials and dates visible in the collection instead of looking only for familiar names. The museum’s national scope complements the history of Accra found along the coast. Confirm gallery access and the schedule before you visit, particularly if collecting a group or allowing time for a display of special interest. This makes it easier to plan the next stop without cutting the museum visit short."
+    },
+    {
+      "id": "extended-6",
+      "title": "Plan your base around distances and travel time",
+      "text": "An address around an evening destination can be more useful than a room chosen simply because it is labelled central. If the historical sites are your priority, look at the connections among the coast, the museum and the places where you expect to eat. Travelling to several districts during the same busy period can take time, so group adjacent places and let one substantial indoor visit anchor each day. Check the exact route from the airport separately. Two days give you a chance to see the national monuments and the older coast without making either of them a brief detour on the way to somewhere else."
     }
   ],
   "editorialLinks": [
@@ -92,6 +122,36 @@
       "section": "chapter-2",
       "label": "Ghana Armed Forces · Commemoration of the 1948 Crossroads Shooting",
       "url": "https://mail.gafonline.mil.gh/blog-details/ghana-observes-78th-commemoration-of-28th-february-crossroad-shooting-incident"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Kwame Nkrumah Memorial Park · Visitor guide",
+      "url": "https://knmp.gov.gh/visiting-hours-rates/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Kwame Nkrumah Memorial Park · Visitor guide",
+      "url": "https://knmp.gov.gh/visiting-hours-rates/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Kwame Nkrumah Memorial Park · Visitor guide",
+      "url": "https://knmp.gov.gh/visiting-hours-rates/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Ghana Tourism Marketplace · Makola Market",
+      "url": "https://www.gtm.com.gh/public/news/best-markets-to-visit-in-accra-ghana"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Kwame Nkrumah Memorial Park · Visitor guide",
+      "url": "https://knmp.gov.gh/visiting-hours-rates/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Kwame Nkrumah Memorial Park · Visitor guide",
+      "url": "https://knmp.gov.gh/visiting-hours-rates/"
     }
   ],
   "sources": [
@@ -110,6 +170,14 @@
     [
       "Ghana Armed Forces · Commemoration of the 1948 Crossroads Shooting",
       "https://mail.gafonline.mil.gh/blog-details/ghana-observes-78th-commemoration-of-28th-february-crossroad-shooting-incident"
+    ],
+    [
+      "Kwame Nkrumah Memorial Park · Visitor guide",
+      "https://knmp.gov.gh/visiting-hours-rates/"
+    ],
+    [
+      "Ghana Tourism Marketplace · Makola Market",
+      "https://www.gtm.com.gh/public/news/best-markets-to-visit-in-accra-ghana"
     ]
   ],
   "hotels": [],
@@ -133,5 +201,6 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "alt": "Independence Arch in Accra",
     "caption": "Independence Arch in Accra"
-  }
+  },
+  "seoTitle": "Accra Travel Guide: Jamestown, Museums and Independence"
 }

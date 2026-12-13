@@ -1,7 +1,7 @@
 {
   "heading": "Avignon",
   "historyTitle": "A Rhône crossing and the city that hosted the papacy",
-  "summary": "Follow the Rhône crossing, the fourteenth-century papal court and the walls that enclosed its growing city.",
+  "summary": "Explore the Palais des Papes, Pont Saint-Bénézet, walled centre and the Rhône’s opposite bank.",
   "history": [
     "Follow the Rhône crossing, the fourteenth-century papal court and the walls that enclosed its growing city."
   ],
@@ -56,6 +56,41 @@
         "alt": "A section of Avignon’s ramparts beside the Rhône",
         "caption": "A section of Avignon’s ramparts beside the Rhône"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "First see the palace from the space around it",
+      "text": "Avignon’s Palais des Papes is easier to read if you allow time to see the scale of its frontage from the public space outside. Look at how entries, towers and walls meet the city. The palace served the political and religious life of the papacy in the fourteenth century, which gives the collection a subject beyond individual rooms. Check which visit includes the spaces that most interest you and leave time for stairs or changes of level. Even on an exterior walk you can use the surrounding square to see how this fortified complex asserted its presence in the centre."
+    },
+    {
+      "id": "extended-2",
+      "title": "Compare the palace with the cathedral and the rock",
+      "text": "The cathedral of Notre-Dame des Doms and the height of the Rocher des Doms help explain what made this part of the city so prominent. Use current access notices before relying on the garden or a direct route across the higher ground. From the available public approaches, look at how the horizons change around the palace and its neighbours. A viewpoint helps place the bridge and Rhône relative to the older enclosure. When part of the upper setting is closed, a view up from the lower streets provides a different way to understand the position of the complex."
+    },
+    {
+      "id": "extended-3",
+      "title": "Put Pont Saint-Bénézet back into a crossing",
+      "text": "The familiar arches of Pont Saint-Bénézet no longer span the full river. Look at the surviving section as the remaining part of a route that once continued across the Rhône. From the public areas around it, identify how the bridge leads out of the city and toward the opposite shore. A visit on the bridge has its own access and timetable. If you cannot go onto it, use a view from a public riverside path to see the defensive walls and crossing together. This gives a scale and purpose to the structure that are easy to miss in a close photograph of a single arch."
+    },
+    {
+      "id": "extended-4",
+      "title": "Walk a part of the enclosure from ground level",
+      "text": "Avignon’s walls are a way to see how the inhabited historic centre meets the railway and newer neighbourhoods beyond. Find a gate on your own route through the city rather than attempting to cover the whole circuit. Pause where the street changes in width or movement as it passes the boundary. An entry towards an active market or a street of shops gives a useful comparison with the route to the palace. If your walking time is limited, use the gate as an orientation point for a short loop between the centre and river rather than as a separate destination far from the rest of the day."
+    },
+    {
+      "id": "extended-5",
+      "title": "Add Les Halles for the everyday city",
+      "text": "Les Halles gives another reason to walk away from the palace precinct. Check market hours independently before making it your lunch stop. Give yourself a short interval to look at which produce is in season and how the vendors use the room. If you are visiting during a festival, check how that affects the areas where you expect to eat or go to an indoor performance. Avignon’s role as a site of cultural events can change the experience of its streets. A city walk on a quieter date gives more room to take in the market and the scale of the older neighbourhoods at your own pace."
+    },
+    {
+      "id": "extended-6",
+      "title": "Make time across the Rhône if you stay longer",
+      "text": "Use a public route to the river or a separate outing to Villeneuve-lès-Avignon if you want a view of the fortified city from outside. The other bank can make the relationship among walls, skyline and river clearer than it appears when you are walking directly along the frontage. Check how to get to the particular site you want to see and when you can return. If your itinerary is short, the bridge and the near shore give a worthwhile view without requiring a longer journey. With another day, the different bank can become an independent outing to a historic settlement with sites of its own."
+    },
+    {
+      "id": "extended-7",
+      "title": "Choose accommodation by the gate or the river walk",
+      "text": "A hotel within the walls can be convenient for the palace and evenings in the centre. Check which station you need, since Avignon Centre and the TGV station make different arrival journeys. Consider the actual approach from the stop with your luggage and whether a festival changes access to the street. With two days, let the palace, cathedral area and bridge set the sequence for the first and save another outing for the market, the walls or the far bank. Confirm the entry information if your trip depends on a particular performance or an interior visit."
     }
   ],
   "editorialLinks": [
@@ -83,6 +118,41 @@
       "section": "walk",
       "label": "Explore Lyon’s crossings of the Rhône and Saône",
       "url": "/hotels/europe/fr/Lyon.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Avignon Tourism · City itinerary",
+      "url": "https://avignon-tourisme.com/en/to-do-on-site/avignon-in-24-hours/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Avignon Tourism · City itinerary",
+      "url": "https://avignon-tourisme.com/en/to-do-on-site/avignon-in-24-hours/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Avignon Tourism · City itinerary",
+      "url": "https://avignon-tourisme.com/en/to-do-on-site/avignon-in-24-hours/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Avignon Tourism · City itinerary",
+      "url": "https://avignon-tourisme.com/en/to-do-on-site/avignon-in-24-hours/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Avignon Tourism · City itinerary",
+      "url": "https://avignon-tourisme.com/en/to-do-on-site/avignon-in-24-hours/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Avignon Tourism · City itinerary",
+      "url": "https://avignon-tourisme.com/en/to-do-on-site/avignon-in-24-hours/"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Avignon Tourism · City itinerary",
+      "url": "https://avignon-tourisme.com/en/to-do-on-site/avignon-in-24-hours/"
     }
   ],
   "sources": [
@@ -93,9 +163,13 @@
     [
       "UNESCO · Papal Palace, Episcopal Ensemble and Avignon Bridge",
       "https://whc.unesco.org/en/list/228/"
+    ],
+    [
+      "Avignon Tourism · City itinerary",
+      "https://avignon-tourisme.com/en/to-do-on-site/avignon-in-24-hours/"
     ]
   ],
-  "revised": "2026-12-07",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Planning a historical visit",
@@ -105,7 +179,7 @@
     "title": "Choosing where to stay",
     "text": "Choose accommodation by the gates if arriving by rail, or near Place du Palais if most visits are within the centre."
   },
-  "seoTitle": "Avignon history and travel guide",
+  "seoTitle": "Avignon Travel Guide: Papal Palace, Rhône and City Walls",
   "city": "Avignon",
   "focus": "A Rhône crossing and the city that hosted the papacy",
   "photo": {

@@ -1,7 +1,7 @@
 {
   "heading": "Padua",
   "historyTitle": "Painted chapels, the university and a garden made for study",
-  "summary": "Follow Padua through Giotto’s frescoes, the University of Padua at Palazzo Bo and its historic botanical garden.",
+  "summary": "Visit the Scrovegni Chapel, Palazzo Bo and Saint Anthony’s Basilica, then explore Padua’s markets, Botanic Garden and Prato della Valle.",
   "history": [
     "Follow Padua through Giotto’s frescoes, the University of Padua at Palazzo Bo and its historic botanical garden."
   ],
@@ -56,6 +56,41 @@
         "alt": "A view of Padua’s botanical garden reproduced in an 1842 publication",
         "caption": "A view of Padua’s botanical garden reproduced in an 1842 publication"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Make the Scrovegni Chapel the appointment that shapes the morning",
+      "text": "The Scrovegni Chapel is the best-known part of Padua’s fresco heritage for many visitors. Verify booking and arrival instructions and choose a route with time to spare. When you enter, spend a moment seeing how the painted scenes fill the whole small building before you try to identify individual episodes. The overall arrangement is part of the experience. A reproduction can bring you close to a detail; the building shows where that detail falls in relation to others and to the path of the viewer. Leave enough time to see its setting in the area around the Eremitani after the appointment."
+    },
+    {
+      "id": "extended-2",
+      "title": "Walk to the market rooms around Palazzo della Ragione",
+      "text": "The spaces around Palazzo della Ragione give a different picture of medieval Padua. See how the large hall sits in relation to Piazza delle Erbe and the spaces on its other side before deciding which interior to visit. At ground level, public activity around stalls and businesses can help a visitor imagine why a major civic building had a strong connection to everyday exchange. Look back from one of the edges of the square where there is room to stop. A view from across the open ground shows details of the whole building that are easy to miss when the walk takes you directly under its walls."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give Palazzo Bo its own time for university history",
+      "text": "Palazzo Bo is one of the university settings in which visitors can learn about teaching and research in Padua. Check the actual route offered, particularly if you are interested in the anatomical theatre. A university building reveals a different kind of spatial organisation from a market hall or a chapel painted for a patron. Pay attention to where teachers and learners would have been placed and how the size of a room influenced what could be seen. If your visit is short, choose a guided stop with a clear focus rather than booking several generic interiors close together."
+    },
+    {
+      "id": "extended-4",
+      "title": "Link the Botanic Garden to the history of teaching",
+      "text": "The University of Padua’s historic botanical garden provides a way to see how the arrangement of living plants can be part of an educational institution. Find out which parts of the garden are accessible and choose a section to consider at a moderate pace. See what information a label gives about a plant and how it relates to the planting around it. This is a very different outing from a timed chapel visit, especially if you have been indoors for much of the day. Use the garden’s official visitor information before basing the trip around a particular outdoor or indoor collection."
+    },
+    {
+      "id": "extended-5",
+      "title": "Let the Basilica of Saint Anthony set a different rhythm",
+      "text": "The Basilica is an active place of worship and pilgrimage. Plan your visit to match its public access and allow time to see how people approach the building and use the space around it. Once inside, give attention to what the order of rooms or chapels says about the importance of particular places and objects. A respectful exterior view is always an alternative when a service or other activity affects visiting time. The Basilica’s distinct purpose and audience make it a useful point of comparison with the university and civic buildings that structure a walk through the rest of the centre."
+    },
+    {
+      "id": "extended-6",
+      "title": "Read the shape of Prato della Valle from the open ground",
+      "text": "Prato della Valle offers an open setting that can be visited as a link between other attractions or given time of its own. See how water, paths and rows of statues frame the central island. Look at how much of its shape is visible from one position before following the perimeter. An overview helps you appreciate why this part of Padua feels different from the smaller spaces around the market squares. The area can give a convenient meeting point before some of your group goes on to a museum or other indoor stop. Allow time to cross or go around it if you are connecting to a fixed appointment."
+    },
+    {
+      "id": "extended-7",
+      "title": "Compare hotel routes to the station and the old centre",
+      "text": "A station-area room can simplify a rail visit and give you a practical start if the Scrovegni Chapel is your first stop. A room nearer the market squares may be more convenient for evening walks and several smaller visits close together. Check the actual route you will make from the accommodation to the Basilica or garden, particularly if the approach matters for accessibility. Spend one day with the chapel, Palazzo della Ragione and university precinct. Give another substantial block to the Basilica, botanical garden and Prato della Valle. That order divides the city’s different forms of learning, worship and public life without making every visit compete for the morning."
     }
   ],
   "editorialLinks": [
@@ -88,6 +123,41 @@
       "section": "walk",
       "label": "Read about the Studium and the university of Bologna",
       "url": "/hotels/europe/it/Bologna.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Italia.it · Padua city guide",
+      "url": "https://www.italia.it/en/veneto/padova"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Italia.it · Padua city guide",
+      "url": "https://www.italia.it/en/veneto/padova"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Italia.it · Padua city guide",
+      "url": "https://www.italia.it/en/veneto/padova"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Italia.it · Padua city guide",
+      "url": "https://www.italia.it/en/veneto/padova"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Italia.it · Padua city guide",
+      "url": "https://www.italia.it/en/veneto/padova"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Italia.it · Padua city guide",
+      "url": "https://www.italia.it/en/veneto/padova"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Italia.it · Padua city guide",
+      "url": "https://www.italia.it/en/veneto/padova"
     }
   ],
   "sources": [
@@ -106,9 +176,13 @@
     [
       "University of Padua · The Botanical Garden",
       "https://www.unipd.it/en/orto-botanico"
+    ],
+    [
+      "Italia.it · Padua city guide",
+      "https://www.italia.it/en/veneto/padova"
     ]
   ],
-  "revised": "2026-12-07",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Planning a historical visit",
@@ -118,7 +192,7 @@
     "title": "Choosing where to stay",
     "text": "Stay near the centre to split those visits from a separate route through the botanical garden and nearby basilicas."
   },
-  "seoTitle": "Padua history and travel guide",
+  "seoTitle": "Padua Travel Guide: Giotto, University and Prato della Valle",
   "city": "Padua",
   "focus": "Painted chapels, the university and a garden made for study",
   "photo": {

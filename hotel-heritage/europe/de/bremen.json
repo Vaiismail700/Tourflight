@@ -1,9 +1,9 @@
 {
   "heading": "Bremen",
   "historyTitle": "A Hanseatic marketplace and a twentieth-century brick street",
-  "seoTitle": "Bremen — A Hanseatic marketplace and a twentieth-century brick street",
+  "seoTitle": "Bremen Travel Guide: Town Hall, Schnoor and the Weser",
   "focus": "A Hanseatic marketplace and a twentieth-century brick street",
-  "summary": "Read Bremen’s civic history through the Town Hall, the Roland statue and the route from the marketplace towards the Weser.",
+  "summary": "Discover Bremen's UNESCO-listed Town Hall and Roland, the Schnoor lanes, Böttcherstraße and routes from the market to the Weser.",
   "history": [
     "Read Bremen’s civic history through the Town Hall, the Roland statue and the route from the marketplace towards the Weser."
   ],
@@ -31,6 +31,41 @@
       "title": "A different kind of civic street",
       "text": "Böttcherstraße was developed by Ludwig Roselius in the early twentieth century. Its brick façades and integration of art, shops and architecture give it a different character from the market square. Follow the passage from the broad public space into a narrower line of sight. The change in scale is a reminder that much of Bremen’s visible character comes from modern projects as well as Hanseatic institutions.",
       "more": []
+    },
+    {
+      "id": "extended-1",
+      "title": "Begin at the market and compare where people look",
+      "text": "Bremen's market square is a rare place to take in institutions and stories at their actual scale. Stand where the Town Hall, Roland and other buildings give context for each other. The UNESCO inscription covers the Town Hall and Roland, which represent civic autonomy and rights at the centre of trading life. Look for what happens at street level. The combination of crossing routes, entrances and open ground gives clues to how a public institution could be approached and seen. If a tour is available, allow time for the exterior after it as well as before it. Use one corner that gives a view back across the square to understand where the building fits within the wider centre."
+    },
+    {
+      "id": "extended-2",
+      "title": "Follow Böttcherstraße with attention to entrances",
+      "text": "The contrast between the market and Böttcherstraße appears over a short distance. Brick, relief work and patterned surfaces organize this relatively narrow street and make it a significant architectural destination. Look out for a museum or gallery that has interesting opening hours for your visit, and see which entrance you need before arriving at a busy hour. Some façades become easier to read from close by, where you see the decoration build up piece by piece. Others make more sense from down the lane. Take time for both. It is also worth thinking about how a planned architectural project of a later period became part of the ordinary movement between the market and river."
+    },
+    {
+      "id": "extended-3",
+      "title": "Take a route through Schnoor at its own pace",
+      "text": "In the Schnoor, small buildings and closely spaced lanes give a different relationship between commerce, living and pedestrian movement. Follow the principal signed path and look for quieter places to pause so your group leaves doors and lanes clear. Check businesses or collections for their own hours if a particular stop matters. A short visit will have more detail if you compare the amount of building you can see from a small square with the narrow views along a lane. This experience is particularly useful after spending time in the open market square. Pick a route out towards the river or back to a known place in the centre before you enter the smallest streets."
+    },
+    {
+      "id": "extended-4",
+      "title": "Walk the Weser to understand Bremen's commercial setting",
+      "text": "A stretch of Schlachte brings the river into view from the old town. Look at where streets, steps and paths connect to it and think about how the waterfront could serve both trade and public life. Bremen's city and port history includes activity beyond this stretch, so choose a separate outing for modern harbour infrastructure if that is your purpose. Along the central river, give time to one section, preferably with a known route back from your planned stop. Leaving the river to see a civic building again often makes its walk from the waterfront seem surprisingly short. A meal along this part of the city fits a flexible itinerary that does not depend on precise museum hours."
+    },
+    {
+      "id": "extended-5",
+      "title": "Spend a half-day in a collection",
+      "text": "Choose a museum for the part of Bremen you want to understand next. Kunsthalle Bremen and the City Museum offer different uses of time, as does the Übersee-Museum near the station. Ask where works or objects entered a collection and how their location or significance is explained today. Exhibitions can change between seasons. Check the institution's current listing before relying on a particular display. Give yourself somewhere to go afterwards, such as the wall gardens or a short water route, that leaves the collection time to settle. Putting two large museums between train times can make even a short central walk too hurried. One collection and a few clear landmarks can give good structure to the day."
+    },
+    {
+      "id": "extended-6",
+      "title": "Match your base to the walks you actually want",
+      "text": "Choose between a station-side stay for easy onward travel and a room closer to the market or river if you plan several walks. Look at the approach from your last evening stop and confirm transport if you stay in another district. Ask how a property entrance connects with the route you would use with luggage. A short itinerary can be built around the market, Schnoor and river, while a two-day trip can add a museum or a district farther from the centre. Leave one section free for an outdoor stop in better weather. The market square and river give the city a pair of fixed points that can support several different routes."
+    },
+    {
+      "id": "extended-7",
+      "title": "Make the Town Musicians a short independent stop",
+      "text": "The sculpture near the Town Hall gives a popular tale a distinct location within the monumental square. Look at its position beside the much larger civic structures. A brief visit works best as part of a walk, with time left for the square and the nearby passage."
     }
   ],
   "walk": {
@@ -53,6 +88,14 @@
     [
       "Bremen Tourism · Böttcherstraße",
       "https://www.bremen.de/tourismus/sehenswuerdigkeiten/die-boettcherstrasse"
+    ],
+    [
+      "Bremen Tourism · Schnoor district",
+      "https://www.bremen.eu/tourism/sights/schnoor-quarter"
+    ],
+    [
+      "Bremen Tourism · City itinerary",
+      "https://www.bremen.eu/tourism/activities/24-hours-in-bremen"
     ]
   ],
   "editorialLinks": [
@@ -125,7 +168,55 @@
       "section": "walk",
       "url": "/hotels/history/bremen-boettcherstrasse/",
       "label": "How Böttcherstraße uses brick to shape a walk"
+    },
+    {
+      "section": "chapter-4",
+      "label": "UNESCO · Bremen Town Hall and Roland",
+      "url": "https://whc.unesco.org/en/list/1087/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "UNESCO · Bremen Town Hall and Roland",
+      "url": "https://whc.unesco.org/en/list/1087/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "UNESCO · Bremen Town Hall and Roland",
+      "url": "https://whc.unesco.org/en/list/1087/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "UNESCO · Bremen Town Hall and Roland",
+      "url": "https://whc.unesco.org/en/list/1087/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "UNESCO · Bremen Town Hall and Roland",
+      "url": "https://whc.unesco.org/en/list/1087/"
+    },
+    {
+      "section": "chapter-9",
+      "label": "UNESCO · Bremen Town Hall and Roland",
+      "url": "https://whc.unesco.org/en/list/1087/"
+    },
+    {
+      "section": "chapter-10",
+      "label": "UNESCO · Bremen Town Hall and Roland",
+      "url": "https://whc.unesco.org/en/list/1087/"
     }
   ],
-  "city": "Bremen"
+  "city": "Bremen",
+  "photo": {
+    "file": "tf66-bremen-heritage.jpg",
+    "w": 960,
+    "h": 640,
+    "caption": "Bremen Town Hall, Roland and the cathedral at dusk (resized)",
+    "alt": "Bremen Town Hall, Roland and the cathedral at dusk",
+    "author": "Matthias Süßen",
+    "source": "https://commons.wikimedia.org/wiki/File:Bremen_Rathaus%2C_Roland_und_Dom-blaue-Stunde-2024-msu-8259-.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  },
+  "revised": "2026-12-14"
 }

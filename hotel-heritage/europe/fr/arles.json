@@ -1,7 +1,7 @@
 {
   "heading": "Arles",
   "historyTitle": "A Rhône city from the Roman arena to Saint-Trophime",
-  "summary": "Read Arles through its Roman amphitheatre, the Alyscamps burial grounds and the medieval church of Saint-Trophime.",
+  "summary": "Walk from Arles’s amphitheatre to Saint-Trophime, then explore the archaeology museum, Alyscamps or contemporary art venues.",
   "history": [
     "Read Arles through its Roman amphitheatre, the Alyscamps burial grounds and the medieval church of Saint-Trophime."
   ],
@@ -58,6 +58,41 @@
         "alt": "The sculpted portal of Saint-Trophime",
         "caption": "The sculpted portal of Saint-Trophime"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "See how Roman monuments occupy today’s streets",
+      "text": "Start near the amphitheatre and look from a public point where traffic moving through the modern town is visible along with the stone structure. Built for large groups of spectators, the amphitheatre still has a scale that sets it apart from the surrounding buildings. Take a second approach from a street closer to it. The shift from the wide view to one where only a part of the curved wall is visible gives a direct reading of how later neighbourhoods grew around the monument. Check current admission and event times if going inside matters, since the exterior and the experience within the arena are separate choices."
+    },
+    {
+      "id": "extended-2",
+      "title": "Keep the Roman theatre distinct from the amphitheatre",
+      "text": "The theatre represents a different form of entertainment and can be understood by looking at how the remaining seats and stage area were positioned. Compare the shape of the gathering space and its relationship to the surrounding ground with what you have just seen at the amphitheatre. Use the interpretation to distinguish an original trace from a later reconstruction or use. A visit to both sites benefits from a pause between them, especially if the main subject you want to follow is how each building shaped the relationship between performers and audiences. An exterior circuit can still place both within the centre when time or access limits an interior visit."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give Saint-Trophime and the cloister time of their own",
+      "text": "The church of Saint-Trophime on Place de la République gives the route another historical period. Start with the portal where you have room to look at the whole arrangement, then check when the inside and the adjoining cloister can be visited. The sculptural figures at an entrance become more legible if you see which part of the doorway they frame. A cloister calls for a different kind of looking, with time to consider the repeated approaches and quieter surfaces around it. Connect the two to the central square before moving on. This visit adds religious history and the work of medieval artists to a day that may otherwise be dominated by the Roman city."
+    },
+    {
+      "id": "extended-4",
+      "title": "Use the archaeological museum to follow the Rhône",
+      "text": "The Musée départemental Arles antique provides an independent place to see objects linked to the city and its river. Give a visit time for examples of how things were moved or used, including evidence of the river trade if it is in the galleries. A ship or object preserved in sediment can tell a different story from a standing stone building. Allow the museum’s interpretation to explain what can be known from the object and what comes from its location. Place this stop on the part of the day when you can make the outward and return journey comfortably rather than simply adding it to a short old-town walk."
+    },
+    {
+      "id": "extended-5",
+      "title": "Read the Alyscamps as a place with successive histories",
+      "text": "At the Alyscamps, pay attention to how the route and its surviving objects shape the visitor’s view of a burial ground. Use the available interpretation to distinguish periods of use and the later ways the site was represented. This is a quieter kind of stop than the amphitheatre and can give you time to think about relationships between roads outside a town and the places chosen for burial. Check opening particulars separately and leave room in the day for an outdoor trip. If rain or the day’s schedule affects access, keep the archaeological museum or a central cultural venue as another route into a related historical period."
+    },
+    {
+      "id": "extended-6",
+      "title": "Choose between the Fondation Van Gogh and LUMA as separate visits",
+      "text": "The Fondation Vincent van Gogh Arles and LUMA Arles should be treated as distinct contemporary cultural stops with their own locations and programmes. Find out what is being shown and decide whether you want an exhibition, architectural visit or time in the public spaces. An itinerary centred on Roman Arles can still leave a half-day for one of them. The comparison makes it easier to see how the city became a place for new artistic work as well as for the care of historic monuments. Verify the venue on the programme so you can plan the route and timing with the rest of your day."
+    },
+    {
+      "id": "extended-7",
+      "title": "Choose a base by the amount of old-town walking you want",
+      "text": "A central room can work for short walks back from the amphitheatre, cathedral square and meals. If trains or trips beyond Arles determine your timing, check the actual approach from the station. With two days, let the Roman and medieval sites set the main route on one day and put a museum or contemporary art on the other. Save enough time to step down to the river and see where the newer cultural routes connect with the older streets."
     }
   ],
   "editorialLinks": [
@@ -85,6 +120,41 @@
       "section": "walk",
       "label": "Roman Lugdunum and the river crossings of Lyon",
       "url": "/hotels/europe/fr/Lyon.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Arles Tourism · Museums and monuments",
+      "url": "https://www.arlestourisme.com/fr/assets/pdf/patrimoine/horaires_tarifs_sites_et_musees.pdf"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Arles Tourism · Museums and monuments",
+      "url": "https://www.arlestourisme.com/fr/assets/pdf/patrimoine/horaires_tarifs_sites_et_musees.pdf"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Arles Tourism · Museums and monuments",
+      "url": "https://www.arlestourisme.com/fr/assets/pdf/patrimoine/horaires_tarifs_sites_et_musees.pdf"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Arles Tourism · Museums and monuments",
+      "url": "https://www.arlestourisme.com/fr/assets/pdf/patrimoine/horaires_tarifs_sites_et_musees.pdf"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Arles Tourism · Museums and monuments",
+      "url": "https://www.arlestourisme.com/fr/assets/pdf/patrimoine/horaires_tarifs_sites_et_musees.pdf"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Arles Tourism · Museums and monuments",
+      "url": "https://www.arlestourisme.com/fr/assets/pdf/patrimoine/horaires_tarifs_sites_et_musees.pdf"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Arles Tourism · Museums and monuments",
+      "url": "https://www.arlestourisme.com/fr/assets/pdf/patrimoine/horaires_tarifs_sites_et_musees.pdf"
     }
   ],
   "sources": [
@@ -95,9 +165,13 @@
     [
       "Arles Tourism · Arles in the Middle Ages",
       "https://www.arlestourisme.com/moyen-age.html"
+    ],
+    [
+      "Arles Tourism · Museums and monuments",
+      "https://www.arlestourisme.com/fr/assets/pdf/patrimoine/horaires_tarifs_sites_et_musees.pdf"
     ]
   ],
-  "revised": "2026-12-07",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Planning a historical visit",
@@ -107,7 +181,7 @@
     "title": "Choosing where to stay",
     "text": "Allow a separate walk to the Alyscamps, or use a riverfront base for routes around the old town."
   },
-  "seoTitle": "Arles history and travel guide",
+  "seoTitle": "Arles Travel Guide: Roman Arena, Saint-Trophime and Art",
   "city": "Arles",
   "focus": "A Rhône city from the Roman arena to Saint-Trophime",
   "photo": {

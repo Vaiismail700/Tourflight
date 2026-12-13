@@ -1,7 +1,7 @@
 {
   "city": "Toronto, Ontario",
   "heading": "Toronto",
-  "summary": "Walk Toronto’s old market and industrial streets, then discover the railway hotel across from Union Station.",
+  "summary": "Explore Toronto’s harbour, Fort York, St. Lawrence Market and Distillery District, then choose a major museum or neighbourhood walk.",
   "focus": "Old Town, Union Station & Fairmont Royal York",
   "historyTitle": "The railway brought a new front door",
   "history": [
@@ -37,6 +37,41 @@
         "source": "https://commons.wikimedia.org/wiki/File:Toronto_-_ON_-_Union_Station.jpg",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Read the downtown waterfront as a working and public place",
+      "text": "Start at a public stretch of the harbour and look towards the lake before turning back towards the buildings. Think about where vessels and passengers still arrive and which parts of the waterfront now support space for performance, walking or eating. This part of Toronto has a very different scale from a short walk among the older streets. Choose how far you want to follow the shore and work out where you will return inland. A place close to a ferry or other transport service has its own routes and times. Keep those arrangements separate from a public walk that can be shortened if the weather changes."
+    },
+    {
+      "id": "extended-2",
+      "title": "Use Fort York to think about the early waterfront",
+      "text": "At Fort York give yourself time to place the site within the city before entering. Public routes and newer construction make the current situation look very different from what the position originally meant in relation to the shore. Use the site’s interpretation to see where defensive arrangements belonged and how they changed. A visit can provide evidence about military and civic history before the modern city expanded around it. Check which areas or exhibits are available and whether an event affects public entry. The comparison with a later museum or a former industrial site helps define the different periods you have seen on the same trip."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give St. Lawrence Market room for food and an outdoor walk",
+      "text": "Start near a market entrance and see how the businesses and routes around it bring people into the building. A short stop allows time to browse one part, look at local food or arrange a meal without covering the whole district. Check the relevant hours, since different market areas and scheduled events can be available at different times. The surrounding public streets provide a chance to see the relationship between trade and the former civic centre. Choose a point beside the building where your group can meet after looking around. Then decide where along the route to the Distillery District or the waterfront you want to stop again."
+    },
+    {
+      "id": "extended-4",
+      "title": "Read the Distillery District through surviving industrial buildings",
+      "text": "The Distillery Historic District preserves structures associated with distilling within a neighbourhood now used for shops, galleries and events. Follow a short public route with time to see the change from streets at the edge to spaces between the old buildings. Look at the scale needed for production, movement and storage before you turn to the current uses. This is a useful way to compare industry on land with work connected to the harbour. If you want a specific event or performance, verify access and timing independently. An exterior walk through the district can still serve a clear purpose when an event is unsuitable."
+    },
+    {
+      "id": "extended-5",
+      "title": "Choose the ROM or AGO by the collection you want",
+      "text": "The Royal Ontario Museum and the Art Gallery of Ontario are separate visits with different emphases. Select the one whose collections most fit the purpose of the trip, and verify current gallery access if you plan around a particular work. A museum visit focused on cultures and natural history will use time in a different way from one centred on visual art. Follow a small number of exhibits with enough time to read where the objects came from. Getting the address right and leaving travel room is especially useful if the rest of the day takes you downtown or towards the lake."
+    },
+    {
+      "id": "extended-6",
+      "title": "Let one neighbourhood walk give the visit a closer scale",
+      "text": "Consider an outing into a neighbourhood whose businesses or streets fit a specific meal, collection or area of interest. Kensington Market and its surrounding streets provide one possible short trip when it fits the rest of your plan. Pay attention to where crowds gather and where there is room to stop and look without obstructing the route. This smaller scale gives a contrast to the harbour and larger cultural institutions. Choose a clear end point for the walk and give yourself a break before getting across town for another venue. A neighbourhood visit works best when it makes room for the activity you actually see on the day."
+    },
+    {
+      "id": "extended-7",
+      "title": "Pick accommodation around the arrival and evening",
+      "text": "A Union Station-area address makes some rail trips and walks towards the lake convenient. A room near a chosen museum or evening venue can be better for a visit based around another district. Plan the airport journey independently and check whether your hotel actually sits close to the stop you expect to use. With two days, give the waterfront, market and Distillery District one sequence and reserve the other for a major museum, Fort York or a neighbourhood outing. Allow enough travelling time that you can make decisions when you see what is open and how long people want to spend at a site."
     }
   ],
   "walk": {
@@ -69,9 +104,13 @@
     [
       "City of Toronto · Distillery District heritage study",
       "https://www.toronto.ca/legdocs/mmis/2016/pb/bgrd/backgroundfile-98818.pdf#page=22"
+    ],
+    [
+      "Destination Ontario · Distillery Historic District",
+      "https://www.destinationontario.com/en-ca/attractions/distillery-district"
     ]
   ],
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "toronto.jpg",
     "w": 1200,
@@ -81,7 +120,8 @@
     "author": "Wladyslaw",
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Toronto_-_ON_-_Union_Station.jpg",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "coverOnly": true
   },
   "explore": [
     [
@@ -103,6 +143,42 @@
       "section": "stay",
       "label": "Compare the railway-hotel setting of Château Frontenac in Québec City",
       "url": "/hotels/north-america/ca/Quebec%2C%20Quebec.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Destination Ontario · Distillery Historic District",
+      "url": "https://www.destinationontario.com/en-ca/attractions/distillery-district"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Destination Ontario · Distillery Historic District",
+      "url": "https://www.destinationontario.com/en-ca/attractions/distillery-district"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Destination Ontario · Distillery Historic District",
+      "url": "https://www.destinationontario.com/en-ca/attractions/distillery-district"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Destination Ontario · Distillery Historic District",
+      "url": "https://www.destinationontario.com/en-ca/attractions/distillery-district"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Destination Ontario · Distillery Historic District",
+      "url": "https://www.destinationontario.com/en-ca/attractions/distillery-district"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Destination Ontario · Distillery Historic District",
+      "url": "https://www.destinationontario.com/en-ca/attractions/distillery-district"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Destination Ontario · Distillery Historic District",
+      "url": "https://www.destinationontario.com/en-ca/attractions/distillery-district"
     }
-  ]
+  ],
+  "seoTitle": "Toronto Travel Guide: Waterfront, Fort York and Distillery District"
 }

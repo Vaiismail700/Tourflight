@@ -1,6 +1,6 @@
 {
   "city": "Paris",
-  "summary": "Follow the Seine from the Louvre toward the Eiffel Tower and use the river to plan where to stay.",
+  "summary": "Walk the Seine and Île de la Cité, then plan visits to Notre-Dame, Sainte-Chapelle, the Louvre, Orsay or the Marais.",
   "historyTitle": "The Seine as an introduction to Paris",
   "history": [
     "A walk beside the Seine puts very different stages of Paris in the same line of sight. The old islands and bridges sit alongside civic spaces and façades built centuries later. Cross a bridge instead of staying on one bank for the entire visit: the change of viewpoint helps explain how central Paris grew on both sides of the water.",
@@ -28,10 +28,14 @@
     [
       "Paris, Banks of the Seine - UNESCO World Heritage Centre",
       "https://whc.unesco.org/en/list/600"
+    ],
+    [
+      "Paris je t’aime · Paris landmarks",
+      "https://parisjetaime.com/eng/article/Paris-10-must-sees-a992"
     ]
   ],
   "focus": "The Seine, the Louvre & Where to Stay",
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "paris.jpg",
     "w": 1200,
@@ -41,7 +45,8 @@
     "author": "Rmrfstar",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:The_western_sides_of_the_%C3%8Ele_de_la_Cit%C3%A9_and_the_Pont_Neuf,_14_July_2008.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:The_western_sides_of_the_%C3%8Ele_de_la_Cit%C3%A9_and_the_Pont_Neuf,_14_July_2008.jpg",
+    "coverOnly": true
   },
   "walk": {
     "title": "From the islands to the Left Bank",
@@ -81,6 +86,41 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
         "source": "https://commons.wikimedia.org/wiki/File:The_western_sides_of_the_%C3%8Ele_de_la_Cit%C3%A9_and_the_Pont_Neuf,_14_July_2008.jpg"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Begin on the Seine with a small group of crossings",
+      "text": "On a first visit, pick a route that passes Île de la Cité and one of the adjacent banks. Looking across gives a stronger sense of the width of the river and the positions of important buildings than walking along just one busy quay. Find the public path that lets you see the island from the water’s edge and decide where you want to cross back. The UNESCO-listed banks bring multiple periods into one view. A short section walked in both directions can reveal much about this landscape without making a busy day depend on following the entire riverfront."
+    },
+    {
+      "id": "extended-2",
+      "title": "Place Notre-Dame in the space around it",
+      "text": "Take a view of Notre-Dame across the square or from a point on the river. The cathedral’s outline reads differently near the front than it does from another bank or bridge. Look up current visitor arrangements directly if you want to enter, including worship, reservation practices and access to any part of the building you particularly wish to see. Give enough time for the building to register before identifying smaller features in the sculpture or windows. Its place beside the Seine can help a visitor understand how a landmark of religious life became part of a geographically distinct public setting."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give the Sainte-Chapelle a timed visit of its own if needed",
+      "text": "The Sainte-Chapelle makes a focused stop for someone interested in stained glass and architecture. Confirm security and entry particulars and allow time for the queue or approach. Once inside, look at how the glass surrounds the upper space before you start identifying individual pictures. Light and the position of the viewer determine what is most visible, making an interior visit particularly valuable even when you have seen images before. The building belongs to a different kind of royal and religious setting from Notre-Dame. Give enough space between the two visits to let their distinct roles and sizes register."
+    },
+    {
+      "id": "extended-4",
+      "title": "Make one Louvre collection the point of a half-day",
+      "text": "The Louvre takes several kinds of visit, from the public view of its court and pyramid to specific places inside the museum. Choose one collection or a small number of works on view and confirm the route for the entrance you are using. Think about where an object was originally seen and what museum display allows you to observe about it. Retain time for the building as well if you are interested in its changing functions as fortress, palace and museum. A visit fixed around seeing a particular object should be checked for temporary gallery closures before shaping the whole day around it."
+    },
+    {
+      "id": "extended-5",
+      "title": "Cross to the Musée d’Orsay to compare the use of an older building",
+      "text": "The Musée d’Orsay occupies a former railway station. Look at how the building’s scale and interior volume remain visible in its present use as an art museum. It gives a way to relate transport history to the modern task of displaying a wide collection. If a group of paintings or sculptures is your priority, check current signage or the programme before visiting another museum on the same day. The Seine crossing beforehand makes it possible to understand where the building sat in the city’s travel network. A walk nearby afterwards can give the necessary break before another exhibition or long transfer."
+    },
+    {
+      "id": "extended-6",
+      "title": "Learn the city’s stories in the Marais",
+      "text": "A walk in the Marais offers a chance to consider another scale of street and house than the quays or shared entrances to big museums. Select an interior such as the Musée Carnavalet if you want a collection about the history of Paris itself. See which part is open and choose one subject that connects to what you have already seen, such as how streets or buildings have changed. A shorter walk can focus on a square and the different lanes that lead to it. Leave time for a meal so you can distinguish time spent in the neighbourhood from transit between the better known sites."
+    },
+    {
+      "id": "extended-7",
+      "title": "Let your next or previous journey determine the hotel",
+      "text": "A central room makes it easy to do a short river walk in the evening and return to an indoor visit the next morning. A room near a specific station may be better for an early departure if the exact route is practical. Check which airport or station is on your actual ticket. In two days, group Île de la Cité and part of the river on one day and choose a major collection with a different neighbourhood on the other. Arrange enough time for the journey between banks, and leave room to see the public settings around the sites that depend on reservations."
     }
   ],
   "explore": [
@@ -107,6 +147,42 @@
       "section": "walk",
       "label": "Compare a river-and-architecture itinerary with the Thames in London",
       "url": "/hotels/europe/gb/London.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Paris je t’aime · Paris landmarks",
+      "url": "https://parisjetaime.com/eng/article/Paris-10-must-sees-a992"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Paris je t’aime · Paris landmarks",
+      "url": "https://parisjetaime.com/eng/article/Paris-10-must-sees-a992"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Paris je t’aime · Paris landmarks",
+      "url": "https://parisjetaime.com/eng/article/Paris-10-must-sees-a992"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Paris je t’aime · Paris landmarks",
+      "url": "https://parisjetaime.com/eng/article/Paris-10-must-sees-a992"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Paris je t’aime · Paris landmarks",
+      "url": "https://parisjetaime.com/eng/article/Paris-10-must-sees-a992"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Paris je t’aime · Paris landmarks",
+      "url": "https://parisjetaime.com/eng/article/Paris-10-must-sees-a992"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Paris je t’aime · Paris landmarks",
+      "url": "https://parisjetaime.com/eng/article/Paris-10-must-sees-a992"
     }
-  ]
+  ],
+  "seoTitle": "Paris Travel Guide: Seine, Notre-Dame and the Historic Centre"
 }

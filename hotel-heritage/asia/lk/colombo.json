@@ -1,6 +1,6 @@
 {
   "city": "Colombo",
-  "summary": "Compare Colombo's seafront promenade with the streets around Fort and the history of Galle Face Hotel.",
+  "summary": "Explore Colombo Fort, Pettah, Beira Lake and Galle Face Green, then visit the National Museum and Independence Square.",
   "historyTitle": "The green between the port and the ocean",
   "history": [
     "Galle Face Green opens the old city to the sea. People gather on the promenade while the approaches to Fort lead into a denser network of civic and commercial buildings. The Galle Face Hotel stands where those two experiences can be joined in a day. Its name comes from the same green that is still a public part of Colombo’s life.",
@@ -31,10 +31,14 @@
     [
       "Galle Face Hotel · Hotel history",
       "https://gallefacehotel.com/history/"
+    ],
+    [
+      "Visit Sri Lanka · Colombo itinerary",
+      "https://visitsrilanka.asia/blog/colombo-day-trip"
     ]
   ],
   "focus": "Galle Face, Fort & Historic Waterfront Hotels",
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "colombo.jpg",
     "w": 1200,
@@ -44,7 +48,8 @@
     "author": "AKS.9955",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Galle_Face_Hotel,_Colombo.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Galle_Face_Hotel,_Colombo.JPG",
+    "coverOnly": true
   },
   "walk": {
     "title": "Walk the shoreline, then turn inland",
@@ -85,6 +90,41 @@
         "caption": "Old Parliament Building, Colombo",
         "alt": "Old Parliament Building, Colombo"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Read Fort and Pettah from a practical route",
+      "text": "Colombo Fort and Pettah give visitors a way to compare two parts of the centre close to transport, offices and everyday commerce. Choose a loop around known junctions and be prepared for traffic and activity along the narrower streets. A short route allows you to see where market businesses are grouped and how the forms of older buildings compare with more recent construction nearby. If arriving by train, check the route from the station to the particular market or site you want. A stop with time to look at one place is easier than trying to take in several places while also finding your way with luggage."
+    },
+    {
+      "id": "extended-2",
+      "title": "Give a Pettah market lane a subject",
+      "text": "Choose a kind of good or a particular stretch when you walk in Pettah. Looking at how goods are displayed, how quickly they change along a street and how people move them gives the market a shape. Ask before photographing someone who is working. Leave yourself a clear exit or meeting point if you are with a group. A short visit before a meal can give a better sense of the trading district than spending a long time navigating the busiest of the streets without a clear route. Take note of the contrast with the room for walking on Galle Face Green later in the day."
+    },
+    {
+      "id": "extended-3",
+      "title": "Spend some time beside the water at Galle Face",
+      "text": "Use Galle Face Green for a different view of Colombo. The open ground beside the sea is a place to understand how much the city’s street experience changes at the shore. Look back towards the buildings and then turn towards the water. Decide on an appropriate length of walk and a place to stop for food or a lift back from the area. The experience can depend on daylight, wind and time of day. A visit at a comfortable hour gives you freedom to sit and take in both directions rather than trying to use it as a corridor between scheduled indoor visits."
+    },
+    {
+      "id": "extended-4",
+      "title": "Follow the relationship between Gangaramaya and Beira Lake",
+      "text": "A visit to Gangaramaya and the setting at Seema Malaka introduces places beside Beira Lake with their own religious functions. Find the actual visitor entrance and follow current guidance, particularly around dress and photography. The lake gives the temple spaces another visual context from what can be seen at a roadside approach. Take time to look at the public surroundings rather than treating the sites as brief indoor stops on the way to another district. A view towards other buildings across the lake connects this place to Colombo’s broader street and waterside setting."
+    },
+    {
+      "id": "extended-5",
+      "title": "Set aside time for the National Museum",
+      "text": "The National Museum offers material that belongs to a countrywide history. Begin with one still-manageable subject, such as objects associated with government, religious life or everyday work. Read where a piece came from and how it was used before considering the differences between it and others from a later period. Spending time in a national collection can give wider context to the city’s position as a capital and port. Look up the day’s opening and arrange an approach separate from the other major neighbourhood visits. Leave room afterwards to discuss how the story differs from the version of Colombo seen at the market and shore."
+    },
+    {
+      "id": "extended-6",
+      "title": "Walk the approaches to Independence Square",
+      "text": "Independence Memorial Hall and its public setting give a place to consider Sri Lanka’s independence and how civic events are represented architecturally. Walk part of the approach before stopping at the building, so you can see how the open ground and ceremonial space work together. Check if any official activity changes access to the places you want to visit. The space is a practical comparison with the centre around Fort, where the older trade and civic buildings sit in a denser district. A visit can combine with a neighbourhood walk if you have time to return comfortably to your next appointment."
+    },
+    {
+      "id": "extended-7",
+      "title": "Match the hotel to your routes along the city",
+      "text": "A Fort-area room makes an early railway connection and another walk in Pettah easier. A waterfront address can suit time near Galle Face and evening visits in the surrounding district. Confirm the exact journey from the accommodation to the airport if you have a fixed flight. On a two-day visit, give Fort, the markets and coast enough of one day. Let the National Museum, Independence Square and Beira Lake form a separate outing if their actual locations work with your plans. Account for the time between districts so that travel does not take most of the hours you planned for collections and public walks."
     }
   ],
   "explore": [
@@ -107,6 +147,42 @@
       "section": "walk",
       "label": "Explore the port and waterfront history of Mumbai",
       "url": "/hotels/asia/in/Mumbai%2C%20Maharashtra.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Sri Lanka · Colombo itinerary",
+      "url": "https://visitsrilanka.asia/blog/colombo-day-trip"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Visit Sri Lanka · Colombo itinerary",
+      "url": "https://visitsrilanka.asia/blog/colombo-day-trip"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Visit Sri Lanka · Colombo itinerary",
+      "url": "https://visitsrilanka.asia/blog/colombo-day-trip"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Visit Sri Lanka · Colombo itinerary",
+      "url": "https://visitsrilanka.asia/blog/colombo-day-trip"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Visit Sri Lanka · Colombo itinerary",
+      "url": "https://visitsrilanka.asia/blog/colombo-day-trip"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Visit Sri Lanka · Colombo itinerary",
+      "url": "https://visitsrilanka.asia/blog/colombo-day-trip"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Visit Sri Lanka · Colombo itinerary",
+      "url": "https://visitsrilanka.asia/blog/colombo-day-trip"
     }
-  ]
+  ],
+  "seoTitle": "Colombo Travel Guide: Fort, Pettah and the Waterfront"
 }

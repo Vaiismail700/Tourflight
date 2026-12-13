@@ -1,7 +1,7 @@
 {
   "heading": "Oxford",
   "historyTitle": "The castle, colleges and wartime capital of Oxford",
-  "summary": "Walk Oxford’s Norman castle, medieval university streets and the civic and academic settings of the English Civil War.",
+  "summary": "Plan a route around Radcliffe Square, the Bodleian Libraries, Ashmolean, Covered Market and Botanic Garden.",
   "history": [
     "Walk Oxford’s Norman castle, medieval university streets and the civic and academic settings of the English Civil War."
   ],
@@ -58,6 +58,41 @@
         "alt": "The front of the Sheldonian Theatre",
         "caption": "The front of the Sheldonian Theatre"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Find the shape of the university in Radcliffe Square",
+      "text": "Begin in Radcliffe Square if your aim is to understand the relationship between Oxford’s colleges, university buildings and public streets. Take in the Radcliffe Camera from an open point and see how the buildings around it direct movement into other spaces. The square works as a way to orient libraries and colleges that have separate entrances with their own rules. Make a note of the places you can see from public ground before checking the opening arrangements for interiors. A short walking route around the square can give a substantial first view without assuming that the buildings belong to one institution with one ticket."
+    },
+    {
+      "id": "extended-2",
+      "title": "Distinguish the different Bodleian visitor sites",
+      "text": "The Bodleian Libraries have more than one location in central Oxford. Check where a library tour begins and which buildings are included before arriving at the time printed on the booking. The Weston Library has its own public offerings and may be a better fit if you want an exhibition instead of a tour of historic spaces. Consider what you most want to see of the library’s work. A reading room offers a view of the settings in which texts are used, while a public display can explain the condition and circulation of a small group of books. Give the part you choose enough time to have a purpose."
+    },
+    {
+      "id": "extended-3",
+      "title": "Look at college gates from the public streets",
+      "text": "Several colleges have public visitor information, but hours and routes vary. When a particular courtyard or chapel is a priority, look it up directly and expect changes around term, services or private events. Outside, you can see how gates address public streets and where the forms of the buildings change as you move from one college to another. Taking a longer circuit around this part of Oxford gives more context than treating university membership as something shared equally by every building in sight. Leave room for staff and students to enter and exit while looking at a gate or meeting a group."
+    },
+    {
+      "id": "extended-4",
+      "title": "Give the Ashmolean a specific purpose",
+      "text": "The Ashmolean Museum offers enough material to fill more than one visit. Choose a subject or collection before entering and spend time with a few objects. Read how the objects are dated and what is known about where they were made or used. This approach works well alongside the library visit because it makes two different forms of scholarship visible. A text can give evidence about the people who wrote and read it, while an object can bring the material traces of transactions and daily life into focus. Check what galleries are open before making a particular display the reason for your journey."
+    },
+    {
+      "id": "extended-5",
+      "title": "Add a market stop to the institutional walk",
+      "text": "The Covered Market is worth treating as part of the city’s working life rather than as a backdrop to college sightseeing. Give time to see how shops occupy indoor passages and where the entrances connect to the public streets. This is a practical place for a pause before another walking segment if the businesses you want are open. The route makes an interesting comparison with the passage from public streets into a college, because each place organises access for different needs. Confirm hours for a particular shop and leave the rest of the route flexible, especially if the market is busy."
+    },
+    {
+      "id": "extended-6",
+      "title": "Follow Castle and Botanic Garden as independent themes",
+      "text": "Oxford Castle and the Botanic Garden offer different ways of reading the city outside the main sequence of college and library buildings. The castle site links defence, imprisonment and later uses to a specific piece of land. The garden introduces a different institutional history through the collection and study of plants. Choose one for a shorter visit and give it time at a comfortable pace. Check the current visitor arrangements and route to avoid planning an indoor tour too close to your next appointment. Both visits work well as a second day when most of your first has been spent among books, museums and central streets."
+    },
+    {
+      "id": "extended-7",
+      "title": "Choose your stay around rail, a college or the museum district",
+      "text": "A room near the railway station helps for early transit and can make the castle area a convenient first stop. A central address reduces repeated journeys if you have tours, museums and evening plans near the university. Check the route between the actual address and the place you expect to return from late. With two days, keep Radcliffe Square and a library or college visit on one day, then give the Ashmolean, castle or garden a separate block on the other. This lets you see the scale of the university and the wider city without hinging the trip on one interior."
     }
   ],
   "editorialLinks": [
@@ -95,6 +130,41 @@
       "section": "walk",
       "label": "Royal government and public life in London",
       "url": "/hotels/europe/gb/London.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "University of Oxford · Gardens, libraries and museums",
+      "url": "https://glam.web.ox.ac.uk/opening-times"
+    },
+    {
+      "section": "chapter-4",
+      "label": "University of Oxford · Gardens, libraries and museums",
+      "url": "https://glam.web.ox.ac.uk/opening-times"
+    },
+    {
+      "section": "chapter-5",
+      "label": "University of Oxford · Gardens, libraries and museums",
+      "url": "https://glam.web.ox.ac.uk/opening-times"
+    },
+    {
+      "section": "chapter-6",
+      "label": "University of Oxford · Gardens, libraries and museums",
+      "url": "https://glam.web.ox.ac.uk/opening-times"
+    },
+    {
+      "section": "chapter-7",
+      "label": "University of Oxford · Gardens, libraries and museums",
+      "url": "https://glam.web.ox.ac.uk/opening-times"
+    },
+    {
+      "section": "chapter-8",
+      "label": "University of Oxford · Gardens, libraries and museums",
+      "url": "https://glam.web.ox.ac.uk/opening-times"
+    },
+    {
+      "section": "chapter-9",
+      "label": "University of Oxford · Gardens, libraries and museums",
+      "url": "https://glam.web.ox.ac.uk/opening-times"
     }
   ],
   "sources": [
@@ -113,9 +183,13 @@
     [
       "University of Oxford · The Sheldonian Theatre",
       "https://www.sheldonian.ox.ac.uk/building-history"
+    ],
+    [
+      "University of Oxford · Gardens, libraries and museums",
+      "https://glam.web.ox.ac.uk/opening-times"
     ]
   ],
-  "revised": "2026-12-07",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Planning a historical visit",
@@ -125,7 +199,7 @@
     "title": "Choosing where to stay",
     "text": "Compare a central room with rail or coach access if you plan day trips."
   },
-  "seoTitle": "Oxford history and travel guide",
+  "seoTitle": "Oxford Travel Guide: Bodleian, Colleges and City Museums",
   "city": "Oxford",
   "focus": "The castle, colleges and wartime capital of Oxford",
   "photo": {

@@ -1,7 +1,7 @@
 {
   "heading": "Tomar",
   "historyTitle": "The Templar stronghold and the changing Convent of Christ",
-  "summary": "Explore the castle above Tomar, the round Charola and the Manueline and Renaissance additions of later centuries.",
+  "summary": "See Tomar’s Templar castle and Convent of Christ, then visit the historic synagogue, Nabão river and Pegões aqueduct.",
   "history": [
     "Explore the castle above Tomar, the round Charola and the Manueline and Renaissance additions of later centuries."
   ],
@@ -56,6 +56,41 @@
         "alt": "The chapter house at the Convent of Christ",
         "caption": "The chapter house at the Convent of Christ"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "See the hilltop complex from the streets below",
+      "text": "Start in Tomar itself and look up towards the Castle and Convent of Christ before arranging the uphill part of the day. The castle and convent occupy the high ground in a way that helps explain the relationship between the older town and a fortified headquarters. Plan how you will reach the entrance and how you will return if there is a steep climb or a long outdoor wait. A visit with time to consider the relationship between the two elevations shows more of Tomar than an arrival directly at the upper gate followed by an immediate departure."
+    },
+    {
+      "id": "extended-2",
+      "title": "Read the Charola within the earlier Templar complex",
+      "text": "At the Convent of Christ, allow time for the Charola, the round religious building at the core of the Templar complex. Look at its interior arrangement from the visitor area. The visual relationship between the centre and surrounding spaces has a clear effect on where your attention goes. Then use the interpretation to follow how the building was altered and decorated over time. The surrounding convent rooms belong to various periods. Entering them after seeing the earlier structure makes it easier to understand how successive institutions made use of a place that was already historically important."
+    },
+    {
+      "id": "extended-3",
+      "title": "Compare the Manueline window and the quieter cloisters",
+      "text": "Use the exterior visitor positions to locate the Manueline window and see how much of its decoration can be understood at a distance. This concentrated display gives you a useful contrast with the scale of some of the less ornate passages and cloisters. A walk around one of the courtyards lets you see how sightlines and repeated arches affect the way people move along the sides. Verify which outdoor routes and rooms are available when you visit. If you only have time for a short circuit, give yourself a few minutes to identify which main periods and functions are represented along it."
+    },
+    {
+      "id": "extended-4",
+      "title": "Start a second route at Praça da República",
+      "text": "Return to the lower centre and begin at Praça da República, with the church of São João Baptista as a landmark on the square. Walk along one of the routes towards the Nabão and see how the building sizes and street activities differ from the convent enclosure. The square and river are useful points around which to group a morning or evening in town. Each offers space to stop without making the whole trip depend on the time you were admitted at the hilltop. A slower route helps when you want to see which religious and public buildings occupy the same streets without assuming they were all built for one institution."
+    },
+    {
+      "id": "extended-5",
+      "title": "Give the synagogue a named place in the itinerary",
+      "text": "Tomar’s historic synagogue can be visited as a separate subject within the lower town. Check public access and give time to the interpretation of the building and community. A room devoted to worship and a smaller street setting give a view distinct from the grander Templar and convent history on the hill. Find out what information can be seen about the site itself and what is presented through later objects or texts. Returning to the square or river afterwards gives the museum encounter a connection to the larger town. The itinerary should allow you to give this part of the city focused time."
+    },
+    {
+      "id": "extended-6",
+      "title": "Find out what the aqueduct supplied",
+      "text": "The Pegões aqueduct brought water from springs outside Tomar to the Convent of Christ. The municipality describes a route of about six kilometres. An outing can focus on a public stretch from which the supporting structure and surrounding ground can be seen together. Consider how carrying a continuous supply required a route through terrain with different levels, and how that system supported life at the settlement it served. Confirm which routes are practical and accessible before leaving town. You need not trace the whole aqueduct to make the connection with the destination at the convent."
+    },
+    {
+      "id": "extended-7",
+      "title": "Pick a base for the town and the height of the Convent",
+      "text": "A room near the lower square gives good access to the river walk and local restaurants. Work out the separate approach to the Convent of Christ if the hill matters to how you will travel. If you arrive by train, check the exact route from the station to the hotel and back. A full first day can take in the hilltop and a relaxed return to the centre. On a second day, spend more time at the synagogue, on the Nabão or at the aqueduct. Confirm individual access arrangements before deciding which of the shorter stops must come first."
     }
   ],
   "editorialLinks": [
@@ -83,6 +118,41 @@
       "section": "walk",
       "label": "Read another city’s reuse of a historic institutional complex",
       "url": "/hotels/europe/pt/Coimbra.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Tomar Tourism · Pegões Aqueduct",
+      "url": "https://turismo.cm-tomar.pt/en/poi/pegoes-altos-aqueduct"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Tomar Tourism · Pegões Aqueduct",
+      "url": "https://turismo.cm-tomar.pt/en/poi/pegoes-altos-aqueduct"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Tomar Tourism · Pegões Aqueduct",
+      "url": "https://turismo.cm-tomar.pt/en/poi/pegoes-altos-aqueduct"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Tomar Tourism · Pegões Aqueduct",
+      "url": "https://turismo.cm-tomar.pt/en/poi/pegoes-altos-aqueduct"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Tomar Tourism · Pegões Aqueduct",
+      "url": "https://turismo.cm-tomar.pt/en/poi/pegoes-altos-aqueduct"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Tomar Tourism · Pegões Aqueduct",
+      "url": "https://turismo.cm-tomar.pt/en/poi/pegoes-altos-aqueduct"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Tomar Tourism · Pegões Aqueduct",
+      "url": "https://turismo.cm-tomar.pt/en/poi/pegoes-altos-aqueduct"
     }
   ],
   "sources": [
@@ -93,9 +163,13 @@
     [
       "UNESCO · Convent of Christ in Tomar",
       "https://whc.unesco.org/en/list/265/"
+    ],
+    [
+      "Tomar Tourism · Pegões Aqueduct",
+      "https://turismo.cm-tomar.pt/en/poi/pegoes-altos-aqueduct"
     ]
   ],
-  "revised": "2026-12-07",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Planning a historical visit",
@@ -105,7 +179,7 @@
     "title": "Choosing where to stay",
     "text": "Check the climb from accommodation near the Nabão or choose a route with vehicle access to the entrance."
   },
-  "seoTitle": "Tomar history and travel guide",
+  "seoTitle": "Tomar Travel Guide: Convent of Christ, Old Town and Aqueduct",
   "city": "Tomar",
   "focus": "The Templar stronghold and the changing Convent of Christ",
   "photo": {
@@ -117,6 +191,7 @@
     "source": "https://commons.wikimedia.org/wiki/File:Tomar_Castelo_0244.jpg",
     "file": "history-tomar-0.jpg",
     "alt": "The Templar castle at Tomar",
-    "caption": "The Templar castle at Tomar"
+    "caption": "The Templar castle at Tomar",
+    "coverOnly": true
   }
 }

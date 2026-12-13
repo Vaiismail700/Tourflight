@@ -1,7 +1,7 @@
 {
   "heading": "Trieste",
   "historyTitle": "A Roman hill, a Habsburg port and a contested border",
-  "summary": "Follow Trieste from Roman Tergeste to the Adriatic free port and the political changes of the twentieth century.",
+  "summary": "Explore Roman Trieste, the Habsburg port, the Canal Grande, the city’s cafés and Miramare Castle.",
   "history": [
     "Follow Trieste from Roman Tergeste to the Adriatic free port and the political changes of the twentieth century."
   ],
@@ -58,6 +58,41 @@
         "alt": "Miramare Castle beside the Gulf of Trieste",
         "caption": "Miramare Castle beside the Gulf of Trieste"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Give Piazza Unità d’Italia time from the Molo Audace",
+      "text": "Stand first inside the square and see how its buildings open towards the water. Then walk out along the Molo Audace if conditions permit and look back. This reversal helps show how Trieste acquired a civic face oriented towards the Gulf. The waterfront stands at the end of the main composition instead of a road or gate to an inland quarter. During a busy day, take a position where you can look without blocking the people who regularly pass through the square. The light, wind and public activity can change the feel of this walk quickly, so make it a self-contained first stop rather than a strict appointment."
+    },
+    {
+      "id": "extended-2",
+      "title": "Find the old routes from the waterfront to San Giusto",
+      "text": "After seeing the open square, choose an uphill route towards San Giusto. Follow public streets and stop at changes in level to see what portion of the gulf remains visible. On the way, the relationship between a port town and its higher ground becomes easier to understand. Check access to the cathedral or castle before using either as a fixed point in the day. The Roman theatre at a lower level and the remains on the hill provide different contexts for interpreting Tergeste. Give each viewpoint enough time to see how the modern streets sit around it."
+    },
+    {
+      "id": "extended-3",
+      "title": "Follow the Canal Grande into the trading city",
+      "text": "The Canal Grande in Borgo Teresiano provides a different version of the harbour story. Look along it from the public crossings and pay attention to how the space between the buildings changes as you move inland. A short route from the open waterfront to the canal places different kinds of movement in the same part of the city. Coffeehouses and commercial buildings can be seen in relation to those routes. Before adding more stops, decide whether your main interest is architecture, port history or time in a district whose buildings are still used for daily business."
+    },
+    {
+      "id": "extended-4",
+      "title": "Spend an unhurried interval in a historic café",
+      "text": "Trieste’s cafés give a way to consider the city’s trading connections and later cultural reputation indoors. Caffè Tommaseo is near the waterfront, while other cafés take a visitor farther into the old streets. Pick one according to the neighbourhood you are already visiting. The importance of the stop is the time it gives you to notice the room, how people use it and the way coffee is ordered and served. Check opening arrangements if you are planning a particular venue. An unhurried visit can also provide a useful break between the wind at the waterfront and the climb toward San Giusto."
+    },
+    {
+      "id": "extended-5",
+      "title": "Read the Revoltella or the Risiera as a separate visit",
+      "text": "Give the Revoltella Museum its own time if you want an art collection and a perspective on urban collecting. The Risiera di San Sabba, a former rice mill used by the Nazis as a detention and killing site, calls for a different kind of visit. Make time there for the historical interpretation and avoid treating the site as an additional stop on a short list of architectural sights. These places address different eras and purposes. Check the public information attached to the one you are planning to see and account separately for the journey to it from the waterfront."
+    },
+    {
+      "id": "extended-6",
+      "title": "Follow the Gulf to Miramare with time for the park",
+      "text": "Miramare benefits from an independent half-day or longer, especially if you hope to see both the castle and grounds. Find out which form of entry applies to the interior and what the conditions are for public access outdoors. Approaching the building through its setting gives a better view of the relationship between the residence, the sea and the landscape surrounding it. The location is a complement to the central waterfront. The city square provides a public face on the harbour; Miramare gives a different account of life on the Gulf from the perspective of a residence and its gardens."
+    },
+    {
+      "id": "extended-7",
+      "title": "Arrange your stay around the slopes or the railway",
+      "text": "A hotel near the station can simplify an early departure and can work for a visit focused on the lower city. A room near Piazza Unità makes it easier to see the waterfront at different times. San Giusto involves a climb, so check the exact approach if avoiding steep walking is a priority. With two days, put the city’s squares, canal and the hill on one day and save another for Miramare or for a substantial museum visit. If trains, buses or a timed entry determine the order, let the nearest accessible stop guide the choice of hotel rather than relying on the district name alone."
     }
   ],
   "editorialLinks": [
@@ -90,6 +125,41 @@
       "section": "walk",
       "label": "Read the history of Adriatic Venice",
       "url": "/hotels/europe/it/Venice.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Italia.it · Piazza Unità d’Italia",
+      "url": "https://www.italia.it/en/friuli-venezia-giulia/trieste/piazza-unita-d-italia"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Italia.it · Piazza Unità d’Italia",
+      "url": "https://www.italia.it/en/friuli-venezia-giulia/trieste/piazza-unita-d-italia"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Italia.it · Piazza Unità d’Italia",
+      "url": "https://www.italia.it/en/friuli-venezia-giulia/trieste/piazza-unita-d-italia"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Italia.it · Piazza Unità d’Italia",
+      "url": "https://www.italia.it/en/friuli-venezia-giulia/trieste/piazza-unita-d-italia"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Italia.it · Piazza Unità d’Italia",
+      "url": "https://www.italia.it/en/friuli-venezia-giulia/trieste/piazza-unita-d-italia"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Italia.it · Piazza Unità d’Italia",
+      "url": "https://www.italia.it/en/friuli-venezia-giulia/trieste/piazza-unita-d-italia"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Italia.it · Piazza Unità d’Italia",
+      "url": "https://www.italia.it/en/friuli-venezia-giulia/trieste/piazza-unita-d-italia"
     }
   ],
   "sources": [
@@ -104,9 +174,13 @@
     [
       "Italian Ministry of Culture · Risiera di San Sabba museum",
       "https://cultura.gov.it/luogo/civico-museo-della-risiera-di-san-sabba-monumento-nazionale"
+    ],
+    [
+      "Italia.it · Piazza Unità d’Italia",
+      "https://www.italia.it/en/friuli-venezia-giulia/trieste/piazza-unita-d-italia"
     ]
   ],
-  "revised": "2026-12-07",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Planning a historical visit",
@@ -116,7 +190,7 @@
     "title": "Choosing where to stay",
     "text": "Compare rail and bus approaches when choosing a base."
   },
-  "seoTitle": "Trieste history and travel guide",
+  "seoTitle": "Trieste Travel Guide: San Giusto, the Waterfront and Miramare",
   "city": "Trieste",
   "focus": "A Roman hill, a Habsburg port and a contested border",
   "photo": {

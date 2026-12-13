@@ -1,7 +1,7 @@
 {
   "heading": "Rouen",
   "historyTitle": "A Seine port, a civic clock and the memory of Joan of Arc",
-  "summary": "Walk Rouen’s cathedral quarter, the Gros-Horloge and the Old Market, where trade, public time and political memory meet.",
+  "summary": "Walk through Rouen’s cathedral streets, see the Gros-Horloge and Saint-Maclou, and explore Joan of Arc’s history before following the Seine.",
   "history": [
     "Walk Rouen’s cathedral quarter, the Gros-Horloge and the Old Market, where trade, public time and political memory meet."
   ],
@@ -56,6 +56,41 @@
         "alt": "Plaque commemorating Joan of Arc at the Old Market",
         "caption": "Plaque commemorating Joan of Arc at the Old Market"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Read the cathedral frontage from the square",
+      "text": "Start opposite Notre-Dame Cathedral and allow the depth of the front to become apparent as you move nearer. Rouen’s cathedral occupies much more ground than the first view of its doorway suggests. Follow a public stretch around one side before entering so that you have a better sense of the shape and fabric of the building. Its historical layers include damage and rebuilding, and moving around the exterior gives a visitor a way to see that churches are rarely made in one campaign. Check the arrangements for worship and visits before choosing a time. A few minutes outdoors can be the basis of a serious visit even when access changes."
+    },
+    {
+      "id": "extended-2",
+      "title": "Watch the Gros-Horloge in the setting of its street",
+      "text": "The great clock is set across a street that is itself a major pedestrian route. Begin at a distance so that you can see the arch as a connection between buildings and as an entrance into a named part of town. Then look at the face and its decorations when there is space to stop. The views in the two directions differ because the architecture addresses people moving along the street. If you want to visit the clock’s interior, check the entry arrangements and whether the stairs suit your group. The public street gives an independent way to see why the clock was placed where it could be read."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give Joan of Arc’s history a visit based on evidence",
+      "text": "At the Historial Jeanne d’Arc, look for the documents and recorded testimony that make it possible to consider the trials and what was subsequently reported about them. The buildings around the cathedral and the Place du Vieux-Marché belong to different places in the historical itinerary. Use the museum to orient the events before making the walk. Make the square a public stop where you can consider how later architecture and the site’s association with her death have become part of local memory. This is a story best visited with enough time to see how a claim is supported rather than relying on the most memorable image of Joan."
+    },
+    {
+      "id": "extended-4",
+      "title": "See Saint-Maclou at two scales",
+      "text": "The church of Saint-Maclou occupies a setting in which small streets can affect how quickly the sculpture and fronts come into view. Stand where you can see the open ground in front of the church before turning into adjacent streets. The Aître Saint-Maclou is a separate visit, with the arrangement of its courtyard providing a way to consider the history of burial and public health. Check the interpretation and access before setting the day’s opening around it. The size of the courtyard and the close fronts outside it are useful complements to the wide views at the cathedral precinct."
+    },
+    {
+      "id": "extended-5",
+      "title": "Give the Fine Arts Museum an independent appointment",
+      "text": "The Musée des Beaux-Arts gives you access to a longer history of making and collecting than one church or public square can present. Select a subject such as urban landscapes if you are interested in how painting changes the appearance of the built city. A collection visit can give you time to compare a few objects closely. Verify what is on display if a particular work is your main reason for going. The museum pairs with a short walk in good weather or can anchor much of a wet day without losing the chance to see a few of the nearby public places."
+    },
+    {
+      "id": "extended-6",
+      "title": "Return to the Seine before finishing the day",
+      "text": "A short waterfront walk is useful once you have seen several of the older streets. The Seine gives the city a broader view and a record of its relationship with shipping and industry. Pick a section of public path that fits your trip to the next stop and look back into the city for an idea of how the central routes meet the river. Stay near the old centre if evening walks among the churches and squares matter most. For an early train, consider the exact approach from the hotel to Rouen Rive Droite. Give one day to the Cathedral, clock and Joan of Arc sites, then reserve time for the river and museum on another."
+    },
+    {
+      "id": "extended-7",
+      "title": "Allow time around the Place du Vieux-Marché",
+      "text": "The church of Sainte-Jeanne-d’Arc gives the Place du Vieux-Marché a modern building that occupies a site of older civic memory. Look at the form of the church against the streets around the square, then decide whether to go inside or to continue on to the Seine. Ask what is known about the location of the events commemorated here and what belongs to much later commemoration. Read the location alongside the historical exhibition rather than expecting the current building to show the square as it was during Joan’s lifetime."
     }
   ],
   "editorialLinks": [
@@ -88,6 +123,41 @@
       "section": "walk",
       "label": "Read how Lyon grew at two rivers",
       "url": "/hotels/europe/fr/Lyon.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Rouen Tourism · City monuments and museums",
+      "url": "https://www.visiterouen.com/app/uploads/rouen/2026/05/RT-magazine-N8_compressed.pdf"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Rouen Tourism · City monuments and museums",
+      "url": "https://www.visiterouen.com/app/uploads/rouen/2026/05/RT-magazine-N8_compressed.pdf"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Rouen Tourism · City monuments and museums",
+      "url": "https://www.visiterouen.com/app/uploads/rouen/2026/05/RT-magazine-N8_compressed.pdf"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Rouen Tourism · City monuments and museums",
+      "url": "https://www.visiterouen.com/app/uploads/rouen/2026/05/RT-magazine-N8_compressed.pdf"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Rouen Tourism · City monuments and museums",
+      "url": "https://www.visiterouen.com/app/uploads/rouen/2026/05/RT-magazine-N8_compressed.pdf"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Rouen Tourism · City monuments and museums",
+      "url": "https://www.visiterouen.com/app/uploads/rouen/2026/05/RT-magazine-N8_compressed.pdf"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Rouen Tourism · City monuments and museums",
+      "url": "https://www.visiterouen.com/app/uploads/rouen/2026/05/RT-magazine-N8_compressed.pdf"
     }
   ],
   "sources": [
@@ -106,9 +176,13 @@
     [
       "Rouen Tourism · The city’s stained glass heritage",
       "https://www.visiterouen.com/patrimoines/art/fer-aux-vitraux/"
+    ],
+    [
+      "Rouen Tourism · City monuments and museums",
+      "https://www.visiterouen.com/app/uploads/rouen/2026/05/RT-magazine-N8_compressed.pdf"
     ]
   ],
-  "revised": "2026-12-07",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Planning a historical visit",
@@ -118,7 +192,7 @@
     "title": "Choosing where to stay",
     "text": "Choose accommodation in the old centre for short walks, or near the railway station if making day trips."
   },
-  "seoTitle": "Rouen history and travel guide",
+  "seoTitle": "Rouen Travel Guide: Cathedral, Gros-Horloge and Joan of Arc",
   "city": "Rouen",
   "focus": "A Seine port, a civic clock and the memory of Joan of Arc",
   "photo": {
@@ -130,6 +204,7 @@
     "source": "https://commons.wikimedia.org/wiki/File:Rouen_Cathedral_as_seen_from_Gros_Horloge_140215_4.jpg",
     "file": "history-rouen-0.jpg",
     "alt": "Rouen Cathedral seen from the clock tower",
-    "caption": "Rouen Cathedral seen from the clock tower"
+    "caption": "Rouen Cathedral seen from the clock tower",
+    "coverOnly": true
   }
 }

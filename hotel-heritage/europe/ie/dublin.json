@@ -1,6 +1,6 @@
 {
   "city": "Dublin",
-  "summary": "See how Dublin’s historic centre grew from the castle and river into Georgian streets, with a hotel tied to the creation of the Irish Free State.",
+  "summary": "Visit Dublin Castle and Trinity College, walk the Liffey and plan a separate visit to Kilmainham Gaol or a city museum.",
   "focus": "Dublin Castle, Georgian Squares & The Shelbourne",
   "historyTitle": "A city between a fortified site and civic squares",
   "history": [
@@ -36,6 +36,41 @@
         "caption": "St Stephen's Green",
         "alt": "St Stephen's Green"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Start with Dublin Castle as a civic site",
+      "text": "Approach Dublin Castle from the centre and take time to see how its courtyards relate to the streets around them. The complex has served different kinds of administration and ceremony, so use the public interpretation to distinguish the development of its buildings. Give the site a specific purpose in your visit rather than treating it as a gate to pass through on the way to another place. Check which parts of a State Apartments visit need a ticket or tour. A look at the courtyards can still give a clear introduction to its position within Dublin when your main indoor appointment is later in the day."
+    },
+    {
+      "id": "extended-2",
+      "title": "Allow time for the Chester Beatty as a separate museum",
+      "text": "The Chester Beatty is in the Castle precinct, but its exhibitions and collections are a visit in their own right. Check the programme and select a theme such as the history of books or the ways texts are decorated. Look at the material and purpose of one object before comparing it with material from a different region. A museum concerned with cultures from around the world gives a different scale of history from the administrative rooms next door. Pairing the two places can work well if you allocate time to the displays rather than expecting both experiences to use the same admission route or take the same time."
+    },
+    {
+      "id": "extended-3",
+      "title": "Check which Trinity College visit you want to make",
+      "text": "At Trinity College, consider how the public approaches change once you enter the main squares. The Book of Kells experience and the historic library have specific visitor arrangements, so verify what can be seen on the date you want rather than relying on an older picture of the Long Room. Give time to consider the book as an object produced for a purpose, with a script, decoration and history of use. The walk through the college gives its own view of an institution and its architecture. Allow room for students and staff using the same places for work and teaching."
+    },
+    {
+      "id": "extended-4",
+      "title": "Use the Liffey as a route rather than a boundary",
+      "text": "Take a short walk along the river with a bridge you know you will use to cross. Check which side the next site occupies so you can see part of both banks without making unnecessary journeys. The city’s quays give a connection between the older centre and later Docklands, where routes concerned with work and travel have changed. A public view of the river offers another scale after close courtyards and book displays. Save time to look back from the other side if the first walk is focused on identifying a few approaches or buildings rather than on covering the whole waterfront."
+    },
+    {
+      "id": "extended-5",
+      "title": "Give Kilmainham Gaol a dedicated appointment",
+      "text": "If you decide to visit Kilmainham Gaol, make a firm plan based on its official information and establish the travel time from wherever you are staying. The site’s connections with imprisonment, rebellion and political change need time with the interpretation. Think about the physical organisation of confinement and the way later memory of particular events shapes public understanding of the place. Avoid reducing the trip to a quick addition to a day already organised around two timed city-centre visits. Put the gaol on a separate itinerary with room for a transfer and a break afterwards."
+    },
+    {
+      "id": "extended-6",
+      "title": "Let a gallery or emigration museum make a different day",
+      "text": "The National Gallery and EPIC The Irish Emigration Museum are different destinations, so decide which subject you want to give a substantial part of the day. Follow a handful of objects, images or personal records with a clear purpose instead of trying to tie all of Ireland’s art or movement abroad into one visit. If the weather changes, a museum can anchor a day with shorter outdoor intervals. Check the address and actual opening before choosing the river or central square that can accompany it. A meal near the part of the city you are already in will often work better than another transfer immediately afterwards."
+    },
+    {
+      "id": "extended-7",
+      "title": "Choose a hotel around walking and onward journeys",
+      "text": "A room near the older centre suits repeat visits around the Castle, Trinity or independent music and dining plans. An address elsewhere may help with a railway departure or a collection on the far side of town. Confirm which station you need and the actual journey to the airport if you have a flight. Two days can allow one for the Castle, Trinity and the Liffey and another for the gaol or a selected museum. The city’s public spaces and historical buildings are easier to appreciate when a fixed entry does not leave the walks between them as leftover time."
     }
   ],
   "walk": {
@@ -72,9 +107,13 @@
     [
       "Visit Dublin · Georgian townhouses near the Green",
       "https://www.visitdublin.com//accommodation/the-merrion"
+    ],
+    [
+      "Tourism Ireland · Dublin itinerary",
+      "https://www.ireland.com/en/plan-your-trip/trip-ideas/24-hours-in-dublin/"
     ]
   ],
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "dublin.jpg",
     "w": 1200,
@@ -84,7 +123,8 @@
     "author": "J.-H. Janßen",
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:The_Dubhlinn_Gardens_Dublin_Castle_01.JPG",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "coverOnly": true
   },
   "explore": [
     [
@@ -106,6 +146,42 @@
       "section": "stay",
       "label": "Compare another Georgian city walk in Edinburgh",
       "url": "/hotels/europe/gb/Edinburgh.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Tourism Ireland · Dublin itinerary",
+      "url": "https://www.ireland.com/en/plan-your-trip/trip-ideas/24-hours-in-dublin/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Tourism Ireland · Dublin itinerary",
+      "url": "https://www.ireland.com/en/plan-your-trip/trip-ideas/24-hours-in-dublin/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Tourism Ireland · Dublin itinerary",
+      "url": "https://www.ireland.com/en/plan-your-trip/trip-ideas/24-hours-in-dublin/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Tourism Ireland · Dublin itinerary",
+      "url": "https://www.ireland.com/en/plan-your-trip/trip-ideas/24-hours-in-dublin/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Tourism Ireland · Dublin itinerary",
+      "url": "https://www.ireland.com/en/plan-your-trip/trip-ideas/24-hours-in-dublin/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Tourism Ireland · Dublin itinerary",
+      "url": "https://www.ireland.com/en/plan-your-trip/trip-ideas/24-hours-in-dublin/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Tourism Ireland · Dublin itinerary",
+      "url": "https://www.ireland.com/en/plan-your-trip/trip-ideas/24-hours-in-dublin/"
     }
-  ]
+  ],
+  "seoTitle": "Dublin Travel Guide: Castle, Trinity College and the Liffey"
 }

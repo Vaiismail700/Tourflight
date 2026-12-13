@@ -1,6 +1,6 @@
 {
   "city": "Hong Kong",
-  "summary": "Visit Tsim Sha Tsui and take the Star Ferry toward Central, following a route that helps explain the Peninsula's location.",
+  "summary": "Plan walks through Central, Kowloon and the waterfront, and use ferries and rail to link historic sites, markets and places to eat.",
   "historyTitle": "The hotel at the end of the railway",
   "history": [
     "The Clock Tower in Tsim Sha Tsui survives from the former railway terminus. Near it, ferry and sea journeys joined land travel, helping explain why the Peninsula stands where it does. The location is still legible from the harbour. Look back toward the Kowloon waterfront from the Star Ferry and the old geography of arrival becomes easier to picture.",
@@ -35,10 +35,14 @@
     [
       "Clock Tower",
       "https://www.discoverhongkong.com/eng/place-to-go/travel.guide-clock-tower.html"
+    ],
+    [
+      "Hong Kong Tourism Board · Getting around",
+      "https://www.discoverhongkong.com/eng/travel-guide/traveller-essentials/getting-around.html"
     ]
   ],
   "focus": "Tsim Sha Tsui, the Star Ferry & The Peninsula",
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "hong-kong.jpg",
     "w": 1140,
@@ -48,7 +52,8 @@
     "author": "Exploringlife",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:The_Peninsula_Hong_Kong_(full_view).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:The_Peninsula_Hong_Kong_(full_view).jpg",
+    "coverOnly": true
   },
   "walk": {
     "title": "A waterfront walk and a harbour crossing",
@@ -88,6 +93,41 @@
         "caption": "The Star Ferry pier at Tsim Sha Tsui with Wan Chai across the harbour",
         "alt": "The Star Ferry pier at Tsim Sha Tsui with Wan Chai across the harbour"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Begin with the ferry as a view of Victoria Harbour",
+      "text": "Use a Star Ferry crossing when it fits your transport plan and check the actual piers and services currently running. The short journey helps place the Hong Kong Island waterfront in relation to Kowloon. Give enough time on either side to see how land connections meet the ferry piers. A harbour view from a public promenade has a different scale from seeing a group of towers at street level. It also helps explain why visitors can be quite near a well-known landmark while the route still requires a crossing. Choose a part of the shoreline you can return to after an indoor visit."
+    },
+    {
+      "id": "extended-2",
+      "title": "Read Central from the public streets and Tai Kwun",
+      "text": "In Central, choose a route with room to pause where the slope or use of the street changes. Tai Kwun gives a chance to consider how the former Central Police Station compound was adapted for cultural use. Check the specific exhibitions and public areas when planning your visit. The older spaces and present activities can tell distinct stories within the same complex. Give the site time for both an exterior and an interior if something in the programme interests you. The trip adds a more intimate architectural scale to a walk that may otherwise centre on the harbour and large commercial buildings."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give the markets or Man Mo Temple a clear destination",
+      "text": "A shorter walk around selected streets on Hong Kong Island can follow markets, craft businesses or a named place of worship. Look up Man Mo Temple separately if it is in your plans and confirm appropriate visitor conduct. Give attention to the way a small religious space fits into closely arranged streets and changes in height. A quiet interior moment can be paired with a short stretch among shops without making several significant changes of district. Decide where you want to get a meal or return to a public transport stop rather than using the busiest part of the street as the only point for orientation."
+    },
+    {
+      "id": "extended-4",
+      "title": "Choose a West Kowloon cultural visit",
+      "text": "The West Kowloon Cultural District presents a modern waterfront setting with institutions such as M+ and the Hong Kong Palace Museum. Choose one collection and verify the specific address, hours and route from where you arrive. If an exhibition is your main appointment, allow time to see the public waterfront before or afterwards. Looking across the harbour puts the cultural district into the city’s wider geography. A visit organised around a single collection can provide more depth than combining several large interiors. Save a harbour crossing or another district for a different part of the visit when you have time to look beyond an entrance."
+    },
+    {
+      "id": "extended-5",
+      "title": "Decide what you want from a Peak visit",
+      "text": "A trip to the Peak is useful for locating major islands, neighbourhoods and waterways from above. Check the transport and visibility first and identify the particular public path or viewing area you want. Work out how to return before an evening or railway appointment. On the ground, the slopes of the city can make a street seem more distant than you expect. The wider view helps make this change of terrain understandable. If the higher route does not work for your group, a public shore walk on the opposite side of the harbour can still give a useful view of the scale of Hong Kong Island."
+    },
+    {
+      "id": "extended-6",
+      "title": "Select a stay around cross-harbour journeys",
+      "text": "A Central address can make Island-side walks and ferry departures convenient, while a Kowloon room may suit the waterfront and museums you will visit repeatedly. Compare the precise route with luggage and at the hours you are likely to use it. Plan the journey to the airport separately. One day can link the lower streets of Central, a selected historical site and ferry. Another can give West Kowloon or the Peak time in its own right. Adjust the choices around weather and the access needs of your group, so that transport connects the visit rather than using the time you set aside for its main subject."
+    },
+    {
+      "id": "extended-7",
+      "title": "Turn the harbour crossing into a map",
+      "text": "Pick a viewing position before and after crossing Victoria Harbour. Compare the elevations behind the buildings on each shore and locate the ferries among other kinds of traffic on the water. A centre-to-centre trip can then serve as a link between two walking routes. Check the destination pier before boarding and note which exit serves your next stop. Some visitors will get more time for the waterfront by choosing a direct return by rail and leaving a different boat trip for another day."
     }
   ],
   "explore": [
@@ -110,6 +150,42 @@
       "section": "stay",
       "label": "Explore Singapore’s port-era hotels and civic buildings",
       "url": "/hotels/asia/sg/Singapore.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Hong Kong Tourism Board · Getting around",
+      "url": "https://www.discoverhongkong.com/eng/travel-guide/traveller-essentials/getting-around.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Hong Kong Tourism Board · Getting around",
+      "url": "https://www.discoverhongkong.com/eng/travel-guide/traveller-essentials/getting-around.html"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Hong Kong Tourism Board · Getting around",
+      "url": "https://www.discoverhongkong.com/eng/travel-guide/traveller-essentials/getting-around.html"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Hong Kong Tourism Board · Getting around",
+      "url": "https://www.discoverhongkong.com/eng/travel-guide/traveller-essentials/getting-around.html"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Hong Kong Tourism Board · Getting around",
+      "url": "https://www.discoverhongkong.com/eng/travel-guide/traveller-essentials/getting-around.html"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Hong Kong Tourism Board · Getting around",
+      "url": "https://www.discoverhongkong.com/eng/travel-guide/traveller-essentials/getting-around.html"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Hong Kong Tourism Board · Getting around",
+      "url": "https://www.discoverhongkong.com/eng/travel-guide/traveller-essentials/getting-around.html"
     }
-  ]
+  ],
+  "seoTitle": "Hong Kong Travel Guide: Harbour, Heritage and Districts"
 }

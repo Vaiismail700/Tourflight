@@ -1,9 +1,9 @@
 {
   "heading": "Würzburg",
   "historyTitle": "A prince-bishop’s palace and the rooms that survived 1945",
-  "seoTitle": "Würzburg — A prince-bishop’s palace and the rooms that survived 1945",
+  "seoTitle": "Würzburg Travel Guide: Residence, Marienberg and Main River",
   "focus": "A prince-bishop’s palace and the rooms that survived 1945",
-  "summary": "Follow the Würzburg Residence from Balthasar Neumann’s design to the wartime survival of its vaulted state rooms.",
+  "summary": "Visit the Würzburg Residence and its gardens, cross the Alte Mainbrücke and explore Marienberg, market streets and Franconian wine landscapes.",
   "history": [
     "Follow the Würzburg Residence from Balthasar Neumann’s design to the wartime survival of its vaulted state rooms."
   ],
@@ -27,6 +27,41 @@
       "id": "part-4",
       "title": "The courtyard and the garden",
       "text": "Leave time to walk outside after following the state rooms. The Court Garden gives a different view of the palace’s extent and makes it easier to place the Garden Hall within the whole building. If you have time for only one indoor route, choose the state rooms and use the garden to see the relationship between the palace and its grounds."
+    },
+    {
+      "id": "extended-1",
+      "title": "Begin with the Residenz approach",
+      "text": "The Würzburg Residence deserves time outside before a tour or ticketed visit. Cross the open space in front at a comfortable pace and look at how its layout organizes arrivals. During a visit to the interior, give the ceremonial staircase and Tiepolo's fresco enough time to see how architecture and painting act together. The view changes as you rise, and a painting at the scale of the ceiling can direct attention in more than one direction. Check which spaces the current ticket or tour includes and where the gardens are entered. The transition to those gardens puts the formality of the interior into another setting. If the palace is your first stop, keep the rest of the morning free for that transition."
+    },
+    {
+      "id": "extended-2",
+      "title": "Use the bridge as a cross-section of the town",
+      "text": "Take a little time on the Alte Mainbrücke to compare the river and the two sides of the city. The view toward Marienberg gives the fortified hill a clear position, while the reverse view brings attention to the lower streets and church towers. See how the line of the river changes depending on where you are crossing. A bridge at the busiest hour offers a different experience from a walk earlier in the morning. If stopping to look or take a photo, leave a clear path. Once on the other side, orient yourself for the climb or choose a lower stretch of the river route where there is another way to see back towards the bridge."
+    },
+    {
+      "id": "extended-3",
+      "title": "Decide how far to go up the Marienberg",
+      "text": "The fortress and its grounds make a separate outing with a distinct approach. Check site access and current work if a particular interior or museum is the reason for going. A climb on foot can be part of the visit if the gradient and duration fit your group. Place one stop on the route where you can look down and identify the bridge, river and lower centre. This gives the visit enough structure even if high rooms or walls are closed. The descent can be planned by another signed approach where available. Before leaving the top, pick out the part of the old town you intend to see next. This gives you the perspective of the hill and a route you can recognize once back in the streets."
+    },
+    {
+      "id": "extended-4",
+      "title": "Follow church and market stories on the lower side",
+      "text": "Use the cathedral and market as principal points for a walk inland from the river. The church complexes and commercial streets tell different parts of the city's history and were affected in different ways by wartime destruction and later rebuilding. Look for the institution's own interpretation when identifying work from different phases. Allow time to see the exterior of the Marienkapelle and check when any interior is accessible. A market square gives you clues to how people approach services from several directions. Spending a few minutes near one of its edges can be a more revealing experience of the public space than walking around its entire perimeter. Plan a lunch break as an opportunity to take in the same district slowly."
+    },
+    {
+      "id": "extended-5",
+      "title": "Look at Franconian wine as landscape and trade",
+      "text": "Wine is a visible part of Würzburg's economy and public image. Use the view of vineyard slopes as a place to begin and look at how the location relates to the river and the town. If your plans include a cellar or producer, check the booking arrangements and the exact entrance for an advertised visit. Give food and wine their own time if you plan to purchase or taste something. A walk at street level can make an effective alternative if you cannot book a tour. It gives practical context to merchants, growers, visitors and their different ways of encountering the same product."
+    },
+    {
+      "id": "extended-6",
+      "title": "Use a base that leaves time for both banks",
+      "text": "Choose a hotel by the time it takes to reach the Residenz entrance and by the return route after the river or fortress visit. If coming by rail, confirm which streets or trams make the arrival simplest at the right hour. In a day and a half, treat the Residence and the fortress as separate highlights and leave a generous interval for the lower city between them. Give the Main another look once the busy daytime trips have passed. Seeing the changing views, rather than adding one more fixed appointment, often makes the connection between the historic districts clearer."
+    },
+    {
+      "id": "extended-7",
+      "title": "Compare the river and the residence gardens",
+      "text": "The Hofgarten's organized paths give a way to look at water, plants and sculpture different from the open Main promenade. Use a short circuit to see where the gardens frame the architecture before returning to the centre."
     }
   ],
   "walk": {
@@ -67,6 +102,41 @@
       "section": "walk",
       "label": "What survived the 1945 fire at the Würzburg Residence",
       "url": "/hotels/history/wurzburg-residence-fire/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Bavarian Palace Administration · Würzburg Residence",
+      "url": "https://www.schloesser.bayern.de/englisch/palace/objects/wu_res.htm"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Bavarian Palace Administration · Würzburg Residence",
+      "url": "https://www.schloesser.bayern.de/englisch/palace/objects/wu_res.htm"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Bavarian Palace Administration · Würzburg Residence",
+      "url": "https://www.schloesser.bayern.de/englisch/palace/objects/wu_res.htm"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Bavarian Palace Administration · Würzburg Residence",
+      "url": "https://www.schloesser.bayern.de/englisch/palace/objects/wu_res.htm"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Bavarian Palace Administration · Würzburg Residence",
+      "url": "https://www.schloesser.bayern.de/englisch/palace/objects/wu_res.htm"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Bavarian Palace Administration · Würzburg Residence",
+      "url": "https://www.schloesser.bayern.de/englisch/palace/objects/wu_res.htm"
+    },
+    {
+      "section": "chapter-10",
+      "label": "Bavarian Palace Administration · Würzburg Residence",
+      "url": "https://www.schloesser.bayern.de/englisch/palace/objects/wu_res.htm"
     }
   ],
   "city": "Würzburg",
@@ -75,5 +145,18 @@
       "Bavarian Palace Administration · Würzburg Residence",
       "https://www.schloesser.bayern.de/englisch/palace/objects/wu_res.htm"
     ]
-  ]
+  ],
+  "photo": {
+    "file": "tf66-wurzburg-heritage.jpg",
+    "w": 960,
+    "h": 599,
+    "caption": "The Würzburg Residence (resized)",
+    "alt": "The Würzburg Residence",
+    "author": "Heribert Pohl --- Thanks for half  a million clicks! from Germering bei München, Bayern",
+    "source": "https://commons.wikimedia.org/wiki/File:F%C3%BCrstbischh%C3%B6fliche_Residenz_W%C3%BCrzburg_%2813778181254%29.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "coverOnly": true
+  },
+  "revised": "2026-12-14"
 }

@@ -1,6 +1,6 @@
 {
   "city": "Abu Dhabi",
-  "summary": "Explore Qasr Al Hosn, the cultural district around it and the waterfront setting of Emirates Palace.",
+  "summary": "Visit Abu Dhabi’s oldest fort, the Grand Mosque and Louvre Abu Dhabi, then explore the Corniche or mangroves.",
   "historyTitle": "Before Abu Dhabi became a capital",
   "history": [
     "At Qasr Al Hosn the watchtower, inner fort and later palace record different stages of a settlement becoming a capital. Looking at their heights and the thickness of the walls makes clear why the fort first served protection and later housed a ruling family. The white fort survives amid the contemporary street grid, a reminder that the city’s political history began at a much smaller scale than the skyline suggests.",
@@ -35,10 +35,14 @@
     [
       "Qasr Al Hosn · The watchtower, fort and palace",
       "https://qasralhosn.ae/en/discover"
+    ],
+    [
+      "Experience Abu Dhabi · Cultural itinerary",
+      "https://visitabudhabi.ae/en/plan-your-trip/article-hub/a-cultural-itinerary-for-abu-dhabi-in-3-5-and-7-days"
     ]
   ],
   "focus": "Qasr Al Hosn & Emirates Palace",
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "abu-dhabi.jpg",
     "w": 1133,
@@ -48,7 +52,8 @@
     "author": "Peturrunar",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Qasr_al_Hosn_in_2019.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Qasr_al_Hosn_in_2019.jpg",
+    "coverOnly": true
   },
   "walk": {
     "title": "From the fort to the waterfront",
@@ -88,6 +93,41 @@
         "caption": "Qasr Al Hosn",
         "alt": "Qasr Al Hosn"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Use Qasr Al Hosn to read older Abu Dhabi",
+      "text": "Begin at Qasr Al Hosn with a view of the fort and the buildings that now surround the site. Its earlier watchtower and the later quadrangles give visitors more than one period of Abu Dhabi’s past to compare. Check how to see the courtyards and where the museum material identifies a phase of construction. Consider the importance of a position from which an area could be watched and what changed when a building took on residential or governmental functions. The older fabric becomes easier to interpret when its role is separated from how the cultural site is operated today."
+    },
+    {
+      "id": "extended-2",
+      "title": "Give the House of Artisans time for a process",
+      "text": "In the cultural precinct, use the House of Artisans to learn how an Emirati craft is performed and why it was useful. Pick an example such as weaving or a technique associated with an everyday material. Look at which steps can be explained by an object alone and what is easier to see in a demonstration. Verify current events and times before arranging the day around watching a process. Adding this stop to Qasr Al Hosn gives a thoughtful contrast between a history often told from an official building and skills that mattered in homes and workplaces."
+    },
+    {
+      "id": "extended-3",
+      "title": "See the Sheikh Zayed Grand Mosque as an independent visit",
+      "text": "Allow travel time for the Grand Mosque, and check its own visitor guidance on opening hours, booking, entry and dress. Look at the position of the building relative to the external courts before turning to individual decorative details. The way space, water, stone and light are arranged affects a visitor’s experience as much as the isolated view of one feature. Choose a visit time that fits both the published arrangements and the needs of your group. An active worship site and a museum have different rules, so one booking does not establish what access is available at the other."
+    },
+    {
+      "id": "extended-4",
+      "title": "Let Louvre Abu Dhabi’s waterfront be part of the visit",
+      "text": "On Saadiyat Island, give time to the relationship between the museum buildings and the water. Look first at the way the open walkways and dome organise the arrival, then pick a part of the collection to explore slowly. The galleries bring examples from different regions into conversation. Compare one pair of works and look at what their materials or intended uses say about the cultures in which they were made. Allow time for the public areas you can visit at the water after the galleries rather than racing back to leave. The physical setting offers a useful comparison with any other shoreline visit taken during the trip."
+    },
+    {
+      "id": "extended-5",
+      "title": "Walk a short selected section of the Corniche",
+      "text": "The Corniche offers views between the skyscrapers, coast and public recreation areas. Choose a section close to where you start or finish another outing. This works better than planning to walk its entire length between fixed museum or mosque visits. Daylight helps you see the changes in the spaces used for pedestrians and water access. Check the times and public entrances of any facilities you intend to use. A view back towards the buildings lets you place the older story told at Qasr Al Hosn in a much larger contemporary waterfront landscape."
+    },
+    {
+      "id": "extended-6",
+      "title": "Decide whether a mangrove visit or the Mina district fits your day",
+      "text": "A mangrove excursion offers a different coastal landscape from the stone and concrete routes of the central shore. Check the operator’s access, time and conditions separately, especially if you intend to go on the water. An outing in Mina Zayed may instead give you time around a market or street close to trading activity. Pick one travel and visiting plan according to the time you have, rather than deciding each is a short walk from the nearest site on a tourist map. The different coastal settings show how leisure, nature and commerce come together around the city without having the same practical arrangements."
+    },
+    {
+      "id": "extended-7",
+      "title": "Use the hotel address to plan journeys across districts",
+      "text": "A room near the central Corniche may work for a trip built around Qasr Al Hosn, the public waterfront and evenings in the centre. A Saadiyat address can be practical if multiple island attractions are the priority. Check the link to the mosque or airport independently, and allow time for occasions when you need a separate transfer. For two days, give the older city and Corniche one full block, then reserve time for the Grand Mosque or Saadiyat museums. Move between a few well chosen sites instead of using all of a day for transit among geographically separate attractions."
     }
   ],
   "explore": [
@@ -110,6 +150,42 @@
       "section": "walk",
       "label": "Compare Abu Dhabi’s fort with the creekside architecture of Dubai",
       "url": "/hotels/middle-east/ae/Dubai.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Experience Abu Dhabi · Cultural itinerary",
+      "url": "https://visitabudhabi.ae/en/plan-your-trip/article-hub/a-cultural-itinerary-for-abu-dhabi-in-3-5-and-7-days"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Experience Abu Dhabi · Cultural itinerary",
+      "url": "https://visitabudhabi.ae/en/plan-your-trip/article-hub/a-cultural-itinerary-for-abu-dhabi-in-3-5-and-7-days"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Experience Abu Dhabi · Cultural itinerary",
+      "url": "https://visitabudhabi.ae/en/plan-your-trip/article-hub/a-cultural-itinerary-for-abu-dhabi-in-3-5-and-7-days"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Experience Abu Dhabi · Cultural itinerary",
+      "url": "https://visitabudhabi.ae/en/plan-your-trip/article-hub/a-cultural-itinerary-for-abu-dhabi-in-3-5-and-7-days"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Experience Abu Dhabi · Cultural itinerary",
+      "url": "https://visitabudhabi.ae/en/plan-your-trip/article-hub/a-cultural-itinerary-for-abu-dhabi-in-3-5-and-7-days"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Experience Abu Dhabi · Cultural itinerary",
+      "url": "https://visitabudhabi.ae/en/plan-your-trip/article-hub/a-cultural-itinerary-for-abu-dhabi-in-3-5-and-7-days"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Experience Abu Dhabi · Cultural itinerary",
+      "url": "https://visitabudhabi.ae/en/plan-your-trip/article-hub/a-cultural-itinerary-for-abu-dhabi-in-3-5-and-7-days"
     }
-  ]
+  ],
+  "seoTitle": "Abu Dhabi Travel Guide: Qasr Al Hosn, Grand Mosque and Louvre"
 }

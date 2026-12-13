@@ -3,15 +3,23 @@
   "heading": "Lüneburg",
   "focus": "From salt boiling to a museum at the former works",
   "historyTitle": "From salt boiling to a museum at the former works",
-  "seoTitle": "Lüneburg heritage guide · From salt boiling to a museum at the former works",
-  "summary": "From salt boiling to a museum at the former works. Discover the local history and plan where to stay in Lüneburg.",
+  "seoTitle": "Lüneburg Salt Museum and Old Harbour",
+  "summary": "Explore Lüneburg’s saltworks, town hall and old harbour, and follow the trade route on foot from the museum to the Alter Kran.",
   "history": [
-    "From salt boiling to a museum at the former works. Discover the local history and plan where to stay in Lüneburg."
+    "Explore Lüneburg’s saltworks, town hall and old harbour, and follow the trade route on foot from the museum to the Alter Kran."
   ],
   "sources": [
     [
       "German Salt Museum",
       "https://www.salzmuseum.de/de/museum"
+    ],
+    [
+      "Lüneburg Tourism · Town guide",
+      "https://www.einkaufsstadt-lueneburg.de/eng"
+    ],
+    [
+      "Lüneburg Tourism · Old harbour crane",
+      "https://www.einkaufsstadt-lueneburg.de/alter-kran"
     ]
   ],
   "chapters": [
@@ -24,6 +32,51 @@
       "id": "visit",
       "title": "From the landmark to your itinerary",
       "text": "The works closed in 1980. Local campaigning helped bring the museum into being in 1989. Set aside time for that chapter, since the survival of an industrial place depended on people deciding what to preserve after production stopped. Combine the museum with an old-town walk and compare your accommodation options by the route to both stops."
+    },
+    {
+      "id": "featured-1",
+      "title": "How salt made an inland trading town",
+      "text": "Lüneburg sits inland, yet its prosperity grew from selling a product that travelled far beyond its walls. Brine could be drawn from below the town and boiled to recover salt. Before mechanical refrigeration, salt was valuable in the preservation of food, including the fish traded around northern Europe. A visitor can follow the story through three places within the same town. Start at the production site, continue across the civic centre where merchants and officials dealt with the business of trade, and finish at the old harbour. Each stop answers a different question about what it took to send an everyday ingredient to distant customers."
+    },
+    {
+      "id": "featured-2",
+      "title": "Begin where the salt was made",
+      "text": "The German Salt Museum occupies part of the former saltworks. Begin with the contrast between the modern streets around it and the work that once went on here. In the galleries, pay attention to the steps between obtaining brine and having dry salt that was ready to store or transport. Heating liquid on an industrial scale required fuel as well as access to the brine. These two supplies help explain why the saltworks mattered to so many people beyond the workers you might picture around a boiling pan. Following one process from start to finish will make the industrial collection easier to read than starting with dates alone."
+    },
+    {
+      "id": "featured-3",
+      "title": "Add the missing work back into the townscape",
+      "text": "The houses, public buildings and storage spaces in the centre can look like separate attractions. Think of them as parts of a business supported by private households, tradespeople and public rules. Where would a merchant arrange a transaction? Where would bulky goods go while waiting for transport? Which activities needed workers to concentrate in one place? Use these questions to connect what you learn at the museum with the streets on the walk towards Am Markt. The Salt Museum and the old town give different views of economic success. A comfortable front room and an industrial workplace can belong to the same story while preserving very different evidence."
+    },
+    {
+      "id": "featured-4",
+      "title": "Am Markt and the town hall",
+      "text": "Take time in Am Markt before deciding whether to join a town hall visit. The square makes it possible to read the town hall as part of the city’s public life. Look at the scale of the buildings facing it and the routes leading away from the square. A large open place can serve arriving customers, civic ceremonies and everyday movement in quite different ways. If you want to see the interior, verify visitor arrangements before scheduling the rest of the day around it. On a short visit, the exterior and a walk through the connecting streets still give the square a clear role in your understanding of Lüneburg."
+    },
+    {
+      "id": "featured-5",
+      "title": "Stintmarkt and the harbour crane",
+      "text": "Finish your town-centre route at the old harbour and the crane known as the Alter Kran. The harbour gives Lüneburg’s trade a visible setting. Look at where the crane stands in relation to the water and how nearby buildings address the quay. The view helps explain why transferring a load between land and water required dedicated space and equipment. Then step back far enough to take in the curve of the waterfront as a whole. The area is now also a place to eat and spend time outdoors. Keep the shape of the working harbour in mind while enjoying the modern use of the same space."
+    },
+    {
+      "id": "featured-6",
+      "title": "See details from the street",
+      "text": "In the old town, walk far enough from the main square to compare different brick houses and gables. Look at how a gable meets the roof and how windows are grouped on each storey. Then choose a narrower street and notice how that distance changes what you can see. A building viewed close up rewards attention to brickwork and entrances, while standing on the opposite side of a square gives you a sense of its scale. Keep to public areas as you look. Many of the buildings contribute to an active town with homes and businesses rather than a museum route closed to everyday use."
+    },
+    {
+      "id": "featured-7",
+      "title": "Make a short route work in poor weather",
+      "text": "Start at the Salt Museum if you are visiting during unsettled weather. Reserve enough time to get to Am Markt and then the harbour rather than attempting to see the whole old town in one pass. If it rains again, put a pause for food or a museum visit between two shorter stretches of walking. It is worth approaching the harbour in daylight, when you can see the relationship between the buildings, river and crane. On a longer visit, leave a block of time to return to an old-town street in quieter conditions or to make a separate outing into the surrounding Lüneburg Heath."
+    },
+    {
+      "id": "featured-8",
+      "title": "The crane had to handle more than salt",
+      "text": "The tourism office dates the crane’s current timber-clad appearance to 1797 and records that it later handled an English steam locomotive shipped by water. That example changes the scale at which you can imagine the harbour operating. A machine intended for railway use still depended on water and an available crane to reach the region. Look at the riverside from a point where there is space to see the crane and the neighbouring buildings together. Ask how a heavy delivery that began in another country would have been moved once it was unloaded. This gives the short walk a subject of its own beyond the familiar story of salt."
+    },
+    {
+      "id": "featured-9",
+      "title": "Choose a room around your arrival and your evening",
+      "text": "A room in the old town makes it easy to revisit Am Markt or the harbour after an indoor attraction has closed. A station-area hotel can suit an early departure and gives you a clearer starting point if you are travelling with bags. Compare the actual walking approach rather than only the distance. Look for cobbled streets, a particular entrance or a route with easier crossings if these affect your trip. For most first visits, one full day lets you connect production, civic life and the harbour. A second day gives you the option of taking more time inside a collection, visiting the town hall when available or seeing the heath separately."
     }
   ],
   "editorialLinks": [
@@ -31,6 +84,56 @@
       "section": "chapter-0",
       "label": "German Salt Museum",
       "url": "https://www.salzmuseum.de/de/museum"
+    },
+    {
+      "section": "chapter-1",
+      "label": "German Salt Museum",
+      "url": "https://www.salzmuseum.de/de/museum"
+    },
+    {
+      "section": "chapter-2",
+      "label": "German Salt Museum",
+      "url": "https://www.salzmuseum.de/de/museum"
+    },
+    {
+      "section": "chapter-3",
+      "label": "German Salt Museum",
+      "url": "https://www.salzmuseum.de/de/museum"
+    },
+    {
+      "section": "chapter-4",
+      "label": "German Salt Museum",
+      "url": "https://www.salzmuseum.de/de/museum"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Lüneburg Tourism · Town guide",
+      "url": "https://www.einkaufsstadt-lueneburg.de/eng"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Lüneburg Tourism · Old harbour crane",
+      "url": "https://www.einkaufsstadt-lueneburg.de/alter-kran"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Lüneburg Tourism · Town guide",
+      "url": "https://www.einkaufsstadt-lueneburg.de/eng"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Lüneburg Tourism · Town guide",
+      "url": "https://www.einkaufsstadt-lueneburg.de/eng"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Lüneburg Tourism · Old harbour crane",
+      "url": "https://www.einkaufsstadt-lueneburg.de/alter-kran"
+    },
+    {
+      "section": "chapter-10",
+      "label": "Lüneburg Tourism · Town guide",
+      "url": "https://www.einkaufsstadt-lueneburg.de/eng"
     }
   ],
   "walk": {
@@ -40,5 +143,18 @@
   "stay": {
     "title": "Compare accommodation",
     "text": "Check the exact address, check-in time and cancellation terms before booking."
+  },
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "de-luneburg-heritage.jpg",
+    "w": 953,
+    "h": 1440,
+    "caption": "The old harbour crane in Lüneburg",
+    "alt": "The old harbour crane in Lüneburg",
+    "author": "Taxiarchos228",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAlter_Kran_L%C3%BCneburg.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "coverOnly": true
   }
 }

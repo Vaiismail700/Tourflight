@@ -1,6 +1,6 @@
 {
   "city": "Chattogram",
-  "summary": "Explore Chattogram through its museums and hills, with a separate city hotel list for planning a stay.",
+  "summary": "Read Chattogram through its maritime history, hill districts and coastal routes, with tips for fitting cultural sites and food into a visit.",
   "historyTitle": "The port on the river",
   "history": [
     "Chattogram’s story is tied to the Karnaphuli. Riverbank jetties and warehouses gave the modern port a working geography, and Agrabad grew into a commercial district nearby. Inland, the hills make the city feel like a different place. A first visit can take in the history of trade and the communities it brought together, then head away from the working river for a different view of the landscape.",
@@ -31,10 +31,14 @@
     [
       "Chittagong Port - Banglapedia",
       "https://en.banglapedia.org/index.php?lang=en&title=Chittagong_Port"
+    ],
+    [
+      "Bangladesh Tourism · Chattogram",
+      "https://www.tourismbangladesh.com.bd/destinations/chattogram"
     ]
   ],
   "focus": "Karnaphuli Port, Agrabad & Foy’s Lake",
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "chattogram.jpg",
     "w": 1133,
@@ -44,7 +48,8 @@
     "author": "Ctg4Rahat",
     "license": "CC0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Foy%27s_Lake_2_by_Rahat.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Foy%27s_Lake_2_by_Rahat.jpg",
+    "coverOnly": true
   },
   "walk": {
     "title": "Agrabad and the hills",
@@ -84,6 +89,36 @@
         "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "source": "https://commons.wikimedia.org/wiki/File:Foy%27s_Lake_2_by_Rahat.jpg"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Start with the hills and the Karnaphuli",
+      "text": "Place the Karnaphuli River and the coastal edge on a map before deciding where to spend a first day. Chattogram’s public routes pass through changing levels and parts of a port city whose work is not all accessible to visitors. Select a public viewpoint or street circuit and look at where buildings and travel routes sit in relation to the ground. This gives a clearer geographical picture than depending on a visit to a restricted port area. Follow current public access guidance and give enough time for travel between districts. The position of the river helps make sense of commercial and industrial history even where a visitor remains outside working areas."
+    },
+    {
+      "id": "extended-2",
+      "title": "Give the Ethnological Museum an independent subject",
+      "text": "A visit to the Ethnological Museum can broaden the itinerary beyond city and shipping history. Choose a section, read which communities and regions are represented and pay attention to how objects were used. Material about different communities has a specific setting and should not be read as if all of it describes everyday life in central Chattogram. Check current public entry and the particular gallery access that may be relevant. Give yourself time to compare a few exhibits thoughtfully. A museum provides what a short street walk cannot show about the surrounding region, while the streets supply a contemporary view of the city in which the collection is located."
+    },
+    {
+      "id": "extended-3",
+      "title": "Choose a short public walk near one named hill",
+      "text": "The city’s hills change the feel and practical walking range of a route. Select a public approach, such as an available viewpoint in the direction of Batali Hill, and consider the gradient and return time. A view looking down over different levels of buildings can help relate districts that are difficult to see together at street level. Confirm public access rather than assuming an obvious hill is fully open. If weather or mobility affects the climb, use lower public viewpoints and keep a city-centre outing independent. A shorter walk with time to observe several changes of ground gives context even when one particular view is unavailable."
+    },
+    {
+      "id": "extended-4",
+      "title": "Make Patenga an independent coast outing",
+      "text": "At Patenga you can consider the meeting of the Karnaphuli and the Bay of Bengal. Find the actual public approach and choose a part of the shore you can see without having to hurry the return. The scale of the river and open water provides a different setting from streets or galleries around the city centre. Check weather, tide information and local signs before planning activities near the water. A walk and a short pause can give a coherent outing with no other booking. Make the transfer a separate part of the plan, especially if your hotel or another stop is farther inland."
+    },
+    {
+      "id": "extended-5",
+      "title": "Let Foy’s Lake give a different perspective on urban water",
+      "text": "Foy’s Lake is a reservoir associated with the railway history of the city and today has separately managed visitor facilities. Check which areas and activities are open before making it the fixed centre of a day. Look at the relationship between water and the surrounding hills, a different setting from the river mouth and shore around Patenga. If you are mainly interested in architecture or collections, choose a short visit or save it for a second trip. It has practical entry and travel requirements of its own. A trip arranged to include a pause allows time to see how the landscape and later leisure uses fit together."
+    },
+    {
+      "id": "extended-6",
+      "title": "Set accommodation around actual transfers and the main visit",
+      "text": "A hotel chosen for rail, airport or business travel can make one particular trip easier while requiring a separate city itinerary for the coast or museums. Verify the entrance and likely journey between the places you will return to. Give one day time for a museum and public walk in the city. Reserve a separate block for Patenga or the hills if you want to understand the surrounding land and water. An itinerary using clear points for meeting and travel gives time to see how the port geography and working districts help explain the visible parts of Chattogram."
     }
   ],
   "explore": [
@@ -106,6 +141,37 @@
       "section": "walk",
       "label": "Combine the port city with the coast and monasteries around Cox’s Bazar",
       "url": "/hotels/asia/bd/Cox%27s%20Bazar.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Bangladesh Tourism · Chattogram",
+      "url": "https://www.tourismbangladesh.com.bd/destinations/chattogram"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Bangladesh Tourism · Chattogram",
+      "url": "https://www.tourismbangladesh.com.bd/destinations/chattogram"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Bangladesh Tourism · Chattogram",
+      "url": "https://www.tourismbangladesh.com.bd/destinations/chattogram"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Bangladesh Tourism · Chattogram",
+      "url": "https://www.tourismbangladesh.com.bd/destinations/chattogram"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Bangladesh Tourism · Chattogram",
+      "url": "https://www.tourismbangladesh.com.bd/destinations/chattogram"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Bangladesh Tourism · Chattogram",
+      "url": "https://www.tourismbangladesh.com.bd/destinations/chattogram"
     }
-  ]
+  ],
+  "seoTitle": "Chattogram Travel Guide: Port History, Hills and Coast"
 }

@@ -3,7 +3,7 @@
   "heading": "Bielefeld",
   "historyTitle": "Sparrenburg and the route through the Teutoburg Forest",
   "focus": "Sparrenburg and the route through the Teutoburg Forest",
-  "summary": "Visit Bielefeld and use its local history to plan your route and choose a practical place to stay.",
+  "summary": "Discover Bielefeld's fortress, old market, linen industry and art museums, with suggestions for walking between the centre and the wooded ridge.",
   "history": [
     "Visit Bielefeld and use its local history to plan your route and choose a practical place to stay."
   ],
@@ -17,6 +17,51 @@
       "id": "stay-option-2",
       "title": "From the town to the ridge",
       "text": "Visit the lower streets first and leave a separate block of time for the climb. The walk clarifies how close the administrative centre was to the town without being part of its everyday street network. If arriving by rail, choose accommodation for the journeys you will repeat. Check the walking gradient before treating a hotel near the castle as the easiest base."
+    },
+    {
+      "id": "extended-1",
+      "title": "From the Teutoburg Forest to the market streets",
+      "text": "Begin by looking at the map of Bielefeld in relief if one is available. The Teutoburg Forest and the ridge around Sparrenburg influence the way the city meets its surroundings. At street level, the old market and the modern commercial streets can seem to belong to separate trips. A route from the station into the old town, across toward the fortress and back by public transport gives them a useful sequence. Make the old market your first point of orientation and note a second route downhill before climbing. A hilltop view is especially helpful after walking the central streets because you can recognize places at a scale that a transport map flattens."
+    },
+    {
+      "id": "extended-2",
+      "title": "Sparrenburg and the view over the city",
+      "text": "Approach the castle as a fortified site. The position above the city is the first feature to understand. Follow the outer paths where open and look out on the approach routes before spending time on individual walls. A tower visit and a guided visit to enclosed areas have different requirements, so use the castle's current visitor information when choosing between them. The open air visit can carry most of the historical interest if an interior is closed. Walking back downhill makes the relation between fortress, parish streets and countryside clearer. Photograph the relationship between the ridge and the buildings below if visibility permits."
+    },
+    {
+      "id": "extended-3",
+      "title": "The old market at street level",
+      "text": "Spend time on the old market as a public space. Look along the fronts to see how the width of a shop and the shape of the space above it affect the rhythm of the square. A view from the edge often shows more than a photograph taken from its middle. Nearby religious buildings bring a different scale of construction into the same walk. Check visiting times before counting on any interior. When planning a break, leave part of the afternoon for discovery around the connecting streets. This is a compact area in which knowing two or three connecting paths is more useful than collecting a long list of stops."
+    },
+    {
+      "id": "extended-4",
+      "title": "Linen, industry and the working city",
+      "text": "Follow the city's linen history at the Museum Wäschefabrik or Historisches Museum Bielefeld. Linen supplies a link between households and industrial workplaces. The useful question to carry around these exhibits is how a fabric moved from raw material to a finished item someone could buy. Workspaces, tools and records can each answer a different part of that question. Check the particular museum's opening arrangements before deciding on a sequence. Take a short walk afterwards in the surrounding district and look for changes in street width, the way work buildings meet the street and how a large floor plate differs from older commercial plots."
+    },
+    {
+      "id": "extended-5",
+      "title": "Architecture around the Kunsthalle",
+      "text": "Set aside a separate stop for Kunsthalle Bielefeld and look at the building from outside before going into the galleries. Its modern architecture and treatment of exterior space belong to the visit alongside the exhibitions. Check the current programme and decide whether there is a particular show to prioritize. A visitor who has just walked through the old town can use the exterior as a point of comparison. Look at how the entrance, blank walls and open space guide your movement. After the visit, try describing one object or room from memory. That is often a better measure of the visit than how many galleries you passed."
+    },
+    {
+      "id": "extended-6",
+      "title": "Leave room for the botanical garden or the forest",
+      "text": "Choose a garden or forest outing according to how much walking you want to do. At the botanical garden, use paths and labeled collections to organize the visit and allow time to notice seasonal changes. On the wooded paths, use a route that has a clear exit toward public transport. Mark that exit before starting so you can shorten the day if daylight or weather changes. A hillside trip asks more of footwear than a walk around the old market. Someone combining it with an indoor exhibition can move the outdoor portion earlier and finish close to the centre."
+    },
+    {
+      "id": "extended-7",
+      "title": "Where to stay between engagements",
+      "text": "Map accommodation against the places that have fixed opening or arrival times. If you are arriving directly by rail, convenience may mean a short route to the main station and an easy place to leave luggage. When your main visits are near the old town or Kunsthalle, check the useful approaches on foot and see how the return works after dinner. A booking near the edge of town calls for a separate check of evening transport. Ask the property about step-free access all the way from the entrance to the room if you need it. Compare the actual itinerary for your dates."
+    },
+    {
+      "id": "extended-8",
+      "title": "Allow two distinct halves to a day",
+      "text": "Use the morning for the historic core and fortress, and the afternoon for either art or industrial history. The change in setting gives each half a separate purpose and leaves enough time to collect a few observations. When choosing only one museum, think about which story you want to take away. Textiles lead you toward work and production. An art exhibition may send you back into the city with different questions about its architecture. Give a slower visit the space it needs by carrying a shorter list of destinations. Save a walk in the forest for the next morning if time allows."
+    },
+    {
+      "id": "extended-9",
+      "title": "Use a second viewpoint in the lower city",
+      "text": "On the return from the ridge, leave time to see how the old town meets later development. Follow the route between two cultural stops on foot if access and weather suit you. Compare the setting around the central churches with the space given to a modern gallery or commercial frontage. The clues here are ordinary things such as setbacks, doors and crossings. They help fill in the time between the period of the fortress and the present city. Give yourself several stops where there is room to observe without interrupting other people's journeys."
     }
   ],
   "editorialLinks": [
@@ -29,12 +74,61 @@
       "section": "chapter-1",
       "label": "Verkehrsverein Bielefeld · Sparrenburg",
       "url": "https://www.verkehrsverein-bielefeld.de/sparrenburg"
+    },
+    {
+      "section": "chapter-2",
+      "label": "German National Tourist Board · Bielefeld",
+      "url": "https://www.germany.travel/en/cities-culture/bielefeld.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "German National Tourist Board · Bielefeld",
+      "url": "https://www.germany.travel/en/cities-culture/bielefeld.html"
+    },
+    {
+      "section": "chapter-4",
+      "label": "German National Tourist Board · Bielefeld",
+      "url": "https://www.germany.travel/en/cities-culture/bielefeld.html"
+    },
+    {
+      "section": "chapter-5",
+      "label": "German National Tourist Board · Bielefeld",
+      "url": "https://www.germany.travel/en/cities-culture/bielefeld.html"
+    },
+    {
+      "section": "chapter-6",
+      "label": "German National Tourist Board · Bielefeld",
+      "url": "https://www.germany.travel/en/cities-culture/bielefeld.html"
+    },
+    {
+      "section": "chapter-7",
+      "label": "German National Tourist Board · Bielefeld",
+      "url": "https://www.germany.travel/en/cities-culture/bielefeld.html"
+    },
+    {
+      "section": "chapter-8",
+      "label": "German National Tourist Board · Bielefeld",
+      "url": "https://www.germany.travel/en/cities-culture/bielefeld.html"
+    },
+    {
+      "section": "chapter-9",
+      "label": "German National Tourist Board · Bielefeld",
+      "url": "https://www.germany.travel/en/cities-culture/bielefeld.html"
+    },
+    {
+      "section": "chapter-10",
+      "label": "German National Tourist Board · Bielefeld",
+      "url": "https://www.germany.travel/en/cities-culture/bielefeld.html"
     }
   ],
   "sources": [
     [
       "Verkehrsverein Bielefeld · Sparrenburg",
       "https://www.verkehrsverein-bielefeld.de/sparrenburg"
+    ],
+    [
+      "German National Tourist Board · Bielefeld",
+      "https://www.germany.travel/en/cities-culture/bielefeld.html"
     ]
   ],
   "walk": {
@@ -44,5 +138,19 @@
   "stay": {
     "title": "Comparing rates",
     "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
-  }
+  },
+  "photo": {
+    "file": "de-bielefeld-heritage.jpg",
+    "w": 1440,
+    "h": 1080,
+    "caption": "Sparrenburg Castle in Bielefeld",
+    "alt": "Sparrenburg Castle in Bielefeld",
+    "author": "Elena Marie Meyer",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASparrenburg%2C_Bielefeld.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  },
+  "seoTitle": "Bielefeld Travel Guide: Sparrenburg, Linen and Art",
+  "revised": "2026-12-14"
 }

@@ -3,7 +3,7 @@
   "heading": "Cologne",
   "historyTitle": "The cathedral, its long construction and the Rhine",
   "focus": "The cathedral, its long construction and the Rhine",
-  "summary": "Explore Cologne through its historic sites and plan a hotel base around the places you want to visit.",
+  "summary": "Explore Cologne Cathedral, Roman traces, museums and the Rhine, with walking routes and suggestions for choosing an accommodation base.",
   "history": [
     "Explore Cologne through its historic sites and plan a hotel base around the places you want to visit."
   ],
@@ -17,6 +17,51 @@
       "id": "stay-option-2",
       "title": "Walk from the cathedral to the river",
       "text": "After the cathedral, head towards the Rhine and look back at the skyline. The riverbank gives the building a different scale from the close view at its entrance. For an overnight stay, a station-area room suits a rail arrival. Compare it with an old-town address if evening walks along the river are a priority."
+    },
+    {
+      "id": "extended-1",
+      "title": "Begin in the space between the Cathedral and the station",
+      "text": "Cologne Cathedral has a large frontage and a station immediately beside it. Give yourself time to orient the square and entrance before turning to the main facade. The two buildings share an intensely used piece of the city, which gives visitors a practical picture of the cathedral’s position. Step far enough away from the main approach to see the towers and the ground-level doors together. If a service or security arrangements affect admission, the public exterior is still an independent stop. The detail visible up close will make more sense once you understand the position of the whole building."
+    },
+    {
+      "id": "extended-2",
+      "title": "Read the Cathedral through successive approaches",
+      "text": "Walk to an available view from one side of the Cathedral after seeing the principal frontage. The long body, the different heights and the position of windows can be easier to read once you are away from the main approach. Check the present visitor arrangements if you want the tower or a separate section in addition to the main space. Inside, focus on one subject such as glazing, the organisation of a place of worship or what present-day conservation allows you to see. Take time to read which features belong to different periods. The scale of the building deserves time beyond an initial arrival at a transport hub."
+    },
+    {
+      "id": "extended-3",
+      "title": "Choose Museum Ludwig for a focused look at modern art",
+      "text": "Museum Ludwig is close to the Cathedral, but the experience of looking at the collection needs a block of its own. Check what is currently on display before choosing the works you want to see. A group of paintings, photographs or other works can show what changed when art was made for a different medium, audience or purpose. Use the information next to each work to place it within a particular period. A longer visit at the museum works well when you do not have another fixed appointment a short time afterwards. Leave time to step back out to the public spaces near the Cathedral and river."
+    },
+    {
+      "id": "extended-4",
+      "title": "Put Roman Cologne into a route based on evidence",
+      "text": "Cologne’s Roman history can be followed through museums and surviving archaeological sites, with several locations and opening arrangements. Check the current position of a museum exhibition before assuming that a particular permanent address is where a collection can be seen. Give a known object or remnant time to set the date and use of the site. A fragment visible at ground level tells a different story from a painted city view or a large later church. Think about which parts of the modern city still use older routes and which details require documents or excavations to interpret. An informed walk makes more of small pieces of evidence."
+    },
+    {
+      "id": "extended-5",
+      "title": "Use Hohenzollern Bridge for a view back across the Rhine",
+      "text": "Cross a practical part of the bridge to look back towards the Cathedral or make a separate riverside walk in Deutz. The trains, pedestrians and view together provide a different perspective on movement from the older streets. Keep the public paths clear and verify access if changes affect your route. A look across the water gives a strong sense of the position of the Cathedral and station in a group of buildings on the bank. Set a place to turn back if your next visit has a firm opening or entry. The view from the far bank is a worthwhile alternative when you want to see the skyline as a whole."
+    },
+    {
+      "id": "extended-6",
+      "title": "Read the old town near the river at street level",
+      "text": "Around the old town and the area near Groß St. Martin, take time for one circuit that shows the scale of streets and squares close to the river. Much of Cologne suffered wartime damage, and the visible city includes reconstruction across different periods. Use public interpretation to distinguish which details belong to earlier fabric and which tell a story about how the city was rebuilt. Choose a meal or short walk in one area rather than planning to return through several crowded streets between appointments. The river and public spaces help make the relationship between trade and worship into something you can see in the geography."
+    },
+    {
+      "id": "extended-7",
+      "title": "Add a collection or district that fits the time you have",
+      "text": "The Wallraf-Richartz-Museum or a public route towards another district will add a different time scale or interest to the visit. Verify the individual venue and opening information before building a route around a specific display. Pick one indoor stop to see well and give yourself time to walk to and from it. A district farther from the old centre can bring a view of ordinary eating and cultural life. Choose where to return by transport before starting. The best additional outing offers a different way to understand one or two features already visible in the central streets."
+    },
+    {
+      "id": "extended-8",
+      "title": "Select a hotel around the journeys in your plan",
+      "text": "A room near the main station makes a late arrival or early departure straightforward and gives a short route to the Cathedral. An address elsewhere may be useful if most of your evening time is around a venue or on the Deutz side. Compare the actual approach, particularly for luggage or a return after dark. Give a first day to a central walk and one museum or Cathedral visit. Use the other day for river views, Roman material or an independent district, leaving realistic time to return."
+    },
+    {
+      "id": "extended-9",
+      "title": "Follow one street away from the cathedral square",
+      "text": "After seeing the cathedral, plan a short descent toward the Rhine by way of historic streets or squares. The views of the cathedral are different when you can see only a portion of it between smaller buildings. Use the descent to look at how a river city handles foot traffic near busy public spaces. If your next stop is a museum, identify the entrance before you leave the central square. After a timed indoor visit, finish along the waterfront at a spot that gives you a direct onward route."
     }
   ],
   "editorialLinks": [
@@ -29,12 +74,61 @@
       "section": "chapter-1",
       "label": "UNESCO · Cologne Cathedral",
       "url": "https://whc.unesco.org/en/list/292/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "German National Tourist Board · Cologne",
+      "url": "https://www.germany.travel/en/cities-culture/cologne.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "German National Tourist Board · Cologne",
+      "url": "https://www.germany.travel/en/cities-culture/cologne.html"
+    },
+    {
+      "section": "chapter-4",
+      "label": "German National Tourist Board · Cologne",
+      "url": "https://www.germany.travel/en/cities-culture/cologne.html"
+    },
+    {
+      "section": "chapter-5",
+      "label": "German National Tourist Board · Cologne",
+      "url": "https://www.germany.travel/en/cities-culture/cologne.html"
+    },
+    {
+      "section": "chapter-6",
+      "label": "German National Tourist Board · Cologne",
+      "url": "https://www.germany.travel/en/cities-culture/cologne.html"
+    },
+    {
+      "section": "chapter-7",
+      "label": "German National Tourist Board · Cologne",
+      "url": "https://www.germany.travel/en/cities-culture/cologne.html"
+    },
+    {
+      "section": "chapter-8",
+      "label": "German National Tourist Board · Cologne",
+      "url": "https://www.germany.travel/en/cities-culture/cologne.html"
+    },
+    {
+      "section": "chapter-9",
+      "label": "German National Tourist Board · Cologne",
+      "url": "https://www.germany.travel/en/cities-culture/cologne.html"
+    },
+    {
+      "section": "chapter-10",
+      "label": "German National Tourist Board · Cologne",
+      "url": "https://www.germany.travel/en/cities-culture/cologne.html"
     }
   ],
   "sources": [
     [
       "UNESCO · Cologne Cathedral",
       "https://whc.unesco.org/en/list/292/"
+    ],
+    [
+      "German National Tourist Board · Cologne",
+      "https://www.germany.travel/en/cities-culture/cologne.html"
     ]
   ],
   "walk": {
@@ -44,5 +138,19 @@
   "stay": {
     "title": "Comparing rates",
     "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
-  }
+  },
+  "photo": {
+    "file": "de-cologne-heritage.jpg",
+    "w": 960,
+    "h": 1440,
+    "caption": "Cologne Cathedral",
+    "alt": "Cologne Cathedral",
+    "author": "Ahmed Yousry Mahfouz",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACologne_Cathedral-1.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  },
+  "seoTitle": "Cologne Travel Guide: Cathedral, Roman History and Rhine",
+  "revised": "2026-12-14"
 }

@@ -1,7 +1,7 @@
 {
   "heading": "Seville",
   "historyTitle": "Almohad Seville, royal courtyards and an Atlantic archive",
-  "summary": "Read Seville’s transformation through the Giralda, the Royal Alcázar and the archive of Spain’s overseas empire.",
+  "summary": "Plan visits to Seville Cathedral, the Alcázar and the Archive of the Indies, with time for Triana and Plaza de España.",
   "history": [
     "Read Seville’s transformation through the Giralda, the Royal Alcázar and the archive of Spain’s overseas empire."
   ],
@@ -58,6 +58,41 @@
         "alt": "Archive of the Indies in Seville",
         "caption": "Archive of the Indies in Seville"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Begin with three neighbouring institutions",
+      "text": "In central Seville, the Cathedral, Royal Alcázar and General Archive of the Indies stand close enough to anchor one route. Their relationship is useful because they explain different aspects of the city. The cathedral shaped worship and civic ceremony, the palace provides a record of royal authority, and the archive connects the city with the administration of an overseas empire. Start by orienting the public streets that connect the three. Then decide which interiors you want to see before booking around their proximity. A day with a detailed palace visit often leaves room for a short exterior walk but less time than expected for a second major interior."
+    },
+    {
+      "id": "extended-2",
+      "title": "Read the Giralda as a building with successive uses",
+      "text": "The Giralda began as the minaret of a mosque and later served as the bell tower of the cathedral. Stand far enough back to take in the shaft, then trace the change in appearance at the upper stages. This is a useful case in which adaptation is legible immediately in the skyline. An interior visit to the cathedral and a climb should be checked for their own access arrangements. Group members who prefer to stay on the ground can arrange a meeting point in a nearby square. The view from below is substantial enough to understand much of what the different parts contribute."
+    },
+    {
+      "id": "extended-3",
+      "title": "Spend time with the Alcázar’s different settings",
+      "text": "The Alcázar rewards a visit that distinguishes decorated rooms and courtyards from the gardens. Use what can be seen in the building to connect successive occupants and phases, rather than attributing everything of similar appearance to the same period. Notice how entrances, water and views out of a room guide the way a person moves through the palace. Outdoors, the idea of a garden as a place of public display or controlled access can be considered at a larger scale. Verify the time of entry and the terms of any separately booked part of the palace before fixing the rest of the day around it."
+    },
+    {
+      "id": "extended-4",
+      "title": "Use the archive to think about Atlantic administration",
+      "text": "The General Archive of the Indies gives the monumental precinct a function that was concerned with documents. A useful question for an exhibition is how a decision or a transaction overseas was recorded, which office received the record and what information it was meant to preserve. Check visitor information for the kind of access provided on your day. An exterior look at the building is a shorter alternative and connects the story to the streets around the cathedral. A more substantial historical trip can place the visit beside a walk near the river and make time to think about which forms of work and wealth are visible in each place."
+    },
+    {
+      "id": "extended-5",
+      "title": "Cross towards Triana",
+      "text": "Choose a public crossing of the Guadalquivir and take time on the far bank to look back at the centre. Triana offers a distinct street setting and a connection with local ceramic manufacture. If the history of the craft interests you, find the relevant exhibition or shop before deciding on a long route through the district. A ceramic object can be compared with tiles serving decorative or practical purposes on the exterior of a building. Plan a meal or evening pause at a place you can comfortably reach from the crossing. The walk gives a river view and a neighbourhood experience after the more tightly scheduled palace and cathedral visits."
+    },
+    {
+      "id": "extended-6",
+      "title": "Give Plaza de España and María Luisa Park their own walk",
+      "text": "The open setting at Plaza de España contrasts with the small streets near the cathedral. Take in the curve and the water from enough distance to see the shape of the whole site. Then choose details to inspect, including decorative tiles or views along the bridges where the paths permit. Use the park to turn the visit into an outdoor route rather than an isolated photograph. Leave room to stop or shorten the walk if the weather calls for it. A separate morning or late-day slot can make the visit easier to enjoy when another attraction requires a timed entrance."
+    },
+    {
+      "id": "extended-7",
+      "title": "Check which part of Seville will shape your stay",
+      "text": "A central hotel around the cathedral area can work for repeated short visits and meals close to the Alcázar. A location in Triana makes evening outings on that side easier but involves planning a crossing for some main sights. For an early train, verify the actual station and journey. Give one day to the cathedral and palace area, and make the river crossing or Plaza de España the basis of another. If you have less time, consider which of the large interior visits is essential to your plans and build the rest of the day around it."
     }
   ],
   "editorialLinks": [
@@ -85,6 +120,41 @@
       "section": "walk",
       "label": "Córdoba’s mosque and historic quarters",
       "url": "/hotels/europe/es/Cordoba.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Spain Tourism · Seville",
+      "url": "https://www.spain.info/en/destination/seville/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Spain Tourism · Seville",
+      "url": "https://www.spain.info/en/destination/seville/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Spain Tourism · Seville",
+      "url": "https://www.spain.info/en/destination/seville/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Spain Tourism · Seville",
+      "url": "https://www.spain.info/en/destination/seville/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Spain Tourism · Seville",
+      "url": "https://www.spain.info/en/destination/seville/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Spain Tourism · Seville",
+      "url": "https://www.spain.info/en/destination/seville/"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Spain Tourism · Seville",
+      "url": "https://www.spain.info/en/destination/seville/"
     }
   ],
   "sources": [
@@ -95,9 +165,13 @@
     [
       "Royal Alcázar of Seville · Visitor history and map",
       "https://www.alcazarsevilla.org/wp-content/uploads/folleto_eng.pdf"
+    ],
+    [
+      "Spain Tourism · Seville",
+      "https://www.spain.info/en/destination/seville/"
     ]
   ],
-  "revised": "2026-12-07",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Planning a historical visit",
@@ -107,7 +181,7 @@
     "title": "Choosing where to stay",
     "text": "If staying in the old centre, check the distance to your rail or airport connection."
   },
-  "seoTitle": "Seville history and travel guide",
+  "seoTitle": "Seville Travel Guide: Alcázar, Giralda, Triana and the River",
   "city": "Seville",
   "focus": "Almohad Seville, royal courtyards and an Atlantic archive",
   "photo": {

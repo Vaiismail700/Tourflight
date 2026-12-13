@@ -1,7 +1,7 @@
 {
   "heading": "Ravenna",
   "historyTitle": "A late Roman capital, Gothic court and Byzantine mosaic city",
-  "summary": "See how Ravenna’s mausoleums and churches preserve the political and religious changes of the fifth and sixth centuries.",
+  "summary": "Plan mosaic visits at San Vitale, Galla Placidia and the Neonian Baptistery, plus Dante’s tomb and a trip to Classe.",
   "history": [
     "See how Ravenna’s mausoleums and churches preserve the political and religious changes of the fifth and sixth centuries."
   ],
@@ -58,6 +58,41 @@
         "alt": "The Basilica of San Vitale",
         "caption": "The Basilica of San Vitale"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Read the scale of San Vitale before studying the mosaics",
+      "text": "Start outside San Vitale and look at the way its brick exterior is presented from the available public approaches. The interior becomes easier to understand once you have considered the form of the whole. Let your eyes adjust before looking closely at one panel. Observe where the images sit in relation to the space they frame and how their arrangement directs attention. The imperial figures associated with Justinian and Theodora belong to a programme with a particular religious and political setting. The mosaics are an opportunity to see those connections in place rather than as individual pictures taken out of the building."
+    },
+    {
+      "id": "extended-2",
+      "title": "Give Galla Placidia’s monument a quieter moment",
+      "text": "The monument called the Mausoleum of Galla Placidia is a much smaller space. Pause around its approach to let that difference in scale register. Inside, the mosaic programme uses the surfaces above the visitor in a way that changes the perspective of the room. See how the forms appear in the available light before picking out details, then use visitor interpretation for the building’s name and historical context. Keep track of any allotted entry time, especially if reservations for individual monuments are part of the day. A shorter visit that allows your eyes to adjust can reveal more than moving quickly through the available viewing position."
+    },
+    {
+      "id": "extended-3",
+      "title": "Compare the Neonian Baptistery with a basilica",
+      "text": "The Neonian Baptistery offers a place to see mosaics in a building designed for a distinct religious function. Pay attention to how the centre and upper surfaces relate to the ritual use of the room. The view encourages a different kind of attention from a route through a longer church. Check what you need to reserve and where entry takes place, because a combined ticket does not automatically mean moving through all the monuments in any order. Spend time looking at the room as a whole before trying to identify every figure. An overall reading makes later details easier to place."
+    },
+    {
+      "id": "extended-4",
+      "title": "Look for movement across the mosaics of Sant’Apollinare Nuovo",
+      "text": "At Sant’Apollinare Nuovo, choose a position from which you can follow the long sequences of figures. Consider which parts of the wall are visible from the entrance and which are read at closer range. The continuity of figures can give a sense of procession that differs from a composition above a baptismal space. Use the labels to place what you see in its building history. Compare the angles from which the mosaics are visible rather than trying to identify them all in photographs taken facing a wall. If you visit several sites in one day, use this comparison to recall how each building directs a visitor’s attention."
+    },
+    {
+      "id": "extended-5",
+      "title": "Put Dante’s tomb into a different part of the story",
+      "text": "Walk to the area around Dante’s tomb after the mosaic visits if you want a pause for literary history. Ravenna’s connection to Dante concerns the later medieval city, a different time from the monumental mosaic settings. The tomb and public streets give you a place to think about the memory of an author whose life and work involved several places. Allow time for any exhibition you plan to visit rather than treating the tomb and collection as the same stop. This is a compact part of the centre where a short visit can be followed by a meal or a return to another monument."
+    },
+    {
+      "id": "extended-6",
+      "title": "Give Sant’Apollinare in Classe its own travel time",
+      "text": "Classe is outside the centre. Plan the outward and return journey separately and check the arrangements at the basilica before leaving Ravenna. The location gives a way to think about the old region’s relationship with the coast and port, even when the modern trip feels like a journey away from the city. Set aside enough time to see the space around the basilica as well as the interior. If the central monuments are the main reason for your stay, decide whether it is more valuable to see those slowly or to use a second day for Classe rather than putting every site into one compressed circuit."
+    },
+    {
+      "id": "extended-7",
+      "title": "Base a stay around reserved entries and the railway",
+      "text": "A central accommodation address helps when you want to walk to more than one monument at different times. A station-area room may be easier for luggage and early departure, so compare the exact route to your first confirmed visit. Keep a note of tickets, access times and addresses, particularly where a shared ticket also requires specific arrangements for an individual entry. With two days, let San Vitale, Galla Placidia and the central streets anchor one day, then arrange Classe or another basilica separately. The rhythm gives you time to let the very different interiors and the colours within them register independently."
     }
   ],
   "editorialLinks": [
@@ -90,6 +125,41 @@
       "section": "walk",
       "label": "Read about the Roman capital and its later institutions",
       "url": "/hotels/europe/it/Rome.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Ravenna Tourism · Neonian Baptistery and related sites",
+      "url": "https://www.turismo.ra.it/en/culture-and-history/religious-buildings/neonian-baptistery/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Ravenna Tourism · Neonian Baptistery and related sites",
+      "url": "https://www.turismo.ra.it/en/culture-and-history/religious-buildings/neonian-baptistery/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Ravenna Tourism · Neonian Baptistery and related sites",
+      "url": "https://www.turismo.ra.it/en/culture-and-history/religious-buildings/neonian-baptistery/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Ravenna Tourism · Neonian Baptistery and related sites",
+      "url": "https://www.turismo.ra.it/en/culture-and-history/religious-buildings/neonian-baptistery/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Ravenna Tourism · Neonian Baptistery and related sites",
+      "url": "https://www.turismo.ra.it/en/culture-and-history/religious-buildings/neonian-baptistery/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Ravenna Tourism · Neonian Baptistery and related sites",
+      "url": "https://www.turismo.ra.it/en/culture-and-history/religious-buildings/neonian-baptistery/"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Ravenna Tourism · Neonian Baptistery and related sites",
+      "url": "https://www.turismo.ra.it/en/culture-and-history/religious-buildings/neonian-baptistery/"
     }
   ],
   "sources": [
@@ -104,9 +174,13 @@
     [
       "Italian Ministry of Culture · Monuments of Ravenna",
       "https://unesco.cultura.gov.it/en/projects/early-christian-monuments-of-ravenna/"
+    ],
+    [
+      "Ravenna Tourism · Neonian Baptistery and related sites",
+      "https://www.turismo.ra.it/en/culture-and-history/religious-buildings/neonian-baptistery/"
     ]
   ],
-  "revised": "2026-12-07",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Planning a historical visit",
@@ -116,7 +190,7 @@
     "title": "Choosing where to stay",
     "text": "Check transport outside the centre."
   },
-  "seoTitle": "Ravenna history and travel guide",
+  "seoTitle": "Ravenna Travel Guide: Mosaics, Dante and Classe",
   "city": "Ravenna",
   "focus": "A late Roman capital, Gothic court and Byzantine mosaic city",
   "photo": {

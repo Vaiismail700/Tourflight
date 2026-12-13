@@ -1,7 +1,7 @@
 {
   "heading": "Urbino",
   "historyTitle": "A hill town, a humanist court and Raphael’s workshop world",
-  "summary": "Explore Urbino’s steep medieval streets, Federico da Montefeltro’s palace and the artistic household where Raphael grew up.",
+  "summary": "Walk Urbino’s hills, visit the Ducal Palace and Raphael’s birthplace, and explore its oratory and viewpoints.",
   "history": [
     "Explore Urbino’s steep medieval streets, Federico da Montefeltro’s palace and the artistic household where Raphael grew up."
   ],
@@ -56,6 +56,41 @@
         "alt": "Woodcut of the house where Raphael was born",
         "caption": "Woodcut of the house where Raphael was born"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Begin with the hill and the streets",
+      "text": "Urbino’s steep ground is an essential part of the visitor experience. Place the Ducal Palace, Piazza della Repubblica and the high viewpoints relative to one another before following a route. Some public streets give a clear view of the wider surroundings; others are enclosed by walls until they open at the next turn. This contrast makes a short walk revealing if you give it enough time. It also has practical consequences. Decide how much climbing you want and use the actual route, rather than straight-line distance, when choosing where to begin or meet the other people in your group."
+    },
+    {
+      "id": "extended-2",
+      "title": "Give the Ducal Palace time for its different roles",
+      "text": "The palace is associated with Federico da Montefeltro and contains the Galleria Nazionale delle Marche. Its setting and interior show how a court could organise administration, residence and the display of cultural interests around the same complex. Look at the exterior form and view from outside before studying the rooms. Inside, pick a few places to examine carefully. The studiolo can give evidence of the place of learning in the court, while the wider collection offers a chance to consider the work of artists within and beyond this setting. Check what is accessible if your trip is planned around a specific space or work."
+    },
+    {
+      "id": "extended-3",
+      "title": "Look at the palace from below and across the city",
+      "text": "The view of the palace from the side where the twin towers stand makes the steepness of its site more apparent. Find an available public viewpoint on the map and consider how you will return. From a distance, the façade and its position at the top of the slope can be seen more readily than extremely close to it. Afterwards, a view from the streets close to the entrance gives a different scale of interpretation. If walking between levels is difficult, choose a single view and allow time to consider more than the postcard shape of the building. The castle-like features and the placement of domestic and ceremonial spaces belong to the same project."
+    },
+    {
+      "id": "extended-4",
+      "title": "Follow Raphael’s story in a smaller building",
+      "text": "Raphael’s birthplace offers a separate way to look at Renaissance art through an artist’s early environment. Check visiting information and regard the named family house as one part of a larger biography. Look at its scale in relation to the surrounding streets and see what the house and current interpretation can tell you about the family’s work. It is a useful comparison with the palace: one visit concerns an institution on a grand scale and another lets you think about training and daily life. The two are close enough to fit in one day if you allow a change in pace between them."
+    },
+    {
+      "id": "extended-5",
+      "title": "Give an oratory a separate stop",
+      "text": "The Oratory of San Giovanni Battista provides time to consider frescoes in a smaller religious space. Confirm access before going down to the site and spend enough time to see the wall areas as a group before selecting details. The programme invites a different kind of looking from a collection in which paintings from many places are brought together. Use the visitor guidance to identify the scenes and the order in which to see them. If a weather change makes walking difficult, choose the route with simpler slopes and save an additional smaller venue for another day rather than allowing fixed plans to take control of the whole visit."
+    },
+    {
+      "id": "extended-6",
+      "title": "Add a view from the upper fortification",
+      "text": "Consider a stop near the Fortezza Albornoz if you want a view across the city, but let the terrain and time you have decide how far you walk. A view across the roofs and palace offers a clear way to relate the lower streets to the heights around them. Give yourself enough time to find the planned public approach and to return via a known street. You can also compare the panorama with what is visible along a short exterior route near the palace. The city’s compact size becomes easier to understand when changes of level are visible together."
+    },
+    {
+      "id": "extended-7",
+      "title": "Plan accommodation around the way up to the centre",
+      "text": "Ask where a hotel entrance, parking place or public stop actually sits in relation to your preferred routes. A central room gives access to a condensed set of visits but may require walking along a steep street. An address farther out can be practical if you plan to travel onwards or visit several places outside Urbino, provided the journey into the centre suits your timings. One full day can include the palace and Raphael’s house with a shorter walk between them. Two days make time for an oratory and a high viewpoint without reducing the palace collection to a quick circuit."
     }
   ],
   "editorialLinks": [
@@ -83,6 +118,41 @@
       "section": "walk",
       "label": "Compare the Gonzaga court and artistic work in Mantua",
       "url": "/hotels/europe/it/Mantua.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Italia.it · Urbino city guide",
+      "url": "https://www.italia.it/en/marche/urbino"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Galleria Nazionale delle Marche · Visitor information",
+      "url": "https://gndm.it/en/visit/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Italia.it · Urbino city guide",
+      "url": "https://www.italia.it/en/marche/urbino"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Italia.it · Urbino city guide",
+      "url": "https://www.italia.it/en/marche/urbino"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Italia.it · Urbino city guide",
+      "url": "https://www.italia.it/en/marche/urbino"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Italia.it · Urbino city guide",
+      "url": "https://www.italia.it/en/marche/urbino"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Italia.it · Urbino city guide",
+      "url": "https://www.italia.it/en/marche/urbino"
     }
   ],
   "sources": [
@@ -97,9 +167,17 @@
     [
       "Italia.it · Raphael’s birthplace",
       "https://www.italia.it/en/marche/pesaro-urbino/casa-natale-di-raffaello"
+    ],
+    [
+      "Italia.it · Urbino city guide",
+      "https://www.italia.it/en/marche/urbino"
+    ],
+    [
+      "Galleria Nazionale delle Marche · Visitor information",
+      "https://gndm.it/en/visit/"
     ]
   ],
-  "revised": "2026-12-07",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Planning a historical visit",
@@ -109,7 +187,7 @@
     "title": "Choosing where to stay",
     "text": "A room in the centre is convenient on foot, but check steep access from bus stops and luggage drop-off points."
   },
-  "seoTitle": "Urbino history and travel guide",
+  "seoTitle": "Urbino Travel Guide: Ducal Palace, Raphael and Renaissance Art",
   "city": "Urbino",
   "focus": "A hill town, a humanist court and Raphael’s workshop world",
   "photo": {

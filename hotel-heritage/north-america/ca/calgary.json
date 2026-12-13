@@ -3,7 +3,7 @@
   "heading": "Calgary",
   "historyTitle": "Downtown, East Village or near the airport",
   "focus": "Downtown, East Village or near the airport",
-  "summary": "Choose a Calgary hotel by comparing downtown plans, East Village attractions and a stay near Calgary International Airport.",
+  "summary": "Compare Calgary neighbourhoods for a stay and explore the Bow and Elbow rivers, The Confluence, Stephen Avenue and Heritage Park.",
   "history": [
     "Choose a Calgary hotel by comparing downtown plans, East Village attractions and a stay near Calgary International Airport."
   ],
@@ -22,6 +22,41 @@
       "id": "stay-option-3",
       "title": "Near YYC for an early departure",
       "text": "An airport-area room can shorten the morning transfer, especially if your plans do not include downtown that day. Verify whether the address is at the terminal or elsewhere near the airport and whether a shuttle suits your flight time. Compare a possible transfer downtown against any extra trip the airport stay would add to your itinerary."
+    },
+    {
+      "id": "extended-1",
+      "title": "Begin where the two rivers meet",
+      "text": "At The Confluence Historic Site and Parkland, put the Bow and Elbow rivers on your mental map before focusing on buildings. The meeting of the waterways helps explain why the place mattered long before Calgary developed around a railway and a downtown. Follow the site's interpretation of Indigenous histories and distinguish those histories from the later construction of the North-West Mounted Police post. The city's modern street grid can make that earlier geography easy to overlook. Walk a section of public pathway after seeing the interpretation and watch how the ground changes nearer the water. Make time for the neighbouring East Village if you want to see later changes to the same area. Work out which bridge you intend to use before starting, especially if your afternoon route continues across the Bow."
+    },
+    {
+      "id": "extended-2",
+      "title": "Follow the Bow between distinct public spaces",
+      "text": "Use the river paths to connect rather than simply accumulate sights. An outing around Prince's Island Park and downtown is short enough to adapt on the day. A walk farther east can fit a separate visit around the historic confluence and Inglewood. A park crossing and a waterside through-route give different views and may each have different detours. Look for the route signage on site and check for seasonal work if a bridge is essential to your plans. The river's green corridor makes it possible to spend part of the day outdoors close to a largely built-up centre. When travelling in cold weather, give yourself an indoor stop you can reach without depending on a long uninterrupted walk."
+    },
+    {
+      "id": "extended-3",
+      "title": "Read Stephen Avenue alongside modern Calgary",
+      "text": "On Stephen Avenue, notice the materials and entrance sizes at street level as well as the towers behind them. The historic commercial street is a compact way to talk about what trade and services looked like while a city grew. Add one indoor stop in the centre according to your interest: buildings and public space, music, or a gallery collection. The Central Library in East Village offers another way to see the city's architectural ambitions. Allow time to go inside when it is open rather than saving it for a rushed exterior photograph. If your day includes travel on CTrain, record the station closest to your actual destination rather than relying on a vague downtown address."
+    },
+    {
+      "id": "extended-4",
+      "title": "Give western heritage a full block of time",
+      "text": "Heritage Park Historical Village rewards a visit planned around the parts of the site that are operating. Start with its schedule and decide whether you want a broad visit or a closer look at one theme, such as transport, work or everyday domestic routines. The buildings and equipment can help make a historical settlement seem less abstract, particularly if you ask how people reached it and what supplies had to come in from elsewhere. It takes time to move between interpretive areas. Keep a second indoor or central attraction for a different day if you want to spend several hours there. Confirm the return route from the specific entrance in use for your event or visit."
+    },
+    {
+      "id": "extended-5",
+      "title": "Think of the Stampede as a time-specific visit",
+      "text": "Calgary's Stampede is a distinct event with its own venues, ticket arrangements and travel patterns. Check its schedule for the dates that actually overlap a visit and choose the aspect of the programme you want, such as an exhibition or a performance. Allow separate time for activities around the grounds and for an admission that has a fixed start. On dates without the event, consider a museum or a neighbourhood walk that brings a different side of the city into view. Inglewood's main street and nearby parkland can make an afternoon with change of pace after downtown. Look up opening hours individually when a small business or gallery is important to your visit."
+    },
+    {
+      "id": "extended-6",
+      "title": "Choose a Calgary base around the return journey",
+      "text": "An East Village or downtown base makes sense when your trips are concentrated along the river, museums and the central rail corridor. Beltline addresses can work well for an evening out, but check the walk back from your chosen block and see which transit options serve the later hours. Accommodation near the airport suits some early departures. Calculate the full round trip before booking there if most of your trip will be in the centre. A longer excursion to the foothills or mountains needs its own transport and enough time for the return. Visitors with several destinations can place the most weather-dependent activity on the day with the most flexibility. Keep the timing of museum entries and airport transfers distinct to make that flexibility possible."
+    },
+    {
+      "id": "extended-7",
+      "title": "Set aside time for an Indigenous-led interpretation",
+      "text": "When selecting a programme about the land and the city, check who has created or is leading it. Look for specific accounts of the peoples and communities connected to the region and how they describe those connections. Think about how rivers, gathering places and political boundaries may be explained differently from the story told by a military post. A focused programme can be the anchor of a whole riverside morning. Save enough time afterwards to return to one viewpoint or read The Confluence's historical interpretation. That extra look gives a physical location to some of the material you have heard."
     }
   ],
   "editorialLinks": [
@@ -39,6 +74,41 @@
       "section": "chapter-2",
       "label": "Calgary Transit · Trip planning",
       "url": "https://www.calgarytransit.com/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Tourism Calgary · The Confluence visitor guide",
+      "url": "https://www.visitcalgary.com/plan-and-stay/itineraries-and-travel-inspiration/the-confluence-guide"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Tourism Calgary · The Confluence visitor guide",
+      "url": "https://www.visitcalgary.com/plan-and-stay/itineraries-and-travel-inspiration/the-confluence-guide"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Tourism Calgary · The Confluence visitor guide",
+      "url": "https://www.visitcalgary.com/plan-and-stay/itineraries-and-travel-inspiration/the-confluence-guide"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Tourism Calgary · The Confluence visitor guide",
+      "url": "https://www.visitcalgary.com/plan-and-stay/itineraries-and-travel-inspiration/the-confluence-guide"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Tourism Calgary · The Confluence visitor guide",
+      "url": "https://www.visitcalgary.com/plan-and-stay/itineraries-and-travel-inspiration/the-confluence-guide"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Tourism Calgary · The Confluence visitor guide",
+      "url": "https://www.visitcalgary.com/plan-and-stay/itineraries-and-travel-inspiration/the-confluence-guide"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Tourism Calgary · The Confluence visitor guide",
+      "url": "https://www.visitcalgary.com/plan-and-stay/itineraries-and-travel-inspiration/the-confluence-guide"
     }
   ],
   "sources": [
@@ -49,6 +119,10 @@
     [
       "Calgary Transit · Trip planning",
       "https://www.calgarytransit.com/"
+    ],
+    [
+      "Tourism Calgary · The Confluence visitor guide",
+      "https://www.visitcalgary.com/plan-and-stay/itineraries-and-travel-inspiration/the-confluence-guide"
     ]
   ],
   "walk": {
@@ -58,5 +132,19 @@
   "stay": {
     "title": "Comparing rates",
     "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
-  }
+  },
+  "photo": {
+    "file": "tf66-calgary-heritage.jpg",
+    "w": 1200,
+    "h": 577,
+    "caption": "The downtown Calgary skyline (resized)",
+    "alt": "The downtown Calgary skyline",
+    "author": "AceYYC",
+    "source": "https://commons.wikimedia.org/wiki/File:Downtown_Calgary_2020-4.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  },
+  "seoTitle": "Calgary Hotels and Travel Guide: Rivers, Heritage and Downtown",
+  "revised": "2026-12-14"
 }

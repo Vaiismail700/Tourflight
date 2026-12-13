@@ -1,6 +1,6 @@
 {
   "city": "Kuala Lumpur",
-  "summary": "Take in the Sultan Abdul Samad Building and the streets around Merdeka Square before choosing a central stay.",
+  "summary": "Explore Kuala Lumpur's civic landmarks, markets and food streets, and compare districts for a stay with practical rail and walking connections.",
   "historyTitle": "Two sides of an independence square",
   "history": [
     "At Merdeka Square the open ground makes several periods of Kuala Lumpur visible in one view. The arches and domes of the Sultan Abdul Samad Building face a different architectural tradition across the square. Walk toward the older railway district to see how the city’s administrative role grew alongside travel and trade.",
@@ -36,10 +36,14 @@
     [
       "Tourism Malaysia · The Sultan Abdul Samad Building",
       "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_MTG_EN.pdf#page=12"
+    ],
+    [
+      "Malaysia Government · Explore Kuala Lumpur",
+      "https://aimalaysiasummit.gov.my/explore-kl/"
     ]
   ],
   "focus": "Merdeka Square, Civic Architecture & Stays",
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "kuala-lumpur.jpg",
     "w": 1133,
@@ -49,7 +53,8 @@
     "author": "Gerold Kogler",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Sultan_Abdul_Building.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Sultan_Abdul_Building.jpg",
+    "coverOnly": true
   },
   "walk": {
     "title": "From the civic square to the railway district",
@@ -89,6 +94,41 @@
         "caption": "Kuala Lumpur railway station",
         "alt": "Kuala Lumpur railway station"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Use Merdeka Square to begin the older city walk",
+      "text": "Stand where the square and the exterior of the Sultan Abdul Samad Building can be seen together. Look at the way a large public space allows several older institutions to be read from a distance. The precinct belongs to the history of colonial administration and independence, and the available interpretation can help distinguish those periods. Choose a route onward that does not depend on going into buildings with limited public access. A second view later in the day can show how movement around the square changes. Take time to see which smaller streets and crossings lead towards the market and river area."
+    },
+    {
+      "id": "extended-2",
+      "title": "Follow the waterways towards Masjid Jamek",
+      "text": "The vicinity of Masjid Jamek connects streets of the older city with the river setting from which Kuala Lumpur took part of its identity. Find a public point where you can see the meeting of the waterways and the way the buildings address the approach. Check specific visiting hours and dress instructions if planning to enter the mosque. An exterior walk works independently when an interior is unavailable. From this part of town, a short route towards the market or another institution answers a different question about the older city than the views around the Petronas Twin Towers."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give Central Market and Petaling Street their own purposes",
+      "text": "Choose a stretch where you want time for crafts, food or a street walk. The indoor market and the neighbouring commercial streets support different kinds of movement and browsing. Look up the business or area that interests you and decide whether you want to see it during a meal or shopping stop. Make room for others in busy passages and choose a known meeting point. Market activity can be read as part of Kuala Lumpur’s culture in the same itinerary as architecture. A short trip planned around one subject leaves more time to see where goods and people go than a long hurried route."
+    },
+    {
+      "id": "extended-4",
+      "title": "Make the Islamic Arts Museum a substantial stop",
+      "text": "The Islamic Arts Museum Malaysia covers histories and objects from a wide area. Select a kind of material or a theme such as manuscripts or architectural forms and read about original contexts when examining the display. This is a distinct museum visit from an exterior mosque approach and requires a different kind of attention. Check current gallery openings if a particular group is your reason for going. Save a break for later rather than heading directly into another long collection. A good indoor appointment offers some flexibility when weather affects a public walk or the route from the hotel."
+    },
+    {
+      "id": "extended-5",
+      "title": "See the modern city at KLCC",
+      "text": "The Petronas Twin Towers and the open ground around KLCC provide a measurable contrast with Merdeka Square and the older streets. Give the view from ground level room before deciding whether a booked viewpoint is worth the time or fits the day. Check arrangements directly if you intend to go up. A shorter park and exterior route can show the towers within the neighbourhood and make the newer commercial centre legible. Confirm where the walk will finish if you plan to continue to another district. A route containing both older streets and KLCC needs time between the two parts rather than relying on quick transfers."
+    },
+    {
+      "id": "extended-6",
+      "title": "Pick accommodation by the return to an actual entrance",
+      "text": "A base near the central markets suits repeat walks through the older streets. An address near KLCC may be convenient for meetings or time in the newer district. Compare exact rail or road connections from the hotel and make an independent airport plan. Over two days, start with Merdeka Square, market and a single museum. Allocate a second outing to KLCC or another site that requires its own transfer. Verify opening and conditions on the day and keep a short independent walk available if a planned interior is unsuitable. This keeps both older and newer Kuala Lumpur within the trip without overloading the route."
+    },
+    {
+      "id": "extended-7",
+      "title": "Use the market as a bridge between districts",
+      "text": "Consider Central Market as a stop between the older civic area and Petaling Street. Its indoors setting changes the pace when you have been walking outside, and stalls give you several kinds of craft and trade to compare in one visit. Give any purchase time for a specific conversation about the maker or the material. When leaving, check the actual pedestrian line to the next stop, particularly if the rain has changed your plan. A short route with a return by rail can work well between a fixed morning appointment and an evening meal."
     }
   ],
   "explore": [
@@ -111,6 +151,42 @@
       "section": "stay",
       "label": "Follow a second civic district itinerary in Singapore",
       "url": "/hotels/asia/sg/Singapore.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Malaysia Government · Explore Kuala Lumpur",
+      "url": "https://aimalaysiasummit.gov.my/explore-kl/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Malaysia Government · Explore Kuala Lumpur",
+      "url": "https://aimalaysiasummit.gov.my/explore-kl/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Malaysia Government · Explore Kuala Lumpur",
+      "url": "https://aimalaysiasummit.gov.my/explore-kl/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Malaysia Government · Explore Kuala Lumpur",
+      "url": "https://aimalaysiasummit.gov.my/explore-kl/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Malaysia Government · Explore Kuala Lumpur",
+      "url": "https://aimalaysiasummit.gov.my/explore-kl/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Malaysia Government · Explore Kuala Lumpur",
+      "url": "https://aimalaysiasummit.gov.my/explore-kl/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Malaysia Government · Explore Kuala Lumpur",
+      "url": "https://aimalaysiasummit.gov.my/explore-kl/"
     }
-  ]
+  ],
+  "seoTitle": "Kuala Lumpur Travel Guide: Civic Square, Food and Rail"
 }

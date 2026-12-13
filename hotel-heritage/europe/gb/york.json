@@ -1,7 +1,7 @@
 {
   "heading": "York",
   "historyTitle": "The Roman garrison, Viking settlement and medieval Minster",
-  "summary": "Read York through its wall circuit, Coppergate’s archaeology and the centuries of construction at York Minster.",
+  "summary": "Walk York’s city walls and the Shambles, visit York Minster or JORVIK, and plan time for Clifford’s Tower and the Railway Museum.",
   "history": [
     "Read York through its wall circuit, Coppergate’s archaeology and the centuries of construction at York Minster."
   ],
@@ -58,6 +58,41 @@
         "alt": "York Minster",
         "caption": "York Minster"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Start with a choice of wall sections",
+      "text": "York’s city walls provide a practical way to see both the old centre and its limits. Pick an approach where access is open and choose a section that works for the walking abilities in your group. The historic entrances, often called bars, give you a way to orient the walk without having to follow the whole circuit. See how a view into the city differs from looking outward at the routes people would have used to come in. At ground level, the older stone can be compared with later repairs and reorganised streets. Some parts involve steps, so check the city’s information if you want a continuous or step-free walk."
+    },
+    {
+      "id": "extended-2",
+      "title": "Give York Minster an exterior view from more than one side",
+      "text": "Before entering the Minster, see how it stands in relation to the small streets around it. One approach gives a close view of the stonework and another makes the height and whole plan clearer. Check worship and admission information if you want to visit the interior or climb. Make the building a distinct outing if stained glass is the focus of the trip. Looking slowly at one window can help show how design and colour work across the surface and what happens when light changes. Leave enough time to look at the smaller details after you have placed the Minster within the scale of the old city."
+    },
+    {
+      "id": "extended-3",
+      "title": "Use JORVIK to set the archaeological story beside the streets",
+      "text": "The JORVIK Viking Centre gives an interpretation of evidence found around Coppergate. Use the visit to ask which parts of a historical reconstruction rely on finds, and what the material can show about work, clothing or diet. Looking at an object found during an excavation provides evidence at a scale very different from a walk on the city walls. Check the booking options and let your entry time determine the route you take beforehand. A later walk through the shops and street markets makes an interesting counterpart to the forms of work or exchange reconstructed indoors."
+    },
+    {
+      "id": "extended-4",
+      "title": "Walk the Shambles as part of a wider street network",
+      "text": "Use the Shambles as a point on a longer walk rather than making it the only place you see in the centre. The overhanging fronts and narrow pavement give a close view of how a street worked at a small scale. Step into other public streets nearby and compare how different the movement feels when there is more room between the buildings. Shops and visitors still use the same route, so take your time where it is possible to do so without blocking entrances. Early or late daylight can give a different impression of the fronts from the middle of a busy afternoon."
+    },
+    {
+      "id": "extended-5",
+      "title": "Give Clifford’s Tower a second historical context",
+      "text": "Clifford’s Tower marks the site of part of York Castle. Look at the relationship between the mound and the surrounding streets before deciding whether to climb. The castle’s history includes the persecution of York’s Jewish community and the massacre of 1190, which deserves time with the interpretation rather than a passing glimpse from the road. Consult the current visitor arrangements at the site if you want the full account provided there. A visit concerned with that history can be separated from the more general route between attractions so the event and its setting each receive proper attention."
+    },
+    {
+      "id": "extended-6",
+      "title": "Leave a substantial slot for the National Railway Museum",
+      "text": "The National Railway Museum takes the itinerary into a later period and a different kind of built space. Choose a group of vehicles or a question about how passengers, freight and maintenance fit together. This helps you make something of a short appointment even when exhibition or construction work alters which parts are available. Check the current entrance and opening details before coming from the centre. A museum stop near the railway can be practical near the beginning or end of a trip, but allow enough time to return with luggage or catch the train. The hours needed for a collection are usually greater than the distance on a map suggests."
+    },
+    {
+      "id": "extended-7",
+      "title": "Use the railway and riverside to choose a base",
+      "text": "A room close to the station can simplify onward travel and access to the Railway Museum. An old-town address works for repeated walks to the Minster, markets or walls. Check the specific route between the accommodation and the places where later plans will finish. With one day, make a wall section and the Minster parts of a route with one other main attraction. With two, save the railway museum or York Castle area for a substantial separate visit. This leaves space to read the city through more than its busiest lanes and to adapt around opening times and weather."
     }
   ],
   "editorialLinks": [
@@ -85,6 +120,41 @@
       "section": "walk",
       "label": "From Roman Londinium to modern London",
       "url": "/hotels/europe/gb/London.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Visit York · City attractions",
+      "url": "https://visityork.org/this-is-york"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Visit York · City attractions",
+      "url": "https://visityork.org/this-is-york"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Visit York · City attractions",
+      "url": "https://visityork.org/this-is-york"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Visit York · City attractions",
+      "url": "https://visityork.org/this-is-york"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Visit York · City attractions",
+      "url": "https://visityork.org/this-is-york"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Visit York · City attractions",
+      "url": "https://visityork.org/this-is-york"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Visit York · City attractions",
+      "url": "https://visityork.org/this-is-york"
     }
   ],
   "sources": [
@@ -99,9 +169,13 @@
     [
       "York Minster · Short history through 1472",
       "https://yorkminster.org/app/uploads/2020/03/1-A-short-history-until-1472.pdf"
+    ],
+    [
+      "Visit York · City attractions",
+      "https://visityork.org/this-is-york"
     ]
   ],
-  "revised": "2026-12-07",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Planning a historical visit",
@@ -111,7 +185,7 @@
     "title": "Choosing where to stay",
     "text": "Check steps if walking the walls from a hotel near the station."
   },
-  "seoTitle": "York history and travel guide",
+  "seoTitle": "York Travel Guide: City Walls, Minster and Viking York",
   "city": "York",
   "focus": "The Roman garrison, Viking settlement and medieval Minster",
   "photo": {

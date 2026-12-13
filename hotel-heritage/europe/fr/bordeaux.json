@@ -1,6 +1,6 @@
 {
   "heading": "Bordeaux",
-  "summary": "Bordeaux’s river, Roman origins, eighteenth-century quays and the Atlantic economy explained through the historic port.",
+  "summary": "Follow Bordeaux’s Port of the Moon from Place de la Bourse to Saint-Michel, the Musée d’Aquitaine and the Cité du Vin.",
   "historyTitle": "Burdigala, the Port of the Moon and the Atlantic trade",
   "history": [
     "Bordeaux’s river, Roman origins, eighteenth-century quays and the Atlantic economy explained through the historic port."
@@ -64,6 +64,36 @@
         "alt": "Place de la Bourse in Bordeaux",
         "context": true
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "See Place de la Bourse from the Garonne side",
+      "text": "Approach Place de la Bourse from the river so that you see how its building fronts present a single composition to the waterfront. Move closer only after you have taken in the arc of the façades. The Miroir d’Eau, the shallow reflecting surface opposite, gives a later view of the same place. The historic design and the public space in front of it now work together as a setting for people to stop. Check operating arrangements if seeing the water is the purpose of the visit. The scale of the eighteenth-century river frontage is still clear when the reflecting surface is drained."
+    },
+    {
+      "id": "extended-2",
+      "title": "Walk from the river towards the commercial streets",
+      "text": "Choose one route from the quays into the streets and keep a second route for the return. The buildings nearer the water gave the city a public face, but the lanes and squares farther inland offer other evidence about how trade and daily life were organised. Look for changes in the space available to stand, sell things or move goods. This walk will be more informative after you have seen a stretch of the river and its curve. For a short visit, choose a single square or market district for a longer pause instead of trying to follow every riverfront building to its inland counterpart."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give the Musée d’Aquitaine a distinct historical question",
+      "text": "One way to make a visit to the Musée d’Aquitaine manageable is to ask what evidence the city uses to discuss Atlantic trade and slavery. Ships, business documents and objects can tell different parts of a connected history. Read who produced or collected a record and what that record can actually tell you about the people whose labour sustained the trade. The riverfront may look different when you return with those questions in mind. Check the current gallery arrangements and leave time to see the exhibits as a substantial stop alongside the architecture. They supply information that a walk past a merchant’s building cannot provide on its own."
+    },
+    {
+      "id": "extended-4",
+      "title": "Visit Saint-Michel for the scale of a neighbourhood",
+      "text": "Use the basilica and its separate bell tower as points of orientation in Saint-Michel. The district gives a different kind of walk from the broad riverfront and public squares. Among the streets around the church, let the actual activity of the day determine where you pause for food or to look at the buildings. Check whether the places you intend to visit are open before planning from a photograph of a busy market day. The route rewards some unstructured time, especially when you have spent the earlier part of the day in an exhibition with a precise theme."
+    },
+    {
+      "id": "extended-5",
+      "title": "Go upriver through a different period of port history",
+      "text": "If wine and the later development of the waterfront are important to your trip, set aside an independent visit to the Cité du Vin. Leave time to see where it sits relative to the river, then focus on the parts of the exhibition that most directly interest you. A wine-themed visit can add a history of production and consumption to a tour previously centred on the city’s appearance and exchange. Check current opening and the exact programme so you can allocate a realistic share of the day. Leaving the route flexible also lets you make an outdoor stop later instead of racing to another fixed entry time."
+    },
+    {
+      "id": "extended-6",
+      "title": "Choose an address around the trips your day requires",
+      "text": "A central stay allows short walks to the quays and the areas around the cathedral or museum. A room nearer the railway station may suit a morning departure, especially if you will be carrying luggage or taking the train to another town. Check which tram or walking route you will need at the hours you expect to use it. A first visit can concentrate on Place de la Bourse and the commercial streets, with a large block for the museum. On a second day, give Saint-Michel or the later waterfront its own time so the story of the river extends beyond a single view of the old city."
     }
   ],
   "editorialLinks": [
@@ -86,6 +116,36 @@
       "section": "walk",
       "label": "Read the history of Marseille",
       "url": "/hotels/europe/fr/Marseille.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Bordeaux Tourism · Place de la Bourse and Miroir d’Eau",
+      "url": "https://www.bordeaux-tourisme.com/sites-monuments/miroir-eau-place-bourse?language_content_entity=fr"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Bordeaux Tourism · Place de la Bourse and Miroir d’Eau",
+      "url": "https://www.bordeaux-tourisme.com/sites-monuments/miroir-eau-place-bourse?language_content_entity=fr"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Bordeaux Tourism · Place de la Bourse and Miroir d’Eau",
+      "url": "https://www.bordeaux-tourisme.com/sites-monuments/miroir-eau-place-bourse?language_content_entity=fr"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Bordeaux Tourism · Place de la Bourse and Miroir d’Eau",
+      "url": "https://www.bordeaux-tourisme.com/sites-monuments/miroir-eau-place-bourse?language_content_entity=fr"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Cité du Vin · Visitor information",
+      "url": "https://www.laciteduvin.com/en/info"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Bordeaux Tourism · Place de la Bourse and Miroir d’Eau",
+      "url": "https://www.bordeaux-tourisme.com/sites-monuments/miroir-eau-place-bourse?language_content_entity=fr"
     }
   ],
   "sources": [
@@ -96,9 +156,17 @@
     [
       "Musée d’Aquitaine · The city’s public history and the Atlantic slave trade",
       "https://www.musee-aquitaine-bordeaux.fr/propos-de-nous/un-musee-pour-lhistoire-la-memoire-le-patrimoine-et-le-matrimoine/la-mission-politique-memorielle-de-la-ville-de-bordeaux"
+    ],
+    [
+      "Bordeaux Tourism · Place de la Bourse and Miroir d’Eau",
+      "https://www.bordeaux-tourisme.com/sites-monuments/miroir-eau-place-bourse?language_content_entity=fr"
+    ],
+    [
+      "Cité du Vin · Visitor information",
+      "https://www.laciteduvin.com/en/info"
     ]
   ],
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Visiting the historical sites",
@@ -120,5 +188,6 @@
     "source": "https://commons.wikimedia.org/wiki/File:Panorama_Place_de_la_Bourse_Bordeaux.jpg",
     "caption": "Place de la Bourse in Bordeaux",
     "alt": "Place de la Bourse in Bordeaux"
-  }
+  },
+  "seoTitle": "Bordeaux Travel Guide: Garonne Quays, Saint-Michel and Wine"
 }

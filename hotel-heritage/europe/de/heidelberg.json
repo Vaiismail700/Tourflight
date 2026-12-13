@@ -1,7 +1,7 @@
 {
   "heading": "Heidelberg",
   "historyTitle": "The Neckar, the electoral castle and Germany’s oldest university",
-  "summary": "Discover the river crossing, university foundations and the layers of destruction and preservation visible at Heidelberg Castle.",
+  "summary": "Walk the Neckar and Heidelberg’s old town, then plan the Castle, university quarter and Philosophenweg viewpoints.",
   "history": [
     "Discover the river crossing, university foundations and the layers of destruction and preservation visible at Heidelberg Castle."
   ],
@@ -58,6 +58,41 @@
         "alt": "Heidelberg Castle above the old town",
         "caption": "Heidelberg Castle above the old town"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Let the Neckar orient the first walk",
+      "text": "Start on the side of the Neckar nearest the old town and look across before going into the streets. The river and the slopes explain why Heidelberg’s centre is long and why certain routes climb so quickly. Walk far enough to see the castle above the roofs, then compare the view as you approach the Old Bridge. The line of the waterfront makes it easy to build a short walk with obvious turning points. From there you can explore the public squares and university streets while remaining aware of the path back. Public river routes also offer a useful break between a castle visit and time indoors."
+    },
+    {
+      "id": "extended-2",
+      "title": "Read the castle as a site built and damaged over time",
+      "text": "Place the castle on the slope in your mind before entering its grounds. Look at how the buildings and terraces present a series of fronts to people viewing it from below. The ruins preserve several periods of building and damage, so use the historic property’s information when assigning individual details to a date. The position of a window or terrace can tell as much about a court’s concerns as a surviving room, particularly when the setting is visible through openings in the structure. Give the approach and exterior time of their own before picking an exhibition, tour or collection to see inside."
+    },
+    {
+      "id": "extended-3",
+      "title": "Make the route uphill an independent choice",
+      "text": "Compare the walking approach to the castle with the possibility of a funicular trip. Check the operating schedule and any changes to access, especially if a steep walk would affect someone in your group. The entrance, the ride and the time spent on the grounds are separate elements of the plan. If you have companions with different levels of mobility, decide where to meet on the same level rather than at two ends of a slope. The castle can be one longer visit, with the rest of the centre kept within the relatively manageable distance between the main squares and the river."
+    },
+    {
+      "id": "extended-4",
+      "title": "Follow university history to Universitätsplatz",
+      "text": "The university’s presence in Heidelberg can be seen at Universitätsplatz and in the streets that surround it. Choose a named building or collection if you want an interior visit, since university buildings are used by students and staff as well as visitors. The Student Prison offers one specific setting for considering student life and discipline. Look up what is open before taking a route solely to see it. A short walk from the main university square to the older houses gives another perspective on the institutions that made the city better known than its railway or commercial importance alone might suggest."
+    },
+    {
+      "id": "extended-5",
+      "title": "Cross for the Philosophenweg view",
+      "text": "On a clear day, choose part of the Philosophenweg for a higher view from the north side of the Neckar. The route involves a rise, so check where you will get onto the path and what conditions suit your group. From above, the old town’s length, the bridge and the castle can be considered within a single landscape. This experience is most useful after walking below and seeing how far apart some things feel at street level. If you have limited time or mobility, a lower public viewpoint across the river can give a comparable orientation without requiring the higher climb."
+    },
+    {
+      "id": "extended-6",
+      "title": "Choose a stay around the site you will return to",
+      "text": "A central address near the old-town streets makes it easy to use the main squares as meeting points. A room near the main railway station can simplify a late arrival or early departure; check the journey between it and your plans for the castle or Old Bridge. If an across-river address interests you, work out which crossing you will use in the evening. Give one day to the lower old town, university and castle. A second day can make space for the view from the Philosophenweg and a collection you did not have time to enter. Compare the actual ground you need to cover rather than the distance in a straight line."
+    },
+    {
+      "id": "extended-7",
+      "title": "Allow room for the view at the market square",
+      "text": "On your way between the bridge and the castle, make a stop in Marktplatz. The space around the Church of the Holy Spirit offers a lower station on the walk than the castle terrace and a clearer sense of how the old streets relate to public institutions. In one direction the river remains close; in another the hill is already visible. An exterior visit here can be followed by an independent café or church stop on a day when several people want different lengths of walking. Before leaving, choose one lane that lets you test how easily the castle can be seen from ordinary street level."
     }
   ],
   "editorialLinks": [
@@ -85,6 +120,41 @@
       "section": "walk",
       "label": "Berlin’s history through its streets and institutions",
       "url": "/hotels/europe/de/Berlin.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "City of Heidelberg · What to see",
+      "url": "https://www.heidelberg.de/english/Home/Visit/What%20to%20see.html"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Heidelberg Castle · Visitor information",
+      "url": "https://www.schloss-heidelberg.de/en/visitor-information/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Heidelberg Castle · Visitor information",
+      "url": "https://www.schloss-heidelberg.de/en/visitor-information/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "City of Heidelberg · What to see",
+      "url": "https://www.heidelberg.de/english/Home/Visit/What%20to%20see.html"
+    },
+    {
+      "section": "chapter-7",
+      "label": "City of Heidelberg · What to see",
+      "url": "https://www.heidelberg.de/english/Home/Visit/What%20to%20see.html"
+    },
+    {
+      "section": "chapter-8",
+      "label": "City of Heidelberg · What to see",
+      "url": "https://www.heidelberg.de/english/Home/Visit/What%20to%20see.html"
+    },
+    {
+      "section": "chapter-9",
+      "label": "City of Heidelberg · What to see",
+      "url": "https://www.heidelberg.de/english/Home/Visit/What%20to%20see.html"
     }
   ],
   "sources": [
@@ -99,9 +169,17 @@
     [
       "State Palaces and Gardens · Heidelberg Castle",
       "https://www.schloss-heidelberg.de/en/castle"
+    ],
+    [
+      "City of Heidelberg · What to see",
+      "https://www.heidelberg.de/english/Home/Visit/What%20to%20see.html"
+    ],
+    [
+      "Heidelberg Castle · Visitor information",
+      "https://www.schloss-heidelberg.de/en/visitor-information/"
     ]
   ],
-  "revised": "2026-12-07",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Planning a historical visit",
@@ -111,7 +189,7 @@
     "title": "Choosing where to stay",
     "text": "Check the funicular approach if staying below the hill."
   },
-  "seoTitle": "Heidelberg history and travel guide",
+  "seoTitle": "Heidelberg Travel Guide: Castle, Old Bridge and University",
   "city": "Heidelberg",
   "focus": "The Neckar, the electoral castle and Germany’s oldest university",
   "photo": {

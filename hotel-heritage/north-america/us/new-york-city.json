@@ -1,6 +1,6 @@
 {
   "city": "New York City",
-  "summary": "Read SoHo's cast-iron buildings at street level and discover how the Soho Grand belongs to a later chapter in the district.",
+  "summary": "Plan a New York trip around historic neighbourhoods, museums, parks and waterfronts, with subway and accommodation advice for a multi-day visit.",
   "historyTitle": "Read SoHo above the shop windows",
   "history": [
     "The broad upper windows and repeated cast-iron columns in SoHo give away its previous life as a commercial district. The same construction methods let builders vary the surface decoration from one building to the next. Shops and hotels now occupy streets where older facades retain much of that industrial character. The Soho Grand came later and consciously drew on the surrounding buildings.",
@@ -35,10 +35,14 @@
     [
       "NYC Landmarks Preservation Commission · SoHo district designation",
       "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20221101/52-Greene-Street.pdf#page=3"
+    ],
+    [
+      "NYC Tourism · Visitor guide",
+      "https://www.nyctourism.com/"
     ]
   ],
   "focus": "SoHo Cast Iron & Soho Grand Hotel",
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "new-york-city.jpg",
     "w": 1024,
@@ -48,7 +52,8 @@
     "author": "50greenestreet",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Cast_Iron_Buildings_-_SoHo_Historic_District.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Cast_Iron_Buildings_-_SoHo_Historic_District.jpg",
+    "coverOnly": true
   },
   "walk": {
     "title": "A short architecture circuit in Lower Manhattan",
@@ -88,6 +93,41 @@
         "caption": "Haughwout Building",
         "alt": "Haughwout Building"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Begin at the harbour end of Manhattan",
+      "text": "Pick a public place near the southern tip of Manhattan where you can see the water and look back towards the streets. The association with immigration, shipping and trade is clearer once you can place the harbour alongside the built city. A short walk towards the former commercial routes adds context to the photographs often taken from the boats. Check the departure point independently if you have reserved a visit to Liberty Island or Ellis Island. Look up the time you need to be at the gate and leave time between return and the next appointment. A shore walk works as its own outing on a day when you are staying on land."
+    },
+    {
+      "id": "extended-2",
+      "title": "Give Ellis Island a subject to follow through the interpretation",
+      "text": "If you go to Ellis Island, choose a question such as how arriving people were recorded or how the building affected movement and waiting. Read the exhibits with attention to distinctions among one traveller’s record, the institution’s procedure and the years in which the process changed. Reaching the museum by water gives the history a setting. Verify the booking and restrictions for the exact visit rather than assuming another boat trip offers the same access. Time to look inside and to return makes the visit a substantial part of the day, especially if the programme also includes a stop on Liberty Island."
+    },
+    {
+      "id": "extended-3",
+      "title": "Find a scale for the streets of Lower Manhattan",
+      "text": "Explore a compact route around one or two named institutions rather than trying to cover the whole southern part of the island on foot in a short interval. The streets and squares around Wall Street, Federal Hall or the World Trade Center give different ways to consider commerce and public memory. If you go to the September 11 Memorial, set aside unhurried time and follow public guidance around the site. The museum has its own admission arrangements. This is a different visit from simply going to see public architecture and can be built separately into the day."
+    },
+    {
+      "id": "extended-4",
+      "title": "Cross to Brooklyn when the path suits the conditions",
+      "text": "The Brooklyn Bridge offers distinct views towards both banks. Start with the entrance that matches your plan and check the walking distance and conditions before crossing. A pause near the river on either side gives time to consider how the bridge brought different street networks together. Keep movement clear where walking routes are busy. If the full walk does not fit, choose a public view of the crossing from one side and give time to a few surrounding streets. A Brooklyn museum or riverfront park can be planned as the subject of another outing if there is room for travel and a return."
+    },
+    {
+      "id": "extended-5",
+      "title": "Give Central Park and Museum Mile separate timings",
+      "text": "Choose a part of Central Park that can be entered and left near the sites you actually want to visit. The park’s routes can take significant time when used between streets on different sides. If you plan to go to the Metropolitan Museum of Art or another collection, check the specific entrance and exhibitions. Choose a clear subject for a large museum rather than trying to cover the collection before another ticket. A walk outdoors and a longer visit indoors can use the same half-day together if you decide which provides the main experience. Consider travel separately when staying away from the museum district."
+    },
+    {
+      "id": "extended-6",
+      "title": "Use a station or neighbourhood as the centre of your hotel decision",
+      "text": "Choose a hotel by the journeys you expect on more than one day, including the late return and the airport or railway transfer. A Lower Manhattan stay may work for the harbour and some Brooklyn routes, while a different address could be simpler for theatres or visits farther north. Verify the actual connection with bags. Give a first city day enough time for one major visit and its immediate surroundings. On a second day, follow a different district or collection so distance between a few famous addresses does not take all the time you would have spent looking at them."
+    },
+    {
+      "id": "extended-7",
+      "title": "Separate a waterfront walk from a ferry itinerary",
+      "text": "Decide whether your goal at the foot of Manhattan is to spend time in public space, reach another borough or visit a landmark by boat. Map the waterfront walking sections against the terminal for the particular service you want. Docks that appear near one another on a small map can have different approaches and boarding arrangements. Keep time in hand after disembarking, especially when a museum has a timed arrival. A shoreline walk with a clear turn-around point makes a useful outing even if the ferry part takes place on another day."
     }
   ],
   "explore": [
@@ -110,6 +150,42 @@
       "section": "stay",
       "label": "Explore another re-used industrial quarter in Toronto",
       "url": "/hotels/north-america/ca/Toronto%2C%20Ontario.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "NYC Tourism · Visitor guide",
+      "url": "https://www.nyctourism.com/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "NYC Tourism · Visitor guide",
+      "url": "https://www.nyctourism.com/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "NYC Tourism · Visitor guide",
+      "url": "https://www.nyctourism.com/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "NYC Tourism · Visitor guide",
+      "url": "https://www.nyctourism.com/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "NYC Tourism · Visitor guide",
+      "url": "https://www.nyctourism.com/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "NYC Tourism · Visitor guide",
+      "url": "https://www.nyctourism.com/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "NYC Tourism · Visitor guide",
+      "url": "https://www.nyctourism.com/"
     }
-  ]
+  ],
+  "seoTitle": "New York City Travel Guide: History, Boroughs and Walks"
 }

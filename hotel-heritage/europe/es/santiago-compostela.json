@@ -1,7 +1,7 @@
 {
   "heading": "Santiago de Compostela",
   "historyTitle": "The pilgrim routes, the cathedral and the Obradoiro square",
-  "summary": "Read Santiago’s history through the growth of pilgrimage, the cathedral built around its shrine and the institutions that received travellers.",
+  "summary": "Explore Santiago’s cathedral and pilgrim squares, then visit the Mercado de Abastos, Alameda and Galician cultural collections.",
   "history": [
     "Read Santiago’s history through the growth of pilgrimage, the cathedral built around its shrine and the institutions that received travellers."
   ],
@@ -56,6 +56,41 @@
         "alt": "The entrance to the former royal pilgrims’ hospital",
         "caption": "The entrance to the former royal pilgrims’ hospital"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Approach the cathedral as arriving pilgrims do",
+      "text": "The open ground of Praza do Obradoiro brings together routes that have narrowed through the old streets. Walk into the square and take time to see how the cathedral presents itself when a person first arrives. If groups are celebrating at the end of their journey, leave space for that experience and see the setting from another side of the square. The cathedral’s scale is also easier to appreciate when you consider the buildings around it and the routes that lead away from it. The location allows a traveller to think about the final approach along the Camino as more than a journey to a doorway."
+    },
+    {
+      "id": "extended-2",
+      "title": "Give the Pórtico da Gloria a separate appointment",
+      "text": "The Pórtico da Gloria is a Romanesque work associated with Master Mateo and the medieval cathedral. Check how to visit it, including whether separate entry is necessary. Its place within the earlier building makes it a useful contrast with the monumental western frontage seen from Obradoiro. Give the figures and their arrangements time, starting with the groups placed near the openings and then focusing on a few details. Refer to the visitor interpretation for the different campaigns of decoration and conservation. This is a case where looking carefully at a part of the building provides greater depth than covering several more rooms."
+    },
+    {
+      "id": "extended-3",
+      "title": "Follow a route through the adjoining squares",
+      "text": "From Obradoiro, continue towards Praterías and Quintana using public passages around the cathedral. The views change as you go from a busy entry space to areas that show other fronts of the building. Find time for a short pause near the edge of each square to see which entrances serve the streets near it. These different relationships also help explain why pilgrims, residents and visitors can move through the same small centre and experience it through different routes. Stop at a reasonable distance from lines for entrance or worship, particularly on days when there are events affecting one side of the cathedral."
+    },
+    {
+      "id": "extended-4",
+      "title": "See the market as part of contemporary Galicia",
+      "text": "The Mercado de Abastos is a way to move from monumental surroundings into the daily life of the city. Check the hours of the businesses you want before using the market as a meal stop. Look at the products grouped in the stalls and where people enter for regular shopping. If you are interested in a regional food, plan time to ask about what is in season or how a product is prepared. A short route toward the market can be added to the cathedral area without a transfer, but give it its own part of the day if you want to see it working rather than walk through a quiet building after hours."
+    },
+    {
+      "id": "extended-5",
+      "title": "Use the Alameda for a view back across the roofs",
+      "text": "A walk in the Alameda offers a view across to the old town and cathedral. Begin with a public route that allows time to see where the skyline opens. Looking back puts the buildings into a larger landscape than you get when standing in Obradoiro. The open ground also makes it an easy place to pause between areas of the centre. Plan a short route from a known entrance if your next stop is a timed visit. After you have been through the cathedral squares, you are likely to recognise more of the older city than during a first glimpse from the park."
+    },
+    {
+      "id": "extended-6",
+      "title": "Choose a collection about Galician culture",
+      "text": "The Museo do Pobo Galego, at Santo Domingo de Bonaval, offers a separate visit through collections about regional life and practices. Choose one topic that will help you understand something you have seen in the city or on the way there. Read where and when the objects were used, since a national or regional collection contains things from several different places. The setting outside the main cathedral circuit gives this part of the trip a different pace. Check the specific programme and entry if there is an exhibit you most want to see and keep a time for the walk back."
+    },
+    {
+      "id": "extended-7",
+      "title": "Select accommodation by your route of arrival",
+      "text": "A central room can simplify repeated visits around the cathedral, while a hotel near the combined railway and bus area can help with an early departure. Pilgrims arriving on foot may want to compare the actual route to a hotel after their final arrival, especially with luggage. With two days, keep the cathedral and adjoining squares together, then add a market visit, Alameda view or museum as a second outing. Check separately if an event or service alters admission. A well-spaced visit can follow both the story of pilgrimage and the continuing life of Santiago as the capital of Galicia."
     }
   ],
   "editorialLinks": [
@@ -88,6 +123,41 @@
       "section": "walk",
       "label": "Read about another western Iberian cathedral city",
       "url": "/hotels/europe/es/Salamanca.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Santiago Tourism · City sights and walks",
+      "url": "https://santiago.es/en/what-to-see"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Santiago Tourism · City sights and walks",
+      "url": "https://santiago.es/en/what-to-see"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Santiago Tourism · City sights and walks",
+      "url": "https://santiago.es/en/what-to-see"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Santiago Tourism · City sights and walks",
+      "url": "https://santiago.es/en/what-to-see"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Santiago Tourism · City sights and walks",
+      "url": "https://santiago.es/en/what-to-see"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Santiago Tourism · City sights and walks",
+      "url": "https://santiago.es/en/what-to-see"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Santiago Tourism · City sights and walks",
+      "url": "https://santiago.es/en/what-to-see"
     }
   ],
   "sources": [
@@ -106,9 +176,13 @@
     [
       "Paradores · Historic hostal and pilgrims’ hospital",
       "https://paradores.es/sites/default/files/2023-06/Parador%20Museo.pdf"
+    ],
+    [
+      "Santiago Tourism · City sights and walks",
+      "https://santiago.es/en/what-to-see"
     ]
   ],
-  "revised": "2026-12-07",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Planning a historical visit",
@@ -118,7 +192,7 @@
     "title": "Choosing where to stay",
     "text": "Choose a central stay for short walks and check vehicle access on narrow streets."
   },
-  "seoTitle": "Santiago de Compostela history and travel guide",
+  "seoTitle": "Santiago de Compostela Travel Guide: Cathedral, Market and Alameda",
   "city": "Santiago de Compostela",
   "focus": "The pilgrim routes, the cathedral and the Obradoiro square",
   "photo": {
@@ -130,6 +204,7 @@
     "source": "https://commons.wikimedia.org/wiki/File:Santiago_Cathedral_2021_-_west_panorama.jpg",
     "file": "history-santiago-compostela-0.jpg",
     "alt": "The cathedral in the old town of Santiago de Compostela",
-    "caption": "The cathedral in the old town of Santiago de Compostela"
+    "caption": "The cathedral in the old town of Santiago de Compostela",
+    "coverOnly": true
   }
 }

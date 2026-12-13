@@ -1,7 +1,7 @@
 {
   "heading": "Cáceres",
   "historyTitle": "A Roman predecessor, Almohad defences and noble houses",
-  "summary": "Explore Cáceres through its walls, the towers above Plaza Mayor and the fortified homes of the Castilian old town.",
+  "summary": "Walk from Plaza Mayor into Cáceres’s walled city and explore its historic squares, palaces and Jewish quarter.",
   "history": [
     "Explore Cáceres through its walls, the towers above Plaza Mayor and the fortified homes of the Castilian old town."
   ],
@@ -56,6 +56,41 @@
         "alt": "The facade of the Palace of the Golfines de Abajo",
         "caption": "The facade of the Palace of the Golfines de Abajo"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Enter the old enclosure from Plaza Mayor",
+      "text": "Use Plaza Mayor as a meeting point and follow the rise towards the Arco de la Estrella. The transition takes you from a wide square where buildings can be seen together into the smaller spaces of a defended historic centre. Pause where you have room to see how the passage through the wall fits the surrounding stonework and streets. The old and new parts of Cáceres are easiest to consider in relation to this connection. The arch still has a purpose for movement as well as its historical place at the threshold. Follow one way in and another public route out if time allows."
+    },
+    {
+      "id": "extended-2",
+      "title": "Read Bujaco Tower in the context of a wall and a square",
+      "text": "The Torre de Bujaco provides an orientation point at the edge of the old town. Look at it from across Plaza Mayor before deciding whether to book or enter the visitor route. A view from the open square reveals its scale and the relationship of the tower to other parts of the defensive enclosure. If access to a higher part is possible, give yourself time to look back at how streets approach the gateway. Check opening and stairs if these affect your plans. A position at ground level allows a shorter visit and a good comparison with one of the towers among the older houses."
+    },
+    {
+      "id": "extended-3",
+      "title": "Compare Santa María and San Jorge",
+      "text": "Walk through the monumental centre between the areas around Santa María and San Jorge. This gives two public spaces where palaces, religious buildings and narrow streets come together in different ways. Look across each one before choosing a doorway to approach. Check which church interiors or towers may be visited if those matter to your itinerary. An upper route may involve more stairs than the street plan suggests. The two squares make a coherent walking circuit without requiring every visitor to take the same routes inside. Use the public setting to identify shapes and buildings you want to return to later."
+    },
+    {
+      "id": "extended-4",
+      "title": "Look at a palace in the street before its interior",
+      "text": "The Palacio de los Golfines de Abajo can be considered within the routes and social history of the old town. Look at the way the exterior marks the presence of a household within a relatively small public area. Verify current visitor information if you want to enter. A collection or guided visit has its own historical account of which families occupied a building and how earlier objects and rooms are interpreted now. The exterior and the interior make different contributions. Even a visit concerned only with the fronts should leave time to see how their proportions affect a walk from one square to another."
+    },
+    {
+      "id": "extended-5",
+      "title": "Follow a specific site in the old Jewish quarter",
+      "text": "Set aside an independent stretch around the historic Jewish quarter and consult the interpretation for buildings and their later uses. Do not assume the uniform ages or purposes of the fronts seen from a short flight of steps. Narrow passages and changes in level are part of a residential setting that can reward a slower route. Give time to a specific site or exhibit if you want to learn how the history of the local community is told. Keep to the public paths and leave room for residents. A walk back towards the civic squares gives a chance to compare how different types of buildings meet the street."
+    },
+    {
+      "id": "extended-6",
+      "title": "Plan one museum with a clear subject",
+      "text": "If you choose the Museo de Cáceres, find out which part of its collection or building you can visit on the day. A museum offers something the old streets cannot, such as objects from different periods brought together with archaeological, historical or artistic interpretation. Allow time to read where a piece came from rather than assuming the whole collection can be read as a history of the immediate square. If one subject is especially important, select it before entering. A visit with time to look at a few objects thoughtfully can do more to support the outdoor itinerary than seeing many rooms too quickly."
+    },
+    {
+      "id": "extended-7",
+      "title": "Check your hotel route in and out of the enclosure",
+      "text": "A stay around Plaza Mayor makes both the old town and other parts of the centre reachable on foot. A room within the historic streets may have limited vehicle access or a steeper approach, so ask about the actual entrance and route with luggage. If arriving by rail or coach, work out the transfer before booking around an early departure. With two days, follow the walls, cathedral area and palace streets first. Save a second block for museums, the former Jewish quarter and a walk back outside the enclosure. The sequence gives separate time for buildings and their street setting."
     }
   ],
   "editorialLinks": [
@@ -83,6 +118,41 @@
       "section": "walk",
       "label": "Compare Ávila’s wall circuit and gates",
       "url": "/hotels/europe/es/Avila.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Spain Tourism · Cáceres",
+      "url": "https://www.spain.info/en/destination/caceres/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Spain Tourism · Cáceres",
+      "url": "https://www.spain.info/en/destination/caceres/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Spain Tourism · Cáceres",
+      "url": "https://www.spain.info/en/destination/caceres/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Spain Tourism · Cáceres",
+      "url": "https://www.spain.info/en/destination/caceres/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Spain Tourism · Cáceres",
+      "url": "https://www.spain.info/en/destination/caceres/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Spain Tourism · Cáceres",
+      "url": "https://www.spain.info/en/destination/caceres/"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Spain Tourism · Cáceres",
+      "url": "https://www.spain.info/en/destination/caceres/"
     }
   ],
   "sources": [
@@ -93,9 +163,13 @@
     [
       "Cáceres Tourism · A walk through the city’s history",
       "https://turismo.caceres.es/sites/default/files/multimedia/54.%20F_ES.%20RUTA%20UN%20PASEO%20POR%20LA%20HISTORIA_WEB.pdf"
+    ],
+    [
+      "Spain Tourism · Cáceres",
+      "https://www.spain.info/en/destination/caceres/"
     ]
   ],
-  "revised": "2026-12-07",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Planning a historical visit",
@@ -105,7 +179,7 @@
     "title": "Choosing where to stay",
     "text": "Check vehicle access if your lodging is within the walls."
   },
-  "seoTitle": "Cáceres history and travel guide",
+  "seoTitle": "Cáceres Travel Guide: Walled Old Town, Palaces and Squares",
   "city": "Caceres",
   "focus": "A Roman predecessor, Almohad defences and noble houses",
   "photo": {
@@ -117,6 +191,7 @@
     "source": "https://commons.wikimedia.org/wiki/File:ArcodelCristo.JPG",
     "file": "history-caceres-0.jpg",
     "alt": "A gate of the historic city walls of Cáceres",
-    "caption": "A gate of the historic city walls of Cáceres"
+    "caption": "A gate of the historic city walls of Cáceres",
+    "coverOnly": true
   }
 }

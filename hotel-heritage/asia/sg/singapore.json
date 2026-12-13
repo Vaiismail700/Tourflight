@@ -1,6 +1,6 @@
 {
   "city": "Singapore",
-  "summary": "Visit the former City Hall and Supreme Court and learn how a small Beach Road hotel grew into Raffles Singapore.",
+  "summary": "Explore Singapore's civic buildings, heritage districts and hawker centres, with planning tips for food stops, walking and travel by MRT.",
   "historyTitle": "A port city’s monuments at walking scale",
   "history": [
     "Beach Road once served a city that received people and goods from across the region. Raffles started there as a small hotel. In the Civic District nearby, buildings erected for government now house the National Gallery. Their closeness makes it possible to connect the history of travelling through Singapore with the history of governing it, without making the day a long transfer between landmarks.",
@@ -39,10 +39,14 @@
     [
       "National Heritage Board · Early history of Raffles",
       "https://www.roots.gov.sg/collection-landing/listing/1161781"
+    ],
+    [
+      "Singapore Tourism Board · Neighbourhoods",
+      "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/"
     ]
   ],
   "focus": "Civic District, Raffles & Historic Hotels",
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "singapore.jpg",
     "w": 1133,
@@ -52,7 +56,8 @@
     "author": "Anthere",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Wikimania_Singapore_2023_118.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Wikimania_Singapore_2023_118.jpg",
+    "coverOnly": true
   },
   "walk": {
     "title": "Between the hotel and the gallery",
@@ -92,6 +97,41 @@
         "caption": "National Gallery Singapore",
         "alt": "National Gallery Singapore"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Start where the Civic District meets the river",
+      "text": "Choose a public place near the Singapore River where you can see both the older institutional buildings and the route towards the bay. Short walks around this district give a way to understand the relationship between trade, government and current arts venues. The streets and bridges help you see how different institutions were placed relative to arrivals by water. Spend enough time to follow one view back into the streets, especially if you plan to enter a museum. Checking a venue’s actual address first can keep a cultural visit from becoming just another stop on a fast circuit of the waterfront."
+    },
+    {
+      "id": "extended-2",
+      "title": "Give the National Gallery and its former civic buildings a focused visit",
+      "text": "At National Gallery Singapore, consider how the previous Supreme Court and City Hall buildings have been adapted for viewing art. Start with one collection or question about the history represented in the galleries. Read who made a piece, what it originally communicated and where its subject belongs. The architecture can be another stop on the same route if there is room to see the approach and how rooms have been connected. Confirm what is open if a particular display is important. A shorter subject-based visit gives context that will be useful when you return to the public spaces of the Civic District."
+    },
+    {
+      "id": "extended-3",
+      "title": "Use Chinatown and the hawker centres with time for conversation",
+      "text": "Choose a few streets in Chinatown with time for an exhibition, place of worship or meal. Give the arrival route and current public access their own attention, particularly at an active religious site. At a hawker centre, choose where to order and where you can sit without interfering with shared tables or routes. Think about what makes this form of public food service work for regular customers as well as visitors. A short meal stop is worth time if you see how the food is prepared and how a place stays useful throughout the day. Leave room for shopping or an independent walk afterwards."
+    },
+    {
+      "id": "extended-4",
+      "title": "Compare Kampong Gelam and Little India on separate routes",
+      "text": "Kampong Gelam and Little India each bring cultural and commercial places into a walk on a small scale. In Kampong Gelam, orient around Sultan Mosque and the public streets near it and check what access is offered. In Little India, select a food or business stop and see how the ordinary activity of the streets changes by time of day. Both deserve enough time to have their own theme. Check access or appointments for any museum rather than assuming hours are identical across the districts. A well-chosen short route in one area can add more than several hurried transfers."
+    },
+    {
+      "id": "extended-5",
+      "title": "Walk the Marina Bay waterfront after considering the older city",
+      "text": "The waterfront around Marina Bay provides a larger view of the modern city and a change of scale from the quays where you began. Pick one side for a public walk and see where bridges and gardens give further access. Gardens by the Bay can be treated as a longer outing with its own tickets or hours for specific facilities. Taking a short walk near the bay works independently if weather or time makes the full garden visit impractical. Choose where your walk will end before departure. The later waterfront’s routes and views are informative precisely when they are seen alongside the older river setting."
+    },
+    {
+      "id": "extended-6",
+      "title": "Choose accommodation by the exact transport paths",
+      "text": "A room near a station can work for several areas once you check the rail or walking connections you will actually use. An address near the Civic District or bay may suit evening trips or walking returns, while another location works for specific neighbourhood visits. Give one day to a central museum and the river. Save a different block to spend time in a market district or to see part of Marina Bay. Set an independent airport plan. A useful itinerary leaves room for weather and meal stops while giving each district time to show how its working streets, religious places and visitor settings fit together."
+    },
+    {
+      "id": "extended-7",
+      "title": "Keep heritage and food stops close together",
+      "text": "Choose a hawker centre around the neighbourhood you already intend to walk through. Check individual stall hours if a particular food is part of the itinerary. Different businesses can set their own schedules inside the same hall. Leave room to choose dishes once you arrive so that waiting for a single stall does not dictate the visit. Afterwards, observe how surrounding market streets, covered walkways and transport entrances connect to the food centre. That gives a sense of its part in the district's daily routines."
     }
   ],
   "explore": [
@@ -114,6 +154,42 @@
       "section": "stay",
       "label": "Visit Kuala Lumpur’s civic square and old railway district",
       "url": "/hotels/asia/my/Kuala%20Lumpur.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Singapore Tourism Board · Neighbourhoods",
+      "url": "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Singapore Tourism Board · Neighbourhoods",
+      "url": "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Singapore Tourism Board · Neighbourhoods",
+      "url": "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Singapore Tourism Board · Neighbourhoods",
+      "url": "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Singapore Tourism Board · Neighbourhoods",
+      "url": "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Singapore Tourism Board · Neighbourhoods",
+      "url": "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Singapore Tourism Board · Neighbourhoods",
+      "url": "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/"
     }
-  ]
+  ],
+  "seoTitle": "Singapore Travel Guide: Heritage Districts and Hawker Food"
 }

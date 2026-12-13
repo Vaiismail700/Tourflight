@@ -1,6 +1,6 @@
 {
   "city": "Buenos Aires",
-  "summary": "Explore the civic and social history of Recoleta through its cemetery, avenues and the Alvear Palace.",
+  "summary": "Plan a trip around Buenos Aires's central squares, historic districts, tango venues and waterfront, with advice on choosing where to stay.",
   "historyTitle": "A neighbourhood shaped by a church and an avenue",
   "history": [
     "Recoleta Cemetery began on land beside the church of Nuestra Señora del Pilar. As the city’s first public cemetery, it became a place where prominent families recorded their history through monuments. A few streets away, Avenida Alvear shows a different expression of the same district’s prominence, through avenues, grand residences and the social life around its hotels.",
@@ -40,10 +40,14 @@
     [
       "Buenos Aires Tourism · Recoleta heritage guide",
       "https://turismo.buenosaires.gob.ar/sites/turismo/files/751%20-%20Guia%20de%20Patrimonio_Parte%204.pdf#page=56"
+    ],
+    [
+      "Visit Argentina · Traditional Buenos Aires",
+      "https://www.argentina.travel/en/activities/traditional-buenos-aires"
     ]
   ],
   "focus": "Recoleta, Avenida Alvear & Alvear Palace",
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "buenos-aires.jpg",
     "w": 1200,
@@ -53,7 +57,8 @@
     "author": "Barcex",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_Avenida_Alvear_-_20090104-r.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_Avenida_Alvear_-_20090104-r.jpg",
+    "coverOnly": true
   },
   "walk": {
     "title": "Start at the cemetery, finish on the avenue",
@@ -93,6 +98,41 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
         "source": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_Avenida_Alvear_-_20090104-r.jpg"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Begin at Plaza de Mayo and follow Avenida de Mayo",
+      "text": "Plaza de Mayo makes the city’s public history visible through buildings for government, worship and earlier civic institutions. Stand where you can consider how these uses address the square from different sides. A separate short walk along Avenida de Mayo adds a different scale, showing the streets that connected this central space with later institutions. Check current public access if you want to see the Cabildo or another named interior. Even a short exterior visit has a good subject when it links the square and the routes beyond it. Verify any activity affecting the space before using it as a fixed meeting point."
+    },
+    {
+      "id": "extended-2",
+      "title": "Spend time with San Telmo’s market and ordinary streets",
+      "text": "Choose a manageable part of San Telmo and decide whether a market visit, food stop or architecture walk is the priority. Compare how shops use a narrow street with the activity around a larger square. Ask about an object or a preparation if the setting allows, leaving time to browse one place carefully. Check which businesses or events actually operate on your date, since the appearance of a busy market in photographs may reflect particular opening or event hours. A slow walk between the main streets and a nearby meal can give a worthwhile view of the neighbourhood without needing to cover every lane."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give La Boca its own itinerary",
+      "text": "Plan the exact route to the part of La Boca you want to see, such as Caminito or a scheduled venue. Allow for the return rather than treating the neighbourhood as an extension of a short walk around Plaza de Mayo. The public interpretation can put arts, work, migration and local football into context. Choose a small subject to follow rather than assuming a set of brightly painted fronts represents the whole district. A particular venue or event has its own hours and location. Verify them before planning the entire day around the outing and leave room for time within the designated visitor areas."
+    },
+    {
+      "id": "extended-4",
+      "title": "Make Recoleta a cultural visit distinct from the waterfront",
+      "text": "At Recoleta, decide whether the cemetery, a museum or a short public walk is the focus. If you visit the cemetery, follow public guidance and use the memorials to consider which lives or families are represented and how architecture communicates remembrance. It remains a place with a different purpose from a museum or open square. Check opening and access separately for any collection. A focused visit makes a useful addition to a trip concerned with city history, especially after seeing the government square and market streets. Leave a practical meeting location if people in your group choose different parts of the district."
+    },
+    {
+      "id": "extended-5",
+      "title": "Read Puerto Madero through the waterfront setting",
+      "text": "Give part of the waterfront its own route and choose a public point where older dock structures and newer buildings can be considered together. The development of the area shows a shift in how some space once used by the port has been reused. Look at the width of the docks and the ways bridges and paths connect them to the surrounding land. A short crossing or open walk gives a change of pace after the areas of dense streets. If you are going for dinner or an evening event, check the exact address and return route separately rather than expecting the nearest point on a map to be a practical entrance."
+    },
+    {
+      "id": "extended-6",
+      "title": "Choose a stay for repeated journeys and evenings",
+      "text": "A room close to the older central streets can simplify visits to Plaza de Mayo and San Telmo. A different district may make sense if performances, dining or attending an event determines your evenings. Compare the exact walk or transfer from the hotel and plan the airport route independently. Put one day aside for civic history and a market walk. Reserve the other for Recoleta, a performance or a more substantial outing to La Boca. This leaves space for each district’s specific history rather than spending most of a short stay getting between fixed attractions."
+    },
+    {
+      "id": "extended-7",
+      "title": "Fit a late cultural event into the day",
+      "text": "If tango or a theatre performance is part of the trip, select the evening venue before deciding where else to go. A class, a social dance and a staged performance give visitors different ways into the culture. Check what audience participation involves and find the advertised start time and address, especially when a business has more than one venue. Plan a direct return and save a nearby place for a meal if your day already includes several long crossings of the city. More time in one district can make an evening event easier to enjoy."
     }
   ],
   "explore": [
@@ -115,6 +155,42 @@
       "section": "walk",
       "label": "Compare another walk through historic squares and streets in Lisbon",
       "url": "/hotels/europe/pt/Lisbon.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Argentina · Traditional Buenos Aires",
+      "url": "https://www.argentina.travel/en/activities/traditional-buenos-aires"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Visit Argentina · Traditional Buenos Aires",
+      "url": "https://www.argentina.travel/en/activities/traditional-buenos-aires"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Visit Argentina · Traditional Buenos Aires",
+      "url": "https://www.argentina.travel/en/activities/traditional-buenos-aires"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Visit Argentina · Traditional Buenos Aires",
+      "url": "https://www.argentina.travel/en/activities/traditional-buenos-aires"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Visit Argentina · Traditional Buenos Aires",
+      "url": "https://www.argentina.travel/en/activities/traditional-buenos-aires"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Visit Argentina · Traditional Buenos Aires",
+      "url": "https://www.argentina.travel/en/activities/traditional-buenos-aires"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Visit Argentina · Traditional Buenos Aires",
+      "url": "https://www.argentina.travel/en/activities/traditional-buenos-aires"
     }
-  ]
+  ],
+  "seoTitle": "Buenos Aires Travel Guide: Historic Districts and Tango"
 }

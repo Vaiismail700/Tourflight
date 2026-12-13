@@ -1,7 +1,7 @@
 {
   "heading": "Mérida",
   "historyTitle": "Augusta Emerita through its bridge, theatre and Alcazaba",
-  "summary": "Trace Mérida’s Roman foundation, theatres and the later fortress beside its Guadiana crossing.",
+  "summary": "Explore Mérida’s theatre and amphitheatre, Roman art museum, Temple of Diana, Guadiana bridge and Los Milagros aqueduct.",
   "history": [
     "Trace Mérida’s Roman foundation, theatres and the later fortress beside its Guadiana crossing."
   ],
@@ -56,6 +56,41 @@
         "alt": "Remains inside the Alcazaba of Mérida",
         "caption": "Remains inside the Alcazaba of Mérida"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "See the theatre and amphitheatre as distinct shapes",
+      "text": "At Mérida’s main Roman sites, begin by distinguishing the purpose of the theatre from that of the amphitheatre beside it. In the theatre, the seating addresses a stage and a designed scenic background. In the amphitheatre, the seats surround a central arena. Look at the approaches into and within the sites and use the interpretation to consider how each managed the movement of larger audiences. Check the arrangements if you are going for a modern festival performance. That experience has a different relationship to the surviving stone than a daytime archaeological visit and its entry may follow an independent schedule."
+    },
+    {
+      "id": "extended-2",
+      "title": "Look at the objects in the National Museum of Roman Art",
+      "text": "Use the museum to examine objects whose original sites or uses can be put alongside the buildings you have already seen. A sculpture or inscription might tell you who paid for something, what it was intended to commemorate and where it once stood. Seeing it in a museum gives you time for a closer look, while the theatre or streets help you think about its lost original setting. Choose a few pieces that follow a useful theme. Check the arrangements if you want to see a particular gallery, leaving enough time for the visitor route instead of treating it as an extra room beside the archaeological site."
+    },
+    {
+      "id": "extended-3",
+      "title": "Find the Temple of Diana along ordinary city streets",
+      "text": "The structure known as the Temple of Diana stands within the modern centre. Use the visitor information to distinguish the traditional name from how historians interpret the ancient temple’s purpose. Look at its columns and raised form from one side, then move to a different public approach for the setting in relation to neighbouring buildings. Its location makes it possible to consider how the Roman city survives within a modern shopping route. Allow time to see its relationship to later building phases. A short stop here adds a distinct religious or civic setting to a visit that may already have devoted considerable time to public entertainment venues."
+    },
+    {
+      "id": "extended-4",
+      "title": "Give the Puente Romano a return route",
+      "text": "The Roman bridge across the Guadiana offers a chance to consider how the settlement connected to wider roads and travel. Walk an accessible stretch, finding a point that gives you a view back towards the centre. The role of a bridge built for movement becomes more apparent once you see how much water and ground it has to cross. Nearby archaeology and the Alcazaba offer perspectives from different periods. If you are including them, check how to make the connection from the public paths. A bridge walk can be the whole outdoor part of your itinerary when you have already spent a morning in ruins and indoors."
+    },
+    {
+      "id": "extended-5",
+      "title": "Read the Los Milagros Aqueduct in its landscape",
+      "text": "The remains of the Los Milagros Aqueduct make an independent outing, especially if your main interest is the practical infrastructure that supported Roman urban life. From a public viewpoint, consider how the line of the arches follows a route that needed to carry water across different heights. Pay attention to surviving sections rather than expecting a full working system to remain visible. A longer visit to Mérida can compare this evidence with buildings that used water or public space within the old centre. Check the route from your actual starting point, leaving room to return for another visit or onward transport."
+    },
+    {
+      "id": "extended-6",
+      "title": "Separate circus visits from the city’s most familiar ruins",
+      "text": "If the Roman circus is on your list, check how to approach it and give its form a separate purpose in the visit. The long space made for racing is different from the oval amphitheatre. Look at what is left at ground level with a plan or explanation of where the course and stands were. This lets you see an attraction whose scale can be harder to understand than a well-preserved scenic wall. A day concerned with Roman entertainment can compare the three different sites, while a visitor interested in city infrastructure may prefer to spend the additional time at the bridge or aqueduct."
+    },
+    {
+      "id": "extended-7",
+      "title": "Choose a base for early entry or rail plans",
+      "text": "A hotel in the centre lets you break the archaeology into short walks and longer appointments. Check the approach from your railway station if you will be leaving early and the actual route to the amphitheatre and museum if they determine the first morning. Group the theatre and amphitheatre with the Roman art museum on one day. Allow a different block for the temple, bridge and aqueduct rather than trying to tick off every monument before lunch. Mérida works as a city break because public streets continue to connect Roman remains; leaving a walk without an appointment can therefore be a substantial part of the trip."
     }
   ],
   "editorialLinks": [
@@ -83,6 +118,41 @@
       "section": "walk",
       "label": "Compare the Roman provincial centres of Mérida and Tarraco",
       "url": "/hotels/europe/es/Tarragona.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Spain Tourism · Mérida",
+      "url": "https://www.spain.info/en/destination/merida/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Spain Tourism · Mérida",
+      "url": "https://www.spain.info/en/destination/merida/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Spain Tourism · Mérida",
+      "url": "https://www.spain.info/en/destination/merida/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Spain Tourism · Mérida",
+      "url": "https://www.spain.info/en/destination/merida/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Spain Tourism · Mérida",
+      "url": "https://www.spain.info/en/destination/merida/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Spain Tourism · Mérida",
+      "url": "https://www.spain.info/en/destination/merida/"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Spain Tourism · Mérida",
+      "url": "https://www.spain.info/en/destination/merida/"
     }
   ],
   "sources": [
@@ -97,9 +167,13 @@
     [
       "Mérida Tourism · The Alcazaba",
       "https://turismomerida.org/what-to-see/arab-citadel/"
+    ],
+    [
+      "Spain Tourism · Mérida",
+      "https://www.spain.info/en/destination/merida/"
     ]
   ],
-  "revised": "2026-12-07",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Planning a historical visit",
@@ -109,7 +183,7 @@
     "title": "Choosing where to stay",
     "text": "A central base allows a rest between the river and archaeological sites."
   },
-  "seoTitle": "Mérida history and travel guide",
+  "seoTitle": "Mérida Travel Guide: Roman Theatre, Bridge and Museum",
   "city": "Merida",
   "focus": "Augusta Emerita through its bridge, theatre and Alcazaba",
   "photo": {
@@ -121,6 +195,7 @@
     "source": "https://commons.wikimedia.org/wiki/File:Roman_Bridge_of_M%C3%A9rida_2023.jpg",
     "file": "history-merida-es-0.jpg",
     "alt": "The Roman bridge over the Guadiana in Mérida",
-    "caption": "The Roman bridge over the Guadiana in Mérida"
+    "caption": "The Roman bridge over the Guadiana in Mérida",
+    "coverOnly": true
   }
 }

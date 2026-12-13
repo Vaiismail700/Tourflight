@@ -1,7 +1,7 @@
 {
   "heading": "Almaty",
   "historyTitle": "From Verny to an independent Kazakhstan’s first capital",
-  "summary": "Read Almaty’s history through the mountain setting, the wooden Ascension Cathedral and the Central State Museum.",
+  "summary": "Explore the Ascension Cathedral, Green Bazaar and Central State Museum, then plan independent visits to Kok Tobe and Medeu.",
   "history": [
     "Read Almaty’s history through the mountain setting, the wooden Ascension Cathedral and the Central State Museum."
   ],
@@ -62,6 +62,36 @@
         "caption": "Central State Museum in Almaty",
         "alt": "Central State Museum in Almaty"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "See the cathedral within Panfilov Park",
+      "text": "Plan the opening walk around the relationship between the Ascension Cathedral and its park. The gap between the coloured timber exterior and the surrounding trees gives visitors room to see the whole building. Stand where you can look at more than one face, then consider what becomes visible at a shorter distance. Give attention to the park as a public place with its own memorial spaces and uses. Check access if you hope to enter the cathedral and respect worship and local guidance. An exterior view gives a coherent route even if you cannot enter that day."
+    },
+    {
+      "id": "extended-2",
+      "title": "Follow the streets to the Green Bazaar",
+      "text": "The Green Bazaar offers a view of the city based on food and commercial life. Take time to read the arrangement of goods and where visitors and regular customers move through the building. Try something that gives you a way to ask about a regional food, rather than treating the visit as a contest to sample numerous products. A market visit pairs naturally with the park walk, especially if you leave time to cross between the sites. Give yourself a meeting point that is easy to find outside if people in your party want to explore the shops at different speeds."
+    },
+    {
+      "id": "extended-3",
+      "title": "Compare a city monument with the Central State Museum",
+      "text": "The Central State Museum presents material from a wider region and much longer span than a walk around the old capital. Choose a few displays that help explain how national and local history fit together. An archaeological collection may trace exchange and ways of life that reach well beyond the boundaries of a modern city. An exhibit connected with the modern state can shed light on institutions and memories that became important in Almaty during its time as a capital. Check the museum’s programme if you want to see a particular collection, and leave the rest of the itinerary flexible enough to accommodate the time you spend inside."
+    },
+    {
+      "id": "extended-4",
+      "title": "Look for the mountain edge from Kok Tobe",
+      "text": "Give Kok Tobe a separate outing if you want a view of the city in relation to higher ground. Check the current transport and any service interruptions before planning around the cable car. The view helps place the broad urban grid and the foothills in the same picture. If conditions obscure the mountains, turn some of the time back toward indoor visits rather than trying to fit the outing into a rushed slot later. A clear day gives a more concrete sense of how the land around Almaty shaped the way it developed. That is useful context for the older account of the Verny settlement."
+    },
+    {
+      "id": "extended-5",
+      "title": "Treat Medeu as an independent trip",
+      "text": "The Medeu sports complex belongs to a mountain outing rather than a quick detour from the city markets. Find current information about access, transport and any activity you are thinking of joining. Bring clothing that suits the conditions at the place you are actually visiting. Leave time to see how the slopes and valley enclose the venue even if a particular sporting facility is unavailable. A visitor interested mainly in urban history can save the extra journey for another day rather than giving up a museum slot to see the site briefly. The outings serve different interests and both work when there is time for the return journey."
+    },
+    {
+      "id": "extended-6",
+      "title": "Make the repeated journey determine your stay",
+      "text": "A central hotel gives a short start for market visits and evening meals, and may be more convenient than a hillside address for museums. If the main reason for the trip is time outside the centre, check the actual connection from a potential hotel instead of relying on the district name. In a two-day plan, put Panfilov Park and the bazaar together and reserve a separate block for the museum or a foothill outing. Add another mountain stop only when conditions and time make it practical. Check airport and early train trips independently, particularly if your chosen address was selected for sightseeing rather than onward transport."
     }
   ],
   "editorialLinks": [
@@ -89,6 +119,36 @@
       "section": "walk",
       "label": "Compare the history of Tashkent",
       "url": "/hotels/asia/uz/Tashkent.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Kazakh Tourism · Almaty attractions",
+      "url": "https://kazakhstan.travel/en/regions/almaty"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Kazakh Tourism · Almaty attractions",
+      "url": "https://kazakhstan.travel/en/regions/almaty"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Kazakh Tourism · Almaty attractions",
+      "url": "https://kazakhstan.travel/en/regions/almaty"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Kazakh Tourism · Almaty attractions",
+      "url": "https://kazakhstan.travel/en/regions/almaty"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Visit Almaty · City visitor guide and Medeu",
+      "url": "https://visitalmaty.kz/wp-content/themes/visitwp/media/putevoditel_po_Almaty.pdf#page=38"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Kazakh Tourism · Almaty attractions",
+      "url": "https://kazakhstan.travel/en/regions/almaty"
     }
   ],
   "sources": [
@@ -103,9 +163,17 @@
     [
       "Kazakh Tourism · Central State Museum",
       "https://kazakhstan.travel/en/attractions/410"
+    ],
+    [
+      "Kazakh Tourism · Almaty attractions",
+      "https://kazakhstan.travel/en/regions/almaty"
+    ],
+    [
+      "Visit Almaty · City visitor guide and Medeu",
+      "https://visitalmaty.kz/wp-content/themes/visitwp/media/putevoditel_po_Almaty.pdf#page=38"
     ]
   ],
-  "revised": "2026-12-07",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Planning a historical visit",
@@ -115,7 +183,7 @@
     "title": "Choosing where to stay",
     "text": "Check the route between your accommodation and the park, museum and uphill stops. The gradient can matter as much as the distance."
   },
-  "seoTitle": "Almaty history and travel guide",
+  "seoTitle": "Almaty Travel Guide: Panfilov Park, Green Bazaar and the Foothills",
   "city": "Almaty",
   "focus": "From Verny to an independent Kazakhstan’s first capital",
   "photo": {

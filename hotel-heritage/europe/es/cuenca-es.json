@@ -1,7 +1,7 @@
 {
   "heading": "Cuenca",
   "historyTitle": "A town between two gorges, its cathedral and the hanging houses",
-  "summary": "Follow Cuenca’s fortified ridge, the city built after 1177 and houses adapted to a cliff edge.",
+  "summary": "Explore Cuenca’s Hanging Houses, Cathedral Square, Puente de San Pablo and the Museum of Spanish Abstract Art.",
   "history": [
     "Follow Cuenca’s fortified ridge, the city built after 1177 and houses adapted to a cliff edge."
   ],
@@ -56,6 +56,41 @@
         "alt": "The Casas Colgadas above the Huécar",
         "caption": "The Casas Colgadas above the Huécar"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Locate both gorges before walking through the centre",
+      "text": "Cuenca’s historic core sits high between the gorges of the Júcar and Huécar. Begin by finding these rivers on a map and identifying which way leads from the cathedral to the famous views of the Hanging Houses. On the ground, streets and turns conceal much of the overall shape, so a public viewpoint can do more to orient a first visit than an extended search from lane to lane. Give yourself time to compare the slope on one side with the high ground across the river. The city’s form is an important part of its history because the available land affects how and where buildings could grow."
+    },
+    {
+      "id": "extended-2",
+      "title": "Read Plaza Mayor from its sloping approaches",
+      "text": "The old town’s Plaza Mayor gives a starting point where you can see the cathedral and the streets that connect the square to other levels of the city. The scale of the place is different depending on which side you enter. Pause with a clear line of sight to the cathedral façade before choosing whether to go indoors. Check current visitor access around worship and confirm where you need to enter for any separately arranged visit. A loop around the square and nearby streets remains worthwhile even if the time available is too short to enter more than one of the major buildings."
+    },
+    {
+      "id": "extended-3",
+      "title": "See the Hanging Houses from the other side of the gap",
+      "text": "The Casas Colgadas are easier to understand when seen across the Huécar gorge. Use the public approach to the Puente de San Pablo only if the route and height are comfortable for you. Look up at how the houses meet the edge of the cliff and where their projecting parts sit. Across the bridge, take a few minutes to compare what you can see of the houses with the view directly beside them. Together, the two positions explain why the architectural form became such a widely recognised image of the city. Use the earlier map view to place the other gorge separately."
+    },
+    {
+      "id": "extended-4",
+      "title": "Put abstract art in the context of the Casas del Rey",
+      "text": "The Museum of Spanish Abstract Art occupies the Casas del Rey within the Hanging Houses group. Make time to see the works as well as the interiors, which have a strong relationship to their location on the edge of the city. Select a few paintings or sculptures and give them time rather than hurrying to a window or viewpoint. Then look at how the rooms affect your route between works. The museum gives a focused cultural experience within a building that people often encounter only from a distance. Confirm its current opening information and keep space in the day for a return viewpoint."
+    },
+    {
+      "id": "extended-5",
+      "title": "Walk towards the other gorge for another view",
+      "text": "Choose a public path or viewpoint facing the Júcar rather than staying on the same side for the whole visit. The spaces on that side let you compare how buildings line the ground and how land opens out beyond them. Plan the walk around a known return route rather than following an arbitrary length of path. It is easy to spend longer looking for a comfortable approach than your initial plan allows. If mobility or weather affects the day, use a viewpoint closer to the upper town and devote more of the time to the central collections or public squares."
+    },
+    {
+      "id": "extended-6",
+      "title": "Give the former convent across the bridge a different scale of visit",
+      "text": "The former convent of San Pablo stands across the Huécar from the old town and has a useful position for understanding the shape of the gorge. Look at the scale of the building against the slope and the crossing before planning any visit in or around it. The site shows another way an institution could choose a place within sight of the city but physically apart from it. Check what public areas you can actually use and be considerate of the accommodation operating there. The public route across the bridge often provides the view needed to understand the setting even when you make no separate booking."
+    },
+    {
+      "id": "extended-7",
+      "title": "Work out railway transfers and gradients before choosing a room",
+      "text": "A central old-town address makes repeated walks on the ridge easier, while a modern-city hotel may be convenient for a different set of journeys. Verify the actual station and transfer before connecting an early departure with a stay in the upper town. Check how you will reach the entrance with luggage. A first day can concentrate on the square, cathedral area, Hanging Houses and the bridge. On a second day, allow time to see the Júcar side and another collection or viewpoint. You will learn more from giving each side of the ridge attention than from seeing every site at one pace."
     }
   ],
   "editorialLinks": [
@@ -83,6 +118,41 @@
       "section": "walk",
       "label": "Compare Toledo’s rocky urban setting",
       "url": "/hotels/europe/es/Toledo.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Spain Tourism · Cuenca",
+      "url": "https://www.spain.info/en/destination/cuenca/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Spain Tourism · Cuenca",
+      "url": "https://www.spain.info/en/destination/cuenca/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Spain Tourism · Cuenca",
+      "url": "https://www.spain.info/en/destination/cuenca/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Spain Tourism · Cuenca",
+      "url": "https://www.spain.info/en/destination/cuenca/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Spain Tourism · Cuenca",
+      "url": "https://www.spain.info/en/destination/cuenca/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Spain Tourism · Cuenca",
+      "url": "https://www.spain.info/en/destination/cuenca/"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Spain Tourism · Cuenca",
+      "url": "https://www.spain.info/en/destination/cuenca/"
     }
   ],
   "sources": [
@@ -91,7 +161,7 @@
       "https://whc.unesco.org/en/list/781/"
     ],
     [
-      "Spain Tourism · Old Cuenca and its cathedral",
+      "Spain Tourism · Cuenca",
       "https://www.spain.info/en/destination/cuenca/"
     ],
     [
@@ -99,7 +169,7 @@
       "https://www.visitcuenca.es/es/content/descubre-arte-contemporaneo-museos/museo-de-arte-abstracto-espanol"
     ]
   ],
-  "revised": "2026-12-07",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Planning a historical visit",
@@ -109,7 +179,7 @@
     "title": "Choosing where to stay",
     "text": "Check gradients before choosing lodging in the upper town."
   },
-  "seoTitle": "Cuenca history and travel guide",
+  "seoTitle": "Cuenca Travel Guide: Hanging Houses, Gorges and Abstract Art",
   "city": "Cuenca",
   "focus": "A town between two gorges, its cathedral and the hanging houses",
   "photo": {

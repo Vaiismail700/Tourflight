@@ -1,9 +1,9 @@
 {
   "heading": "Lübeck",
   "historyTitle": "The merchant island on the Trave",
-  "seoTitle": "Lübeck — The merchant island on the Trave",
+  "seoTitle": "Lübeck Travel Guide: Holstentor, Hanseatic Old Town and Trave",
   "focus": "The merchant island on the Trave",
-  "summary": "Follow Lübeck’s rise in the Hanseatic trading towns, from the Holsten Gate and salt warehouses to the civic square and the alleys behind merchant streets.",
+  "summary": "Walk Lübeck's island centre from the Holstentor to the market and Trave, and explore Hanseatic history, brick churches and literary collections.",
   "history": [
     "Follow Lübeck’s rise in the Hanseatic trading towns, from the Holsten Gate and salt warehouses to the civic square and the alleys behind merchant streets."
   ],
@@ -31,6 +31,41 @@
       "title": "Ways to read the city today",
       "text": "The European Hansemuseum puts Lübeck’s commercial history into the context of the other towns in the league. The city is also associated with marzipan, which provides a different point of entry to its food culture. Leave time for a small shop or café after the museum and for ordinary residential alleys beyond the busiest attractions.",
       "more": []
+    },
+    {
+      "id": "extended-1",
+      "title": "Cross into the old town with the Holstentor in context",
+      "text": "Walk towards the Holstentor from a point that takes in both the approaches and the water. The gate's height and the space around it make sense in relation to movement into an island city. Visit the interior where possible and leave time for a view back towards it after crossing. The UNESCO-listed old town is an assemblage of streets, churches, storage places and commercial properties. Use the way from the gate to the market to begin fitting those pieces together. Look out for the streets that lead down to the water so you can choose one for a later visit. A single walk from station side to gate to market gives an adaptable framework before you set times for museums."
+    },
+    {
+      "id": "extended-2",
+      "title": "See how trade used a river edge and a street",
+      "text": "Merchant buildings have approaches that work in several directions, and the Trave offers views of how urban blocks relate to the water. Set aside a walk that begins on a central street and ends at a place where you can study the old town from near the bank. See which buildings signal storage or delivery, and consider how products went between a boat, a warehouse and a commercial building. A waterfront without vehicular traffic may still give hints about its former working scale. Choose a clearly public route and know where to get back into the centre. The street pattern makes the trading story more tangible than an outline of the Hanseatic League alone."
+    },
+    {
+      "id": "extended-3",
+      "title": "Use the market and St Mary's to compare civic and religious authority",
+      "text": "Take in the exterior of the town hall, the market and the approaches to St Mary's Church at a comfortable pace. These spaces put different institutions near enough for their sizes and public roles to be compared. Check which parts are open for visitors and where guided tours make their entrance. Use one indoor visit to ask how a rich merchant city expressed wealth and authority through large public buildings. Outside again, observe the line of gables leading into smaller streets. Continuing the walk to a different church, such as Lübeck Cathedral, broadens the picture while keeping a single question in mind about who used the different spaces."
+    },
+    {
+      "id": "extended-4",
+      "title": "Give the European Hansemuseum a concrete question",
+      "text": "Use the museum to investigate one part of the Hanseatic story, such as shipping routes, markets or negotiations across cities. Find out which exhibits are open and give the collection enough time before returning to the streets. A useful exercise is to choose a trade good and try to follow what its movement would require. Look at transport, security, contracts and storage. This puts the display into a relationship with the waterfront and the market you have walked through. An exhibit based on long-distance connections can fit a journey that also takes in Wismar, Stralsund or other Baltic places. Each individual city still deserves a separate look at the townscape that supported trade."
+    },
+    {
+      "id": "extended-5",
+      "title": "Make space for reading, food or residential lanes",
+      "text": "Authors associated with Lübeck, including Thomas Mann and Günter Grass, can offer another focus for a visit. Check current museum and exhibition arrangements rather than assuming a particular historic house is accessible as usual. A walk in publicly accessible lanes or a stop for marzipan gives a different way of seeing how the city presents itself today. Enter residential courtyards only where clearly open to visitors. A short route with one cultural stop and a break can feel substantial because the historic blocks contain so many changes of scale. Treat the choice as flexible where it would otherwise crowd an important museum visit."
+    },
+    {
+      "id": "extended-6",
+      "title": "Compare a central stay with a visit to Travemünde",
+      "text": "Accommodation in the island centre makes several landmarks easy to connect by foot. Check the travel route from the station and an evening stop for the actual property address. If Travemünde is part of your itinerary, give the railway or other onward journey its own time and check the connection to the place you will visit. The port at the river's mouth offers a different setting from the old town. Consider a central day with the market and museum before committing to a half-day on the coast. Space for a second walk beside the Trave can make your look at the centre feel complete without doubling your travel time."
+    },
+    {
+      "id": "extended-7",
+      "title": "Find a second view of the gate",
+      "text": "At another hour, approach the Holstentor from the centre and see how the skyline, wall and roadway are arranged in reverse. This shorter walk can be added around a meal or departure without making the route depend on another museum."
     }
   ],
   "walk": {
@@ -125,7 +160,55 @@
       "section": "walk",
       "url": "/hotels/history/lubeck-market-and-st-marys/",
       "label": "Lübeck’s market square and St Mary’s Church"
+    },
+    {
+      "section": "chapter-4",
+      "label": "UNESCO World Heritage Centre · Hanseatic City of Lübeck",
+      "url": "https://whc.unesco.org/en/list/272"
+    },
+    {
+      "section": "chapter-5",
+      "label": "UNESCO World Heritage Centre · Hanseatic City of Lübeck",
+      "url": "https://whc.unesco.org/en/list/272"
+    },
+    {
+      "section": "chapter-6",
+      "label": "UNESCO World Heritage Centre · Hanseatic City of Lübeck",
+      "url": "https://whc.unesco.org/en/list/272"
+    },
+    {
+      "section": "chapter-7",
+      "label": "UNESCO World Heritage Centre · Hanseatic City of Lübeck",
+      "url": "https://whc.unesco.org/en/list/272"
+    },
+    {
+      "section": "chapter-8",
+      "label": "UNESCO World Heritage Centre · Hanseatic City of Lübeck",
+      "url": "https://whc.unesco.org/en/list/272"
+    },
+    {
+      "section": "chapter-9",
+      "label": "UNESCO World Heritage Centre · Hanseatic City of Lübeck",
+      "url": "https://whc.unesco.org/en/list/272"
+    },
+    {
+      "section": "chapter-10",
+      "label": "UNESCO World Heritage Centre · Hanseatic City of Lübeck",
+      "url": "https://whc.unesco.org/en/list/272"
     }
   ],
-  "city": "Lübeck"
+  "city": "Lübeck",
+  "photo": {
+    "file": "tf66-lubeck-heritage.jpg",
+    "w": 1280,
+    "h": 851,
+    "caption": "View of Lübeck, Germany (resized)",
+    "alt": "View of Lübeck, Germany",
+    "author": "Oleg Dejan",
+    "source": "https://commons.wikimedia.org/wiki/File:L%C3%BCbeck_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "coverOnly": true
+  },
+  "revised": "2026-12-14"
 }

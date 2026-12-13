@@ -1,6 +1,6 @@
 {
   "city": "Manila",
-  "summary": "Explore Fort Santiago and Intramuros, then trace Manila's waterfront history through The Manila Hotel.",
+  "summary": "Explore Intramuros, civic museums and Manila's trading districts, with guidance on putting walks, travel times and hotel locations together.",
   "historyTitle": "A fortified city and a hotel by the bay",
   "history": [
     "Fort Santiago’s location at the mouth of the Pasig River explains its military role over several centuries. Walk from the fort into Intramuros and its relationship to the walled streets becomes clearer. Farther toward the bay, the Manila Hotel stands within a much later plan for public space. The two areas explain different ways Manila used its waterfront.",
@@ -39,10 +39,14 @@
     [
       "Intramuros Administration · Museo ni Rizal",
       "https://intramuros.gov.ph/mnr/"
+    ],
+    [
+      "Intramuros Administration · Visitor information",
+      "https://intramuros.gov.ph/faq/"
     ]
   ],
   "focus": "Intramuros, Fort Santiago & The Manila Hotel",
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "manila.jpg",
     "w": 1133,
@@ -52,7 +56,8 @@
     "author": "Patrickroque01",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Manila_hotel_luneta_(2012).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Manila_hotel_luneta_(2012).jpg",
+    "coverOnly": true
   },
   "walk": {
     "title": "Make the fort and the bay separate stops",
@@ -92,6 +97,41 @@
         "caption": "Rizal Park",
         "alt": "Rizal Park"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Read Intramuros first at the scale of enclosure",
+      "text": "Begin with a public approach to one of Intramuros’s gates or walls. Take some time to see where the walled district meets wider roads and groups of buildings elsewhere in Manila. Look at the space needed to pass through a defended boundary and where the streets within it lead you afterwards. This helps explain the importance of the former enclosed colonial centre beyond its surviving monuments. A short map-based circuit will let you return from an interior visit by a different public route. Check which parts of any wall route are actually open and suited to your group before relying on them to connect two appointments."
+    },
+    {
+      "id": "extended-2",
+      "title": "Set aside time for Fort Santiago and Rizal’s story",
+      "text": "Fort Santiago gives visitors a specific site for considering the history of defence and imprisonment. The place is associated with José Rizal, and the interpretation can help place his detention within the last period of Spanish rule. Give time to study the setting and evidence, rather than simply moving through the grounds en route to another museum. See how the fort occupies one part of the enclosure and relates to water before turning to the rooms or memorial areas. Verify the operator’s current entry and accessibility guidance if the site is the main reason for the visit."
+    },
+    {
+      "id": "extended-3",
+      "title": "Compare San Agustin with another institution in the old city",
+      "text": "San Agustin Church offers a distinct religious history within Intramuros. Check visiting arrangements for the church and any museum or adjoining spaces independently. Give the exterior an approach from a public point before going in, particularly if a service affects access. Inside or in available exhibit areas, read the setting and purpose of an object before letting an ornate surface stand in for an entire historical period. A smaller domestic museum such as Casa Manila can give a separate view of urban life. Allow enough time to see how rooms and belongings were organised, using the venue’s interpretation for what is reconstructed and what is historic."
+    },
+    {
+      "id": "extended-4",
+      "title": "Walk towards Rizal Park and the National Museum precinct",
+      "text": "Rizal Park gives an open civic setting beyond the older enclosure. Begin with a view across the public ground and notice how buildings and roads address it. Use the same outing to consider either a museum or the public memorial landscape rather than expecting every site around the park to fit one entry schedule. The National Museum’s different collections operate in different buildings. Select the collection that best fits your interest and verify the address. A route with a pause before entering makes the museum visit independent rather than a place you pass through quickly while heading away from the park."
+    },
+    {
+      "id": "extended-5",
+      "title": "Give Binondo a separate subject and practical approach",
+      "text": "For a meal, market visit or religious building in Binondo, pick a starting point and check the transfer from your actual location. The commercial streets have their own history associated with Chinese and Chinese-Filipino communities. A short walk and a food stop can provide insights into everyday exchange and cultural continuity. Ask about a dish or building when the setting gives enough opportunity to learn about it. The district deserves time beyond its busiest passages. Plan a way to regroup and return without relying on the same time estimates you would use for walking within the walled city."
+    },
+    {
+      "id": "extended-6",
+      "title": "Choose a hotel by the last journey of the day",
+      "text": "An address near a historic site gives an easy start only if you can reach its actual entrance comfortably. Compare the rail, airport or evening journeys you expect to make, especially where your accommodation and the principal visits are in different districts. Give Intramuros and one selected interior a substantial first block. On another day, use the open area around Rizal Park, a national collection or Binondo for a separate purpose. A plan that distinguishes distances between districts from short walks within each one leaves more time to see objects, rooms and public spaces carefully."
+    },
+    {
+      "id": "extended-7",
+      "title": "A museum route across the civic landscape",
+      "text": "Use one of the National Museum buildings near Rizal Park to give your day a focus beyond the fortifications. Select a collection based on whether you want to learn through artworks, artifacts or natural history. Identify the right building and entrance before walking there. In the galleries, note which exhibits concern Manila directly and which provide a broader Philippine context. A short visit to the park afterwards lets you think about the connections between the cultural buildings and public space, and avoids carrying the same questions from one museum gallery directly into another."
     }
   ],
   "explore": [
@@ -114,6 +154,42 @@
       "section": "stay",
       "label": "Try another Southeast Asian old-city and harbour route in Jakarta",
       "url": "/hotels/asia/id/Jakarta.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Intramuros Administration · Visitor information",
+      "url": "https://intramuros.gov.ph/faq/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Intramuros Administration · Visitor information",
+      "url": "https://intramuros.gov.ph/faq/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Intramuros Administration · Visitor information",
+      "url": "https://intramuros.gov.ph/faq/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Intramuros Administration · Visitor information",
+      "url": "https://intramuros.gov.ph/faq/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Intramuros Administration · Visitor information",
+      "url": "https://intramuros.gov.ph/faq/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Intramuros Administration · Visitor information",
+      "url": "https://intramuros.gov.ph/faq/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Intramuros Administration · Visitor information",
+      "url": "https://intramuros.gov.ph/faq/"
     }
-  ]
+  ],
+  "seoTitle": "Manila Travel Guide: Intramuros, Museums and Heritage"
 }

@@ -1,7 +1,7 @@
 {
   "city": "Agra, Uttar Pradesh",
   "heading": "Agra",
-  "summary": "See how Mughal rulers used the Yamuna River, then choose a hotel base around the Taj Mahal or closer to central Agra.",
+  "summary": "Explore the Taj Mahal, Agra Fort and Fatehpur Sikri with a guide to Mughal history, river views, neighbourhoods and planning your stay.",
   "focus": "Taj Mahal, Agra Fort & Where to Stay",
   "historyTitle": "Two Mughal monuments with different purposes",
   "history": [
@@ -37,6 +37,41 @@
         "caption": "Taj Mahal",
         "alt": "Taj Mahal"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Read the Taj Mahal from the garden approach",
+      "text": "Check the current entrance arrangements for the Taj Mahal and choose enough time for the approach. The first view from a gateway establishes the relationship among the garden, central path and mausoleum. Walk part of the route before trying to examine individual materials or carved surfaces close up. The sequence explains why the building’s position and symmetry matter as much as its familiar outline. Leave room to pause at a permitted point. If travelling with others, agree on a clear place to meet afterwards and check any restrictions on what may be carried through the visitor controls. A careful approach deserves as much attention as a distant photograph."
+    },
+    {
+      "id": "extended-2",
+      "title": "Set Agra Fort in a different part of Mughal history",
+      "text": "Agra Fort provides a context for the residence and work of the Mughal court. The route into the permitted areas gives a sense of controlled access and changes of level. From there, follow a few rooms or courtyards whose uses are identified and give them time to establish a clear contrast with a garden-tomb. A fort can contain protected spaces for government and life as well as monumental entrances. Check the site’s information for what can be visited on the day. The river landscape gives both World Heritage sites a broader geographical context even though their routes, purposes and surviving buildings are distinct."
+    },
+    {
+      "id": "extended-3",
+      "title": "Consider the Taj across the Yamuna from Mehtab Bagh",
+      "text": "If the riverside garden at Mehtab Bagh is in your plans, give it a separate travel route and look up access for your chosen date. A view from across the river gives you a way to see the mausoleum in a different relationship to water and the surrounding ground. This can be especially worthwhile after seeing the garden and main approach from the other bank. Work out the practical return before heading out. A trip focused on one clear view has value as an independent outing. Weather, daylight and visibility can affect how useful it is, so keep part of the day flexible."
+    },
+    {
+      "id": "extended-4",
+      "title": "Add the tomb of I‘timad-ud-Daulah for a closer-scale comparison",
+      "text": "A visit to this tomb gives time to consider a smaller building and its setting separately from the main complex. Check how to enter and pay attention to the relationship between stone decoration and the scale at which it can be seen. Compare a particular material or inlay detail with what you looked at earlier in the day. A useful comparison gives each building an independent historical context. Do not assume that a resemblance establishes that the buildings served the same person or were made at the same time. A short focused visit here can add a more personal scale to the longer stops."
+    },
+    {
+      "id": "extended-5",
+      "title": "Let Fatehpur Sikri be an independent excursion",
+      "text": "Fatehpur Sikri lies outside Agra and rewards a visit with time for its own courts, gateways and religious spaces. Look up the route and actual site access before arranging the outward and return journeys. Choose a small number of places that match your interests and use the historical interpretation to follow how they relate to Akbar’s court. The trip can take a substantial part of a day once travel is included. If you only have a short stay in Agra, spending longer in the fort and taking a river view gives an itinerary that can still show several sides of Mughal building and use of space."
+    },
+    {
+      "id": "extended-6",
+      "title": "Decide how a hotel location affects entry times",
+      "text": "A room chosen for the Taj can be convenient for an early visit if the exact entrance and approach suit your plan. A railway or transport-focused address may be more useful if arrival and departure take up a substantial part of your time. Verify which station is on your ticket and check routes between the two main sites independently. For two days, let the Taj, fort and surrounding city define the first. Choose a river outing, smaller tomb or Fatehpur Sikri for another block. Keep enough time to see how the architecture and gardens occupy the location rather than connecting the dates of your visit with a rigid list."
+    },
+    {
+      "id": "extended-7",
+      "title": "Build a route around the wider Mughal landscape",
+      "text": "A day at Fatehpur Sikri works as a separate visit from the monuments along the river in Agra. Its surviving monumental spaces help put the court of Akbar in context and reward a slower look at how entrances, courts and places of worship relate. Use the district visitor information to establish access and transport for your date. Plan time to walk between parts of the site and check where you can take a break before returning to Agra. If time is short, give the day a narrower purpose and concentrate on how the shape of the built spaces organizes a visitor's movement."
     }
   ],
   "walk": {
@@ -73,9 +108,13 @@
     [
       "UNESCO · Agra Fort",
       "https://whc.unesco.org/en/list/251/"
+    ],
+    [
+      "Agra District · Tourist places",
+      "https://agra.nic.in/tourist-places/"
     ]
   ],
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "agra.jpg",
     "w": 1200,
@@ -85,7 +124,8 @@
     "author": "Argha1812",
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Agra_Fort_2.jpg",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "coverOnly": true
   },
   "explore": [
     [
@@ -107,6 +147,42 @@
       "section": "walk",
       "label": "Connect Agra with Humayun’s Tomb in the Delhi guide",
       "url": "/hotels/asia/in/Delhi.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Agra District · Tourist places",
+      "url": "https://agra.nic.in/tourist-places/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Agra District · Tourist places",
+      "url": "https://agra.nic.in/tourist-places/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Agra District · Tourist places",
+      "url": "https://agra.nic.in/tourist-places/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Agra District · Tourist places",
+      "url": "https://agra.nic.in/tourist-places/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Agra District · Tourist places",
+      "url": "https://agra.nic.in/tourist-places/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Agra District · Tourist places",
+      "url": "https://agra.nic.in/tourist-places/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Agra District · Tourist places",
+      "url": "https://agra.nic.in/tourist-places/"
     }
-  ]
+  ],
+  "seoTitle": "Agra Travel Guide: Mughal History and Where to Stay"
 }

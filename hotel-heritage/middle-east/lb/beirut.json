@@ -1,6 +1,6 @@
 {
   "city": "Beirut",
-  "summary": "Discover Beirut's layers through the National Museum and the history of the Phoenicia near the waterfront.",
+  "summary": "Explore Beirut's history through its museums, cultural institutions and waterfront, and plan visits around access and local conditions.",
   "historyTitle": "An old port city through two addresses",
   "history": [
     "The National Museum takes a visitor from the archaeology of the eastern Mediterranean through later periods of Lebanon’s history. The Ahiram sarcophagus from Byblos is one way into the Phoenician part of that story. The hotel district near the waterfront tells a much more recent one, about the Beirut that drew international visitors in the 1960s. Treat each as a separate chapter.",
@@ -36,10 +36,18 @@
     [
       "UNESCO · National Museum of Beirut",
       "https://www.unesco.org/sites/default/files/medias/fichiers/2026/10/Cultural%20Properties%20Under%20Enhanced%20Protection%20THE%20BOOK_compressed.pdf#page=157"
+    ],
+    [
+      "Lebanese Ministry of Culture · National Museum",
+      "https://culture.gov.lb/en/Affiliates/National-Museum"
+    ],
+    [
+      "Sursock Museum · Visitor information",
+      "https://sursock.museum/content/plan-your-visit?page=1"
     ]
   ],
   "focus": "National Museum & Phoenicia Hotel",
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "beirut.jpg",
     "w": 1133,
@@ -49,7 +57,8 @@
     "author": "Elie plus",
     "license": "Public domain",
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Beirut_Museum.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Beirut_Museum.jpg",
+    "coverOnly": true
   },
   "walk": {
     "title": "Museum and waterfront in two outings",
@@ -90,6 +99,41 @@
         "source": "https://commons.wikimedia.org/wiki/File:Beirut_Museum.jpg",
         "context": true
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Use the National Museum for an account grounded in places and dates",
+      "text": "Choose a small selection of objects in the National Museum and look at the locations from which they came. A museum in the capital can be concerned with centuries of history and many different settlements. Give time to see how an archaeological site, the date normally assigned to an object and the information that can be read from its material relate to one another. Use the Ministry of Culture and the museum’s own public notices to understand current access. A short visit focused on one group of exhibits can still show how the evidence for Lebanon’s past extends beyond the streets that surround the building."
+    },
+    {
+      "id": "extended-2",
+      "title": "Think about preservation as part of the museum’s history",
+      "text": "The National Museum’s experience during Lebanon’s civil war is a historical subject of its own. When museum interpretation discusses protection, storage and recovery, read the dates and separate the work undertaken to shelter objects from the events represented in the older exhibits. The building is useful for considering both the history of a national collection and the conditions under which objects continue to be available. A slow look at one object can be followed by thinking about the practical effort needed to preserve it. Check independently for any current programme or gallery opening before expecting a particular exhibit to be accessible."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give the Sursock Museum time for a different subject",
+      "text": "The Sursock Museum in Ashrafieh offers a different focus on art and its setting. Check the programme and give the building an exterior look before going inside. An exhibition with a few works from a distinct time brings a perspective far removed from using a national archaeological collection to follow changes over centuries. Consider what is known about an artist’s context and how the choice of room affects the view. The museum has a named address and practical entry information; consult it separately when planning alongside the National Museum. A day centred on one exhibition can be more useful than treating the two museums as interchangeable indoor stops."
+    },
+    {
+      "id": "extended-4",
+      "title": "Read the coast through twentieth-century architecture",
+      "text": "The waterfront gives a broader view than the museum streets. If a public route is available, locate two widely spaced features such as a seafront building and a turn in the coastline, then see how they are related to movement along the shore. Historic hotels offer evidence of the rise of an international visitor economy, although the story of each building needs its own dates and source. An exterior view helps place the institution within the city rather than showing a room without geographic context. Choose a short public route for this historical comparison and check the relevant current guidance before incorporating it into a trip."
+    },
+    {
+      "id": "extended-5",
+      "title": "Use central archaeology as a different scale of evidence",
+      "text": "An archaeological site such as the Roman Baths in central Beirut helps a reader place selected surviving structures between much later buildings. Focus on what has been identified at the particular site and which features can be seen from public space. A preserved fragment can show the extent of ground used for one activity and the way the later city developed around it. Compare this evidence with an object preserved indoors where you can read its context. A city plan makes it possible to keep surviving places in perspective without expecting to see a single continuous ancient district."
+    },
+    {
+      "id": "extended-6",
+      "title": "Build the reading or visit around current official information",
+      "text": "This guide can also be used to read Beirut’s national collections, street plans and waterfront history from home. For an in-person visit, check current official travel advisories and any venue and route information separately before making commitments. If a route is suitable and open, give an individual collection enough time in its own right. Compare the practical connection from your actual address to the site and for departure. Choosing a small number of places with specific historical questions gives you a better basis for understanding how a coastal city, a national museum and later arts venues fit into separate parts of the same history."
+    },
+    {
+      "id": "extended-7",
+      "title": "Connect museum labels to place and period",
+      "text": "At the National Museum, keep a note of sites named in the labels and use a map to distinguish objects from the city and those found in other parts of Lebanon. The difference can reshape an itinerary that originally focused on the capital alone. Give special attention to the material of an object and how it might survive, be conserved or move into a collection. Keeping the museum as an independent visit is sensible whenever access elsewhere is uncertain. Verify the institution's own current visiting information and local conditions before committing to a route."
     }
   ],
   "explore": [
@@ -112,6 +156,42 @@
       "section": "stay",
       "label": "Compare another Mediterranean waterfront and seafront hotel in Istanbul",
       "url": "/hotels/middle-east/tr/Istanbul.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Lebanese Ministry of Culture · National Museum",
+      "url": "https://culture.gov.lb/en/Affiliates/National-Museum"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Lebanese Ministry of Culture · National Museum",
+      "url": "https://culture.gov.lb/en/Affiliates/National-Museum"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Lebanese Ministry of Culture · National Museum",
+      "url": "https://culture.gov.lb/en/Affiliates/National-Museum"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Lebanese Ministry of Culture · National Museum",
+      "url": "https://culture.gov.lb/en/Affiliates/National-Museum"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Lebanese Ministry of Culture · National Museum",
+      "url": "https://culture.gov.lb/en/Affiliates/National-Museum"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Lebanese Ministry of Culture · National Museum",
+      "url": "https://culture.gov.lb/en/Affiliates/National-Museum"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Lebanese Ministry of Culture · National Museum",
+      "url": "https://culture.gov.lb/en/Affiliates/National-Museum"
     }
-  ]
+  ],
+  "seoTitle": "Beirut Travel Guide: Museums, History and the Waterfront"
 }

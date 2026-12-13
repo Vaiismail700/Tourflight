@@ -1,6 +1,6 @@
 {
   "city": "Lahore",
-  "summary": "Explore Lahore Fort and the Shalamar Gardens, then choose where to stay for the parts of the city you want to visit.",
+  "summary": "Explore Lahore Fort, the walled city's streets, gardens and food traditions, with practical suggestions for a longer Lahore itinerary.",
   "historyTitle": "A fort for power and gardens for order",
   "history": [
     "The fort and Shalamar Gardens express different sides of Mughal Lahore. Inside the fort, marble rooms and decorated surfaces belong to spaces of royal and official life. The gardens unfold through terraces and water. Seen in the same trip, they make it easier to understand both the display of power and the care given to a designed landscape.",
@@ -35,10 +35,14 @@
     [
       "UNESCO World Heritage Centre · Site history",
       "https://whc.unesco.org/document/116959#page=8"
+    ],
+    [
+      "Walled City of Lahore Authority",
+      "https://walledcitylahore.gop.pk/"
     ]
   ],
   "focus": "Lahore Fort, Shalamar Gardens & Stays",
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "lahore.jpg",
     "w": 1160,
@@ -48,7 +52,8 @@
     "author": "Rohaan Bhatti",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Lahore_Fort_view_from_Baradari.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Lahore_Fort_view_from_Baradari.jpg",
+    "coverOnly": true
   },
   "walk": {
     "title": "Fort first, gardens on another outing",
@@ -88,6 +93,41 @@
         "caption": "Shalimar Gardens, Lahore",
         "alt": "Shalimar Gardens, Lahore"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Start with a public approach to the Lahore Fort precinct",
+      "text": "Use a public view from the open space around the fort and mosque to place them in relation to one another. The fort expresses a defended and courtly arrangement, while the mosque’s open court and entrance meet different forms of public use. A city walk becomes more informative when you give these sites separate attention and then consider the routes around them. Confirm current entry and what can be visited inside the fort before fixing the rest of the day. A short approach still lets you see the position and scale of the monumental precinct in the surrounding city."
+    },
+    {
+      "id": "extended-2",
+      "title": "Read changes within the Fort through selected features",
+      "text": "Choose one part of the visitor route with enough time to read its interpretation. Different buildings and surfaces within the fort belong to different periods and uses. Consider a space where public display, formal reception or a more protected route influenced the design. The picture wall or particular decorated interiors can reward careful looking if public access permits. Identify which surfaces contain specific evidence from a period and what belongs to conservation or a later alteration. Give the site a substantial part of the day if these architectural differences are the reason for your trip."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give the Badshahi Mosque its own time and approach",
+      "text": "Consult the arrangements made for worship and visiting before entering. Take in the principal views from legitimate public areas and make room for people moving through the mosque precinct. Look at how the enclosed or open spaces relate to the entrance. The grounds can give an understanding of the building’s scale before you focus on detailed surfaces. A shorter outdoor route between the mosque and fort can still show how the monuments frame a public part of Lahore. Visits to an active religious building and a museum have different access needs, so plan each independently."
+    },
+    {
+      "id": "extended-4",
+      "title": "Follow the older streets from Delhi Gate",
+      "text": "A route around Delhi Gate and the Wazir Khan Mosque introduces street scale and the history of exchange within the Walled City. Look at how shops, dwellings and public monuments occupy relatively close space. If you want to visit the Shahi Hammam, check access and give its interpretation time. A historic bath and a mosque have different relationships to a street. Smaller structures offer evidence about ordinary needs as well as the more prominent places of worship or government. Keep an identified meeting point if the crowd makes it hard to stay together and check transit before finishing in another district."
+    },
+    {
+      "id": "extended-5",
+      "title": "Arrange the Shalimar Gardens as an independent visit",
+      "text": "The Shalimar Gardens provide a landscape setting with water, movement and planted areas as their subject. Look at the succession of spaces and the way different levels shape the view before concentrating on individual details. Confirm public access and the practical transfer for this site rather than expecting it to fit a short stop after visiting the fort. A day with time for a garden gives another perspective on Mughal planning. It allows visitors to see how order, shade and movement in open space were managed in a way unlike narrow streets and controlled entrances in the older city."
+    },
+    {
+      "id": "extended-6",
+      "title": "Choose your hotel according to the trips you have planned",
+      "text": "Compare the hotel’s actual address with the fort, streets or museum you want to see first. A room near one district can work well for local meals and daytime visits but require a separate transport plan for a late return or flight. With two days, give the fort and mosque a large part of one. Let a smaller historical site or garden become the subject of another block. A route that keeps the Walled City together and treats other attractions independently leaves time to ask how the districts developed rather than spending the day trying to cross between numerous short visits."
+    },
+    {
+      "id": "extended-7",
+      "title": "A separate day for the Shalamar Gardens",
+      "text": "Use Shalamar Gardens for a visit focused on planning and water. From a terrace, examine the way paths, tanks and garden levels order the view and suggest a planned sequence of movement. Check what portions can be reached on your date before committing to a route within the site. The garden's listing with Lahore Fort gives visitors another way of thinking about court architecture, and each site is extensive enough to merit its own block of time. A transport plan that allows a direct return makes the garden a practical visit even if the central walled city takes up a separate day."
     }
   ],
   "explore": [
@@ -110,6 +150,42 @@
       "section": "chapter-1",
       "label": "Compare the Mughal fort and garden landscapes of Agra",
       "url": "/hotels/asia/in/Agra%2C%20Uttar%20Pradesh.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Walled City of Lahore Authority",
+      "url": "https://walledcitylahore.gop.pk/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Walled City of Lahore Authority",
+      "url": "https://walledcitylahore.gop.pk/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Walled City of Lahore Authority",
+      "url": "https://walledcitylahore.gop.pk/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Walled City of Lahore Authority",
+      "url": "https://walledcitylahore.gop.pk/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Walled City of Lahore Authority",
+      "url": "https://walledcitylahore.gop.pk/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Walled City of Lahore Authority",
+      "url": "https://walledcitylahore.gop.pk/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Walled City of Lahore Authority",
+      "url": "https://walledcitylahore.gop.pk/"
     }
-  ]
+  ],
+  "seoTitle": "Lahore Travel Guide: Walled City, Mughal Sites and Food"
 }

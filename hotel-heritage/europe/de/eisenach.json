@@ -1,9 +1,9 @@
 {
   "heading": "Eisenach",
   "historyTitle": "A hilltop court, Luther’s translation and Bach’s musical heritage",
-  "seoTitle": "Eisenach — A hilltop court, Luther’s translation and Bach’s musical heritage",
+  "seoTitle": "Eisenach Travel Guide: Wartburg Castle, Bach and Forest Walks",
   "focus": "A hilltop court, Luther’s translation and Bach’s musical heritage",
-  "summary": "Explore Wartburg Castle and the town below it through medieval court life, the Reformation and the interpretation of Johann Sebastian Bach.",
+  "summary": "Plan a visit to Wartburg Castle, learn about Luther and Bach in Eisenach, and make time for the old town and nearby Thuringian Forest.",
   "history": [
     "Explore Wartburg Castle and the town below it through medieval court life, the Reformation and the interpretation of Johann Sebastian Bach."
   ],
@@ -31,6 +31,41 @@
       "title": "Bach and the town below",
       "text": "The Bachhaus museum opened in 1907 in one of the oldest surviving houses in Eisenach. Whether Bach was born in that house is doubtful, according to the museum itself. The building remains an entry point to the city’s musical history. Its history shows how documents and architectural investigation can refine a tradition without diminishing the value of the collection.",
       "more": []
+    },
+    {
+      "id": "extended-1",
+      "title": "Read Wartburg Castle through its approach",
+      "text": "Before entering Wartburg, look back at the route from Eisenach and out toward the forest. Its hilltop position helps explain why the castle can feel separate from the life of the town even though the two share several stories. Confirm transport and access for your chosen date. A map showing a short route from the town does not describe the full ascent or the way to the ticketed entrance. Once on site, identify which portions can be explored with your admission and how much the guided route includes. Give yourself a few minutes afterwards for the view back down. That pause makes clear how the fortification used elevation, and how the proximity of the town still mattered for people travelling to and from it."
+    },
+    {
+      "id": "extended-2",
+      "title": "Keep Luther's stay and the castle's later history distinct",
+      "text": "Martin Luther stayed at Wartburg after the Diet of Worms and worked there on a German translation of the New Testament. The site helps a visitor see what a stay under protection meant in terms of distance and living space. Ask how the room associated with him is interpreted and which characteristics of its present appearance belong to later commemoration. The castle also contains evidence from its life as a residence and from later building and restoration. Use the tour to distinguish its major phases by purpose. When you reach the town's Lutherhaus in another part of the day, you can compare a story set within a fortified site to one told in the streets of Eisenach."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give the Bachhaus its own stage in the day",
+      "text": "Johann Sebastian Bach was born in Eisenach, and the Bachhaus tells the story through music, instruments and a historic domestic setting. Check the museum's programme for the times of any scheduled presentations. A short performance, if offered, changes the visit by letting you think about how instruments were heard in a room rather than simply displayed. Ask how the exhibits distinguish documented locations from traditions associated with Bach. Pair the indoor visit with a walk on the streets around Frauenplan and nearby public spaces. A small central square gives a setting of an altogether different scale from the castle. It is possible to put the town's music story first if weather or opening times favour it."
+    },
+    {
+      "id": "extended-4",
+      "title": "Set aside time for Eisenach at street level",
+      "text": "Put the market and the buildings around it into one short route. Compare where public functions occupy the space and how smaller streets lead away toward museums or the station. An unhurried break makes it possible to watch activity from one point and see how the built setting serves ordinary trips. Check the building you intend to visit for any special hours, especially if you already have a booking at Wartburg. For two half-days, focus the first on the city and its collections, and arrange the higher castle outing separately. The different settings make each easier to remember when there is time to see both from outside as well as within an exhibition."
+    },
+    {
+      "id": "extended-5",
+      "title": "Plan a forest outing on its own terms",
+      "text": "The landscape around Eisenach provides routes into the Thuringian Forest. A planned walk around the Drachenschlucht area, when paths are open, demands different practical arrangements from a walk through the town. Check local path conditions, onward connections and how you will return. Keep enough time to turn back instead of assuming you will reach a particular stopping point. Those looking mainly for forest scenery can use a shorter signed path if the gorge route is unsuitable. A woodland visit shows why the setting around Wartburg feels so distinct from the street pattern below. Let the day be long enough to absorb that change in scale without rushing to a museum ticket afterwards."
+    },
+    {
+      "id": "extended-6",
+      "title": "Group the stay around one hill and one central route",
+      "text": "For a room in central Eisenach, check the route between the accommodation and the first point you will visit in the morning. Hill-side accommodation is worth mapping with particular attention to gradient and evening access. Ask a property about a transfer or bag arrangement if your arrival will be close to the time set for your visit. Plan at least one flexible part of the day around the market or Bachhaus so that a change in the castle schedule does not disrupt other tickets. Someone with a second day can leave the forest to the afternoon with the best conditions. The time between the attractions supports a fuller reading of the town's relationship with its hilltop castle and wooded surroundings."
+    },
+    {
+      "id": "extended-7",
+      "title": "Notice the routes people use after museums close",
+      "text": "Take a second short trip between the market and Frauenplan if staying overnight. Rooms and shops may be closed while crossroads and squares continue to give people direct ways through the centre. This view of the town can help you understand why stories of music and domestic life have so much currency beyond the museum doors."
     }
   ],
   "walk": {
@@ -101,7 +136,55 @@
       "section": "walk",
       "url": "/hotels/history/eisenach-bachhaus-birthplace-tradition/",
       "label": "What the Bachhaus tells us about Bach’s Eisenach"
+    },
+    {
+      "section": "chapter-4",
+      "label": "UNESCO · Wartburg Castle",
+      "url": "https://whc.unesco.org/en/list/897/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "UNESCO · Wartburg Castle",
+      "url": "https://whc.unesco.org/en/list/897/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "UNESCO · Wartburg Castle",
+      "url": "https://whc.unesco.org/en/list/897/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "UNESCO · Wartburg Castle",
+      "url": "https://whc.unesco.org/en/list/897/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "UNESCO · Wartburg Castle",
+      "url": "https://whc.unesco.org/en/list/897/"
+    },
+    {
+      "section": "chapter-9",
+      "label": "UNESCO · Wartburg Castle",
+      "url": "https://whc.unesco.org/en/list/897/"
+    },
+    {
+      "section": "chapter-10",
+      "label": "UNESCO · Wartburg Castle",
+      "url": "https://whc.unesco.org/en/list/897/"
     }
   ],
-  "city": "Eisenach"
+  "city": "Eisenach",
+  "photo": {
+    "file": "tf66-eisenach-heritage.jpg",
+    "w": 1280,
+    "h": 853,
+    "caption": "Eisenach viewed from Göpelskuppe (resized)",
+    "alt": "Eisenach viewed from Göpelskuppe",
+    "author": "Westerdam",
+    "source": "https://commons.wikimedia.org/wiki/File:Eisenach_von_G%C3%B6pelskuppe.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  },
+  "revised": "2026-12-14"
 }

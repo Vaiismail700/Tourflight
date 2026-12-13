@@ -1,7 +1,7 @@
 {
   "city": "Al Muharraq",
   "heading": "Muharraq",
-  "summary": "Follow Muharraq’s pearling heritage from the old town’s houses and shops to the shore at Bu Mahir.",
+  "summary": "Follow Muharraq’s Pearling Path, see the coastal setting of Bu Maher and visit the city’s merchant and residential heritage sites.",
   "historyTitle": "Where the pearl trade came ashore",
   "history": [
     "The Pearling Path begins to make sense once you see the relationship between the shore at Bu Mahir and the houses inland. Pearls were gathered offshore, but trade was organised in the town’s homes and meeting rooms. At the Siyadi complex, a residence, a majlis and a mosque show how a merchant family’s wealth changed both the household and the street.",
@@ -24,10 +24,14 @@
     [
       "Bahrain Pearling Path · History of pearling",
       "https://pearlingpath.bh/history-of-pearling/"
+    ],
+    [
+      "Bahrain Authority for Culture and Antiquities · Pearling Path",
+      "https://culture.gov.bh/en/authority/infra_projects/Name%2C14932%2Cen.php"
     ]
   ],
   "focus": "The Pearling Path & Old Town Stays",
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "muharraq.jpg",
     "w": 1183,
@@ -37,7 +41,8 @@
     "author": "Zairon",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Muharraq_Bayt_Siyadi_1.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Muharraq_Bayt_Siyadi_1.jpg",
+    "coverOnly": true
   },
   "walk": {
     "title": "Follow the route in stages",
@@ -77,6 +82,41 @@
         "caption": "Bu Maher Fort",
         "alt": "Bu Maher Fort"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Start the Pearling Path with its marine setting in mind",
+      "text": "The Pearling Path records a system that linked offshore oyster beds, the shoreline and buildings used for trade and domestic life in Muharraq. Begin with an orientation at an official visitor point and see which public sites are available. A walk through the old streets becomes easier to read when each stop can be connected to an activity such as preparing for a season, handling goods or receiving buyers. The UNESCO property includes places with different roles. Think about the physical movement of people and objects between them instead of treating a sequence of attractive buildings as detached from work at sea."
+    },
+    {
+      "id": "extended-2",
+      "title": "Understand the role of Bu Maher",
+      "text": "The location of Bu Maher Fort near the shore helps explain the relationship between the pearling route and the water. Check how public access currently works, including whether the visitor journey uses transport or an approach from land. Take time to look at the shoreline and see how the position of the site affected what could be observed or reached during a journey. The outline of an earlier harbour setting can be hard to imagine in a developed modern coastline. Read maps or interpretation that help you distinguish its earlier practical role from the experience of making a visit there now."
+    },
+    {
+      "id": "extended-3",
+      "title": "Follow the places where traders worked and received guests",
+      "text": "Look for sites on the marked route such as the Siyadi complex and check which areas are open. Give time to what the rooms or interpretation tell you about assessing pearls, arranging shipments or using some of the earnings from trade. Pearl commerce needed work outside the moment when a pearl was brought to shore. A household or a room used for business can tell you about the decisions that followed a diving season. Let the details at the available site explain the exact activity rather than giving every merchant building the same function. A short stay can concentrate on one interpretation venue and the streets that connect to it."
+    },
+    {
+      "id": "extended-4",
+      "title": "Read the old streets at a resident’s pace",
+      "text": "Muharraq’s smaller streets invite shorter walks with time to notice doorways, windows and wind or shade. The route passes domestic buildings and modern uses as well as interpreted sites, and the ordinary streets are part of what allows the historic ones to make sense. Keep to public passages and allow residents to use them without being blocked by groups stopping for views. Ask about an entrance if you are unsure where the public route begins. A central meeting point and a short walking loop can be more practical than trying to cover the total designated path in one stretch under unsuitable conditions."
+    },
+    {
+      "id": "extended-5",
+      "title": "Give the Shaikh Isa bin Ali House an independent place",
+      "text": "The Shaikh Isa bin Ali House introduces historical residential architecture from another perspective. Check the site’s current visitor access and time before arranging it. Approach the public parts of the building with attention to the transitions between a lane, an entrance and the rooms or open areas that follow. These thresholds make it possible to talk about how air, shade and visitors were managed in a domestic or governmental setting. The house shares aspects of the built environment encountered along the Pearling Path while carrying a separate history. Allow the interpretation to identify what belonged to each area before drawing conclusions about how it was used."
+    },
+    {
+      "id": "extended-6",
+      "title": "Use a visitor centre or food stop to break up the route",
+      "text": "Check the public visitor centres and places to eat that are open in the district at the time you expect to walk. Starting with a map or exhibition can make the significance of smaller sites clearer. A meal is also a chance to pause and decide whether to add a view close to the water or finish sooner in the streets. The transfer to a different part of Bahrain often makes for a separate excursion. Put a clear endpoint into the Muharraq itinerary so time for the historic area does not depend on every other part of the day running precisely as planned."
+    },
+    {
+      "id": "extended-7",
+      "title": "Choose lodging around connections and the pedestrian circuit",
+      "text": "Compare a Muharraq hotel with the nearest public route to the site at which you intend to begin. Check your exact airport or evening transfer times, since a location that works for one journey may involve a separate plan for a day in another area. If you are visiting from elsewhere in Bahrain, reserve enough time for the return and avoid scheduling too many fixed stops on both sides. With one day, choose the shore history and one or two town sites. On a longer trip, return for the interpretation or streets that you would otherwise only pass on the way to a different appointment."
     }
   ],
   "explore": [
@@ -99,6 +139,42 @@
       "section": "walk",
       "label": "Plan a separate Manama walk around Bab Al Bahrain and the souq",
       "url": "/hotels/middle-east/bh/Manama.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Bahrain Authority for Culture and Antiquities · Pearling Path",
+      "url": "https://culture.gov.bh/en/authority/infra_projects/Name%2C14932%2Cen.php"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Bahrain Authority for Culture and Antiquities · Pearling Path",
+      "url": "https://culture.gov.bh/en/authority/infra_projects/Name%2C14932%2Cen.php"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Bahrain Authority for Culture and Antiquities · Pearling Path",
+      "url": "https://culture.gov.bh/en/authority/infra_projects/Name%2C14932%2Cen.php"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Bahrain Authority for Culture and Antiquities · Pearling Path",
+      "url": "https://culture.gov.bh/en/authority/infra_projects/Name%2C14932%2Cen.php"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Bahrain Authority for Culture and Antiquities · Pearling Path",
+      "url": "https://culture.gov.bh/en/authority/infra_projects/Name%2C14932%2Cen.php"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Bahrain Authority for Culture and Antiquities · Pearling Path",
+      "url": "https://culture.gov.bh/en/authority/infra_projects/Name%2C14932%2Cen.php"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Bahrain Authority for Culture and Antiquities · Pearling Path",
+      "url": "https://culture.gov.bh/en/authority/infra_projects/Name%2C14932%2Cen.php"
     }
-  ]
+  ],
+  "seoTitle": "Muharraq Travel Guide: Pearling Path, Bu Maher and Historic Houses"
 }

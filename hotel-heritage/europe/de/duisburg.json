@@ -3,7 +3,7 @@
   "heading": "Duisburg",
   "historyTitle": "An ironworks becomes a public landscape",
   "focus": "An ironworks becomes a public landscape",
-  "summary": "Visit Duisburg and use its local history to plan your route and choose a practical place to stay.",
+  "summary": "Plan visits to Landschaftspark Duisburg-Nord and the Inner Harbour. Discover how steelmaking, shipping and waterfront reuse shaped Duisburg.",
   "history": [
     "Visit Duisburg and use its local history to plan your route and choose a practical place to stay."
   ],
@@ -17,6 +17,51 @@
       "id": "stay-option-2",
       "title": "A park made with the existing site",
       "text": "The landscape park was developed to designs by Peter Latz and Partner. Compare a route through the former works with one through its open areas. The layout gives both industrial preservation and the reuse of land their own place. If this is your main destination, check connections to Duisburg-Nord before selecting a hotel near the main station."
+    },
+    {
+      "id": "extended-1",
+      "title": "Start with the shared geography of industry and river",
+      "text": "Use a map to place Duisburg’s locations around the Rhine, Ruhr and the former industrial areas before building the day around them. The most recognisable sites are spread across the city. They describe different kinds of work, from freight and storage to the production of iron, and are now visited through different public approaches. Choose one main outing and a second trip that can be given travel time. A route near water is a useful geographical point if it shows where routes or buildings meet one another. The city is easier to understand when you give the geography a place beside the buildings."
+    },
+    {
+      "id": "extended-2",
+      "title": "Read Landschaftspark Duisburg-Nord as a former ironworks",
+      "text": "At the Landschaftspark, the relationship among blast furnaces, supporting structures and public paths offers a way to understand the practical space occupied by industrial production. Choose a section of the site that can be seen at your pace. Start at an available public point with a wide view and then move closer to look at one structure. Check the operator’s current access if you want to use a viewing route at height or see an organised presentation. A shorter visit at ground level can show how parts of a larger production site were capable of occupying distinct areas while still depending on each other."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give later uses of the ironworks their own attention",
+      "text": "A former works can keep the layout of its main buildings while the purpose of the land changes. Pay attention to where people can now enter, step outside or use a space that once had a much more controlled role. Look for scope for a short public circuit and check restrictions at places whose structural use or safety has changed. An evening event or lighting visit may have a separate schedule and give a different kind of information from daylight at the site. If the layout and machinery are your focus, start with enough light to read their scale and return at another hour only if your plans allow."
+    },
+    {
+      "id": "extended-4",
+      "title": "Follow Innenhafen for storage and transfer",
+      "text": "The Inner Harbour gives the activity of trade a different space from the distances within a works. See where the buildings face water and how the public uses of the shore fit the earlier arrangement. Former warehouses can connect historical storage and present-day cultural use within the same building group. Look at which entrances serve the new users and what deliveries once required alongside the water. A walk on one side and a return using another public approach can make the size of the harbour easier to see. Stop where you can watch the area without blocking routes along the shore."
+    },
+    {
+      "id": "extended-5",
+      "title": "Give Museum Küppersmühle a genuine indoor slot",
+      "text": "Museum Küppersmühle uses an industrial setting for an art collection. It is a separate visit from looking at the form of a warehouse from across the Inner Harbour. Choose an exhibition or group of works and confirm current access. Within the building, notice how the size of the rooms and routes affects the way a work can be seen. A visit to the art can be part of a broader itinerary about reuse, as long as you give the collection attention of its own. The outside and inside may each show something different about what a large former storage building can provide to public life."
+    },
+    {
+      "id": "extended-6",
+      "title": "Decide what you want to see at Tiger and Turtle",
+      "text": "Tiger and Turtle at Angerpark is a separate visit to an outdoor sculpture on a hill. Check the approach, local conditions and access before planning an outing around its upper sections. The structure offers a relationship between walking, an artistic form and a view of the surrounding land. A visit from ground level can still give you a sense of the shape and what happens when seen from several directions. Allow enough room to walk back to your actual stop or pickup point. This is a useful second subject after technical or harbour settings if you have enough time to see the different locations separately."
+    },
+    {
+      "id": "extended-7",
+      "title": "Allow for a riverside or city-centre break",
+      "text": "A meal or a short walk in the centre makes a useful interval between the large areas associated with older work. Choose the particular place in relation to your transit and leave a time buffer for the next site. Some stops are easier to visit independently when exhibitions or outdoor access change. A walking route by the water can provide continuity even if you decide to stay longer inside the art museum. Give one route a clear purpose and use current public guidance for connectors between sites, particularly when event access or changes to transport affect the area."
+    },
+    {
+      "id": "extended-8",
+      "title": "Select the hotel for your major industrial or rail outing",
+      "text": "A room near the main station may help for an early train and give a straightforward start for transfers. A harbour-side address can make it easier to return from an evening or repeat part of the waterfront route. Check actual journeys to the Landschaftspark or Tiger and Turtle before booking. With two days, give Landschaftspark a distinct half-day or longer and follow the Inner Harbour and art collection in another block. The different sites suit a variety of interests, and treating them independently makes it easier to see the relationship between work and public reuse."
+    },
+    {
+      "id": "extended-9",
+      "title": "Build a walk around a change in waterfront use",
+      "text": "Focus on a stretch of the Inner Harbour where former working buildings and newer uses are visible from the same route. Look at the relation between building entrances, the quay and access to the streets behind. This helps explain what reuse can keep and what it can change within a district. Allow a stop at a place where the treatment of the waterside opens up an uninterrupted view along the basin. Check public access and events near the wharf before making it the only through-route for the afternoon."
     }
   ],
   "editorialLinks": [
@@ -29,12 +74,61 @@
       "section": "chapter-1",
       "label": "Landschaftspark Duisburg-Nord · Background",
       "url": "https://www.landschaftspark.de/en/background-knowledge/introduction/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "City of Duisburg · Tourism highlights",
+      "url": "https://www.duisburg.de/tourismus/stadt_erleben/highlights/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "City of Duisburg · Tourism highlights",
+      "url": "https://www.duisburg.de/tourismus/stadt_erleben/highlights/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "City of Duisburg · Tourism highlights",
+      "url": "https://www.duisburg.de/tourismus/stadt_erleben/highlights/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "City of Duisburg · Tourism highlights",
+      "url": "https://www.duisburg.de/tourismus/stadt_erleben/highlights/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "City of Duisburg · Tourism highlights",
+      "url": "https://www.duisburg.de/tourismus/stadt_erleben/highlights/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "City of Duisburg · Tourism highlights",
+      "url": "https://www.duisburg.de/tourismus/stadt_erleben/highlights/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "City of Duisburg · Tourism highlights",
+      "url": "https://www.duisburg.de/tourismus/stadt_erleben/highlights/"
+    },
+    {
+      "section": "chapter-9",
+      "label": "City of Duisburg · Tourism highlights",
+      "url": "https://www.duisburg.de/tourismus/stadt_erleben/highlights/"
+    },
+    {
+      "section": "chapter-10",
+      "label": "City of Duisburg · Tourism highlights",
+      "url": "https://www.duisburg.de/tourismus/stadt_erleben/highlights/"
     }
   ],
   "sources": [
     [
       "Landschaftspark Duisburg-Nord · Background",
       "https://www.landschaftspark.de/en/background-knowledge/introduction/"
+    ],
+    [
+      "City of Duisburg · Tourism highlights",
+      "https://www.duisburg.de/tourismus/stadt_erleben/highlights/"
     ]
   ],
   "walk": {
@@ -44,5 +138,19 @@
   "stay": {
     "title": "Comparing rates",
     "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
-  }
+  },
+  "photo": {
+    "file": "de-duisburg-heritage.jpg",
+    "w": 1440,
+    "h": 960,
+    "caption": "Blast Furnace 5 at Landschaftspark Duisburg-Nord",
+    "alt": "Blast Furnace 5 at Landschaftspark Duisburg-Nord",
+    "author": "Dietmar Rabich",
+    "source": "https://commons.wikimedia.org/wiki/File%3ADuisburg%2C_Landschaftspark_Duisburg-Nord%2C_Hochofen_5%2C_Halle_--_2024_--_4155.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  },
+  "seoTitle": "Duisburg Travel Guide: Industrial Heritage and Harbour",
+  "revised": "2026-12-14"
 }

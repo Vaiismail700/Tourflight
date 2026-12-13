@@ -1,7 +1,7 @@
 {
   "heading": "Pisa",
   "historyTitle": "The maritime republic beyond the Leaning Tower",
-  "summary": "Follow Pisa from the Arno and the maritime republic to the cathedral ensemble and the Medici remaking of Knights’ Square.",
+  "summary": "See Pisa’s tower, Baptistery, Camposanto and Cathedral, then explore the Arno and the city beyond the square.",
   "history": [
     "Follow Pisa from the Arno and the maritime republic to the cathedral ensemble and the Medici remaking of Knights’ Square."
   ],
@@ -58,6 +58,41 @@
         "alt": "Piazza dei Cavalieri in Pisa",
         "caption": "Piazza dei Cavalieri in Pisa"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Read the Piazza del Duomo as a group",
+      "text": "Begin at the edge of the cathedral square and identify four main buildings: the cathedral, baptistery, bell tower and Camposanto. They serve worship, baptism, bell ringing and burial in different ways. The open ground gives enough room to compare their positions before you make the tower the subject of a closer visit. Notice how the round baptistery provides a distinct shape when you look across the longer body of the cathedral. This comparison is one reason to see the entire space even if you have been to Pisa principally for the Leaning Tower."
+    },
+    {
+      "id": "extended-2",
+      "title": "Think about the tower as a bell tower first",
+      "text": "Look at how the different levels rise from the ground and why a tower with bells belongs beside the cathedral. A distant view makes the inclination visible; a nearby look shows the repeating arches and the thickness of the structure. Check the admission and climb rules if going up is essential to the visit. A group with mixed preferences can meet in the square while some choose another interior. Leave enough time for both to appreciate their own visit without planning several attractions around a single timed entrance. The exterior is a historical building in its own right, especially when read alongside the cathedral."
+    },
+    {
+      "id": "extended-3",
+      "title": "Make space for the Camposanto",
+      "text": "The Camposanto adds the setting of burial and commemoration to the square. Walk slowly enough to relate the cloister-like form to the purposes of the site. If you spend time with the paintings or memorials, follow the visitor information on their original locations, chronology and conservation. An object that has survived in a changed state can give useful evidence about the building and its use. The space also gives a quieter scale of attention after the open ground around the tower. Check what your ticket includes if you are choosing a shorter group of stops across the whole square."
+    },
+    {
+      "id": "extended-4",
+      "title": "Read the Opera del Duomo Museum after seeing the buildings",
+      "text": "The museum is an opportunity to see details that were made in connection with the cathedral complex and that can now be examined at closer range. Choose a work whose material or purpose you can identify from the information given with it, then relate it to the group of buildings you have just visited. The change in how something is seen is part of the visitor experience. A carving looked at in a collection can reveal workmanship that might be obscured by height or distance outdoors. Give the overview of the square and the close examination of one detail separate time on your itinerary."
+    },
+    {
+      "id": "extended-5",
+      "title": "Follow the city to the Arno",
+      "text": "Save enough of the day to see a line of buildings along the Arno. The river provides a setting for streets and bridges different from the wide open spaces of the cathedral precinct. Pick a known crossing to make a loop and look back towards the bank you have just followed. The shapes and entrances of fronts become clearer when you can see them from both close by and across the river. If you have limited time, this route can give the trip a second outdoor destination without a further entrance booking. It is also a useful way to put a meal or break between the square and another indoor stop."
+    },
+    {
+      "id": "extended-6",
+      "title": "Choose one cultural site beyond the cathedral square",
+      "text": "Pisa’s botanical garden and museum provide an independent way to think about the city through the history of university study and the organisation of plants. Check access and choose a small area of the collection to follow. Another route can include the mural Tuttomondo by Keith Haring near the station side of the centre. Look at how it sits on a wall encountered in everyday movement rather than in the middle of a monumental square. Both options broaden the picture of Pisa, but each fits a different journey. Pick one according to the time you have left before going to a museum or catching a train."
+    },
+    {
+      "id": "extended-7",
+      "title": "Plan accommodation around a manageable circuit",
+      "text": "A hotel near the cathedral precinct can make an early walk into the square convenient. A central or station-area address may suit travellers who intend to move around the region by rail or visit the Arno in the evening. Find the actual route you will use to reach the square from the room and note how long the return takes. With one full day, allow time for several buildings in the cathedral group and a separate Arno walk. On a longer stay, give the university-related collection or an independent district time beyond what is left at the end of the day."
     }
   ],
   "editorialLinks": [
@@ -90,6 +125,41 @@
       "section": "walk",
       "label": "Florence and the Medici across the Arno valley",
       "url": "/hotels/europe/it/Florence.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "City of Pisa Tourism · Piazza dei Miracoli",
+      "url": "https://turismo.pisa.it/en/itinerary/piazza-dei-miracoli"
+    },
+    {
+      "section": "chapter-4",
+      "label": "City of Pisa Tourism · Piazza dei Miracoli",
+      "url": "https://turismo.pisa.it/en/itinerary/piazza-dei-miracoli"
+    },
+    {
+      "section": "chapter-5",
+      "label": "City of Pisa Tourism · Piazza dei Miracoli",
+      "url": "https://turismo.pisa.it/en/itinerary/piazza-dei-miracoli"
+    },
+    {
+      "section": "chapter-6",
+      "label": "City of Pisa Tourism · Piazza dei Miracoli",
+      "url": "https://turismo.pisa.it/en/itinerary/piazza-dei-miracoli"
+    },
+    {
+      "section": "chapter-7",
+      "label": "City of Pisa Tourism · Piazza dei Miracoli",
+      "url": "https://turismo.pisa.it/en/itinerary/piazza-dei-miracoli"
+    },
+    {
+      "section": "chapter-8",
+      "label": "City of Pisa · Keith Haring’s Tuttomondo",
+      "url": "https://www.comune.pisa.it/Vivere-il-Comune/Luoghi/Murale-di-Keith-Haring"
+    },
+    {
+      "section": "chapter-9",
+      "label": "City of Pisa Tourism · Piazza dei Miracoli",
+      "url": "https://turismo.pisa.it/en/itinerary/piazza-dei-miracoli"
     }
   ],
   "sources": [
@@ -104,9 +174,17 @@
     [
       "University of Pisa · History of the university",
       "https://www.unipi.it/en/about-us/about-us/history-of-the-university-of-pisa/"
+    ],
+    [
+      "City of Pisa Tourism · Piazza dei Miracoli",
+      "https://turismo.pisa.it/en/itinerary/piazza-dei-miracoli"
+    ],
+    [
+      "City of Pisa · Keith Haring’s Tuttomondo",
+      "https://www.comune.pisa.it/Vivere-il-Comune/Luoghi/Murale-di-Keith-Haring"
     ]
   ],
-  "revised": "2026-12-07",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Planning a historical visit",
@@ -116,7 +194,7 @@
     "title": "Choosing where to stay",
     "text": "A central room makes it easy to see the river before or after the busy cathedral hours."
   },
-  "seoTitle": "Pisa history and travel guide",
+  "seoTitle": "Pisa Travel Guide: Leaning Tower, Cathedral Square and the Arno",
   "city": "Pisa",
   "focus": "The maritime republic beyond the Leaning Tower",
   "photo": {

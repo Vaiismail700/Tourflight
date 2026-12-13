@@ -3,7 +3,7 @@
   "heading": "Karlsruhe",
   "historyTitle": "Tracing the fan-shaped city from Karlsruhe Palace",
   "focus": "Tracing the fan-shaped city from Karlsruhe Palace",
-  "summary": "Visit Karlsruhe and use its local history to plan your route and choose a practical place to stay.",
+  "summary": "Explore Karlsruhe through its palace-centred plan, gardens, museum collections and ZKM, with practical tips for walks and tram journeys.",
   "history": [
     "Visit Karlsruhe and use its local history to plan your route and choose a practical place to stay."
   ],
@@ -17,6 +17,51 @@
       "id": "stay-option-2",
       "title": "A residence becomes a museum",
       "text": "The palace ceased to serve as a ducal residence after the events of 1918 and became the home of the Badisches Landesmuseum in 1919. Consult the museum’s renovation information for access and exhibition locations. A central stay makes sense for a walk based on the street plan, while the venue list should guide your plans for museum interiors."
+    },
+    {
+      "id": "extended-1",
+      "title": "Orient the palace and the fan",
+      "text": "Begin at Karlsruhe Palace with a city map to see how routes radiate from its position. The plan gives the palace and the streets an identifiable relationship that can become difficult to read once you have entered several commercial blocks. Choose a public view from the approach that you will use later to return. From this position, look at the difference between the structure of the palace precinct and the routes in the central streets. A view from another public point or one measured walk along an axis helps explain how a planned city used a residence to organise its surroundings."
+    },
+    {
+      "id": "extended-2",
+      "title": "Follow the palace through its building and collection",
+      "text": "Check which visitor areas or exhibitions are available within the Palace and give one part its own time. The exterior and any collection will tell different stories. From the public ground, take in the garden side and the side addressing the city, if both routes are accessible. Inside, choose a group of objects whose context can be related to a period or place. Check an exhibition’s current venue before assuming that every part of a museum formerly associated with the palace can be visited there. Giving the visit one carefully selected subject lets you understand material history as well as what the planned streets show."
+    },
+    {
+      "id": "extended-3",
+      "title": "Read Marktplatz and the pyramid with space to step back",
+      "text": "In Marktplatz, the pyramid helps identify a central point in the city’s public layout. Take time to see how the buildings and streets meet the square rather than focusing on the structure by itself. On a day with a market or event, look from a position at the side that does not interrupt movement. This gives a useful subject for a short daylight walk after the palace. Check public conditions for the routes surrounding it and give yourself a clear point from which to continue. A public square can provide both formal orientation and practical room for commerce, travel and public events."
+    },
+    {
+      "id": "extended-4",
+      "title": "Use ZKM for art that has practical and technical settings",
+      "text": "The ZKM Center for Art and Media gives Karlsruhe a site for seeing how media and technology affect artistic work. Check the actual exhibitions and facilities open on your date and decide whether you are interested in a particular interactive or historic exhibit. In a collection involving time and sound or moving images, allow enough time to encounter a work in full. Look at what belongs to the material and technical conditions of a project and what is being communicated through it. A well chosen visit offers a different line through the city than a palace and square route."
+    },
+    {
+      "id": "extended-5",
+      "title": "Check the venue for the Staatliche Kunsthalle collection",
+      "text": "If your plan includes the Staatliche Kunsthalle, look up the exact exhibition building and location, especially while changes to permanent facilities are taking place. A named collection can be available in different parts of a city at different times. Choose an exhibition that has a current public listing and give it a separate place in the day. The choice gives you a way to compare traditional or historical collections with newer media work. A small group of artworks examined carefully often provides a richer visit than combined museum stops that reduce everything to a walk through available rooms."
+    },
+    {
+      "id": "extended-6",
+      "title": "Visit Durlach as a city district with its own history",
+      "text": "Durlach predates the planned city of Karlsruhe and has its own older streets. Check the actual route from your hotel or central stop before setting out. Let a local square or public building give the outing a starting point and notice how the routes differ from the plan you saw around the palace. If Turmberg is on your list, check slope, weather and service information independently. The view can be rewarding when enough time is available. A shorter Durlach visit in the streets shows the district’s own position without having to include a climb or a separate appointment."
+    },
+    {
+      "id": "extended-7",
+      "title": "Add an outdoor pause before or after gallery time",
+      "text": "The palace gardens or another planned public green space can provide a different pace after an exhibition. Choose one route and identify where you will return to the streets. Use the open setting to see how much of the city’s plan is clear at ground level, especially when the buildings themselves are not visible along a path. A short walk works as a flexible block when an interior visit has taken longer than expected. Check opening separately if the stop involves entering a managed attraction rather than remaining on a public approach. This flexibility is especially useful on a day with fixed museum entry."
+    },
+    {
+      "id": "extended-8",
+      "title": "Pick a stay around the train or the repeated city route",
+      "text": "A room near the main station helps with early rail travel, while one close to the planned centre can make shorter visits to Marktplatz and the palace convenient. Work out the journey from the room to the exact ZKM or Durlach destination you will use. A two-day plan can give the Palace and centre the first day. Leave time for a different district or media exhibition on another. An itinerary with enough room for the approach to each helps you see how the planned city and its later cultural settings relate to one another."
+    },
+    {
+      "id": "extended-9",
+      "title": "Compare the palace plan with a later district",
+      "text": "Finish a visit to the Karlsruhe Palace precinct at a point where you can look back toward the centre of the plan. Then use a stretch of city streets to see how that relationship changes as you leave the immediate setting. Follow a route with a familiar tram stop at each end if time is limited. The change helps give meaning to the old planning story without a long detour. Allow for any work around a museum or square when finding the actual entrances for indoor visits."
     }
   ],
   "editorialLinks": [
@@ -29,12 +74,61 @@
       "section": "chapter-1",
       "label": "Badisches Landesmuseum · Karlsruhe Palace",
       "url": "https://www.landesmuseum.de/en/renovation/information"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Karlsruhe Tourism · Interactive city guide",
+      "url": "https://www.karlsruhe-interaktiv.de/en/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Karlsruhe Tourism · Interactive city guide",
+      "url": "https://www.karlsruhe-interaktiv.de/en/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Karlsruhe Tourism · Interactive city guide",
+      "url": "https://www.karlsruhe-interaktiv.de/en/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Karlsruhe Tourism · Interactive city guide",
+      "url": "https://www.karlsruhe-interaktiv.de/en/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Karlsruhe Tourism · Interactive city guide",
+      "url": "https://www.karlsruhe-interaktiv.de/en/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Karlsruhe Tourism · Interactive city guide",
+      "url": "https://www.karlsruhe-interaktiv.de/en/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Karlsruhe Tourism · Interactive city guide",
+      "url": "https://www.karlsruhe-interaktiv.de/en/"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Karlsruhe Tourism · Interactive city guide",
+      "url": "https://www.karlsruhe-interaktiv.de/en/"
+    },
+    {
+      "section": "chapter-10",
+      "label": "Karlsruhe Tourism · Interactive city guide",
+      "url": "https://www.karlsruhe-interaktiv.de/en/"
     }
   ],
   "sources": [
     [
       "Badisches Landesmuseum · Karlsruhe Palace",
       "https://www.landesmuseum.de/en/renovation/information"
+    ],
+    [
+      "Karlsruhe Tourism · Interactive city guide",
+      "https://www.karlsruhe-interaktiv.de/en/"
     ]
   ],
   "walk": {
@@ -44,5 +138,19 @@
   "stay": {
     "title": "Comparing rates",
     "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
-  }
+  },
+  "photo": {
+    "file": "de-karlsruhe-heritage.jpg",
+    "w": 1440,
+    "h": 961,
+    "caption": "Karlsruhe Palace",
+    "alt": "Karlsruhe Palace",
+    "author": "Flocci Nivis",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASchloss_Karlsruhe.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  },
+  "seoTitle": "Karlsruhe Travel Guide: Palace, City Plan and ZKM",
+  "revised": "2026-12-14"
 }

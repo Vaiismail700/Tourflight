@@ -1,6 +1,6 @@
 {
   "heading": "Alexandria",
-  "summary": "Read Alexandria from its founding in 331 BCE through the Roman city and the harbour fort of Qaitbay.",
+  "summary": "Explore Kom el-Dikka, the Bibliotheca Alexandrina, Kom el-Shoqafa and the Mediterranean waterfront.",
   "historyTitle": "From Ptolemaic harbour to Kom el-Dikka and Qaitbay",
   "history": [
     "Read Alexandria from its founding in 331 BCE through the Roman city and the harbour fort of Qaitbay."
@@ -64,6 +64,36 @@
         "caption": "The Citadel of Qaitbay from the sea in Alexandria",
         "alt": "The Citadel of Qaitbay from the sea in Alexandria"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Read Kom el-Dikka as a piece of urban life",
+      "text": "Give Kom el-Dikka a slot that allows time to see how the surviving elements of the site relate to one another. A theatre-like space, baths and the traces of houses tell different parts of the history of a Roman and Byzantine city. Start by orienting yourself at the edge of the archaeological area and take in the level of the site relative to the streets around it. The location helps explain why a modern visit can bring several periods within a short distance. Read the labels before deciding which function belonged to a particular ruin, and leave time for the parts concerned with daily life beyond public entertainment."
+    },
+    {
+      "id": "extended-2",
+      "title": "Set aside a visit to the modern Bibliotheca Alexandrina",
+      "text": "The Bibliotheca Alexandrina is a modern library and cultural institution. Start with what you can actually see of its location and form beside the Mediterranean. Its name recalls Alexandria’s scholarly past, while the institution’s galleries and reading spaces have current functions and their own admission arrangements. Decide whether you want to see the architecture, visit a specific exhibition or use another part of the complex. Consult the institution for any reservations or opening information. By giving the library a separate goal, you can consider how the memory of scholarship has become part of a present-day city visit."
+    },
+    {
+      "id": "extended-3",
+      "title": "Make a distinct outing to Kom el-Shoqafa",
+      "text": "The catacombs of Kom el-Shoqafa give another kind of evidence about ancient Alexandria. Look for how the site brings different visual traditions into a funerary setting. The choices in the decoration are easier to appreciate after you know which features belong to the underground spaces and how visitors move between them. Check access and the number or nature of steps if anyone in your group needs a route on flatter ground. A visit works well as an independent block, with space in the day to absorb the particular history that burial practices can tell. Use an outdoor stop afterwards if you are also seeing the waterfront."
+    },
+    {
+      "id": "extended-4",
+      "title": "Compare the inside and outside of the eastern harbour",
+      "text": "Set aside daylight for the waterfront around Qaitbay. From the harbour paths, look at how the fort sits at the entrance and how the shoreline curves back towards the city. A building with this role will make more sense after you have seen its position, even if your visit inside is restricted by time. The city’s Corniche lets you approach the water from other places as well. Choose a shorter stretch that fits your day instead of treating the entire road as one walk. A viewpoint nearer the library and one near the fort can give different accounts of the same harbour."
+    },
+    {
+      "id": "extended-5",
+      "title": "Make Montaza a separate day or half-day",
+      "text": "Montaza gives a reason to see a different part of Alexandria from the archaeological and harbour core. Check the public parts of the gardens and how you will get back before putting other fixed appointments on the same day. The garden setting lets you see relations among buildings, trees and open views at a pace different from the traffic and dense streets nearer the centre. If your trip is brief, decide whether a longer estate outing or additional time at the ancient sites is more important to you. They reward different kinds of attention and do not need to be compressed into a single afternoon."
+    },
+    {
+      "id": "extended-6",
+      "title": "Use the exact address to decide where to stay",
+      "text": "Choose a room with the journeys of your actual itinerary in mind. A place near the eastern harbour or library may simplify two different waterfront visits, while a hotel chosen for rail travel can help with an early departure. Check the approach to a specific address and allow for transfers between the districts that contain the catacombs and the waterfront. With two sightseeing days, group the fort and Corniche on one day and give Kom el-Dikka and the library or catacombs a larger share of the other. If you have a third day, choose Montaza or another independent excursion rather than trying to see an extra district at the end of a full day."
     }
   ],
   "editorialLinks": [
@@ -86,6 +116,36 @@
       "section": "walk",
       "label": "Read the history of Cairo",
       "url": "/hotels/africa/eg/Cairo.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Egyptian Tourism Authority · Alexandria visitor guide",
+      "url": "https://visitegypt.travel/destinations/alexandria.html"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Egyptian Tourism Authority · Alexandria visitor guide",
+      "url": "https://visitegypt.travel/destinations/alexandria.html"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Egyptian Tourism Authority · Alexandria visitor guide",
+      "url": "https://visitegypt.travel/destinations/alexandria.html"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Egyptian Tourism Authority · Alexandria visitor guide",
+      "url": "https://visitegypt.travel/destinations/alexandria.html"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Egyptian Tourism Authority · Alexandria visitor guide",
+      "url": "https://visitegypt.travel/destinations/alexandria.html"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Egyptian Tourism Authority · Alexandria visitor guide",
+      "url": "https://visitegypt.travel/destinations/alexandria.html"
     }
   ],
   "sources": [
@@ -100,9 +160,13 @@
     [
       "Egyptian Ministry of Tourism and Antiquities · Qaitbay Fort",
       "https://egymonuments.gov.eg/monuments/qaitbay-fort/"
+    ],
+    [
+      "Egyptian Tourism Authority · Alexandria visitor guide",
+      "https://visitegypt.travel/destinations/alexandria.html"
     ]
   ],
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Visiting the historical sites",
@@ -124,5 +188,6 @@
     "source": "https://commons.wikimedia.org/wiki/File:Citadel_of_Qaitbay_-_Sea_View.jpg",
     "caption": "The Citadel of Qaitbay from the sea in Alexandria",
     "alt": "The Citadel of Qaitbay from the sea in Alexandria"
-  }
+  },
+  "seoTitle": "Alexandria Travel Guide: Qaitbay, Roman Sites and the Corniche"
 }

@@ -1,7 +1,7 @@
 {
   "heading": "Ferrara",
   "historyTitle": "The Este castle, the Renaissance expansion and a delta landscape",
-  "summary": "Follow Ferrara from its fortified Este residence into the planned northern quarters and onward to the Po Delta landscape.",
+  "summary": "Explore Castello Estense, the Renaissance extension, Palazzo dei Diamanti and Ferrara’s Jewish heritage and walls.",
   "history": [
     "Follow Ferrara from its fortified Este residence into the planned northern quarters and onward to the Po Delta landscape."
   ],
@@ -56,6 +56,41 @@
         "alt": "A bastion in Ferrara’s city walls",
         "caption": "A bastion in Ferrara’s city walls"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Walk around Castello Estense before entering",
+      "text": "Ferrara’s Este castle is unusually central to the public streets that surround it. From one side, look across the moat and identify the towers and routes across the water. Then continue to another side to see how close the approaches are to the active city. The castle gives a visible form to the need for protection in a place where the ruling family also had to present itself to inhabitants. If visiting the interiors, use the exhibits to distinguish an early defensive purpose from how the building was used in later periods. The two stories are easier to compare after a full exterior approach."
+    },
+    {
+      "id": "extended-2",
+      "title": "Follow the street from palace to cathedral",
+      "text": "Give the area between the castle and Cathedral its own time. Look at the level of activity around the streets and public spaces and consider how markets, religious buildings and government sites occupy a relatively compact setting. Confirm Cathedral access directly if an interior visit is important. Reconstruction or conservation can affect how a part of the building is experienced. From the available public ground, the position of the Cathedral and the nearby streets gives enough context for a short route. A central pause makes it easier to keep this older part of Ferrara distinct from the later enlargement of the city farther north."
+    },
+    {
+      "id": "extended-3",
+      "title": "Use the Addizione Erculea to read planned expansion",
+      "text": "The Este enlargement generally known as the Addizione Erculea is associated with Ercole I and a major extension of the city in the late fifteenth century. Walk a section towards Palazzo dei Diamanti and notice how views continue along the broad streets in relation to the tightly spaced routes around the older centre. From the map, choose an approach that lets you make the comparison on foot. The change is apparent even on a short survey of the area. Knowing which parts of the city grew through the project helps explain why buildings of different sizes and purposes sit within differently arranged streets."
+    },
+    {
+      "id": "extended-4",
+      "title": "Look at the Palazzo dei Diamanti from two directions",
+      "text": "Take in the patterned stone front of the palazzo at the corner as well as from farther off. The repeated projecting blocks become clearer at an oblique angle, when light and the line of the building alter the impression of the surface. Check which exhibitions are in the building before making an entrance part of your itinerary, and plan enough time to see them without abbreviating the street walk. The museum experience can add another story to the exterior, while a focused look from a public point can tell much about how a palace was meant to be seen where important streets met."
+    },
+    {
+      "id": "extended-5",
+      "title": "Give Jewish Ferrara an informed walk",
+      "text": "Use the municipality’s Jewish heritage route to choose an area to explore rather than assuming that one name supplies the whole history. Look up the Museum of Italian Judaism and the Shoah or another venue you plan to visit before setting out. In the historic streets, look for evidence of where businesses and community institutions were situated. Museums and historical maps can add details about changes in the community’s position over time. Give this part of the visit enough time to follow a specific theme rather than treating it as part of a quick route between the castle and an afternoon gallery visit."
+    },
+    {
+      "id": "extended-6",
+      "title": "See how a section of the walls relates to the city today",
+      "text": "Select a public stretch of Ferrara’s walls that suits your available walking time. Where the route is open, compare the view from a bank or rampart with the streets on the inside. The defensive enclosure gives a different outline of the city than the tourist route between palaces. A short section may be enough if you have already considered the city plan in the centre. A longer visit can include a morning walk that gives you time to see where the walls meet entrances into town. If you rent a bicycle, check the rules and routes for that specific stretch."
+    },
+    {
+      "id": "extended-7",
+      "title": "Pick a base for the trips between centre and station",
+      "text": "A central room can make an evening visit around the castle from the hotel a short walk. If an early train determines your last day, compare the exact route from the room to the railway. Give one full day to the castle, Cathedral precinct and a walk into the Renaissance extension. Use a second block for the walls, the Jewish heritage route or an exhibition. Let opening arrangements guide which visit comes first, and keep a short walk under your own control as an alternative if a particular interior is unavailable."
     }
   ],
   "editorialLinks": [
@@ -83,6 +118,41 @@
       "section": "walk",
       "label": "Compare Medici Florence and its court buildings",
       "url": "/hotels/europe/it/Florence.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Ferrara Tourism · City map and Jewish heritage route",
+      "url": "https://www.ferrarainfo.com/it/pianifica-il-viaggio/mappe-e-guide/pdf-materiale-turistico-da-scaricare/mappa-ferrara-2025.pdf/%40%40download/file#page=1"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Ferrara Tourism · City map and Jewish heritage route",
+      "url": "https://www.ferrarainfo.com/it/pianifica-il-viaggio/mappe-e-guide/pdf-materiale-turistico-da-scaricare/mappa-ferrara-2025.pdf/%40%40download/file#page=1"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Ferrara Tourism · City map and Jewish heritage route",
+      "url": "https://www.ferrarainfo.com/it/pianifica-il-viaggio/mappe-e-guide/pdf-materiale-turistico-da-scaricare/mappa-ferrara-2025.pdf/%40%40download/file#page=1"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Ferrara Tourism · City map and Jewish heritage route",
+      "url": "https://www.ferrarainfo.com/it/pianifica-il-viaggio/mappe-e-guide/pdf-materiale-turistico-da-scaricare/mappa-ferrara-2025.pdf/%40%40download/file#page=1"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Ferrara Tourism · City map and Jewish heritage route",
+      "url": "https://www.ferrarainfo.com/it/pianifica-il-viaggio/mappe-e-guide/pdf-materiale-turistico-da-scaricare/mappa-ferrara-2025.pdf/%40%40download/file#page=1"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Ferrara Tourism · City map and Jewish heritage route",
+      "url": "https://www.ferrarainfo.com/it/pianifica-il-viaggio/mappe-e-guide/pdf-materiale-turistico-da-scaricare/mappa-ferrara-2025.pdf/%40%40download/file#page=1"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Ferrara Tourism · City map and Jewish heritage route",
+      "url": "https://www.ferrarainfo.com/it/pianifica-il-viaggio/mappe-e-guide/pdf-materiale-turistico-da-scaricare/mappa-ferrara-2025.pdf/%40%40download/file#page=1"
     }
   ],
   "sources": [
@@ -97,9 +167,13 @@
     [
       "UNESCO · Ferrara, City of the Renaissance, and its Po Delta",
       "https://whc.unesco.org/en/list/733/"
+    ],
+    [
+      "Ferrara Tourism · City map and Jewish heritage route",
+      "https://www.ferrarainfo.com/it/pianifica-il-viaggio/mappe-e-guide/pdf-materiale-turistico-da-scaricare/mappa-ferrara-2025.pdf/%40%40download/file#page=1"
     ]
   ],
-  "revised": "2026-12-07",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Planning a historical visit",
@@ -109,7 +183,7 @@
     "title": "Choosing where to stay",
     "text": "Stay near the centre for both old and Renaissance streets, or check connections for a separate delta visit."
   },
-  "seoTitle": "Ferrara history and travel guide",
+  "seoTitle": "Ferrara Travel Guide: Este Castle, Renaissance Streets and Walls",
   "city": "Ferrara",
   "focus": "The Este castle, the Renaissance expansion and a delta landscape",
   "photo": {

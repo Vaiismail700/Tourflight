@@ -1,7 +1,7 @@
 {
   "heading": "Segovia",
   "historyTitle": "Water, royal power and the streets of Segovia",
-  "summary": "Follow the Roman aqueduct into a city of Castilian courts, medieval streets and a late Gothic cathedral.",
+  "summary": "Follow Segovia’s aqueduct into the old town, visit its cathedral and Jewish quarter, and plan a route to the Alcázar.",
   "history": [
     "Follow the Roman aqueduct into a city of Castilian courts, medieval streets and a late Gothic cathedral."
   ],
@@ -58,6 +58,41 @@
         "alt": "Segovia Cathedral",
         "caption": "Segovia Cathedral"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Compare the aqueduct at street level and on the rising ground",
+      "text": "Begin near Plaza del Azoguejo and take in the curve or line of the Roman aqueduct through the public space. The masonry is visible very close to the streets, which lets a visitor compare its height with the buildings and people nearby. Then move along a safe public route to see how the height changes with the ground. This change helps explain why the structure needed differing numbers or heights of arches as it approached the old town. Look for the wider setting before trying to photograph individual blocks. The detail is more informative when you understand how the structure carried water along the route."
+    },
+    {
+      "id": "extended-2",
+      "title": "Follow the old-town spine towards Plaza Mayor",
+      "text": "The street sequence from the aqueduct to Plaza Mayor lets you see how the Roman monument relates to later parts of Segovia. Stop around the church of San Martín or another accessible square on the way and look at how the proportions of the buildings change. The gradual climb determines where you can pause along this part of the itinerary. Allow time to break up this ascent and use a clear landmark for a place to meet if you take different routes. A walk back to the aqueduct later provides another view of places that seemed very close when seen from below."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give the cathedral a circuit of its surrounding streets",
+      "text": "The Cathedral dominates the area around Plaza Mayor, and a short walk around its exterior helps you see how the surrounding streets respond to its size. Check whether you are visiting at a time when the interior is open, and decide if any additional tower or chapel access is important to your day. Some features can only be understood from within the building, while the setting and silhouette are visible from a public route. The place around Plaza Mayor is also suitable for a pause before making for the Alcázar, which stands at a different end of the ridge."
+    },
+    {
+      "id": "extended-4",
+      "title": "Walk the former Jewish quarter with its locations in mind",
+      "text": "Use the city’s visitor information to locate the former Jewish quarter and any interpreted building you want to see. A route through several lanes gives the built setting concrete meaning. Take the time to distinguish sites with known uses from later buildings that help complete the shape of the neighbourhood. A named cultural centre or collection can provide dates and documents to put the streets in context. Check where it is and when it opens. By making this part of the itinerary an independent visit you can give its history more attention than a walk cut short by a booking elsewhere."
+    },
+    {
+      "id": "extended-5",
+      "title": "Read the Alcázar at the end of the ridge",
+      "text": "At the Alcázar, pay attention to the shape of the ground beneath it and where views open out. The position helps explain its role in the landscape even before you examine the buildings or rooms. If you have a timed visit, give the approach enough time and check access if you want the tower climb as well. The exterior can be seen from different heights. If you plan to photograph the castle as a whole, consider a public viewpoint farther away rather than assuming the entrance gives the best sense of the building. Leave adequate time for the return to the centre."
+    },
+    {
+      "id": "extended-6",
+      "title": "Add a lower view of the valley",
+      "text": "An outing below the old town offers a different scale for the ridge and walls. Choose a specific public viewpoint or a section of path that gives a clear view upwards, and make sure it fits your walking and travel time. This is particularly useful after you have been to the castle and cathedral, since you can identify the buildings more readily from a farther position. Verify the route back before going down. A short outdoor section nearest the centre can still show what the defensive and residential parts of town look like from the land around them."
+    },
+    {
+      "id": "extended-7",
+      "title": "Decide how to reach your hotel after the ridge walk",
+      "text": "A room near the old centre works for repeat visits to the aqueduct and Plaza Mayor. Check whether your train uses an outlying station and how you will reach the actual hotel entrance. If stairs and gradients matter, compare the easiest route with the route that looks the shortest. Use the aqueduct, the old streets and either the cathedral or Alcázar as the main stops of a first day. On a second, return to the old town for a more focused Jewish quarter visit, a museum or a longer valley view. Give yourself permission to slow down where the changes of terrain tell the story of the city."
     }
   ],
   "editorialLinks": [
@@ -90,6 +125,41 @@
       "section": "walk",
       "label": "A second Roman crossing in Córdoba",
       "url": "/hotels/europe/es/Cordoba.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Spain Tourism · Segovia",
+      "url": "https://www.spain.info/en/destination/segovia/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Spain Tourism · Segovia",
+      "url": "https://www.spain.info/en/destination/segovia/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Spain Tourism · Segovia",
+      "url": "https://www.spain.info/en/destination/segovia/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Spain Tourism · Segovia",
+      "url": "https://www.spain.info/en/destination/segovia/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Spain Tourism · Segovia",
+      "url": "https://www.spain.info/en/destination/segovia/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Spain Tourism · Segovia",
+      "url": "https://www.spain.info/en/destination/segovia/"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Spain Tourism · Segovia",
+      "url": "https://www.spain.info/en/destination/segovia/"
     }
   ],
   "sources": [
@@ -104,9 +174,13 @@
     [
       "Spain Tourism · Alcázar of Segovia",
       "https://www.spain.info/en/places-of-interest/alcazar-segovia/"
+    ],
+    [
+      "Spain Tourism · Segovia",
+      "https://www.spain.info/en/destination/segovia/"
     ]
   ],
-  "revised": "2026-12-07",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Planning a historical visit",
@@ -116,7 +190,7 @@
     "title": "Choosing where to stay",
     "text": "If visiting by train, check the city transfer and choose lodging according to the slopes you can manage."
   },
-  "seoTitle": "Segovia history and travel guide",
+  "seoTitle": "Segovia Travel Guide: Roman Aqueduct, Cathedral and Alcázar",
   "city": "Segovia",
   "focus": "Water, royal power and the streets of Segovia",
   "photo": {

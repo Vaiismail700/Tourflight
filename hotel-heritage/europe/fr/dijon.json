@@ -1,7 +1,7 @@
 {
   "heading": "Dijon",
   "historyTitle": "The Burgundian court, merchant streets and the wine country",
-  "summary": "Read Dijon through the ducal palace, the historic streets around it and the city’s links to the vineyards of Burgundy.",
+  "summary": "Explore Dijon’s ducal palace, Fine Arts Museum, owl trail and market, then plan time for Champmol or the gastronomy complex.",
   "history": [
     "Read Dijon through the ducal palace, the historic streets around it and the city’s links to the vineyards of Burgundy."
   ],
@@ -56,6 +56,41 @@
         "alt": "The Clos de Vougeot vineyard in Burgundy",
         "caption": "The Clos de Vougeot vineyard in Burgundy"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Start in the palace square rather than at a single museum door",
+      "text": "Place de la Libération gives a broad view of the ducal palace and an introduction to the planned spaces of Dijon. Pause near the edge so there is room to see the frontage, then consider how the approach from the smaller streets changes its effect. A civic building on a large square can look very different from the same building approached through close entrances and passages. Decide how much time you want to allocate to the museum inside. This part of Dijon can be visited in short sections even if the length of the museum visit or changes in the weather make a longer walk less practical."
+    },
+    {
+      "id": "extended-2",
+      "title": "Consider the tombs inside the Fine Arts Museum",
+      "text": "The Musée des Beaux-Arts occupies rooms of the palace. The tombs of the dukes of Burgundy make it possible to consider how public memory was expressed in a work of sculpture. Look at the whole tomb from a position where you can see its scale and then concentrate on the individual mourners. The small figures at the base reward attention, particularly if you consider the relationship between a repeated visual arrangement and variation in each figure. Check current access to rooms and collections if you want to see a particular work. A short visit centred on one major object will often give you more than a rapid trip through unrelated galleries."
+    },
+    {
+      "id": "extended-3",
+      "title": "Walk the owl route as a way to see spaces between sites",
+      "text": "The ground markers for Dijon’s owl trail connect central sights and can give the day a route that does not need a new map at each junction. Choose one part of the circuit and see how it connects the Church of Notre-Dame, the palace area and houses in between. Look at how buildings introduce a different scale from the open palace square. If a site is closed, the markers and public streets remain a guide. Stop at a wider place for a close look at a building, giving room to people moving through the central lanes. The route particularly rewards a second view from a different approach when the square or street is busy."
+    },
+    {
+      "id": "extended-4",
+      "title": "Give Les Halles an unhurried stop",
+      "text": "Look up market hours before making Les Halles the place for your lunch or breakfast. The market’s space and its relationship to the surrounding streets give a working counterpart to the ornamental buildings you have already seen. Pay attention to where customers enter and where products are grouped together. This focuses a short visit even if you do not have time to shop at several stalls. If a meal is part of the plan, choose a place with enough time to ask about a regional ingredient or preparation. Compare the atmosphere of the market around its working hours with what can be seen from outside at another time."
+    },
+    {
+      "id": "extended-5",
+      "title": "Include the Cité de la Gastronomie on its own terms",
+      "text": "The Cité internationale de la gastronomie et du vin gives the city’s relationship with French food and drink a formal exhibition and visitor setting. Check the current programme before assuming that a demonstration or event is available on the date you will be there. Use the place to extend a visit that also includes a market into a route concerned with the culture of food. These two occasions offer different kinds of participation. At the market you can watch people buy and sell, while a programmed exhibit can explain materials, methods and ideas in more depth. Give a named exhibition the block of time it actually requires."
+    },
+    {
+      "id": "extended-6",
+      "title": "Make time for the Well of Moses and Champmol",
+      "text": "The Well of Moses gives visitors a separate place to see work linked to the former Chartreuse de Champmol. Look up the relevant admission and address before heading there. The work by Claus Sluter can be compared with the sculpture associated with the ducal tombs, using the information about where each was originally made to stand. The locations also tell two different parts of the story of patronage. A visit at the site outside the central palace and market streets deserves clear travel time. Use an interval after the museum or reserve it for a second day if it is one of the main reasons you came."
+    },
+    {
+      "id": "extended-7",
+      "title": "Choose a hotel around central foot travel or early rail plans",
+      "text": "A central address leaves room for a repeat walk near the palace and for meals around the market streets. A place near the station can save time for a short visit or an onward train. Compare actual routes to the exhibition or site you most want to visit, particularly when you expect to be out late. Give the Palace and central streets the first day, then choose a longer outing for Champmol or the gastronomy complex. Keeping the market flexible makes both days easier to fit around the places with specific access hours."
     }
   ],
   "editorialLinks": [
@@ -88,6 +123,41 @@
       "section": "walk",
       "label": "See Bordeaux’s different relationship with the wine trade",
       "url": "/hotels/europe/fr/Bordeaux.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Dijon Tourism · City highlights",
+      "url": "https://www.destinationdijon.com/en/destination-dijon-metropole/the-must-haves/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Dijon Tourism · City highlights",
+      "url": "https://www.destinationdijon.com/en/destination-dijon-metropole/the-must-haves/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Dijon Tourism · City highlights",
+      "url": "https://www.destinationdijon.com/en/destination-dijon-metropole/the-must-haves/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Dijon Tourism · City highlights",
+      "url": "https://www.destinationdijon.com/en/destination-dijon-metropole/the-must-haves/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Dijon Tourism · City highlights",
+      "url": "https://www.destinationdijon.com/en/destination-dijon-metropole/the-must-haves/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Dijon Tourism · City highlights",
+      "url": "https://www.destinationdijon.com/en/destination-dijon-metropole/the-must-haves/"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Dijon Tourism · City highlights",
+      "url": "https://www.destinationdijon.com/en/destination-dijon-metropole/the-must-haves/"
     }
   ],
   "sources": [
@@ -106,9 +176,13 @@
     [
       "UNESCO · The Burgundy Climats",
       "https://whc.unesco.org/en/list/1425/"
+    ],
+    [
+      "Dijon Tourism · City highlights",
+      "https://www.destinationdijon.com/en/destination-dijon-metropole/the-must-haves/"
     ]
   ],
-  "revised": "2026-12-07",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Planning a historical visit",
@@ -118,7 +192,7 @@
     "title": "Choosing where to stay",
     "text": "Choose central accommodation for old-town walks, and check onward transport if heading into the Côte de Nuits."
   },
-  "seoTitle": "Dijon history and travel guide",
+  "seoTitle": "Dijon Travel Guide: Palace, Owl Trail and Les Halles",
   "city": "Dijon",
   "focus": "The Burgundian court, merchant streets and the wine country",
   "photo": {
@@ -130,6 +204,7 @@
     "source": "https://commons.wikimedia.org/wiki/File:Dijon_-_Palais_des_Ducs_et_des_%C3%89tats_de_Bourgogne_-_01.jpg",
     "file": "history-dijon-0.jpg",
     "alt": "The ducal palace from Place de la Libération",
-    "caption": "The ducal palace from Place de la Libération"
+    "caption": "The ducal palace from Place de la Libération",
+    "coverOnly": true
   }
 }

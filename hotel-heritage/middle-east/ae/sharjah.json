@@ -1,6 +1,6 @@
 {
   "city": "Sharjah",
-  "summary": "Visit the souk lanes and former residences at the Heart of Sharjah, where a heritage hotel occupies restored houses.",
+  "summary": "Explore the Heart of Sharjah, Bait Al Naboodah and Islamic art collections before visiting contemporary venues or the lagoon.",
   "historyTitle": "How the merchant houses tell the story",
   "history": [
     "The Heart of Sharjah was built at the scale of an everyday walk. From Souk Al Arsa a short lane can lead straight to an old home, a courtyard or a majlis. This closeness helps explain how merchants and their families lived near their work. Begin at the Sharjah Heritage Museum and look at how the rooms in its restored merchant house were arranged around domestic life.",
@@ -39,10 +39,14 @@
     [
       "Sharjah Museums Authority · Bait Al Naboodah",
       "https://sharjahmuseums.ae/en-US/museums/bait-al-naboodah"
+    ],
+    [
+      "Visit Sharjah · Heart of Sharjah",
+      "https://www.visitsharjah.com/en/regions/sharjah-city/heart-of-sharjah/"
     ]
   ],
   "focus": "Souk Al Arsa & The Chedi Al Bait",
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "sharjah.jpg",
     "w": 1200,
@@ -52,7 +56,8 @@
     "author": "Alexandermcnabb",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Sharjah_Fort_(Al_Hisn).JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Sharjah_Fort_(Al_Hisn).JPG",
+    "coverOnly": true
   },
   "walk": {
     "title": "A circuit around Souk Al Arsa",
@@ -93,6 +98,41 @@
         "alt": "Traditional architecture in Sharjah’s heritage district",
         "context": true
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Start inside the district called the Heart of Sharjah",
+      "text": "Sharjah’s heritage district gives you a compact walk between traditional houses, market streets and museums. Start with a public lane and compare how close the fronts are in different parts of the neighbourhood. Some of the buildings include the use of coral stone associated with Gulf construction. Look up what the preservation and restoration information says about a building before deciding how much of its present appearance belongs to its original construction. This gives context to older features now maintained within a district that has been readapted to receive visitors and run cultural programmes."
+    },
+    {
+      "id": "extended-2",
+      "title": "Follow the rooms at Bait Al Naboodah",
+      "text": "The traditional house known as Bait Al Naboodah gives a possible interior visit within the district. Check what is open and choose to spend time in a few spaces instead of treating the house simply as a shelter from an outdoor route. Look at where a household could receive people and how a court or passage affects air, shade and the separation of rooms. The house is associated with a merchant family, which provides a particular social setting for its arrangement. Use site information to place what you see in a date and household history rather than using one restored building as a model for every kind of life in the city."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give the calligraphy collection its own purpose",
+      "text": "The Sharjah Calligraphy Museum introduces written forms used in different contexts. Choose two items to compare and look at how the composition, size and medium change what can be seen from nearby and at a distance. Read information about the script and material where it is available. This is a different looking practice from examining a house or the arrangement of an outdoor market. A visit that allows time to see how form meets meaning is a useful addition to the heritage district. Confirm the current opening of the museum independently before making it the first or last stop of your circuit."
+    },
+    {
+      "id": "extended-4",
+      "title": "Use the Islamic Civilization Museum for the wider region",
+      "text": "The Sharjah Museum of Islamic Civilization presents objects and histories that reach far beyond the immediate city. Pick a part of the collection that lets you consider trade, faith, science or material culture in more than one place. Note where a particular item was made and whether it had a practical or a ceremonial purpose. This makes the collection a useful contrast with a focused visit to a local merchant house. Check whether a particular collection is available and leave enough time for the approach, given which stop you have already planned along the Corniche or nearby streets."
+    },
+    {
+      "id": "extended-5",
+      "title": "Make a separate decision about Rain Room or contemporary art",
+      "text": "An installation such as Rain Room uses a purpose-built viewing and entry arrangement and should be planned independently from heritage or art museum visits. Check the current operator and ticket instructions before leaving for the site. Contemporary work offers a way to consider the city through a different kind of cultural experience, one that may depend on a set admission time rather than a general street route. For a shorter trip, select an appointment only if it fits the places where you want to spend the most time. Give yourself enough room afterwards to go from an indoor venue to the shore or to a meal in another area."
+    },
+    {
+      "id": "extended-6",
+      "title": "Spend evening time near Al Noor or the lagoon",
+      "text": "A walk near the lagoon gives you a different setting from the smaller streets of the Heart of Sharjah. Check where you can start and finish a public path and see which shore or mosque views fit a short circuit. If you want public access to Al Noor Mosque or another organised visit, confirm the details and appropriate dress beforehand. A waterfront view can be an independent outing when the interior is unavailable. Choose appropriate hours for being outside, and plan transport if the heritage district and lagoon are on the same day. It helps if one part is flexible around the museum or performance schedules of the other."
+    },
+    {
+      "id": "extended-7",
+      "title": "Plan a stay around a few journeys rather than one broad city name",
+      "text": "A room close to the heritage district makes it possible to return between museum visits and meals. A lagoon or event-area address may be more practical for an evening plan, with a separate trip to earlier streets. Confirm which airport is relevant if you are arriving from farther away and check transfers individually. Give one day to a house, calligraphy and the central lanes. A second block can cover a larger museum, a contemporary venue or a walk along the lagoon. With time allowed between occasions, the city can be read through both its older built environments and places chosen for culture today."
     }
   ],
   "explore": [
@@ -115,6 +155,42 @@
       "section": "walk",
       "label": "Compare the old market and creekside houses of Dubai",
       "url": "/hotels/middle-east/ae/Dubai.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Visit Sharjah · Heart of Sharjah",
+      "url": "https://www.visitsharjah.com/en/regions/sharjah-city/heart-of-sharjah/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Visit Sharjah · Heart of Sharjah",
+      "url": "https://www.visitsharjah.com/en/regions/sharjah-city/heart-of-sharjah/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Visit Sharjah · Heart of Sharjah",
+      "url": "https://www.visitsharjah.com/en/regions/sharjah-city/heart-of-sharjah/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Visit Sharjah · Heart of Sharjah",
+      "url": "https://www.visitsharjah.com/en/regions/sharjah-city/heart-of-sharjah/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Visit Sharjah · Heart of Sharjah",
+      "url": "https://www.visitsharjah.com/en/regions/sharjah-city/heart-of-sharjah/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Visit Sharjah · Heart of Sharjah",
+      "url": "https://www.visitsharjah.com/en/regions/sharjah-city/heart-of-sharjah/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Visit Sharjah · Heart of Sharjah",
+      "url": "https://www.visitsharjah.com/en/regions/sharjah-city/heart-of-sharjah/"
     }
-  ]
+  ],
+  "seoTitle": "Sharjah Travel Guide: Heritage Houses, Calligraphy and the Lagoon"
 }

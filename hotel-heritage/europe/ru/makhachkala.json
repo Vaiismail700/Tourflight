@@ -2,7 +2,7 @@
   "city": "Makhachkala",
   "historyTitle": "A Caspian port and a starting point for Dagestan’s history",
   "focus": "Caspian Coast, Museums & Where to Stay",
-  "summary": "Read Makhachkala’s history from Petrovsk port to present-day capital, explore the National Museum of Dagestan and compare where to stay for a museum-focused visit.",
+  "summary": "Explore Makhachkala's origins and its role as Dagestan's capital through museum collections, Caspian geography and accounts of regional heritage.",
   "notice": {
     "title": "Check current travel advice",
     "text": "As checked on 6 December 2026, the UK advises against all travel to Russia. The US advises against travel to the North Caucasus, including Dagestan. Check the guidance for your passport before making plans.",
@@ -50,6 +50,41 @@
         "caption": "The National Museum of the Republic of Dagestan in Makhachkala",
         "alt": "The National Museum of the Republic of Dagestan in Makhachkala"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Begin with the coast as a geographical reference",
+      "text": "A view of the Caspian makes it easier to place the city at a broader scale before reading a street map or entering a museum. Look for a public point from which the shore and the routes into the city can be seen together. The history of a coastal port concerns connections made by water and also the land routes supplying it. A short open-air circuit gives a way to think about how the settlement grew across different parts of the shore. The coastline is a reference for the day rather than a guarantee that all sites can be reached by following one uninterrupted pedestrian route."
+    },
+    {
+      "id": "extended-2",
+      "title": "Follow the history of Petrovsk through more than the name",
+      "text": "Read the early records of the fortification and the port charter with attention to their dates and purposes. A defended position and a chartered commercial town describe different stages of change. The development of a port involves work on connections, storage and the administrative arrangements that give movement a reason to concentrate. Look at the modern map and see how much of this earlier picture can still be understood from geography. Keep the site information separate from guesses about the date of a modern frontage. The documentary history is most useful when it establishes which aspects of the city changed and what the earlier names were used for."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give the Takho-Godi National Museum one subject",
+      "text": "The National Museum of the Republic of Dagestan includes material from a region broader than Makhachkala. Check which building or branch presents the subject that interests you. The city museum address may be different from the actual place of a collection or exhibition. Choose one kind of evidence such as archaeological finds or material connected with domestic work. Look at how the museum explains its original use and why something has been selected for display. A slower route lets you understand the geographical scope of the collection. It gives a practical comparison with the much more specific urban history of the streets outside."
+    },
+    {
+      "id": "extended-4",
+      "title": "Put the painting of Gunib into the history it represents",
+      "text": "The museum’s account of the painting depicting the storming of Gunib can be used to distinguish a historical event from the work made to represent it. Read the label and see when the object was made and which choices about people, viewpoint or landscape shape the scene. Then think about where the historical event sits in the broader history of the Caucasus. This way of looking lets a painting reveal the priorities of its maker and audience while preserving a clear distinction between an image and evidence from the moment of the event. Check whether the work is on display if it is a priority."
+    },
+    {
+      "id": "extended-5",
+      "title": "Use a map to separate the capital from other parts of Dagestan",
+      "text": "A national exhibit may concern a settlement many kilometres from the city. Keep its location and the immediate setting of Makhachkala separate as you use museum interpretation. A reference to a mountain village can enrich a visit to the capital without turning that place into a short extension of the same street walk. A different town, collection or landscape has access and transport needs of its own. If you are organizing a stay, select the locations for the city day first. Give any regional plans a clearly independent travel block, checking current official information and whether your onward point suits the route."
+    },
+    {
+      "id": "extended-6",
+      "title": "Build a short city itinerary around confirmed public sites",
+      "text": "Choose one indoor collection as the main appointment and allow time to see the coast or streets around it. A hotel should be based on an exact station, airport or city journey rather than on the idea that all museums or viewpoints are in the same district. Check current opening, public access and official travel information for your date before setting any trip. The city’s combination of port geography and collections about a much wider region supplies two different scales for understanding it. Spending time on each in a short visit gives a clearer picture than trying to include many distant places in the same day."
+    },
+    {
+      "id": "extended-7",
+      "title": "Use a museum to situate local traditions",
+      "text": "At an ethnographic or history museum, read the identification of a textile or object together with its date, place and use. Dagestan includes many communities, and those identifiers make a short visit more informative than broad claims about a single regional tradition. Keep notes on how an object came into a collection if that information is provided. The port city brings many such stories into contact, but a museum label can take you well beyond it. Check institutional access and official travel advice before relying on a planned visit, and review a digital collection or institutional history if going in person is impractical."
     }
   ],
   "walk": {
@@ -90,9 +125,13 @@
     [
       "National Museum of Dagestan · The Storming of Gunib",
       "https://dagmuzey.ru/exhibits/shturm-guniba"
+    ],
+    [
+      "Dagestan National Museum · Takho-Godi Museum",
+      "https://dagmuzey.ru/museums/takho-godi"
     ]
   ],
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "makhachkala-caspian.jpg",
     "w": 1200,
@@ -102,7 +141,8 @@
     "author": "Alexander Novikov",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Dagestan-031.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Dagestan-031.jpg",
+    "coverOnly": true
   },
   "explore": [
     [
@@ -128,6 +168,42 @@
       "section": "walk",
       "label": "Follow Imam Shamil’s history from Gimry to Gunib in the Dagestan guide",
       "url": "/hotels/dagestan/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Dagestan National Museum · Takho-Godi Museum",
+      "url": "https://dagmuzey.ru/museums/takho-godi"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Dagestan National Museum · Takho-Godi Museum",
+      "url": "https://dagmuzey.ru/museums/takho-godi"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Dagestan National Museum · Takho-Godi Museum",
+      "url": "https://dagmuzey.ru/museums/takho-godi"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Dagestan National Museum · Takho-Godi Museum",
+      "url": "https://dagmuzey.ru/museums/takho-godi"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Dagestan National Museum · Takho-Godi Museum",
+      "url": "https://dagmuzey.ru/museums/takho-godi"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Dagestan National Museum · Takho-Godi Museum",
+      "url": "https://dagmuzey.ru/museums/takho-godi"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Dagestan National Museum · Takho-Godi Museum",
+      "url": "https://dagmuzey.ru/museums/takho-godi"
     }
-  ]
+  ],
+  "seoTitle": "Makhachkala Guide: Caspian History and Dagestan Museums"
 }

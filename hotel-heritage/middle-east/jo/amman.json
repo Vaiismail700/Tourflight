@@ -1,6 +1,6 @@
 {
   "city": "Amman",
-  "summary": "Explore the Ammonite, Roman and Umayyad layers of Amman, then choose between downtown and the streets around Rainbow Street.",
+  "summary": "See Amman’s Citadel and Roman Theatre, explore the downtown markets and plan separate visits to the Jordan Museum and Jabal Amman.",
   "focus": "Citadel, the Roman Theatre & Jabal Amman",
   "historyTitle": "A city read from its citadel",
   "history": [
@@ -36,6 +36,41 @@
         "caption": "The Umayyad Palace audience hall at Amman Citadel",
         "alt": "The Umayyad Palace audience hall at Amman Citadel"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Start with the hills rather than a straight-line itinerary",
+      "text": "Amman’s historical evidence is distributed across hills and the lower streets between them. The Citadel and Roman Theatre look close on a map, but the difference in height affects the route. Choose whether you want to begin at the higher site or to approach it after visiting the theatre. Look at the buildings below from a public position on the Citadel so you can identify the district you will reach at ground level. Planning for the slope gives a more practical day and shows how different kinds of building occupy separate parts of the landscape."
+    },
+    {
+      "id": "extended-2",
+      "title": "Read the Citadel in several periods",
+      "text": "The Citadel on Jabal al-Qal’a brings together archaeological evidence from several periods. Begin with the site plan and distinguish the area associated with the Roman Temple of Hercules from the structures of the Umayyad palace. Take the dates used by the site’s interpretation as a starting point, and consider what has survived of buildings serving different functions. The hill is an inhabited and reused location over a long span, so an isolated stone or column is best read in relation to a known part of the site. Give yourself time to look across the neighbouring hills between stops. A visit to the archaeological museum at the Citadel, where available, can tell you more about objects than a walk outdoors can show."
+    },
+    {
+      "id": "extended-3",
+      "title": "Let the Roman Theatre describe the city of Philadelphia",
+      "text": "Downtown Amman includes the Roman theatre associated with Philadelphia, the name used for the city under Roman rule. From the bottom, look at how the seating fits the slope and where entrances can be seen. If visiting higher parts is unsuitable, the view from a lower position is enough to read the capacity of the space and the way the audience faced the stage. Locate the forum area on a site map before planning a walk elsewhere downtown. The theatre and its immediate setting offer a public city scale quite different from the structures and views you have just seen on the Citadel."
+    },
+    {
+      "id": "extended-4",
+      "title": "Compare the Hashemite Plaza and market streets",
+      "text": "The public spaces beside the Roman Theatre open into a modern district with shops and covered markets. Choose a narrow destination rather than trying to cover every street in one visit. A walk past stalls and places that sell or prepare food gives a useful contrast with the open space in front of the theatre. Allow time to read menus, collect directions or find a way out of the busy area. Public trade still shapes the experience of the lower streets even where the historic materials and functions have changed. If you use a taxi for the hill, confirm the pickup point before entering the market lanes."
+    },
+    {
+      "id": "extended-5",
+      "title": "Set aside time in the Jordan Museum",
+      "text": "The Jordan Museum in Ras al-Ain allows you to see more of the region’s history than is visible in the archaeological sites of central Amman. Check the current exhibition and access information. Approach the collection with one subject, such as how a group of objects can identify a way of life or when a written record starts to appear. It is helpful to establish where the pieces came from, since a national museum is concerned with more than the capital. See several objects in depth, then take what you have learned back to a city walk or another archaeological stop. The museum has its own opening schedule and can be a first or second day anchor."
+    },
+    {
+      "id": "extended-6",
+      "title": "Allow for Rainbow Street as a separate visit",
+      "text": "Rainbow Street, in Jabal Amman, gives visitors a different part of the city from the market around the theatre. Check how you will reach the area and return, especially if you intend to go after a longer museum visit. Set aside time for a meal, a short neighbourhood walk or a view where the streets open towards lower ground. The district offers an example of how everyday evening activity differs depending on the part of the city in which you stay. Give it a clear purpose in the itinerary instead of expecting it to provide the same history as the Citadel. A room nearby may be useful if this area shapes most of your evenings."
+    },
+    {
+      "id": "extended-7",
+      "title": "Match your hotel to the journeys you will make",
+      "text": "A downtown room can make the Roman Theatre and nearby shops easy to revisit, but confirm the exact entrance and the transfer to a higher neighbourhood. A hotel located around another business or restaurant district may suit your evening plans better when the archaeological visits occupy only one day. Verify the airport journey separately, especially if your arrival or departure is early. Use a first day for the Citadel and Theatre with time to orient the hills. Keep another block for the Jordan Museum and a different district. Separating those routes makes a short stay easier to adjust to opening arrangements and walking needs."
     }
   ],
   "walk": {
@@ -68,9 +103,13 @@
     [
       "Jordan Department of Antiquities · Amman Citadel",
       "https://doa.gov.jo/EN/ListDetails/Archeological_Sites/1157/2"
+    ],
+    [
+      "Tourism Amman · Downtown, Citadel and Jordan Museum",
+      "https://tourismamman.com/experiences/amman-downtown-tour-jordan-museum-roman-theatre-and-citadel"
     ]
   ],
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "amman.jpg",
     "w": 1200,
@@ -80,7 +119,8 @@
     "author": "David Bjorgen",
     "license": "CC BY 2.5",
     "source": "https://commons.wikimedia.org/wiki/File:Amman_Citadel.jpg",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "coverOnly": true
   },
   "explore": [
     [
@@ -102,6 +142,42 @@
       "section": "walk",
       "label": "Explore Jeddah for another historic city shaped by regional trade",
       "url": "/hotels/middle-east/sa/Jeddah.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Tourism Amman · Downtown, Citadel and Jordan Museum",
+      "url": "https://tourismamman.com/experiences/amman-downtown-tour-jordan-museum-roman-theatre-and-citadel"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Tourism Amman · Downtown, Citadel and Jordan Museum",
+      "url": "https://tourismamman.com/experiences/amman-downtown-tour-jordan-museum-roman-theatre-and-citadel"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Tourism Amman · Downtown, Citadel and Jordan Museum",
+      "url": "https://tourismamman.com/experiences/amman-downtown-tour-jordan-museum-roman-theatre-and-citadel"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Tourism Amman · Downtown, Citadel and Jordan Museum",
+      "url": "https://tourismamman.com/experiences/amman-downtown-tour-jordan-museum-roman-theatre-and-citadel"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Tourism Amman · Downtown, Citadel and Jordan Museum",
+      "url": "https://tourismamman.com/experiences/amman-downtown-tour-jordan-museum-roman-theatre-and-citadel"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Tourism Amman · Downtown, Citadel and Jordan Museum",
+      "url": "https://tourismamman.com/experiences/amman-downtown-tour-jordan-museum-roman-theatre-and-citadel"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Tourism Amman · Downtown, Citadel and Jordan Museum",
+      "url": "https://tourismamman.com/experiences/amman-downtown-tour-jordan-museum-roman-theatre-and-citadel"
     }
-  ]
+  ],
+  "seoTitle": "Amman Travel Guide: Citadel, Roman Theatre and Downtown"
 }

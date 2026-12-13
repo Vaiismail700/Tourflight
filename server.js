@@ -1,6 +1,7 @@
 // Tourflight server: no dependencies, Node 18+
 const hotelGuides = require('./hotel-guides');
 const flightOffers = require('./flight-offers');
+const articleMetrics = require('./article-metrics');
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
@@ -13,6 +14,8 @@ const ALLOWED_ORIGINS = (process.env.ALLOWED_ORIGINS || '')
   .map(s => s.trim())
   .filter(Boolean);
 const PUB = path.join(__dirname, 'public');
+const metricsDir = path.resolve(process.env.TOURFLIGHT_METRICS_DIR || path.join(__dirname, 'article-metrics-data'));
+const flightArticle = /^\/flights\/[a-z0-9-]+-flights\.html$/;
 
 const hotelDataDir = path.join(__dirname, 'hotel-data');
 const {gunzip} = require('zlib');
@@ -91,6 +94,48 @@ function json(res, code, obj) {
     'Cache-Control': 'no-store'
   });
   res.end(JSON.stringify(obj));
+}
+
+async function handleArticleMetrics(req, res, url) {
+  if (!['GET','POST'].includes(req.method)) return json(res,405,{error:'Method not allowed'});
+  const article = url.searchParams.get('article');
+  if (!article || article.length > 512 || !article.startsWith('/')) return json(res,400,{error:'Invalid article'});
+  let action;
+  if (req.method === 'POST') {
+    const origin = req.headers.origin;
+    const allowed = ['https://tourflight.fly','https://www.tourflight.fly'];
+    if (req.socket.localAddress === '127.0.0.1' || req.socket.localAddress === '::ffff:127.0.0.1') {
+      allowed.push('http://127.0.0.1:'+PORT,'http://localhost:'+PORT);
+    }
+    if (!allowed.includes(origin) || req.headers['sec-fetch-site']==='cross-site') {
+      return json(res,403,{error:'Invalid origin'});
+    }
+    if (!/^application\/json(?:;|$)/i.test(req.headers['content-type'] || '')) return json(res,415,{error:'JSON required'});
+    if (limited(clientIp(req))) return json(res,429,{error:'Try again later'});
+    try {
+      let body = '';
+      for await (const chunk of req.iterator({destroyOnReturn:false})) {
+        body += chunk;
+        if (body.length > 1024) { req.resume(); return json(res,413,{error:'Request too large'}); }
+      }
+      action = JSON.parse(body);
+    } catch {
+      return json(res,400,{error:'Invalid JSON'});
+    }
+    const validVote = action?.kind === 'vote' && [null,'like','dislike'].includes(action.vote) &&
+      typeof action.voter === 'string' && /^[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/i.test(action.voter);
+    if (action?.kind !== 'share' && !validVote) return json(res,400,{error:'Invalid action'});
+  }
+  try {
+    const exists = flightArticle.test(article)
+      ? fs.existsSync(path.join(PUB,article))
+      : await hotelGuides.hasMetricsPage(article,hotelDataDir,hotelNames);
+    if (!exists) return json(res,404,{error:'Article not found'});
+    return json(res,200,await articleMetrics(metricsDir,article,action));
+  } catch (error) {
+    console.error('Article counts unavailable:',error.message);
+    return json(res,503,{error:'Counts temporarily unavailable'});
+  }
 }
 
 const NAMES = {
@@ -431,6 +476,7 @@ http.createServer(async (req, res) => {
   if (u.pathname.startsWith('/api/') || ['/health','/go','/adclick'].includes(u.pathname)) {
     res.setHeader('X-Robots-Tag','noindex');
   }
+  if (u.pathname === '/api/article-metrics') return handleArticleMetrics(req,res,u);
   // Keep indexed flight URLs working after moving the static pages.
   if (/^\/(?:[a-z0-9-]+-flights\.html|flight-routes\.html|flight-routes-sitemap\.xml)$/.test(u.pathname) &&
       fs.existsSync(path.join(PUB, 'flights', u.pathname.slice(1)))) {
@@ -606,7 +652,7 @@ http.createServer(async (req, res) => {
     res.writeHead(200, {
       'Content-Type': MIME[path.extname(f)] || 'application/octet-stream'
     });
-    res.end(d);
+    res.end(flightArticle.test(u.pathname) ? hotelGuides.flightExtras(d.toString('utf8'),u.pathname) : d);
   });
 }).listen(PORT, '0.0.0.0', () => {
   console.log('Tourflight running on port ' + PORT);

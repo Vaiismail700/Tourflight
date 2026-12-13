@@ -350,3 +350,16 @@ remain available as directory pages. Only the editorial city URLs are eligible f
 and the optional ad snippet. Directory-only city pages and pagination
 use noindex,follow. Existing city and country URLs continue to redirect
 to their regional counterparts.
+
+Article counters
+----------------
+The server collects share-button actions and current Like/Dislike votes.
+These numbers start at zero and exclude historical client-only reactions.
+A vote is identified by an anonymous browser token. Shares count button
+actions, not unique readers or completed social-media posts. Counts for
+locally translated editions are grouped with the original article.
+
+For persistent counts, set TOURFLIGHT_METRICS_DIR to a writable directory
+on the deployment's persistent volume. The JSON store supports one Node
+server process. Use one instance for this store. A multi-instance deployment
+requires a shared transactional store to provide consistent totals.

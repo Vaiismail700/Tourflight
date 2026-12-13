@@ -185,9 +185,9 @@ function pagination(url, number, total) {
 function articleLanguageMenu(guide,url,locale,variants) {
   const labels=language[locale];
   const names={...articleLanguages.popular,...articleLanguages.additionalLocal};
-  const local=articleLanguages.destinations[guide.code || 'RU'] || [];
+  const local=articleLanguages.destinations[guide.code || (url===dagestanPath?'RU':'')] || [];
   const editions=variants || new Map([[locale,url]]);
-  const codes=[...new Set([...local,...editions.keys(),...Object.keys(articleLanguages.popular)])].slice(0,21);
+  const codes=[...new Set([...local,...editions.keys(),...Object.keys(articleLanguages.popular)])];
   const siteLinks=[];
   const translatedLinks=[];
   for (const code of codes) {
@@ -197,7 +197,7 @@ function articleLanguageMenu(guide,url,locale,variants) {
       siteLinks.push('<li><a data-edition="site" href="'+escape(target)+'" lang="'+escape(code)+'"'+
         (code===locale?' aria-current="page"':' hreflang="'+escape(code)+'"')+'>'+escape(name)+'</a></li>');
     } else {
-      const query=new URLSearchParams({sl:'en',tl:code,u:home+(editions.get('en') || url)});
+      const query=new URLSearchParams({sl:editions.has('en')?'en':locale,tl:code,u:home+(editions.get('en') || url)});
       translatedLinks.push('<li><a data-edition="automatic" href="'+escape('https://translate.google.com/translate?'+query)+
         '" rel="nofollow" lang="'+escape(code)+'">'+escape(name)+'</a></li>');
     }
@@ -206,10 +206,10 @@ function articleLanguageMenu(guide,url,locale,variants) {
     ' <span lang="'+escape(locale)+'">'+escape(labels.name)+'</span></summary>'+
     '<nav aria-label="'+escape(labels.articleLanguages)+'"><p>'+escape(labels.siteEditions)+'</p>'+
     '<ul>'+siteLinks.join('')+'</ul>'+(translatedLinks.length?'<p>'+escape(labels.autoTranslate)+
-      '</p><ul>'+translatedLinks.join('')+'</ul>':'')+'</nav></details>';
+      '</p><ul>'+translatedLinks.join('')+'</ul><p>'+escape(labels.browserTranslation)+'</p>':'')+'</nav></details>';
 }
 
-function page({title,summary,url,crumbs,content,region='',intro='',index=true,guide=null,locale='en',variants=null}) {
+function page({title,summary,url,crumbs,content,region='',intro='',index=true,guide=null,locale='en',variants=null,engagementPath=null,code=null}) {
   const labels=language[locale];
   const trail = [...crumbs, [url,title]];
   const breadcrumb = {'@type':'BreadcrumbList',itemListElement:
@@ -243,13 +243,13 @@ function page({title,summary,url,crumbs,content,region='',intro='',index=true,gu
   const structured = JSON.stringify(schema).replace(/</g,'\\u003c');
   const alternatives = variants ? [...variants,['x-default',variants.get('en')]].map(([code,target])=>
     '<link rel="alternate" hreflang="'+escape(code)+'" href="'+escape(home+target)+'">').join('') : '';
-  const switcher = guide ? articleLanguageMenu(guide,url,locale,variants) : '';
+  const switcher = (guide || engagementPath) ? articleLanguageMenu(guide || {code},url,locale,variants) : '';
   return '<!doctype html><html lang="'+escape(locale)+'" dir="'+escape(labels.dir || 'ltr')+'"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+
     '<title>'+escape(pageTitle)+'</title><meta name="description" content="'+escape(summary)+'">'+
     (!index?'<meta name="robots" content="noindex,follow">':guide?.photo?'<meta name="robots" content="max-image-preview:large">':'')+
     '<link rel="canonical" href="'+escape(home+url)+'"><link rel="stylesheet" href="'+root+'directory.css">'+
     alternatives+social+'<script type="application/ld+json">'+structured+'</script>'+
-    (guide?adSense+'<script src="/article-engagement.js" defer></script>':'')+
+    (guide?adSense:'')+((guide || engagementPath)?engagementAssets:'')+
     '</head><body class="'+escape(region+(guide?' city-guide':''))+'">'+
     '<header class="site"><div class="wrap"><a class="brand" href="/">'+
     '<img src="/logo.png" alt="" width="512" height="506"><span>Tourflight</span></a><nav aria-label="'+escape(labels.main)+'">'+
@@ -340,9 +340,11 @@ function engagementIcon(name) {
   return '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'+engagementIcons[name]+'</svg>';
 }
 
-function articleEngagement(guide, url, labels) {
+const engagementAssets='<link rel="stylesheet" href="/article-engagement.css"><script src="/article-engagement.js" defer></script>';
+
+function articleEngagement(guide, url, labels, metricsPath=url, heading) {
   const canonical=home+url;
-  const title=(guide.heading || guide.city)+' — '+guide.historyTitle;
+  const title=heading || (guide.heading || guide.city)+' — '+guide.historyTitle;
   const shareLinks=[
     ['whatsapp','WhatsApp','https://wa.me/?'+new URLSearchParams({text:title+' '+canonical})],
     ['facebook','Facebook','https://www.facebook.com/sharer/sharer.php?'+new URLSearchParams({u:canonical})],
@@ -351,13 +353,14 @@ function articleEngagement(guide, url, labels) {
   ];
   const reactionButton=(kind,label)=>'<button type="button" data-reaction="'+kind+
     '" aria-pressed="false" disabled>'+engagementIcon(kind)+'<span>'+escape(label)+
-    '</span><span class="reaction-check">'+engagementIcon('check')+'</span></button>';
+    '</span><span class="engagement-count" data-count="'+(kind==='like'?'likes':'dislikes')+'">—</span><span class="reaction-check">'+engagementIcon('check')+'</span></button>';
   return '<section class="article-engagement" aria-labelledby="article-share-heading"'+
-    ' data-article-url="'+escape(canonical)+'" data-article-title="'+escape(title)+'"'+
+    ' data-article-url="'+escape(canonical)+'" data-metrics-path="'+escape(metricsPath)+'" data-article-title="'+escape(title)+'"'+
     ' data-copied="'+escape(labels.linkCopied)+'" data-copy-failed="'+escape(labels.copyFailed)+'">'+
     '<div class="article-share"><h2 id="article-share-heading">'+engagementIcon('share')+'<span>'+escape(labels.shareArticle)+'</span></h2>'+
+    '<p class="share-count">'+escape(labels.shareClicks)+' <strong data-count="shares">—</strong></p>'+
     '<div class="share-options">'+shareLinks.map(([service,name,href])=>
-      '<a class="share-'+service+'" href="'+escape(href)+'" rel="nofollow noreferrer">'+engagementIcon(service)+'<span>'+escape(name)+'</span></a>').join('')+
+      '<a class="share-'+service+'" data-share-link href="'+escape(href)+'" rel="nofollow noreferrer">'+engagementIcon(service)+'<span>'+escape(name)+'</span></a>').join('')+
     '<button type="button" data-copy-link hidden>'+engagementIcon('copy')+'<span>'+escape(labels.copyLink)+'</span></button>'+
     '<button type="button" data-native-share hidden>'+engagementIcon('share')+'<span>'+escape(labels.nativeShare)+'</span></button></div>'+
     '<p role="status" data-share-status></p></div>'+
@@ -367,7 +370,7 @@ function articleEngagement(guide, url, labels) {
     '</div><p class="reaction-note" hidden>'+escape(labels.reactionNote)+'</p></div></section>';
 }
 
-function heritage(guide, url, names, searchLink, locale='en', localized=null) {
+function heritage(guide, url, names, searchLink, locale='en', localized=null, metricsPath=url) {
   const labels=language[locale];
   const listed = new Set(names);
   const hotels = (guide.hotels || []).filter(hotel=>listed.has(hotel.listing));
@@ -429,7 +432,7 @@ function heritage(guide, url, names, searchLink, locale='en', localized=null) {
     '<details class="article-sources" id="article-sources"><summary>'+escape(labels.sources)+'</summary>'+
     '<ul class="sources">'+[...sources].map(([url,label])=>'<li>'+link(url,label)+'</li>').join('')+
     '</ul></details><p class="article-top">'+link('#article-top',labels.backToTop)+'</p>'+
-    articleEngagement(guide,url,labels)+'</article>';
+    articleEngagement(guide,url,labels,metricsPath)+'</article>';
 }
 
 function historyCards(topics,properties=false) {
@@ -525,7 +528,7 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
       const ancestors=locale==='en'?[...crumb,section]:
         [['/',labels.home],[languagePath(locale),labels.guides]];
       return send(200,page({title:guide.seoTitle,summary:guide.summary,url,crumbs:ancestors,guide,
-        locale,region:guide.region,content:heritage(guide,url,[],'',locale,localized),variants:localized.byOriginal.get(original)}));
+        locale,region:guide.region,content:heritage(guide,url,[],'',locale,localized,original),variants:localized.byOriginal.get(original)}));
     }
     if (route==='history') return redirect(historyPath);
     if (route==='history/') {
@@ -554,7 +557,7 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
         const counterpartGuide=localized.byPath.get(counterpartPath)?.guide;
         const followUp=(guide.city?'<p>'+link(original+'#places-to-stay',labels.directory)+'</p>':'')+
           (counterpartGuide?'<p>'+link(counterpartPath,counterpartGuide.heading)+'</p>':'');
-        const content=heritage(guide,canonical,names,searchLink,locale,localized)+(followUp?'<section>'+followUp+'</section>':'');
+        const content=heritage(guide,canonical,names,searchLink,locale,localized,original)+(followUp?'<section>'+followUp+'</section>':'');
         return send(200,page({title:guide.seoTitle,summary:guide.summary,url:canonical,crumbs:ancestors,
           guide,region:guide.region,content,locale,variants:localized.byOriginal.get(original)}));
       }
@@ -665,11 +668,34 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
     if (u.pathname!==url || (u.searchParams.has('page') &&
         (num===1 || u.searchParams.getAll('page').length!==1 || u.searchParams.get('page')!==String(num)))) return redirect(canonical);
     if (num>1) title+=' · Page '+num;
-    return send(200,page({title,summary,url:canonical,crumbs:crumb,region,intro,index,guide:articleGuide,
+    return send(200,page({title,summary,url:canonical,crumbs:crumb,region,intro,index,guide:articleGuide,code,engagementPath:rawCity?url:null,
       variants:articleGuide?localized.byOriginal.get(url):null,
-      content:content+menu(items)+pagination(url,num,pages)+directoryEnd+afterDirectory}));
+      content:content+menu(items)+pagination(url,num,pages)+directoryEnd+afterDirectory+
+        (rawCity && !articleGuide ? articleEngagement(null,canonical,language.en,url,title) : '')}));
   } catch (error) {
     console.error('Hotel directory page failed',error.message);
     send(503,'Directory temporarily unavailable','text/plain');
   }
+};
+
+module.exports.hasMetricsPage = async function hasMetricsPage(route, dir, hotelNames) {
+  const { groups, localized } = await load(dir);
+  if (route === dagestanPath || localized.topicsByPath.get(route)?.original === route) return true;
+  const match = /^\/hotels\/([a-z-]+)\/([a-z]{2})\/([^/]+)\.html$/.exec(route);
+  if (!match) return false;
+  const [, region, country, name] = match;
+  let city;
+  try { city = decodeURIComponent(name); } catch { return false; }
+  const code = country.toUpperCase();
+  if (regionByCountry.get(code) !== region || cityPath(region,code,city) !== route) return false;
+  const id = groups.get(code)?.get(city);
+  return id !== undefined && (await hotelNames(id)).length > 0;
+};
+
+module.exports.flightExtras = function flightExtras(body, route) {
+  const title = body.match(/<h1>([^<]+)<\/h1>/)?.[1];
+  if (!title || !body.includes('</main>')) return body;
+  return body.replace('</head>', engagementAssets+'</head>')
+    .replace('</main>', articleLanguageMenu({},route,'en',null)+
+      articleEngagement(null,route,language.en,route,title.replaceAll('&amp;','&'))+'</main>');
 };

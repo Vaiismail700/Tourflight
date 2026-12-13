@@ -1,7 +1,7 @@
 {
   "heading": "Bamberg",
   "historyTitle": "The cathedral hill, the river town hall and gardeners’ Bamberg",
-  "summary": "Read Bamberg through its episcopal hill, the civic buildings by the Regnitz and the plots of its gardeners’ quarter.",
+  "summary": "Explore Bamberg’s river crossings, cathedral quarter, Little Venice and brewing heritage, with time for higher viewpoints.",
   "history": [
     "Read Bamberg through its episcopal hill, the civic buildings by the Regnitz and the plots of its gardeners’ quarter."
   ],
@@ -56,6 +56,41 @@
         "alt": "Little Venice on the Regnitz",
         "caption": "Little Venice on the Regnitz"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "See the Old Town Hall where two routes meet water",
+      "text": "Bamberg’s Old Town Hall is one of the places where the relationship between settlement and river becomes clear. Approach from one bridge and look back from another public position so the arrangement of the buildings and water remains visible. Notice how different the views are through the points of entry and from farther downstream. This short loop shows more about the old town than a single view of the painted façade. It also works as an orientation for exploring the areas on each side of the Regnitz. Set a river crossing as a meeting point if people in your group choose different sightseeing routes."
+    },
+    {
+      "id": "extended-2",
+      "title": "Read the Cathedral precinct from the upper town",
+      "text": "Allow time to reach Domplatz before entering its buildings. The cathedral has a different position and scale from the routes close to the river. Look at the relationships among the Cathedral, the Old Court and the New Residence. Each served a different institution or form of life. Check public admission, opening and the parts of the interior visit that match your interests. If the cathedral is open, consider a few features closely and spend time placing them in context rather than relying entirely on a list. The view from the square can give a useful visit in itself if another part of the town has already taken much of the day."
+    },
+    {
+      "id": "extended-3",
+      "title": "Use the Rose Garden for a view outward",
+      "text": "If public access is available, the Rose Garden at the New Residence gives another view of the old centre from higher ground. Find the position of the river and the routes you have already walked. The chance to turn outward changes the experience of a day spent close to buildings or collections. A look at the arrangement of the garden can also tell you how the space was meant to be occupied rather than only what could be seen from it. Check opening and access during the season in which you visit. A viewpoint elsewhere within the public streets can be used if the garden is unavailable."
+    },
+    {
+      "id": "extended-4",
+      "title": "Look across at the Little Venice houses",
+      "text": "The buildings known as Little Venice are best appreciated with time to see their relationship to the water. Take a public position on the opposite bank, then look for how the narrow houses fit together and how their individual fronts relate to the bank. This gives you a way to see the place without assuming the houses are public attractions inside. The setting offers an independent part of the river walk, especially if you are also planning a visit to the town hall. Allow enough time to move between two viewing positions and compare what the water adds to the appearance of the façades."
+    },
+    {
+      "id": "extended-5",
+      "title": "Set a different pace for the brewing tradition",
+      "text": "Bamberg’s beer culture, including its smoked beer, provides a way to look at local manufacturing and social life. Choose whether you are most interested in a brewery history visit, a tasting or time in a place that serves a meal. They involve different opening and admission arrangements. If you enter a museum connected with brewing, see whether it shows stages of production or objects associated with selling and serving. A meal gives a different perspective on work that took place elsewhere. A short walking route around the district before or after a visit will help give the stop a sense of place."
+    },
+    {
+      "id": "extended-6",
+      "title": "Give Michaelsberg an outing shaped by the climb",
+      "text": "Check the access information for Michaelsberg and what can currently be seen before making it a fixed part of the route. The position above the city is itself an important part of the visit. Compare the terrain you will climb with the relatively level stretch near the river. The height can give an independent view if public access and weather allow. A stop in a smaller garden or at a lower public viewpoint is possible if the intended route is unsuitable. Make the visit the first part of a half-day when you can allow extra time for the uphill and return journeys."
+    },
+    {
+      "id": "extended-7",
+      "title": "Choose your hotel around the river walks or early rail travel",
+      "text": "An address near the old town helps if you want short walks to the river and restaurants at different times. A room closer to the station can simplify early travel or a brief stay. Check the approach to the Cathedral precinct if hills or paving affect your needs. Spend one day between the cathedral, river and Old Town Hall, reserving a second block for brewing heritage or a higher viewpoint. If you can make several visits on foot, leave time to return to one of the bridges once the light changes. It helps you compare both sides of the city rather than remembering only the closest view."
     }
   ],
   "editorialLinks": [
@@ -88,6 +123,41 @@
       "section": "walk",
       "label": "Read of another hill and river city in Heidelberg",
       "url": "/hotels/europe/de/Heidelberg.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Bamberg city and attraction guide",
+      "url": "https://www.bmrooms-bamberg.de/en/discover-bamberg"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Bamberg city and attraction guide",
+      "url": "https://www.bmrooms-bamberg.de/en/discover-bamberg"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Bamberg city and attraction guide",
+      "url": "https://www.bmrooms-bamberg.de/en/discover-bamberg"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Bamberg city and attraction guide",
+      "url": "https://www.bmrooms-bamberg.de/en/discover-bamberg"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Bamberg city and attraction guide",
+      "url": "https://www.bmrooms-bamberg.de/en/discover-bamberg"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Bamberg city and attraction guide",
+      "url": "https://www.bmrooms-bamberg.de/en/discover-bamberg"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Bamberg city and attraction guide",
+      "url": "https://www.bmrooms-bamberg.de/en/discover-bamberg"
     }
   ],
   "sources": [
@@ -102,9 +172,13 @@
     [
       "Bamberg World Heritage · Conservation management and urban gardening",
       "https://welterbe.bamberg.de/images/pdf/Bamberg_WH-Management-Plan_web.pdf"
+    ],
+    [
+      "Bamberg city and attraction guide",
+      "https://www.bmrooms-bamberg.de/en/discover-bamberg"
     ]
   ],
-  "revised": "2026-12-07",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Planning a historical visit",
@@ -114,7 +188,7 @@
     "title": "Choosing where to stay",
     "text": "Check slopes when choosing between hill and riverside lodging."
   },
-  "seoTitle": "Bamberg history and travel guide",
+  "seoTitle": "Bamberg Travel Guide: Old Town Hall, Cathedral and Regnitz",
   "city": "Bamberg",
   "focus": "The cathedral hill, the river town hall and gardeners’ Bamberg",
   "photo": {
@@ -126,6 +200,7 @@
     "source": "https://commons.wikimedia.org/wiki/File:Bamberger_Dom_BW_6.JPG",
     "file": "history-bamberg-0.jpg",
     "alt": "Bamberg Cathedral on the episcopal hill",
-    "caption": "Bamberg Cathedral on the episcopal hill"
+    "caption": "Bamberg Cathedral on the episcopal hill",
+    "coverOnly": true
   }
 }

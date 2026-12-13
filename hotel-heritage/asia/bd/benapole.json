@@ -1,7 +1,7 @@
 {
   "heading": "Benapole land port",
   "historyTitle": "From a divided region to a paired land port",
-  "summary": "Explore how Partition, the 2002 land-port declaration and the later cross-border passenger service shaped Benapole.",
+  "summary": "Understand Benapole's role at the Bangladesh–India border and plan separate itineraries for a crossing, an overnight stop and a visit to Jashore.",
   "history": [
     "Explore how Partition, the 2002 land-port declaration and the later cross-border passenger service shaped Benapole."
   ],
@@ -63,6 +63,36 @@
         "caption": "The Benapole border crossing",
         "context": true
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Put a border town on the map before planning a visit",
+      "text": "Benapole is best understood as a place within a wider network of land connections. Start with a map of Sharsha and Jashore District in Bangladesh and identify where the route continues towards Petrapole in India. This makes it possible to place the border and important public routes separately from the service activity immediately around them. A visitor looking at the area for historical study should use published transport and land-port information to establish the dates and roles of particular places. Working facilities have their own access requirements. Give time to see what can be understood from maps and public routes instead of assuming port facilities are visitor attractions."
+    },
+    {
+      "id": "extended-2",
+      "title": "Distinguish the institutions that enable a land journey",
+      "text": "The declaration of a land port is a particular administrative event in the history of a route. As you read the document published by Bangladesh’s trade authorities, distinguish the decision about the location and its formal role from the later work of organising transport and day-to-day passage. A port handles several activities that may use different entrances and procedures. Consider the needs of goods, vehicles and passengers separately. This makes sense of information that can otherwise appear as a single series of instructions for everyone. Verify current official guidance for your own circumstances before planning a journey around an international crossing."
+    },
+    {
+      "id": "extended-3",
+      "title": "Read rail links as part of a regional transport story",
+      "text": "The historical and more recent rail connections give a separate way to understand how movement was organised before and after administrative changes. Compare the published description of a route with the location of stations and road connections on the map. A dated announcement about passenger service can provide evidence of transport policy at that time. Current service or entry arrangements require a different source. This distinction is especially important for people who are considering an actual border journey, since a historical connection does not establish what can be booked today. Check the official operators or authorities for the applicable date and route."
+    },
+    {
+      "id": "extended-4",
+      "title": "Make a second route in Jashore a deliberate choice",
+      "text": "If you are staying in the district for a reason besides onward travel, identify a specific place in Jashore or its surroundings that you want to know about. Check the transport and access before giving it a place in the day. A publicly accessible market, civic building or other setting away from operating border facilities can help you understand the larger district’s activity. Choose a route with a clear return rather than treating Jashore as one commercial district immediately adjacent to the crossing. This gives time to see where the city and smaller towns are connected and which practical needs require a trip from one to the other."
+    },
+    {
+      "id": "extended-5",
+      "title": "Keep passenger and accommodation plans tied to a current route",
+      "text": "A room selected for arriving late or leaving early should be compared with the actual road, railway or other transport you are using. Verify the hotel name and door as well as how you will get from it to your next confirmed departure. Make sufficient time for current official passenger procedures if crossing the border is part of your trip. Avoid relying on an old timetable or assuming that identical place names on different schedules indicate the same route. A usable itinerary gives names to each transfer and leaves room to check whether both countries’ procedures and timings are suitable before travelling."
+    },
+    {
+      "id": "extended-6",
+      "title": "Build a focused historical visit out of reliable materials",
+      "text": "For someone reading about Benapole, combine the published declaration with a transport map and accounts of passenger or freight routes from named authorities. Each form of evidence answers a different question. A legal declaration shows administrative designation. A later railway document describes a particular service or link, while the broader map shows the relationship of these routes to the district. Keep track of the dates, place names and institutional roles instead of treating everything as a single account of the same time. This gives a fuller understanding of how the paired land ports developed and how the name of the town became connected with regional movement."
     }
   ],
   "editorialLinks": [
@@ -85,11 +115,41 @@
       "section": "walk",
       "label": "Explore the history of Jashore",
       "url": "/hotels/asia/bd/Jashore.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Bangladesh Trade Portal · Land-port declaration",
+      "url": "https://www.bangladeshtradeportal.gov.bd/kcfinder/upload/files/Land-Port-Declaration%281%29.pdf#page=1"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Bangladesh Trade Portal · Land-port declaration",
+      "url": "https://www.bangladeshtradeportal.gov.bd/kcfinder/upload/files/Land-Port-Declaration%281%29.pdf#page=1"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Bangladesh Trade Portal · Land-port declaration",
+      "url": "https://www.bangladeshtradeportal.gov.bd/kcfinder/upload/files/Land-Port-Declaration%281%29.pdf#page=1"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Bangladesh Trade Portal · Land-port declaration",
+      "url": "https://www.bangladeshtradeportal.gov.bd/kcfinder/upload/files/Land-Port-Declaration%281%29.pdf#page=1"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Bangladesh Trade Portal · Land-port declaration",
+      "url": "https://www.bangladeshtradeportal.gov.bd/kcfinder/upload/files/Land-Port-Declaration%281%29.pdf#page=1"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Bangladesh Trade Portal · Land-port declaration",
+      "url": "https://www.bangladeshtradeportal.gov.bd/kcfinder/upload/files/Land-Port-Declaration%281%29.pdf#page=1"
     }
   ],
   "sources": [
     [
-      "Bangladesh Trade Portal · Land-port declaration for Benapole",
+      "Bangladesh Trade Portal · Land-port declaration",
       "https://www.bangladeshtradeportal.gov.bd/kcfinder/upload/files/Land-Port-Declaration%281%29.pdf#page=1"
     ],
     [
@@ -97,7 +157,7 @@
       "https://www.mea.gov.in/Portal/ForeignRelation/India-Bangladesh2024.pdf#page=4"
     ]
   ],
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Planning a visit",
@@ -118,6 +178,8 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "alt": "The Benapole border crossing",
-    "caption": "The Benapole border crossing"
-  }
+    "caption": "The Benapole border crossing",
+    "coverOnly": true
+  },
+  "seoTitle": "Benapole Travel Guide: Land Port and Where to Stay"
 }

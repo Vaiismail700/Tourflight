@@ -1,9 +1,9 @@
 {
   "heading": "Quedlinburg",
   "historyTitle": "An Ottonian hilltop and a town of timber houses",
-  "seoTitle": "Quedlinburg — An Ottonian hilltop and a town of timber houses",
+  "seoTitle": "Quedlinburg Travel Guide: Timber Houses, Schlossberg and Harz",
   "focus": "An Ottonian hilltop and a town of timber houses",
-  "summary": "Explore the royal and religious history of Quedlinburg’s castle hill, then follow the town’s merchant streets and timber-building traditions.",
+  "summary": "Explore the market, collegiate church, timber-framed streets and Münzenberg viewpoint, with practical advice for arriving and staying in Quedlinburg.",
   "history": [
     "Explore the royal and religious history of Quedlinburg’s castle hill, then follow the town’s merchant streets and timber-building traditions."
   ],
@@ -31,6 +31,41 @@
       "title": "An art collection below the hill",
       "text": "The Lyonel Feininger Gallery opened in 1986 and adds a modern art destination to the older townscape. The timber-frame museum offers a second way to read the buildings through construction. Divide your time between the hill, the market streets and one museum. This makes room for the culture of the town beyond its most photographed houses.",
       "more": []
+    },
+    {
+      "id": "extended-1",
+      "title": "Begin where the market puts several periods together",
+      "text": "The market square is an immediate introduction to Quedlinburg at street level. Look at the town hall and then study the narrow edges of the surrounding streets. There is enough variation in timber framing to make a few hundred metres into a survey of changing construction and repair. Find the route you will use towards the Schlossberg before leaving the square. Going from an active commercial space to a hilltop religious precinct changes the scale of the buildings and the size of the views. Give your walk time for that transition. If you plan to visit a building interior, use the walk through the market for context rather than treating it as an appointment squeezed in before the next door opens."
+    },
+    {
+      "id": "extended-2",
+      "title": "See the Schlossberg as a separate institution",
+      "text": "The collegiate church of St Servatius and the hill it occupies are associated with the early history of royal power and a community of religious women. Check which parts of the hill and its museums are open when planning the climb. When viewing the church, look for the relationship between worship and commemoration. Take another look from outside where available at how steeply some approaches rise from the streets below. A treasury visit calls for a different scale of attention from architecture. Choose a small group of objects to see in context, and keep enough time to walk down carefully on suitable streets. The starting view of the hill from town will make more sense after a visit to one of the interiors."
+    },
+    {
+      "id": "extended-3",
+      "title": "Use timber framing to learn how houses change",
+      "text": "Make a short detour through streets where you can compare several historic walls without obstructing residents or shoppers. Look for the sequence of posts, braces, infill and divisions into rooms that can be suggested by the exterior. A building can contain work of several dates, and signs of alteration deserve as much attention as a well-preserved feature. Check the Fachwerkmuseum's current programme if you want an exhibition about construction. Seeing how a building was assembled is a good way to give interest to repeated street patterns. A few photos can also be helpful for comparing differences in the size of openings or the spacing of timber, provided you are taking them from public ground."
+    },
+    {
+      "id": "extended-4",
+      "title": "Cross to Münzenberg for another viewpoint",
+      "text": "Leave space in the schedule for a climb to the Münzenberg area when access and walking conditions suit you. A view from there brings the Schlossberg and stretches of town into the same perspective. The location has its own history and should be seen as a separate place rather than merely a viewpoint for another hill. Read local interpretation or check museum access if you want to see evidence of its former religious buildings. Mark the descent route before leaving the busy streets. Turning back after the public view is a valid option for a shorter visit. The change in elevation is sufficient to make parts of the town pattern apparent even when you do not enter an exhibition."
+    },
+    {
+      "id": "extended-5",
+      "title": "Decide if a Harz excursion deserves its own day",
+      "text": "Quedlinburg can be a starting point for a walk or rail trip elsewhere in the Harz. Make a realistic plan by checking the destination, journey time and return before adding it to the old town itinerary. Give the hill and historic centre attention on their own because the streets are compact without being entirely flat. If your focus is scenic transport, identify which service applies and allow appropriate waiting time. A separate half-day in Quedlinburg can be devoted to ordinary observation from shops, squares and cultural sites. This kind of itinerary gives room for a weather-dependent excursion without making the old town depend on a distant return."
+    },
+    {
+      "id": "extended-6",
+      "title": "Compare lodging descriptions against the terrain",
+      "text": "A property near the market can give easy access to a meal or a final street walk, while a hill-side stay may be closer to a particular collection or viewpoint. Ask about the actual street, entrance and steps if that matters to anyone in the group. Check the station route if you are arriving with wheeled luggage. Over two days, keep the Schlossberg and one smaller museum on separate portions of the visit. A flexible later walk through two or three streets lets you compare timber frames after reading about them. A different hour of light can bring building details into focus without requiring a longer excursion."
+    },
+    {
+      "id": "extended-7",
+      "title": "Try the route first without a formal stop",
+      "text": "Walk through the market and see the Schlossberg before verifying which interiors are open. This initial look helps you choose which route to take later."
     }
   ],
   "walk": {
@@ -49,6 +84,10 @@
     [
       "Quedlinburg Tourism · A thousand years of history",
       "https://www.quedlinburg-info.de/en/history.html"
+    ],
+    [
+      "Harz Tourism Association · Quedlinburg",
+      "https://www.harzinfo.de/en/the-region/holiday-destinations-from-a-to-z/quedlinburg"
     ]
   ],
   "editorialLinks": [
@@ -101,7 +140,55 @@
       "section": "walk",
       "url": "/hotels/history/quedlinburg-timber-framed-streets/",
       "label": "How to read Quedlinburg’s timber-framed houses"
+    },
+    {
+      "section": "chapter-4",
+      "label": "UNESCO World Heritage Centre · Quedlinburg",
+      "url": "https://whc.unesco.org/en/list/535/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "UNESCO World Heritage Centre · Quedlinburg",
+      "url": "https://whc.unesco.org/en/list/535/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "UNESCO World Heritage Centre · Quedlinburg",
+      "url": "https://whc.unesco.org/en/list/535/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "UNESCO World Heritage Centre · Quedlinburg",
+      "url": "https://whc.unesco.org/en/list/535/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "UNESCO World Heritage Centre · Quedlinburg",
+      "url": "https://whc.unesco.org/en/list/535/"
+    },
+    {
+      "section": "chapter-9",
+      "label": "UNESCO World Heritage Centre · Quedlinburg",
+      "url": "https://whc.unesco.org/en/list/535/"
+    },
+    {
+      "section": "chapter-10",
+      "label": "UNESCO World Heritage Centre · Quedlinburg",
+      "url": "https://whc.unesco.org/en/list/535/"
     }
   ],
-  "city": "Quedlinburg"
+  "city": "Quedlinburg",
+  "photo": {
+    "file": "tf66-quedlinburg-heritage.jpg",
+    "w": 960,
+    "h": 545,
+    "caption": "Quedlinburg's Schlossberg viewed from the southwest (resized)",
+    "alt": "Quedlinburg's Schlossberg viewed from the southwest",
+    "author": "Tilman2007",
+    "source": "https://commons.wikimedia.org/wiki/File:Quedlinburg%2C_Schlo%C3%9Fberg_von_S%C3%BCdwesten_20170713_016.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  },
+  "revised": "2026-12-14"
 }

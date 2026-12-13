@@ -1,7 +1,7 @@
 {
   "heading": "Braga",
   "historyTitle": "Bracara Augusta, an archbishop’s city and a hillside sanctuary",
-  "summary": "Read Braga through its Roman baths, cathedral district and the pilgrimage route at Bom Jesus do Monte.",
+  "summary": "Walk Braga’s cathedral district and heritage sites, then plan a separate visit to Bom Jesus do Monte or Sameiro.",
   "history": [
     "Read Braga through its Roman baths, cathedral district and the pilgrimage route at Bom Jesus do Monte."
   ],
@@ -56,6 +56,41 @@
         "alt": "The steps of Bom Jesus do Monte",
         "caption": "The steps of Bom Jesus do Monte"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Begin around the Sé and the older streets",
+      "text": "Use Braga Cathedral to get your bearings in the centre. Step away from the entrance first to see how the building stands against the narrow routes and small squares around it. Its Christian history extends across several architectural periods, and the parts of the building you see have separate dates and purposes. Check worship and visitor access if you want to go inside. If a particular treasury or chapel is your priority, verify whether it follows the same access route. An exterior circuit gives the cathedral a role in the townscape even if you have only enough time for a brief look inside."
+    },
+    {
+      "id": "extended-2",
+      "title": "Look into the Jardim de Santa Bárbara",
+      "text": "Around the Jardim de Santa Bárbara and the historic archiepiscopal buildings, make time for a comparison with the cathedral precinct. The public area gives visitors a place to see the architecture and garden together. Look at how an enclosed or bordered space alters the view of a municipal centre. Shift your perspective between the public path and the edges where the older buildings stand. This is an easy stop to fit in between visits when you want a place to pause. Its small scale gives an alternative to trying to cover the centre quickly in a single lap."
+    },
+    {
+      "id": "extended-3",
+      "title": "Read the Biscainhos Museum through its rooms and gardens",
+      "text": "The Biscainhos Museum can give the central itinerary a domestic focus. Look up current access and exhibitions before making it the main attraction of a morning. In a historic residence, see where the different rooms meet and what they tell you about receiving visitors and keeping a household. Objects become easier to interpret when you can link their use to an identifiable place. If you can visit the garden as well, compare how outdoor spaces were used with what the building allowed indoors. Save enough time after the visit to walk into the streets and see how this residence relates to its surrounding district."
+    },
+    {
+      "id": "extended-4",
+      "title": "Take a closer exterior look at the Palácio do Raio",
+      "text": "The Palácio do Raio makes a place to study how a decorated frontage occupies a particular street. Give the view enough distance to take in the whole pattern before identifying details of tilework or stone. Check whether visitor areas are open if you expect to enter. Braga’s church structures and other institutions were made for different purposes than a large historic house. That difference gives a point of comparison even on an exterior walk. Look at how the door and windows face the space outside. A shorter central route can make this an independent stop between two visits that take much longer indoors."
+    },
+    {
+      "id": "extended-5",
+      "title": "Allow enough time for the Bom Jesus stairway and upper view",
+      "text": "Bom Jesus do Monte brings a sanctuary and long stairway into a hillside setting. Decide how much of the ascent to walk and check current options for the funicular or another way to reach the upper ground. From a public position, look at how the sequence of steps, landings and sculpture creates repeated changes in scale and view. At the upper part, identify the main direction back towards Braga. The descent can require just as much planning as the ascent if surface conditions or access affect your day. A shorter visit confined to one section still gives insight into how the complex works as a place of pilgrimage and movement."
+    },
+    {
+      "id": "extended-6",
+      "title": "Keep Sameiro or another hillside site independent",
+      "text": "Give the Sanctuary of Sameiro a separate block if you want to go beyond Bom Jesus. Confirm the transfer rather than assuming one place on the hill automatically leads to the other within a comfortable time. The city centre and sanctuaries can each fill a meaningful part of a visit. It is especially worthwhile to have enough room for views and worship arrangements without making your return depend on a hurried last stop. On a one-day itinerary, decide ahead of time which viewpoint, walking route or religious building is most important to you and check the practicalities for that place."
+    },
+    {
+      "id": "extended-7",
+      "title": "Choose a hotel around the centre and the hill trip",
+      "text": "A central hotel is handy for walking back after a meal and for repeated visits to the Cathedral or the squares. If your stay is built around a railway departure or an outing to the sanctuaries, compare actual connections from the address. Give one day to the cathedral, gardens and a selected museum. Keep Bom Jesus as a separate trip with a return time that leaves room for the descent. If more places appeal to you, use a second day rather than planning two sanctuaries, multiple interiors and a long city walk in the same period."
     }
   ],
   "editorialLinks": [
@@ -83,6 +118,41 @@
       "section": "walk",
       "label": "Read about the working districts of Guimarães",
       "url": "/hotels/europe/pt/Guimaraes.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Visit Braga · Official tourist map",
+      "url": "https://visitbraga.travel/wp-content/uploads/2025/11/Mapa_Turistico_Oficial_LOW_COST.pdf"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Visit Braga · Official tourist map",
+      "url": "https://visitbraga.travel/wp-content/uploads/2025/11/Mapa_Turistico_Oficial_LOW_COST.pdf"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Visit Braga · Official tourist map",
+      "url": "https://visitbraga.travel/wp-content/uploads/2025/11/Mapa_Turistico_Oficial_LOW_COST.pdf"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Visit Braga · Official tourist map",
+      "url": "https://visitbraga.travel/wp-content/uploads/2025/11/Mapa_Turistico_Oficial_LOW_COST.pdf"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Visit Braga · Official tourist map",
+      "url": "https://visitbraga.travel/wp-content/uploads/2025/11/Mapa_Turistico_Oficial_LOW_COST.pdf"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Visit Braga · Official tourist map",
+      "url": "https://visitbraga.travel/wp-content/uploads/2025/11/Mapa_Turistico_Oficial_LOW_COST.pdf"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Visit Braga · Official tourist map",
+      "url": "https://visitbraga.travel/wp-content/uploads/2025/11/Mapa_Turistico_Oficial_LOW_COST.pdf"
     }
   ],
   "sources": [
@@ -97,9 +167,13 @@
     [
       "UNESCO · Sanctuary of Bom Jesus do Monte",
       "https://whc.unesco.org/en/list/1590/"
+    ],
+    [
+      "Visit Braga · Official tourist map",
+      "https://visitbraga.travel/wp-content/uploads/2025/11/Mapa_Turistico_Oficial_LOW_COST.pdf"
     ]
   ],
-  "revised": "2026-12-07",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Planning a historical visit",
@@ -109,7 +183,7 @@
     "title": "Choosing where to stay",
     "text": "Choose a central stay if spending most time in the old city."
   },
-  "seoTitle": "Braga history and travel guide",
+  "seoTitle": "Braga Travel Guide: Cathedral, Biscainhos and Bom Jesus",
   "city": "Braga",
   "focus": "Bracara Augusta, an archbishop’s city and a hillside sanctuary",
   "photo": {
@@ -121,6 +195,7 @@
     "source": "https://commons.wikimedia.org/wiki/File:Termas_romanas_do_Alto_da_Cividade_01.JPG",
     "file": "history-braga-0.jpg",
     "alt": "Roman baths at Alto da Cividade",
-    "caption": "Roman baths at Alto da Cividade"
+    "caption": "Roman baths at Alto da Cividade",
+    "coverOnly": true
   }
 }

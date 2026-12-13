@@ -1,9 +1,9 @@
 {
   "heading": "Goslar",
   "historyTitle": "An imperial town built beside the Rammelsberg mines",
-  "seoTitle": "Goslar — An imperial town built beside the Rammelsberg mines",
+  "seoTitle": "Goslar Travel Guide: Imperial Palace, Old Town and Rammelsberg",
   "focus": "An imperial town built beside the Rammelsberg mines",
-  "summary": "Explore how metal ore drew imperial attention to Goslar, shaped a merchant town and sustained an industrial landscape in the Harz.",
+  "summary": "Explore Goslar's market and imperial palace, plan a Rammelsberg mine visit and learn about the Upper Harz water management system.",
   "history": [
     "Explore how metal ore drew imperial attention to Goslar, shaped a merchant town and sustained an industrial landscape in the Harz."
   ],
@@ -31,6 +31,41 @@
       "title": "From workplace to museum",
       "text": "Extraction continued at Rammelsberg into the 1980s. The museum uses former industrial buildings to tell that recent history alongside the older workings. The storehouse, processing plant and power station each answer a different question about a working mine. Leave time to move between them so the visit gives a sense of how ore, workers and energy flowed through the site.",
       "more": []
+    },
+    {
+      "id": "extended-1",
+      "title": "Look at the market as a meeting place",
+      "text": "Goslar's market and older streets put civic buildings in close contact with shops and former trading plots. Walk between the market and an inland edge of the old centre, and see how the views change where streets meet. Timber and stone offer two visible kinds of evidence about construction and access to materials. Allow some time for the exterior of the town hall before going into any collection or room. Check its visitor arrangements if a specific historical interior is the purpose of the visit. Make the route a first step toward an understanding of an old town connected to imperial power and mining activity. It is worth leaving a little time to pause in the market before making the walk to the palace."
+    },
+    {
+      "id": "extended-2",
+      "title": "Give the Imperial Palace its separate approach",
+      "text": "The Kaiserpfalz can be understood as a significant site for imperial assemblies and life. Give the entrance and the open space a look before studying the interior where it is open. Move to a viewing position that lets you take in the long form of the main building. Look at information that distinguishes medieval features from later presentation and restoration. Learning about that distinction makes the relationship between a modern visitor route and a place of past ceremony easier to grasp. Consider the time needed to walk back to the nearest stop or to the market. A tour and a walk through the grounds each have their own pace, and the palace can be visited without filling an entire day."
+    },
+    {
+      "id": "extended-3",
+      "title": "Read Rammelsberg as a place of labour",
+      "text": "Set aside an outing for the former mines at Rammelsberg. UNESCO connects the site to Goslar and the wider Upper Harz water management system. Use the museum's current information about above-ground and underground visits to see which route fits your time and physical needs. Choose a question before arriving, such as how people transported material or distributed power. A guided route can put a name to equipment that looks abstract at first. Take note of what tools and buildings you see so the sequence is still clear afterwards. You should leave time to move between the admission point and any tour meeting location. Check the return route to Goslar independently of the mine's visitor hours."
+    },
+    {
+      "id": "extended-4",
+      "title": "Bring the water system into the mining story",
+      "text": "If you venture into the wider heritage landscape, read about how the Upper Harz system moved or stored water for mining purposes. Select a route with clear surface access rather than trying to join up separated features by guesswork. A pond or channel can make much better sense once you have seen an explanation at the mine. Look at the drop in elevation along the route and consider where controlled movement would have been needed. This is a longer excursion than a town circuit, so use official transport or walking information for the particular stretch. Choose an open itinerary if weather makes an exposed site difficult to see."
+    },
+    {
+      "id": "extended-5",
+      "title": "Take time with an old town building type",
+      "text": "In the streets between major sites, choose one kind of building to observe and see what changes with its street setting. A market frontage, a passage with workshops and a residential building can all use timber or stone at different scales. Ask how goods or people would enter at ground level and whether the upper part appears to have served another use. Where a plaque gives a specific history, incorporate that into the walk. A few buildings observed at this level give a clearer impression than a long list of streets. Make room for a meal and time at the market if you are there for an event."
+    },
+    {
+      "id": "extended-6",
+      "title": "Compare the mountain outing and the central stay",
+      "text": "Plan accommodation by the route between the station, the historic centre and your actual transport to Rammelsberg. A central base can be convenient for an evening walk after a tour. If you have a booking near the edge of town, see which stops or parking areas work after museums and restaurants close. Allow a separate half-day for the mine and another for the palace and old town. Visitors exploring the wider Harz need more time and a planned return. A flexible stretch around the market or town walls gives a way to adapt the days around changes to an underground tour or outdoor outing."
+    },
+    {
+      "id": "extended-7",
+      "title": "Use a stream to understand an ordinary route",
+      "text": "At a publicly accessible stretch of the Gose or Abzucht, see where the passage of water works against the grain of the streets and where it guides a walk. The exercise gives the open landscape of the wider mining region an echo within the historic town."
     }
   ],
   "walk": {
@@ -49,6 +84,10 @@
     [
       "Rammelsberg · Mining museum",
       "https://www.rammelsberg.de/en-gb/museum"
+    ],
+    [
+      "Harz Tourism Association · Goslar",
+      "https://www.harzinfo.de/en/the-region/holiday-destinations-from-a-to-z/goslar"
     ]
   ],
   "editorialLinks": [
@@ -101,7 +140,55 @@
       "section": "walk",
       "url": "/hotels/history/goslar-ore-and-town/",
       "label": "From Rammelsberg ore to the streets of Goslar"
+    },
+    {
+      "section": "chapter-4",
+      "label": "UNESCO · Goslar and the Upper Harz",
+      "url": "https://whc.unesco.org/en/list/623/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "UNESCO · Goslar and the Upper Harz",
+      "url": "https://whc.unesco.org/en/list/623/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "UNESCO · Goslar and the Upper Harz",
+      "url": "https://whc.unesco.org/en/list/623/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "UNESCO · Goslar and the Upper Harz",
+      "url": "https://whc.unesco.org/en/list/623/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "UNESCO · Goslar and the Upper Harz",
+      "url": "https://whc.unesco.org/en/list/623/"
+    },
+    {
+      "section": "chapter-9",
+      "label": "UNESCO · Goslar and the Upper Harz",
+      "url": "https://whc.unesco.org/en/list/623/"
+    },
+    {
+      "section": "chapter-10",
+      "label": "UNESCO · Goslar and the Upper Harz",
+      "url": "https://whc.unesco.org/en/list/623/"
     }
   ],
-  "city": "Goslar"
+  "city": "Goslar",
+  "photo": {
+    "file": "tf66-goslar-heritage.jpg",
+    "w": 960,
+    "h": 641,
+    "caption": "The Imperial Palace in Goslar (resized)",
+    "alt": "The Imperial Palace in Goslar",
+    "author": "Tilman2007",
+    "source": "https://commons.wikimedia.org/wiki/File:Goslar%2C_Kaiserpfalz_20170915_002.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  },
+  "revised": "2026-12-14"
 }

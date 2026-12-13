@@ -1,7 +1,7 @@
 {
   "city": "Mumbai, Maharashtra",
   "heading": "Mumbai",
-  "summary": "See the Gateway of India area, the open space of the Oval Maidan and the harbour hotel that opened in 1903.",
+  "summary": "Explore Mumbai’s harbour, Fort architecture, museums and Marine Drive, with a separate plan for Elephanta.",
   "historyTitle": "The language of buildings around the Oval",
   "history": [
     "Mumbai’s harbour made the city a place of arrival and commerce. The buildings around the Oval Maidan show how that prosperity changed its architecture. Victorian Gothic buildings face the ground from the east, while later Art Deco blocks line its western side. On the waterfront in Colaba, the original Taj Mahal Palace adds another piece to the story of the city greeting travellers by sea.",
@@ -37,10 +37,14 @@
     [
       "UNESCO World Heritage Centre · Site history",
       "https://whc.unesco.org/document/168687#page=1"
+    ],
+    [
+      "High Commission of India · Mumbai visitor guide",
+      "https://www.hcinicosia.gov.in/page/maharashtra-travel-guide/"
     ]
   ],
   "focus": "Colaba, Oval Maidan & The Taj Mahal Palace",
-  "revised": "2026-12-06",
+  "revised": "2026-12-14",
   "photo": {
     "file": "mumbai.jpg",
     "w": 1200,
@@ -50,7 +54,8 @@
     "author": "Photofinder.cr2",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_Palace_Hotel_photo.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_Palace_Hotel_photo.jpg",
+    "coverOnly": true
   },
   "walk": {
     "title": "Colaba first, the Oval on foot",
@@ -90,6 +95,41 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_Palace_Hotel_photo.jpg"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Put the Gateway of India in the harbour plan",
+      "text": "The Gateway makes most sense when seen in relation to the harbour and the streets that bring people to it. Start from a public point where the arch and the water can be seen together. Watch where boats, groups and people sightseeing use different parts of the frontage. This is also helpful if you intend to take a ferry and need to identify the actual boarding point on the date of travel. The Gateway is a starting place for an account of arrivals, ceremony and maritime access. Give enough time to see the waterfront around it before heading directly into a museum or the street network inland."
+    },
+    {
+      "id": "extended-2",
+      "title": "Read Fort’s institutional buildings on foot",
+      "text": "Mumbai’s Fort district includes buildings whose uses extend across administration, education, transport and commerce. Pick a few stops and make a public route between them. Look at how the size and forms of the buildings change across a large street or around an intersection. The route helps you see much more than a list of architectural styles. Think about which building a person would have approached for a rail journey, a public service or a trade transaction and how those functions occupied the same part of the city. Give time for busy crossings. A short route in which you can stop safely offers a better view than a much longer one fitted between two fixed appointments."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give Chhatrapati Shivaji Maharaj Terminus a view from a public approach",
+      "text": "The terminus is an active railway station with an elaborate frontage and a prominent location around major roads. Find a public position with a clear exterior view and note how the building works as a recognisable point for people travelling through Mumbai. Inside, follow public signage and make room for passengers. Consult the official information if an organised heritage visit is your main intention rather than a look before catching a train. As part of a broader walk, compare its architectural scale with the buildings on routes toward the Oval Maidan. The station tells a story about mobility that differs from seeing the port at the Gateway."
+    },
+    {
+      "id": "extended-4",
+      "title": "Choose a collection at the Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
+      "text": "The CSMVS offers a way to explore art, history and material culture with objects from a much wider area than the Fort district. Select a theme before going inside, particularly if your available time is limited. Look at where a chosen object comes from, what it was made to do and how its presence in the collection changes the way you see it. Give the building exterior and the galleries separate attention. The museum’s position within the streets offers a useful link to the walk around the city, even when the material being studied belongs to a distant region or period."
+    },
+    {
+      "id": "extended-5",
+      "title": "Compare the Oval and the sweep of Marine Drive",
+      "text": "Allow time on a public route to see the Gothic and Art Deco buildings associated with Mumbai’s UNESCO designation. The open area around the Oval Maidan makes it possible to see architecture at a different distance from the narrow streets near the harbour. Marine Drive gives another seafront setting and offers a chance to see the city where the shoreline shapes a broad curve. Choose daylight for reading architecture and decide if you want a separate evening walk. Keep traffic and public crossings in mind when calculating the time. The tour is easier when you select two viewpoints instead of trying to follow every significant building."
+    },
+    {
+      "id": "extended-6",
+      "title": "Plan Elephanta on a day with time for the ferry",
+      "text": "Elephanta Island is a separate trip from the Gateway and the buildings around Fort. Confirm ferries, the day’s access and the approach from the landing point before fixing an onward connection. At the caves, take time to consider how a space cut into rock affects the positions of sculptures and the experience of visitors. The site’s rock-cut art presents a time scale and religious context very different from the more recent harbour. If you cannot make the journey, give one major museum or a closer waterfront walk more time instead of making the central day revolve around a trip that depends on current operations."
+    },
+    {
+      "id": "extended-7",
+      "title": "Choose a room by your real Mumbai journeys",
+      "text": "A Fort or Colaba address is convenient for repeated visits around the city’s southern end, but travel to your airport or an event elsewhere may need a separate plan. Check the actual location and practical transfer at the hour you expect to travel. Give one day to the Museum, Gateway and Fort streets. Use another for Elephanta or Marine Drive, depending on your interests and conditions. An itinerary with fewer distant appointments gives time to see which parts of Mumbai’s harbour, rail and street history intersect in the buildings you pass."
     }
   ],
   "explore": [
@@ -112,6 +152,42 @@
       "section": "stay",
       "label": "Read about the Great Eastern Hotel and old commercial Kolkata",
       "url": "/hotels/asia/in/Kolkata.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "High Commission of India · Mumbai visitor guide",
+      "url": "https://www.hcinicosia.gov.in/page/maharashtra-travel-guide/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "High Commission of India · Mumbai visitor guide",
+      "url": "https://www.hcinicosia.gov.in/page/maharashtra-travel-guide/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "High Commission of India · Mumbai visitor guide",
+      "url": "https://www.hcinicosia.gov.in/page/maharashtra-travel-guide/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "High Commission of India · Mumbai visitor guide",
+      "url": "https://www.hcinicosia.gov.in/page/maharashtra-travel-guide/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "High Commission of India · Mumbai visitor guide",
+      "url": "https://www.hcinicosia.gov.in/page/maharashtra-travel-guide/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "High Commission of India · Mumbai visitor guide",
+      "url": "https://www.hcinicosia.gov.in/page/maharashtra-travel-guide/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "High Commission of India · Mumbai visitor guide",
+      "url": "https://www.hcinicosia.gov.in/page/maharashtra-travel-guide/"
     }
-  ]
+  ],
+  "seoTitle": "Mumbai Travel Guide: Gateway of India, Fort and Marine Drive"
 }

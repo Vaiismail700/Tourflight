@@ -1,7 +1,7 @@
 {
   "heading": "Ávila",
   "historyTitle": "The wall circuit and the religious city of Ávila",
-  "summary": "Understand Ávila through its walls, churches inside and outside the gates, and the life of Teresa of Ávila.",
+  "summary": "Walk Ávila’s fortified streets, visit the Cathedral and San Vicente, and view the whole enclosure from the Four Posts.",
   "history": [
     "Understand Ávila through its walls, churches inside and outside the gates, and the life of Teresa of Ávila."
   ],
@@ -58,6 +58,41 @@
         "alt": "The convent church of Santa Teresa",
         "caption": "The convent church of Santa Teresa"
       }
+    },
+    {
+      "id": "extended-1",
+      "title": "Read the defensive enclosure from more than one point",
+      "text": "Begin outside one of Ávila’s gates, where you can see the ramparts and the street that passes through them together. Then walk a public section along the outside of the wall before turning into the old town. The sequence helps explain how gates allowed movement while a continuous enclosure controlled it. Notice how the towers repeat along parts of the perimeter, while changes in ground and street direction affect the view into the distance. The walls belong to an inhabited city. Giving time to the route through an open gate is useful for understanding how they continue to influence everyday movement."
+    },
+    {
+      "id": "extended-2",
+      "title": "Choose a wall section for the visit that suits you",
+      "text": "A visit on the wall walk has its own openings and access points. Check whether a section that interests you is accessible and how much walking it requires. From above, look at the relationships among rooftops, churches and the open land outside. From below, the stonework and gates give a different account of the size of the defences. Pick enough time for one of the two views to do it properly. A visitor who avoids the stairs can still see how the enclosure works from public ground, especially from a place where the wall changes direction or the height becomes easier to judge."
+    },
+    {
+      "id": "extended-3",
+      "title": "See the cathedral as part of the defensive line",
+      "text": "At the Cathedral of Ávila, look for the way one end of the building meets the walls. This relationship gives an exterior walk a precise subject in addition to the architecture of the church. It is a useful time to compare a building devoted to worship with a boundary built for defence, and the way the two functions were accommodated on the same site. Check visitor access independently if you want to go inside. From elsewhere along the enclosure look back to see whether the structure can be identified in the line of towers. The second view makes its position clearer."
+    },
+    {
+      "id": "extended-4",
+      "title": "Give the Basilica of San Vicente an exterior approach",
+      "text": "San Vicente stands outside the walls, providing a religious landmark with a different position from the cathedral. Take the time to see where the church, open space and nearest defensive structures are in relation to one another. If it is possible to enter, choose a detail or area that tells you something about its devotional history. Reading the building after having seen where it sits gives the visit a stronger context. Check opening arrangements before making the interior the fixed part of your route. A walk that includes the public exterior can also be paired with time around the nearby gate."
+    },
+    {
+      "id": "extended-5",
+      "title": "Visit the places connected with Teresa of Ávila",
+      "text": "The Convent of Santa Teresa gives a clear starting point for visitors interested in Teresa’s life and later religious memory. Decide how much of the visit will be devoted to the building and how much to the interpretation provided for visitors. Relate this stop to the streets in which it stands. A religious biography can be imagined more concretely once you see the scale of the public places that form its setting. Expect the access conditions of a place associated with religious life and check them before coming. Give a thoughtful visit its own slot rather than simply passing through on the way to the wall walk."
+    },
+    {
+      "id": "extended-6",
+      "title": "Go to the Four Posts for a distant view",
+      "text": "The Four Posts viewpoint gives you a farther view of Ávila from outside the enclosure. Look for a clear line along the walls and see whether you can identify a section you walked earlier. This position makes the shape of the defended place more visible than it is while walking next to tall stonework. Work out the approach and return before heading out, particularly if you aim to go late in the day. A daylight visit can also provide the views you need with more time to see how the surrounding ground rises and falls. Return with room for an independent stop inside the walls."
+    },
+    {
+      "id": "extended-7",
+      "title": "Plan a stay through a named gate",
+      "text": "Choose a central room if you want to see the walled streets at different times. If you have an early train, check the exact journey from the station to the address and which gate you are likely to use. A shorter walk at street level can work with a later transfer better than a full circuit of the walls. With two days, set the wall and cathedral walks together, then give San Vicente, the Teresa sites and the viewpoint separate space according to your interests. A clear choice about which interior opens when will often determine the best order more than the straight-line distance between buildings."
     }
   ],
   "editorialLinks": [
@@ -85,6 +120,41 @@
       "section": "walk",
       "label": "Compare the medieval streets of Córdoba",
       "url": "/hotels/europe/es/Cordoba.html"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Ávila Tourism · Four Posts viewpoint",
+      "url": "https://www.avilaturismo.com/en/the-four-posts"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Ávila Tourism · Four Posts viewpoint",
+      "url": "https://www.avilaturismo.com/en/the-four-posts"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Ávila Tourism · Four Posts viewpoint",
+      "url": "https://www.avilaturismo.com/en/the-four-posts"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Ávila Tourism · Four Posts viewpoint",
+      "url": "https://www.avilaturismo.com/en/the-four-posts"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Ávila Tourism · Four Posts viewpoint",
+      "url": "https://www.avilaturismo.com/en/the-four-posts"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Ávila Tourism · Four Posts viewpoint",
+      "url": "https://www.avilaturismo.com/en/the-four-posts"
+    },
+    {
+      "section": "chapter-9",
+      "label": "Ávila Tourism · Four Posts viewpoint",
+      "url": "https://www.avilaturismo.com/en/the-four-posts"
     }
   ],
   "sources": [
@@ -99,9 +169,13 @@
     [
       "Spain Tourism · Monastery of the Incarnation",
       "https://www.spain.info/en/places-of-interest/monastery-encarnacion/"
+    ],
+    [
+      "Ávila Tourism · Four Posts viewpoint",
+      "https://www.avilaturismo.com/en/the-four-posts"
     ]
   ],
-  "revised": "2026-12-07",
+  "revised": "2026-12-14",
   "hotels": [],
   "walk": {
     "title": "Planning a historical visit",
@@ -111,7 +185,7 @@
     "title": "Choosing where to stay",
     "text": "Check hill and gate access when selecting accommodation."
   },
-  "seoTitle": "Ávila history and travel guide",
+  "seoTitle": "Ávila Travel Guide: City Walls, Cathedral and Teresa Sites",
   "city": "Avila",
   "focus": "The wall circuit and the religious city of Ávila",
   "photo": {
