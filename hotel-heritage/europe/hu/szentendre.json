@@ -2,8 +2,8 @@
   "heading": "Szentendre",
   "historyTitle": "The trades and church of Szentendre’s northern old town",
   "focus": "The trades and church of Szentendre’s northern old town",
-  "seoTitle": "Szentendre · The trades and church of Szentendre’s northern old town",
-  "summary": "Follow the neighbourhood around Preobrazienska Church through its settlement history, changing buildings and Serbian festival.",
+  "seoTitle": "Szentendre Travel Guide: Danube, Orthodox Churches and Art",
+  "summary": "Explore Szentendre’s historic streets, Orthodox heritage, art museums and the Hungarian Open Air Museum.",
   "history": [
     "Follow the neighbourhood around Preobrazienska Church through its settlement history, changing buildings and Serbian festival."
   ],
@@ -22,6 +22,36 @@
       "id": "part-3",
       "title": "A continuing tradition with limited access",
       "text": "Dedicated to the Transfiguration, the church preserves an iconostasis and is associated with a Serbian festival in August. The town’s visitor information describes limited interior access. Plan an exterior visit as the main walk and consult current local information when hoping to attend a particular event."
+    },
+    {
+      "id": "extended-1",
+      "title": "Approach the main square from the Danube",
+      "text": "The streets of Szentendre climb and narrow quickly when you leave the river. Pick a public point on the bank and identify a comfortable way into the older centre. Looking down toward the Danube on the return explains why a short walk between a square and the water can offer views at very different heights. A map does not always show whether a route involves steps or cobbles. Give the first crossing into the old centre enough time to choose a suitable return.\n\nTake a slower look at the main square and find how streets branch from it toward churches, houses and shops. A few steps into those streets change both the sense of enclosure and the amount of the waterfront you can see. Use this contrast to make the old town more than a row of storefronts. A public bench or rest near the bank provides a natural place to review the route without occupying a residential passage."
+    },
+    {
+      "id": "extended-2",
+      "title": "Give the Serbian Orthodox churches their own history",
+      "text": "Szentendre's religious buildings reflect the settlement and work of people who came from the Balkans, including Serbian communities. Use local interpretation to identify individual Orthodox churches, rather than assuming a date or history from the outline of a tower. Several buildings have distinct congregational stories and different visitor arrangements. An interior may be open at particular hours or under separate admission. Check before making it the fixed visit of the afternoon.\n\nPay attention to the site of one church within the street network. The position of its entrance and the short travel to a market space tell something about the community for which it was built. Use the walk to ask how worship, trade and household life fitted together within a limited area. Even when only the exterior is accessible, reliable information about who used the building gives a more precise picture than reading the old town as a single period."
+    },
+    {
+      "id": "extended-3",
+      "title": "See an art collection with a subject in mind",
+      "text": "Szentendre has been associated with several generations of artists. Find the exact programme and location under the Ferenczy Museum Centre or another named institution. One gallery can focus on a particular artist or school while another uses the town to present new work. Treat those as separate purposes. Choose a painting, sculpture or group of works to stay with for long enough to understand the material or choices that interest you.\n\nWalk the surrounding streets after the indoor visit. The changing light, roof lines and bends in the street give a practical setting for some of the subjects you may have seen. Avoid assuming the streets visible today are the same as those in an older work. Check the account of the work's date and setting. A well-chosen exhibition followed by that comparison makes a substantial half-day without expecting to cover every venue."
+    },
+    {
+      "id": "extended-4",
+      "title": "Set Skanzen aside from the old-town circuit",
+      "text": "The Hungarian Open Air Museum is at a separate location. Check the route from the town, operating dates and which parts of the grounds are accessible on your visit. The site uses buildings and interpretation to show ways of living and working from different regions. Pick a single type of space, such as a workshop or domestic room, and compare how it was used in the examples you can reach.\n\nAn outdoor museum of this size needs time for movement between displays and for breaks. Do not estimate a visit from the amount of time you might spend looking at modern museum cases. A return plan is particularly useful when a cultural stop or train departure is fixed. A second day leaves enough time for a full museum section without losing the quiet of a later walk in the older streets."
+    },
+    {
+      "id": "extended-5",
+      "title": "Make a smaller loop for everyday activity",
+      "text": "Between church or art visits, choose public lanes that reconnect the main square to the Danube at different points. Observe how some buildings face trade and others are approached more discreetly. If you stop for a meal, use a known return route, especially if the chosen restaurant is in a higher street than your starting point. Small venues have different opening periods. Check the ones that matter and keep the unbooked half of the route flexible.\n\nConditions at the river can affect paths near the water. A second route through the town centre can give a shorter alternative. Seeing a bit of residential and working life after the busier parts of the day is a good reason to spend a morning or evening here instead of making both arrive and depart at peak hours."
+    },
+    {
+      "id": "extended-6",
+      "title": "Compare a night in town with a Budapest return",
+      "text": "For a trip by the HÉV suburban railway, check the actual departure and route from the stop to the old centre. If staying overnight, locate the property entrance and compare the approach with luggage against the last journey after a meal. A higher room can provide a broad outlook and require a steeper return. A room near the water may suit repeat walks but demand a separate station approach. Reserve one block for art or Skanzen and one for the churches, small streets and river. The separation gives both kinds of visit the time they need and makes an evening return easier to arrange."
     }
   ],
   "walk": {
@@ -57,6 +87,36 @@
       "section": "walk",
       "label": "Reading the façade and gates of Preobrazienska Church",
       "url": "/hotels/history/szentendre-preobrazienska-facade/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Szentendre Tourism · Preobrazienska Church",
+      "url": "https://iranyszentendre.hu/en/templomok/preobrazienska-church/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Szentendre Tourism · Preobrazienska Church",
+      "url": "https://iranyszentendre.hu/en/templomok/preobrazienska-church/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Szentendre Tourism · Preobrazienska Church",
+      "url": "https://iranyszentendre.hu/en/templomok/preobrazienska-church/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Szentendre Tourism · Preobrazienska Church",
+      "url": "https://iranyszentendre.hu/en/templomok/preobrazienska-church/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Szentendre Tourism · Preobrazienska Church",
+      "url": "https://iranyszentendre.hu/en/templomok/preobrazienska-church/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Szentendre Tourism · Preobrazienska Church",
+      "url": "https://iranyszentendre.hu/en/templomok/preobrazienska-church/"
     }
   ],
   "city": "Szentendre",
@@ -65,5 +125,6 @@
       "Szentendre Tourism · Preobrazienska Church",
       "https://iranyszentendre.hu/en/templomok/preobrazienska-church/"
     ]
-  ]
+  ],
+  "revised": "2026-12-14"
 }

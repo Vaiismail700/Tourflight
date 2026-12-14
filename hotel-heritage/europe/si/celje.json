@@ -2,8 +2,8 @@
   "heading": "Celje",
   "historyTitle": "Trade routes below the castle of the Counts of Celje",
   "focus": "Trade routes below the castle of the Counts of Celje",
-  "seoTitle": "Celje · Trade routes below the castle of the Counts of Celje",
-  "summary": "Explore the relationship between Celje’s river setting and the hilltop castle above the town.",
+  "seoTitle": "Celje Travel Guide: Old Castle, Roman Celeia and the Savinja",
+  "summary": "Explore the Counts of Celje, Roman Celeia, the Princely Palace and the routes between the castle and river.",
   "history": [
     "Explore the relationship between Celje’s river setting and the hilltop castle above the town."
   ],
@@ -22,6 +22,36 @@
       "id": "part-3",
       "title": "What the hill adds to a visit",
       "text": "Walk to a permitted viewpoint where the town and surrounding terrain can be seen together. The view helps explain the castle’s broad field of observation. Back among the buildings, use exhibitions to place the names and legends associated with the counts within a documented history of the site."
+    },
+    {
+      "id": "extended-1",
+      "title": "Find the hilltop castle from the city below",
+      "text": "Begin near a central square in Celje and look for the direction of the Old Castle before going up to it. An approach from the streets puts the size of the rise into perspective. The surprising feature is the separation between the town, river and upper fortification. It takes real walking or travel time to change levels even where the distance looks short on a map. Check public access and choose an approach and descent that suit your group.\n\nUse the castle interpretation to trace the development of the Counts of Celje. An exterior view is a way to ask what the position could watch, while a guided or indoor visit can explain how the residence changed and what remains visible from different periods. Leave a few minutes afterward to pick out the places in the lower city you already know. The view helps put both trade routes and the scale of the castle into a landscape larger than its footprint."
+    },
+    {
+      "id": "extended-2",
+      "title": "Compare a lower residence with the fortification",
+      "text": "The Princely Palace in the centre provides a different way to examine the political presence of the counts. Check the Regional Museum's programme and the exact exhibition entrance before heading there. The daily routes in town matter to this site in a way different from a view across the valley. Look for where people would have come from to deal with the residence and where the building related to common movement. Ask what an administrative space needed that a structure higher on the hill might not have supplied.\n\nAllow time to distinguish a period described in the museum from the date of the room or display in which you are standing. A collection can tell you about people, objects and political relationships extending beyond the site. On the return to the streets, compare what museum evidence says about institutions with what you can actually see at their former approaches. You will then be able to place a few specific observations beside the broader castle narrative."
+    },
+    {
+      "id": "extended-3",
+      "title": "Follow Roman Celeia at its own level",
+      "text": "The Regional Museum also presents ancient Celeia. Check current access to the archaeological remains, including which portion of a building or underground route is available. Use the interpretation to follow the changing ground level and to understand what was built above or beside a structure over time. A reconstructed image, an excavated wall and an artifact do different kinds of work in an explanation. Look for the way museum material identifies which evidence supports a particular part of the account.\n\nAllow a slower interval to return from the display to a modern street or square. A visitor seeing ancient surfaces below the present town can easily lose track of the setting outside. A short look around the exhibition entrance can help put the excavated features on the map. The town's location has mattered for centuries, and visible remains give that geography a different meaning from political history at the castle."
+    },
+    {
+      "id": "extended-4",
+      "title": "Use the Savinja to see another edge of town",
+      "text": "Choose a stretch of public path beside the river. Check whether a bridge or riverside walk is open if you expect it to be part of a loop. Find a clear turning point and look back at the ways into the historic centre. The river gives an open view of movement through the valley that a covered museum route or compact civic square cannot. A second short stretch from another approach can show why it mattered where people could cross and where roads entered the town.\n\nLeave enough time to take one quiet route back. If your main interests are the castle and archaeological collection, an hour by the river can be the right change of pace. In less suitable weather, a walk among the centre's public spaces or an indoor collection with verified hours can still give another scale of observation."
+    },
+    {
+      "id": "extended-5",
+      "title": "Make modern work and daily life their own museum visit",
+      "text": "Check the Museum of Recent History of Celje for the part of its programme that fits your stay. Look for examples of how work, commerce or habits of ordinary households changed. The value of an object like that is greater if you understand what its owner used it for, and where such use fits in a city organized around districts, jobs and different kinds of housing. Put the exhibit in a separate part of the day from the long medieval story if you can. One collection should be able to set its own questions.\n\nUse a nearby square as a place to stop and gather your bearings before walking on to the station or to a riverside route. A small act such as locating an older place of work in the town around you can connect objects inside the museum to the public life outside it."
+    },
+    {
+      "id": "extended-6",
+      "title": "Book for the actual evening return",
+      "text": "A central room makes sense if you want short approaches to both the Regional Museum and an evening meal. A different location can suit an onward trip or a specific event. Check the practical path between your station, your room and the last site of the day. On a first visit, prioritize one major castle outing and one indoor collection, leaving a meal and part of the river walk flexible. Over two days, add the Roman remains or the museum of more recent history in a separate block. Have a clear fallback for the castle if upper access or weather changes. That way the walk in town still forms a complete outing in its own right."
     }
   ],
   "walk": {
@@ -57,6 +87,36 @@
       "section": "walk",
       "label": "The Counts of Celje and the older building they occupied",
       "url": "/hotels/history/celje-counts-and-castle/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Visit Celje · The Counts and their castle",
+      "url": "https://www.visitcelje.eu/product/the-counts-and-their-castle-throughout-history/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Visit Celje · The Counts and their castle",
+      "url": "https://www.visitcelje.eu/product/the-counts-and-their-castle-throughout-history/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Slovenian Tourist Board · Celje",
+      "url": "https://www.slovenia.info/en/places-to-go/regions/thermal-pannonian-slovenia/celje"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Slovenian Tourist Board · Celje",
+      "url": "https://www.slovenia.info/en/places-to-go/regions/thermal-pannonian-slovenia/celje"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Visit Celje · The Counts and their castle",
+      "url": "https://www.visitcelje.eu/product/the-counts-and-their-castle-throughout-history/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Visit Celje · The Counts and their castle",
+      "url": "https://www.visitcelje.eu/product/the-counts-and-their-castle-throughout-history/"
     }
   ],
   "city": "Celje",
@@ -64,6 +124,11 @@
     [
       "Visit Celje · The Counts and their castle",
       "https://www.visitcelje.eu/product/the-counts-and-their-castle-throughout-history/"
+    ],
+    [
+      "Slovenian Tourist Board · Celje",
+      "https://www.slovenia.info/en/places-to-go/regions/thermal-pannonian-slovenia/celje"
     ]
-  ]
+  ],
+  "revised": "2026-12-14"
 }

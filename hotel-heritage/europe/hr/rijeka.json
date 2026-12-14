@@ -2,8 +2,8 @@
   "heading": "Rijeka",
   "historyTitle": "From a gate on Korzo to the lookout at Trsat",
   "focus": "From a gate on Korzo to the lookout at Trsat",
-  "seoTitle": "Rijeka · From a gate on Korzo to the lookout at Trsat",
-  "summary": "Explore Rijeka through two places that once controlled access at very different elevations.",
+  "seoTitle": "Rijeka Travel Guide: Korzo, Port and Trsat Castle",
+  "summary": "Walk the Korzo and public waterfront, explore the older city and plan an outing to Trsat Castle and its nearby shrine.",
   "history": [
     "Explore Rijeka through two places that once controlled access at very different elevations."
   ],
@@ -22,6 +22,36 @@
       "id": "part-3",
       "title": "A lookout high above the centre",
       "text": "Trsat Castle occupies a site 138 metres above sea level, associated with monitoring routes between the coast and the hinterland. Compare the view with the narrow passage on Korzo. One controls or observes a broad field of movement, while the other channels traffic through a specific point in town."
+    },
+    {
+      "id": "extended-1",
+      "title": "Use the Korzo to place the port streets",
+      "text": "Start at the Korzo and find the City Tower before choosing a public way down towards the water. The change between the formal commercial street and the harbour's working scale is one of the clearest introductions to Rijeka. The spaces near the water handle practical needs of transport, movement and unloading. Public access can end where active facilities begin. Follow designated routes and choose an edge or crossing where you can see back towards the city without obstructing operations.\n\nGive the Korzo another short walk after the return. Position yourself where the tower marks an approach into the older streets. Seeing it from the main line of movement and then from inside a narrower route will help locate the transition between parts of the city. A commercial centre lives around the needs of people shopping and travelling. A walk at another hour can reveal a use of the same space that buildings alone do not explain."
+    },
+    {
+      "id": "extended-2",
+      "title": "Give the old centre a longer historical range",
+      "text": "At the City Tower and its surrounding lanes, use local interpretation to look for several periods of building. The ancient settlement of Tarsatica and the later walled centre are subjects that need different evidence. Look for a documented archaeological site or museum display instead of trying to identify Roman work by its appearance in a street. St Vitus Cathedral offers another setting in which a different plan and later religious use became part of the same compact city. Check current entry and worship arrangements if an interior visit matters.\n\nStep back onto the Korzo at a different point. This gives practical context to scale: newer civic and commercial activity could use a wider street while the old core kept smaller plots around important landmarks. Looking at where the city opens and where it compresses makes a historical walk easier to remember than learning a detached list of dates."
+    },
+    {
+      "id": "extended-3",
+      "title": "Climb to Trsat for a view beyond the frontages",
+      "text": "Trsat stands above the lower city. Check whether a bus or an uphill walk is appropriate. The traditional approach by stairs requires time and a suitable route back. At Trsat Castle, use the available view to locate the Rječina and harbour. Consider why a position with such a large outlook mattered and what was changed when the site was used for later activities or opened to visitors. Access to individual spaces can vary with events.\n\nThe neighbouring shrine should have a separate interval and its own visitor checks. A place of pilgrimage and a defensive site make distinct claims on the ground, even where present-day visitors can see them on the same walk. At the end, choose a return based on the route actually open and the time you need for the lower city. One clear view before descending can help put the next museum or dinner into a map you recognize."
+    },
+    {
+      "id": "extended-4",
+      "title": "Pick a museum for the question you have about the city",
+      "text": "Rijeka's City Museum and the Maritime and History Museum of the Croatian Littoral offer different perspectives. Check the current location and admission for the exhibition you want rather than relying on the institution's name alone. A maritime visit can trace people, goods and records through waters beyond the immediate port. A city collection can put a particular factory, design or urban change in its real local setting. Ask how an object arrived in the collection and which part of Rijeka's working life it helps to explain.\n\nIf a museum occupies a former administrative or residential building, save a moment for the design of the rooms. The present exhibition has to fit spaces built for a different purpose. That contrast can give depth to a visit about political changes, trade or manufacturing that might otherwise be approached as a line of dates. A meal or short return towards the water is a useful interval before another exhibition."
+    },
+    {
+      "id": "extended-5",
+      "title": "Look beyond the harbour for a working neighbourhood",
+      "text": "Choose one route with a clear change in building scale, such as a public riverside walk or a street beyond the busiest part of the Korzo. Check public access to any industrial or waterfront section. Look at the entrances and ask where labour or goods could move between production, storage and shipment. Take note of how transport projects and work sites limit a pedestrian route. This is a useful way to see the present city, with its own practical arrangements independent of the periods visitors read about in a museum.\n\nIf an evening venue is part of the itinerary, use its actual programme and confirm the way back around the time the event ends. A flexible stroll earlier can fill the gap without requiring a second major museum or a hurried return from Trsat."
+    },
+    {
+      "id": "extended-6",
+      "title": "Choose which arrival and departure your hotel will serve",
+      "text": "A Korzo-area room can shorten the distance to the old town and several cultural stops. Confirm the actual distance from the bus station, ferry or railway you intend to use. A room on higher ground can offer a broader outlook while requiring more time on the last leg. Check access with luggage and where you will return after dinner. A first day can give the core and one museum proper time. Add Trsat and a longer public waterfront or neighbourhood walk in a separate block. Knowing the relationship between the upper and lower city will help you make those daily journeys easier."
     }
   ],
   "walk": {
@@ -57,6 +87,36 @@
       "section": "walk",
       "label": "Why the hillside lookout at Trsat mattered",
       "url": "/hotels/history/rijeka-trsat-lookout/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Visit Rijeka · City Tower",
+      "url": "https://visitrijeka.hr/en/city-tower/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Visit Rijeka · City Tower",
+      "url": "https://visitrijeka.hr/en/city-tower/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Visit Rijeka · Trsat Castle",
+      "url": "https://visitrijeka.hr/en/trsatski-kastel/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Visit Rijeka · Trsat Castle",
+      "url": "https://visitrijeka.hr/en/trsatski-kastel/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Visit Rijeka · City Tower",
+      "url": "https://visitrijeka.hr/en/city-tower/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Visit Rijeka · City Tower",
+      "url": "https://visitrijeka.hr/en/city-tower/"
     }
   ],
   "city": "Rijeka",
@@ -69,5 +129,6 @@
       "Visit Rijeka · Trsat Castle",
       "https://visitrijeka.hr/en/trsatski-kastel/"
     ]
-  ]
+  ],
+  "revised": "2026-12-14"
 }

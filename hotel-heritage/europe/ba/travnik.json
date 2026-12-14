@@ -2,8 +2,8 @@
   "heading": "Travnik",
   "historyTitle": "From the Old Town fortress to Ivo Andrić’s birthplace",
   "focus": "From the Old Town fortress to Ivo Andrić’s birthplace",
-  "seoTitle": "Travnik · From the Old Town fortress to Ivo Andrić’s birthplace",
-  "summary": "Explore Travnik through hilltop architecture and a museum dedicated to the writer born in the town.",
+  "seoTitle": "Travnik Travel Guide: Fortress, Painted Mosque and Ivo Andrić",
+  "summary": "Discover Travnik’s valley, medieval fortress, Ottoman landmarks and Ivo Andrić’s birthplace museum.",
   "history": [
     "Explore Travnik through hilltop architecture and a museum dedicated to the writer born in the town."
   ],
@@ -22,6 +22,36 @@
       "id": "part-3",
       "title": "A literary museum in the lower town",
       "text": "Ivo Andrić was born in Travnik’s Zenjak neighbourhood in 1892. The reconstructed birthplace opened as a memorial museum in 1974. Visit it after the fortress to see a distinct kind of preservation. The objects and exhibition interpret a life and body of writing through a place associated with its beginning."
+    },
+    {
+      "id": "extended-1",
+      "title": "Use the valley floor to locate the fortress",
+      "text": "Travnik sits beneath a medieval fortress above a valley route. Find an ordinary public view from which you can see the rise and distinguish which streets remain lower. Set a practical approach before committing to the climb, particularly if some members of the group need a gentler route. A slow first walk reveals where housing, commercial streets and religious places fit on the slopes. It offers a sense of how the town was approached before its history as an Ottoman administrative centre is considered in detail.\n\nTake a second look later, when you recognize a street or public building from above. The view works at several scales: the larger road through the valley, the lower town where daily errands take place and the site of the fortification on the rise. A visitor can understand much of that relationship without following every approach on foot."
+    },
+    {
+      "id": "extended-2",
+      "title": "Look at the fortress as a position and a collection",
+      "text": "Use the Regional Museum's current information before setting an arrival time. The castle's approach and accessible public areas give a sense of how a defensive structure might watch movement along the valley. Museum interpretation helps put the form in a sequence of changing uses rather than equating every wall with the first phase that comes to mind. Choose one detail and look at where it is positioned in relation to the rest of the town.\n\nA climb that feels manageable on arrival may take more time on the descent. Check surfaces and leave room in the day. If you plan to be at a lower museum at a fixed hour, allow a clear margin between the two stops. Someone chiefly interested in the valley can make an exterior or public viewpoint the main outing. Make the fort the focus of one block of time so the approach and the historical material each receive due attention."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give the Šarena Mosque and nearby trade their own view",
+      "text": "The Šarena or Painted Mosque brings religious life and town commerce into a close setting. Read reliable visitor interpretation about the building and check the current arrangements for interior access. Treat it as an active place of worship. An exterior walk is a chance to notice how decoration works on the street and how different the approaches are from the ones you used for the fortress.\n\nFollow a shorter branch into the commercial streets and then return to a public space where the building comes into view again. See how a landmark shared by visitors and residents helps organize ordinary movement. Use documented information about the city to ask how Ottoman administration affected the growth and function of this lower part of Travnik. A practical meal or shopping stop gives context to the historic route without making an interior's opening time the only thing that defines the neighbourhood."
+    },
+    {
+      "id": "extended-4",
+      "title": "Read Ivo Andrić through a particular house and region",
+      "text": "The Regional Museum maintains the birthplace museum of Ivo Andrić. Check the currently available exhibits. Study a few records about what the institution presents as the connection between the writer and Travnik. A domestic setting and a literary text give different versions of place. Ask which material concerns the life of the writer and which explains the public memory that a later museum has helped preserve. Readers interested in his work will get more from a selection made on purpose than from a rushed walk through an interior.\n\nLeave an open interval afterwards to see one ordinary route in the town. A reference to the valley, a house or the shape of an institution may become clearer outside. A visit about literature works as its own experience when the walk provides enough time to absorb it rather than turning it into one more stop between the fortress and lunch."
+    },
+    {
+      "id": "extended-5",
+      "title": "Find a slower route around Plava Voda",
+      "text": "Plava Voda offers a pause at lower ground. Look at the water in relation to surrounding paths and the scale of buildings near it. Choose a publicly accessible place where you can pause without narrowing more active routes. The water and settlement can be examined together at a pace different from that of the climb. Check any meal stop on the actual day if it has to fit a schedule.\n\nA short walk can extend out from Plava Voda and return through the streets without needing to operate as a full excursion. If your real goal is an outing to Vlašić, arrange the separately documented transport and time you need. A valley walk fine-tuned to the town visit is preferable to a higher trip that would have to end well before you reach a meaningful part of the landscape."
+    },
+    {
+      "id": "extended-6",
+      "title": "Match the property to slopes and onward travel",
+      "text": "A lower address within walking range of the mosque or water can make meals and local outings easy. A room farther up may have an attractive outlook and need a more deliberate journey back at night. Find the real doorway and the approach with luggage before booking. If a bus or a tour departure matters, mark the actual boarding place. A complete short stay can give an early block to one or two institutions and later time to the fortress or lower water route, depending on conditions. An overnight stay offers another look as the lower streets take on a different pace."
     }
   ],
   "walk": {
@@ -57,6 +87,36 @@
       "section": "walk",
       "label": "From an 1892 birthplace to a memorial museum",
       "url": "/hotels/history/travnik-andric-birthplace/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Regional Museum of Travnik · Medieval fortress",
+      "url": "https://muzejtravnik.ba/en/tvrdava-stari-grad/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Regional Museum of Travnik · Medieval fortress",
+      "url": "https://muzejtravnik.ba/en/tvrdava-stari-grad/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Regional Museum of Travnik · Birthplace of Ivo Andrić",
+      "url": "https://muzejtravnik.ba/en/rodna-kuca-ive-andrica/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Regional Museum of Travnik · Birthplace of Ivo Andrić",
+      "url": "https://muzejtravnik.ba/en/rodna-kuca-ive-andrica/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Regional Museum of Travnik · Medieval fortress",
+      "url": "https://muzejtravnik.ba/en/tvrdava-stari-grad/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Regional Museum of Travnik · Medieval fortress",
+      "url": "https://muzejtravnik.ba/en/tvrdava-stari-grad/"
     }
   ],
   "city": "Travnik",
@@ -68,6 +128,11 @@
     [
       "Regional Museum of Travnik · Birthplace of Ivo Andrić",
       "https://muzejtravnik.ba/en/rodna-kuca-ive-andrica/"
+    ],
+    [
+      "Regional Museum of Travnik · Visitor information",
+      "https://muzejtravnik.ba/en/"
     ]
-  ]
+  ],
+  "revised": "2026-12-14"
 }

@@ -2,8 +2,8 @@
   "heading": "Pula",
   "historyTitle": "The Roman Arena and the city on the hill",
   "focus": "The Roman Arena and the city on the hill",
-  "seoTitle": "Pula · The Roman Arena and the city on the hill",
-  "summary": "Walk from Pula’s amphitheatre into the historic core to see how later buildings occupied the setting of Roman Pola.",
+  "seoTitle": "Pula Travel Guide: Roman Arena, Forum and Naval Port",
+  "summary": "Visit Pula’s Roman Arena, Forum and archaeological sites, and plan separate visits for naval history and the coast.",
   "history": [
     "Walk from Pula’s amphitheatre into the historic core to see how later buildings occupied the setting of Roman Pola."
   ],
@@ -22,6 +22,36 @@
       "id": "part-3",
       "title": "Later landmarks beyond the arena",
       "text": "The building of the Archaeological Museum was designed in 1890 for a German-language school. It stands within the former Roman walls on the slope below a seventeenth-century Venetian fortress. View the slope and neighbouring streets to connect those later periods to the ancient city. Consult the operator for the current museum status."
+    },
+    {
+      "id": "extended-1",
+      "title": "Begin outside the Arena with the harbour in mind",
+      "text": "Pula's amphitheatre is the first landmark many visitors recognize. Approach at a pace that lets the structure's size become apparent in the context of nearby streets and the port. The openings and outer walls tell something about the movement a Roman venue had to accommodate. Walk around the public exterior far enough to look at the building from more than one direction. The slope changes what you can see and makes the scale of the arena easier to understand.\n\nCheck the Archaeological Museum of Istria and current venue notices for interior opening or events. Admission provides enough to do on its own. Follow the access points and think about the difference between going from a street to a seat and moving along the service areas of the whole building. A short look back at the exterior after the visit lets you place features you saw inside on a map you can recognize."
+    },
+    {
+      "id": "extended-2",
+      "title": "Set two Roman public landmarks in relation to the street",
+      "text": "On the Forum, look at the Temple of Augustus before following the route towards the Arch of the Sergii. The surviving temple sits among buildings from several periods. Use the local historical interpretation to understand what changed through later construction and repair. An arch and a temple have different approaches and call for different ways of looking. One directs attention to passage and public commemoration; the other takes a particular position within a civic space.\n\nWalk between the two deliberately, stopping where a change of direction shows how present movement uses the old setting. A short second look around the Forum lets you compare the civic scale with the larger Roman venue you saw at the Arena. The experience is worth giving its own time rather than slipping both landmarks into a gap on your way to a ferry or a beach."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give archaeological objects an address",
+      "text": "The Archaeological Museum of Istria and its sites tell different parts of the region's history. Check the exhibition, building and current opening before going. Choose a few inscriptions, architectural fragments or goods with an identified place of origin. Knowing where an object came from lets you connect part of the collection to an urban or regional place. Roman buildings can give an accurate sense of dimensions while small finds may tell more about who used a space and what happened inside it.\n\nAllow an outdoor walk to follow the museum. A fragment identified by an institution can prepare you to see where streets preserve the outline of an earlier public area. Give each restored or reused feature its own history where the information is available. The point of comparing ruins and collection objects is clearer when they each receive more than a short look."
+    },
+    {
+      "id": "extended-4",
+      "title": "Treat the naval years as another chapter of Pula",
+      "text": "Pula was an important Austro-Hungarian naval base, a period whose effects extend beyond individual dock buildings. Use a museum or documented historical route to find out how that use brought people and work into the city and affected its growth. From an appropriate public place, observe where larger infrastructure creates distances and barriers unlike the streets around the Forum. Respect limits around operational port areas and keep a public route for the return.\n\nIf a visit to Kaštel and its historical museum fits, plan the climb and confirm the current programme. A hilltop view gives a different physical idea of the space available for ports, housing and public institutions. This can be a separate half-day from the amphitheatre. One strong contrast between the naval period and the Roman city is enough to make a short trip substantial."
+    },
+    {
+      "id": "extended-5",
+      "title": "Compare a city waterfront with a coastal excursion",
+      "text": "Check the practical routes and conditions for a beach visit or a longer journey beyond town. Brijuni has specific boarding arrangements; verify which port and operator your booking names rather than expecting that every trip leaves from Pula itself. Give a day involving boat travel an independent return margin. A central walk near the water can provide outdoor time when conditions or connections make a longer excursion unsuitable.\n\nProtect part of the day for the town if Roman history is why you came. Some coastal locations are best planned around a sustained outdoor visit, not a short gap between a museum and an evening departure. Consider how you want to use your time on the coast and whether the particular landing or transport point is practical from your accommodation."
+    },
+    {
+      "id": "extended-6",
+      "title": "Pick a room for the start and the finish of your visit",
+      "text": "A central stay makes the Forum and Arena easy to revisit on foot. A coastal room may make an early beach walk simpler and require a separate trip into town. Check the actual route to the station, stop or event venue before booking. Ask about a luggage approach to the property if a pedestrian street or slope affects arrival. Over two days, concentrate one part of the trip on the Arena and Roman civic buildings and another part on a naval or coastal visit. Leave time for an ordinary meal or a second approach through the centre. That return helps you see how the ancient monuments fit the living city."
     }
   ],
   "walk": {
@@ -57,6 +87,36 @@
       "section": "walk",
       "label": "Roman ground, a Venetian fortress and a nineteenth-century school",
       "url": "/hotels/history/pula-museum-slope-and-fortress/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Archaeological Museum of Istria · Amphitheatre",
+      "url": "https://www.ami-pula.hr/en/locations/amphitheater/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Archaeological Museum of Istria · Amphitheatre",
+      "url": "https://www.ami-pula.hr/en/locations/amphitheater/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Archaeological Museum of Istria · Museum site and city context",
+      "url": "https://www.ami-pula.hr/en/locations/archaeological-museum-of-istria/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Archaeological Museum of Istria · Museum site and city context",
+      "url": "https://www.ami-pula.hr/en/locations/archaeological-museum-of-istria/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Archaeological Museum of Istria · Amphitheatre",
+      "url": "https://www.ami-pula.hr/en/locations/amphitheater/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Archaeological Museum of Istria · Amphitheatre",
+      "url": "https://www.ami-pula.hr/en/locations/amphitheater/"
     }
   ],
   "city": "Pula",
@@ -69,5 +129,6 @@
       "Archaeological Museum of Istria · Museum site and city context",
       "https://www.ami-pula.hr/en/locations/archaeological-museum-of-istria/"
     ]
-  ]
+  ],
+  "revised": "2026-12-14"
 }

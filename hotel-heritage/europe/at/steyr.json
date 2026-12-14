@@ -2,8 +2,8 @@
   "heading": "Steyr",
   "historyTitle": "An iron town at the meeting of two rivers",
   "focus": "An iron town at the meeting of two rivers",
-  "seoTitle": "Steyr · An iron town at the meeting of two rivers",
-  "summary": "Explore the confluence, the long market square and the workshop quarter of Steyr.",
+  "seoTitle": "Steyr Travel Guide: Old Town, Two Rivers and Industrial Heritage",
+  "summary": "Explore Steyr’s Stadtplatz, Schloss Lamberg, Museum Arbeitswelt and public routes around the Enns and Steyr rivers.",
   "history": [
     "Explore the confluence, the long market square and the workshop quarter of Steyr."
   ],
@@ -22,6 +22,36 @@
       "id": "part-3",
       "title": "Find the working fabric by the water",
       "text": "Steyrdorf and Wehrgraben preserve traces of canals and workshops. Compare the narrow water routes with the public space of Stadtplatz. The change helps give the merchants’ houses an industrial context. Begin the exploration from public paths, since residential buildings and former works retain different kinds of access today."
+    },
+    {
+      "id": "extended-1",
+      "title": "See the two rivers before following the town square",
+      "text": "Steyr developed where the Steyr River joins the Enns. Start at a public point that shows the two channels and the rise toward the old centre. Identify which bridge leads to the route you want. The view gives a reason to ask why a town that relied on workshops and trade would grow here. At lower levels, the water affects the shape of streets, the position of crossings and the amount of room next to buildings. A route that seems direct on a map can involve a climb or a switch to a different bank.\n\nGive time for one returning view after the old streets. Seeing a known tower or wall from a bridge makes the distances easier to understand. Use a clear endpoint rather than committing the first afternoon to a long stretch of river. A short outward and return route can be adapted if museums, public works or weather affect the day's schedule."
+    },
+    {
+      "id": "extended-2",
+      "title": "Read Stadtplatz as a place of exchange",
+      "text": "Steyr's Stadtplatz is a long civic and commercial space with several periods of architecture visible along it. Start at one end and look along the length before selecting a frontage to study. The Bummerlhaus offers a prominent example of Gothic domestic architecture in the town. Compare it with later public and commercial fronts rather than treating each building as a detached monument. A square used for business can preserve features from several kinds of household and institution at the same time.\n\nOn a short circuit, take one side path and return from a different approach. Watch how the width of the street opens or narrows near a junction. If a public building has an interior exhibition, verify its location and hours before making a fixed visit. An ordinary meal or stop in the square can give a more sustained sense of how the place is used than a fast pass among its most photographed houses."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give Schloss Lamberg its relationship to the upper terrain",
+      "text": "Schloss Lamberg occupies higher ground close to the confluence. Check what is open to visitors on your date and where the actual public entry begins. Look back towards the water from a publicly accessible point, where the height helps explain why the position mattered. The appearance and uses of the complex have changed over time. A dated account of particular buildings gives a better perspective than assuming everything visible originated in one phase of defence.\n\nOn the return, choose a route to a church or square that allows the change in height to establish the next part of the visit. Someone interested mainly in architecture can use the exterior and an adjacent public view without trying to secure every admission. Give a church interior its own visitor and worship checks. The walk between sites makes the relation between administrative, religious and ordinary town space visible within a small area."
+    },
+    {
+      "id": "extended-4",
+      "title": "Let industrial history carry more than the view of water",
+      "text": "Steyr has longstanding connections to metalworking and industrial production. The Museum Arbeitswelt presents an account of work and society in a former industrial setting. Check the programme and current access. Begin by locating the work a display concerns. A tool or photograph can explain an activity, while the bigger venue can show something about the physical scale of a factory district. Ask how a workplace depended on supplies, movement and people arriving from different parts of town.\n\nAfter visiting, follow a public route through the area around the river rather than returning immediately to Stadtplatz. Look for where water, older buildings and current reconnections are visible together. This close reading gives the industrial story a place in the city as well as an exhibit. Leave room for a quieter stop before the next organised visit, particularly if the exhibitions cover difficult histories of labour."
+    },
+    {
+      "id": "extended-5",
+      "title": "Follow Steyrdorf with a known route back",
+      "text": "The Steyrdorf district supplies a scale of street and building different from the formal stretch of the main square. Choose a practical loop with an accessible connection back across water. Check local route advice if a path near the river affects your return. Observe where the need to reach the banks and work areas brings routes between houses. Use official local information when asking about the history of an individual church, workshop or frontage.\n\nA short route after a museum makes it possible to see how a collection's stories occupy real streets. Going farther off the main circuit can be useful when you have time to understand one section well. A longer journey to another settlement or a seasonal railway experience has its own opening and transport needs and should be planned on a separate block."
+    },
+    {
+      "id": "extended-6",
+      "title": "Pick a place to stay for a practical late return",
+      "text": "A hotel near Stadtplatz can simplify a first visit and the walk home from dinner. A base closer to the station can suit onward travel and require a different evening approach. Check the exact bridge, slope and entrance you will use with luggage. Give one half-day to the central fronts and castle area and another to a collection about industry or work. A shorter visit can still include an effective look at both river banks. Return after the day's indoor visits when you know which parts of the historic and industrial city are visible from the confluence."
     }
   ],
   "walk": {
@@ -57,6 +87,36 @@
       "section": "walk",
       "label": "Water and work in Steyr’s Wehrgraben",
       "url": "/hotels/history/steyr-wehrgraben-workshops/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Visit Steyr · Independent guide to the town and its history",
+      "url": "https://visitsteyr.com/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Visit Steyr · Independent guide to the town and its history",
+      "url": "https://visitsteyr.com/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Visit Steyr · Independent guide to the town and its history",
+      "url": "https://visitsteyr.com/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Visit Steyr · Independent guide to the town and its history",
+      "url": "https://visitsteyr.com/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Visit Steyr · Independent guide to the town and its history",
+      "url": "https://visitsteyr.com/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Visit Steyr · Independent guide to the town and its history",
+      "url": "https://visitsteyr.com/"
     }
   ],
   "city": "Steyr",
@@ -65,5 +125,6 @@
       "Visit Steyr · Independent guide to the town and its history",
       "https://visitsteyr.com/"
     ]
-  ]
+  ],
+  "revised": "2026-12-14"
 }

@@ -2,8 +2,8 @@
   "heading": "Bratislava",
   "historyTitle": "A Danube castle and the streets of a coronation city",
   "focus": "A Danube castle and the streets of a coronation city",
-  "seoTitle": "Bratislava · A Danube castle and the streets of a coronation city",
-  "summary": "Follow Bratislava from the hill above the Danube to St Martin’s Cathedral and the Main Square.",
+  "seoTitle": "Bratislava Travel Guide: Castle, Coronation History and Danube",
+  "summary": "Walk Bratislava’s Old Town, explore the castle and coronation landmarks and plan a separate outing along the Danube or to Devín.",
   "history": [
     "Follow Bratislava from the hill above the Danube to St Martin’s Cathedral and the Main Square."
   ],
@@ -22,6 +22,36 @@
       "id": "part-3",
       "title": "The castle visitors see today",
       "text": "Under Maria Theresa the castle was rebuilt as a Baroque residence. An early nineteenth-century fire left the building in ruins, and much of its present appearance comes from modern reconstruction. The Slovak National Museum’s history collection gives a reason to linger inside after studying the building’s relationship with the river and the old town."
+    },
+    {
+      "id": "extended-1",
+      "title": "Start where the Old Town meets the Danube",
+      "text": "Bratislava's centre sits close to the Danube, with Castle Hill rising above the lower streets. Begin at a public point where you can identify the castle and a route towards the Old Town before choosing to climb. The relationship between a river crossing, the hillside and narrow civic streets makes the city easier to place. Take a short stretch along the bank and find one clear return route into the centre.\n\nAn approach from the water gives a different view from an arrival near the station. The map can show these points close together without making the actual walking routes obvious. Allow time for slopes, traffic crossings and the way back from your last stop. A short second return through a familiar square will be simpler once you know the direction of both the hill and the river."
+    },
+    {
+      "id": "extended-2",
+      "title": "Put St Martin's Cathedral into the coronation history",
+      "text": "St Martin's Cathedral was the church in which Hungarian rulers were crowned during Bratislava's period as a coronation city. Use Visit Bratislava and the cathedral's own guidance for the history and current visit around worship. Give the approach a look from more than one direction. The cathedral's position near the edges of the Old Town and the higher castle route puts different public institutions in the same walk.\n\nFollow a documented portion of a coronation-related route if that is your interest. Ask where much of the movement associated with ceremony would have been visible and which important events required particular spaces. Boats, roads or public streets can give the history a geographical context even where a building still has a religious use. A quiet look at the cathedral from outside may work well around a separate museum itinerary. Do not make the entire route depend on one particular interior's schedule."
+    },
+    {
+      "id": "extended-3",
+      "title": "Read Castle Hill as a setting and a museum visit",
+      "text": "Bratislava Castle is worth approaching in time to see the position above the river. Check current attraction access and the entry for the museum or gardens you plan to see. A public view can help explain why the site offers so much geographic orientation: from above it is possible to locate the river and major ways into the Old Town. The building and its grounds also contain evidence of changing political, residential and institutional use.\n\nFor a museum visit, choose an exhibit or group of objects with a specific theme. The building itself has undergone rebuilding and restoration, so use the interpretation to identify what belongs to original or later phases. A good itinerary can set the hill and lower civic streets apart. That gives the ascent and descent room rather than leaving time for only a fast walk to a ticketed venue."
+    },
+    {
+      "id": "extended-4",
+      "title": "Explore the small squares and lower institutions on foot",
+      "text": "The Main Square, Old Town Hall and the surrounding lanes give a sense of the compact public life of the city. Take a route that allows an outside look at civic buildings before choosing a collection. An address for one exhibition may differ from the broad name of a municipal institution. Check the actual location and admission for the display you want. Michael's Gate provides another point for considering an older boundary of the town. Its approach from inside and outside shows how urban movement converges around a real entrance.\n\nGive time to a quieter street or a pause before continuing to another venue. A useful comparison can come from seeing one formal frontage, one gateway and one residential or commercial route within the same small block. Look at how much of the earlier urban pattern remains visible after rebuilding or changes to public use."
+    },
+    {
+      "id": "extended-5",
+      "title": "Give Devín or a riverfront venue a separate subject",
+      "text": "Devín Castle occupies another hill at the meeting of the Morava and Danube and requires a separate journey from the central castle. Verify current access, public transport or other travel arrangements and what the site includes. An independent timetable gives the hill, river view and historical evidence enough room. A limited city trip can stay with the lower Danube routes and a museum or gallery on the actual programme you want.\n\nIf you do cross towards Petržalka or choose a contemporary venue, map the precise approach from the public path. Different riverfront districts have different ways of reaching streets and institutions. A short repeat view of the Old Town from the river makes some of the physical contrast evident with much less travel. Keep the interval flexible if a performance or another museum already sets your evening time."
+    },
+    {
+      "id": "extended-6",
+      "title": "Book the route you will need most at the end of the day",
+      "text": "A central room can make the Old Town lanes and restaurants easy to repeat on foot. Check the actual approach from the main station, airport transfer or bus terminal. An address by the river may have an easier walk towards open space and require a separate connection back after a late event. Verify the property entrance with luggage. Give one day to coronation history, castle and streets and a different interval to an art venue or Devín. A second crossing explains how the city's historic compactness relates to the unusually open scale of the river itself."
     }
   ],
   "walk": {
@@ -57,6 +87,36 @@
       "section": "walk",
       "label": "Why Bratislava Castle is also a reconstruction story",
       "url": "/hotels/history/bratislava-castle-rebuilding/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Visit Bratislava · Coronation City",
+      "url": "https://www.visitbratislava.com/highlights/coronation-city/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Visit Bratislava · Coronation City",
+      "url": "https://www.visitbratislava.com/highlights/coronation-city/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Visit Bratislava · Bratislava Castle",
+      "url": "https://www.visitbratislava.com/sights-attractions/bratislava-castle-attraction-landmark/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Visit Bratislava · Bratislava Castle",
+      "url": "https://www.visitbratislava.com/sights-attractions/bratislava-castle-attraction-landmark/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Visit Bratislava · Coronation City",
+      "url": "https://www.visitbratislava.com/highlights/coronation-city/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Visit Bratislava · Coronation City",
+      "url": "https://www.visitbratislava.com/highlights/coronation-city/"
     }
   ],
   "city": "Bratislava",
@@ -69,5 +129,6 @@
       "Visit Bratislava · Bratislava Castle",
       "https://www.visitbratislava.com/sights-attractions/bratislava-castle-attraction-landmark/"
     ]
-  ]
+  ],
+  "revised": "2026-12-14"
 }

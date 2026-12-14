@@ -2,8 +2,8 @@
   "heading": "Ptuj",
   "historyTitle": "Roman evidence in the public spaces of Ptuj",
   "focus": "Roman evidence in the public spaces of Ptuj",
-  "seoTitle": "Ptuj · Roman evidence in the public spaces of Ptuj",
-  "summary": "Explore Slovenski Square through the Orpheus Monument, reused Roman stones and the nearby parish church.",
+  "seoTitle": "Ptuj Travel Guide: Castle, Roman History and Kurentovanje",
+  "summary": "Walk from the Drava to Ptuj Castle, learn about Roman Poetovio and plan around the annual Kurentovanje programme.",
   "history": [
     "Explore Slovenski Square through the Orpheus Monument, reused Roman stones and the nearby parish church."
   ],
@@ -22,6 +22,36 @@
       "id": "part-3",
       "title": "Continue to the parish church exterior",
       "text": "Some altars associated with the open-air collection stand in niches by St George’s Church. Taking the church and tower in the same walk helps show how objects from the Roman town became part of a later arrangement of public buildings. That reuse is a distinct chapter alongside their Roman origins."
+    },
+    {
+      "id": "extended-1",
+      "title": "See the Drava and the castle in one view",
+      "text": "Start at a public point from which the castle and approach to the old centre are visible at the same time. The Drava and the hill give Ptuj its shape. Identify the crossing and the street you will use to climb before leaving the water. A map can make the steep part of a short approach disappear. Walk at a comfortable pace and make one smaller stop where you can look back towards the river. Seeing a limited route in both directions helps connect the old centre to movement through the surrounding region.\n\nOn the lower view, ask how gathering places and buildings would be approached from the water or from streets running beside it. As you go up towards the market, see which landmarks remain visible. The site of a town can tell you something about its former travel and trade before you have read an account of an individual monument."
+    },
+    {
+      "id": "extended-2",
+      "title": "Use the Orpheus Monument to introduce Roman Poetovio",
+      "text": "The Orpheus Monument gives an especially visible point at which an object of the Roman period fits into a later town square. Study its appearance from a public viewpoint and check the interpretation for its original function and subsequent uses. The details matter because the site visible today was not arranged around the monument in exactly the way its makers intended.\n\nUse a relevant collection under the Ptuj–Ormož Regional Museum if you want to know more about Roman Poetovio. Check where the display is and how it can be approached on your date. A few objects with clear provenance tell you about a particular place and activity. Read the information about what was found in Ptuj and which materials were recovered elsewhere in the region. Walk through the square again after the exhibition and observe how a visible monument from one period sits beside the institutions of a very different one."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give Ptuj Castle time to address both place and collections",
+      "text": "Choose a way up that suits the group and account for the descent. Before entering, spend some time with the exterior and the view down to the river. The position gives a sense of how a castle could oversee trips through a valley. The collections ask different questions, including how rooms were furnished and how particular instruments were made and used. Decide which section interests you and check what is open rather than trying to fit every room into a fixed short visit.\n\nIf period instruments are the main interest, pay attention to the way an object is explained in relation to its setting or users. A museum may put a case of instruments next to an explanation that changes the way you think about performance in a historic room. Return downhill with enough time to consider how this part of the town's history relates to wider trade and everyday work."
+    },
+    {
+      "id": "extended-4",
+      "title": "Read small squares and religious precincts at another scale",
+      "text": "St George's Church, the town tower and connecting streets make a sequence of public settings. Check current religious and visitor access before planning an interior. On the walk, observe how a larger building comes into view from a street whose width makes the rest of it hard to see. A former Dominican or Minorite complex, where you can reach a public approach, gives a different comparison of how communal institutions fit the old town. Confirm the current use and opening arrangements before expecting that any particular building can be visited.\n\nChoose one change of height or of street size to make the route intelligible. A meal or break with a view of everyday movement gives the centre a different character from a museum or a picture from above. Save enough time before a booking so you can compare the routes instead of leaving the place after a short look at its tower."
+    },
+    {
+      "id": "extended-5",
+      "title": "Give the Kurent tradition its own context",
+      "text": "Ptuj is associated with Kurentovanje and the visits and performances of Kurent groups. Check published event dates and routes if this is the reason for travelling. When there is no event planned, read about the practice through a documented collection or official account. Consider how sound, movement and costume work in a community practice. Looking at a piece of equipment can be helpful when you know whom it is made for and what happens when it is worn.\n\nA very busy festival day can alter access to streets, transport and accommodation. Choose a meeting point and verify how to leave after the particular event. Save some of the quieter heritage visits for a separate morning or for a block outside the main programme. The festival has its own rhythm and deserves time beyond the scheduling of a castle or river walk."
+    },
+    {
+      "id": "extended-6",
+      "title": "Decide whether to sleep in the old town or closer to onward travel",
+      "text": "A room in the historic centre can put the church, castle approaches and a later meal within walking range. Verify how to reach the door with luggage and whether there are steps. A station or outlying base can suit a trip around the region. Check the actual return after an evening event. One day can take in the castle and an interesting part of the lower streets, with the next morning free for an archaeological collection or a walk by the river. Repeat the lower viewpoint when conditions are good so you can recognize the buildings you have seen from within the town."
     }
   ],
   "walk": {
@@ -57,6 +87,36 @@
       "section": "walk",
       "label": "How Simon Povoden assembled a Roman collection outdoors",
       "url": "/hotels/history/ptuj-povoden-open-air-museum/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Ptuj–Ormož Regional Museum · Povoden Museum and Orpheus Monument",
+      "url": "https://pmpo.si/en/stalne-zbirke/the-povoden-museum-and-the-orpheus-monument/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Ptuj–Ormož Regional Museum · Povoden Museum and Orpheus Monument",
+      "url": "https://pmpo.si/en/stalne-zbirke/the-povoden-museum-and-the-orpheus-monument/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Slovenian Tourist Board · Ptuj",
+      "url": "https://www.slovenia.info/en/places-to-go/regions/thermal-pannonian-slovenia/ptuj"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Slovenian Tourist Board · Ptuj",
+      "url": "https://www.slovenia.info/en/places-to-go/regions/thermal-pannonian-slovenia/ptuj"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Ptuj–Ormož Regional Museum · Povoden Museum and Orpheus Monument",
+      "url": "https://pmpo.si/en/stalne-zbirke/the-povoden-museum-and-the-orpheus-monument/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Ptuj–Ormož Regional Museum · Povoden Museum and Orpheus Monument",
+      "url": "https://pmpo.si/en/stalne-zbirke/the-povoden-museum-and-the-orpheus-monument/"
     }
   ],
   "city": "Ptuj",
@@ -64,6 +124,11 @@
     [
       "Ptuj–Ormož Regional Museum · Povoden Museum and Orpheus Monument",
       "https://pmpo.si/en/stalne-zbirke/the-povoden-museum-and-the-orpheus-monument/"
+    ],
+    [
+      "Slovenian Tourist Board · Ptuj",
+      "https://www.slovenia.info/en/places-to-go/regions/thermal-pannonian-slovenia/ptuj"
     ]
-  ]
+  ],
+  "revised": "2026-12-14"
 }

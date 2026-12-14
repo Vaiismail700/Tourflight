@@ -2,8 +2,8 @@
   "heading": "Tokaj",
   "historyTitle": "A wine town at the meeting of the Bodrog and Tisza",
   "focus": "A wine town at the meeting of the Bodrog and Tisza",
-  "seoTitle": "Tokaj · A wine town at the meeting of the Bodrog and Tisza",
-  "summary": "Explore Tokaj through the river confluence, hillside vineyards and the cellar network of the wider wine region.",
+  "seoTitle": "Tokaj Travel Guide: Wine Heritage, Cellars and Rivers",
+  "summary": "See where the Bodrog meets the Tisza and explore Tokaj’s UNESCO wine landscape, cellars, town and vineyard approaches.",
   "history": [
     "Explore Tokaj through the river confluence, hillside vineyards and the cellar network of the wider wine region."
   ],
@@ -22,6 +22,36 @@
       "id": "part-3",
       "title": "A regional history beyond the name on a label",
       "text": "Winemaking in Tokaj developed within a regional system of production whose management and quality were regulated for centuries. The town that gives the wine its familiar name offers a starting point. Follow the wider landscape on a map to understand why surrounding farms and villages matter alongside the principal visitor stops in town."
+    },
+    {
+      "id": "extended-1",
+      "title": "Begin where the Bodrog meets the Tisza",
+      "text": "The town of Tokaj stands at the confluence of the Bodrog and Tisza. Begin with a public position where you can see both the water and the slopes that rise behind the settlement. This is a practical introduction to the connections between storage, cultivation and movement that give Tokaj meaning beyond the name of its wine. Pick an accessible public route that returns towards the town without relying on a lengthy circuit or an unverified river crossing.\n\nNotice how nearby streets change as you leave the river and begin to approach higher ground. The difference helps explain why town streets and vines can occupy markedly different terrain within the same landscape. A visitor interested in the river alone can give time to a short repeat walk. A visit focused on producers should keep the outward and return arrangements separate from that first route."
+    },
+    {
+      "id": "extended-2",
+      "title": "Read UNESCO's cultural landscape across more than one view",
+      "text": "The Tokaj Wine Region Historic Cultural Landscape is recognized by UNESCO. The inscription describes the interaction of vineyards, settlements and cellars rather than a single building in Tokaj town. Choose one documented viewpoint or publicly accessible route that makes two of those features visible together. Check local access before walking into any road or ground used for production. Wine country is a working environment, and visits must fit private and operational boundaries.\n\nA site or museum can show why slopes, weather and human effort each matter to a product. A visitor does not need to attend a tasting to see the relationship among them. Use maps and interpretation to place a given vineyard or settlement rather than taking one view as evidence for a claim about the whole region. With longer time, one more village can put that difference in context."
+    },
+    {
+      "id": "extended-3",
+      "title": "Understand aszú through the work needed to make it",
+      "text": "Tokaj is associated with aszú made using individually selected affected grapes. Learn from a museum or producer about the particular process being described and the effects of growing conditions and vintage. A useful visit can follow one operation, such as selection, preparation or maturing, far enough to understand what workers have to decide. If tasting is relevant to the outing, check the producer's booking, exact address and travel arrangements independently. Allow enough time after the appointment to make the return comfortably.\n\nThis kind of visit is particularly rewarding if another part of the day gives a landscape perspective. Seeing the place from which materials travel, and the setting in which a producer works, clarifies the difference between the wine as a label and the activities that support it. Check the current programme before expecting to witness any particular stage of work."
+    },
+    {
+      "id": "extended-4",
+      "title": "Use a cellar visit to examine the town's working space",
+      "text": "The region's cellars offer a different scale of history from the view of hill and river. Arrange the exact visit, especially if access involves guided entry, stairs, cooler conditions or a limited time. Look at the relation between the entrance and the space farther within, where production or storage placed specific demands on a building. Ask which uses or stages are documented for the room you are actually visiting.\n\nA town museum or other cultural institution can give relevant background on commerce and daily life. Check the programme if you want an exhibition distinct from producer history. A short walk through the streets connects a storage entrance or riverside approach to a larger story about how people lived and worked in the same place. Give time to that walk after a collection rather than relying on a quick transfer to another appointment."
+    },
+    {
+      "id": "extended-5",
+      "title": "Give a wider regional outing an independent route",
+      "text": "Choose a particular estate or village if you want time beyond Tokaj town. A place a few kilometres away can have a very different return, especially after an evening visit or on a date with limited services. Verify transport in both directions and do not assume a rural producer is immediately beside the nearest named village stop. A walk or outdoor visit needs its own access and terrain checks.\n\nWith less time, a second look at the river and a documented town collection can give enough variation. Leave room for weather and changing openings. A longer stay may give a hillside and a village visit separate parts of a day, which helps maintain the difference between a regional view and the work of one location. A missed transfer should not be able to disrupt a major booked visit in town."
+    },
+    {
+      "id": "extended-6",
+      "title": "Choose accommodation around how you will return",
+      "text": "A central address can make restaurants and river paths simple on foot. A property elsewhere can give a convenient approach to a vineyard or a station and require a longer trip after a late meal. Check the precise property entrance with luggage and the timing of the connection you will use. Put one cellar or museum appointment and one flexible walk into the first day. Keep a larger regional trip for a separate portion of the stay if possible. That combination makes the cultural landscape clear without rushing between venues or treating every stop as a version of the same experience."
     }
   ],
   "walk": {
@@ -57,6 +87,36 @@
       "section": "walk",
       "label": "Read Tokaj’s geography at the confluence",
       "url": "/hotels/history/tokaj-bodrog-tisza/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "UNESCO · Tokaj Wine Region Historic Cultural Landscape",
+      "url": "https://whc.unesco.org/en/list/1063/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "UNESCO · Tokaj Wine Region Historic Cultural Landscape",
+      "url": "https://whc.unesco.org/en/list/1063/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "UNESCO World Heritage Centre · Tokaj historic landscape",
+      "url": "https://whc.unesco.org/en/list/1063/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "UNESCO World Heritage Centre · Tokaj historic landscape",
+      "url": "https://whc.unesco.org/en/list/1063/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "UNESCO · Tokaj Wine Region Historic Cultural Landscape",
+      "url": "https://whc.unesco.org/en/list/1063/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "UNESCO · Tokaj Wine Region Historic Cultural Landscape",
+      "url": "https://whc.unesco.org/en/list/1063/"
     }
   ],
   "city": "Tokaj",
@@ -64,6 +124,11 @@
     [
       "UNESCO · Tokaj Wine Region Historic Cultural Landscape",
       "https://whc.unesco.org/en/list/1063/"
+    ],
+    [
+      "UNESCO World Heritage Centre · Tokaj historic landscape",
+      "https://whc.unesco.org/en/list/1063/"
     ]
-  ]
+  ],
+  "revised": "2026-12-14"
 }

@@ -2,8 +2,8 @@
   "heading": "Pécs",
   "historyTitle": "From painted Roman tombs to the Zsolnay ceramics tradition",
   "focus": "From painted Roman tombs to the Zsolnay ceramics tradition",
-  "seoTitle": "Pécs · From painted Roman tombs to the Zsolnay ceramics tradition",
-  "summary": "Explore Pécs through two kinds of decorated surface separated by many centuries.",
+  "seoTitle": "Pécs Travel Guide: Roman Necropolis, Cathedral and Zsolnay",
+  "summary": "Explore the Roman remains of Sopianae, the cathedral, Ottoman-era architecture and ceramics at the Zsolnay Cultural Quarter.",
   "history": [
     "Explore Pécs through two kinds of decorated surface separated by many centuries."
   ],
@@ -22,6 +22,41 @@
       "id": "part-3",
       "title": "Ceramics in an industrial city",
       "text": "Miklós Zsolnay founded the Pécs factory in 1853. His son Vilmos developed its international reputation through exhibitions. The iridescent Eosin finish appeared in 1893. Explore the ceramics separately from the necropolis, using changing reflections on the glaze as an entry point to the later history of materials and manufacture."
+    },
+    {
+      "id": "extended-1",
+      "title": "Start with the city below the Mecsek",
+      "text": "Pécs lies below the Mecsek hills, with the historic centre clustered around public squares and institutional streets. Start at a point in or near Széchenyi Square where you can orient yourself by the church buildings and the route to the cathedral precinct. A short first walk makes it possible to see how the landmarks lie in relation to the slope rather than treating them as points at the same level.\n\nGive the main square a circuit at street level, then take an approach to the cathedral and check which routes you can use for the rest of the day. Map the actual entrance of an underground visit or separate museum, especially if a short walking time hides a climb. The relatively compact centre makes a second view of a familiar place possible without a new transport leg."
+    },
+    {
+      "id": "extended-2",
+      "title": "Read the remains of Roman Sopianae underground",
+      "text": "The UNESCO-listed Early Christian Necropolis preserves evidence of late Roman burial and remembrance. Check the Cella Septichora visitor arrangements or another specific part of the site before scheduling admission. The visitor route can place decorated chambers and structural remains into relation with the later city that developed above them. Use a plan to follow the depth and position of the spaces. It helps to distinguish surviving painting, a structural outline and an interpretive reconstruction.\n\nSpend time with one room or set of images. Consider what an underground structure says about use and ritual, and what an archaeologist can learn from its relation to adjoining remains. A visit with a specific question is easier to absorb than trying to remember each chamber separately. On returning to the surface, look at the surrounding public streets and cathedral setting to see how the two levels connect geographically."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give the cathedral and Ottoman heritage different contexts",
+      "text": "The cathedral precinct offers another major historical stop with its own visitor and worship arrangements. Use the available interpretation to distinguish phases of its construction and restoration. After seeing a religious building or public square, move towards the church on Széchenyi Square that incorporates the former mosque of Pasha Qasim. Examine how the building makes several periods visible in the middle of a contemporary civic space. Check the actual visitor guidance rather than assuming entry during every service or public event.\n\nDifferent architectural uses can share a site over time while asking different things of its rooms and approaches. Comparing the exterior of the former mosque and the cathedral provides a clear example. Give each landmark its own moment with the approach. One can then take in the broader sweep of the square without reducing a religious setting to a view from across it."
+    },
+    {
+      "id": "extended-4",
+      "title": "Put ceramic production at the centre of a Zsolnay visit",
+      "text": "The Zsolnay Cultural Quarter occupies premises connected to the porcelain and ceramics factory. It is a distinct destination from the main square. Check which museum, workshop or exhibition is open, and the actual entrance to it. Choose one subject such as materials, decoration or the assembly of an architectural component. Compare objects intended as furnishings, building surfaces or independent artworks. Their different sizes and purposes can help explain why a manufacturing tradition needed workspaces and technical skills as well as artistic design.\n\nLeave time to see the outside routes between buildings. Looking at a large former working district helps explain another type of urban scale after the tightly grouped religious and archaeological sites. A return to town gives a practical opportunity to notice ceramic decoration on a building where it is documented. Give this outward and return trip enough time rather than fitting it in the interval between two old-town admissions."
+    },
+    {
+      "id": "extended-5",
+      "title": "Add a hill or an art visit with a clear purpose",
+      "text": "A larger walk towards or within the Mecsek gives a different perspective on the town. Choose a signed route for your time and conditions and verify transport back before committing. If the main purpose is a view, a short accessible stopping point can serve as well as a lengthy walk. Look back at the city centre and identify the change in height between your main stops. It makes a useful map once you are in the streets again.\n\nIf you prefer to stay in town, select a museum or gallery by its current exhibition and location. A visitor interested in an artist associated with Pécs should determine exactly which branch holds the relevant collection. A few hours in one indoor setting can give a broader understanding of the city than a blurred recollection of several exhibits."
+    },
+    {
+      "id": "extended-6",
+      "title": "Decide where to stay by the city connection you will actually use",
+      "text": "A central room makes several historic approaches convenient and may involve slopes or a pedestrian leg with luggage. Check the precise station route and the finish of your last activity. A property closer to the hills or cultural quarter suits another emphasis and changes the evening return from the centre. Use one day for the Roman remains, cathedral precinct and a square walk. Give Zsolnay, another collection or the surrounding landscape a separate interval. A second look across the main square fits easily between those plans and reveals how much the civic setting contributes to what a visitor sees indoors."
+    },
+    {
+      "id": "extended-7",
+      "title": "Keep two kinds of evidence in view",
+      "text": "After seeing the burial chambers, take a short public route past the cathedral and compare how one kind of monument announces its presence from outside and the other requires an interpreted route below. It is a small way to give the historic layers separate time even if your visit is brief."
     }
   ],
   "walk": {
@@ -62,6 +97,41 @@
       "section": "walk",
       "label": "Two ways to look at decorated surfaces in Pécs",
       "url": "/hotels/history/pecs-painted-surface-and-glaze/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "UNESCO · Early Christian Necropolis of Pécs",
+      "url": "https://whc.unesco.org/en/list/853/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "UNESCO · Early Christian Necropolis of Pécs",
+      "url": "https://whc.unesco.org/en/list/853/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Zsolnay · History of the Pécs factory",
+      "url": "https://www.zsolnay.hu/pages/thehistory"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Zsolnay · History of the Pécs factory",
+      "url": "https://www.zsolnay.hu/pages/thehistory"
+    },
+    {
+      "section": "chapter-7",
+      "label": "UNESCO · Early Christian Necropolis of Pécs",
+      "url": "https://whc.unesco.org/en/list/853/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "UNESCO · Early Christian Necropolis of Pécs",
+      "url": "https://whc.unesco.org/en/list/853/"
+    },
+    {
+      "section": "chapter-9",
+      "label": "UNESCO · Early Christian Necropolis of Pécs",
+      "url": "https://whc.unesco.org/en/list/853/"
     }
   ],
   "city": "Pecs",
@@ -73,6 +143,11 @@
     [
       "Zsolnay · History of the Pécs factory",
       "https://www.zsolnay.hu/pages/thehistory"
+    ],
+    [
+      "UNESCO World Heritage Centre · Early Christian Necropolis",
+      "https://whc.unesco.org/en/list/853/"
     ]
-  ]
+  ],
+  "revised": "2026-12-14"
 }
