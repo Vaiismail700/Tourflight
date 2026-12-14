@@ -2,8 +2,8 @@
   "heading": "Krems an der Donau",
   "historyTitle": "Two historic districts at the eastern end of the Wachau",
   "focus": "Two historic districts at the eastern end of the Wachau",
-  "seoTitle": "Krems an der Donau · Two historic districts at the eastern end of the Wachau",
-  "summary": "Explore Krems and Stein through the Danube landscape, historic streets and the museums of the Art Mile.",
+  "seoTitle": "Krems Travel Guide: Old Town, Stein and the Wachau",
+  "summary": "Walk from the Steiner Tor to the Kunstmeile and Stein, and plan a separate trip along the Danube through the Wachau.",
   "history": [
     "Explore Krems and Stein through the Danube landscape, historic streets and the museums of the Art Mile."
   ],
@@ -22,6 +22,36 @@
       "id": "part-3",
       "title": "The Art Mile and present-day culture",
       "text": "The Art Mile places modern architecture and exhibitions in the company of historic streets. Museumsplatz groups several institutions, including the Landesgalerie Niederösterreich. Choose one collection for an indoor visit and use the time outside to see how its building meets the surrounding town. The itinerary joins two kinds of heritage experience within a short walking distance."
+    },
+    {
+      "id": "extended-1",
+      "title": "Put Krems and Stein on one Danube itinerary",
+      "text": "Krems an der Donau includes historic areas that need different points of entry. Begin by identifying the station, the old centre of Krems, Stein and the public access to the river. The Wachau Cultural Landscape extends beyond town, but the position of the two older centres beside roads, slopes and water gives a first sense of what UNESCO recognizes. Start with a practical route towards an old street or open waterfront before setting a longer outing. Leave a short return you can use when the walk or a museum takes longer than expected.\n\nCheck the actual location of an exhibition or landing, especially if it is described simply as being in Krems. A broad place name can hide a substantial last stretch or a route unsuitable with luggage. A first walk along a short public connection, such as part of the Kunstmeile, helps establish distances between the two centres and the water."
+    },
+    {
+      "id": "extended-2",
+      "title": "Use the Steiner Tor to enter the older commercial city",
+      "text": "The Steiner Tor gives a recognizable threshold into central Krems. Look back at the gate from the street after crossing. The shape of the entrance and the way busy streets cluster around it tell something about how an older trading centre received people. A smaller branch off the principal shopping route shows the difference between close residential or workshop plots and wider commercial movement. Use local interpretation for the history of specific buildings rather than reading every current facade as an original one.\n\nGive a square or café stop time between indoor visits. See which streets offer an alternative return to the gate and which move towards water or up a slope. A market or museum can have very different hours from ordinary business outside. Checking the exact opening lets the central walk remain flexible rather than forcing it around an appointment that may not be available."
+    },
+    {
+      "id": "extended-3",
+      "title": "See art along the Kunstmeile in its actual venue",
+      "text": "The Kunstmeile in Krems includes institutions such as the Landesgalerie Niederösterreich, Kunsthalle Krems and Karikaturmuseum Krems. Give the current programme precedence in choosing the venue. These have different exhibition spaces and subjects. Check the admission for the exact material you want, then allow the journey between venues and the old town to have room of its own. A large exhibition can be rewarding as the only fixed indoor visit of the afternoon.\n\nAfter a collection, spend a short period outdoors looking at how the cultural route connects different historical building scales and places near the river. A new museum can meet the public street in a way unlike that of an older house or stone gate. Comparing their entrances, setbacks and public outlooks makes the time between museums part of the visit. It is also a practical way to see which routes will work later when you return from dinner or an event."
+    },
+    {
+      "id": "extended-4",
+      "title": "Walk through Stein with a riverside end point",
+      "text": "In Stein, compare the more enclosed streets and historical frontages with the open approaches towards the Danube. Choose a public route with a good turn back, especially if cycling traffic or flood conditions affect where you can walk. The placement of former trading houses and religious institutions helps explain why proximity to water mattered without assuming that the present river edge was always used in the same way.\n\nUse a city or heritage account for the physical history of a building you stop to see and give another moment to ordinary public life around it. A meal close to a documented connection can make this a self-contained half-day rather than a detour on the way to a famous view elsewhere in the Wachau. Save a second look at the region from the water for a trip you can plan on its own timetable."
+    },
+    {
+      "id": "extended-5",
+      "title": "Plan the Wachau by the exact boarding point and return",
+      "text": "Whether you intend to visit Dürnstein, Melk or another Wachau settlement, set a specific endpoint and verify the outward and return service. A boat, train, bus or cycle itinerary requires different planning. Confirm the actual landing or stop and the available hours at the site you want to see. Allow time for the final walk from the service to an abbey, village or hill path. A longer landscape visit is most useful when it leaves enough space for one destination to be seen well.\n\nA river outing can also remain within Krems if the schedule or season makes a broader trip impractical. Choose a public stretch with a distinct view back toward the older town or slope. The experience can put what you saw in Stein and at the museum in geographical context without requiring a transfer past the end of the day."
+    },
+    {
+      "id": "extended-6",
+      "title": "Use your final stop when choosing where to stay",
+      "text": "A room nearer the station or central Krems can suit rail arrival and daily access to the shops. An address in or close to Stein may work better for a waterfront or art-focused stay and need a longer return after an evening in the other centre. Ask for the exact approach with luggage. One first day can hold the old town and one artwork or collection. Reserve a separate block for Stein or a wider trip into the Wachau. Leave a river view flexible so the landscape can be seen in suitable weather and without shortening a museum visit."
     }
   ],
   "walk": {
@@ -57,6 +87,36 @@
       "section": "walk",
       "label": "Reading the vineyards from the Danube near Krems",
       "url": "/hotels/history/krems-wachau-vineyards/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "UNESCO · Wachau Cultural Landscape",
+      "url": "https://whc.unesco.org/en/list/970/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "UNESCO · Wachau Cultural Landscape",
+      "url": "https://whc.unesco.org/en/list/970/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Kunstmeile Krems · Visiting Krems",
+      "url": "https://www.kunstmeile.at/en/visiting-krems"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Kunstmeile Krems · Visiting Krems",
+      "url": "https://www.kunstmeile.at/en/visiting-krems"
+    },
+    {
+      "section": "chapter-7",
+      "label": "UNESCO · Wachau Cultural Landscape",
+      "url": "https://whc.unesco.org/en/list/970/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "UNESCO · Wachau Cultural Landscape",
+      "url": "https://whc.unesco.org/en/list/970/"
     }
   ],
   "city": "Krems an der Donau",
@@ -69,5 +129,18 @@
       "Kunstmeile Krems · Visiting Krems",
       "https://www.kunstmeile.at/en/visiting-krems"
     ]
-  ]
+  ],
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-krems.jpg",
+    "w": 1089,
+    "h": 1440,
+    "caption": "The Steiner Tor in Krems",
+    "alt": "The Steiner Tor in Krems",
+    "author": "Thomas Ledl",
+    "source": "https://commons.wikimedia.org/wiki/File:Steiner_Tor%2C_Krems.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  }
 }

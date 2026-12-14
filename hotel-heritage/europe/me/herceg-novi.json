@@ -130,5 +130,17 @@
       "https://www.montenegro.travel/en/explore-montenegro/culture-and-tours/fortresses"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-herceg-novi.jpg",
+    "w": 1280,
+    "h": 960,
+    "caption": "Herceg Novi at sunset",
+    "alt": "Herceg Novi at sunset",
+    "author": "Zlatko at English Wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:Herceg_Novi_Sunset.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "coverOnly": true
+  }
 }

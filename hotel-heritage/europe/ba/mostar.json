@@ -135,5 +135,17 @@
       "https://whc.unesco.org/en/list/946/"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-mostar.jpg",
+    "w": 1440,
+    "h": 521,
+    "caption": "Mostar’s Old Bridge viewed from the north",
+    "alt": "Mostar’s Old Bridge viewed from the north",
+    "author": "Bernard Gagnon",
+    "source": "https://commons.wikimedia.org/wiki/File:Stari_Most_viewed_from_North.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  }
 }

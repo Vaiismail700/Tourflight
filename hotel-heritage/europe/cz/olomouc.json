@@ -130,5 +130,17 @@
       "https://www.visitczechia.com/en-us/things-to-do/places/landmarks/cities/t-olomouc"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-olomouc.jpg",
+    "w": 979,
+    "h": 1440,
+    "caption": "The Holy Trinity Column in Olomouc",
+    "alt": "The Holy Trinity Column in Olomouc",
+    "author": "Michal Maňas, cropped by Diligent",
+    "source": "https://commons.wikimedia.org/wiki/File:Olomouc_Holy_Trinity_Column.jpg",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "coverOnly": true
+  }
 }

@@ -131,5 +131,17 @@
       "https://www.visitkrk.city/en/explore-the-city-of-krk/history-and-culture/a-walk-through-cultural-monuments/kamplin-square-and-the-frankopan-castle/"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-krk.jpg",
+    "w": 1440,
+    "h": 625,
+    "caption": "Frankopan Castle in Krk town",
+    "alt": "Frankopan Castle in Krk town",
+    "author": "Henry Kellner",
+    "source": "https://commons.wikimedia.org/wiki/File:Frankopan_castle_in_Krk_%2819124183902%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  }
 }

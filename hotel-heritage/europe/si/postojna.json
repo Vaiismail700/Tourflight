@@ -135,5 +135,17 @@
       "https://www.postojnska-jama.eu/en/postojna-cave/"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-postojna.jpg",
+    "w": 1440,
+    "h": 672,
+    "caption": "Panorama of Postojna",
+    "alt": "Panorama of Postojna",
+    "author": "Tiia Monto",
+    "source": "https://commons.wikimedia.org/wiki/File:Postojna_panorama2.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "coverOnly": true
+  }
 }

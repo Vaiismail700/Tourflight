@@ -126,5 +126,17 @@
       "https://visithungary.com/documents/e/e6/e6e/e6ee65fa15c3f54da9b055e48d78c234d676983.pdf#page=17"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-eger.jpg",
+    "w": 507,
+    "h": 768,
+    "caption": "Eger Castle",
+    "alt": "Eger Castle",
+    "author": "imcarthur",
+    "source": "https://commons.wikimedia.org/wiki/File:Eger-castle.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "coverOnly": true
+  }
 }

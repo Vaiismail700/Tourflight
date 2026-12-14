@@ -126,5 +126,17 @@
       "https://szegedtourism.hu/en/votive-church-2/"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-szeged.jpg",
+    "w": 912,
+    "h": 608,
+    "caption": "The Votive Church in Szeged",
+    "alt": "The Votive Church in Szeged",
+    "author": "Somorjai Ferenc",
+    "source": "https://commons.wikimedia.org/wiki/File:Szeged_D%C3%B3m_templomSF.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "coverOnly": true
+  }
 }

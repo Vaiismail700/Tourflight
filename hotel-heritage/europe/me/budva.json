@@ -140,5 +140,17 @@
       "https://www.montenegro.travel/en/unique-montenegro/cities-of-montenegro/old-towns-of-montenegro"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-budva.jpg",
+    "w": 1440,
+    "h": 960,
+    "caption": "Budva’s historic old town",
+    "alt": "Budva’s historic old town",
+    "author": "Milosmandic",
+    "source": "https://commons.wikimedia.org/wiki/File:Budva_old_town.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "coverOnly": true
+  }
 }

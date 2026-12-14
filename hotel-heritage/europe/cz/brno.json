@@ -130,5 +130,17 @@
       "https://www.gotobrno.cz/en/place/spilberk-castle/"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-brno.jpg",
+    "w": 1024,
+    "h": 683,
+    "caption": "Špilberk Castle in Brno",
+    "alt": "Špilberk Castle in Brno",
+    "author": "Peter Porubcan",
+    "source": "https://commons.wikimedia.org/wiki/File:Brno_spilberg_castle.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "coverOnly": true
+  }
 }

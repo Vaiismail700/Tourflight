@@ -131,5 +131,17 @@
       "https://min-kulture.gov.hr/the-arsenal-and-theatre-in-hvar-16940/16940"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-hvar.jpg",
+    "w": 1440,
+    "h": 747,
+    "caption": "The Spanish Fortress above Hvar town",
+    "alt": "The Spanish Fortress above Hvar town",
+    "author": "Steve Jurvetson",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Spanish_Fortress_in_Hvar%2C_Croatia.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "coverOnly": true
+  }
 }

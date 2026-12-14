@@ -126,5 +126,17 @@
       "https://gmv.hr/en/"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-varazdin.jpg",
+    "w": 1440,
+    "h": 1080,
+    "caption": "King Tomislav Square in Varaždin",
+    "alt": "King Tomislav Square in Varaždin",
+    "author": "Ptrnc7965",
+    "source": "https://commons.wikimedia.org/wiki/File:Vara%C5%BEdin_Center_Croatia_2025.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "coverOnly": true
+  }
 }

@@ -130,5 +130,17 @@
       "https://sopronimuzeum.hu/en/programs/storno-collection"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-sopron.jpg",
+    "w": 1028,
+    "h": 1440,
+    "caption": "The entrance to the Fire Tower in Sopron",
+    "alt": "The entrance to the Fire Tower in Sopron",
+    "author": "Dguendel",
+    "source": "https://commons.wikimedia.org/wiki/File:Sopron%2C_the_gate_of_the_fire_tower.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "coverOnly": true
+  }
 }

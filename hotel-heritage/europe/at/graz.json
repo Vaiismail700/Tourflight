@@ -134,5 +134,17 @@
       "https://www.graztourismus.at/en"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-graz.jpg",
+    "w": 1080,
+    "h": 1440,
+    "caption": "The clock tower on the Schlossberg in Graz",
+    "alt": "The clock tower on the Schlossberg in Graz",
+    "author": "Jean François Riemer (CaptPicard)",
+    "source": "https://commons.wikimedia.org/wiki/File:Grazer_Schlossberg_Uhrturm.jpg",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "coverOnly": true
+  }
 }

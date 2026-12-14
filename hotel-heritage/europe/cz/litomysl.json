@@ -126,5 +126,17 @@
       "https://whc.unesco.org/en/list/901/"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-litomysl.jpg",
+    "w": 1233,
+    "h": 825,
+    "caption": "Litomyšl Castle",
+    "alt": "Litomyšl Castle",
+    "author": "Christof Halbe",
+    "source": "https://commons.wikimedia.org/wiki/File:Litomy%C5%A1l%2C_Schloss.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "coverOnly": true
+  }
 }

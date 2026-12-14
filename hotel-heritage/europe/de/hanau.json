@@ -135,5 +135,17 @@
     "title": "Compare accommodation",
     "text": "Check the exact address, check-in time and cancellation terms before booking."
   },
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-hanau.jpg",
+    "w": 960,
+    "h": 1440,
+    "caption": "Schloss Steinheim in Hanau",
+    "alt": "Schloss Steinheim in Hanau",
+    "author": "Lumpeseggl",
+    "source": "https://commons.wikimedia.org/wiki/File:Schloss_Steinheim_Ansicht03.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "coverOnly": true
+  }
 }

@@ -154,5 +154,17 @@
     "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
   },
   "seoTitle": "Jena Travel Guide: Zeiss, the University and the Saale",
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-jena.jpg",
+    "w": 1440,
+    "h": 960,
+    "caption": "Jena’s city centre in the Saale valley",
+    "alt": "Jena’s city centre in the Saale valley",
+    "author": "Henry Mühlpfordt",
+    "source": "https://commons.wikimedia.org/wiki/File:Zentrum_Jenas_im_Tal_2008-05-24.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "coverOnly": true
+  }
 }

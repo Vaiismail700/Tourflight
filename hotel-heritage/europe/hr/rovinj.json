@@ -130,5 +130,17 @@
       "https://www.istra.hr/index.php/en/destinations/rovinj/2515"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-rovinj.jpg",
+    "w": 1440,
+    "h": 1080,
+    "caption": "Rovinj, Croatia",
+    "alt": "Rovinj, Croatia",
+    "author": "Fraxinus Croat",
+    "source": "https://commons.wikimedia.org/wiki/File:Rovinj_Croatia.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  }
 }

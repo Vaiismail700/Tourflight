@@ -130,5 +130,17 @@
       "https://www.visitplzen.eu/en/events/guided-tours/tours-of-the-pilsen-brewery-pilsner-urquell/"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-plzen.jpg",
+    "w": 960,
+    "h": 1440,
+    "caption": "St Bartholomew’s Cathedral in Plzeň",
+    "alt": "St Bartholomew’s Cathedral in Plzeň",
+    "author": "Anaj7",
+    "source": "https://commons.wikimedia.org/wiki/File:Plze%C5%88%2C_katedr%C3%A1la_sv._Bartolom%C4%9Bje_%2801%29.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "coverOnly": true
+  }
 }

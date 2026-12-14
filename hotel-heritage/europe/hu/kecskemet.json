@@ -135,5 +135,17 @@
       "https://kecskemet.hu/uploaded_files/prod/files/migrated_files/2018/10/181018-14-010_0.pdf#page=12"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-kecskemet.jpg",
+    "w": 960,
+    "h": 1440,
+    "caption": "Kecskemét City Hall",
+    "alt": "Kecskemét City Hall",
+    "author": "Goga504",
+    "source": "https://commons.wikimedia.org/wiki/File:Kecskem%C3%A9t_City_Hall.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  }
 }

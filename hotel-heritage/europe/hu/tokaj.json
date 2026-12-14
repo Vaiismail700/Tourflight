@@ -130,5 +130,17 @@
       "https://whc.unesco.org/en/list/1063/"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-tokaj.jpg",
+    "w": 1440,
+    "h": 960,
+    "caption": "View of Tokaj, Hungary",
+    "alt": "View of Tokaj, Hungary",
+    "author": "Gorcsev1313",
+    "source": "https://commons.wikimedia.org/wiki/File:Tokaj_v%C3%A1rosa.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "coverOnly": true
+  }
 }

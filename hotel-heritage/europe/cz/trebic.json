@@ -130,5 +130,17 @@
       "https://www.visitczechia.com/en-us/things-to-do/places/landmarks/cities/t-trebic"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-trebic.jpg",
+    "w": 1440,
+    "h": 960,
+    "caption": "The Basilica of St Procopius in Třebíč",
+    "alt": "The Basilica of St Procopius in Třebíč",
+    "author": "Jiří Sedláček (Frettie)",
+    "source": "https://commons.wikimedia.org/wiki/File:Basilica_of_Saint_Procopius_in_T%C5%99eb%C3%AD%C4%8D%2C_T%C5%99eb%C3%AD%C4%8D_District.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "coverOnly": true
+  }
 }

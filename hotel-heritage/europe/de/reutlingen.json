@@ -135,5 +135,17 @@
     "title": "Compare accommodation",
     "text": "Check the exact address, check-in time and cancellation terms before booking."
   },
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-reutlingen.jpg",
+    "w": 1440,
+    "h": 810,
+    "caption": "Reutlingen and the Achalm",
+    "alt": "Reutlingen and the Achalm",
+    "author": "Helmlechner",
+    "source": "https://commons.wikimedia.org/wiki/File:Reutlingen_Achalm_2012-04.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "coverOnly": true
+  }
 }

@@ -126,5 +126,17 @@
       "https://www.iccrom.org/sites/default/files/publications/2023-02/iccrom_en_heritage_management_practices_2022.pdf#page=34"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-blagaj.jpg",
+    "w": 1440,
+    "h": 810,
+    "caption": "The tekke in Blagaj",
+    "alt": "The tekke in Blagaj",
+    "author": "Adam Harangozó",
+    "source": "https://commons.wikimedia.org/wiki/File:Blagaj_tekke.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  }
 }

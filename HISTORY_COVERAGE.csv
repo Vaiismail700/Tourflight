@@ -5346,7 +5346,7 @@ Canada,CA,"Lively, Ontario",history_pending,/hotels/north-america/ca/Lively%2C%2
 Canada,CA,"Liverpool, Nova Scotia",history_pending,/hotels/north-america/ca/Liverpool%2C%20Nova%20Scotia.html
 Canada,CA,Lloydminster,history_pending,/hotels/north-america/ca/Lloydminster.html
 Canada,CA,"Lloydminster (Saskatchewan), Alberta",history_pending,/hotels/north-america/ca/Lloydminster%20(Saskatchewan)%2C%20Alberta.html
-Canada,CA,"London, Ontario",history_pending,/hotels/north-america/ca/London%2C%20Ontario.html
+Canada,CA,"London, Ontario",article_in_package,/hotels/north-america/ca/London%2C%20Ontario.html
 Canada,CA,Long Sault,history_pending,/hotels/north-america/ca/Long%20Sault.html
 Canada,CA,"Longueuil, Quebec",history_pending,/hotels/north-america/ca/Longueuil%2C%20Quebec.html
 Canada,CA,"Louisbourg, Nova Scotia",history_pending,/hotels/north-america/ca/Louisbourg%2C%20Nova%20Scotia.html
@@ -25169,7 +25169,7 @@ Italy,IT,Ostellato,history_pending,/hotels/europe/it/Ostellato.html
 Italy,IT,Osteria di Ramazzano,history_pending,/hotels/europe/it/Osteria%20di%20Ramazzano.html
 Italy,IT,"Osteria Nuova, Lazio",history_pending,/hotels/europe/it/Osteria%20Nuova%2C%20Lazio.html
 Italy,IT,"Osteria Nuova, Tuscany",history_pending,/hotels/europe/it/Osteria%20Nuova%2C%20Tuscany.html
-Italy,IT,Ostuni,history_pending,/hotels/europe/it/Ostuni.html
+Italy,IT,Ostuni,article_in_package,/hotels/europe/it/Ostuni.html
 Italy,IT,Otranto,history_pending,/hotels/europe/it/Otranto.html
 Italy,IT,Otricoli,history_pending,/hotels/europe/it/Otricoli.html
 Italy,IT,Ottana,history_pending,/hotels/europe/it/Ottana.html

@@ -135,5 +135,17 @@
       "https://www.visitmaribor.si/en/offer/cultural-landmarks/6809-vodni-stolp/"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-maribor.jpg",
+    "w": 1440,
+    "h": 1140,
+    "caption": "The Franciscan Church in Maribor",
+    "alt": "The Franciscan Church in Maribor",
+    "author": "Plamen Agov (MrPanyGoff)",
+    "source": "https://commons.wikimedia.org/wiki/File:FranciscanChurch_Maribor.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "coverOnly": true
+  }
 }

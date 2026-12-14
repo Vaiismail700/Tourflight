@@ -126,5 +126,17 @@
       "https://ojs.srce.hr/amha/article/download/19127/10375/68625"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-osijek.jpg",
+    "w": 1440,
+    "h": 961,
+    "caption": "Holy Trinity Square in Osijek’s Tvrđa",
+    "alt": "Holy Trinity Square in Osijek’s Tvrđa",
+    "author": "Ciocolli",
+    "source": "https://commons.wikimedia.org/wiki/File:Osijek%2C_Trg_sv._Trojstva_u_Tvr%C4%91i.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  }
 }

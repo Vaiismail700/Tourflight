@@ -130,5 +130,17 @@
       "https://whc.unesco.org/en/list/620/"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-levoca.jpg",
+    "w": 1440,
+    "h": 983,
+    "caption": "Levoča Town Hall",
+    "alt": "Levoča Town Hall",
+    "author": "Ximonic (Simo Räsänen)",
+    "source": "https://commons.wikimedia.org/wiki/File:Levo%C4%8Da_Town_Hall_in_Levo%C4%8Da%2C_Levo%C4%8Da_District%2C_Slovakia%2C_2016_June.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  }
 }

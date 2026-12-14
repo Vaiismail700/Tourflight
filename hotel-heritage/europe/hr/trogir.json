@@ -130,5 +130,17 @@
       "https://www.dalmatia.hr/destination/trogir/"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-trogir.jpg",
+    "w": 1080,
+    "h": 1440,
+    "caption": "The Cathedral of St Lawrence in Trogir",
+    "alt": "The Cathedral of St Lawrence in Trogir",
+    "author": "MPhernambucq",
+    "source": "https://commons.wikimedia.org/wiki/File:Trogir_Cathedral.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "coverOnly": true
+  }
 }

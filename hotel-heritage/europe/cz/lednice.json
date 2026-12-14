@@ -126,5 +126,17 @@
       "https://whc.unesco.org/en/list/763/"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-lednice.jpg",
+    "w": 983,
+    "h": 979,
+    "caption": "Lednice Château",
+    "alt": "Lednice Château",
+    "author": "Acp at German Wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:Lednice_castle.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "coverOnly": true
+  }
 }

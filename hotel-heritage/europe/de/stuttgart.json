@@ -98,5 +98,17 @@
   "stay": {
     "title": "Comparing rates",
     "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  },
+  "photo": {
+    "file": "cover-stuttgart.jpg",
+    "w": 1440,
+    "h": 962,
+    "caption": "Stuttgart’s New Palace viewed from Schlossplatz",
+    "alt": "Stuttgart’s New Palace viewed from Schlossplatz",
+    "author": "Robert von Oliva (naruciakk)",
+    "source": "https://commons.wikimedia.org/wiki/File:Neues_Schloss_in_Stuttgart_seen_from_the_Schlossplatz.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "coverOnly": true
   }
 }

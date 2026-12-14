@@ -2,8 +2,8 @@
   "heading": "Hallstatt",
   "historyTitle": "A salt town between the lake and the mountain",
   "focus": "A salt town between the lake and the mountain",
-  "seoTitle": "Hallstatt · A salt town between the lake and the mountain",
-  "summary": "Read Hallstatt through the history of extraction, the cemetery above town and the buildings on the shore.",
+  "seoTitle": "Hallstatt Travel Guide: Salt Heritage, Lake and Dachstein",
+  "summary": "Explore Hallstatt’s salt and archaeological heritage, historic lanes, lakeside setting and practical routes to the Dachstein landscape.",
   "history": [
     "Read Hallstatt through the history of extraction, the cemetery above town and the buildings on the shore."
   ],
@@ -22,6 +22,36 @@
       "id": "part-3",
       "title": "A town supported by a resource",
       "text": "Mining underpinned local prosperity well into the modern period. The houses at the lakeside reflect that economic history in a place where suitable land was limited. Walk along the shore and note how buildings meet the steep ground. The cultural landscape designation lets visitors read settlement and industry together without reducing the visit to a single view across the water."
+    },
+    {
+      "id": "extended-1",
+      "title": "See the settlement in relation to the lake and the cliff",
+      "text": "Hallstatt occupies a narrow margin between lake and mountains. Begin with a permitted public view that shows where paths and buildings can fit. The steep sides make why settlement, work and transport were organized here easier to understand. Choose an approach according to your actual arrival point. Visitors arriving by rail ordinarily face a separate connection across the lake; confirm its operation and the last useful return on your date. By road, consult the current access and parking arrangements before assuming that the centre can be reached directly.\n\nTake a first walk long enough to note how a crowded public route serves everyday errands and residents as well as visitors. Keep private approaches clear and leave room for people to pass. A short interval away from the busiest viewpoint is often the clearest way to see how a settlement occupies limited land and still has to function beyond the peak visitor hours."
+    },
+    {
+      "id": "extended-2",
+      "title": "Follow the specific historical evidence for salt",
+      "text": "The UNESCO Hallstatt-Dachstein/Salzkammergut Cultural Landscape includes the salt-related setting, not only the village view. Use a museum or the operator's own account to see how salt work, transport and settlement are connected. Find a period or process you want to understand. How did people reach working areas, move material and maintain supplies at a location with steep approaches? A heritage visit about mining brings different evidence from a photograph of the lake.\n\nVerify current operating dates and access to any salt mine tour, funicular or upper route. Construction, seasonal closures and operator rules can change what is available. Confirm the meeting point and include time for the approach and return before trying to combine it with another booking. If a mine tour is unavailable, the museum or documented interpretation in the village can support a realistic alternative without depending on entering an active or restricted area."
+    },
+    {
+      "id": "extended-3",
+      "title": "Give the cemetery evidence a time and location of its own",
+      "text": "Archaeological work on the Hallstatt cemetery helped give a name to a period of European early Iron Age history. Use reliable museum and research sources to place that association. A burial assemblage can preserve evidence of tools, ornaments and connections across a much wider region, but one find does not establish what everybody in the settlement did. Choose an exhibit where the date and evidence are explained. The detail makes the longer relationship between salt work and communities more tangible.\n\nTreat human remains or burial-related material respectfully. The early cemetery, the cemetery near the parish church and the later charnel house are separate subjects. Check current parish or site guidance if a particular interior or view is part of your visit. The different contexts deserve their own time and interpretation rather than being combined into a single general stop about burial."
+    },
+    {
+      "id": "extended-4",
+      "title": "Read the church and compact lanes from street level",
+      "text": "The public approach to the parish church gives a different outlook than the lower lakeshore. Check visitor hours around worship and account for stairs or uneven surfaces on the return. Take a few minutes to study the way the church, smaller houses and paths fit the hillside. Give each kind of building its own scale. A public point for worship does not use its surroundings in the same way as a private house or a landing. The comparison helps you notice working routes that a distant panorama might hide.\n\nWalk a shorter loop afterwards rather than trying to follow every climb or lane. A quiet moment in a known public space is enough to make the shape of the village clear. Avoid residential passages. A small museum, cafe or viewing place can give time to absorb the site before a train or ferry."
+    },
+    {
+      "id": "extended-5",
+      "title": "Set the Dachstein or another lakeshore trip apart",
+      "text": "A wider Dachstein outing is a regional journey. Verify which cableway, cave, trail or visitor site is relevant to your plan, along with current operations, weather and return. The distances between the village, valley and high ground are real travel distances. Give them a distinct half-day or more instead of adding an upper destination to a short visit built around a mine or ferry. If conditions are not suitable, use a public lower lake approach rather than seeking an unofficial path to a viewpoint.\n\nA brief waterside outing within Hallstatt still gives the mountains their place in the landscape. Use public crossings and a clear turning point. Time outdoors after reading about the salt industry makes it possible to see how transport and history fit the steep terrain without mistaking it for scenery alone."
+    },
+    {
+      "id": "extended-6",
+      "title": "Choose accommodation for the real arrival route",
+      "text": "A village room can make a quieter morning or evening walk possible, but check pedestrian access, parking and the last transfer with luggage. An address elsewhere on the lake is practical for some onward trips and can require a separate early or late connection. Verify the exact door and service you will use. A two-day visit allows a village and museum route and an independent outing into the wider landscape. Save one open stretch for the return to a known view when light and activity change. That second visit can show more of local daily life than another timed stop."
     }
   ],
   "walk": {
@@ -57,6 +87,36 @@
       "section": "walk",
       "label": "What the Hallstatt cemetery added to the story of salt",
       "url": "/hotels/history/hallstatt-iron-age-cemetery/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "UNESCO · Hallstatt-Dachstein cultural landscape",
+      "url": "https://whc.unesco.org/en/list/806/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "UNESCO · Hallstatt-Dachstein cultural landscape",
+      "url": "https://whc.unesco.org/en/list/806/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Natural History Museum Vienna · Research on the Hallstatt cemetery",
+      "url": "https://verlag.nhm-wien.ac.at/buecher/ag_2013_festband_angeli.pdf#page=104"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Natural History Museum Vienna · Research on the Hallstatt cemetery",
+      "url": "https://verlag.nhm-wien.ac.at/buecher/ag_2013_festband_angeli.pdf#page=104"
+    },
+    {
+      "section": "chapter-7",
+      "label": "UNESCO · Hallstatt-Dachstein cultural landscape",
+      "url": "https://whc.unesco.org/en/list/806/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "UNESCO · Hallstatt-Dachstein cultural landscape",
+      "url": "https://whc.unesco.org/en/list/806/"
     }
   ],
   "city": "Hallstatt",
@@ -69,5 +129,18 @@
       "Natural History Museum Vienna · Research on the Hallstatt cemetery",
       "https://verlag.nhm-wien.ac.at/buecher/ag_2013_festband_angeli.pdf#page=104"
     ]
-  ]
+  ],
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-hallstatt.jpg",
+    "w": 1440,
+    "h": 1080,
+    "caption": "Hallstatt village and mountain reflections on the lake",
+    "alt": "Hallstatt village and mountain reflections on the lake",
+    "author": "Gopavasanth",
+    "source": "https://commons.wikimedia.org/wiki/File:Hallstatt_village_and_mountain_reflections_on_Lake_Hallstatt%2C_Austria.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "coverOnly": true
+  }
 }

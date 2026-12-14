@@ -130,5 +130,17 @@
       "https://visitkosice.org/en/vidiet-a-zazit/lower-gate"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-kosice.jpg",
+    "w": 1080,
+    "h": 1440,
+    "caption": "St Elisabeth’s Cathedral in Košice",
+    "alt": "St Elisabeth’s Cathedral in Košice",
+    "author": "Ivan Z.",
+    "source": "https://commons.wikimedia.org/wiki/File:Cathedral_of_St_Elizabeth_Ko%C5%A1ice%2C_Star%C3%A9_Mesto%2C_Slovakia.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "coverOnly": true
+  }
 }

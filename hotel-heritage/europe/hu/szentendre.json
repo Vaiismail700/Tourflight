@@ -126,5 +126,17 @@
       "https://iranyszentendre.hu/en/templomok/preobrazienska-church/"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-szentendre.jpg",
+    "w": 1080,
+    "h": 1440,
+    "caption": "Szentendre’s main square",
+    "alt": "Szentendre’s main square",
+    "author": "Макс Вальтер",
+    "source": "https://commons.wikimedia.org/wiki/File:Szentendre_main_square.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "coverOnly": true
+  }
 }

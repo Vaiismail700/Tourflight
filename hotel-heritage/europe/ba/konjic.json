@@ -135,5 +135,17 @@
       "https://ich.unesco.org/en/RL/konjic-woodcarving-01288"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-konjic.jpg",
+    "w": 1440,
+    "h": 1080,
+    "caption": "Konjic’s Old Bridge",
+    "alt": "Konjic’s Old Bridge",
+    "author": "ArticCynda",
+    "source": "https://commons.wikimedia.org/wiki/File:Konjic_old_bridge.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  }
 }

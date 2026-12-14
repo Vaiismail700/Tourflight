@@ -126,5 +126,17 @@
       "https://visitnitra.eu/en/destinations/nitra-and-surroundings/top-10-in-nitra/nitra-castle/"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-nitra.jpg",
+    "w": 1440,
+    "h": 1091,
+    "caption": "View from Nitra Castle",
+    "alt": "View from Nitra Castle",
+    "author": "Pe-Jo",
+    "source": "https://commons.wikimedia.org/wiki/File:View_from_Nitra_Castle3.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "coverOnly": true
+  }
 }

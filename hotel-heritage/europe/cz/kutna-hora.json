@@ -140,5 +140,17 @@
       "https://vhd.kutnahora.cz/jak-cestovat-po-kutne-hore/"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-kutna-hora.jpg",
+    "w": 1280,
+    "h": 960,
+    "caption": "St Barbara’s Church in Kutná Hora",
+    "alt": "St Barbara’s Church in Kutná Hora",
+    "author": "Colm Rice",
+    "source": "https://commons.wikimedia.org/wiki/File:Church_of_St_Barbara_Kutna_Hora.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "coverOnly": true
+  }
 }

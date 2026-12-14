@@ -126,5 +126,17 @@
       "https://www.veszpreminfo.hu/public/media/content/documents/c7931758b6d46257cadafe2cc4f4ea31db1b9d27.pdf"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-veszprem.jpg",
+    "w": 1440,
+    "h": 958,
+    "caption": "The Castle District in Veszprém",
+    "alt": "The Castle District in Veszprém",
+    "author": "Csendesmark",
+    "source": "https://commons.wikimedia.org/wiki/File:Veszpr%C3%A9m_castle.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  }
 }

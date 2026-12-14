@@ -149,5 +149,17 @@
       "https://whc.unesco.org/en/list/853/"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-pecs.jpg",
+    "w": 1440,
+    "h": 344,
+    "caption": "Széchenyi Square in Pécs",
+    "alt": "Széchenyi Square in Pécs",
+    "author": "Hansencharly",
+    "source": "https://commons.wikimedia.org/wiki/File:Sz%C3%A9chenyi_t%C3%A9r_P%C3%A9cs_2018.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  }
 }

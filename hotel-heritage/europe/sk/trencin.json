@@ -130,5 +130,17 @@
       "https://visit.trencin.sk/en/roman-inscription-on-the-rock/"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-trencin.jpg",
+    "w": 1080,
+    "h": 1440,
+    "caption": "View of Trenčín Castle",
+    "alt": "View of Trenčín Castle",
+    "author": "KormiSK",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Tren%C4%8D%C3%ADn_castle.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  }
 }

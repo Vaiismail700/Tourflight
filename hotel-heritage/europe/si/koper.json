@@ -126,5 +126,17 @@
       "https://visitkoper.si/en/things-to-do/history-culture-en/"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-koper.jpg",
+    "w": 1440,
+    "h": 950,
+    "caption": "View of Koper, Slovenia",
+    "alt": "View of Koper, Slovenia",
+    "author": "TICKoper",
+    "source": "https://commons.wikimedia.org/wiki/File:Koper%2C_mesto.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  }
 }

@@ -131,5 +131,17 @@
       "https://en.chateauversailles.fr/royal-silks-europe/royal-palace-godollo"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-godollo.jpg",
+    "w": 957,
+    "h": 1440,
+    "caption": "The Royal Palace of Gödöllő",
+    "alt": "The Royal Palace of Gödöllő",
+    "author": "VinceB",
+    "source": "https://commons.wikimedia.org/wiki/File:Royal_Palace_of_G%C3%B6d%C3%B6ll%C5%91.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "coverOnly": true
+  }
 }

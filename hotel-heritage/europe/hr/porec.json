@@ -162,5 +162,17 @@
       "Poreč Tourist Board · The main apse and earlier floor mosaic",
       "https://mail.myporec.com/en/discover-porec/euphrasius-basilica/484"
     ]
-  ]
+  ],
+  "photo": {
+    "file": "cover-porec.jpg",
+    "w": 1080,
+    "h": 1440,
+    "caption": "Euphrasian Basilica in Poreč",
+    "alt": "Euphrasian Basilica in Poreč",
+    "author": "Viktar Palstsiuk",
+    "source": "https://commons.wikimedia.org/wiki/File:Euphrasian_Basilica%2C_Pore%C4%8D.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  }
 }

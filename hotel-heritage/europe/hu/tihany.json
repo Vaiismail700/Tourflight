@@ -126,5 +126,17 @@
       "https://tihany.hu/en/sights/tihany-abbey"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-tihany.jpg",
+    "w": 1440,
+    "h": 1080,
+    "caption": "Tihany, Hungary",
+    "alt": "Tihany, Hungary",
+    "author": "Quijo",
+    "source": "https://commons.wikimedia.org/wiki/File:Tihany.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "coverOnly": true
+  }
 }

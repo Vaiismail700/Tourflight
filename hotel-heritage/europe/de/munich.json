@@ -98,5 +98,17 @@
   "stay": {
     "title": "Comparing rates",
     "text": "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use."
+  },
+  "photo": {
+    "file": "cover-munich.jpg",
+    "w": 1440,
+    "h": 994,
+    "caption": "Marienplatz and the New Town Hall in Munich",
+    "alt": "Marienplatz and the New Town Hall in Munich",
+    "author": "Chris 73",
+    "source": "https://commons.wikimedia.org/wiki/File:Neues_Rathaus_und_Marienplatz_M%C3%BCnchen.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "coverOnly": true
   }
 }

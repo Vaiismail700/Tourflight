@@ -130,5 +130,17 @@
       "https://www.slovenia.info/en/places-to-go/regions/thermal-pannonian-slovenia/ptuj"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-ptuj.jpg",
+    "w": 1440,
+    "h": 936,
+    "caption": "Ptuj Castle",
+    "alt": "Ptuj Castle",
+    "author": "focusonmore.com",
+    "source": "https://commons.wikimedia.org/wiki/File:Ptuj_Castle.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "coverOnly": true
+  }
 }

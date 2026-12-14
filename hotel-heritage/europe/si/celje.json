@@ -130,5 +130,17 @@
       "https://www.slovenia.info/en/places-to-go/regions/thermal-pannonian-slovenia/celje"
     ]
   ],
-  "revised": "2026-12-14"
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cover-celje.jpg",
+    "w": 1440,
+    "h": 1080,
+    "caption": "View of Celje, Slovenia",
+    "alt": "View of Celje, Slovenia",
+    "author": "August Dominus",
+    "source": "https://commons.wikimedia.org/wiki/File:Celje.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  }
 }
