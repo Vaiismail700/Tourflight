@@ -596,8 +596,10 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
           return '<a class="region-card '+key+'" href="'+regionPath(key)+'"><strong>'+escape(r.name)+'</strong><span>'+formatNumber(count)+' destinations</span></a>';
         }).join('')+'</div></section>'}));
     }
-    const legacy=/^([a-z]{2})\/(?:([^/]+)\.html)?$/.exec(route);
-    const match=/^([a-z-]+)\/(?:([a-z]{2})\/(?:([^/]+)\.html)?)?$/.exec(route);
+    // Some legacy city names contain literal slashes. Only accept a city
+    // present in the country directory, then encode its full name as one segment.
+    const legacy=/^([a-z]{2})\/(?:(.+)\.html)?$/.exec(route);
+    const match=/^([a-z-]+)\/(?:([a-z]{2})\/(?:(.+)\.html)?)?$/.exec(route);
     const code=(legacy?.[1] || match?.[2])?.toUpperCase();
     const region=legacy?regionByCountry.get(code):match?.[1];
     if (!region || !Object.hasOwn(regions,region) || (code && regionByCountry.get(code)!==region)) return missing();
@@ -613,6 +615,13 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
     const num=Number(u.searchParams.get('page') || 1);
     const group=groups.get(code);
     if (!group || !Number.isSafeInteger(num) || num<1) return missing();
+    function redirectToGuide(target) {
+      const params = new URLSearchParams(u.search);
+      params.delete('page');
+      if (num > 1) params.set('page', String(num));
+      const query = params.toString();
+      return redirect(target + (query ? '?' + query : ''));
+    }
     const country=countries[code];
     const countryUrl=countryPath(region,code);
     crumb.push([regionPath(region),regionName]);
@@ -623,7 +632,7 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
       try {city=decodeURIComponent(rawCity)} catch {return missing();}
       if (!group.has(city)) return missing();
       url=cityPath(region,code,city);
-      if (legacy) return redirect(paged(url,num));
+      if (legacy || u.pathname !== url) return redirectToGuide(url);
       const id=group.get(city);
       const names=await hotelNames(id);
       const guide=guides.get(id);
@@ -652,7 +661,7 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
       index=count>0 && num===1;
     } else {
       url=countryUrl;
-      if (legacy) return redirect(paged(url,num));
+      if (legacy || u.pathname !== url) return redirectToGuide(url);
       title='Hotel destinations in '+country;
       count=group.size;
       const countryGuides=guidesIn(featured,g=>g.code===code);

@@ -462,6 +462,12 @@ http.createServer(async (req, res) => {
     return res.end('Bad request');
   }
 
+  // Resolve old country and city links through the directory before sending a single 301.
+  if (/^\/seo\/hotels\/[a-z]{2}\/(?:.+\.html)?$/.test(u.pathname)) {
+    u.pathname = u.pathname.slice(4);
+    return hotelGuides(u,res,hotelDataDir,hotelNames,hotelListingIds);
+  }
+
   const legacyGuidePath = u.pathname.startsWith('/seo/hotels/') || u.pathname === '/seo/hotels' ||
     u.pathname.startsWith('/seo/flights/') || u.pathname === '/seo/flights';
   if (u.pathname === '/index.html' || u.pathname === '/hotels' || u.pathname === '/flights' ||
