@@ -21,21 +21,53 @@ const hotelDataDir = path.join(__dirname, 'hotel-data');
 const {gunzip} = require('zlib');
 const unzipData = require('util').promisify(gunzip);
 const hotelShards = new Map();
+const hotelShardPending = new Map();
 const hotelShardCount = 32;
-async function readHotelShard(shard) {
-  const bytes = await fs.promises.readFile(path.join(hotelDataDir, shard + '.json.gz'));
-  return JSON.parse(await unzipData(bytes));
+const hotelShardCacheLimit = 3;
+// Keep decompression and JSON parsing bounded when crawlers hit many cities at once.
+const hotelShardReadLimit = 2;
+let hotelShardActive = 0;
+const hotelShardQueue = [];
+function pumpHotelShardReads() {
+  while (hotelShardActive < hotelShardReadLimit && hotelShardQueue.length) {
+    const {shard, resolve, reject} = hotelShardQueue.shift();
+    hotelShardActive++;
+    (async () => {
+      const bytes = await fs.promises.readFile(path.join(hotelDataDir, shard + '.json.gz'));
+      const data = JSON.parse(await unzipData(bytes));
+      if (!data || typeof data !== 'object' || Array.isArray(data)) throw new Error('Invalid hotel shard '+shard);
+      return data;
+    })().then(resolve, reject).finally(() => {
+      hotelShardActive--;
+      pumpHotelShardReads();
+    });
+  }
+}
+function readHotelShard(shard) {
+  if (hotelShards.has(shard)) {
+    const data = hotelShards.get(shard);
+    hotelShards.delete(shard);
+    hotelShards.set(shard, data);
+    return Promise.resolve(data);
+  }
+  if (hotelShardPending.has(shard)) return hotelShardPending.get(shard);
+  const pending = new Promise((resolve,reject) => {
+    hotelShardQueue.push({shard,resolve,reject});
+    pumpHotelShardReads();
+  }).then(data => {
+    hotelShards.set(shard,data);
+    while (hotelShards.size > hotelShardCacheLimit) hotelShards.delete(hotelShards.keys().next().value);
+    return data;
+  }).finally(() => hotelShardPending.delete(shard));
+  hotelShardPending.set(shard,pending);
+  return pending;
 }
 
 async function hotelNames(id) {
   const shard = Number(id) % hotelShardCount;
-  if (!hotelShards.has(shard)) {
-    if (hotelShards.size >= 3) hotelShards.delete(hotelShards.keys().next().value);
-    const pending = readHotelShard(shard);
-    hotelShards.set(shard, pending);
-    pending.catch(() => { if(hotelShards.get(shard)===pending) hotelShards.delete(shard); });
-  }
-  return (await hotelShards.get(shard))[id] ?? [];
+  const names = (await readHotelShard(shard))[id] ?? [];
+  if (!Array.isArray(names)) throw new Error('Invalid hotel listing for city '+id);
+  return names;
 }
 
 let listingIds;
@@ -444,7 +476,7 @@ function bookingRedirect(req, res, url) {
   return res.end();
 }
 
-http.createServer(async (req, res) => {
+async function handleRequest(req, res) {
   res.setHeader('X-Content-Type-Options', 'nosniff');
   res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
   setCors(req, res);
@@ -650,15 +682,31 @@ http.createServer(async (req, res) => {
     return res.end('Forbidden');
   }
 
-  fs.readFile(f, (e, d) => {
-    if (e) {
+  let d;
+  try {
+    d = await fs.promises.readFile(f);
+  } catch (e) {
+    if (['ENOENT','ENOTDIR','EISDIR'].includes(e.code)) {
       res.writeHead(404);
       return res.end('Not found');
     }
-    res.writeHead(200, {
-      'Content-Type': MIME[path.extname(f)] || 'application/octet-stream'
-    });
-    res.end(flightArticle.test(u.pathname) ? hotelGuides.flightExtras(d.toString('utf8'),u.pathname) : d);
+    throw e;
+  }
+  const body = flightArticle.test(u.pathname) ? hotelGuides.flightExtras(d.toString('utf8'),u.pathname) : d;
+  res.writeHead(200, {'Content-Type': MIME[path.extname(f)] || 'application/octet-stream'});
+  res.end(body);
+}
+http.createServer((req,res) => {
+  handleRequest(req,res).catch(error => {
+    let pathname = '/';
+    try { pathname = new URL(req.url, 'http://localhost').pathname; } catch {}
+    console.error('Request failed', JSON.stringify({path:pathname, code:error.code || '', message:error.message}));
+    if (res.headersSent) {
+      if (!res.writableEnded) res.destroy();
+      return;
+    }
+    res.writeHead(503, {'Content-Type':'text/plain; charset=utf-8','Cache-Control':'no-store','Retry-After':'60'});
+    res.end('Service temporarily unavailable');
   });
 }).listen(PORT, '0.0.0.0', () => {
   console.log('Tourflight running on port ' + PORT);

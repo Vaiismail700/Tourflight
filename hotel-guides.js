@@ -630,6 +630,12 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
     if (rawCity) {
       let city;
       try {city=decodeURIComponent(rawCity)} catch {return missing();}
+      // Exported and legacy links sometimes contain encoded wrapping line breaks.
+      // Only normalize if the exact cleaned name exists in this country's catalogue.
+      if (!group.has(city) && /[\r\n]/.test(city)) {
+        const cleaned = city.replace(/[\r\n]+/g,'').replace(/ {2,}/g,' ').trim();
+        if (group.has(cleaned)) city=cleaned;
+      }
       if (!group.has(city)) return missing();
       url=cityPath(region,code,city);
       if (legacy || u.pathname !== url) return redirectToGuide(url);
@@ -682,7 +688,13 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
       content:content+menu(items)+pagination(url,num,pages)+directoryEnd+afterDirectory+
         (rawCity && !articleGuide ? articleEngagement(null,canonical,language.en,url,title) : '')}));
   } catch (error) {
-    console.error('Hotel directory page failed',error.message);
+    console.error('Hotel directory page failed',JSON.stringify({path:u.pathname,code:error.code || '',message:error.message}));
+    if (res.headersSent) {
+      if (!res.writableEnded) res.destroy();
+      return;
+    }
+    res.setHeader('Cache-Control','no-store');
+    res.setHeader('Retry-After','60');
     send(503,'Directory temporarily unavailable','text/plain');
   }
 };
