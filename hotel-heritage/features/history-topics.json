@@ -14540,5 +14540,315 @@
         ]
       }
     }
+  },
+  "bagerhat-mosque-city": {
+    "parent": "/hotels/asia/bd/Khulna.html",
+    "photo": {
+      "file": "history-khulna-3.jpg",
+      "w": 960,
+      "h": 503,
+      "author": "Saifur rahman 83",
+      "source": "https://commons.wikimedia.org/wiki/File:Sixty_domed_mosque_of_khan_jahan_ali.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "The Sixty Dome Mosque in Bagerhat",
+      "caption": "The Sixty Dome Mosque in Bagerhat",
+      "coverOnly": true
+    },
+    "sources": [
+      [
+        "UNESCO World Heritage Centre — Historic Mosque City of Bagerhat",
+        "https://whc.unesco.org/en/list/321/"
+      ],
+      [
+        "UNESCO — Conservation and architectural documentation",
+        "https://whc.unesco.org/document/162466"
+      ],
+      [
+        "Bangladesh Tourism Board — Shat Gambuj Mosque",
+        "https://www.gis.beautifulbangladesh.gov.bd/spot/shat-gambuj-mosque"
+      ]
+    ],
+    "editions": {
+      "en": {
+        "heading": "Historic Mosque City of Bagerhat",
+        "historyTitle": "Khan Jahan Ali’s legacy in the Bengal delta",
+        "seoTitle": "Bagerhat Mosque City: History, Architecture & Travel Guide | Tourflight",
+        "summary": "Discover the historic mosques of Bagerhat, the legacy of Khan Jahan Ali, the Sixty Dome Mosque and practical advice for visiting this UNESCO World Heritage site.",
+        "aliases": [
+          "Bagerhat",
+          "Sixty Dome Mosque",
+          "Shat Gombuj Masjid",
+          "Khan Jahan Ali",
+          "Khalifatabad"
+        ],
+        "history": [
+          "At Bagerhat, the land is as much a part of the story as the monuments. Brick buildings rise from a low-lying landscape where water, trees and cultivated ground surround settlements. Unlike a museum arranged in a single building, this heritage destination invites visitors to consider how a community once organized its streets, worship, water supply and public life. The famous Sixty Dome Mosque is an excellent place to begin, but it is only one element of a much wider historic landscape.",
+          "The Historic Mosque City of Bagerhat became a UNESCO World Heritage site in 1985. Its significance lies in the surviving evidence of a fifteenth-century Muslim settlement in southwestern Bengal. A visit rewards slow observation: look at the curvature of a roof, the thickness of a wall and the relationship of each building to its surroundings rather than simply collecting photographs of domes. The result is a richer understanding of regional architecture and the people who built it."
+        ],
+        "chapters": [
+          {
+            "id": "khalifatabad",
+            "title": "Khalifatabad and the origins of the historic settlement",
+            "text": "The settlement is associated with Khan Jahan Ali, a respected historical and religious figure whose name remains closely connected with the region. Historical accounts identify the former town as Khalifatabad. Its development took place during the Bengal Sultanate, when communities and regional centers were reshaping the political and cultural geography of the delta. What survives today is not a complete reconstruction of that town; it is an important collection of architectural remains that helps us imagine the scale and ambition of its builders.",
+            "more": [
+              "The later importance of Bagerhat should not obscure the challenges faced by early settlers. A low delta does not offer the same conditions as a town built on a rocky hill. Drainage, access to water, maintenance of roads and the availability of building material all influence daily life. Think of a mosque as a place that served a community within that environment, not an isolated monument. Historic ponds and other landscape features help make the connection visible. It is useful to keep the documented history distinct from local traditions about the town’s founder, while recognizing that both shape the way people understand the place today."
+            ],
+            "photo": {
+              "file": "history-khulna-1.jpg",
+              "w": 887,
+              "h": 820,
+              "author": "TanvirSdq",
+              "source": "https://commons.wikimedia.org/wiki/File:Rupsha_River_view_from_Khan_Jahan_Ali_Bridge_Khulna_20240208_115417.jpg",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+              "alt": "The Rupsha River viewed from Khan Jahan Ali Bridge, Khulna",
+              "caption": "The Rupsha River viewed from Khan Jahan Ali Bridge, Khulna",
+              "context": true
+            }
+          },
+          {
+            "id": "sixty-dome-mosque",
+            "title": "Inside the architecture of the Sixty Dome Mosque",
+            "text": "Known in Bengali as Shat Gombuj Masjid, the Sixty Dome Mosque is the most recognizable building in the historic city. Seen from a distance, its long exterior has an almost horizontal character. Corner towers and rows of arched openings interrupt the brick walls; the roof profile is best appreciated from an unobstructed viewpoint. Its size can surprise travelers who expect a small village mosque.",
+            "more": [
+              "The familiar English name is not a literal guide to counting the roof units. Architectural documentation describes a roof supported by sixty stone columns and a composition that includes numerous rounded domes together with distinctive Bengali roof forms. Seven roof sections along the central aisle have the curved character of the chauchala tradition. This adaptation is a striking feature of the design: a large congregational space could incorporate a roof form associated with local construction.",
+              "Inside, subject to access and worship restrictions, notice how the supports divide the prayer hall into repeating spaces. A building that appears massive from outside feels quite different when experienced along its interior lines. The perspective changes as you look from one aisle into another. The best way to appreciate the structure is to compare the outside proportions with these interior divisions without obstructing people who have come to pray."
+            ],
+            "photo": {
+              "file": "history-khulna-3.jpg",
+              "w": 960,
+              "h": 503,
+              "author": "Saifur rahman 83",
+              "source": "https://commons.wikimedia.org/wiki/File:Sixty_domed_mosque_of_khan_jahan_ali.jpg",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+              "alt": "The Sixty Dome Mosque in Bagerhat",
+              "caption": "The Sixty Dome Mosque in Bagerhat"
+            }
+          },
+          {
+            "id": "brick-craft",
+            "title": "Brick construction and the meaning of regional style",
+            "text": "In this part of Bengal, baked clay is a natural starting point for discussing architectural material. Builders could work with a familiar local resource while creating substantial religious buildings. A brick wall becomes more than a plain surface when openings, projections and recesses are carefully combined. At Bagerhat, some of the most memorable features are geometric rather than lavishly figurative: the repetition of arches, the distinct lines of towers and the rhythm of the roof.",
+            "more": [
+              "Look closely from a permitted distance at the masonry. Differences in color are not automatically evidence of different centuries; repairs, exposure and variations in material can all affect what a traveler sees. Conservation also changes a building’s appearance as vulnerable areas are stabilized. Avoid making definitive claims about which bricks are original based solely on a photograph. An official interpretation or archaeological account provides a better foundation for such judgments.",
+              "This is also a landscape where weather matters. Seasonal moisture, vegetation and the gradual effects of salts can create serious conservation challenges for masonry. Resisting the temptation to touch delicate surfaces or climb a historic wall is a simple way for visitors to help preserve the character of the site."
+            ]
+          },
+          {
+            "id": "mosques-and-shrine",
+            "title": "Beyond the main mosque: the shrine and smaller monuments",
+            "text": "Set aside time for Khan Jahan Ali’s tomb complex. It remains a place of religious significance, and that continuing relationship with the community is an important part of its identity. The experience is different from viewing an archaeological ruin: visitors may encounter people engaged in prayer or devotion. Follow instructions on entering the premises, dress respectfully and ask before photographing people.",
+            "more": [
+              "The Nine Dome Mosque offers a useful second perspective. Its compact form invites comparison with the long, expansive plan of the Sixty Dome Mosque. Exploring more than one building helps a visitor recognize which architectural features are shared and which are particular to a structure. Other historic mosques survive within the wider area; their inclusion in a route should depend on current accessibility and travel time rather than on the urge to see every monument in one afternoon.",
+              "Water bodies close to the buildings merit attention as well. Their relationship with settlement and public space is one reason to leave time for the grounds. Where religious activity, maintenance work or private property limits access, observe from a public route instead of trying to enter. A guide familiar with the locality can help identify monuments that are open for visits."
+            ]
+          },
+          {
+            "id": "conservation",
+            "title": "Why the UNESCO designation matters",
+            "text": "World Heritage recognition draws attention to a group of monuments and their historic setting rather than merely celebrating one impressive building. UNESCO’s documentation helps visitors understand Bagerhat as evidence of settlement planning and architectural development in the delta. The designation does not mean every structure has survived unchanged, nor does it turn an active religious site into an unrestricted attraction.",
+            "more": [
+              "Protecting Bagerhat involves balancing conservation with the needs of a community that continues to live nearby. The surrounding environment, movement of visitors and maintenance of brick buildings all deserve consideration. A thoughtful traveler can contribute by using designated paths, carrying away litter and avoiding behavior that interferes with local worship. Historic architecture becomes meaningful when its setting and living traditions are respected together."
+            ]
+          }
+        ],
+        "walk": {
+          "title": "A practical route through Bagerhat",
+          "text": "Start with the Sixty Dome Mosque and its grounds, then allow time for the museum if it is open. Continue to the tomb complex and the Nine Dome Mosque, confirming access locally. Do not rush between the sites simply to complete a checklist. A morning visit may be more comfortable in warm weather, but schedule around prayers and local opening arrangements. Bring water, choose modest clothing, and carry an umbrella or sun protection according to the season. Confirm opening hours, museum fees and transport arrangements before departure; none are implied to be fixed here."
+        },
+        "stay": {
+          "title": "Where to stay when exploring Bagerhat",
+          "text": "Khulna can be a practical base for visitors combining Bagerhat with southwestern Bangladesh. Compare accommodation by its transport connections and the availability of a return journey rather than by distance alone. If you prefer to stay closer to the monuments, check the precise address and current guest facilities with the property. Give the historic city its own day instead of treating it as a quick stop on a complicated itinerary."
+        },
+        "explore": [
+          [
+            "Main monument",
+            "Sixty Dome Mosque and museum, when open"
+          ],
+          [
+            "Historic city",
+            "Khan Jahan Ali tomb complex and Nine Dome Mosque"
+          ],
+          [
+            "Regional base",
+            "Khulna and the Rupsha riverfront"
+          ]
+        ],
+        "caption": "The Sixty Dome Mosque in Bagerhat",
+        "revised": "2026-12-16",
+        "editorialLinks": [
+          {
+            "section": "stay",
+            "url": "/hotels/asia/bd/Khulna.html",
+            "label": "Explore the Khulna heritage and hotel guide"
+          },
+          {
+            "section": "chapter-4",
+            "url": "/hotels/history/mahasthangarh-ancient-city/",
+            "label": "Read about the ancient city of Mahasthangarh"
+          }
+        ]
+      }
+    }
+  },
+  "mahasthangarh-ancient-city": {
+    "parent": "/hotels/asia/bd/Bogura.html",
+    "photo": {
+      "file": "history-bogura-1.jpg",
+      "w": 960,
+      "h": 720,
+      "author": "Zaheed Sarwer Khan",
+      "source": "https://commons.wikimedia.org/wiki/File:Walls_of_Mahasthangarh.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "The surviving fortifications of Mahasthangarh",
+      "alt": "The surviving fortifications of Mahasthangarh",
+      "coverOnly": true
+    },
+    "sources": [
+      [
+        "Banglapedia — Mahasthan",
+        "https://en.banglapedia.org/index.php/Mahasthan"
+      ],
+      [
+        "Banglapedia — Mahasthan Brahmi inscription",
+        "https://en.banglapedia.org/index.php/Mahasthan_Brahmi_Inscription"
+      ],
+      [
+        "UNESCO Tentative List — Cultural Landscape of Mahasthan and Karatoya River",
+        "https://whc.unesco.org/en/tentativelists/6671/"
+      ],
+      [
+        "Archaeological Survey — Excavation and exploration, 1969–70",
+        "https://ignca.gov.in/Asi_data/69947.pdf#page=22"
+      ]
+    ],
+    "editions": {
+      "en": {
+        "heading": "Mahasthangarh: The Ancient City of Pundranagara",
+        "historyTitle": "A fortified settlement, the Karatoya River and the archaeology of northern Bengal",
+        "seoTitle": "Mahasthangarh, Bogura: Ancient History & Travel Guide | Tourflight",
+        "summary": "Explore the ancient fortified city of Mahasthangarh near Bogura, the Karatoya River, its Brahmi inscription, Gokul Medh and tips for a respectful archaeological visit.",
+        "aliases": [
+          "Mahasthangarh",
+          "Mahasthan",
+          "Pundranagara",
+          "Bogura",
+          "Bogra",
+          "Karatoya",
+          "Gokul Medh"
+        ],
+        "history": [
+          "The first thing to understand about Mahasthangarh is that its history extends beyond the walls. The fortified area near Bogura in northern Bangladesh forms the center of a much broader archaeological landscape. Fields, villages, a river corridor and ancient mounds surround the enclosure. Seen together, they reveal the importance of a settlement that grew through successive periods of political, commercial and religious change.",
+          "Mahasthangarh is widely identified with ancient Pundranagara. Its remains are among the most important sources for understanding urban life in early Bengal. Visitors will not find an entirely reconstructed ancient city or a single moment preserved in time. Instead, they encounter fragments: high ground, brickwork, objects recovered through excavation and sites that invite careful interpretation. This guide explains how those pieces fit together and suggests a way to explore them without confusing archaeological evidence with local legends."
+        ],
+        "chapters": [
+          {
+            "id": "ancient-pundranagara",
+            "title": "What we know about early Pundranagara",
+            "text": "Long before the modern city of Bogura developed, northern Bengal was connected to extensive networks of settlement and exchange. Mahasthangarh’s location offered access to the surrounding plains and waterways. A settlement in such a position could support activities beyond farming, including trade, administration and crafts. The concentration of archaeological material around the site indicates that people repeatedly occupied and adapted this landscape.",
+            "more": [
+              "A particularly valuable discovery is a small inscription written in Brahmi script. Scholars generally associate it with the early historic period, around the third century BCE. Its text concerns relief for a community in difficulty and refers to an administrative official at a place identified with Pundranagara. Rather than being a grand royal celebration, this fragment is significant because it offers a glimpse of practical administration. The surviving wording does not tell us every detail of the emergency or identify all the people involved.",
+              "For a reader unfamiliar with South Asian chronology, this is a useful anchor: written evidence connects the place to an early phase of urban history. Later layers of occupation show that the settlement’s importance did not end with a single dynasty. Archaeologists need to distinguish the date of an object, the layer in which it was found, and the date of a wall standing nearby. Those are related questions, but they are not interchangeable."
+            ]
+          },
+          {
+            "id": "citadel-and-river",
+            "title": "Reading the citadel walls and the Karatoya landscape",
+            "text": "Approaching the fortified enclosure, the difference in elevation is one of the first things to notice. The broad raised area is bounded by the remains of ramparts, and the Karatoya flows along its eastern side. Archaeological surveys also describe traces of a surrounding moat. Together, these features suggest a settlement whose builders used both constructed boundaries and the natural landscape in shaping its defenses.",
+            "more": [
+              "Do not assume that all the masonry visible from the path belongs to the earliest phase of the city. Large settlements often reuse materials and rebuild boundaries as their needs change. Excavations at Mahasthangarh have uncovered evidence of successive building periods, including work on the defensive structures. A visitor can learn more by comparing the form of a rampart with the explanatory material than by trying to date the bricks individually.",
+              "Pause at an authorized viewpoint and consider what the enclosure would have meant for everyday movement. A town with boundaries has entrances, routes between buildings and relationships with the areas beyond its walls. Not every street or building survives, but studying the terrain helps explain how urban space may have been organized. The river is especially important in this interpretation because it connects the ancient settlement with the wider regional environment."
+            ],
+            "photo": {
+              "file": "history-bogura-1.jpg",
+              "w": 960,
+              "h": 720,
+              "author": "Zaheed Sarwer Khan",
+              "source": "https://commons.wikimedia.org/wiki/File:Walls_of_Mahasthangarh.jpg",
+              "license": "CC BY 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+              "caption": "The surviving fortifications of Mahasthangarh",
+              "alt": "The surviving fortifications of Mahasthangarh"
+            }
+          },
+          {
+            "id": "archaeology-and-objects",
+            "title": "What archaeological discoveries can tell us",
+            "text": "An archaeological site is not simply a collection of spectacular ruins. Pottery, small objects, inscriptions and the remains of foundations can provide evidence that is less visible to a casual visitor but equally valuable to researchers. Finds are useful when their location and archaeological context have been carefully recorded. A broken vessel can help establish patterns of everyday activity, and a series of finds can reveal changes in occupation over a long period.",
+            "more": [
+              "The local museum, where accessible, is therefore worth more than a hurried look. Read the labels and pay attention to the findspot and period assigned to each object. A displayed artifact is not an illustration of every part of the ancient city; it has its own context. Museums also help travelers distinguish the artistic traditions of northern Bengal from broader styles found across the subcontinent.",
+              "Architectural remains themselves tell a different kind of story. Foundations can reveal the footprint of a structure even if its upper walls have disappeared. The fact that several interpretations may exist is not a weakness of archaeology; it reflects the need to evaluate physical evidence carefully. Respecting those limits makes a historical visit more rewarding than repeating confident but unsupported stories."
+            ]
+          },
+          {
+            "id": "gokul-medh",
+            "title": "Gokul Medh and the boundary between heritage and folklore",
+            "text": "Gokul Medh, in the surrounding archaeological landscape, is a distinctive brick mound with an impressive structured base. It is also widely known through the story of Behula and Lakhindar, figures in a celebrated Bengali narrative tradition. Local names associated with that story are part of the site’s cultural identity, and visitors may hear different versions depending on whom they speak with.",
+            "more": [
+              "It is important to separate the archaeological monument from the literal events of the legend. A traditional association does not establish that the surviving structure was the actual residence of legendary characters. Archaeological interpretation instead examines construction, orientation, associated finds and the sequence of occupation. Both forms of knowledge are worth discussing, provided they are identified accurately.",
+              "From permitted paths, look at how the surviving brick compartments and raised platform shape the mound. The absence of a complete building at its summit is a reminder that the present-day form is only part of the original architectural story. This makes Gokul Medh a valuable contrast with the large fortified area at Mahasthan: one visit introduces the wider townscape, while the other encourages attention to the structure of an individual monument."
+            ],
+            "photo": {
+              "file": "history-bogura-2.jpg",
+              "w": 960,
+              "h": 640,
+              "author": "Mahinur11",
+              "source": "https://commons.wikimedia.org/wiki/File:House_of_behula.jpg",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+              "caption": "The brick-built archaeological mound at Gokul Medh",
+              "alt": "The brick-built archaeological mound at Gokul Medh"
+            }
+          },
+          {
+            "id": "living-landscape",
+            "title": "A living cultural landscape and its heritage status",
+            "text": "Mahasthan also includes a shrine connected with Shah Sultan Mahisawar and later religious structures in the vicinity of the ancient enclosure. This illustrates how a place can acquire new meanings over centuries. Visitors should treat active places of worship differently from excavated ruins, observe local customs and avoid photographing worshippers without permission.",
+            "more": [
+              "The Cultural Landscape of Mahasthan and Karatoya River appears on Bangladesh’s UNESCO Tentative List. This status is not the same as inscription as a World Heritage property. The distinction matters when planning heritage journeys: the site is archaeologically significant in its own right, regardless of whether a future nomination proceeds. Conservation protects the landscape as a whole, including its setting, not simply the most imposing remains."
+            ]
+          }
+        ],
+        "walk": {
+          "title": "How to explore Mahasthangarh responsibly",
+          "text": "Begin at the designated entrance to the citadel and visit the museum when open. Walk along permitted routes to observe the walls and historic terrain, then consider Gokul Medh as a separate stop. Ask locally about the condition of paths and access to the river viewpoints. Avoid climbing unstable brickwork or removing fragments, even if they appear loose. Wear comfortable shoes and allow more time in hot or wet weather. Confirm current museum hours, admission arrangements and local transport before leaving Bogura."
+        },
+        "stay": {
+          "title": "Where to base your visit in northern Bangladesh",
+          "text": "Bogura is a useful base for reaching the archaeological landscape and arranging a return journey. Check the actual location of your accommodation and discuss local transport in advance, especially if you want to visit several sites on one day. A separate excursion to Paharpur in Naogaon District may interest travelers learning about Buddhist monastic architecture, but allow adequate travel time rather than assuming it is next to the citadel."
+        },
+        "explore": [
+          [
+            "Mahasthan",
+            "Fortified enclosure, museum and Karatoya landscape"
+          ],
+          [
+            "Gokul",
+            "Gokul Medh archaeological mound"
+          ],
+          [
+            "Bogura",
+            "Town accommodation and local transport"
+          ]
+        ],
+        "caption": "The surviving fortifications of Mahasthangarh",
+        "revised": "2026-12-16",
+        "editorialLinks": [
+          {
+            "section": "stay",
+            "url": "/hotels/asia/bd/Bogura.html",
+            "label": "Continue with Tourflight’s Bogura heritage and hotel guide"
+          },
+          {
+            "section": "chapter-4",
+            "url": "/hotels/history/bagerhat-mosque-city/",
+            "label": "Explore the historic mosque city of Bagerhat"
+          }
+        ]
+      }
+    }
   }
 }
