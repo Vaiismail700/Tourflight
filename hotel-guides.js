@@ -48,6 +48,19 @@ async function readGuides(groups) {
       });
       for (const file of files.filter(file=>file.endsWith('.json'))) {
         const guide = JSON.parse(await fs.readFile(path.join(folder,file),'utf8'));
+        // Two older references pointed to a different photograph on disk.
+        for(const chapter of guide.chapters || []){
+          const photo=chapter.photo;
+          if(photo?.file==='history-dubai-2.jpg' && photo.source?.endsWith('/File:Bastakia_Windtower.JPG')){
+            const match=historyTopics['dubai-creek']?.editions?.en?.chapters?.find(c=>c.photo?.source===photo.source);
+            if(match) chapter.photo={...match.photo,caption:photo.caption,alt:photo.alt};
+          }
+          if(photo?.file==='history-dhaka-1.jpg' && photo.alt==='Lalbagh Fort'){
+            // The local file shows the river. Keep the fort as a credited reference.
+            chapter.referencePhoto=photo;
+            delete chapter.photo;
+          }
+        }
         if (!group.has(guide.city)) throw new Error('Unknown city in guide '+code+'/'+file);
         if (guides.has(group.get(guide.city))) throw new Error('Duplicate guide for '+guide.city);
         guides.set(group.get(guide.city), {...guide, code, region});
@@ -66,7 +79,7 @@ function localizeChapters(chapters,baseChapters,cover,coverCaption) {
     const source=chapter.id ? baseChapters.find(item=>item.id===chapter.id) :
       (chapters.length===baseChapters.length ? baseChapters[index] : null);
     const photo=source?.photo;
-    return {...chapter,photo:localizePhoto(photo,chapter.caption ||
+    return {...chapter,referencePhoto:source?.referencePhoto,photo:localizePhoto(photo,chapter.caption ||
       (photo && photo.file===cover?.file ? coverCaption : null))};
   });
 }
@@ -137,7 +150,7 @@ async function readLocalizations(featured) {
       if (!Object.hasOwn(language,locale)) throw new Error('Unknown topic language: '+locale);
       const url=locale==='en'?original:languagePath(locale)+slug+'/';
       if (topicsByPath.has(url) || byPath.has(url)) throw new Error('Duplicate topic URL: '+url);
-      const guide={...article,code:parent.code || 'RU',region:parent.region || 'europe',
+      const guide={...article,parentGuide:topic.parent,parentArticle:parent,code:parent.code || 'RU',region:parent.region || 'europe',
         sources:topic.sources,photo:localizePhoto(inheritedPhoto,article.caption),
         chapters:locale==='en'?article.chapters:
           localizeChapters(article.chapters,topic.editions.en.chapters,inheritedPhoto,article.caption)};
@@ -280,7 +293,7 @@ function photograph(photo,labels,lazy=false,context=false) {
     ' · '+escape(labels.converted)+'</figcaption></figure>';
 }
 
-function readingLinks(guide, section, locale, localized) {
+function readingLinks(guide, section, locale, localized, cited) {
   const links=(guide.editorialLinks || []).filter(item=>item.section===section);
   if (!links.length) return '';
   return links.map(({label,url})=>{
@@ -292,6 +305,8 @@ function readingLinks(guide, section, locale, localized) {
     } else if (!url.startsWith('https://')) {
       return '';
     }
+    if(cited.has(target)) return '';
+    cited.add(target);
     return ' <span class="context-link">'+link(target,label)+note+'.</span>';
   }).join('');
 }
@@ -309,17 +324,18 @@ function articleNavigation(guide,labels,walkTitle,stayTitle) {
     '<ul class="guide-destinations">'+parts.map(([id,title])=>'<li>'+link('#'+id,title)+'</li>').join('')+'</ul></nav>';
 }
 
-function continueReading(guide,locale,localized) {
+function continueReading(guide,locale,localized,cited) {
   const labels=language[locale];
   const entries=(guide.editorialLinks || []).filter(item=>item.url.startsWith(root));
   if (!entries.length) return '';
   const links=new Map();
   for (const {url,label} of entries) {
     const target=localized?.byOriginal.get(url)?.get(locale) || url;
-    if (!links.has(target)) links.set(target,{
+    if (!cited.has(target) && !links.has(target)) links.set(target,{
       label, note:locale!=='en' && target===url?' <span class="link-language" lang="en">(English)</span>':''
     });
   }
+  if(!links.size) return '';
   return '<nav class="continue-reading" aria-labelledby="continue-heading"><h2 id="continue-heading">'+
     escape(labels.continueReading)+'</h2><ul>'+[...links].map(([url,{label,note}])=>'<li>'+
     link(url,label)+note+'</li>').join('')+'</ul></nav>';
@@ -370,6 +386,39 @@ function articleEngagement(guide, url, labels, metricsPath=url, heading) {
     '</div><p class="reaction-note" hidden>'+escape(labels.reactionNote)+'</p></div></section>';
 }
 
+// Exact legacy filler only. Never discard new or edited guidance by word count.
+const stockAdvice = new Set([
+  "Allow separate time for interiors and outdoor approaches.",
+  "Allow separate time for the archaeological, waterfront and civic parts of your route.",
+  "Check current access and allow separate time for indoor stops and the walk between them.",
+  "Check current access and keep time for an unhurried walk before or after your interior visit.",
+  "Check current visitor access and the specific route from your hotel before setting out.",
+  "Check interior access with the operator and leave time for the outdoor route between stops.",
+  "Check the exact address, check-in time and cancellation terms before booking.",
+  "Check the venue’s current visitor information and map your route from the chosen accommodation.",
+  "Choose a base around your first visit and check travel time to landmarks outside the main town.",
+  "Choose a hotel with easy access to your first visit.",
+  "Choose accommodation around the first neighbourhood and museum visits you plan.",
+  "Choose accommodation around the journeys you plan to make from the town.",
+  "Choose the places that represent the periods you want to explore, and check access with the specific venue.",
+  "Compare the same dates and room type. Check the final total, cancellation deadline and any fees for the services you will use.",
+  "Confirm current visitor access and map the journey from your accommodation to the stops in this guide.",
+  "Give early archaeological sites and later working districts separate time. Check the admission schedule for each museum.",
+  "Give the principal indoor stop its own time and check the operator’s visitor information before setting out.",
+  "Plan by period and location. Allow separate time for landmarks outside the central streets.",
+  "Use a hotel in town if you plan to visit several sites. Check the distance to your first stop and allow extra travel time for places outside the city.",
+  "Use the hotel directory to choose a base near the visits you have planned.",
+  "এক সফরে কয়েকটি জায়গা দেখতে চাইলে মূল শহরে হোটেল খুঁজুন। প্রথম গন্তব্যের দূরত্ব এবং শহরের বাইরের জায়গায় যাতায়াতের সময় মিলিয়ে নিন।",
+  "এক সময়ের স্থাপনা দেখার পাশাপাশি অন্য সময়ের জাদুঘর বা ঘাটের জন্য সময় রাখুন।",
+  "কোন সময়ের ইতিহাস আগে দেখতে চান, সে অনুযায়ী যাত্রাপথ বেছে নিন। আলাদা জায়গায় গেলে যাতায়াতের সময়ও ধরুন।",
+  "প্রথম গন্তব্য ও পরের যাত্রার পথ মিলিয়ে হোটেলের অবস্থান দেখুন।",
+  "প্রথম গন্তব্য ও যাতায়াতের সময় মিলিয়ে থাকার জায়গা ঠিক করুন।",
+  "প্রথম গন্তব্য ও শহরের বাইরের দর্শনীয় স্থানে যাওয়ার সময় মিলিয়ে থাকার জায়গা ঠিক করুন।",
+  "প্রথম সফরের যাতায়াত মিলিয়ে জায়গা বেছে নিন।",
+  "প্রাচীন স্থাপনা ও পরের শিল্পাঞ্চলের জন্য সময় আলাদা করুন। জাদুঘরের বর্তমান সময়সূচি আগে মিলিয়ে নিন।",
+  "যে পাড়া থেকে প্রথম সফর শুরু করবেন, তার সঙ্গে হোটেলের যাতায়াত মিলিয়ে নিন।",
+  "সময়কাল ধরে জায়গাগুলো বেছে নিন। একই দিনে সব দেখতে না চাইলে সবচেয়ে আগ্রহের অংশ দিয়ে শুরু করুন।"
+]);
 function heritage(guide, url, names, searchLink, locale='en', localized=null, metricsPath=url) {
   const labels=language[locale];
   const listed = new Set(names);
@@ -391,44 +440,91 @@ function heritage(guide, url, names, searchLink, locale='en', localized=null, me
       '</summary><ul class="sources">'+hotel.sources.map(([name,url])=>'<li>'+link(url,name)+'</li>').join('')+
       '</ul></details>':'')+'</div>';
   }).join('');
-  const walkTitle = guide.walk?.title || labels.see;
-  const contextual = section=>readingLinks(guide,section,locale,localized);
-  const walkText = guide.walk ? '<p>'+escape(guide.walk.text)+contextual('walk')+'</p>' :
+  const cityLabel=guide.heading || guide.city || guide.historyTitle;
+  const stockWalk=stockAdvice.has(guide.walk?.text?.trim());
+  const stockStay=stockAdvice.has(guide.stay?.text?.trim());
+  const parent=guide.parentGuide && (localized?.byOriginal.get(guide.parentGuide)?.get(locale) || guide.parentGuide);
+  const walkTitle = stockWalk ? labels.planVisit+' · '+cityLabel : guide.walk?.title || labels.see;
+  const cited=new Set();
+  const contextual = section=>readingLinks(guide,section,locale,localized,cited);
+  let walkText = stockWalk ? '<ul class="place-list">'+[...sources].slice(0,3).map(([href,label])=>'<li>'+link(href,label)+'</li>').join('')+'</ul>'+contextual('walk') : guide.walk ? '<p>'+escape(guide.walk.text)+contextual('walk')+'</p>' :
     (guide.places || []).map(([name,text])=>'<h3>'+escape(name)+'</h3><p>'+escape(text)+'</p>').join('');
-  const stayTitle = guide.stay?.title || labels.stay;
-  const stayText = guide.stay ? '<p>'+escape(guide.stay.text)+contextual('stay')+'</p>' : '';
+  if(guide.walk?.text?.startsWith('Confirm access with the hotel before entering.')){
+    walkText='<p>'+escape('Before entering '+cityLabel+', ask the hotel which areas are open to visitors. You can view the entrance from the public street.')+contextual('walk')+'</p>';
+  }
+  if(guide.walk?.text?.startsWith('বর্তমান প্রবেশব্যবস্থা হোটেলের কাছে')){
+    walkText='<p>'+escape(cityLabel+' দেখতে গেলে আগে হোটেল কর্তৃপক্ষের কাছে জেনে নিন কোন অংশে দর্শনার্থীরা যেতে পারেন। প্রবেশপথটি বাইরের রাস্তা থেকেও দেখা যায়।')+contextual('walk')+'</p>';
+  }
+  let stayTitle=guide.stay?.title || labels.stay;
+  let stayText=guide.stay && !stockStay ? '<p>'+escape(guide.stay.text)+contextual('stay')+'</p>' : '';
+  if(stockStay){
+    if(parent && locale==='en'){
+      const city=guide.parentArticle;
+      const chapters=city.chapters || [];
+      const refs=chapters.map((chapter,i)=>({title:chapter.title,href:parent+'#'+chapterId(chapter,i)}))
+        .filter(it=>it.title && !guide.chapters.some(ch=>ch.title===it.title));
+      const picks=refs.length>1?[refs[0],refs[refs.length-1]]:refs;
+      stayTitle='More in '+(city.heading || city.city || cityLabel);
+      stayText='<ul class="place-list">'+picks.map(it=>'<li>'+link(it.href,it.title)+'</li>').join('')+
+        '<li>'+link(parent+'#where-to-stay',labels.stay)+'</li></ul>';
+      cited.add(parent);
+    } else {
+      stayTitle=labels.stay;
+      const directoryTarget=guide.parentGuide || (guide.city?cityPath(guide.region,guide.code,guide.city):'');
+      const directoryLabel=locale==='bn' ? cityLabel+' এলাকার থাকার তালিকা' : 'Browse stays in '+cityLabel;
+      stayText=directoryTarget ? '<p>'+link(directoryTarget+'#places-to-stay',directoryLabel)+'</p>':'';
+      if(locale==='en' && names.length) stayText='<p>'+link('#places-to-stay',cityLabel+' · '+formatNumber(names.length)+' listed stays')+'</p>';
+    }
+    const extraStay=contextual('stay');
+    if(extraStay) stayText+='<p>'+extraStay+'</p>';
+  }
   const storyChapters = guide.chapters || [];
-  const chapterFallbackPhoto = guide.photo?.coverOnly ? undefined : guide.photo;
-  const openingPhoto = storyChapters.some(chapter=>(chapter.photo || chapterFallbackPhoto)?.file===guide.photo?.file)
-    ? '' : photograph(guide.photo,labels);
+  const shownPhotos=new Set();
+  function uniquePhoto(photo,context=false){
+    if(!photo?.file || shownPhotos.has(photo.file)) return '';
+    const lazy=shownPhotos.size>0;
+    shownPhotos.add(photo.file);
+    return photograph(photo,labels,lazy,context);
+  }
+  const openingPhoto=storyChapters.some(ch=>ch.photo?.file && ch.photo.file===guide.photo?.file)
+    ? '' : uniquePhoto(guide.photo);
+  const bodyText=new Set([guide.summary.trim().replace(/\s+/g,' ')]);
+  function prose(parts) {
+    return parts.filter(Boolean).map(text=>{
+      const key=text.trim().replace(/\s+/g,' ');
+      if(!key || bodyText.has(key)) return '';
+      bodyText.add(key);
+      return '<p>'+escape(text)+'</p>';
+    }).join('');
+  }
+  const start=prose(guide.history);
   const chapters = storyChapters.map((chapter,index)=>{
     const id=chapterId(chapter,index);
     const related=contextual('chapter-'+index);
-    const next=storyChapters[index+1];
+    const references=related;
     const paragraphs=[chapter.text,...(Array.isArray(chapter.more) ? chapter.more : [chapter.more])].filter(Boolean);
     return '<section class="history-feature" id="'+escape(id)+'" aria-labelledby="'+escape(id+'-title')+'">'+
       '<h2 id="'+escape(id+'-title')+'">'+escape(chapter.title)+'</h2>'+
-      paragraphs.map(paragraph=>'<p>'+escape(paragraph)+'</p>').join('')+
-      photograph(chapter.photo || chapterFallbackPhoto,labels,true,!chapter.photo || Boolean(chapter.photo.context))+
-      '<footer class="history-feature-links">'+(related?'<p><strong>'+escape(labels.onThisTopic)+'</strong>'+related+'</p>':'')+
-      '<ul><li>'+link('#what-to-see',labels.planVisit)+'</li><li>'+link('#article-sources',labels.readSources)+
-      '</li><li>'+link('#'+id,labels.sectionLink)+'</li></ul>'+
-      '<p class="feature-next">'+(next?escape(labels.nextHistory)+' '+link('#'+chapterId(next,index+1),next.title):
-        link('#contents-heading',labels.exploreHistories))+'</p></footer></section>';
+      prose(paragraphs)+uniquePhoto(chapter.photo,Boolean(chapter.photo?.context))+
+      (chapter.referencePhoto?'<p class="context-link">'+link(chapter.referencePhoto.source,chapter.referencePhoto.caption)+
+        ' · '+escape(labels.credit)+' '+escape(chapter.referencePhoto.author)+' · '+
+        link(chapter.referencePhoto.licenseUrl,chapter.referencePhoto.license)+'</p>':'')+
+      (references?'<footer class="history-feature-links"><p><strong>'+escape(labels.onThisTopic)+'</strong>'+references+'</p></footer>':'')+
+      '</section>';
   }).join('');
   const notice = guide.notice ? '<aside class="travel-notice"><h2>'+escape(guide.notice.title)+'</h2><p>'+
     escape(guide.notice.text)+'</p><ul class="sources">'+guide.notice.links.map(([label,url])=>'<li>'+
     link(url,label)+'</li>').join('')+'</ul></aside>' : '';
   return '<article class="heritage">'+
     notice+
-    '<div class="opening">'+guide.history.map(text=>'<p>'+escape(text)+'</p>').join('')+'</div>'+
+    (start?'<div class="opening">'+start+'</div>':'')+
     articleNavigation(guide,labels,walkTitle,stayTitle)+openingPhoto+chapters+
     '<section id="what-to-see"><h2>'+escape(walkTitle)+'</h2>'+walkText+
     (guide.explore?.length?'<h3>'+escape(labels.places)+'</h3><dl class="places-by-area">'+
       guide.explore.map(([area,places])=>'<div><dt>'+escape(area)+'</dt><dd>'+escape(places)+'</dd></div>').join('')+'</dl>':'')+'</section>'+
     '<section id="where-to-stay"><h2>'+escape(stayTitle)+'</h2>'+stayText+
     hotelProfiles+(searchLink?'<p class="actions">'+searchLink+'</p>':'')+'</section>'+
-    continueReading(guide,locale,localized)+
+    continueReading(guide,locale,localized,cited)+
     '<details class="article-sources" id="article-sources"><summary>'+escape(labels.sources)+'</summary>'+
     '<ul class="sources">'+[...sources].map(([url,label])=>'<li>'+link(url,label)+'</li>').join('')+
     '</ul></details><p class="article-top">'+link('#article-top',labels.backToTop)+'</p>'+
@@ -555,7 +651,7 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
         const counterpart=original===dagestanPath?makhachkalaPath:original===makhachkalaPath?dagestanPath:null;
         const counterpartPath=counterpart?localized.byOriginal.get(counterpart)?.get(locale):null;
         const counterpartGuide=localized.byPath.get(counterpartPath)?.guide;
-        const followUp=(guide.city?'<p>'+link(original+'#places-to-stay',labels.directory)+'</p>':'')+
+        const followUp=(guide.city && !stockAdvice.has(guide.stay?.text?.trim())?'<p>'+link(original+'#places-to-stay',labels.directory)+'</p>':'')+
           (counterpartGuide?'<p>'+link(counterpartPath,counterpartGuide.heading)+'</p>':'');
         const content=heritage(guide,canonical,names,searchLink,locale,localized,original)+(followUp?'<section>'+followUp+'</section>':'');
         return send(200,page({title:guide.seoTitle,summary:guide.summary,url:canonical,crumbs:ancestors,
@@ -608,7 +704,7 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
       const codes=regions[region].countries.split(' ').filter(code=>groups.has(code)).sort(byCountryName);
       const regional=guidesIn(featured,g=>g.region===region);
       const regionMenu=menu(codes.map(c=>link(countryPath(region,c),countries[c])+' <span class="count">'+formatNumber(groups.get(c).size)+'</span>'));
-      return send(200,page({title:regionName+' hotel destinations',summary:'Explore city guides and browse the hotel directory by country or territory.',url:regionPath(region),
+      return send(200,page({title:regionName+' hotel destinations',summary:'Browse '+regionName+' by country or territory, explore local history and find places to stay. Start with '+codes.slice(0,3).map(c=>countries[c]).join(', ')+'.',url:regionPath(region),
         crumbs:crumb,region,content:(regional.length?guideCards(regional):'')+'<section><h2>Countries and territories</h2>'+regionMenu+'</section>'}));
     }
     const rawCity=legacy?.[2] || match?.[3];
