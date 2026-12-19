@@ -222,6 +222,8 @@ function articleLanguageMenu(guide,url,locale,variants) {
       '</p><ul>'+translatedLinks.join('')+'</ul><p>'+escape(labels.browserTranslation)+'</p>':'')+'</nav></details>';
 }
 
+const articleHeader = '<header class="tf-article-header" style="background:#142c3c;text-align:center;padding:10px 0"><a href="/" style="display:inline-block;vertical-align:middle"><img src="/logo.png" width="88" height="87" alt="Tourflight" style="display:block;background:white;border-radius:8px"></a></header>';
+
 function page({title,summary,url,crumbs,content,region='',intro='',index=true,guide=null,locale='en',variants=null,engagementPath=null,code=null}) {
   const labels=language[locale];
   const trail = [...crumbs, [url,title]];
@@ -264,9 +266,9 @@ function page({title,summary,url,crumbs,content,region='',intro='',index=true,gu
     alternatives+social+'<script type="application/ld+json">'+structured+'</script>'+
     (guide?adSense:'')+((guide || engagementPath)?engagementAssets:'')+
     '</head><body class="'+escape(region+(guide?' city-guide':''))+'">'+
-    '<header class="site"><div class="wrap"><a class="brand" href="/">'+
+    ((guide || engagementPath) ? articleHeader : '<header class="site"><div class="wrap"><a class="brand" href="/">'+
     '<img src="/logo.png" alt="" width="512" height="506"><span>Tourflight</span></a><nav aria-label="'+escape(labels.main)+'">'+
-    link(locale==='en'?root:languagePath(locale),labels.guides)+link('/#hotels',labels.searchHotels)+'</nav></div></header>'+
+    link(locale==='en'?root:languagePath(locale),labels.guides)+link('/#hotels',labels.searchHotels)+'</nav></div></header>')+
     '<main id="article-top"><section class="hero"><div class="wrap"><nav class="breadcrumb" aria-label="'+escape(labels.breadcrumb)+'">'+
     crumbs.map(([href,name])=>link(href,name)).join('<span aria-hidden="true">/</span>')+
     '</nav><h1>'+escape(visibleTitle)+'</h1><p>'+escape(summary)+'</p>'+switcher+intro+'</div></section>'+
@@ -809,7 +811,9 @@ module.exports.hasMetricsPage = async function hasMetricsPage(route, dir, hotelN
   return id !== undefined && (await hotelNames(id)).length > 0;
 };
 
+module.exports.articleHeader = articleHeader;
 module.exports.flightExtras = function flightExtras(body, route) {
+  if (body.includes('data-article-reactions')) return body;
   const title = body.match(/<h1>([^<]+)<\/h1>/)?.[1];
   if (!title || !body.includes('</main>')) return body;
   return body.replace('</head>', engagementAssets+'</head>')
