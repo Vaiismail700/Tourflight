@@ -6,6 +6,7 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 
+const guideMcp = require('./guide-mcp');
 const PORT = process.env.PORT || 3000;
 const TOKEN = (process.env.TP_TOKEN || '').trim();
 const MARKER = (process.env.TP_MARKER || '').trim();
@@ -480,12 +481,7 @@ function bookingRedirect(req, res, url) {
 async function handleRequest(req, res) {
   res.setHeader('X-Content-Type-Options', 'nosniff');
   res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
-  setCors(req, res);
 
-  if (req.method === 'OPTIONS') {
-    res.writeHead(204);
-    return res.end();
-  }
 
   let u;
   try {
@@ -495,6 +491,15 @@ async function handleRequest(req, res) {
     return res.end('Bad request');
   }
 
+  if (u.pathname === '/mcp' || u.pathname === '/.well-known/mcp/server-card.json')
+    return guideMcp(req,res,u.pathname);
+  setCors(req, res);
+  if (req.method === 'OPTIONS') {
+    res.writeHead(204);
+    return res.end();
+  }
+  if (u.pathname === '/robots.txt') res.setHeader('Cache-Control','no-cache, must-revalidate');
+  if (!u.pathname.startsWith('/api/')) res.setHeader('Content-Signal','search=yes');
   if (u.pathname === '/' && ['GET','HEAD'].includes(req.method)) {
     res.setHeader('Vary', [res.getHeader('Vary'), 'Accept'].filter(Boolean).join(', '));
     res.setHeader('Link', '</llms.txt>; rel="describedby"; type="text/plain", </index.md>; rel="alternate"; type="text/markdown"');

@@ -15,3 +15,8 @@
 - [Privacy policy](https://tourflight.fly/privacy.html)
 - [Terms and conditions](https://tourflight.fly/terms.html)
 - [Sitemap](https://tourflight.fly/sitemap.xml)
+
+## Public guide search
+
+- [MCP server card](https://tourflight.fly/.well-known/mcp/server-card.json)
+- Use Streamable HTTP POST at https://tourflight.fly/mcp with the find_tourflight_guides tool. Pass a query such as "Dubai to Dhaka" to find published guide links. No personal details are needed.
