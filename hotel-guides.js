@@ -739,9 +739,24 @@ function relatedGuides(featured, guide) {
     menu(related.map(other=>link(cityPath(other.region,other.code,other.city),other.heading || other.city)))+'</section>';
 }
 
-function sitemap(urls) {
+const revisions = require('./guide-revisions.json');
+const createHash = require('node:crypto').createHash;
+let verifiedDates;
+function revisionDates(featured,localized) {
+  if (verifiedDates) return verifiedDates;
+  const dates=new Map();
+  const verify=(url,guide)=>{
+    if (revisions[url] && createHash('sha256').update(JSON.stringify(guide)).digest('hex')===revisions[url])
+      dates.set(url,'2026-12-20');
+  };
+  for (const g of featured) verify(cityPath(g.region,g.code,g.city),g);
+  for (const [url,item] of localized.topicsByPath) verify(url,item.guide);
+  verifiedDates=dates;
+  return dates;
+}
+function sitemap(urls,dates) {
   return '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+
-    urls.map(url=>'<url><loc>'+escape(home+url)+'</loc></url>').join('')+'</urlset>';
+    urls.map(url=>'<url><loc>'+escape(home+url)+'</loc>'+(dates?.has(url)?'<lastmod>'+dates.get(url)+'</lastmod>':'')+'</url>').join('')+'</urlset>';
 }
 
 module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds) {
@@ -774,7 +789,7 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
         ...featured.map(g=>cityPath(g.region,g.code,g.city)),
         ...[...localized.byLanguage.keys()].map(languagePath),...localized.byPath.keys(),
         historyPath,propertyPath,...localized.topicsByPath.keys()];
-      return send(200,sitemap(urls),'application/xml');
+      return send(200,sitemap(urls,revisionDates(featured,localized)),'application/xml');
     }
     const fixed=u.pathname.endsWith('/')?u.pathname:u.pathname+'/';
     const historyArticle=localized.topicsByPath.get(fixed);

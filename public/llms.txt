@@ -1,0 +1,17 @@
+# Tourflight
+
+> Compare flights, explore hotels and plan trips with destination, heritage and route guides. Airlines and booking providers manage reservations, payments and refunds.
+
+## Travel planning
+
+- [Flight and hotel search](https://tourflight.fly/)
+- [Flight route guides](https://tourflight.fly/flights/flight-routes.html)
+- [Destinations and hotel guides](https://tourflight.fly/hotels/)
+
+## Site information
+
+- [About Tourflight](https://tourflight.fly/about.html)
+- [Contact](https://tourflight.fly/contact.html)
+- [Privacy policy](https://tourflight.fly/privacy.html)
+- [Terms and conditions](https://tourflight.fly/terms.html)
+- [Sitemap](https://tourflight.fly/sitemap.xml)

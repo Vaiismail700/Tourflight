@@ -84,6 +84,7 @@ function hotelListingIds() {
   return listingIds;
 }
 const MIME = {
+  '.md': 'text/markdown; charset=utf-8',
   '.html': 'text/html; charset=utf-8',
   '.xml': 'application/xml; charset=utf-8',
   '.txt': 'text/plain; charset=utf-8',
@@ -492,6 +493,24 @@ async function handleRequest(req, res) {
   } catch (e) {
     res.writeHead(400);
     return res.end('Bad request');
+  }
+
+  if (u.pathname === '/' && ['GET','HEAD'].includes(req.method)) {
+    res.setHeader('Vary', [res.getHeader('Vary'), 'Accept'].filter(Boolean).join(', '));
+    res.setHeader('Link', '</llms.txt>; rel="describedby"; type="text/plain", </index.md>; rel="alternate"; type="text/markdown"');
+    const weights = new Map();
+    for (const range of (req.headers.accept || '').toLowerCase().split(',')) {
+      const [type, ...params] = range.split(';').map(x=>x.trim());
+      const q = params.find(x=>x.startsWith('q='));
+      weights.set(type, q ? Number(q.slice(2)) : 1);
+    }
+    const md = weights.get('text/markdown');
+    const html = weights.get('text/html') ?? weights.get('text/*') ?? weights.get('*/*') ?? 0;
+    if (md > 0 && md <= 1 && md >= html) {
+      const markdown = await fs.promises.readFile(path.join(PUB, 'index.md'));
+      res.writeHead(200, {'Content-Type': MIME['.md'], 'Cache-Control':'private, no-store'});
+      return res.end(markdown);
+    }
   }
 
   // Resolve old country and city links through the directory before sending a single 301.
