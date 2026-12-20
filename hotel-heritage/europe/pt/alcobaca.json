@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Ask the group to follow a single carved scene rather than trying to decode the whole tomb. Distinguish the documented killing of Inês from later legends about her coronation.",
-      "more": []
+      "title": "Two tombs and a much longer story",
+      "text": "The tombs of Pedro and Inês face each other across the transept. Later legend has embroidered the story of the murdered Inês and the king who honoured her. Begin with something the stone itself can tell you. Compare the animals and figures supporting the tombs, then follow one sequence of small carved scenes. A printed detail photograph helps a group discuss the carving without crowding either monument.",
+      "more": [
+        "Ask the group to follow a single carved scene rather than trying to decode the whole tomb. Distinguish the documented killing of Inês from later legends about her coronation."
+      ],
+      "photo": {
+        "author": "Mister No",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "file": "guide-alcobaca-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Alcoba%C3%A7a_-_panoramio_%281%29.jpg",
+        "w": 960,
+        "h": 718,
+        "caption": "Monastery precinct · Alcobaca",
+        "alt": "Monastery precinct, Alcobaca",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Water in the kitchen",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Alcobaca with room for a break",
+      "text": "Here is a worked example for a group starting at Alcobaça Monastery church at 09:00. Finish there at 09:30 and aim for Tombs of Pedro and Inês at 10:00. That gives you 35 minutes at the second stop before a break at 10:35. Put Cloister of Silence Alcobaça on the itinerary for 11:50 and you would finish around 12:40.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Tombs of Pedro and Inês and Cloister of Silence Alcobaça, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Alcobaça Monastery church and Tombs of Pedro and Inês. Together they need about 1 hour 5 minutes on site. Leaving Cloister of Silence Alcobaça for another day saves 50 minutes plus any detour. With a three-hour window, that leaves 1 hour 55 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Cloister of Silence Alcobaça at about 50 minutes. The two remaining stops add up to 1 hour 5 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Alcobaça",
       "text": "For an outdoor visit to Alcobaça, compare May (17.1°C, about 42 mm of precipitation and 14.2 hours of daylight) with September (20.5°C, about 32 mm of precipitation and 12.3 hours of daylight). The earlier trip gives you roughly 1.9 more hours of light for the last stop at Cloister of Silence Alcobaça.",
       "more": [
         "August has the highest monthly mean near Alcobaça at 21.9°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to 9.4°C. Check evening conditions before deciding how far to walk back after dinner.",
-        "November averages about 100 mm of precipitation over the month, compared with 6 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+        "November averages about 100 mm of precipitation over the month, compared with 6 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit.",
+        "If you prefer mild conditions and can choose between consecutive months, consider May and June. Their monthly means are 17.1°C and 20.0°C. For the lower precipitation total, June is the better bet of the two on these figures.",
+        "In December, the 9.2 hours of light near Alcobaca leave about 5.5 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 5.6 hours. Extra light helps with photography on the way back from Cloister of Silence Alcobaça, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Alcobaça",
       "text": "Check whether your coach calls in Alcobaça itself. A rail itinerary mentioning the region can still leave a significant transfer to the abbey.",
       "more": [
-        "Lisbon Humberto Delgado Airport (LIS) is one possible gateway, roughly 87 km from Alcobaça in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Lisbon Humberto Delgado Airport (LIS) is one possible gateway, roughly 87 km from Alcobaça in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Alcobaca, work backwards from the last practical journey home. Deduct the trip from Cloister of Silence Alcobaça to your departure point, then another 50 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 11:50 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Júlio Reis",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-alcobaca-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Alcoba%C3%A7a_Pra%C3%A7a_da_Rep%C3%BAblica.jpg",
+        "w": 960,
+        "h": 720,
+        "caption": "Central square · Alcobaca",
+        "alt": "Central square, Alcobaca",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Is there an activity for children inside the monastery?",
@@ -121,17 +159,17 @@
     {
       "label": "Explore Batalha",
       "url": "/hotels/europe/pt/Batalha.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Alcobaça · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-8.978&latitude=39.553&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "LIS · airport reference",
       "url": "https://ourairports.com/airports/LPPT/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Identify the fortified points across Grand Harbour and ask which entrance a ship would need. For a gentler route stay near the central ridge until the final viewpoint.",
-      "more": []
+      "title": "A floor made of biographies",
+      "text": "In St John’s Co-Cathedral the marble floor is made up of memorial slabs. Choose one that can be studied without stopping the flow of visitors. Look for a shield, a symbol of mortality and a line of lettering. The knights commemorated below belonged to an order whose members arrived from different parts of Europe. The harbour view afterwards gives a sense of the sea routes that brought them together.",
+      "more": [
+        "Identify the fortified points across Grand Harbour and ask which entrance a ship would need. For a gentler route stay near the central ridge until the final viewpoint."
+      ],
+      "photo": {
+        "author": "Oren Rozen",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "guide-valletta-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Malta_270915_Valletta_06.jpg",
+        "w": 960,
+        "h": 640,
+        "caption": "Harbour view · Valletta",
+        "alt": "Harbour view, Valletta",
+        "commonsCopy": true
+      }
     },
     {
       "title": "An underground chapter",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Valletta with room for a break",
+      "text": "Here is a worked example for a group starting at Valletta City Gate at 09:00. Finish there at 09:25 and aim for St John’s Co-Cathedral at 09:55. That gives you 1 hour 20 minutes at the second stop before a break at 11:15. Put Upper Barrakka Gardens on the itinerary for 12:30 and you would finish around 13:05.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between St John’s Co-Cathedral and Upper Barrakka Gardens, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Valletta City Gate and St John’s Co-Cathedral. Together they need about 1 hour 45 minutes on site. Leaving Upper Barrakka Gardens for another day saves 35 minutes plus any detour. With a three-hour window, that leaves 1 hour 15 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is St John’s Co-Cathedral at about 1 hour 20 minutes. The two remaining stops add up to 1 hour before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Valletta",
       "text": "For an outdoor visit to Valletta, compare April (16.2°C, about 33 mm of precipitation and 12.9 hours of daylight) with November (19.7°C, about 95 mm of precipitation and 10.1 hours of daylight). The earlier trip gives you roughly 2.8 more hours of light for the last stop at Upper Barrakka Gardens.",
       "more": [
         "August has the highest monthly mean near Valletta at 26.6°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In February the mean falls to 13.9°C. Check evening conditions before deciding how far to walk back after dinner.",
-        "November averages about 95 mm of precipitation over the month, compared with 4 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+        "November averages about 95 mm of precipitation over the month, compared with 4 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit.",
+        "If you prefer mild conditions and can choose between consecutive months, consider April and May. Their monthly means are 16.2°C and 18.8°C. For the lower precipitation total, May is the better bet of the two on these figures.",
+        "In December, the 9.6 hours of light near Valletta leave about 5.5 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 4.8 hours. Extra light helps with photography on the way back from Upper Barrakka Gardens, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Valletta",
       "text": "For Valletta, the bus terminus near the city entrance is useful for the central ridge. Vehicles may be unable to drop you outside a hotel down a stepped lane.",
       "more": [
-        "Malta International Airport (MLA) is one possible gateway, roughly 6 km from Valletta in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Malta International Airport (MLA) is one possible gateway, roughly 6 km from Valletta in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Valletta, work backwards from the last practical journey home. Deduct the trip from Upper Barrakka Gardens to your departure point, then another 35 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:30 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Frank Vincentz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-valletta-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Malta_-_Valletta_-_Triq_il-Lvant_-_Lower_Barrakka_Gardens_-_Alexander_Ball_02_ies.jpg",
+        "w": 960,
+        "h": 640,
+        "caption": "Lower Barrakka Gardens · Valletta",
+        "alt": "Lower Barrakka Gardens, Valletta",
+        "commonsCopy": true
+      }
     },
     {
       "title": "What can we see from a ship stop with a firm return time?",
@@ -112,17 +150,17 @@
     {
       "label": "Explore Syracuse",
       "url": "/hotels/europe/it/Syracuse.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Valletta · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=14.512&latitude=35.898&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "MLA · airport reference",
       "url": "https://ourairports.com/airports/LMML/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

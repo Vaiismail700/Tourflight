@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "This is a transit itinerary. Check authorised tour access before travelling to the factory. Ask where the raw product entered and which parts of its wider journey remain invisible here.",
-      "more": []
+      "title": "A factory designed around daylight",
+      "text": "At Van Nelle, follow the diagonal bridges that once carried goods between production and storage buildings. The broad windows helped bring daylight deep into the working spaces where coffee, tea and tobacco were processed. If you can only view it from outside, try drawing the journey of a package across one bridge. The same glass that gave workers light allows a passer-by to understand how the separate volumes fit together.",
+      "more": [
+        "This is a transit itinerary. Check authorised tour access before travelling to the factory. Ask where the raw product entered and which parts of its wider journey remain invisible here."
+      ],
+      "photo": {
+        "author": "Paul van de Velde from Netherlands",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "file": "guide-rotterdam-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Laurenskerk%2C_Rotterdam.jpg",
+        "w": 500,
+        "h": 700,
+        "caption": "Laurenskerk · Rotterdam",
+        "alt": "Laurenskerk, Rotterdam",
+        "commonsCopy": true
+      }
     },
     {
       "title": "A rebuilt shopping street",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Rotterdam with room for a break",
+      "text": "Here is a worked example for a group starting at Rotterdam Centraal at 09:00. Finish there at 09:25 and aim for Van Nelle Factory at 09:55. That gives you 1 hour 15 minutes at the second stop before a break at 11:10. Put Delfshaven on the itinerary for 12:25 and you would finish around 13:15.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Van Nelle Factory and Delfshaven, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Rotterdam Centraal and Van Nelle Factory. Together they need about 1 hour 40 minutes on site. Leaving Delfshaven for another day saves 50 minutes plus any detour. With a three-hour window, that leaves 1 hour 20 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Van Nelle Factory at about 1 hour 15 minutes. The two remaining stops add up to 1 hour 15 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Rotterdam",
       "text": "For an outdoor visit to Rotterdam, compare June (15.8°C, about 62 mm of precipitation and 16.4 hours of daylight) with September (15.8°C, about 70 mm of precipitation and 12.4 hours of daylight). The earlier trip gives you roughly 4.0 more hours of light for the last stop at Delfshaven.",
       "more": [
         "August has the highest monthly mean near Rotterdam at 18.3°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to 3.8°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
-        "August averages about 87 mm of precipitation over the month, compared with 38 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+        "August averages about 87 mm of precipitation over the month, compared with 38 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out.",
+        "If you prefer mild conditions and can choose between consecutive months, consider June and July. Their monthly means are 15.8°C and 18.1°C. For the lower precipitation total, June is the better bet of the two on these figures.",
+        "In December, the 7.6 hours of light near Rotterdam leave about 3.3 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 8.8 hours. Extra light helps with photography on the way back from Delfshaven, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Rotterdam",
       "text": "Rotterdam The Hague Airport and Amsterdam Schiphol both merit comparison. Check the onward transfer to Centraal and make a separate booking for a factory outing.",
       "more": [
-        "Rotterdam The Hague Airport (RTM) is one possible gateway, roughly 5 km from Rotterdam in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Rotterdam The Hague Airport (RTM) is one possible gateway, roughly 5 km from Rotterdam in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Rotterdam, work backwards from the last practical journey home. Deduct the trip from Delfshaven to your departure point, then another 50 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:25 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Milliped",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "guide-rotterdam-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Maasvlakte-22OKT2022-1.jpg",
+        "w": 960,
+        "h": 720,
+        "caption": "Maasvlakte port area · Rotterdam",
+        "alt": "Maasvlakte port area, Rotterdam",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Is a trip out to Van Nelle worthwhile without a tour?",
@@ -121,17 +159,17 @@
     {
       "label": "Explore Utrecht",
       "url": "/hotels/europe/nl/Utrecht.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Rotterdam · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=4.48&latitude=51.92&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "RTM · airport reference",
       "url": "https://ourairports.com/airports/EHRD/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Choose an office and an apartment block. Ask where a person would find the staircase from the pattern of windows alone. Confirm funicular operation before promising the ascent.",
-      "more": []
+      "title": "The city that needed a capital’s post office",
+      "text": "When Kaunas became Lithuania’s temporary capital between the world wars, its public services suddenly had to operate on a national scale. Look for the curved corners and rhythmic windows of the Central Post Office. Imagine arriving with an urgent telegram and a parcel to send abroad. Few buildings reveal the everyday demands of a new capital quite as clearly as the place where residents queued to reach the outside world.",
+      "more": [
+        "Choose an office and an apartment block. Ask where a person would find the staircase from the pattern of windows alone. Confirm funicular operation before promising the ascent."
+      ],
+      "photo": {
+        "author": "dave massie",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "file": "guide-kaunas-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kaunas_Castle_in_2023.jpg",
+        "w": 960,
+        "h": 828,
+        "caption": "Castle · Kaunas",
+        "alt": "Castle, Kaunas",
+        "commonsCopy": true
+      }
     },
     {
       "title": "A building designed for the sky",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Kaunas with room for a break",
+      "text": "Here is a worked example for a group starting at Kaunas Central Post Office at 09:00. Finish there at 09:20 and aim for Laisvės alėja at 09:50. That gives you 45 minutes at the second stop before a break at 10:35. Put Žaliakalnis Funicular on the itinerary for 11:50 and you would finish around 12:25.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Laisvės alėja and Žaliakalnis Funicular, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Kaunas Central Post Office and Laisvės alėja. Together they need about 1 hour 5 minutes on site. Leaving Žaliakalnis Funicular for another day saves 35 minutes plus any detour. With a three-hour window, that leaves 1 hour 55 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Laisvės alėja at about 45 minutes. The two remaining stops add up to 55 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Kaunas",
       "text": "For an outdoor visit to Kaunas, compare June (16.0°C, about 81 mm of precipitation and 17 hours of daylight) with August (17.6°C, about 86 mm of precipitation and 14.7 hours of daylight). The earlier trip gives you roughly 2.3 more hours of light for the last stop at Žaliakalnis Funicular.",
       "more": [
         "July has the highest monthly mean near Kaunas at 18.5°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to -5.6°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
-        "July averages about 99 mm of precipitation over the month, compared with 44 mm in February. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+        "July averages about 99 mm of precipitation over the month, compared with 44 mm in February. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit.",
+        "If you prefer mild conditions and can choose between consecutive months, consider June and July. Their monthly means are 16.0°C and 18.5°C. For the lower precipitation total, June is the better bet of the two on these figures.",
+        "In December, the 7.0 hours of light near Kaunas leave about 3.6 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 10.0 hours. Extra light helps with photography on the way back from Žaliakalnis Funicular, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Kaunas",
       "text": "Plan the airport bus or transfer around the central avenue. A stop in the lower city can be geographically close to a hotel on the hill but leave a considerable climb.",
       "more": [
-        "Kaunas International Airport (KUN) is one possible gateway, roughly 15 km from Kaunas in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Kaunas International Airport (KUN) is one possible gateway, roughly 15 km from Kaunas in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Kaunas, work backwards from the last practical journey home. Deduct the trip from Žaliakalnis Funicular to your departure point, then another 35 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 11:50 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Photographer and uploader was Hajotthu at de.wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-kaunas-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Church_of_St._Francis_Xavier%2C_Kaunas_20220630.JPG",
+        "w": 960,
+        "h": 720,
+        "caption": "Church of St Francis Xavier · Kaunas",
+        "alt": "Church of St Francis Xavier, Kaunas",
+        "commonsCopy": true
+      }
     },
     {
       "title": "What is the most useful photograph to bring to Kaunas?",
@@ -112,17 +150,17 @@
     {
       "label": "Explore Vilnius",
       "url": "/hotels/europe/lt/Vilnius.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Kaunas · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=23.886&latitude=54.897&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "KUN · airport reference",
       "url": "https://ourairports.com/airports/EYKA/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

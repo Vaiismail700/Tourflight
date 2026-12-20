@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Look for the difference between a family coat of arms and a religious image. Ask which of them an approaching visitor could read from the opposite end of the square.",
-      "more": []
+      "title": "A secretary’s plans for eternity",
+      "text": "Francisco de los Cobos rose to great influence in the service of Charles V. The Holy Chapel of the Saviour was intended as his family’s burial place. Give the sculpted entrance a slow look before stepping inside. Compare the space occupied by the chapel on the square with the neighbouring palaces. A royal official could bring the language of an imperial court back to his home town and make it part of daily public life.",
+      "more": [
+        "Look for the difference between a family coat of arms and a religious image. Ask which of them an approaching visitor could read from the opposite end of the square."
+      ],
+      "photo": {
+        "author": "Fernando",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "guide-ubeda-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Sinagoga_del_Agua.jpg",
+        "w": 960,
+        "h": 640,
+        "caption": "Synagogue of Water · Ubeda",
+        "alt": "Synagogue of Water, Ubeda",
+        "commonsCopy": true
+      }
     },
     {
       "title": "A potter’s town",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Ubeda with room for a break",
+      "text": "Here is a worked example for a group starting at Plaza Vázquez de Molina at 09:00. Finish there at 09:25 and aim for Sacra Capilla del Salvador at 09:55. That gives you 50 minutes at the second stop before a break at 10:45. Put Palacio de las Cadenas on the itinerary for 12:00 and you would finish around 12:25.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Sacra Capilla del Salvador and Palacio de las Cadenas, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Plaza Vázquez de Molina and Palacio de las Cadenas. Together they need about 50 minutes on site. Leaving Sacra Capilla del Salvador for another day saves 50 minutes plus any detour. With a three-hour window, that leaves 2 hours 10 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Sacra Capilla del Salvador at about 50 minutes. The two remaining stops add up to 50 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Úbeda",
       "text": "For an outdoor visit to Úbeda, compare May (17.8°C, about 28 mm of precipitation and 14 hours of daylight) with October (16.6°C, about 42 mm of precipitation and 11 hours of daylight). The earlier trip gives you roughly 3.0 more hours of light for the last stop at Palacio de las Cadenas.",
       "more": [
         "July has the highest monthly mean near Úbeda at 27.6°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 5.9°C. Check evening conditions before deciding how far to walk back after dinner.",
-        "March averages about 50 mm of precipitation over the month, compared with 3 mm in July. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+        "March averages about 50 mm of precipitation over the month, compared with 3 mm in July. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out.",
+        "If you prefer mild conditions and can choose between consecutive months, consider April and May. Their monthly means are 13.1°C and 17.8°C. For the lower precipitation total, May is the better bet of the two on these figures.",
+        "In December, the 9.4 hours of light near Ubeda leave about 6.0 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 5.2 hours. Extra light helps with photography on the way back from Palacio de las Cadenas, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Úbeda",
       "text": "Look for an intercity coach into Úbeda or a connection from Linares-Baeza rail station. Despite the station name, it is outside both Renaissance centres.",
       "more": [
-        "F.G.L. Airport Granada-Jaén Airport (GRX) is one possible gateway, roughly 98 km from Úbeda in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "F.G.L. Airport Granada-Jaén Airport (GRX) is one possible gateway, roughly 98 km from Úbeda in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Ubeda, work backwards from the last practical journey home. Deduct the trip from Palacio de las Cadenas to your departure point, then another 25 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:00 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Paco Consuegra",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-ubeda-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Hospital_de_Santiago_04.jpg",
+        "w": 960,
+        "h": 640,
+        "caption": "Hospital de Santiago · Ubeda",
+        "alt": "Hospital de Santiago, Ubeda",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Can a visitor interested in crafts enjoy the square?",
@@ -121,17 +159,17 @@
     {
       "label": "Explore Baeza",
       "url": "/hotels/europe/es/Baeza.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Úbeda · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-3.372&latitude=38.014&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "GRX · airport reference",
       "url": "https://ourairports.com/airports/LEGR/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

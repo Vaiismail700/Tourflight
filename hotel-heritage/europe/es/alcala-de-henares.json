@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Ask students in the group to design a town around a timetable. Compare their suggested distances between a room, a classroom and lunch with this walk.",
-      "more": []
+      "title": "A university planned around its students",
+      "text": "Cardinal Cisneros founded the university in 1499. Look beyond the showpiece façade for the relationship between colleges, lodgings, chapels and commercial streets. A student needed a meal, paper and a bed as well as a place to hear lectures. Under the arcades of Calle Mayor, ask which of those needs a shopkeeper could still meet today. This is a particularly good route for families visiting with older schoolchildren.",
+      "more": [
+        "Ask students in the group to design a town around a timetable. Compare their suggested distances between a room, a classroom and lunch with this walk."
+      ],
+      "photo": {
+        "author": "NekroixCH",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "guide-alcaladehenares-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Courtyard_of_Saint_Thomas_of_Villanueva%2C_Alcal%C3%A1_de_Henares.jpg",
+        "w": 960,
+        "h": 720,
+        "caption": "University courtyard · Alcala de Henares",
+        "alt": "University courtyard, Alcala de Henares",
+        "commonsCopy": true
+      }
     },
     {
       "title": "A theatre for the town",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Alcala de Henares with room for a break",
+      "text": "Here is a worked example for a group starting at Colegio Mayor de San Ildefonso at 09:00. Finish there at 09:55 and aim for Plaza de Cervantes at 10:25. That gives you 25 minutes at the second stop before a break at 10:50. Put Calle Mayor on the itinerary for 12:05 and you would finish around 12:50.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Plaza de Cervantes and Calle Mayor, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Colegio Mayor de San Ildefonso and Plaza de Cervantes. Together they need about 1 hour 20 minutes on site. Leaving Calle Mayor for another day saves 45 minutes plus any detour. With a three-hour window, that leaves 1 hour 40 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Colegio Mayor de San Ildefonso at about 55 minutes. The two remaining stops add up to 1 hour 10 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Alcalá de Henares",
       "text": "For an outdoor visit to Alcalá de Henares, compare May (15.6°C, about 41 mm of precipitation and 14.2 hours of daylight) with September (19.6°C, about 25 mm of precipitation and 12.3 hours of daylight). The earlier trip gives you roughly 1.9 more hours of light for the last stop at Calle Mayor.",
       "more": [
         "July has the highest monthly mean near Alcalá de Henares at 24.9°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 3.6°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
-        "October averages about 57 mm of precipitation over the month, compared with 9 mm in July. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+        "October averages about 57 mm of precipitation over the month, compared with 9 mm in July. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out.",
+        "If you prefer mild conditions and can choose between consecutive months, consider September and October. Their monthly means are 19.6°C and 13.9°C. For the lower precipitation total, September is the better bet of the two on these figures.",
+        "In December, the 9.1 hours of light near Alcala de Henares leave about 5.3 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 5.8 hours. Extra light helps with photography on the way back from Calle Mayor, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,7 +65,8 @@
       "title": "Getting to Alcalá de Henares",
       "text": "Check the Madrid suburban service for Alcalá de Henares, avoiding the university campus stop if your destination is the historic centre. Walk towards Plaza de Cervantes.",
       "more": [
-        "Adolfo Suárez Madrid–Barajas Airport (MAD) is one possible gateway, roughly 18 km from Alcalá de Henares in a straight line. Compare actual ground transport and flight availability for your dates."
+        "Adolfo Suárez Madrid–Barajas Airport (MAD) is one possible gateway, roughly 18 km from Alcalá de Henares in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Alcala de Henares, work backwards from the last practical journey home. Deduct the trip from Calle Mayor to your departure point, then another 45 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:05 in the sample day before committing to a timed ticket."
       ]
     },
     {
@@ -112,17 +138,17 @@
     {
       "label": "Explore Madrid",
       "url": "/hotels/europe/es/Madrid.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Alcalá de Henares · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-3.367&latitude=40.467&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "MAD · airport reference",
       "url": "https://ourairports.com/airports/LEMD/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Start at the former harbour basin. Ask why merchants would invest in a wall facing inland as well as one facing the sea. Keep off unstable masonry around ruins.",
-      "more": []
+      "title": "A harbour that became a lawn",
+      "text": "Stand in Almedalen facing the old town and picture boats occupying part of the ground now used as a park. The medieval harbour gradually silted up. From here the concentration of warehouses and church ruins becomes easier to understand. Walk inland towards a gate and compare the imagined distance from ship to storage with the distance a farmer travelled through the wall to sell produce.",
+      "more": [
+        "Start at the former harbour basin. Ask why merchants would invest in a wall facing inland as well as one facing the sea. Keep off unstable masonry around ruins."
+      ],
+      "photo": {
+        "author": "Wolfgang Sauber",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-visby-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Fornsalen_-_Hafen_von_Visby.jpg",
+        "w": 960,
+        "h": 720,
+        "caption": "Harbour area · Visby",
+        "alt": "Harbour area, Visby",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Why so many churches?",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Visby with room for a break",
+      "text": "Here is a worked example for a group starting at Almedalen at 09:00. Finish there at 09:25 and aim for Visby Cathedral at 09:55. That gives you 45 minutes at the second stop before a break at 10:40. Put Dalman Gate on the itinerary for 11:55 and you would finish around 12:35.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Visby Cathedral and Dalman Gate, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Almedalen and Dalman Gate. Together they need about 1 hour 5 minutes on site. Leaving Visby Cathedral for another day saves 45 minutes plus any detour. With a three-hour window, that leaves 1 hour 55 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Visby Cathedral at about 45 minutes. The two remaining stops add up to 1 hour 5 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Visby",
       "text": "For an outdoor visit to Visby, compare June (14.3°C, about 50 mm of precipitation and 17.7 hours of daylight) with August (18.0°C, about 70 mm of precipitation and 15.1 hours of daylight). The earlier trip gives you roughly 2.6 more hours of light for the last stop at Dalman Gate.",
       "more": [
         "August has the highest monthly mean near Visby at 18.0°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In February the mean falls to 0.6°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
-        "November averages about 74 mm of precipitation over the month, compared with 31 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+        "November averages about 74 mm of precipitation over the month, compared with 31 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out.",
+        "If you prefer mild conditions and can choose between consecutive months, consider June and July. Their monthly means are 14.3°C and 17.9°C. For the lower precipitation total, June is the better bet of the two on these figures.",
+        "In December, the 6.3 hours of light near Visby leave about 2.7 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 11.4 hours. Extra light helps with photography on the way back from Dalman Gate, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Visby",
       "text": "Decide between a flight and a ferry to Gotland before comparing hotels. The airport and ferry terminal lie on different sides of the historic town.",
       "more": [
-        "Visby Airport (VBY) is one possible gateway, roughly 4 km from Visby in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Visby Airport (VBY) is one possible gateway, roughly 4 km from Visby in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Visby, work backwards from the last practical journey home. Deduct the trip from Dalman Gate to your departure point, then another 40 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 11:55 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Beckstet",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-visby-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Visby_Dom_v_O.JPG",
+        "w": 500,
+        "h": 667,
+        "caption": "Cathedral · Visby",
+        "alt": "Cathedral, Visby",
+        "commonsCopy": true
+      }
     },
     {
       "title": "How would you adapt this to a short ferry call?",
@@ -112,17 +150,17 @@
     {
       "label": "Explore Stockholm",
       "url": "/hotels/europe/se/Stockholm.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Visby · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=18.299&latitude=57.635&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "VBY · airport reference",
       "url": "https://ourairports.com/airports/ESSV/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

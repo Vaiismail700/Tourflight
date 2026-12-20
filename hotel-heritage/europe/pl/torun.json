@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Find a warehouse opening high above the street. Ask how a sack would move from boat to loft, then allow time for a booked gingerbread workshop if the group enjoys making things.",
-      "more": []
+      "title": "Why a castle survives as a ruin",
+      "text": "In 1454 townspeople rose against the Teutonic Order and dismantled much of its castle. Compare what survives here with the civic confidence of the Old Town Hall. To the trading community, a stronghold at the edge of town could represent unwelcome control as readily as protection. Ask the group which buildings a newly powerful council would spend money on first and which it might prefer to leave in pieces.",
+      "more": [
+        "Find a warehouse opening high above the street. Ask how a sack would move from boat to loft, then allow time for a booked gingerbread workshop if the group enjoys making things."
+      ],
+      "photo": {
+        "author": "Ola Zaparucha",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-torun-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Toru%C5%84%2C_Rynek_Staromiejski_%28pomnik_Kopernika%29_%283%29_%28Ola_Z.%29.JPG",
+        "w": 500,
+        "h": 667,
+        "caption": "Copernicus monument · Torun",
+        "alt": "Copernicus monument, Torun",
+        "commonsCopy": true
+      }
     },
     {
       "title": "The skyline from the opposite bank",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Torun with room for a break",
+      "text": "Here is a worked example for a group starting at Old Town Hall Toruń at 09:00. Finish there at 09:45 and aim for House of Nicolaus Copernicus at 10:15. That gives you 40 minutes at the second stop before a break at 10:55. Put Teutonic Castle Toruń on the itinerary for 12:10 and you would finish around 12:50.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between House of Nicolaus Copernicus and Teutonic Castle Toruń, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Old Town Hall Toruń and House of Nicolaus Copernicus. Together they need about 1 hour 25 minutes on site. Leaving Teutonic Castle Toruń for another day saves 40 minutes plus any detour. With a three-hour window, that leaves 1 hour 35 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Old Town Hall Toruń at about 45 minutes. The two remaining stops add up to 1 hour 20 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Toruń",
       "text": "For an outdoor visit to Toruń, compare June (17.4°C, about 64 mm of precipitation and 16.7 hours of daylight) with September (14.4°C, about 50 mm of precipitation and 12.4 hours of daylight). The earlier trip gives you roughly 4.3 more hours of light for the last stop at Teutonic Castle Toruń.",
       "more": [
         "July has the highest monthly mean near Toruń at 19.9°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to -3.4°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
-        "July averages about 83 mm of precipitation over the month, compared with 34 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+        "July averages about 83 mm of precipitation over the month, compared with 34 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out.",
+        "If you prefer mild conditions and can choose between consecutive months, consider August and September. Their monthly means are 19.4°C and 14.4°C. For the lower precipitation total, September is the better bet of the two on these figures.",
+        "In December, the 7.3 hours of light near Torun leave about 3.5 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 9.4 hours. Extra light helps with photography on the way back from Teutonic Castle Toruń, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Toruń",
       "text": "Check the connection through Bydgoszcz and identify the arrival station. Toruń Główny sits across the Vistula, while other stops approach from the old-town side.",
       "more": [
-        "Ignacy Jan Paderewski Bydgoszcz Airport (BZG) is one possible gateway, roughly 43 km from Toruń in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Ignacy Jan Paderewski Bydgoszcz Airport (BZG) is one possible gateway, roughly 43 km from Toruń in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Torun, work backwards from the last practical journey home. Deduct the trip from Teutonic Castle Toruń to your departure point, then another 40 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:10 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Piotr Kożurno",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "guide-torun-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Torun_Ratusz_Staromiejski_2010_03_04_7189.JPG",
+        "w": 960,
+        "h": 860,
+        "caption": "Old Town Hall · Torun",
+        "alt": "Old Town Hall, Torun",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Can a family combine a workshop with a short walking tour?",
@@ -112,17 +150,17 @@
     {
       "label": "Explore Warsaw",
       "url": "/hotels/europe/pl/Warsaw.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Toruń · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=18.611&latitude=53.022&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "BZG · airport reference",
       "url": "https://ourairports.com/airports/EPBY/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

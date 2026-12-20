@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Compare a guild emblem with the shop signs beneath the glass arcade. What changed when commerce moved under a roof in the nineteenth century?",
-      "more": []
+      "title": "A square rebuilt by tradespeople",
+      "text": "In 1695 French artillery devastated much of the Grand-Place. Imagine a brewer, a baker and a boatman each arguing for a more impressive new address than his neighbour. The guilds rebuilt within a remarkably short period. Look for the ship’s stern on Le Cornet, associated with the boatmen. Once someone spots it, let the group search the other façades for clues to occupations before consulting a list of house names.",
+      "more": [
+        "Compare a guild emblem with the shop signs beneath the glass arcade. What changed when commerce moved under a roof in the nineteenth century?"
+      ],
+      "photo": {
+        "author": "Bruxelles_Manneken_Pis.jpg: Myrabella derivative work: Myrabella (talk)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-brussels-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Bruxelles_Manneken_Pis_cropped.jpg",
+        "w": 500,
+        "h": 753,
+        "caption": "Manneken Pis · Brussels",
+        "alt": "Manneken Pis, Brussels",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Where the river went",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Brussels with room for a break",
+      "text": "Here is a worked example for a group starting at Brussels Town Hall at 09:00. Finish there at 09:35 and aim for Maison du Roi at 10:05. That gives you 1 hour at the second stop before a break at 11:05. Put Galeries Royales Saint-Hubert on the itinerary for 12:20 and you would finish around 12:50.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Maison du Roi and Galeries Royales Saint-Hubert, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Brussels Town Hall and Galeries Royales Saint-Hubert. Together they need about 1 hour 5 minutes on site. Leaving Maison du Roi for another day saves 1 hour plus any detour. With a three-hour window, that leaves 1 hour 55 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Maison du Roi at about 1 hour. The two remaining stops add up to 1 hour 5 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Brussels",
       "text": "For an outdoor visit to Brussels, compare June (16.7°C, about 63 mm of precipitation and 16.3 hours of daylight) with September (15.0°C, about 55 mm of precipitation and 12.4 hours of daylight). The earlier trip gives you roughly 3.9 more hours of light for the last stop at Galeries Royales Saint-Hubert.",
       "more": [
         "July has the highest monthly mean near Brussels at 18.6°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to 2.6°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
-        "August averages about 79 mm of precipitation over the month, compared with 38 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+        "August averages about 79 mm of precipitation over the month, compared with 38 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out.",
+        "If you prefer mild conditions and can choose between consecutive months, consider August and September. Their monthly means are 18.1°C and 15.0°C. For the lower precipitation total, September is the better bet of the two on these figures.",
+        "In December, the 7.7 hours of light near Brussels leave about 3.9 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 8.6 hours. Extra light helps with photography on the way back from Galeries Royales Saint-Hubert, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Brussels",
       "text": "Bruxelles-Central puts the old square within a short walk. Do not confuse Brussels Airport at Zaventem with the separate Charleroi airport south of the capital.",
       "more": [
-        "Brussels Airport (BRU) is one possible gateway, roughly 11 km from Brussels in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Brussels Airport (BRU) is one possible gateway, roughly 11 km from Brussels in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Brussels, work backwards from the last practical journey home. Deduct the trip from Galeries Royales Saint-Hubert to your departure point, then another 30 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:20 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Giorgio Galeotti",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "file": "guide-brussels-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Cathedrale_des_Saints_Michel_et_Gudule_-_Bruxelles%2C_Belgium_-_October_31%2C_2010_-_panoramio.jpg",
+        "w": 500,
+        "h": 886,
+        "caption": "Cathedral of St Michael and St Gudula · Brussels",
+        "alt": "Cathedral of St Michael and St Gudula, Brussels",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Where can we understand the square if an event fills it?",
@@ -112,17 +150,17 @@
     {
       "label": "Explore Leuven",
       "url": "/hotels/europe/be/Leuven.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Brussels · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=4.353&latitude=50.847&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "BRU · airport reference",
       "url": "https://ourairports.com/airports/EBBR/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Ask how many separate jobs went into one printed page. Follow a letter from the type case to a proof and look for the point at which a mistake became expensive.",
-      "more": []
+      "title": "The price of a printing mistake",
+      "text": "At the Plantin house, follow one printed line backwards. A reader sees words, a compositor saw individual pieces of metal, and a founder needed a matrix to cast each letter. Now imagine setting a multilingual Bible in parallel columns with scripts read in opposite directions. Plantin’s great Antwerp Bible makes the scale of that undertaking tangible. Leave time for the workrooms even if the bound volumes are your main reason for coming.",
+      "more": [
+        "Ask how many separate jobs went into one printed page. Follow a letter from the type case to a proof and look for the point at which a mistake became expensive."
+      ],
+      "photo": {
+        "author": "Fred Romero from Paris, France",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "file": "guide-antwerp-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Antwerpen_-_Station_Antwerpen-Centraal_%2811%29.jpg",
+        "w": 960,
+        "h": 693,
+        "caption": "Central Station · Antwerp",
+        "alt": "Central Station, Antwerp",
+        "commonsCopy": true
+      }
     },
     {
       "title": "A second port on the map",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Antwerp with room for a break",
+      "text": "Here is a worked example for a group starting at Grote Markt at 09:00. Finish there at 09:30 and aim for Plantin-Moretus Museum at 10:00. That gives you 1 hour 40 minutes at the second stop before a break at 11:40. Put Sint-Annatunnel entrance on the itinerary for 12:55 and you would finish around 13:15.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Plantin-Moretus Museum and Sint-Annatunnel entrance, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Plantin-Moretus Museum and Sint-Annatunnel entrance. Together they need about 2 hours on site. Leaving Grote Markt for another day saves 30 minutes plus any detour. With a three-hour window, that leaves 1 hour for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Plantin-Moretus Museum at about 1 hour 40 minutes. The two remaining stops add up to 50 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Antwerp",
       "text": "For an outdoor visit to Antwerp, compare June (16.7°C, about 63 mm of precipitation and 16.3 hours of daylight) with September (15.0°C, about 55 mm of precipitation and 12.4 hours of daylight). The earlier trip gives you roughly 3.9 more hours of light for the last stop at Sint-Annatunnel entrance.",
       "more": [
         "July has the highest monthly mean near Antwerp at 18.6°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to 2.6°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
-        "August averages about 79 mm of precipitation over the month, compared with 38 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+        "August averages about 79 mm of precipitation over the month, compared with 38 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out.",
+        "If you prefer mild conditions and can choose between consecutive months, consider August and September. Their monthly means are 18.1°C and 15.0°C. For the lower precipitation total, September is the better bet of the two on these figures.",
+        "In December, the 7.7 hours of light near Antwerp leave about 3.5 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 8.6 hours. Extra light helps with photography on the way back from Sint-Annatunnel entrance, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Antwerp",
       "text": "Antwerpen-Centraal merits a few minutes for the station hall itself. Compare the walk along the Meir with a tram connection if the family has large cases.",
       "more": [
-        "Brussels Airport (BRU) is one possible gateway, roughly 36 km from Antwerp in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Brussels Airport (BRU) is one possible gateway, roughly 36 km from Antwerp in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Antwerp, work backwards from the last practical journey home. Deduct the trip from Sint-Annatunnel entrance to your departure point, then another 20 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:55 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Mark Ahsmann",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-antwerp-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Meir_and_Boerentoren_2.JPG",
+        "w": 960,
+        "h": 720,
+        "caption": "Meir and the Boerentoren · Antwerp",
+        "alt": "Meir and the Boerentoren, Antwerp",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Can the printing visit work for a child who cannot read yet?",
@@ -112,17 +150,17 @@
     {
       "label": "Explore Brussels",
       "url": "/hotels/europe/be/Brussels.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Antwerp · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=4.4&latitude=51.218&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "BRU · airport reference",
       "url": "https://ourairports.com/airports/EBBR/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

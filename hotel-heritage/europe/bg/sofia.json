@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Separate Boyana from the central walk with a planned transfer. Ask what clothing tells us about rank and allow for controlled entry to the painted interior.",
-      "more": []
+      "title": "A portrait before the Renaissance",
+      "text": "At Boyana, try to find the donors Kaloyan and Desislava in the paintings dated to 1259. Notice what each person carries and how the clothing describes rank. A portrait in a church could record the gift that paid for the building while asking future generations to remember the giver. With only a brief look inside, choosing one pair of figures in advance can be more rewarding than trying to scan every wall.",
+      "more": [
+        "Separate Boyana from the central walk with a planned transfer. Ask what clothing tells us about rank and allow for controlled entry to the painted interior."
+      ],
+      "photo": {
+        "author": "Deensel",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "file": "guide-sofia-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Cathedral_Saint_Alexander_Nevsky_%2823997180108%29.jpg",
+        "w": 960,
+        "h": 814,
+        "caption": "Alexander Nevsky Cathedral · Sofia",
+        "alt": "Alexander Nevsky Cathedral, Sofia",
+        "commonsCopy": true
+      }
     },
     {
       "title": "A spring in the city",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Sofia with room for a break",
+      "text": "Here is a worked example for a group starting at Serdica archaeological complex at 09:00. Finish there at 09:40 and aim for Alexander Nevsky Cathedral at 10:10. That gives you 30 minutes at the second stop before a break at 10:40. Put Boyana Church on the itinerary for 11:55 and you would finish around 12:35.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Alexander Nevsky Cathedral and Boyana Church, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Alexander Nevsky Cathedral and Boyana Church. Together they need about 1 hour 10 minutes on site. Leaving Serdica archaeological complex for another day saves 40 minutes plus any detour. With a three-hour window, that leaves 1 hour 50 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Serdica archaeological complex at about 40 minutes. The two remaining stops add up to 1 hour 10 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Sofia",
       "text": "For an outdoor visit to Sofia, compare June (18.3°C, about 85 mm of precipitation and 15.1 hours of daylight) with September (16.3°C, about 54 mm of precipitation and 12.3 hours of daylight). The earlier trip gives you roughly 2.8 more hours of light for the last stop at Boyana Church.",
       "more": [
         "August has the highest monthly mean near Sofia at 21.2°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to -2.3°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
-        "June averages about 85 mm of precipitation over the month, compared with 42 mm in November. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+        "June averages about 85 mm of precipitation over the month, compared with 42 mm in November. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out.",
+        "If you prefer mild conditions and can choose between consecutive months, consider August and September. Their monthly means are 21.2°C and 16.3°C. For the lower precipitation total, September is the better bet of the two on these figures.",
+        "In December, the 8.9 hours of light near Sofia leave about 5.3 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 6.2 hours. Extra light helps with photography on the way back from Boyana Church, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Sofia",
       "text": "The airport metro connection is associated with Terminal 2. Check the interterminal arrangement for your flight and reserve a separate cross-city journey for Boyana.",
       "more": [
-        "Sofia Airport (SOF) is one possible gateway, roughly 7 km from Sofia in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Sofia Airport (SOF) is one possible gateway, roughly 7 km from Sofia in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Sofia, work backwards from the last practical journey home. Deduct the trip from Boyana Church to your departure point, then another 40 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 11:55 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Pudelek (Marcin Szala)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-sofia-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Ivan_Vazov_National_Theatre%2C_Sofia.JPG",
+        "w": 960,
+        "h": 679,
+        "caption": "Ivan Vazov National Theatre · Sofia",
+        "alt": "Ivan Vazov National Theatre, Sofia",
+        "commonsCopy": true
+      }
     },
     {
       "title": "What if the Boyana visit is fully booked?",
@@ -121,17 +159,17 @@
     {
       "label": "Explore Kazanlak",
       "url": "/hotels/europe/bg/Kazanlak.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Sofia · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=23.33&latitude=42.7&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "SOF · airport reference",
       "url": "https://ourairports.com/airports/LBSF/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

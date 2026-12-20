@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Walk the distance between the forts at street level before deciding on a climb. Ask how a firing ground could become the island’s social gathering place.",
-      "more": []
+      "title": "A cricket pitch between fortifications",
+      "text": "The broad Spianada once kept an open field in front of the fortress. Later generations found room here for public promenades and cricket, a legacy of British rule. From under the Liston arcades, trace the distance to the old defences. The same expanse that would have exposed an approaching force now allows a long view of people playing, strolling or settling in for coffee.",
+      "more": [
+        "Walk the distance between the forts at street level before deciding on a climb. Ask how a firing ground could become the island’s social gathering place."
+      ],
+      "photo": {
+        "author": "Ian Pitchford at English Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-corfu-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Corfu_town.jpg",
+        "w": 960,
+        "h": 720,
+        "caption": "Town view · Corfu",
+        "alt": "Town view, Corfu",
+        "commonsCopy": true
+      }
     },
     {
       "title": "The sound of a procession",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Corfu with room for a break",
+      "text": "Here is a worked example for a group starting at Old Fortress Corfu at 09:00. Finish there at 10:10 and aim for Liston Corfu at 10:40. That gives you 35 minutes at the second stop before a break at 11:15. Put New Fortress Corfu on the itinerary for 12:30 and you would finish around 13:20.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Liston Corfu and New Fortress Corfu, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Old Fortress Corfu and Liston Corfu. Together they need about 1 hour 45 minutes on site. Leaving New Fortress Corfu for another day saves 50 minutes plus any detour. With a three-hour window, that leaves 1 hour 15 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Old Fortress Corfu at about 1 hour 10 minutes. The two remaining stops add up to 1 hour 25 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Corfu",
       "text": "For an outdoor visit to Corfu, compare April (15.6°C, about 55 mm of precipitation and 13 hours of daylight) with October (20.0°C, about 115 mm of precipitation and 10.9 hours of daylight). The earlier trip gives you roughly 2.1 more hours of light for the last stop at New Fortress Corfu.",
       "more": [
         "August has the highest monthly mean near Corfu at 26.8°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 11.0°C. Check evening conditions before deciding how far to walk back after dinner.",
-        "December averages about 155 mm of precipitation over the month, compared with 16 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+        "December averages about 155 mm of precipitation over the month, compared with 16 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit.",
+        "If you prefer mild conditions and can choose between consecutive months, consider April and May. Their monthly means are 15.6°C and 19.4°C. For the lower precipitation total, May is the better bet of the two on these figures.",
+        "In December, the 9.2 hours of light near Corfu leave about 4.9 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 5.6 hours. Extra light helps with photography on the way back from New Fortress Corfu, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Corfu",
       "text": "The airport and the intercity coach terminal are outside the heart of the old town. Confirm whether a local bus calls near San Rocco or the harbour.",
       "more": [
-        "Corfu Ioannis Kapodistrias International Airport (CFU) is one possible gateway, roughly 3 km from Corfu in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Corfu Ioannis Kapodistrias International Airport (CFU) is one possible gateway, roughly 3 km from Corfu in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Corfu, work backwards from the last practical journey home. Deduct the trip from New Fortress Corfu to your departure point, then another 50 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:30 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "User:Ggia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-corfu-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:20100728_Corfu_island_old_town_panoramic_Greece.jpg",
+        "w": 960,
+        "h": 173,
+        "caption": "Island landscape · Corfu",
+        "alt": "Island landscape, Corfu",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Which fortress should a first-time visitor choose?",
@@ -121,17 +159,17 @@
     {
       "label": "Explore Gjirokastër",
       "url": "/hotels/europe/al/Gjirokast%C3%ABr.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Corfu · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=19.921&latitude=39.624&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "CFU · airport reference",
       "url": "https://ourairports.com/airports/LGKR/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

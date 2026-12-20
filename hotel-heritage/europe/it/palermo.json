@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Check palace access first. Ask the group to compare the folded wooden forms overhead with a mosaic surface and describe how each catches light from a small opening.",
-      "more": []
+      "title": "Reading a ceiling from the floor",
+      "text": "In the Palatine Chapel, let your eyes travel from the patterned pavement to the gold mosaics and then to the carved wooden ceiling. The small projecting cells overhead belong to a technique known as muqarnas. The Norman court drew on craftspeople trained in several Mediterranean traditions. A useful way to discuss their work is to choose one material each and describe what its maker had to do before it could catch light.",
+      "more": [
+        "Check palace access first. Ask the group to compare the folded wooden forms overhead with a mosaic surface and describe how each catches light from a small opening."
+      ],
+      "photo": {
+        "author": "Allie_Caulfield",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "file": "guide-palermo-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:2009-03-22_03-29_Sizilien_099_Palermo%2C_Porta_Nuova_%283412440502%29.jpg",
+        "w": 500,
+        "h": 751,
+        "caption": "Historic architecture · Palermo",
+        "alt": "Historic architecture, Palermo",
+        "commonsCopy": true
+      }
     },
     {
       "title": "A cathedral beyond the city",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Palermo with room for a break",
+      "text": "Here is a worked example for a group starting at Palazzo dei Normanni at 09:00. Finish there at 09:35 and aim for Cappella Palatina at 10:05. That gives you 45 minutes at the second stop before a break at 10:50. Put Palermo Cathedral on the itinerary for 12:05 and you would finish around 13:00.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Cappella Palatina and Palermo Cathedral, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Palazzo dei Normanni and Cappella Palatina. Together they need about 1 hour 20 minutes on site. Leaving Palermo Cathedral for another day saves 55 minutes plus any detour. With a three-hour window, that leaves 1 hour 40 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Palermo Cathedral at about 55 minutes. The two remaining stops add up to 1 hour 20 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Palermo",
       "text": "For an outdoor visit to Palermo, compare May (18.1°C, about 27 mm of precipitation and 14.1 hours of daylight) with November (15.4°C, about 87 mm of precipitation and 9.9 hours of daylight). The earlier trip gives you roughly 4.2 more hours of light for the last stop at Palermo Cathedral.",
       "more": [
         "August has the highest monthly mean near Palermo at 26.4°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In February the mean falls to 10.1°C. Check evening conditions before deciding how far to walk back after dinner.",
-        "January averages about 97 mm of precipitation over the month, compared with 7 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+        "January averages about 97 mm of precipitation over the month, compared with 7 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit.",
+        "If you prefer mild conditions and can choose between consecutive months, consider April and May. Their monthly means are 14.5°C and 18.1°C. For the lower precipitation total, May is the better bet of the two on these figures.",
+        "In December, the 9.4 hours of light near Palermo leave about 5.4 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 5.2 hours. Extra light helps with photography on the way back from Palermo Cathedral, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Palermo",
       "text": "Compare the airport train and coach according to the side of the old city you need. Palazzo Reale-Orleans is worth checking for a palace-first itinerary.",
       "more": [
-        "Falcone–Borsellino Airport (PMO) is one possible gateway, roughly 24 km from Palermo in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Falcone–Borsellino Airport (PMO) is one possible gateway, roughly 24 km from Palermo in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Palermo, work backwards from the last practical journey home. Deduct the trip from Palermo Cathedral to your departure point, then another 55 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:05 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Bengt Nyman",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "file": "guide-palermo-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Palermo_0613_2013.jpg",
+        "w": 960,
+        "h": 628,
+        "caption": "City view · Palermo",
+        "alt": "City view, Palermo",
+        "commonsCopy": true
+      }
     },
     {
       "title": "What should a family compare in the two religious buildings?",
@@ -121,17 +159,17 @@
     {
       "label": "Explore Cefalù",
       "url": "/hotels/europe/it/Cefalu.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Palermo · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=13.352&latitude=38.111&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "PMO · airport reference",
       "url": "https://ourairports.com/airports/LICJ/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

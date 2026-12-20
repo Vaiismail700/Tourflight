@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Choose the hill first in hot weather if your ticket allows. Ask where the columns first overlap into a solid wall and where an opening reveals the city beyond.",
-      "more": []
+      "title": "A procession at eye level",
+      "text": "In the Acropolis Museum, the arrangement of the Parthenon Gallery lets you follow the direction of the carved procession. Pick out a rider adjusting his position or an animal being led forward. Later, from the permitted path beside the temple, look up towards the original height of the frieze inside the colonnade. Details that were easy to study indoors would have been glimpsed through columns and deep shadow.",
+      "more": [
+        "Choose the hill first in hot weather if your ticket allows. Ask where the columns first overlap into a solid wall and where an opening reveals the city beyond."
+      ],
+      "photo": {
+        "author": "George E. Koronaios",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "guide-athens-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Zappeion_Megaron_on_February_3%2C_2021.jpg",
+        "w": 960,
+        "h": 640,
+        "caption": "Zappeion · Athens",
+        "alt": "Zappeion, Athens",
+        "commonsCopy": true
+      }
     },
     {
       "title": "The city that watched the hill",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Athens with room for a break",
+      "text": "Here is a worked example for a group starting at Acropolis Museum at 09:00. Finish there at 10:30 and aim for Propylaia Athens at 11:00. That gives you 25 minutes at the second stop before a break at 11:25. Put Parthenon on the itinerary for 12:40 and you would finish around 13:45.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Propylaia Athens and Parthenon, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Propylaia Athens and Parthenon. Together they need about 1 hour 30 minutes on site. Leaving Acropolis Museum for another day saves 1 hour 30 minutes plus any detour. With a three-hour window, that leaves 1 hour 30 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Acropolis Museum at about 1 hour 30 minutes. The two remaining stops add up to 1 hour 30 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Athens",
       "text": "For an outdoor visit to Athens, compare April (14.8°C, about 30 mm of precipitation and 13 hours of daylight) with October (19.1°C, about 49 mm of precipitation and 11 hours of daylight). The earlier trip gives you roughly 2.0 more hours of light for the last stop at Parthenon.",
       "more": [
         "July has the highest monthly mean near Athens at 27.5°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 9.2°C. Check evening conditions before deciding how far to walk back after dinner.",
-        "December averages about 86 mm of precipitation over the month, compared with 8 mm in August. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+        "December averages about 86 mm of precipitation over the month, compared with 8 mm in August. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit.",
+        "If you prefer mild conditions and can choose between consecutive months, consider April and May. Their monthly means are 14.8°C and 19.9°C. For the lower precipitation total, May is the better bet of the two on these figures.",
+        "In December, the 9.4 hours of light near Athens leave about 4.7 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 5.2 hours. Extra light helps with photography on the way back from Parthenon, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Athens",
       "text": "At the airport distinguish city metro services from suburban rail. Choose an arrival near the south slope for the museum and check the gate printed on the Acropolis ticket.",
       "more": [
-        "Athens Eleftherios Venizelos International Airport (ATH) is one possible gateway, roughly 20 km from Athens in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Athens Eleftherios Venizelos International Airport (ATH) is one possible gateway, roughly 20 km from Athens in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Athens, work backwards from the last practical journey home. Deduct the trip from Parthenon to your departure point, then another 1 hour 5 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:40 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Thomas Wolf, www.foto-tw.de",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-athens-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Akademie_von_Athen.jpg",
+        "w": 960,
+        "h": 827,
+        "caption": "Academy of Athens · Athens",
+        "alt": "Academy of Athens, Athens",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Can we do the hill and museum in one morning?",
@@ -121,17 +159,17 @@
     {
       "label": "Explore Delphi",
       "url": "/hotels/europe/gr/Delphi.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Athens · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=23.728&latitude=37.984&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "ATH · airport reference",
       "url": "https://ourairports.com/airports/LGAV/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

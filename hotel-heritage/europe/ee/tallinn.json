@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Find a high opening too inconvenient for a normal doorway. Ask how a bale might reach it and why the storage floor would be kept above street level.",
-      "more": []
+      "title": "Why an upstairs door opens into air",
+      "text": "High on a Tallinn merchant house you may see what looks like a doorway with no balcony. Look for a beam above it. Goods could be hoisted directly from the street into storage while people lived and traded lower down. Along Pikk, compare the size of these openings with the door that admitted customers. It is a quick way to reconstruct a warehouse from the pavement without entering a private building.",
+      "more": [
+        "Find a high opening too inconvenient for a normal doorway. Ask how a bale might reach it and why the storage floor would be kept above street level."
+      ],
+      "photo": {
+        "author": "Ben Bender",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-tallinn-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Old_Town_of_Tallinn%2C_Tallinn%2C_Estonia_-_panoramio_%2858_cropped%29.jpg",
+        "w": 960,
+        "h": 420,
+        "caption": "Old town · Tallinn",
+        "alt": "Old town, Tallinn",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Beyond the gates",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Tallinn with room for a break",
+      "text": "Here is a worked example for a group starting at Town Hall Square at 09:00. Finish there at 09:25 and aim for Pikk Street at 09:55. That gives you 45 minutes at the second stop before a break at 10:40. Put Kohtuotsa viewing platform on the itinerary for 11:55 and you would finish around 12:25.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Pikk Street and Kohtuotsa viewing platform, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Town Hall Square and Pikk Street. Together they need about 1 hour 10 minutes on site. Leaving Kohtuotsa viewing platform for another day saves 30 minutes plus any detour. With a three-hour window, that leaves 1 hour 50 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Pikk Street at about 45 minutes. The two remaining stops add up to 55 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Tallinn",
       "text": "For an outdoor visit to Tallinn, compare June (14.2°C, about 72 mm of precipitation and 18.2 hours of daylight) with August (17.5°C, about 72 mm of precipitation and 15.3 hours of daylight). The earlier trip gives you roughly 2.9 more hours of light for the last stop at Kohtuotsa viewing platform.",
       "more": [
         "July has the highest monthly mean near Tallinn at 18.2°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In February the mean falls to -4.7°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
-        "June averages about 72 mm of precipitation over the month, compared with 40 mm in March. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+        "June averages about 72 mm of precipitation over the month, compared with 40 mm in March. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out.",
+        "If you prefer mild conditions and can choose between consecutive months, consider June and July. Their monthly means are 14.2°C and 18.2°C. For the lower precipitation total, July is the better bet of the two on these figures.",
+        "In December, the 5.8 hours of light near Tallinn leave about 2.4 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 12.4 hours. Extra light helps with photography on the way back from Kohtuotsa viewing platform, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Tallinn",
       "text": "Arrivals by ferry and by air approach opposite sides of the capital. Pick a named gate near the hotel instead of asking a driver to reach a pedestrian lane.",
       "more": [
-        "Lennart Meri Tallinn Airport (TLL) is one possible gateway, roughly 6 km from Tallinn in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Lennart Meri Tallinn Airport (TLL) is one possible gateway, roughly 6 km from Tallinn in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Tallinn, work backwards from the last practical journey home. Deduct the trip from Kohtuotsa viewing platform to your departure point, then another 30 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 11:55 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Sander Valdre",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "file": "guide-tallinn-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Tallinn_skyline_2025.jpg",
+        "w": 960,
+        "h": 659,
+        "caption": "City skyline · Tallinn",
+        "alt": "City skyline, Tallinn",
+        "commonsCopy": true
+      }
     },
     {
       "title": "What would you change for a winter afternoon?",
@@ -112,17 +150,17 @@
     {
       "label": "Explore Helsinki",
       "url": "/hotels/europe/fi/Helsinki.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Tallinn · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=24.745&latitude=59.437&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "TLL · airport reference",
       "url": "https://ourairports.com/airports/EETN/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

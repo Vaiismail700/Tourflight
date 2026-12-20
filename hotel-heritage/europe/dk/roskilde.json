@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Compare the space needed by a cargo vessel and a longship. Which one would carry the supplies for a building campaign, and which might defend the route?",
-      "more": []
+      "title": "The ships that never came home",
+      "text": "The Skuldelev vessels were deliberately sunk to obstruct a channel in the fjord. Before reading their labels, compare the broad belly of a cargo vessel with the lines of a long warship. One had to accommodate goods, the other many people working in rhythm. Saving the pieces of several different hulls from a single barrier gave archaeologists an unusually rich picture of the kinds of journeys that met here.",
+      "more": [
+        "Compare the space needed by a cargo vessel and a longship. Which one would carry the supplies for a building campaign, and which might defend the route?"
+      ],
+      "photo": {
+        "author": "Mskraft",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-roskilde-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Boserup_Skov%2C_Roskilde.jpg",
+        "w": 960,
+        "h": 543,
+        "caption": "Boserup Forest · Roskilde",
+        "alt": "Boserup Forest, Roskilde",
+        "commonsCopy": true
+      }
     },
     {
       "title": "When a ship becomes an experiment",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Roskilde with room for a break",
+      "text": "Here is a worked example for a group starting at Stændertorvet at 09:00. Finish there at 09:15 and aim for Roskilde Cathedral at 09:45. That gives you 1 hour 10 minutes at the second stop before a break at 10:55. Put Viking Ship Museum on the itinerary for 12:10 and you would finish around 13:40.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Roskilde Cathedral and Viking Ship Museum, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Stændertorvet and Roskilde Cathedral. Together they need about 1 hour 25 minutes on site. Leaving Viking Ship Museum for another day saves 1 hour 30 minutes plus any detour. With a three-hour window, that leaves 1 hour 35 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Viking Ship Museum at about 1 hour 30 minutes. The two remaining stops add up to 1 hour 25 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Roskilde",
       "text": "For an outdoor visit to Roskilde, compare June (15.3°C, about 68 mm of precipitation and 17.2 hours of daylight) with August (17.7°C, about 82 mm of precipitation and 14.8 hours of daylight). The earlier trip gives you roughly 2.4 more hours of light for the last stop at Viking Ship Museum.",
       "more": [
         "July has the highest monthly mean near Roskilde at 17.9°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In February the mean falls to 0.8°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
-        "August averages about 82 mm of precipitation over the month, compared with 35 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+        "August averages about 82 mm of precipitation over the month, compared with 35 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out.",
+        "If you prefer mild conditions and can choose between consecutive months, consider June and July. Their monthly means are 15.3°C and 17.9°C. For the lower precipitation total, June is the better bet of the two on these figures.",
+        "In December, the 6.8 hours of light near Roskilde leave about 2.1 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 10.4 hours. Extra light helps with photography on the way back from Viking Ship Museum, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Roskilde",
       "text": "Look for a rail connection through Copenhagen towards Roskilde. Leave bags near the town centre before descending to the ships, as the railway lies back uphill.",
       "more": [
-        "Copenhagen Kastrup Airport (CPH) is one possible gateway, roughly 36 km from Roskilde in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Copenhagen Kastrup Airport (CPH) is one possible gateway, roughly 36 km from Roskilde in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Roskilde, work backwards from the last practical journey home. Deduct the trip from Viking Ship Museum to your departure point, then another 1 hour 30 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:10 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "xiquinhosilva",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "file": "guide-roskilde-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Roskilde_Palace%2C_Denmark.jpg",
+        "w": 960,
+        "h": 562,
+        "caption": "Roskilde Palace · Roskilde",
+        "alt": "Roskilde Palace, Roskilde",
+        "commonsCopy": true
+      }
     },
     {
       "title": "What if there is time for only one museum activity?",
@@ -121,17 +159,17 @@
     {
       "label": "Explore Helsingør",
       "url": "/hotels/europe/dk/Helsingor.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Roskilde · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=12.083&latitude=55.65&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "CPH · airport reference",
       "url": "https://ourairports.com/airports/EKCH/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

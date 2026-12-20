@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Find a carved task associated with a month and compare it with the work needed to maintain a garden reached by boat. Confirm departures before walking to the landing.",
-      "more": []
+      "title": "Vegetables by water",
+      "text": "In the Hortillonnages, narrow channels divide plots that look almost continuous from a distance. Market gardeners once carried produce by boat towards the centre of Amiens. At the landing, look at the relationship between a loaded boat and the height of a bank. Think through the journey of a crate of leeks from wet soil to a market stall. The practical value of a shallow hull becomes obvious.",
+      "more": [
+        "Find a carved task associated with a month and compare it with the work needed to maintain a garden reached by boat. Confirm departures before walking to the landing."
+      ],
+      "photo": {
+        "author": "John Williams from Chamonix- Temporarily, France",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "file": "guide-amiens-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:V%C3%A9lam_Amiens.jpg",
+        "w": 960,
+        "h": 622,
+        "caption": "Vélam bicycles · Amiens",
+        "alt": "Vélam bicycles, Amiens",
+        "commonsCopy": true
+      }
     },
     {
       "title": "A novelist’s view of Amiens",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Amiens with room for a break",
+      "text": "Here is a worked example for a group starting at Amiens Cathedral at 09:00. Finish there at 10:00 and aim for Quai Bélu at 10:30. That gives you 35 minutes at the second stop before a break at 11:05. Put Hortillonnages boat landing on the itinerary for 12:20 and you would finish around 13:25.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Quai Bélu and Hortillonnages boat landing, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Amiens Cathedral and Quai Bélu. Together they need about 1 hour 35 minutes on site. Leaving Hortillonnages boat landing for another day saves 1 hour 5 minutes plus any detour. With a three-hour window, that leaves 1 hour 25 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Hortillonnages boat landing at about 1 hour 5 minutes. The two remaining stops add up to 1 hour 35 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Amiens",
       "text": "For an outdoor visit to Amiens, compare June (15.8°C, about 59 mm of precipitation and 16.1 hours of daylight) with August (17.4°C, about 73 mm of precipitation and 14.3 hours of daylight). The earlier trip gives you roughly 1.8 more hours of light for the last stop at Hortillonnages boat landing.",
       "more": [
         "July has the highest monthly mean near Amiens at 17.7°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to 2.9°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
-        "December averages about 78 mm of precipitation over the month, compared with 42 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+        "December averages about 78 mm of precipitation over the month, compared with 42 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out.",
+        "If you prefer mild conditions and can choose between consecutive months, consider June and July. Their monthly means are 15.8°C and 17.7°C. For the lower precipitation total, June is the better bet of the two on these figures.",
+        "In December, the 7.9 hours of light near Amiens leave about 3.5 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 8.2 hours. Extra light helps with photography on the way back from Hortillonnages boat landing, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Amiens",
       "text": "A flight into Charles de Gaulle does not place you at Paris Gare du Nord. Compare a regional connection from the airport with the total journey via central Paris.",
       "more": [
-        "Charles de Gaulle International Airport (CDG) is one possible gateway, roughly 100 km from Amiens in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Charles de Gaulle International Airport (CDG) is one possible gateway, roughly 100 km from Amiens in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Amiens, work backwards from the last practical journey home. Deduct the trip from Hortillonnages boat landing to your departure point, then another 1 hour 5 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:20 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Claude Shoshany",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-amiens-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Amiens_St_Roch_%28ext%C3%A9rieur%29.jpg",
+        "w": 960,
+        "h": 720,
+        "caption": "Saint-Roch · Amiens",
+        "alt": "Saint-Roch, Amiens",
+        "commonsCopy": true
+      }
     },
     {
       "title": "How can we see the gardens without getting into a small boat?",
@@ -121,17 +159,17 @@
     {
       "label": "Explore Versailles",
       "url": "/hotels/europe/fr/Versailles.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Amiens · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=2.299&latitude=49.892&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "CDG · airport reference",
       "url": "https://ourairports.com/airports/LFPG/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

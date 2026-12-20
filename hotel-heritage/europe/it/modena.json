@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Choose one sequence of figures and ask visitors to work out the order of events before reading a label. Compare the scale of the storytelling with the tower seen from a side street.",
-      "more": []
+      "title": "What happened in the first garden",
+      "text": "On the cathedral façade, Wiligelmo’s reliefs tell episodes from Genesis. Follow the figures from one scene to the next and watch how a hand or a bent back carries the story forward. A child can often put the episodes in order without knowing their names. Step back into the square afterwards. The height of the carvings and the space available to gather beneath them matter as much as the individual expressions.",
+      "more": [
+        "Choose one sequence of figures and ask visitors to work out the order of events before reading a label. Compare the scale of the storytelling with the tower seen from a side street."
+      ],
+      "photo": {
+        "author": "Chris Olszewski",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "guide-modena-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Modena_Cathedral_Duomo_Exterior.jpg",
+        "w": 500,
+        "h": 667,
+        "caption": "Cathedral · Modena",
+        "alt": "Cathedral, Modena",
+        "commonsCopy": true
+      }
     },
     {
       "title": "The economics of slow vinegar",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Modena with room for a break",
+      "text": "Here is a worked example for a group starting at Piazza Grande Modena at 09:00. Finish there at 09:25 and aim for Modena Cathedral at 09:55. That gives you 55 minutes at the second stop before a break at 10:50. Put Ghirlandina Tower on the itinerary for 12:05 and you would finish around 12:40.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Modena Cathedral and Ghirlandina Tower, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Piazza Grande Modena and Modena Cathedral. Together they need about 1 hour 20 minutes on site. Leaving Ghirlandina Tower for another day saves 35 minutes plus any detour. With a three-hour window, that leaves 1 hour 40 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Modena Cathedral at about 55 minutes. The two remaining stops add up to 1 hour before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Modena",
       "text": "For an outdoor visit to Modena, compare May (16.6°C, about 60 mm of precipitation and 14.6 hours of daylight) with September (18.8°C, about 59 mm of precipitation and 12.3 hours of daylight). The earlier trip gives you roughly 2.3 more hours of light for the last stop at Ghirlandina Tower.",
       "more": [
         "July has the highest monthly mean near Modena at 24.8°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 2.7°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
-        "November averages about 88 mm of precipitation over the month, compared with 39 mm in July. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+        "November averages about 88 mm of precipitation over the month, compared with 39 mm in July. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out.",
+        "If you prefer mild conditions and can choose between consecutive months, consider September and October. Their monthly means are 18.8°C and 13.7°C. For the lower precipitation total, September is the better bet of the two on these figures.",
+        "In December, the 8.6 hours of light near Modena leave about 4.9 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 6.8 hours. Extra light helps with photography on the way back from Ghirlandina Tower, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Modena",
       "text": "A transfer to Bologna Centrale opens regional rail options to Modena. For a vinegar producer outside town, organise pickup before leaving the station.",
       "more": [
-        "Bologna Guglielmo Marconi Airport (BLQ) is one possible gateway, roughly 31 km from Modena in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Bologna Guglielmo Marconi Airport (BLQ) is one possible gateway, roughly 31 km from Modena in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Modena, work backwards from the last practical journey home. Deduct the trip from Ghirlandina Tower to your departure point, then another 35 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:05 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "J.P.Lon",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-modena-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Cotechino-Servito-Polenta-Lenticchie.jpg",
+        "w": 960,
+        "h": 687,
+        "caption": "Cotechino and polenta · Modena",
+        "alt": "Cotechino and polenta, Modena",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Is a tower climb the best way to see the cathedral?",
@@ -112,17 +150,17 @@
     {
       "label": "Explore San Gimignano",
       "url": "/hotels/europe/it/San%20Gimignano.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Modena · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=10.926&latitude=44.647&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "BLQ · airport reference",
       "url": "https://ourairports.com/airports/LIPE/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

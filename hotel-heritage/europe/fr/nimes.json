@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Compare the single formal ascent to the temple with the repeated arches around the arena. Ask which design would empty most quickly after a gathering.",
-      "more": []
+      "title": "A temple kept in use",
+      "text": "At the Maison Carrée, stand to one side and compare the free columns of the porch with those attached to the wall further back. The building has served several purposes since its dedication to heirs of Augustus. Continuous adaptation helped it survive when other Roman buildings supplied material for new construction. Ask which features would make a temple relatively easy to turn into a meeting room and which might get in the way.",
+      "more": [
+        "Compare the single formal ascent to the temple with the repeated arches around the arena. Ask which design would empty most quickly after a gathering."
+      ],
+      "photo": {
+        "author": "NEOMAES",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "guide-nimes-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:L%27amphith%C3%A9%C3%A2tre_de_N%C3%AEmes..jpg",
+        "w": 960,
+        "h": 720,
+        "caption": "Roman amphitheatre · Nimes",
+        "alt": "Roman amphitheatre, Nimes",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Where the water reached town",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Nimes with room for a break",
+      "text": "Here is a worked example for a group starting at Maison Carrée at 09:00. Finish there at 09:40 and aim for Nîmes Arena at 10:10. That gives you 1 hour at the second stop before a break at 11:10. Put Musée de la Romanité on the itinerary for 12:25 and you would finish around 13:45.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Nîmes Arena and Musée de la Romanité, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Maison Carrée and Nîmes Arena. Together they need about 1 hour 40 minutes on site. Leaving Musée de la Romanité for another day saves 1 hour 20 minutes plus any detour. With a three-hour window, that leaves 1 hour 20 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Musée de la Romanité at about 1 hour 20 minutes. The two remaining stops add up to 1 hour 40 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Nîmes",
       "text": "For an outdoor visit to Nîmes, compare May (16.6°C, about 65 mm of precipitation and 14.5 hours of daylight) with September (19.6°C, about 65 mm of precipitation and 12.3 hours of daylight). The earlier trip gives you roughly 2.2 more hours of light for the last stop at Musée de la Romanité.",
       "more": [
         "July has the highest monthly mean near Nîmes at 25.1°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 4.4°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
-        "October averages about 106 mm of precipitation over the month, compared with 30 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+        "October averages about 106 mm of precipitation over the month, compared with 30 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit.",
+        "If you prefer mild conditions and can choose between consecutive months, consider May and June. Their monthly means are 16.6°C and 21.9°C. For the lower precipitation total, June is the better bet of the two on these figures.",
+        "In December, the 8.7 hours of light near Nimes leave about 3.9 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 6.6 hours. Extra light helps with photography on the way back from Musée de la Romanité, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Nîmes",
       "text": "Distinguish Nîmes Centre from Nîmes Pont du Gard when buying train tickets. The latter needs another connection to reach the arena.",
       "more": [
-        "Nîmes-Arles-Camargue Airport (FNI) is one possible gateway, roughly 10 km from Nîmes in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Nîmes-Arles-Camargue Airport (FNI) is one possible gateway, roughly 10 km from Nîmes in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Nimes, work backwards from the last practical journey home. Deduct the trip from Musée de la Romanité to your departure point, then another 1 hour 20 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:25 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Rjdeadly",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "guide-nimes-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Mosaic_Nimes_1.jpg",
+        "w": 960,
+        "h": 671,
+        "caption": "Mosaic detail · Nimes",
+        "alt": "Mosaic detail, Nimes",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Which Roman building gives the best introduction for children?",
@@ -112,17 +150,17 @@
     {
       "label": "Explore Orange",
       "url": "/hotels/europe/fr/Orange.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Nîmes · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=4.36&latitude=43.838&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "FNI · airport reference",
       "url": "https://ourairports.com/airports/LFTW/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

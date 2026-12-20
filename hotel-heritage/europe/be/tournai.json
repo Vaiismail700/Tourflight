@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Where can a thick wall give way to a larger window? Use the exterior if conservation work closes a section, and trace the supports before naming the style.",
-      "more": []
+      "title": "Counting towers across the Scheldt",
+      "text": "A good way to lose an argument in Tournai is to describe the whole cathedral as Gothic. Start far enough away to count the five towers. Move towards the long eastern end and compare its windows with the round arches of the older nave. The builders kept a substantial Romanesque church while giving it a markedly different choir. A photograph from each end makes a useful pair when the interior is partly closed.",
+      "more": [
+        "Where can a thick wall give way to a larger window? Use the exterior if conservation work closes a section, and trace the supports before naming the style."
+      ],
+      "photo": {
+        "author": "Michielverbeek",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "guide-tournai-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Tournai%2C_la_Grand_Place_IMG_6461_2023-06-05_08.56.jpg",
+        "w": 960,
+        "h": 601,
+        "caption": "Grand-Place · Tournai",
+        "alt": "Grand-Place, Tournai",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Pictures made from thread",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Tournai with room for a break",
+      "text": "Here is a worked example for a group starting at Pont des Trous at 09:00. Finish there at 09:25 and aim for Tournai Cathedral at 09:55. That gives you 1 hour 5 minutes at the second stop before a break at 11:00. Put Grand-Place on the itinerary for 12:15 and you would finish around 12:45.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Tournai Cathedral and Grand-Place, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Pont des Trous and Tournai Cathedral. Together they need about 1 hour 30 minutes on site. Leaving Grand-Place for another day saves 30 minutes plus any detour. With a three-hour window, that leaves 1 hour 30 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Tournai Cathedral at about 1 hour 5 minutes. The two remaining stops add up to 55 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Tournai",
       "text": "For an outdoor visit to Tournai, compare June (16.3°C, about 61 mm of precipitation and 16.2 hours of daylight) with August (17.8°C, about 73 mm of precipitation and 14.3 hours of daylight). The earlier trip gives you roughly 1.9 more hours of light for the last stop at Grand-Place.",
       "more": [
         "July has the highest monthly mean near Tournai at 18.1°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to 3.0°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
-        "August averages about 73 mm of precipitation over the month, compared with 40 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+        "August averages about 73 mm of precipitation over the month, compared with 40 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out.",
+        "If you prefer mild conditions and can choose between consecutive months, consider June and July. Their monthly means are 16.3°C and 18.1°C. For the lower precipitation total, June is the better bet of the two on these figures.",
+        "In December, the 7.8 hours of light near Tournai leave about 4.0 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 8.4 hours. Extra light helps with photography on the way back from Grand-Place, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Tournai",
       "text": "Check the rail connection via Brussels and allow time to cross the Scheldt from Tournai station. The station square and the cathedral quarter are separate meeting points.",
       "more": [
-        "Brussels Airport (BRU) is one possible gateway, roughly 84 km from Tournai in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Brussels Airport (BRU) is one possible gateway, roughly 84 km from Tournai in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Tournai, work backwards from the last practical journey home. Deduct the trip from Grand-Place to your departure point, then another 30 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:15 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Trougnouf (Benoit Brummer)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "file": "guide-tournai-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Belfry_of_Tournai_during_golden_hour_%28DSCF8266%29.jpg",
+        "w": 500,
+        "h": 678,
+        "caption": "Belfry · Tournai",
+        "alt": "Belfry, Tournai",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Is a view from above essential to understand the five towers?",
@@ -112,17 +150,17 @@
     {
       "label": "Explore Brussels",
       "url": "/hotels/europe/be/Brussels.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Tournai · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=3.388&latitude=50.606&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "BRU · airport reference",
       "url": "https://ourairports.com/airports/EBBR/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

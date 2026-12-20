@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Find three ways to organise a collection, using the frames in a gallery, labels in a plant bed and the ordered avenues of a park. Which helps a stranger explore alone?",
-      "more": []
+      "title": "From a cabinet of science to a gallery",
+      "text": "The building that became the Prado was designed under Charles III for a natural history collection. Its proximity to the botanical garden makes more sense once you know the original plan. Take a few minutes outside to identify the long, low wings before heading in. Afterwards choose a painted plant, animal or landscape from memory and try describing it with the precision expected of a naturalist working next door.",
+      "more": [
+        "Find three ways to organise a collection, using the frames in a gallery, labels in a plant bed and the ordered avenues of a park. Which helps a stranger explore alone?"
+      ],
+      "photo": {
+        "author": "Zarateman",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "file": "guide-madrid-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Madrid_-_Sky_Bar_360%C2%BA_%28Hotel_Riu_Plaza_Espa%C3%B1a%29%2C_vistas_19.jpg",
+        "w": 960,
+        "h": 505,
+        "caption": "View from above Gran Vía · Madrid",
+        "alt": "View from above Gran Vía, Madrid",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Books along the slope",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Madrid with room for a break",
+      "text": "Here is a worked example for a group starting at Museo del Prado at 09:00. Finish there at 11:00 and aim for Royal Botanical Garden of Madrid at 11:30. That gives you 1 hour at the second stop before a break at 12:30. Put Retiro Park on the itinerary for 13:45 and you would finish around 14:40.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Royal Botanical Garden of Madrid and Retiro Park, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Museo del Prado and Retiro Park. Together they need about 2 hours 55 minutes on site. Leaving Royal Botanical Garden of Madrid for another day saves 1 hour plus any detour. With a three-hour window, that leaves 5 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Museo del Prado at about 2 hours. The two remaining stops add up to 1 hour 55 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Madrid",
       "text": "For an outdoor visit to Madrid, compare May (15.7°C, about 42 mm of precipitation and 14.2 hours of daylight) with September (20.0°C, about 24 mm of precipitation and 12.3 hours of daylight). The earlier trip gives you roughly 1.9 more hours of light for the last stop at Retiro Park.",
       "more": [
         "July has the highest monthly mean near Madrid at 25.3°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 3.8°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
-        "October averages about 66 mm of precipitation over the month, compared with 9 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+        "October averages about 66 mm of precipitation over the month, compared with 9 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit.",
+        "If you prefer mild conditions and can choose between consecutive months, consider September and October. Their monthly means are 20.0°C and 14.1°C. For the lower precipitation total, September is the better bet of the two on these figures.",
+        "In December, the 9.1 hours of light near Madrid leave about 3.4 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 5.8 hours. Extra light helps with photography on the way back from Retiro Park, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Madrid",
       "text": "Check your terminal before choosing a suburban train or metro. Atocha is convenient for the southern Prado, while other parts of the long boulevard may suit a different stop.",
       "more": [
-        "Adolfo Suárez Madrid–Barajas Airport (MAD) is one possible gateway, roughly 14 km from Madrid in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Adolfo Suárez Madrid–Barajas Airport (MAD) is one possible gateway, roughly 14 km from Madrid in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Madrid, work backwards from the last practical journey home. Deduct the trip from Retiro Park to your departure point, then another 55 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 13:45 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Francisco Anzola",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "file": "guide-madrid-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Plaza_Mayor_De_Madrid_%28215862629%29_edited.jpeg",
+        "w": 960,
+        "h": 640,
+        "caption": "Plaza Mayor · Madrid",
+        "alt": "Plaza Mayor, Madrid",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Which two stops suit someone who tires in galleries?",
@@ -112,17 +150,17 @@
     {
       "label": "Explore Alcalá de Henares",
       "url": "/hotels/europe/es/Alcala%20de%20Henares.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Madrid · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-3.703&latitude=40.417&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "MAD · airport reference",
       "url": "https://ourairports.com/airports/LEMD/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

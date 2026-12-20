@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Trace the walls to a gate and ask who controlled the movement of goods. Keep a street-level alternative to steep towers and let the house illustrate domestic ambitions.",
-      "more": []
+      "title": "The merchant who could afford colour",
+      "text": "Plas Mawr was built for the merchant Robert Wynn in the Elizabethan period. Look for initials and heraldic devices worked into the decorated plaster. Imagine the impression these rooms made on a business acquaintance coming up from the quay. The castle had projected royal authority across the estuary for centuries. Here a prosperous household used a much smaller space to make sure visitors remembered the name of their host.",
+      "more": [
+        "Trace the walls to a gate and ask who controlled the movement of goods. Keep a street-level alternative to steep towers and let the house illustrate domestic ambitions."
+      ],
+      "photo": {
+        "author": "JK the Unwise",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-conwy-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Smallest_House_in_Great_Britain.jpg",
+        "w": 500,
+        "h": 667,
+        "caption": "The Smallest House in Great Britain · Conwy",
+        "alt": "The Smallest House in Great Britain, Conwy",
+        "commonsCopy": true
+      }
     },
     {
       "title": "A bridge dressed as a castle",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Conwy with room for a break",
+      "text": "Here is a worked example for a group starting at Conwy Quay at 09:00. Finish there at 09:20 and aim for Conwy Castle at 09:50. That gives you 1 hour 25 minutes at the second stop before a break at 11:15. Put Plas Mawr on the itinerary for 12:30 and you would finish around 13:20.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Conwy Castle and Plas Mawr, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Conwy Quay and Conwy Castle. Together they need about 1 hour 45 minutes on site. Leaving Plas Mawr for another day saves 50 minutes plus any detour. With a three-hour window, that leaves 1 hour 15 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Conwy Castle at about 1 hour 25 minutes. The two remaining stops add up to 1 hour 10 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Conwy",
       "text": "For an outdoor visit to Conwy, compare June (13.7°C, about 75 mm of precipitation and 16.7 hours of daylight) with August (15.7°C, about 92 mm of precipitation and 14.6 hours of daylight). The earlier trip gives you roughly 2.1 more hours of light for the last stop at Plas Mawr.",
       "more": [
         "August has the highest monthly mean near Conwy at 15.7°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In February the mean falls to 5.7°C. Check evening conditions before deciding how far to walk back after dinner.",
-        "December averages about 114 mm of precipitation over the month, compared with 59 mm in April. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+        "December averages about 114 mm of precipitation over the month, compared with 59 mm in April. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit.",
+        "If you prefer mild conditions and can choose between consecutive months, consider July and August. Their monthly means are 15.4°C and 15.7°C. For the lower precipitation total, July is the better bet of the two on these figures.",
+        "In December, the 7.3 hours of light near Conwy leave about 3.0 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 9.4 hours. Extra light helps with photography on the way back from Plas Mawr, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,7 +65,8 @@
       "title": "Getting to Conwy",
       "text": "Some rail itineraries are easier through Llandudno Junction across the estuary. Check whether your train calls at Conwy itself and how to complete the crossing.",
       "more": [
-        "Manchester Airport (MAN) is one possible gateway, roughly 103 km from Conwy in a straight line. Compare actual ground transport and flight availability for your dates."
+        "Manchester Airport (MAN) is one possible gateway, roughly 103 km from Conwy in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Conwy, work backwards from the last practical journey home. Deduct the trip from Plas Mawr to your departure point, then another 50 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:30 in the sample day before committing to a timed ticket."
       ]
     },
     {
@@ -121,17 +147,17 @@
     {
       "label": "Explore Caernarfon",
       "url": "/hotels/europe/gb/Caernarfon.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Conwy · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-3.83&latitude=53.28&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "MAN · airport reference",
       "url": "https://ourairports.com/airports/EGCC/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

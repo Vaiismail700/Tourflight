@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Use transport for the long leg to the headland. Ask the group to pick a landmark from sea level and test whether it remains visible after a bend in the coast.",
-      "more": []
+      "title": "A Roman tower inside another tower",
+      "text": "The pale exterior of the Tower of Hercules largely reflects an eighteenth-century rebuilding around a Roman core. Look for the diagonal band running across the outside. It evokes the ascent around the older structure. Before climbing, turn towards the water and choose a headland that might confuse someone approaching in bad visibility. The reason for maintaining a signal here through so many changes becomes easier to appreciate.",
+      "more": [
+        "Use transport for the long leg to the headland. Ask the group to pick a landmark from sea level and test whether it remains visible after a bend in the coast."
+      ],
+      "photo": {
+        "author": "Zarateman",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "file": "guide-acoruna-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:A_Coru%C3%B1a_-_Galer%C3%ADas_06.JPG",
+        "w": 960,
+        "h": 720,
+        "caption": "Glazed galleries · A Coruña",
+        "alt": "Glazed galleries, A Coruña",
+        "commonsCopy": true
+      }
     },
     {
       "title": "The shore in bad weather",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in A Coruña with room for a break",
+      "text": "Here is a worked example for a group starting at Plaza de María Pita at 09:00. Finish there at 09:25 and aim for Galerías de la Marina at 09:55. That gives you 30 minutes at the second stop before a break at 10:25. Put Tower of Hercules on the itinerary for 11:40 and you would finish around 12:55.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Galerías de la Marina and Tower of Hercules, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Plaza de María Pita and Tower of Hercules. Together they need about 1 hour 40 minutes on site. Leaving Galerías de la Marina for another day saves 30 minutes plus any detour. With a three-hour window, that leaves 1 hour 20 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Tower of Hercules at about 1 hour 15 minutes. The two remaining stops add up to 55 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to A Coruña",
       "text": "For an outdoor visit to A Coruña, compare June (16.5°C, about 50 mm of precipitation and 15.2 hours of daylight) with September (17.8°C, about 38 mm of precipitation and 12.3 hours of daylight). The earlier trip gives you roughly 2.9 more hours of light for the last stop at Tower of Hercules.",
       "more": [
         "August has the highest monthly mean near A Coruña at 19.0°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In February the mean falls to 8.8°C. Check evening conditions before deciding how far to walk back after dinner.",
-        "November averages about 146 mm of precipitation over the month, compared with 32 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+        "November averages about 146 mm of precipitation over the month, compared with 32 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit.",
+        "If you prefer mild conditions and can choose between consecutive months, consider June and July. Their monthly means are 16.5°C and 18.4°C. For the lower precipitation total, July is the better bet of the two on these figures.",
+        "In December, the 8.8 hours of light near A Coruña leave about 4.9 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 6.4 hours. Extra light helps with photography on the way back from Tower of Hercules, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to A Coruña",
       "text": "For airport transfers verify the stop serving your side of the peninsula. A hotel near the tower can still be a considerable walk from María Pita.",
       "more": [
-        "A Coruña Airport (LCG) is one possible gateway, roughly 8 km from A Coruña in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "A Coruña Airport (LCG) is one possible gateway, roughly 8 km from A Coruña in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside A Coruña, work backwards from the last practical journey home. Deduct the trip from Tower of Hercules to your departure point, then another 1 hour 15 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 11:40 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Lansbricae",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-acoruna-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Elvi%C3%B1a_aceso_a_croa_lado_oposto.JPG",
+        "w": 960,
+        "h": 720,
+        "caption": "Elviña archaeological site · A Coruña",
+        "alt": "Elviña archaeological site, A Coruña",
+        "commonsCopy": true
+      }
     },
     {
       "title": "What if fog hides the view from the tower?",
@@ -121,17 +159,17 @@
     {
       "label": "Explore Lugo",
       "url": "/hotels/europe/es/Lugo.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "A Coruña · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-8.396&latitude=43.371&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "LCG · airport reference",
       "url": "https://ourairports.com/airports/LECO/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

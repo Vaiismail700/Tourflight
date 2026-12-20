@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Locate the bend that brings a treasury into view. Ask which city would gain most from a conspicuous position and use the bronze Charioteer to discuss a victor’s dedication.",
-      "more": []
+      "title": "An offering with a political audience",
+      "text": "Along the Sacred Way, think of a treasury as a city’s address in a sanctuary visited by its rivals. Gifts to Apollo could also advertise a victory to anyone walking uphill. At the Athenian Treasury, compare the modest footprint with its highly visible position. Ask who might have recognised the sculpted heroes and how the order of the monuments would have shaped a visitor’s impressions before reaching the oracle.",
+      "more": [
+        "Locate the bend that brings a treasury into view. Ask which city would gain most from a conspicuous position and use the bronze Charioteer to discuss a victor’s dedication."
+      ],
+      "photo": {
+        "author": "Bernard Gagnon",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "guide-delphi-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Tholos_of_Delphi_01.jpg",
+        "w": 960,
+        "h": 685,
+        "caption": "Tholos at the sanctuary of Athena · Delphi",
+        "alt": "Tholos at the sanctuary of Athena, Delphi",
+        "commonsCopy": true
+      }
     },
     {
       "title": "A second sanctuary below",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Delphi with room for a break",
+      "text": "Here is a worked example for a group starting at Delphi Archaeological Museum at 09:00. Finish there at 10:10 and aim for Athenian Treasury at 10:40. That gives you 25 minutes at the second stop before a break at 11:05. Put Temple of Apollo Delphi on the itinerary for 12:20 and you would finish around 13:05.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Athenian Treasury and Temple of Apollo Delphi, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Athenian Treasury and Temple of Apollo Delphi. Together they need about 1 hour 10 minutes on site. Leaving Delphi Archaeological Museum for another day saves 1 hour 10 minutes plus any detour. With a three-hour window, that leaves 1 hour 50 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Delphi Archaeological Museum at about 1 hour 10 minutes. The two remaining stops add up to 1 hour 10 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Delphi",
       "text": "For an outdoor visit to Delphi, compare May (18.1°C, about 29 mm of precipitation and 14.1 hours of daylight) with October (16.6°C, about 58 mm of precipitation and 11 hours of daylight). The earlier trip gives you roughly 3.1 more hours of light for the last stop at Temple of Apollo Delphi.",
       "more": [
         "July has the highest monthly mean near Delphi at 26.4°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 6.0°C. Check evening conditions before deciding how far to walk back after dinner.",
-        "December averages about 79 mm of precipitation over the month, compared with 19 mm in August. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+        "December averages about 79 mm of precipitation over the month, compared with 19 mm in August. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit.",
+        "If you prefer mild conditions and can choose between consecutive months, consider April and May. Their monthly means are 12.9°C and 18.1°C. For the lower precipitation total, May is the better bet of the two on these figures.",
+        "In December, the 9.3 hours of light near Delphi leave about 5.2 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 5.4 hours. Extra light helps with photography on the way back from Temple of Apollo Delphi, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Delphi",
       "text": "Compare a coach from Athens with an overnight stay in Delphi. Check which Athens terminal handles the route and whether the return departs from the village or site.",
       "more": [
-        "Athens Eleftherios Venizelos International Airport (ATH) is one possible gateway, roughly 140 km from Delphi in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Athens Eleftherios Venizelos International Airport (ATH) is one possible gateway, roughly 140 km from Delphi in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Delphi, work backwards from the last practical journey home. Deduct the trip from Temple of Apollo Delphi to your departure point, then another 45 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:20 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Christopher Steinle",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "file": "guide-delphi-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Delphi_-_panoramio_%283%29.jpg",
+        "w": 960,
+        "h": 720,
+        "caption": "Archaeological landscape · Delphi",
+        "alt": "Archaeological landscape, Delphi",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Does visiting the stadium change the story?",
@@ -112,17 +150,17 @@
     {
       "label": "Explore Athens",
       "url": "/hotels/europe/gr/Athens.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Delphi · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=22.501&latitude=38.482&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "ATH · airport reference",
       "url": "https://ourairports.com/airports/LGAV/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

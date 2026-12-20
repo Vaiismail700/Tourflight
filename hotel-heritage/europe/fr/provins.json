@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Choose a commodity and ask the group where it would be weighed, stored and sold. On a wet day, concentrate on the covered trading spaces before considering the tower.",
-      "more": []
+      "title": "The weight of a promise",
+      "text": "At a medieval Champagne fair a trader might sell cloth, arrange payment elsewhere and leave with less coin than the value of the deal suggests. In the Grange aux Dîmes, consider how much space a single bale occupies. Compare the need for secure storage with the need for a trusted measure and someone to settle arguments. The tower and the storeroom each tell a different part of the same commercial story.",
+      "more": [
+        "Choose a commodity and ask the group where it would be weighed, stored and sold. On a wet day, concentrate on the covered trading spaces before considering the tower."
+      ],
+      "photo": {
+        "author": "Jean-Pol GRANDMONT",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "file": "guide-provins-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:0_Provins_-_Remparts_et_tours_des_Grandes_Planches.jpg",
+        "w": 960,
+        "h": 632,
+        "caption": "Town walls · Provins",
+        "alt": "Town walls, Provins",
+        "commonsCopy": true
+      }
     },
     {
       "title": "A fair beneath the streets",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Provins with room for a break",
+      "text": "Here is a worked example for a group starting at Porte Saint-Jean at 09:00. Finish there at 09:35 and aim for Grange aux Dîmes at 10:05. That gives you 50 minutes at the second stop before a break at 10:55. Put Tour César on the itinerary for 12:10 and you would finish around 12:50.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Grange aux Dîmes and Tour César, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Porte Saint-Jean and Grange aux Dîmes. Together they need about 1 hour 25 minutes on site. Leaving Tour César for another day saves 40 minutes plus any detour. With a three-hour window, that leaves 1 hour 35 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Grange aux Dîmes at about 50 minutes. The two remaining stops add up to 1 hour 15 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Provins",
       "text": "For an outdoor visit to Provins, compare June (17.6°C, about 63 mm of precipitation and 15.9 hours of daylight) with September (15.8°C, about 47 mm of precipitation and 12.4 hours of daylight). The earlier trip gives you roughly 3.5 more hours of light for the last stop at Tour César.",
       "more": [
         "July has the highest monthly mean near Provins at 19.8°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to 2.7°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
-        "May averages about 70 mm of precipitation over the month, compared with 44 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+        "May averages about 70 mm of precipitation over the month, compared with 44 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out.",
+        "If you prefer mild conditions and can choose between consecutive months, consider August and September. Their monthly means are 19.4°C and 15.8°C. For the lower precipitation total, September is the better bet of the two on these figures.",
+        "In December, the 8.1 hours of light near Provins leave about 4.3 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 7.8 hours. Extra light helps with photography on the way back from Tour César, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Provins",
       "text": "Check the departure from Paris Gare de l’Est. The lower town lies between the railway arrival and the steep approach to the medieval upper quarter.",
       "more": [
-        "Paris-Orly Airport (ORY) is one possible gateway, roughly 72 km from Provins in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Paris-Orly Airport (ORY) is one possible gateway, roughly 72 km from Provins in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Provins, work backwards from the last practical journey home. Deduct the trip from Tour César to your departure point, then another 40 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:10 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Tournasol7",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "guide-provins-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Saint_Cyriacus_church_in_Provins_%286%29.jpg",
+        "w": 960,
+        "h": 1128,
+        "caption": "Saint-Quiriace church · Provins",
+        "alt": "Saint-Quiriace church, Provins",
+        "commonsCopy": true
+      }
     },
     {
       "title": "How do we avoid an uphill rush from the train?",
@@ -121,17 +159,17 @@
     {
       "label": "Explore Fontainebleau",
       "url": "/hotels/europe/fr/Fontainebleau.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Provins · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=3.299&latitude=48.56&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "ORY · airport reference",
       "url": "https://ourairports.com/airports/LFPO/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

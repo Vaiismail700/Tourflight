@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Check the separate approach to the unfinished section. Compare the joint tomb of João and Philippa with the scale of the later project. What does a ruler gain from a family burial place?",
-      "more": []
+      "title": "An open roof and a change of style",
+      "text": "In the Unfinished Chapels, look closely at the carved entrance before looking up into the sky. Construction extended across generations, and the exuberant stonework associated with the Manueline period belongs to a later phase than the first plans for the royal mausoleum. Compare the details around this doorway with the tomb of João I and Philippa of Lancaster. The same dynasty chose very different ways to make itself remembered.",
+      "more": [
+        "Check the separate approach to the unfinished section. Compare the joint tomb of João and Philippa with the scale of the later project. What does a ruler gain from a family burial place?"
+      ],
+      "photo": {
+        "author": "Sergei Gussev",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "file": "guide-batalha-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Batalha_%2831576785647%29.jpg",
+        "w": 960,
+        "h": 720,
+        "caption": "Monastery · Batalha",
+        "alt": "Monastery, Batalha",
+        "commonsCopy": true
+      }
     },
     {
       "title": "The landscape of a battle",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Batalha with room for a break",
+      "text": "Here is a worked example for a group starting at Batalha Monastery west portal at 09:00. Finish there at 09:35 and aim for Founder’s Chapel Batalha at 10:05. That gives you 35 minutes at the second stop before a break at 10:40. Put Unfinished Chapels Batalha on the itinerary for 11:55 and you would finish around 12:25.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Founder’s Chapel Batalha and Unfinished Chapels Batalha, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Founder’s Chapel Batalha and Unfinished Chapels Batalha. Together they need about 1 hour 5 minutes on site. Leaving Batalha Monastery west portal for another day saves 35 minutes plus any detour. With a three-hour window, that leaves 1 hour 55 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Batalha Monastery west portal at about 35 minutes. The two remaining stops add up to 1 hour 5 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Batalha",
       "text": "For an outdoor visit to Batalha, compare May (17.1°C, about 42 mm of precipitation and 14.2 hours of daylight) with September (20.5°C, about 32 mm of precipitation and 12.3 hours of daylight). The earlier trip gives you roughly 1.9 more hours of light for the last stop at Unfinished Chapels Batalha.",
       "more": [
         "August has the highest monthly mean near Batalha at 21.9°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to 9.4°C. Check evening conditions before deciding how far to walk back after dinner.",
-        "November averages about 100 mm of precipitation over the month, compared with 6 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+        "November averages about 100 mm of precipitation over the month, compared with 6 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit.",
+        "If you prefer mild conditions and can choose between consecutive months, consider May and June. Their monthly means are 17.1°C and 20.0°C. For the lower precipitation total, June is the better bet of the two on these figures.",
+        "In December, the 9.2 hours of light near Batalha leave about 5.8 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 5.6 hours. Extra light helps with photography on the way back from Unfinished Chapels Batalha, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Batalha",
       "text": "Long-distance coaches and regional services through Leiria are worth comparing. Verify the Batalha stop before committing to a timed monastery visit.",
       "more": [
-        "Lisbon Humberto Delgado Airport (LIS) is one possible gateway, roughly 101 km from Batalha in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Lisbon Humberto Delgado Airport (LIS) is one possible gateway, roughly 101 km from Batalha in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Batalha, work backwards from the last practical journey home. Deduct the trip from Unfinished Chapels Batalha to your departure point, then another 30 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 11:55 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "file": "guide-batalha-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Batalha_-_Portugal_%282097905478%29.jpg",
+        "w": 960,
+        "h": 719,
+        "caption": "Monastery architecture · Batalha",
+        "alt": "Monastery architecture, Batalha",
+        "commonsCopy": true
+      }
     },
     {
       "title": "How does rain affect the Unfinished Chapels visit?",
@@ -121,17 +159,17 @@
     {
       "label": "Explore Alcobaça",
       "url": "/hotels/europe/pt/Alcobaca.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Batalha · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-8.824&latitude=39.658&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "LIS · airport reference",
       "url": "https://ourairports.com/airports/LPPT/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

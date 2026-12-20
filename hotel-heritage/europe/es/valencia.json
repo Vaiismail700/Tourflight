@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "What replaces a weighing scale when the thing being exchanged is a promise to pay? Start with market measures and finish with the inscriptions above the trading floor.",
-      "more": []
+      "title": "A contract beneath stone palms",
+      "text": "In the exchange hall, follow one spiral column until it branches across the ceiling. Below that canopy merchants had to trust strangers with goods and credit. A Latin inscription running around the walls praises honest dealing. Pair it with a look at the market across the street. Ask how a buyer can judge an orange on the spot and what replaces that simple test when a shipment of silk is still at sea.",
+      "more": [
+        "What replaces a weighing scale when the thing being exchanged is a promise to pay? Start with market measures and finish with the inscriptions above the trading floor."
+      ],
+      "photo": {
+        "author": "William Warby",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "file": "guide-valencia-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Ciutat_de_les_Arts_i_les_Ci%C3%A8ncies_at_night%2C_May_2017.jpg",
+        "w": 960,
+        "h": 436,
+        "caption": "City of Arts and Sciences · Valencia",
+        "alt": "City of Arts and Sciences, Valencia",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Follow the old river",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Valencia with room for a break",
+      "text": "Here is a worked example for a group starting at Mercado Central de Valencia at 09:00. Finish there at 09:40 and aim for La Lonja de la Seda at 10:10. That gives you 50 minutes at the second stop before a break at 11:00. Put Plaça Redona on the itinerary for 12:15 and you would finish around 12:40.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between La Lonja de la Seda and Plaça Redona, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep La Lonja de la Seda and Plaça Redona. Together they need about 1 hour 15 minutes on site. Leaving Mercado Central de Valencia for another day saves 40 minutes plus any detour. With a three-hour window, that leaves 1 hour 45 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is La Lonja de la Seda at about 50 minutes. The two remaining stops add up to 1 hour 5 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Valencia",
       "text": "For an outdoor visit to Valencia, compare May (18.3°C, about 38 mm of precipitation and 14.2 hours of daylight) with October (17.8°C, about 44 mm of precipitation and 10.9 hours of daylight). The earlier trip gives you roughly 3.3 more hours of light for the last stop at Plaça Redona.",
       "more": [
         "July has the highest monthly mean near Valencia at 26.2°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 8.3°C. Check evening conditions before deciding how far to walk back after dinner.",
-        "September averages about 49 mm of precipitation over the month, compared with 9 mm in July. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+        "September averages about 49 mm of precipitation over the month, compared with 9 mm in July. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out.",
+        "If you prefer mild conditions and can choose between consecutive months, consider April and May. Their monthly means are 14.4°C and 18.3°C. For the lower precipitation total, May is the better bet of the two on these figures.",
+        "In December, the 9.2 hours of light near Valencia leave about 5.5 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 5.6 hours. Extra light helps with photography on the way back from Plaça Redona, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Valencia",
       "text": "Compare airport metro departures towards Xàtiva and Àngel Guimerà. Both leave a final city walk, so choose by the entrance to your accommodation.",
       "more": [
-        "Valencia Airport (VLC) is one possible gateway, roughly 9 km from Valencia in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Valencia Airport (VLC) is one possible gateway, roughly 9 km from Valencia in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Valencia, work backwards from the last practical journey home. Deduct the trip from Plaça Redona to your departure point, then another 25 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:15 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Boris Dzhingarov",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "file": "guide-valencia-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Malvarrosa_Beach%2C_Valencia%2C_Spain_%2829812271043%29.jpg",
+        "w": 960,
+        "h": 540,
+        "caption": "Malvarrosa seafront · Valencia",
+        "alt": "Malvarrosa seafront, Valencia",
+        "commonsCopy": true
+      }
     },
     {
       "title": "How does the visit change when the market is closed?",
@@ -121,17 +159,17 @@
     {
       "label": "Explore Elche",
       "url": "/hotels/europe/es/Elche.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Valencia · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-0.376&latitude=39.47&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "VLC · airport reference",
       "url": "https://ourairports.com/airports/LEVC/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

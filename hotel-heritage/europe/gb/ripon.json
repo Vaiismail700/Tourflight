@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Plan the journey out of Ripon separately. Ask visitors to find a place where water served work and another where it served the pleasure of looking. Choose a return point before tiring.",
-      "more": []
+      "title": "A ruin placed in a garden",
+      "text": "Approach the abbey from the water garden if your route allows. The eighteenth-century designers at Studley Royal arranged views that reveal themselves in stages. The medieval monks who built Fountains had very different reasons for choosing a sheltered valley with running water. Find the river beside the monastic buildings and then look back at a still ornamental pool. One valley supported both an industrial workplace and an elaborate landscape for leisure.",
+      "more": [
+        "Plan the journey out of Ripon separately. Ask visitors to find a place where water served work and another where it served the pleasure of looking. Choose a return point before tiring."
+      ],
+      "photo": {
+        "author": "Benjamin Smith",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "guide-ripon-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Studley_Royal_Park_-_Fountains_Abbey_-_02.jpg",
+        "w": 960,
+        "h": 720,
+        "caption": "Studley Royal Park · Ripon",
+        "alt": "Studley Royal Park, Ripon",
+        "commonsCopy": true
+      }
     },
     {
       "title": "A composition made to be walked",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Ripon with room for a break",
+      "text": "Here is a worked example for a group starting at Ripon Cathedral at 09:00. Finish there at 09:45 and aim for Fountains Abbey at 10:15. That gives you 1 hour 25 minutes at the second stop before a break at 11:40. Put Studley Royal Water Garden on the itinerary for 12:55 and you would finish around 14:00.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Fountains Abbey and Studley Royal Water Garden, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Ripon Cathedral and Fountains Abbey. Together they need about 2 hours 10 minutes on site. Leaving Studley Royal Water Garden for another day saves 1 hour 5 minutes plus any detour. With a three-hour window, that leaves 50 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Fountains Abbey at about 1 hour 25 minutes. The two remaining stops add up to 1 hour 50 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Ripon",
       "text": "For an outdoor visit to Ripon, compare June (14.1°C, about 75 mm of precipitation and 16.9 hours of daylight) with August (15.6°C, about 83 mm of precipitation and 14.7 hours of daylight). The earlier trip gives you roughly 2.2 more hours of light for the last stop at Studley Royal Water Garden.",
       "more": [
         "July has the highest monthly mean near Ripon at 15.9°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to 3.3°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
-        "August averages about 83 mm of precipitation over the month, compared with 49 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+        "August averages about 83 mm of precipitation over the month, compared with 49 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out.",
+        "If you prefer mild conditions and can choose between consecutive months, consider July and August. Their monthly means are 15.9°C and 15.6°C. For the lower precipitation total, July is the better bet of the two on these figures.",
+        "In December, the 7.1 hours of light near Ripon leave about 2.1 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 9.8 hours. Extra light helps with photography on the way back from Studley Royal Water Garden, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Ripon",
       "text": "Compare a bus from Harrogate with a road transfer from Leeds. Ripon city and the principal entrance to the Fountains Abbey estate require distinct journey plans.",
       "more": [
-        "Leeds Bradford Airport (LBA) is one possible gateway, roughly 31 km from Ripon in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Leeds Bradford Airport (LBA) is one possible gateway, roughly 31 km from Ripon in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Ripon, work backwards from the last practical journey home. Deduct the trip from Studley Royal Water Garden to your departure point, then another 1 hour 5 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:55 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "silver_doctor. Iain Gilmour - www.silverexpressions.co.uk",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "file": "guide-ripon-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Studley_Royal%2C_Ripon.jpg",
+        "w": 960,
+        "h": 635,
+        "caption": "Studley Royal landscape · Ripon",
+        "alt": "Studley Royal landscape, Ripon",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Can the estate be experienced without completing the entire garden circuit?",
@@ -121,17 +159,17 @@
     {
       "label": "Explore Durham",
       "url": "/hotels/europe/gb/Durham.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Ripon · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-1.524&latitude=54.136&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "LBA · airport reference",
       "url": "https://ourairports.com/airports/EGNM/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

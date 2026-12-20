@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Compare the broad view from the centre of a square with the sheltered route under the arcade. Which would suit a parade and which would suit a winter shopping trip?",
-      "more": []
+      "title": "How to approach a royal doorway",
+      "text": "Stand between the paired churches at the edge of Piazza San Carlo and follow the long perspective towards the court. Much of the present Via Roma was rebuilt in the twentieth century, giving an older urban axis a new architectural character. Step under the arcades and look at how the view contracts. A change of only a few metres turns a ceremonial approach into a sheltered route between shops.",
+      "more": [
+        "Compare the broad view from the centre of a square with the sheltered route under the arcade. Which would suit a parade and which would suit a winter shopping trip?"
+      ],
+      "photo": {
+        "author": "Hpnx9420",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "file": "guide-turin-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Turin_dotm_banner.jpg",
+        "w": 960,
+        "h": 320,
+        "caption": "City panorama · Turin",
+        "alt": "City panorama, Turin",
+        "commonsCopy": true
+      }
     },
     {
       "title": "A royal escape to Venaria",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Turin with room for a break",
+      "text": "Here is a worked example for a group starting at Piazza San Carlo at 09:00. Finish there at 09:25 and aim for Via Roma Turin at 09:55. That gives you 25 minutes at the second stop before a break at 10:20. Put Piazza Castello on the itinerary for 11:35 and you would finish around 12:40.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Via Roma Turin and Piazza Castello, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Via Roma Turin and Piazza Castello. Together they need about 1 hour 30 minutes on site. Leaving Piazza San Carlo for another day saves 25 minutes plus any detour. With a three-hour window, that leaves 1 hour 30 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Piazza Castello at about 1 hour 5 minutes. The two remaining stops add up to 50 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Turin",
       "text": "For an outdoor visit to Turin, compare June (19.4°C, about 76 mm of precipitation and 15.4 hours of daylight) with September (16.9°C, about 58 mm of precipitation and 12.3 hours of daylight). The earlier trip gives you roughly 3.1 more hours of light for the last stop at Piazza Castello.",
       "more": [
         "July has the highest monthly mean near Turin at 21.8°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to 1.2°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
-        "November averages about 105 mm of precipitation over the month, compared with 37 mm in January. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+        "November averages about 105 mm of precipitation over the month, compared with 37 mm in January. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit.",
+        "If you prefer mild conditions and can choose between consecutive months, consider May and June. Their monthly means are 14.6°C and 19.4°C. For the lower precipitation total, June is the better bet of the two on these figures.",
+        "In December, the 8.6 hours of light near Turin leave about 4.9 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 6.8 hours. Extra light helps with photography on the way back from Piazza Castello, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Turin",
       "text": "Check whether the airport connection arrives at Porta Susa or nearer Porta Nuova. The latter places you on the direct axis towards Piazza San Carlo.",
       "more": [
-        "Turin Airport (TRN) is one possible gateway, roughly 14 km from Turin in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Turin Airport (TRN) is one possible gateway, roughly 14 km from Turin in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Turin, work backwards from the last practical journey home. Deduct the trip from Piazza Castello to your departure point, then another 1 hour 5 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 11:35 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Angelomalvasia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-turin-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Borgo_medievale_TO.jpg",
+        "w": 960,
+        "h": 640,
+        "caption": "Borgo Medievale · Turin",
+        "alt": "Borgo Medievale, Turin",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Is a second palace necessary for understanding Savoy Turin?",
@@ -112,17 +150,17 @@
     {
       "label": "Explore Milan",
       "url": "/hotels/europe/it/Milan.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Turin · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=7.676&latitude=45.079&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "TRN · airport reference",
       "url": "https://ourairports.com/airports/LIMF/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

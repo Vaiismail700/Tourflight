@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Ask how the same building can look defensive outside and intricate within. Use a single painted panel to give the group a manageable scale after the skyline.",
-      "more": []
+      "title": "Why the bishop needed a fortress",
+      "text": "From the river the Palais de la Berbie looks capable of defending a town. The bishops who developed it exercised earthly power as well as spiritual authority in the aftermath of the campaign against the Cathars. Save your first look at the cathedral ceiling until after that severe exterior. The contrast between an almost uninterrupted mass of brick and a painted interior gives the group two quite different experiences of authority.",
+      "more": [
+        "Ask how the same building can look defensive outside and intricate within. Use a single painted panel to give the group a manageable scale after the skyline."
+      ],
+      "photo": {
+        "author": "Didier Descouens",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "guide-albi-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:%28Albi%29_Eglise_Sainte-Marie-Madeleine_vue_du_premier_niveau_du_Palais_%C3%A9piscopal.jpg",
+        "w": 960,
+        "h": 640,
+        "caption": "Church architecture · Albi",
+        "alt": "Church architecture, Albi",
+        "commonsCopy": true
+      }
     },
     {
       "title": "A bridge that earned money",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Albi with room for a break",
+      "text": "Here is a worked example for a group starting at Pont Vieux at 09:00. Finish there at 09:25 and aim for Palais de la Berbie at 09:55. That gives you 1 hour 15 minutes at the second stop before a break at 11:10. Put Sainte-Cécile Cathedral on the itinerary for 12:25 and you would finish around 13:15.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Palais de la Berbie and Sainte-Cécile Cathedral, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Pont Vieux and Sainte-Cécile Cathedral. Together they need about 1 hour 15 minutes on site. Leaving Palais de la Berbie for another day saves 1 hour 15 minutes plus any detour. With a three-hour window, that leaves 1 hour 45 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Palais de la Berbie at about 1 hour 15 minutes. The two remaining stops add up to 1 hour 15 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Albi",
       "text": "For an outdoor visit to Albi, compare June (19.7°C, about 55 mm of precipitation and 15.3 hours of daylight) with September (18.2°C, about 46 mm of precipitation and 12.3 hours of daylight). The earlier trip gives you roughly 3.0 more hours of light for the last stop at Sainte-Cécile Cathedral.",
       "more": [
         "July has the highest monthly mean near Albi at 22.1°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 4.2°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
-        "May averages about 73 mm of precipitation over the month, compared with 42 mm in July. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+        "May averages about 73 mm of precipitation over the month, compared with 42 mm in July. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out.",
+        "If you prefer mild conditions and can choose between consecutive months, consider September and October. Their monthly means are 18.2°C and 14.1°C. For the lower precipitation total, September is the better bet of the two on these figures.",
+        "In December, the 8.7 hours of light near Albi leave about 4.4 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 6.6 hours. Extra light helps with photography on the way back from Sainte-Cécile Cathedral, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Albi",
       "text": "Toulouse Matabiau is a useful rail starting point after the airport transfer. Compare Albi-Ville with Madeleine on the north side of the river.",
       "more": [
-        "Toulouse-Blagnac Airport (TLS) is one possible gateway, roughly 71 km from Albi in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Toulouse-Blagnac Airport (TLS) is one possible gateway, roughly 71 km from Albi in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Albi, work backwards from the last practical journey home. Deduct the trip from Sainte-Cécile Cathedral to your departure point, then another 50 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:25 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Jean-noël Lafargue",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "guide-albi-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Sainte-cecile_albi_jugement_dernier.JPG",
+        "w": 960,
+        "h": 720,
+        "caption": "Sainte-Cécile Cathedral · Albi",
+        "alt": "Sainte-Cécile Cathedral, Albi",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Is it worth crossing the Tarn for a short visit?",
@@ -112,17 +150,17 @@
     {
       "label": "Explore Nîmes",
       "url": "/hotels/europe/fr/Nimes.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Albi · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=2.146&latitude=43.929&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "TLS · airport reference",
       "url": "https://ourairports.com/airports/LFBO/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

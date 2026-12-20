@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Compare the low museum built around a dry dock with the castle designed to be seen from sea. Ask whose attention each building seeks.",
-      "more": []
+      "title": "A toll collector’s view of Sweden",
+      "text": "Stand where you can see Helsingborg across the water. For centuries a ship crossing this narrow stretch might have to declare cargo and pay the Danish Crown. The surviving Sound Toll registers let historians follow ordinary loads of timber, grain and other goods between ports. Ask the group to choose a passing vessel and list what a clerk would need to record. The castle suddenly has a very practical job.",
+      "more": [
+        "Compare the low museum built around a dry dock with the castle designed to be seen from sea. Ask whose attention each building seeks."
+      ],
+      "photo": {
+        "author": "DanNav",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-helsingor-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kronborg_02.jpg",
+        "w": 960,
+        "h": 640,
+        "caption": "Kronborg Castle · Helsingor",
+        "alt": "Kronborg Castle, Helsingor",
+        "commonsCopy": true
+      }
     },
     {
       "title": "A Danish house with an English name",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Helsingor with room for a break",
+      "text": "Here is a worked example for a group starting at Helsingør Station at 09:00. Finish there at 09:15 and aim for M/S Maritime Museum of Denmark at 09:45. That gives you 1 hour 15 minutes at the second stop before a break at 11:00. Put Kronborg Castle on the itinerary for 12:15 and you would finish around 13:50.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between M/S Maritime Museum of Denmark and Kronborg Castle, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Helsingør Station and Kronborg Castle. Together they need about 1 hour 50 minutes on site. Leaving M/S Maritime Museum of Denmark for another day saves 1 hour 15 minutes plus any detour. With a three-hour window, that leaves 1 hour 10 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Kronborg Castle at about 1 hour 35 minutes. The two remaining stops add up to 1 hour 30 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Helsingør",
       "text": "For an outdoor visit to Helsingør, compare June (15.3°C, about 73 mm of precipitation and 17.3 hours of daylight) with August (17.6°C, about 88 mm of precipitation and 14.9 hours of daylight). The earlier trip gives you roughly 2.4 more hours of light for the last stop at Kronborg Castle.",
       "more": [
         "July has the highest monthly mean near Helsingør at 17.8°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In February the mean falls to 0.5°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
-        "August averages about 88 mm of precipitation over the month, compared with 37 mm in April. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+        "August averages about 88 mm of precipitation over the month, compared with 37 mm in April. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit.",
+        "If you prefer mild conditions and can choose between consecutive months, consider June and July. Their monthly means are 15.3°C and 17.8°C. For the lower precipitation total, June is the better bet of the two on these figures.",
+        "In December, the 6.7 hours of light near Helsingor leave about 1.9 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 10.6 hours. Extra light helps with photography on the way back from Kronborg Castle, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Helsingør",
       "text": "Follow the coastal railway north from Copenhagen when available. Check that the destination is Helsingør in Denmark, rather than Helsingborg across the water in Sweden.",
       "more": [
-        "Copenhagen Kastrup Airport (CPH) is one possible gateway, roughly 47 km from Helsingør in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Copenhagen Kastrup Airport (CPH) is one possible gateway, roughly 47 km from Helsingør in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Helsingor, work backwards from the last practical journey home. Deduct the trip from Kronborg Castle to your departure point, then another 1 hour 35 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:15 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Adrião",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-helsingor-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Porto_de_Helsingor.jpg",
+        "w": 960,
+        "h": 472,
+        "caption": "Harbour · Helsingor",
+        "alt": "Harbour, Helsingor",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Can a literature group skip the maritime museum?",
@@ -121,17 +159,17 @@
     {
       "label": "Explore Roskilde",
       "url": "/hotels/europe/dk/Roskilde.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Helsingør · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=12.608&latitude=56.036&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "CPH · airport reference",
       "url": "https://ourairports.com/airports/EKCH/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

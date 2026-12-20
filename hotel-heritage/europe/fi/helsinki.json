@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Identify a channel that ships had to use. Then look for the position from which it could be defended. Check the actual return pier and allow time to retrace the island path.",
-      "more": []
+      "title": "Water on both sides of a wall",
+      "text": "Suomenlinna’s dry dock lets a visitor picture an entire fleet being maintained through a northern winter. Look down from a public viewpoint and imagine water entering, vessels floating in and the basin being emptied around them. The guns overlooking the approaches tell only part of the story of the Swedish fortress. Its ability to repair ships and put them back into service mattered just as much.",
+      "more": [
+        "Identify a channel that ships had to use. Then look for the position from which it could be defended. Check the actual return pier and allow time to retrace the island path."
+      ],
+      "photo": {
+        "author": "Michal Pise, Michal.Pise",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "file": "guide-helsinki-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Suomenlinna_%28cropped%29.jpg",
+        "w": 960,
+        "h": 540,
+        "caption": "Suomenlinna · Helsinki",
+        "alt": "Suomenlinna, Helsinki",
+        "commonsCopy": true
+      }
     },
     {
       "title": "The working side of the islands",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Helsinki with room for a break",
+      "text": "Here is a worked example for a group starting at Helsinki Market Square at 09:00. Finish there at 09:25 and aim for Suomenlinna Visitor Centre at 09:55. That gives you 45 minutes at the second stop before a break at 10:40. Put King’s Gate on the itinerary for 11:55 and you would finish around 12:45.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Suomenlinna Visitor Centre and King’s Gate, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Helsinki Market Square and King’s Gate. Together they need about 1 hour 15 minutes on site. Leaving Suomenlinna Visitor Centre for another day saves 45 minutes plus any detour. With a three-hour window, that leaves 1 hour 45 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is King’s Gate at about 50 minutes. The two remaining stops add up to 1 hour 10 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Helsinki",
       "text": "For an outdoor visit to Helsinki, compare June (13.5°C, about 66 mm of precipitation and 18.5 hours of daylight) with August (17.3°C, about 71 mm of precipitation and 15.4 hours of daylight). The earlier trip gives you roughly 3.1 more hours of light for the last stop at King’s Gate.",
       "more": [
         "July has the highest monthly mean near Helsinki at 17.6°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In February the mean falls to -3.9°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
-        "October averages about 80 mm of precipitation over the month, compared with 40 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+        "October averages about 80 mm of precipitation over the month, compared with 40 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out.",
+        "If you prefer mild conditions and can choose between consecutive months, consider July and August. Their monthly means are 17.6°C and 17.3°C. For the lower precipitation total, July is the better bet of the two on these figures.",
+        "In December, the 5.5 hours of light near Helsinki leave about 1.8 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 13.0 hours. Extra light helps with photography on the way back from King’s Gate, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Helsinki",
       "text": "The airport train brings you towards the central station. Leave time to reach Market Square and check the ferry departure point separately from any sightseeing cruise.",
       "more": [
-        "Helsinki Vantaa Airport (HEL) is one possible gateway, roughly 16 km from Helsinki in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Helsinki Vantaa Airport (HEL) is one possible gateway, roughly 16 km from Helsinki in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Helsinki, work backwards from the last practical journey home. Deduct the trip from King’s Gate to your departure point, then another 50 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 11:55 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Janne Hellsten",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "file": "guide-helsinki-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Eduskuntatalo_Helsinki.jpg",
+        "w": 960,
+        "h": 720,
+        "caption": "Parliament House · Helsinki",
+        "alt": "Parliament House, Helsinki",
+        "commonsCopy": true
+      }
     },
     {
       "title": "How early should we decide on the return from the islands?",
@@ -121,17 +159,17 @@
     {
       "label": "Explore Tallinn",
       "url": "/hotels/europe/ee/Tallinn.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Helsinki · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=24.938&latitude=60.171&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "HEL · airport reference",
       "url": "https://ourairports.com/airports/EFHK/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

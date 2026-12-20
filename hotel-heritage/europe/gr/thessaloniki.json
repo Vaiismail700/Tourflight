@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Find a carved scene of imperial victory on the arch. Inside the Rotunda look for figures standing before imagined architecture. How has the audience changed between these images?",
-      "more": []
+      "title": "An emperor’s route broken by traffic",
+      "text": "The arch once belonged to a much larger ceremonial complex. Look at the carved panels commemorating Galerius’s campaigns against Persia and then locate the Rotunda beyond the modern road. Reconstruct the axis between the palace and the circular building on a map. A walk interrupted by traffic lights begins to make sense as a sequence designed for an emperor’s highly visible passage through the city.",
+      "more": [
+        "Find a carved scene of imperial victory on the arch. Inside the Rotunda look for figures standing before imagined architecture. How has the audience changed between these images?"
+      ],
+      "photo": {
+        "author": "fabiolah",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "file": "guide-thessaloniki-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Tower_of_Thessaloniki_-_panoramio.jpg",
+        "w": 960,
+        "h": 974,
+        "caption": "City tower · Thessaloniki",
+        "alt": "City tower, Thessaloniki",
+        "commonsCopy": true
+      }
     },
     {
       "title": "A port remembered through its people",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Thessaloniki with room for a break",
+      "text": "Here is a worked example for a group starting at Galerius Palace Thessaloniki at 09:00. Finish there at 09:30 and aim for Arch of Galerius at 10:00. That gives you 25 minutes at the second stop before a break at 10:25. Put Rotunda Thessaloniki on the itinerary for 11:40 and you would finish around 12:30.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Arch of Galerius and Rotunda Thessaloniki, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Arch of Galerius and Rotunda Thessaloniki. Together they need about 1 hour 15 minutes on site. Leaving Galerius Palace Thessaloniki for another day saves 30 minutes plus any detour. With a three-hour window, that leaves 1 hour 45 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Rotunda Thessaloniki at about 50 minutes. The two remaining stops add up to 55 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Thessaloniki",
       "text": "For an outdoor visit to Thessaloniki, compare May (18.7°C, about 46 mm of precipitation and 14.3 hours of daylight) with October (16.0°C, about 51 mm of precipitation and 10.9 hours of daylight). The earlier trip gives you roughly 3.4 more hours of light for the last stop at Rotunda Thessaloniki.",
       "more": [
         "July has the highest monthly mean near Thessaloniki at 27.0°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 4.5°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
-        "December averages about 64 mm of precipitation over the month, compared with 24 mm in August. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+        "December averages about 64 mm of precipitation over the month, compared with 24 mm in August. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out.",
+        "If you prefer mild conditions and can choose between consecutive months, consider April and May. Their monthly means are 13.0°C and 18.7°C. For the lower precipitation total, April is the better bet of the two on these figures.",
+        "In December, the 9.1 hours of light near Thessaloniki leave about 5.6 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 5.8 hours. Extra light helps with photography on the way back from Rotunda Thessaloniki, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Thessaloniki",
       "text": "Compare an airport bus towards the central waterfront with a direct transfer to the eastern centre near the arch. Allow time for traffic on the coastal approach.",
       "more": [
-        "Thessaloniki Macedonia International Airport (SKG) is one possible gateway, roughly 14 km from Thessaloniki in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Thessaloniki Macedonia International Airport (SKG) is one possible gateway, roughly 14 km from Thessaloniki in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Thessaloniki, work backwards from the last practical journey home. Deduct the trip from Rotunda Thessaloniki to your departure point, then another 50 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 11:40 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Ribouldingue",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "guide-thessaloniki-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Galerius_Arch_%28Thessaloniki%29_%28cropped%29.jpg",
+        "w": 960,
+        "h": 583,
+        "caption": "Arch of Galerius · Thessaloniki",
+        "alt": "Arch of Galerius, Thessaloniki",
+        "commonsCopy": true
+      }
     },
     {
       "title": "How do we follow the Roman axis across modern streets?",
@@ -112,17 +150,17 @@
     {
       "label": "Explore Sofia",
       "url": "/hotels/europe/bg/Sofia.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Thessaloniki · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=22.936&latitude=40.64&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "SKG · airport reference",
       "url": "https://ourairports.com/airports/LGTS/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

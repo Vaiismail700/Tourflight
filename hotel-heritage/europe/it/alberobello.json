@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Ask which stones carry the load and which keep out rain. Compare a commercial street with the quieter residential quarter, keeping cameras away from private interiors.",
-      "more": []
+      "title": "The roof beneath the roof",
+      "text": "A trullo’s outer layer of thin slabs sheds rain. Beneath it, successive courses of stone project inwards to close the space overhead. Look across the roofs from the belvedere and count how many cones might belong to a single dwelling. A cluster of points can mark several rooms used by one household. In the quieter lanes, make that observation from public ground and leave domestic doorways clear.",
+      "more": [
+        "Ask which stones carry the load and which keep out rain. Compare a commercial street with the quieter residential quarter, keeping cameras away from private interiors."
+      ],
+      "photo": {
+        "author": "Benjamin Smith",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "guide-alberobello-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Alberobello_-_Sant%27Antonio_di_Padova_-_1.jpg",
+        "w": 960,
+        "h": 720,
+        "caption": "Church of Sant’Antonio · Alberobello",
+        "alt": "Church of Sant’Antonio, Alberobello",
+        "commonsCopy": true
+      }
     },
     {
       "title": "An extra storey",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Alberobello with room for a break",
+      "text": "Here is a worked example for a group starting at Belvedere Santa Lucia at 09:00. Finish there at 09:20 and aim for Rione Monti at 09:50. That gives you 45 minutes at the second stop before a break at 10:35. Put Aia Piccola on the itinerary for 11:50 and you would finish around 12:25.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Rione Monti and Aia Piccola, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Belvedere Santa Lucia and Aia Piccola. Together they need about 55 minutes on site. Leaving Rione Monti for another day saves 45 minutes plus any detour. With a three-hour window, that leaves 2 hours 5 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Rione Monti at about 45 minutes. The two remaining stops add up to 55 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Alberobello",
       "text": "For an outdoor visit to Alberobello, compare May (18.7°C, about 44 mm of precipitation and 14.3 hours of daylight) with October (19.4°C, about 90 mm of precipitation and 10.9 hours of daylight). The earlier trip gives you roughly 3.4 more hours of light for the last stop at Aia Piccola.",
       "more": [
         "August has the highest monthly mean near Alberobello at 26.2°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 11.3°C. Check evening conditions before deciding how far to walk back after dinner.",
-        "November averages about 97 mm of precipitation over the month, compared with 28 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+        "November averages about 97 mm of precipitation over the month, compared with 28 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit.",
+        "If you prefer mild conditions and can choose between consecutive months, consider April and May. Their monthly means are 15.0°C and 18.7°C. For the lower precipitation total, May is the better bet of the two on these figures.",
+        "In December, the 9.1 hours of light near Alberobello leave about 5.7 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 5.8 hours. Extra light helps with photography on the way back from Aia Piccola, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Alberobello",
       "text": "Check the current regional rail or replacement coach arrangement from Bari. Ask the accommodation for the drop-off point outside the sloping trulli lanes.",
       "more": [
-        "Bari Karol Wojtyła International Airport (BRI) is one possible gateway, roughly 56 km from Alberobello in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Bari Karol Wojtyła International Airport (BRI) is one possible gateway, roughly 56 km from Alberobello in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Alberobello, work backwards from the last practical journey home. Deduct the trip from Aia Piccola to your departure point, then another 35 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 11:50 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Istvánka",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-alberobello-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Alberobello_Trullo_Sovrano_%283%29.jpg",
+        "w": 960,
+        "h": 720,
+        "caption": "Trullo Sovrano · Alberobello",
+        "alt": "Trullo Sovrano, Alberobello",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Which district is better for visitors sensitive to busy shopping streets?",
@@ -112,17 +150,17 @@
     {
       "label": "Explore Matera",
       "url": "/hotels/europe/it/Matera.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Alberobello · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=17.233&latitude=40.783&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "BRI · airport reference",
       "url": "https://ourairports.com/airports/LIBD/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

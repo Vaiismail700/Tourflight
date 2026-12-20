@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Choose one workshop window and look for a figure from modern public life. Why would a maker place a contemporary personality in an ancient story? Keep doorways free for customers.",
-      "more": []
+      "title": "A market below the market",
+      "text": "Beneath San Lorenzo, the remains of streets and shops make it possible to imagine buying goods at a much lower level than today’s pavement. Above ground, workshops on San Gregorio Armeno make figures for nativity scenes, sometimes adding faces from contemporary public life. Pick out an ordinary occupation represented among the figures. A miniature baker or fish seller can be as revealing about Naples as the grander characters.",
+      "more": [
+        "Choose one workshop window and look for a figure from modern public life. Why would a maker place a contemporary personality in an ancient story? Keep doorways free for customers."
+      ],
+      "photo": {
+        "author": "Luca Terracciano",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "guide-naples-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Centro_Direzionale_di_Napoli_%28cropped%29.jpg",
+        "w": 960,
+        "h": 378,
+        "caption": "Centro Direzionale · Naples",
+        "alt": "Centro Direzionale, Naples",
+        "commonsCopy": true
+      }
     },
     {
       "title": "A collection across the bay",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Naples with room for a break",
+      "text": "Here is a worked example for a group starting at Piazza San Gaetano at 09:00. Finish there at 09:20 and aim for San Lorenzo Maggiore Naples at 09:50. That gives you 1 hour 5 minutes at the second stop before a break at 10:55. Put Via San Gregorio Armeno on the itinerary for 12:10 and you would finish around 12:45.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between San Lorenzo Maggiore Naples and Via San Gregorio Armeno, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Piazza San Gaetano and San Lorenzo Maggiore Naples. Together they need about 1 hour 25 minutes on site. Leaving Via San Gregorio Armeno for another day saves 35 minutes plus any detour. With a three-hour window, that leaves 1 hour 35 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is San Lorenzo Maggiore Naples at about 1 hour 5 minutes. The two remaining stops add up to 55 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Naples",
       "text": "For an outdoor visit to Naples, compare May (17.5°C, about 47 mm of precipitation and 14.3 hours of daylight) with October (17.1°C, about 76 mm of precipitation and 10.9 hours of daylight). The earlier trip gives you roughly 3.4 more hours of light for the last stop at Via San Gregorio Armeno.",
       "more": [
         "August has the highest monthly mean near Naples at 25.7°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 7.2°C. Check evening conditions before deciding how far to walk back after dinner.",
-        "November averages about 116 mm of precipitation over the month, compared with 24 mm in August. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+        "November averages about 116 mm of precipitation over the month, compared with 24 mm in August. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit.",
+        "If you prefer mild conditions and can choose between consecutive months, consider April and May. Their monthly means are 13.3°C and 17.5°C. For the lower precipitation total, May is the better bet of the two on these figures.",
+        "In December, the 9.1 hours of light near Naples leave about 5.3 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 5.8 hours. Extra light helps with photography on the way back from Via San Gregorio Armeno, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,7 +65,8 @@
       "title": "Getting to Naples",
       "text": "An airport transfer to Napoli Centrale still leaves a local journey. A stop near Piazza Cavour can suit the northern edge of the historic street network.",
       "more": [
-        "Naples International Airport (NAP) is one possible gateway, roughly 7 km from Naples in a straight line. Compare actual ground transport and flight availability for your dates."
+        "Naples International Airport (NAP) is one possible gateway, roughly 7 km from Naples in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Naples, work backwards from the last practical journey home. Deduct the trip from Via San Gregorio Armeno to your departure point, then another 35 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:10 in the sample day before committing to a timed ticket."
       ]
     },
     {
@@ -121,17 +147,17 @@
     {
       "label": "Explore Pompei",
       "url": "/hotels/europe/it/Pompei.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Naples · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=14.249&latitude=40.836&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "NAP · airport reference",
       "url": "https://ourairports.com/airports/LIRN/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

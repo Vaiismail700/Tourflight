@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Arrange a transfer to the museum and check whether snow covers the outdoor panels. Ask why older shorelines may be higher today. Use the indoor displays whenever paths are closed.",
-      "more": []
+      "title": "A shoreline high above the sea",
+      "text": "Some of the carvings at Hjemmeluft are now well above the water. As the ground rose after the last ice age, successive generations could carve near a shoreline that was gradually shifting downhill. Compare the height of a panel with the fjord before examining the animals. Where different surfaces are visible, notice how hard an unpainted groove can be to distinguish when the light falls straight onto the rock.",
+      "more": [
+        "Arrange a transfer to the museum and check whether snow covers the outdoor panels. Ask why older shorelines may be higher today. Use the indoor displays whenever paths are closed."
+      ],
+      "photo": {
+        "author": "CydonianExplorer",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "guide-alta-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Nordlyskatedralen_i_Alta.JPG",
+        "w": 960,
+        "h": 638,
+        "caption": "Northern Lights Cathedral · Alta",
+        "alt": "Northern Lights Cathedral, Alta",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Winter and summer are different visits",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Alta with room for a break",
+      "text": "Here is a worked example for a group starting at Northern Lights Cathedral Alta at 09:00. Finish there at 09:25 and aim for Alta Museum at 09:55. That gives you 1 hour 10 minutes at the second stop before a break at 11:05. Put Hjemmeluft rock carvings on the itinerary for 12:20 and you would finish around 13:40.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Alta Museum and Hjemmeluft rock carvings, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Northern Lights Cathedral Alta and Alta Museum. Together they need about 1 hour 35 minutes on site. Leaving Hjemmeluft rock carvings for another day saves 1 hour 20 minutes plus any detour. With a three-hour window, that leaves 1 hour 25 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Hjemmeluft rock carvings at about 1 hour 20 minutes. The two remaining stops add up to 1 hour 35 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Alta",
       "text": "The calendar near Alta has two extremes. The sun stays below the horizon for part of the winter, while summer brings nights without a sunset. Choose a trip by the availability of the outdoor rock art trail first. Long daylight does not guarantee a snow-free path.",
       "more": [
         "July has the highest monthly mean near Alta at 11.2°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to -10.0°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
-        "July averages about 111 mm of precipitation over the month, compared with 59 mm in February. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+        "July averages about 111 mm of precipitation over the month, compared with 59 mm in February. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit.",
+        "If you prefer mild conditions and can choose between consecutive months, consider July and August. Their monthly means are 11.2°C and 9.5°C. For the lower precipitation total, August is the better bet of the two on these figures.",
+        "In January, the 0.0 hours of light near Alta make the complete 4 hours 40 minutes itinerary a tight fit outdoors. Put Alta Museum near the middle of the day. By June the difference is about 24.0 hours. Extra light helps with photography on the way back from Hjemmeluft rock carvings, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,7 +65,8 @@
       "title": "Getting to Alta",
       "text": "The airport, central cathedral and museum at Hjemmeluft are separate stops. Confirm a return ride from the museum, particularly outside the main outdoor season.",
       "more": [
-        "Alta Airport (ALF) is one possible gateway, roughly 4 km from Alta in a straight line. Compare actual ground transport and flight availability for your dates."
+        "Alta Airport (ALF) is one possible gateway, roughly 4 km from Alta in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Alta, work backwards from the last practical journey home. Deduct the trip from Hjemmeluft rock carvings to your departure point, then another 1 hour 20 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:20 in the sample day before committing to a timed ticket."
       ]
     },
     {
@@ -112,17 +138,17 @@
     {
       "label": "Explore Bergen",
       "url": "/hotels/europe/no/Bergen.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Alta · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=23.273&latitude=69.967&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "ALF · airport reference",
       "url": "https://ourairports.com/airports/ENAT/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

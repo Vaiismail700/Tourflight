@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Ask why a maker of paper needs both moving water and dry air. Follow the valley road only as far as the museum if the group is unprepared for a longer climb.",
-      "more": []
+      "title": "A valley full of moving water",
+      "text": "At the paper museum, imagine the noise of hammers breaking down wet rags into pulp. Water descending the valley supplied power as well as an ingredient in the process. A papermaker lifted a mould through the suspension and drained it to leave a thin layer of fibres. Look through a handmade sheet towards the light. Uneven edges and fine lines are a record of how that particular sheet took shape.",
+      "more": [
+        "Ask why a maker of paper needs both moving water and dry air. Follow the valley road only as far as the museum if the group is unprepared for a longer climb."
+      ],
+      "photo": {
+        "author": "Kārlis Dambrāns from Latvia",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "file": "guide-amalfi-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Amalfi%2C_Italy_%2821078177390%29.jpg",
+        "w": 960,
+        "h": 346,
+        "caption": "Coastal view · Amalfi",
+        "alt": "Coastal view, Amalfi",
+        "commonsCopy": true
+      }
     },
     {
       "title": "A passage up to Atrani",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Amalfi with room for a break",
+      "text": "Here is a worked example for a group starting at Amalfi harbour at 09:00. Finish there at 09:20 and aim for Amalfi Cathedral at 09:50. That gives you 50 minutes at the second stop before a break at 10:40. Put Museo della Carta on the itinerary for 11:55 and you would finish around 12:50.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Amalfi Cathedral and Museo della Carta, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Amalfi harbour and Museo della Carta. Together they need about 1 hour 15 minutes on site. Leaving Amalfi Cathedral for another day saves 50 minutes plus any detour. With a three-hour window, that leaves 1 hour 45 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Museo della Carta at about 55 minutes. The two remaining stops add up to 1 hour 10 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Amalfi",
       "text": "For an outdoor visit to Amalfi, compare May (18.6°C, about 41 mm of precipitation and 14.3 hours of daylight) with November (17.1°C, about 130 mm of precipitation and 9.7 hours of daylight). The earlier trip gives you roughly 4.6 more hours of light for the last stop at Museo della Carta.",
       "more": [
         "August has the highest monthly mean near Amalfi at 25.8°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In February the mean falls to 11.8°C. Check evening conditions before deciding how far to walk back after dinner.",
-        "November averages about 130 mm of precipitation over the month, compared with 21 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+        "November averages about 130 mm of precipitation over the month, compared with 21 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit.",
+        "If you prefer mild conditions and can choose between consecutive months, consider April and May. Their monthly means are 15.2°C and 18.6°C. For the lower precipitation total, May is the better bet of the two on these figures.",
+        "In December, the 9.1 hours of light near Amalfi leave about 5.3 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 5.8 hours. Extra light helps with photography on the way back from Museo della Carta, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,7 +65,8 @@
       "title": "Getting to Amalfi",
       "text": "Compare a road arrival from Naples with a seasonal boat from Salerno. Keep a land alternative and check where luggage can be left near the quay.",
       "more": [
-        "Naples International Airport (NAP) is one possible gateway, roughly 39 km from Amalfi in a straight line. Compare actual ground transport and flight availability for your dates."
+        "Naples International Airport (NAP) is one possible gateway, roughly 39 km from Amalfi in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Amalfi, work backwards from the last practical journey home. Deduct the trip from Museo della Carta to your departure point, then another 55 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 11:55 in the sample day before committing to a timed ticket."
       ]
     },
     {
@@ -121,17 +147,17 @@
     {
       "label": "Explore Pompei",
       "url": "/hotels/europe/it/Pompei.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Amalfi · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=14.603&latitude=40.633&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "NAP · airport reference",
       "url": "https://ourairports.com/airports/LIRN/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

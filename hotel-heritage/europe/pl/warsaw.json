@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Look for a salvaged portal or compare a prewar photograph with a current frontage. Discuss what a reconstruction can restore and whose experiences require testimony beyond architecture.",
-      "more": []
+      "title": "The colour of a reconstructed street",
+      "text": "After the wartime destruction, Warsaw’s rebuilders used surviving fragments, measured drawings, photographs and paintings to recover parts of the historic centre. Bernardo Bellotto’s detailed views are particularly rewarding to compare with a street today. Choose a roof edge or a corner window as a fixed point. A painter could alter a perspective for effect, so even a remarkably detailed canvas had to be weighed against other evidence.",
+      "more": [
+        "Look for a salvaged portal or compare a prewar photograph with a current frontage. Discuss what a reconstruction can restore and whose experiences require testimony beyond architecture."
+      ],
+      "photo": {
+        "author": "FOTO:Fortepan — ID 75020: Adományozó/Donor: Romák Éva.",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-warsaw-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:A_Kult%C3%BAra_%C3%A9s_Tudom%C3%A1ny_Palot%C3%A1ja._Fortepan_75020_%28cropped%29.jpg",
+        "w": 960,
+        "h": 818,
+        "caption": "Palace of Culture and Science · Warsaw",
+        "alt": "Palace of Culture and Science, Warsaw",
+        "commonsCopy": true
+      }
     },
     {
       "title": "A different reconstruction",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Warsaw with room for a break",
+      "text": "Here is a worked example for a group starting at Castle Square Warsaw at 09:00. Finish there at 09:35 and aim for Old Town Market Place Warsaw at 10:05. That gives you 1 hour 5 minutes at the second stop before a break at 11:10. Put Warsaw Barbican on the itinerary for 12:25 and you would finish around 12:50.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Old Town Market Place Warsaw and Warsaw Barbican, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Old Town Market Place Warsaw and Warsaw Barbican. Together they need about 1 hour 30 minutes on site. Leaving Castle Square Warsaw for another day saves 35 minutes plus any detour. With a three-hour window, that leaves 1 hour 30 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Old Town Market Place Warsaw at about 1 hour 5 minutes. The two remaining stops add up to 1 hour before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Warsaw",
       "text": "For an outdoor visit to Warsaw, compare June (18.1°C, about 67 mm of precipitation and 16.5 hours of daylight) with September (14.7°C, about 52 mm of precipitation and 12.4 hours of daylight). The earlier trip gives you roughly 4.1 more hours of light for the last stop at Warsaw Barbican.",
       "more": [
         "July has the highest monthly mean near Warsaw at 20.6°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to -4.0°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
-        "July averages about 76 mm of precipitation over the month, compared with 38 mm in February. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+        "July averages about 76 mm of precipitation over the month, compared with 38 mm in February. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out.",
+        "If you prefer mild conditions and can choose between consecutive months, consider August and September. Their monthly means are 20.0°C and 14.7°C. For the lower precipitation total, September is the better bet of the two on these figures.",
+        "In December, the 7.5 hours of light near Warsaw leave about 3.7 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 9.0 hours. Extra light helps with photography on the way back from Warsaw Barbican, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Warsaw",
       "text": "Confirm whether your flight uses Chopin or Modlin. The old town has pedestrian areas, so choose a transit stop by the approach to Castle Square.",
       "more": [
-        "Warsaw Chopin Airport (WAW) is one possible gateway, roughly 8 km from Warsaw in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Warsaw Chopin Airport (WAW) is one possible gateway, roughly 8 km from Warsaw in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Warsaw, work backwards from the last practical journey home. Deduct the trip from Warsaw Barbican to your departure point, then another 25 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:25 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Copernicus Sentinel-2, ESA",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-warsaw-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Warsaw_by_Sentinel-2%2C_2020-06-01.jpg",
+        "w": 960,
+        "h": 956,
+        "caption": "Satellite view · Warsaw",
+        "alt": "Satellite view, Warsaw",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Where should the reconstruction story end?",
@@ -112,17 +150,17 @@
     {
       "label": "Explore Toruń",
       "url": "/hotels/europe/pl/Torun.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Warsaw · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=21.011&latitude=52.23&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "WAW · airport reference",
       "url": "https://ourairports.com/airports/EPWA/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

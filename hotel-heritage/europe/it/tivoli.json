@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Ask where the water must enter to supply the lower jets. Check which fountains are operating and leave energy for the ascent. Give Hadrian’s Villa its own transfer and time block.",
-      "more": []
+      "title": "A garden you can hear before you see",
+      "text": "On the Hundred Fountains walk, stop where several outlets can be heard together. Now move a few paces and pick out the nearest stream from the general sound. The designers used differences in height and a carefully managed water supply to create changing effects across the slope. For companions who find the terraces tiring, listening from a single comfortable position offers an equally revealing introduction to the garden.",
+      "more": [
+        "Ask where the water must enter to supply the lower jets. Check which fountains are operating and leave energy for the ascent. Give Hadrian’s Villa its own transfer and time block."
+      ],
+      "photo": {
+        "author": "Karelj",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-tivoli-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Villa_Deste_park_Rometta_2011_2.jpg",
+        "w": 960,
+        "h": 659,
+        "caption": "Villa d’Este garden · Tivoli",
+        "alt": "Villa d’Este garden, Tivoli",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Two villas, two scales",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Tivoli with room for a break",
+      "text": "Here is a worked example for a group starting at Villa d’Este Tivoli at 09:00. Finish there at 10:05 and aim for Hundred Fountains Tivoli at 10:35. That gives you 45 minutes at the second stop before a break at 11:20. Put Piazza Garibaldi Tivoli on the itinerary for 12:35 and you would finish around 12:55.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Hundred Fountains Tivoli and Piazza Garibaldi Tivoli, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Hundred Fountains Tivoli and Piazza Garibaldi Tivoli. Together they need about 1 hour 5 minutes on site. Leaving Villa d’Este Tivoli for another day saves 1 hour 5 minutes plus any detour. With a three-hour window, that leaves 1 hour 55 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Villa d’Este Tivoli at about 1 hour 5 minutes. The two remaining stops add up to 1 hour 5 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Tivoli",
       "text": "For an outdoor visit to Tivoli, compare May (18.0°C, about 57 mm of precipitation and 14.4 hours of daylight) with October (17.2°C, about 82 mm of precipitation and 10.8 hours of daylight). The earlier trip gives you roughly 3.6 more hours of light for the last stop at Piazza Garibaldi Tivoli.",
       "more": [
         "August has the highest monthly mean near Tivoli at 26.1°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 7.0°C. Check evening conditions before deciding how far to walk back after dinner.",
-        "November averages about 114 mm of precipitation over the month, compared with 26 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+        "November averages about 114 mm of precipitation over the month, compared with 26 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit.",
+        "If you prefer mild conditions and can choose between consecutive months, consider April and May. Their monthly means are 13.9°C and 18.0°C. For the lower precipitation total, April is the better bet of the two on these figures.",
+        "In December, the 9.0 hours of light near Tivoli leave about 5.1 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 6.0 hours. Extra light helps with photography on the way back from Piazza Garibaldi Tivoli, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Tivoli",
       "text": "From Rome compare regional rail to Tivoli with a bus serving the upper town. The archaeological villa below has a separate approach that can take considerable time.",
       "more": [
-        "Rome–Fiumicino Leonardo da Vinci International Airport (FCO) is one possible gateway, roughly 48 km from Tivoli in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Rome–Fiumicino Leonardo da Vinci International Airport (FCO) is one possible gateway, roughly 48 km from Tivoli in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Tivoli, work backwards from the last practical journey home. Deduct the trip from Piazza Garibaldi Tivoli to your departure point, then another 20 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:35 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Carole Raddato from FRANKFURT, Germany",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "file": "guide-tivoli-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Hadrian%27s_Villa%2C_Tivoli_%2838088664402%29.jpg",
+        "w": 960,
+        "h": 636,
+        "caption": "Hadrian’s Villa · Tivoli",
+        "alt": "Hadrian’s Villa, Tivoli",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Which villa works better for a shorter visit?",
@@ -112,17 +150,17 @@
     {
       "label": "Explore Pienza",
       "url": "/hotels/europe/it/Pienza.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Tivoli · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=12.798&latitude=41.96&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "FCO · airport reference",
       "url": "https://ourairports.com/airports/LIRF/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Check the day’s open routes and choose one domestic space and one shop. Ask how a passer-by would know where public business ended and family life began.",
-      "more": []
+      "title": "Crossing the street with dry feet",
+      "text": "At a permitted crossing, study the gaps between raised stepping stones. People could cross above water and street waste while wheeled vehicles passed between the blocks. Look for worn channels nearby and try to trace the route of a cart making a turn. After the grand open space of the Forum, this small problem of moving people and goods through a narrow street brings Roman daily life into focus.",
+      "more": [
+        "Check the day’s open routes and choose one domestic space and one shop. Ask how a passer-by would know where public business ended and family life began."
+      ],
+      "photo": {
+        "author": "Carsten Steger",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "guide-pompei-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Pompeii_and_Mount_Vesuvius_%28view_from_the_southeast%29.jpg",
+        "w": 960,
+        "h": 591,
+        "caption": "Aerial view · Pompei",
+        "alt": "Aerial view, Pompei",
+        "commonsCopy": true
+      }
     },
     {
       "title": "A household outside the centre",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Pompei with room for a break",
+      "text": "Here is a worked example for a group starting at Porta Marina Pompeii at 09:00. Finish there at 09:25 and aim for Pompeii Forum at 09:55. That gives you 55 minutes at the second stop before a break at 10:50. Put Via dell’Abbondanza on the itinerary for 12:05 and you would finish around 13:25.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Pompeii Forum and Via dell’Abbondanza, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Porta Marina Pompeii and Via dell’Abbondanza. Together they need about 1 hour 45 minutes on site. Leaving Pompeii Forum for another day saves 55 minutes plus any detour. With a three-hour window, that leaves 1 hour 15 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Via dell’Abbondanza at about 1 hour 20 minutes. The two remaining stops add up to 1 hour 20 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Pompei",
       "text": "For an outdoor visit to Pompei, compare May (18.6°C, about 41 mm of precipitation and 14.3 hours of daylight) with November (17.1°C, about 130 mm of precipitation and 9.7 hours of daylight). The earlier trip gives you roughly 4.6 more hours of light for the last stop at Via dell’Abbondanza.",
       "more": [
         "August has the highest monthly mean near Pompei at 25.8°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In February the mean falls to 11.8°C. Check evening conditions before deciding how far to walk back after dinner.",
-        "November averages about 130 mm of precipitation over the month, compared with 21 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+        "November averages about 130 mm of precipitation over the month, compared with 21 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit.",
+        "If you prefer mild conditions and can choose between consecutive months, consider April and May. Their monthly means are 15.2°C and 18.6°C. For the lower precipitation total, May is the better bet of the two on these figures.",
+        "In December, the 9.1 hours of light near Pompei leave about 4.7 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 5.8 hours. Extra light helps with photography on the way back from Via dell’Abbondanza, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Pompei",
       "text": "Pompei Scavi-Villa dei Misteri and Pompei station serve different sides of the site. Choose the station after checking your entry gate and the route you plan to finish.",
       "more": [
-        "Naples International Airport (NAP) is one possible gateway, roughly 23 km from Pompei in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Naples International Airport (NAP) is one possible gateway, roughly 23 km from Pompei in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Pompei, work backwards from the last practical journey home. Deduct the trip from Via dell’Abbondanza to your departure point, then another 1 hour 20 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:05 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "No machine-readable author provided. David Shay assumed (based on copyright claims).",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-pompei-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Citrus_store_at_Pompeii.JPG",
+        "w": 960,
+        "h": 585,
+        "caption": "Citrus stall · Pompei",
+        "alt": "Citrus stall, Pompei",
+        "commonsCopy": true
+      }
     },
     {
       "title": "What is the best way to avoid a long return across the excavations?",
@@ -121,17 +159,17 @@
     {
       "label": "Explore Amalfi",
       "url": "/hotels/europe/it/Amalfi.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Pompei · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=14.501&latitude=40.749&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "NAP · airport reference",
       "url": "https://ourairports.com/airports/LIRN/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

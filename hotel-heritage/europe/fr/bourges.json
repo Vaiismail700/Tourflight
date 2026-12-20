@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Count the aisles and sketch a simple roof outline before stepping into the garden to check it. At the palace, look for a heart as a play on the owner’s name.",
-      "more": []
+      "title": "A ship far from the sea",
+      "text": "Jacques Cœur made a fortune in long-distance trade and served Charles VII. Search his palace for the heart and shell motifs that play on his name and patron saint. Then look for references to ships. For a visitor who has arrived through the fields of central France, maritime imagery can be the most surprising detail here. It connects an inland address with merchants and crews working across the Mediterranean.",
+      "more": [
+        "Count the aisles and sketch a simple roof outline before stepping into the garden to check it. At the palace, look for a heart as a play on the owner’s name."
+      ],
+      "photo": {
+        "author": "Benjamin Smith",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "guide-bourges-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Bourges_-_Palais_Jacques-C%C5%93ur_-_Ext%C3%A9rieur_-_03.jpg",
+        "w": 960,
+        "h": 905,
+        "caption": "Jacques Cœur Palace · Bourges",
+        "alt": "Jacques Cœur Palace, Bourges",
+        "commonsCopy": true
+      }
     },
     {
       "title": "A wetland inside the city",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Bourges with room for a break",
+      "text": "Here is a worked example for a group starting at Bourges Cathedral at 09:00. Finish there at 10:05 and aim for Jardin de l’Archevêché at 10:35. That gives you 25 minutes at the second stop before a break at 11:00. Put Palais Jacques-Cœur on the itinerary for 12:15 and you would finish around 13:25.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Jardin de l’Archevêché and Palais Jacques-Cœur, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Bourges Cathedral and Jardin de l’Archevêché. Together they need about 1 hour 30 minutes on site. Leaving Palais Jacques-Cœur for another day saves 1 hour 10 minutes plus any detour. With a three-hour window, that leaves 1 hour 30 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Palais Jacques-Cœur at about 1 hour 10 minutes. The two remaining stops add up to 1 hour 30 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Bourges",
       "text": "For an outdoor visit to Bourges, compare June (18.1°C, about 63 mm of precipitation and 15.7 hours of daylight) with September (16.3°C, about 48 mm of precipitation and 12.3 hours of daylight). The earlier trip gives you roughly 3.4 more hours of light for the last stop at Palais Jacques-Cœur.",
       "more": [
         "July has the highest monthly mean near Bourges at 20.3°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to 3.0°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
-        "May averages about 78 mm of precipitation over the month, compared with 48 mm in February. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+        "May averages about 78 mm of precipitation over the month, compared with 48 mm in February. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out.",
+        "If you prefer mild conditions and can choose between consecutive months, consider August and September. Their monthly means are 20.0°C and 16.3°C. For the lower precipitation total, September is the better bet of the two on these figures.",
+        "In December, the 8.3 hours of light near Bourges leave about 3.9 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 7.4 hours. Extra light helps with photography on the way back from Palais Jacques-Cœur, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Bourges",
       "text": "Compare flights with a train from Paris Austerlitz. From Bourges station the cathedral stands beyond the lower streets and gardens.",
       "more": [
-        "Paris-Orly Airport (ORY) is one possible gateway, roughly 184 km from Bourges in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Paris-Orly Airport (ORY) is one possible gateway, roughly 184 km from Bourges in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Bourges, work backwards from the last practical journey home. Deduct the trip from Palais Jacques-Cœur to your departure point, then another 1 hour 10 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:15 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "Benjamin Smith",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "guide-bourges-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Bourges_-_Cath%C3%A9drale_Saint-%C3%89tienne_-_Ext%C3%A9rieur_-_05.jpg",
+        "w": 960,
+        "h": 640,
+        "caption": "Cathedral exterior · Bourges",
+        "alt": "Cathedral exterior, Bourges",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Where should we stand to understand the cathedral’s width?",
@@ -112,17 +150,17 @@
     {
       "label": "Explore Fontainebleau",
       "url": "/hotels/europe/fr/Fontainebleau.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Bourges · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=2.396&latitude=47.079&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "ORY · airport reference",
       "url": "https://ourairports.com/airports/LFPO/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

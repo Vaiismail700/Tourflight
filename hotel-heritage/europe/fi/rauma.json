@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Follow a carved window surround with your eyes and compare its rhythm with a lace pattern. Ask permission before photographing anyone working at a doorway.",
-      "more": []
+      "title": "What a sailor brought home",
+      "text": "In a shipowner’s home, look for an object that could have arrived by sea and another made specifically for the house. The prosperous sailing era brought designs, goods and money into Rauma. Outside, broad decorative boards can make an old log building look remarkably fashionable. Follow a side lane towards the plainer yard buildings to see where a family might have stored fuel or done the washing.",
+      "more": [
+        "Follow a carved window surround with your eyes and compare its rhythm with a lace pattern. Ask permission before photographing anyone working at a doorway."
+      ],
+      "photo": {
+        "author": "kallerna",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-rauma-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Vanha_Rauma_vesitornista.jpg",
+        "w": 960,
+        "h": 630,
+        "caption": "Old town from above · Rauma",
+        "alt": "Old town from above, Rauma",
+        "commonsCopy": true
+      }
     },
     {
       "title": "A second language at the harbour",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Rauma with room for a break",
+      "text": "Here is a worked example for a group starting at Kauppatori Rauma at 09:00. Finish there at 09:30 and aim for Old Town Hall at 10:00. That gives you 35 minutes at the second stop before a break at 10:35. Put Marela shipowner’s home on the itinerary for 11:50 and you would finish around 12:40.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Old Town Hall and Marela shipowner’s home, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Kauppatori Rauma and Marela shipowner’s home. Together they need about 1 hour 20 minutes on site. Leaving Old Town Hall for another day saves 35 minutes plus any detour. With a three-hour window, that leaves 1 hour 40 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Marela shipowner’s home at about 50 minutes. The two remaining stops add up to 1 hour 5 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Rauma",
       "text": "For an outdoor visit to Rauma, compare June (13.2°C, about 58 mm of precipitation and 18.8 hours of daylight) with August (16.9°C, about 71 mm of precipitation and 15.5 hours of daylight). The earlier trip gives you roughly 3.3 more hours of light for the last stop at Marela shipowner’s home.",
       "more": [
         "July has the highest monthly mean near Rauma at 17.4°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In February the mean falls to -3.0°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
-        "October averages about 77 mm of precipitation over the month, compared with 38 mm in March. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+        "October averages about 77 mm of precipitation over the month, compared with 38 mm in March. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out.",
+        "If you prefer mild conditions and can choose between consecutive months, consider July and August. Their monthly means are 17.4°C and 16.9°C. For the lower precipitation total, July is the better bet of the two on these figures.",
+        "In December, the 5.1 hours of light near Rauma leave about 1.4 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 13.7 hours. Extra light helps with photography on the way back from Marela shipowner’s home, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Rauma",
       "text": "Compare the connection through Turku with an intercity coach from Helsinki. Plan this leg as a road journey unless you have verified an alternative for the date.",
       "more": [
-        "Turku Airport (TKU) is one possible gateway, roughly 80 km from Rauma in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Turku Airport (TKU) is one possible gateway, roughly 80 km from Rauma in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Rauma, work backwards from the last practical journey home. Deduct the trip from Marela shipowner’s home to your departure point, then another 50 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 11:50 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "kallerna",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "guide-rauma-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Rauman_huvivenesatama_5.jpg",
+        "w": 960,
+        "h": 731,
+        "caption": "Marina · Rauma",
+        "alt": "Marina, Rauma",
+        "commonsCopy": true
+      }
     },
     {
       "title": "How do we find interesting details when the museums are closed?",
@@ -121,17 +159,17 @@
     {
       "label": "Explore Helsinki",
       "url": "/hotels/europe/fi/Helsinki.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Rauma · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=21.5&latitude=61.133&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "TKU · airport reference",
       "url": "https://ourairports.com/airports/EFTU/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

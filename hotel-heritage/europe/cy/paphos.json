@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Use transport for the final stretch in heat. Ask which picture would greet a visitor entering a room and explain why the name of the tombs does not establish royal burials.",
-      "more": []
+      "title": "Reading a floor from the doorway",
+      "text": "A mosaic has a right way up for someone. At the House of Dionysos, try working out where a guest would have entered each room and which figures would have faced them. A scene that appears upside down from a visitor walkway may have been arranged for people reclining at dinner. The position of the borders also helps reveal how a wealthy Roman household divided space after the furniture and most walls disappeared.",
+      "more": [
+        "Use transport for the final stretch in heat. Ask which picture would greet a visitor entering a room and explain why the name of the tombs does not establish royal burials."
+      ],
+      "photo": {
+        "author": "Dmitry Panov",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "file": "guide-paphos-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Paphos_Marine%2C_Cyprus_-_panoramio.jpg",
+        "w": 960,
+        "h": 640,
+        "caption": "Harbour · Paphos",
+        "alt": "Harbour, Paphos",
+        "commonsCopy": true
+      }
     },
     {
       "title": "Aphrodite beyond the harbour",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Paphos with room for a break",
+      "text": "Here is a worked example for a group starting at Paphos Harbour at 09:00. Finish there at 09:25 and aim for House of Dionysos at 09:55. That gives you 1 hour 15 minutes at the second stop before a break at 11:10. Put Tombs of the Kings on the itinerary for 12:25 and you would finish around 13:20.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between House of Dionysos and Tombs of the Kings, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Paphos Harbour and House of Dionysos. Together they need about 1 hour 40 minutes on site. Leaving Tombs of the Kings for another day saves 55 minutes plus any detour. With a three-hour window, that leaves 1 hour 20 minutes for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is House of Dionysos at about 1 hour 15 minutes. The two remaining stops add up to 1 hour 20 minutes before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Paphos",
       "text": "For an outdoor visit to Paphos, compare April (16.5°C, about 18 mm of precipitation and 12.9 hours of daylight) with November (17.1°C, about 43 mm of precipitation and 10.1 hours of daylight). The earlier trip gives you roughly 2.8 more hours of light for the last stop at Tombs of the Kings.",
       "more": [
         "August has the highest monthly mean near Paphos at 27.3°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 11.2°C. Check evening conditions before deciding how far to walk back after dinner.",
-        "December averages about 92 mm of precipitation over the month, compared with 2 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+        "December averages about 92 mm of precipitation over the month, compared with 2 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit.",
+        "If you prefer mild conditions and can choose between consecutive months, consider April and May. Their monthly means are 16.5°C and 20.4°C. For the lower precipitation total, May is the better bet of the two on these figures.",
+        "In December, the 9.7 hours of light near Paphos leave about 5.4 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 4.6 hours. Extra light helps with photography on the way back from Tombs of the Kings, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Paphos",
       "text": "Identify whether your airport ride finishes at the harbour or in the upper town. They serve different hotel districts and the second transfer matters in afternoon heat.",
       "more": [
-        "Paphos International Airport (PFO) is one possible gateway, roughly 8 km from Paphos in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Paphos International Airport (PFO) is one possible gateway, roughly 8 km from Paphos in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Paphos, work backwards from the last practical journey home. Deduct the trip from Tombs of the Kings to your departure point, then another 55 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 12:25 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "China Crisis",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-paphos-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:OdeonKatoPaphos.jpg",
+        "w": 960,
+        "h": 720,
+        "caption": "Ancient odeon · Paphos",
+        "alt": "Ancient odeon, Paphos",
+        "commonsCopy": true
+      }
     },
     {
       "title": "What is a manageable first visit with young children?",
@@ -121,17 +159,17 @@
     {
       "label": "Explore Heraklion",
       "url": "/hotels/europe/gr/Heraklion.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Paphos · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=32.417&latitude=34.767&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "PFO · airport reference",
       "url": "https://ourairports.com/airports/LCPH/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",

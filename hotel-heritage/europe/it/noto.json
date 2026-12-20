@@ -18,9 +18,23 @@
       ]
     },
     {
-      "title": "A question for the group",
-      "text": "Compare the faces carved under a balcony with the scale of the cathedral steps. Ask where a public procession would have been seen most clearly by a family watching from home.",
-      "more": []
+      "title": "An audience hanging over the street",
+      "text": "Look beneath the balconies of Palazzo Nicolaci for carved supports in the shape of faces, animals and fantastic figures. From the foot of the street the balconies appear almost like theatre boxes. After the earthquake of 1693, rebuilding Noto on a different site gave planners unusual freedom to arrange streets and public spaces. The people watching a procession from above would have been part of the spectacle themselves.",
+      "more": [
+        "Compare the faces carved under a balcony with the scale of the cathedral steps. Ask where a public procession would have been seen most clearly by a family watching from home."
+      ],
+      "photo": {
+        "author": "Berthold Werner",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "guide-noto-2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Noto_BW_2025-04-26_10-12-43_%28cropped%29.jpg",
+        "w": 960,
+        "h": 692,
+        "caption": "Baroque architecture · Noto",
+        "alt": "Baroque architecture, Noto",
+        "commonsCopy": true
+      }
     },
     {
       "title": "The town left behind",
@@ -28,11 +42,22 @@
       "more": []
     },
     {
+      "title": "A day in Noto with room for a break",
+      "text": "Here is a worked example for a group starting at Porta Reale Noto at 09:00. Finish there at 09:20 and aim for Noto Cathedral at 09:50. That gives you 45 minutes at the second stop before a break at 10:35. Put Palazzo Nicolaci on the itinerary for 11:50 and you would finish around 12:30.",
+      "more": [
+        "The example uses a half-hour for the first transfer and 75 minutes for lunch and the next journey combined. Those are allowances you can change. Check the actual route between Noto Cathedral and Palazzo Nicolaci, especially if you need a separate bus, ferry or taxi. A published entry slot takes precedence over this example.",
+        "For a shorter outing, keep Porta Reale Noto and Palazzo Nicolaci. Together they need about 1 hour on site. Leaving Noto Cathedral for another day saves 45 minutes plus any detour. With a three-hour window, that leaves 2 hours for getting around, waiting and returning to your meeting point.",
+        "If you divide the visit between two days, the biggest single time commitment is Noto Cathedral at about 45 minutes. The two remaining stops add up to 1 hour before transfers. That split is useful when one day starts late or ends with an onward journey."
+      ]
+    },
+    {
       "title": "When to go to Noto",
       "text": "For an outdoor visit to Noto, compare May (18.9°C, about 13 mm of precipitation and 14 hours of daylight) with October (19.5°C, about 70 mm of precipitation and 11 hours of daylight). The earlier trip gives you roughly 3.0 more hours of light for the last stop at Palazzo Nicolaci.",
       "more": [
         "July has the highest monthly mean near Noto at 27.9°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 9.6°C. Check evening conditions before deciding how far to walk back after dinner.",
-        "November averages about 87 mm of precipitation over the month, compared with 4 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+        "November averages about 87 mm of precipitation over the month, compared with 4 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit.",
+        "If you prefer mild conditions and can choose between consecutive months, consider April and May. Their monthly means are 14.6°C and 18.9°C. For the lower precipitation total, May is the better bet of the two on these figures.",
+        "In December, the 9.5 hours of light near Noto leave about 6.0 hours beyond the entire sample outing if you can use the full daylight window. By June the difference is about 5.0 hours. Extra light helps with photography on the way back from Palazzo Nicolaci, though admission may end well before sunset."
       ],
       "calendar": true
     },
@@ -40,8 +65,21 @@
       "title": "Getting to Noto",
       "text": "From Catania compare an onward coach with rail via Syracuse. Ask how far uphill your stop lies from the central corso before booking accommodation.",
       "more": [
-        "Catania-Fontanarossa Airport (CTA) is one possible gateway, roughly 65 km from Noto in a straight line. Compare actual ground transport and flight availability for your dates."
-      ]
+        "Catania-Fontanarossa Airport (CTA) is one possible gateway, roughly 65 km from Noto in a straight line. Compare actual ground transport and flight availability for your dates.",
+        "If you are sleeping outside Noto, work backwards from the last practical journey home. Deduct the trip from Palazzo Nicolaci to your departure point, then another 40 minutes for the visit itself. That gives you a latest start for the final stop. Compare it with 11:50 in the sample day before committing to a timed ticket."
+      ],
+      "photo": {
+        "author": "pjt56 ---",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "guide-noto-3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Palazzo_Ducezio-pjt.jpg",
+        "w": 960,
+        "h": 489,
+        "caption": "Palazzo Ducezio · Noto",
+        "alt": "Palazzo Ducezio, Noto",
+        "commonsCopy": true
+      }
     },
     {
       "title": "What is a useful strategy for summer heat?",
@@ -121,17 +159,17 @@
     {
       "label": "Explore Syracuse",
       "url": "/hotels/europe/it/Syracuse.html",
-      "section": "chapter-6"
+      "section": "chapter-7"
     },
     {
       "label": "Noto · climate data",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=15.083&latitude=36.883&format=JSON",
-      "section": "chapter-3"
+      "section": "chapter-4"
     },
     {
       "label": "CTA · airport reference",
       "url": "https://ourairports.com/airports/LICC/",
-      "section": "chapter-4"
+      "section": "chapter-5"
     }
   ],
   "revised": "2026-12-20",
