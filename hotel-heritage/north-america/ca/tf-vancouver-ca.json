@@ -1,0 +1,263 @@
+{
+  "city": "Vancouver, British Columbia",
+  "heading": "Vancouver",
+  "seoTitle": "Vancouver Hotels and Travel Guide: Gastown",
+  "summary": "Plan a trip to Vancouver with tips on Gastown, where to stay near Waterfront Station, local food, four mapped stops and monthly weather.",
+  "historyTitle": "From a rail terminus to the edge of the forest",
+  "focus": "From a rail terminus to the edge of the forest",
+  "history": [
+    "The Canadian Pacific Railway reached Vancouver in 1887. The port city that developed around it occupies the traditional territories of the Musqueam, Squamish and Tsleil-Waututh peoples. Put a visit to the university museum alongside a waterfront walk to hear histories that reach well beyond the railway."
+  ],
+  "photo": {
+    "author": "Quintin Soloviev",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vancouver%2C_Canada.jpg",
+    "w": 960,
+    "h": 576,
+    "commonsCopy": true,
+    "file": "tf-vancouver-ca-1.jpg",
+    "caption": "Downtown against the mountains · Vancouver",
+    "alt": "Downtown against the mountains, Vancouver"
+  },
+  "walk": {
+    "title": "Four places to explore in Vancouver",
+    "text": "With limited time in Vancouver, put Gastown first. Allow 2 hours for the first two visits and 2 hours and 15 minutes for the other two. These are suggested amounts of time at the places themselves. Add journeys, ticket queues, meals and a margin for the return. Treat this as a shortlist for several outings. The list order is for comparing places, and some excursions need a day of their own."
+  },
+  "stay": {
+    "title": "Where to stay in Vancouver",
+    "text": "Put two areas on your hotel shortlist in Vancouver. Start with Waterfront Station, then check the same dates in the West End. Waterfront is a convenient arrival point for the Canada Line. The West End gives direct access towards Stanley Park. A small passenger ferry across False Creek serves a different part of town from the SeaBus to North Vancouver. Ask about bedroom windows away from deliveries and evening music. Before paying more to stay near Gastown, calculate how many times you expect to go there. For a single outing the premium on every night may exceed the return fare. A saving on the trip back after dinner, repeated throughout the stay, can be worth considerably more."
+  },
+  "fieldGuide": {
+    "stops": [
+      [
+        "Gastown",
+        "Look beyond the steam clock towards former warehouses on Water Street.",
+        "https://www.google.com/maps/search/?api=1&query=Gastown%2C%20Vancouver%2C%20Canada"
+      ],
+      [
+        "Stanley Park",
+        "Choose a section of seawall and check directional rules for bicycles.",
+        "https://www.google.com/maps/search/?api=1&query=Stanley%20Park%2C%20Vancouver%2C%20Canada"
+      ],
+      [
+        "Granville Island",
+        "Walk beyond the market to see the workshops under the bridge.",
+        "https://www.google.com/maps/search/?api=1&query=Granville%20Island%2C%20Vancouver%2C%20Canada"
+      ],
+      [
+        "Museum of Anthropology at UBC",
+        "Look for the names of artists and communities beside the monumental carvings.",
+        "https://www.google.com/maps/search/?api=1&query=Museum%20of%20Anthropology%20at%20UBC%2C%20Vancouver%2C%20Canada"
+      ]
+    ],
+    "priority": 0,
+    "minutes": [
+      65,
+      55,
+      55,
+      80
+    ],
+    "climate": [
+      [
+        "January",
+        -0.5,
+        323,
+        8.4
+      ],
+      [
+        "February",
+        -0.5,
+        163,
+        9.9
+      ],
+      [
+        "March",
+        1.6,
+        253,
+        11.6
+      ],
+      [
+        "April",
+        4.9,
+        145,
+        13.5
+      ],
+      [
+        "May",
+        10.1,
+        96,
+        15.1
+      ],
+      [
+        "June",
+        13.2,
+        84,
+        16.0
+      ],
+      [
+        "July",
+        16.5,
+        50,
+        15.6
+      ],
+      [
+        "August",
+        16.4,
+        61,
+        14.2
+      ],
+      [
+        "September",
+        12.9,
+        122,
+        12.3
+      ],
+      [
+        "October",
+        7.5,
+        233,
+        10.5
+      ],
+      [
+        "November",
+        2.3,
+        348,
+        8.8
+      ],
+      [
+        "December",
+        -1.1,
+        294,
+        8.0
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "title": "Two visits to compare · Gastown and Stanley Park",
+      "text": "With 1 hour and 5 minutes at Gastown, choose one clear focus. Read the street from the upper storeys down. A modern sign often conceals an older doorway, and the spacing of windows gives away the original width of properties that now share a ground floor.",
+      "more": [
+        "For Stanley Park, set aside 55 minutes on site. Check the distance between entrances before setting out. Paths can curve a long way around planted areas. Take a short section in comfort and keep the rest as an option if the weather holds.",
+        "Between Gastown and Stanley Park the direct separation is roughly 2.7 km. That figure excludes bends, crossings and the search for an entrance. Compare the actual walking route with a short ride, especially in the middle of the day."
+      ],
+      "photo": {
+        "author": "InSapphoWeTrust from Los Angeles, California, USA",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Stanley_Park%2C_Vancouver_%287889964786%29.jpg",
+        "w": 960,
+        "h": 543,
+        "commonsCopy": true,
+        "file": "tf-vancouver-ca-2.jpg",
+        "caption": "The water’s edge in Stanley Park · Vancouver",
+        "alt": "The water’s edge in Stanley Park, Vancouver"
+      }
+    },
+    {
+      "title": "Two visits to compare · Granville Island and Museum of Anthropology at UBC",
+      "text": "At Granville Island, give yourself about 55 minutes. Take one pass through the trading area before buying. Notice what is being prepared to order, what is sold by weight and where regular customers are collecting small parcels to take away.",
+      "more": [
+        "Give Museum of Anthropology at UBC a block of about 1 hour and 20 minutes. Choose one question to carry through the rooms. Where did the materials come from, who paid for the work and how did it end up here? Allow a few minutes at the end to revisit the object that changed your mind.",
+        "Between Granville Island and Museum of Anthropology at UBC the direct separation is roughly 9.1 km. They work better as separate outings from a base than as two ends of a casual stroll. Check the actual road or water connection before promising both in one afternoon."
+      ]
+    },
+    {
+      "title": "A taste of Vancouver",
+      "text": "One local order worth trying is Pacific salmon. Ask which species of salmon is on the menu and whether the preparation is smoked or grilled. A small portion from the market is easy to share overlooking False Creek.",
+      "more": []
+    },
+    {
+      "title": "Choosing a month for Vancouver",
+      "text": "For Vancouver, compare the December mean of -1.1°C with 16.5°C in July. These are averages across the full day. The temperature during a midday visit can be several degrees higher.",
+      "more": [
+        "Near Vancouver, the wettest monthly estimate is 348 mm in November, compared with about 50 mm in July. A monthly total cannot tell you whether the rain falls in brief downpours or across several days. The June daylight window is about 16.0 hours. By comparison the midpoint of December offers roughly 8.0.",
+        "Keep Stanley Park for a clear interval and have Museum of Anthropology at UBC in mind for a change of weather, subject to admission and any outdoor sections of the visit. For visitors who prefer mild days and less rain, July and August are the two months I would price first. That comparison favours averages near 20°C, lower precipitation and at least eleven hours of light. It leaves out festivals, room prices and school breaks.",
+        "For a longer stay in Vancouver, the driest calendar quarter in this comparison is July through September. It averages about 15.3°C with 233 mm of precipitation across those three months. In October through December the corresponding figures are 2.9°C and 875 mm. That is roughly 3.8 times as much precipitation, a reason to keep some dates flexible."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Vancouver via YVR",
+      "text": "If you are flying to Vancouver, look up Vancouver International Airport under the code YVR. On a map the airport and Gastown are roughly 11 km apart in a direct line. Use that as a sense of scale. An actual transfer depends on the route, terminal and time of arrival.",
+      "more": [
+        "At the airport the Canada Line heads towards Waterfront. Check whether a bus connection or short taxi is easier for a West End address with bags, especially when cruise departures fill the waterfront.",
+        "Compare the total cost for everyone travelling to the West End. Include each person’s ticket, the final local ride and any baggage charge. For the trip home, check the first departure in the opposite direction before relying on the same service."
+      ]
+    },
+    {
+      "title": "A shorter plan around Gastown",
+      "text": "If you would prefer to organise Vancouver by proximity, try pairing Gastown with Granville Island. The two map points are about 2.3 km apart in a straight line. Together they call for roughly 2 hr on site at the suggested pace. Look up the public route before treating this as a walk, particularly where hills or private grounds intervene.",
+      "more": [
+        "With only a morning available, find out when you can enter Granville Island and work backwards. Keep at least 65 minutes for Gastown plus the actual connection. If that pushes the start too early, reverse the order or choose one place. An extra hour to explore the surrounding streets can be more enjoyable than standing in a second queue."
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Vancouver · Geography and history",
+      "https://en.wikipedia.org/wiki/Vancouver"
+    ],
+    [
+      "Vancouver · Wikivoyage travel notes",
+      "https://en.wikivoyage.org/wiki/Vancouver"
+    ],
+    [
+      "Gastown · Visitor information",
+      "https://gastown.org"
+    ],
+    [
+      "Stanley Park · Background",
+      "https://en.wikipedia.org/wiki/Stanley_Park"
+    ],
+    [
+      "Granville Island · Visitor information",
+      "https://granvilleisland.com/"
+    ],
+    [
+      "Museum of Anthropology at UBC · Visitor information",
+      "https://moa.ubc.ca/"
+    ],
+    [
+      "NASA POWER · Regional climate data",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-123.114&latitude=49.261&format=JSON"
+    ],
+    [
+      "Vancouver International Airport (YVR) · Airport profile",
+      "https://ourairports.com/airports/CYVR/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "url": "https://gastown.org",
+      "label": "Gastown · Visitor information"
+    },
+    {
+      "section": "chapter-0",
+      "url": "https://en.wikipedia.org/wiki/Stanley_Park",
+      "label": "Stanley Park · Background"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://granvilleisland.com/",
+      "label": "Granville Island · Visitor information"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://moa.ubc.ca/",
+      "label": "Museum of Anthropology at UBC · Visitor information"
+    },
+    {
+      "section": "chapter-3",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-123.114&latitude=49.261&format=JSON",
+      "label": "Check the climate data"
+    },
+    {
+      "section": "chapter-4",
+      "url": "https://ourairports.com/airports/CYVR/",
+      "label": "Vancouver International Airport (YVR)"
+    }
+  ],
+  "revised": "2026-12-20"
+}

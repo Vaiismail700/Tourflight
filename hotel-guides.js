@@ -747,7 +747,7 @@ function revisionDates(featured,localized) {
   const dates=new Map();
   const verify=(url,guide)=>{
     if (revisions[url] && createHash('sha256').update(JSON.stringify(guide)).digest('hex')===revisions[url])
-      dates.set(url,'2026-12-20');
+      dates.set(url,/^\d{4}-\d{2}-\d{2}$/.test(guide.revised) ? guide.revised : '2026-12-20');
   };
   for (const g of featured) verify(cityPath(g.region,g.code,g.city),g);
   for (const [url,item] of localized.topicsByPath) verify(url,item.guide);

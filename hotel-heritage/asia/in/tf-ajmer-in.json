@@ -1,0 +1,264 @@
+{
+  "city": "Ajmer, Rajasthan",
+  "heading": "Ajmer",
+  "seoTitle": "Ajmer Hotels and Travel Guide: Ajmer Sharif Dargah",
+  "summary": "Plan a trip to Ajmer with tips on Ajmer Sharif Dargah, where to stay near Dargah Bazaar, local food, four mapped stops and monthly weather.",
+  "historyTitle": "A pilgrimage between two lakes",
+  "focus": "A pilgrimage between two lakes",
+  "history": [
+    "The shrine of Khwaja Moinuddin Chishti draws visitors through a dense network of trading lanes. West across the ridge, Pushkar grew around another sacred landscape. Between them lies Ana Sagar, an artificial lake whose embankment later attracted Mughal builders."
+  ],
+  "photo": {
+    "author": "SUDHIR UPADHYAY JI",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:ADHAI_DIN_KA_JHONPRA.jpg",
+    "w": 960,
+    "h": 564,
+    "commonsCopy": true,
+    "file": "tf-ajmer-in-1.jpg",
+    "caption": "The arches at Adhai Din Ka Jhonpra · Ajmer",
+    "alt": "The arches at Adhai Din Ka Jhonpra, Ajmer"
+  },
+  "walk": {
+    "title": "Four places to explore in Ajmer",
+    "text": "With limited time in Ajmer, put Ajmer Sharif Dargah first. Allow 1 hour and 55 minutes for the first two visits and 3 hours and 30 minutes for the other two. These are suggested amounts of time at the places themselves. Add journeys, ticket queues, meals and a margin for the return. Treat this as a shortlist for several outings. The list order is for comparing places, and some excursions need a day of their own."
+  },
+  "stay": {
+    "title": "Where to stay in Ajmer",
+    "text": "The choice between Dargah Bazaar and Civil Lines depends on which journey you will make most often. Dargah Bazaar is useful for repeated visits on foot. Civil Lines offers easier vehicle access. Ask how luggage reaches the door during Urs or other crowded periods. For this itinerary I would give extra weight to secure luggage storage and a convenient pickup point. Price the same room conditions in both areas, including breakfast, compulsory charges and the cancellation deadline. Then add the transport you expect to use for Ajmer Sharif Dargah. For two people compare the price of two return tickets with one shared ride, using the local fare for the time you actually plan to leave."
+  },
+  "fieldGuide": {
+    "stops": [
+      [
+        "Ajmer Sharif Dargah",
+        "Follow local guidance on head covering and shoes.",
+        "https://www.google.com/maps/search/?api=1&query=Ajmer%20Sharif%20Dargah%2C%20Ajmer%2C%20India"
+      ],
+      [
+        "Adhai Din Ka Jhonpra",
+        "Look across the screen of arches towards reused stone columns.",
+        "https://www.google.com/maps/search/?api=1&query=Adhai%20Din%20Ka%20Jhonpra%2C%20Ajmer%2C%20India"
+      ],
+      [
+        "Ana Sagar Lake",
+        "Find the marble pavilions by the garden edge.",
+        "https://www.google.com/maps/search/?api=1&query=Ana%20Sagar%20Lake%2C%20Ajmer%2C%20India"
+      ],
+      [
+        "Pushkar Lake",
+        "Follow photography and footwear rules at the ghats.",
+        "https://www.google.com/maps/search/?api=1&query=Pushkar%20Lake%2C%20Ajmer%2C%20India"
+      ]
+    ],
+    "priority": 0,
+    "minutes": [
+      50,
+      65,
+      50,
+      160
+    ],
+    "climate": [
+      [
+        "January",
+        15.0,
+        3,
+        10.5
+      ],
+      [
+        "February",
+        18.5,
+        7,
+        11.1
+      ],
+      [
+        "March",
+        24.3,
+        7,
+        11.8
+      ],
+      [
+        "April",
+        30.2,
+        8,
+        12.6
+      ],
+      [
+        "May",
+        33.9,
+        18,
+        13.3
+      ],
+      [
+        "June",
+        34.1,
+        57,
+        13.6
+      ],
+      [
+        "July",
+        30.9,
+        140,
+        13.5
+      ],
+      [
+        "August",
+        28.7,
+        148,
+        12.9
+      ],
+      [
+        "September",
+        28.1,
+        58,
+        12.1
+      ],
+      [
+        "October",
+        26.1,
+        10,
+        11.4
+      ],
+      [
+        "November",
+        21.4,
+        4,
+        10.7
+      ],
+      [
+        "December",
+        16.8,
+        2,
+        10.3
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "title": "Ajmer Sharif Dargah and Adhai Din Ka Jhonpra",
+      "text": "With 50 minutes at Ajmer Sharif Dargah, choose one clear focus. Watch where local visitors pause on arrival. A threshold may mark a change in footwear, dress or photography rules. Follow the guidance on site and keep the route to the place of worship clear.",
+      "more": [
+        "With 1 hour and 5 minutes at Adhai Din Ka Jhonpra, choose one clear focus. Ask what is original, what has been consolidated and what has been reconstructed. Changes in stone colour can suggest a repair, but a guide or plan is a better way to establish its date.",
+        "Between Ajmer Sharif Dargah and Adhai Din Ka Jhonpra the direct separation is roughly 325 metres. Check the visitor entrances before committing to a walking route. A wall or a one-way entrance can make two neighbours surprisingly far apart on foot."
+      ],
+      "photo": {
+        "author": "Shahnoor Habib Munmun",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Dargah_of_Sufi_saint_Moinuddin_Chishti_Ajmer_India_%285%29.JPG",
+        "w": 960,
+        "h": 720,
+        "commonsCopy": true,
+        "file": "tf-ajmer-in-2.jpg",
+        "caption": "Ajmer Sharif Dargah · Ajmer",
+        "alt": "Ajmer Sharif Dargah, Ajmer"
+      }
+    },
+    {
+      "title": "Ana Sagar Lake and Pushkar Lake",
+      "text": "My allowance for Ana Sagar Lake is 50 minutes. Look for the working edge among the places set aside for leisure. A landing, a retaining wall or a gap in the buildings often explains why the street behind you runs at an unexpected angle.",
+      "more": [
+        "Give Pushkar Lake a block of about 2 hours and 40 minutes. Treat this as a destination in its own right. Start by locating the return pickup and work back from the last departure you would be comfortable taking. Keep a second departure in reserve where the timetable permits.",
+        "Between Ana Sagar Lake and Pushkar Lake the direct separation is roughly 7.2 km. They work better as separate outings from a base than as two ends of a casual stroll. Check the actual road or water connection before promising both in one afternoon."
+      ]
+    },
+    {
+      "title": "What to order in Ajmer",
+      "text": "One local order worth trying is Ajmeri sohan halwa. Ask for a small piece first. The dense sweet combines ghee with a long-cooked base and often nuts. Check packaging for a warm onward journey.",
+      "more": []
+    },
+    {
+      "title": "Choosing a month for Ajmer",
+      "text": "Packing for Ajmer in January and June calls for two different plans. The regional average changes from 15.0°C to 34.1°C, a swing of 19.1 degrees. Leave room for a much colder start or a hotter afternoon than those figures suggest.",
+      "more": [
+        "Near Ajmer, the wettest monthly estimate is 148 mm in August, compared with about 2 mm in December. A monthly total cannot tell you whether the rain falls in brief downpours or across several days. Midway through December there are roughly 10.3 hours of daylight here. Around the middle of June you gain about 3.3 hours.",
+        "Keep Ana Sagar Lake for a clear interval. Before leaving Dargah Bazaar, check conditions for the return journey as well as the outward leg. For visitors who prefer mild days and less rain, February and November are the two months I would price first. That comparison favours averages near 20°C, lower precipitation and at least eleven hours of light. It leaves out festivals, room prices and school breaks.",
+        "For a longer stay in Ajmer, the driest calendar quarter in this comparison is October through December. It averages about 21.4°C with 16 mm of precipitation across those three months. In July through September the corresponding figures are 29.2°C and 346 mm. That is roughly 21.6 times as much precipitation, a reason to keep some dates flexible."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Ajmer via JAI",
+      "text": "If you are flying to Ajmer, look up Jaipur International Airport under the code JAI. On a map the airport and Ajmer Sharif Dargah are roughly 125 km apart in a direct line. Roads, rail connections and water crossings can add considerably to that figure.",
+      "more": [
+        "Compare a Jaipur road transfer with a train from Jaipur Junction. Kishangarh is closer when flights operate. Check the last stretch to the shrine separately from the intercity fare.",
+        "With a late arrival, send the hotel your local landing time and the flight code. Check how to enter after the main desk closes. In Ajmer, as elsewhere, a room needed immediately after a very early landing may require an arrangement for the previous night."
+      ]
+    },
+    {
+      "title": "A shorter plan around Ajmer Sharif Dargah",
+      "text": "If you would prefer to organise Ajmer by proximity, try pairing Ajmer Sharif Dargah with Ana Sagar Lake. The two map points are about 2.1 km apart in a straight line. Together they call for roughly 1 hr 40 min on site at the suggested pace. Look up the public route before treating this as a walk, particularly where hills or private grounds intervene.",
+      "more": [
+        "The mosque ruins and shrine lanes can share a morning on foot. Reach the lake later by road and ask which garden entrances are open before agreeing on a drop.",
+        "With only a morning available, find out when you can enter Ana Sagar Lake and work backwards. Keep at least 50 minutes for Ajmer Sharif Dargah plus the actual connection. If that pushes the start too early, reverse the order or choose one place. An extra hour to explore the surrounding streets can be more enjoyable than standing in a second queue."
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Ajmer · Geography and history",
+      "https://en.wikipedia.org/wiki/Ajmer"
+    ],
+    [
+      "Ajmer · Wikivoyage travel notes",
+      "https://en.wikivoyage.org/wiki/Ajmer"
+    ],
+    [
+      "Ajmer Sharif Dargah · Background",
+      "https://en.wikipedia.org/wiki/Ajmer_Sharif_Dargah"
+    ],
+    [
+      "Adhai Din Ka Jhonpra · Background",
+      "https://en.wikipedia.org/wiki/Adhai_Din_Ka_Jhonpra"
+    ],
+    [
+      "Ana Sagar Lake · Background",
+      "https://en.wikipedia.org/wiki/Ana_Sagar_Lake"
+    ],
+    [
+      "Pushkar Lake · Background",
+      "https://en.wikipedia.org/wiki/Pushkar_Lake"
+    ],
+    [
+      "NASA POWER · Regional climate data",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=74.64&latitude=26.45&format=JSON"
+    ],
+    [
+      "Jaipur International Airport (JAI) · Airport profile",
+      "https://ourairports.com/airports/VIJP/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "url": "https://en.wikipedia.org/wiki/Ajmer_Sharif_Dargah",
+      "label": "Ajmer Sharif Dargah · Background"
+    },
+    {
+      "section": "chapter-0",
+      "url": "https://en.wikipedia.org/wiki/Adhai_Din_Ka_Jhonpra",
+      "label": "Adhai Din Ka Jhonpra · Background"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://en.wikipedia.org/wiki/Ana_Sagar_Lake",
+      "label": "Ana Sagar Lake · Background"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://en.wikipedia.org/wiki/Pushkar_Lake",
+      "label": "Pushkar Lake · Background"
+    },
+    {
+      "section": "chapter-3",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=74.64&latitude=26.45&format=JSON",
+      "label": "Check the climate data"
+    },
+    {
+      "section": "chapter-4",
+      "url": "https://ourairports.com/airports/VIJP/",
+      "label": "Jaipur International Airport (JAI)"
+    }
+  ],
+  "revised": "2026-12-21"
+}

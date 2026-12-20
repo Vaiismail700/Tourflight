@@ -1,0 +1,237 @@
+{
+  "city": "Fortaleza",
+  "heading": "Fortaleza",
+  "seoTitle": "Fortaleza Hotels and Travel Guide: Avenida Beira Mar",
+  "summary": "Plan a trip to Fortaleza with tips on Avenida Beira Mar, where to stay near Meireles, local food, four mapped stops and monthly weather.",
+  "historyTitle": "Lace, rafts and a port city",
+  "focus": "Lace, rafts and a port city",
+  "history": [
+    "Cotton and maritime commerce encouraged Fortaleza to spread out from the early fort. The jangada, a small sailing raft associated with fishing communities along this coast, appears in public art and local memory. Look for the connections between working beaches and the evening craft trade."
+  ],
+  "photo": {
+    "author": "Nakinn",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Centro_Drag%C3%A3o_do_Mar_%282%29.jpg",
+    "w": 960,
+    "h": 720,
+    "commonsCopy": true,
+    "file": "tf-fortaleza-br-1.jpg",
+    "caption": "Dragão do Mar cultural complex · Fortaleza",
+    "alt": "Dragão do Mar cultural complex, Fortaleza"
+  },
+  "walk": {
+    "title": "Four places to explore in Fortaleza",
+    "text": "The first stop I would protect in a short Fortaleza itinerary is Avenida Beira Mar. Allow 1 hour and 45 minutes for the first two visits and 3 hours for the other two. These are suggested amounts of time at the places themselves. Add journeys, ticket queues, meals and a margin for the return. Treat this as a shortlist for several outings. The list order is for comparing places, and some excursions need a day of their own."
+  },
+  "stay": {
+    "title": "Where to stay in Fortaleza",
+    "text": "For a first stay in Fortaleza, compare addresses in Meireles and Praia de Iracema. Meireles offers an active promenade. Iracema puts cultural venues nearer but music can carry. Ask about the safest door-to-door return from evening events before choosing a quiet side street. For this itinerary I would give extra weight to a place to dry towels and store bags after checkout. Compare the round trip from each room to Avenida Beira Mar and repeat the exercise for Praia do Futuro. If one address saves twenty minutes on a journey you make twice a day, three nights there could free up two hours. That is enough to change what you can see on a short break."
+  },
+  "fieldGuide": {
+    "stops": [
+      [
+        "Avenida Beira Mar",
+        "Watch the waterfront change as market stalls open.",
+        "https://www.google.com/maps/search/?api=1&query=Avenida%20Beira%20Mar%2C%20Fortaleza%2C%20Brazil"
+      ],
+      [
+        "Mercado Central de Fortaleza",
+        "Compare bobbin lace with embroidery on the upper floors.",
+        "https://www.google.com/maps/search/?api=1&query=Mercado%20Central%20de%20Fortaleza%2C%20Fortaleza%2C%20Brazil"
+      ],
+      [
+        "Dragão do Mar Center of Art and Culture",
+        "Check which exhibitions and cinemas share the complex.",
+        "https://www.google.com/maps/search/?api=1&query=Drag%C3%A3o%20do%20Mar%20Center%20of%20Art%20and%20Culture%2C%20Fortaleza%2C%20Brazil"
+      ],
+      [
+        "Praia do Futuro",
+        "Use current lifeguard advice on this exposed shore.",
+        "https://www.google.com/maps/search/?api=1&query=Praia%20do%20Futuro%2C%20Fortaleza%2C%20Brazil"
+      ]
+    ],
+    "priority": 0,
+    "minutes": [
+      50,
+      55,
+      90,
+      90
+    ],
+    "climate": [
+      [
+        "January",
+        27.5,
+        128,
+        12.2
+      ],
+      [
+        "February",
+        27.4,
+        154,
+        12.1
+      ],
+      [
+        "March",
+        27.3,
+        223,
+        12.0
+      ],
+      [
+        "April",
+        27.2,
+        249,
+        11.9
+      ],
+      [
+        "May",
+        27.2,
+        145,
+        11.8
+      ],
+      [
+        "June",
+        26.7,
+        90,
+        11.8
+      ],
+      [
+        "July",
+        26.4,
+        44,
+        11.8
+      ],
+      [
+        "August",
+        26.6,
+        9,
+        11.9
+      ],
+      [
+        "September",
+        27.0,
+        3,
+        12.0
+      ],
+      [
+        "October",
+        27.4,
+        5,
+        12.1
+      ],
+      [
+        "November",
+        27.7,
+        7,
+        12.2
+      ],
+      [
+        "December",
+        27.9,
+        24,
+        12.2
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "title": "Avenida Beira Mar and Mercado Central de Fortaleza",
+      "text": "At Avenida Beira Mar, give yourself about 50 minutes. Walk out in one direction while there is still plenty of shade. Returning on the same path offers a second view of the skyline and a surprisingly different impression of how the neighbourhood reaches the shore.",
+      "more": [
+        "Give Mercado Central de Fortaleza a block of about 55 minutes. Step aside to decide what to order. A busy stall needs space for regular customers and deliveries. If food is part of the plan, ask about ingredients and any sauces served separately before choosing a shared plate.",
+        "Use the visitor entrance at Avenida Beira Mar and the access point for Mercado Central de Fortaleza as your two map pins. The link between them is the first part of this plan to check locally."
+      ],
+      "photo": {
+        "author": "Governo do Brasil",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Fortaleza_aerea_arenacastelao.jpg",
+        "w": 960,
+        "h": 690,
+        "commonsCopy": true,
+        "file": "tf-fortaleza-br-2.jpg",
+        "caption": "Arena Castelão from above · Fortaleza",
+        "alt": "Arena Castelão from above, Fortaleza"
+      }
+    },
+    {
+      "title": "Two visits to compare · Dragão do Mar Center of Art and Culture and Praia do Futuro",
+      "text": "At Dragão do Mar Center of Art and Culture, give yourself about 1 hour and 30 minutes. Choose a single work that holds your attention. Study it from across the room and again from as close as the visitor rules allow. A surface that looks smooth from a distance may resolve into quite distinct marks.",
+      "more": [
+        "For Praia do Futuro, set aside 1 hour and 30 minutes on site. Leave swimming decisions until you have checked the flags, local warnings and actual conditions. Even neighbouring stretches of coast can differ in exposure. A walk within sight of an open exit is a useful alternative.",
+        "Use the visitor entrance at Dragão do Mar Center of Art and Culture and the access point for Praia do Futuro as your two map pins. The link between them is the first part of this plan to check locally."
+      ]
+    },
+    {
+      "title": "A local food stop in Fortaleza",
+      "text": "In Fortaleza, look for baião de dois. Rice and beans cook together and may come with queijo coalho or dried meat. Ask which version accompanies the fish before ordering another large side.",
+      "more": []
+    },
+    {
+      "title": "Rain, temperature and daylight in Fortaleza",
+      "text": "Temperature changes relatively little around Fortaleza. The monthly means range from 26.4°C in July to 27.9°C in December. For a day with long outdoor sections, rainfall is the more revealing comparison.",
+      "more": [
+        "Near Fortaleza, the wettest monthly estimate is 249 mm in April, compared with about 3 mm in September. A monthly total cannot tell you whether the rain falls in brief downpours or across several days. Daylight stays within a fairly narrow band of 11.8 to 12.2 hours. Changing the month buys relatively little extra time outside.",
+        "Keep Avenida Beira Mar for a clear interval and have Dragão do Mar Center of Art and Culture in mind for a change of weather, subject to admission and any outdoor sections of the visit. For visitors who prefer mild days and less rain, August and September are the two months I would price first. That comparison favours averages near 20°C, lower precipitation and at least eleven hours of light. It leaves out festivals, room prices and school breaks.",
+        "For a longer stay in Fortaleza, the driest calendar quarter in this comparison is October through December. It averages about 27.7°C with 36 mm of precipitation across those three months. In January through March the corresponding figures are 27.4°C and 505 mm. That is roughly 14.0 times as much precipitation, a reason to keep some dates flexible."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Arrival planning for Fortaleza · FOR",
+      "text": "For the journey to Fortaleza, start your flight comparison with Pinto Martins International Airport, airport code FOR. Use the code when comparing departures and write the terminal and local arrival date beside the flight number. A journey over midnight can change which night to reserve.",
+      "more": [
+        "The airport lies inland south of the older centre. Agree on a destination in Fortaleza itself if a booking also mentions a beach resort in a neighbouring municipality.",
+        "For a group arriving in Fortaleza, compare the total cost of getting to Praia de Iracema. Include each person’s ticket, the final local ride and any baggage charge. For the trip home, check the first departure in the opposite direction before relying on the same service."
+      ]
+    },
+    {
+      "title": "A short visit built around Avenida Beira Mar",
+      "text": "For a window of 3 hours, the suggested 50 minutes at Avenida Beira Mar leave 130 minutes for the round trip and any wait. Split that time between the outward and return journeys before considering another visit. Check the real route from Meireles. If the transfer alone consumes most of the balance, reserve a longer outing.",
+      "more": [
+        "Pair the central market with the arts complex after checking daytime opening. Save Praia do Futuro for a longer outing with an arranged ride back along the coast.",
+        "For a second outing, compare the time needed at Dragão do Mar Center of Art and Culture and Praia do Futuro. The two stops together account for about 3 hr before travel. Put the one with the least flexible access on the calendar first and keep the other as a separate option if the connection is awkward."
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Fortaleza · Geography and history",
+      "https://en.wikipedia.org/wiki/Fortaleza"
+    ],
+    [
+      "Fortaleza · Wikivoyage travel notes",
+      "https://en.wikivoyage.org/wiki/Fortaleza"
+    ],
+    [
+      "Dragão do Mar Center of Art and Culture · Visitor information",
+      "https://www.dragaodomar.org.br/"
+    ],
+    [
+      "NASA POWER · Regional climate data",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-38.528&latitude=-3.728&format=JSON"
+    ],
+    [
+      "Pinto Martins International Airport (FOR) · Airport profile",
+      "https://ourairports.com/airports/SBFZ/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-1",
+      "url": "https://www.dragaodomar.org.br/",
+      "label": "Dragão do Mar Center of Art and Culture · Visitor information"
+    },
+    {
+      "section": "chapter-3",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-38.528&latitude=-3.728&format=JSON",
+      "label": "Check the climate data"
+    },
+    {
+      "section": "chapter-4",
+      "url": "https://ourairports.com/airports/SBFZ/",
+      "label": "Pinto Martins International Airport (FOR)"
+    }
+  ],
+  "revised": "2026-12-21"
+}

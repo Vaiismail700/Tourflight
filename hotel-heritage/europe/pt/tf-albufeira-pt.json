@@ -1,0 +1,251 @@
+{
+  "city": "Albufeira",
+  "heading": "Albufeira",
+  "seoTitle": "Albufeira Hotels and Travel Guide: Albufeira Old Town",
+  "summary": "Plan a trip to Albufeira with tips on Albufeira Old Town, where to stay near the old town, local food, four mapped stops and monthly weather.",
+  "historyTitle": "A fishing beach below white lanes",
+  "focus": "A fishing beach below white lanes",
+  "history": [
+    "Albufeira’s name recalls the centuries of Muslim rule in the Algarve. Earthquake damage in 1755 changed the settlement, and the move from fishing to tourism reshaped it again. Stand above the old beach to see how the cliffs funnel people towards a few access points."
+  ],
+  "photo": {
+    "author": "Jose A.",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Albufeira_%28Portugal%29_%2810311600764%29.jpg",
+    "w": 960,
+    "h": 696,
+    "commonsCopy": true,
+    "file": "tf-albufeira-pt-1.jpg",
+    "caption": "The town beside the sea · Albufeira",
+    "alt": "The town beside the sea, Albufeira"
+  },
+  "walk": {
+    "title": "Four places to explore in Albufeira",
+    "text": "The first stop I would protect in a short Albufeira itinerary is Albufeira Old Town. Allow 2 hours and 35 minutes for the first two visits and 3 hours and 30 minutes for the other two. These are suggested amounts of time at the places themselves. Add journeys, ticket queues, meals and a margin for the return. Treat this as a shortlist for several outings. The list order is for comparing places, and some excursions need a day of their own."
+  },
+  "stay": {
+    "title": "Where to stay in Albufeira",
+    "text": "Put two areas on your hotel shortlist in Albufeira. Start with the old town, then check the same dates in Areias de São João. For the old town check the climb above the square. Areias de São João puts bars close but can be loud. A cliff hotel may require stairs even when the sea appears just below. Ask about a place to dry towels and store bags after checkout. Compare the round trip from each room to Albufeira Old Town and repeat the exercise for Olhos de Água. If one address saves twenty minutes on a journey you make twice a day, three nights there could free up two hours. That is enough to change what you can see on a short break."
+  },
+  "fieldGuide": {
+    "stops": [
+      [
+        "Albufeira Old Town",
+        "Follow the tiled lanes towards the tunnel through the rock.",
+        "https://www.google.com/maps/search/?api=1&query=Albufeira%20Old%20Town%2C%20Albufeira%2C%20Portugal"
+      ],
+      [
+        "Praia dos Pescadores",
+        "Find the routes back to the upper town before sunset.",
+        "https://www.google.com/maps/search/?api=1&query=Praia%20dos%20Pescadores%2C%20Albufeira%2C%20Portugal"
+      ],
+      [
+        "Albufeira Marina",
+        "Check sea conditions at the actual boat check-in desk.",
+        "https://www.google.com/maps/search/?api=1&query=Albufeira%20Marina%2C%20Albufeira%2C%20Portugal"
+      ],
+      [
+        "Olhos de Água",
+        "Look for freshwater seepage at low tide without approaching unstable cliffs.",
+        "https://www.google.com/maps/search/?api=1&query=Olhos%20de%20%C3%81gua%2C%20Albufeira%2C%20Portugal"
+      ]
+    ],
+    "priority": 0,
+    "minutes": [
+      65,
+      90,
+      50,
+      160
+    ],
+    "climate": [
+      [
+        "January",
+        12.9,
+        50,
+        9.7
+      ],
+      [
+        "February",
+        12.9,
+        52,
+        10.6
+      ],
+      [
+        "March",
+        14.2,
+        67,
+        11.7
+      ],
+      [
+        "April",
+        15.8,
+        62,
+        13.0
+      ],
+      [
+        "May",
+        18.4,
+        35,
+        14.0
+      ],
+      [
+        "June",
+        21.4,
+        8,
+        14.5
+      ],
+      [
+        "July",
+        23.4,
+        1,
+        14.3
+      ],
+      [
+        "August",
+        23.8,
+        4,
+        13.4
+      ],
+      [
+        "September",
+        22.0,
+        22,
+        12.2
+      ],
+      [
+        "October",
+        19.7,
+        75,
+        11.0
+      ],
+      [
+        "November",
+        15.9,
+        94,
+        10.0
+      ],
+      [
+        "December",
+        13.9,
+        72,
+        9.5
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "title": "Two visits to compare · Albufeira Old Town and Praia dos Pescadores",
+      "text": "Give Albufeira Old Town a block of about 1 hour and 5 minutes. Read the street from the upper storeys down. A modern sign often conceals an older doorway, and the spacing of windows gives away the original width of properties that now share a ground floor.",
+      "more": [
+        "My allowance for Praia dos Pescadores is 1 hour and 30 minutes. Choose a meeting point above the waterline that everyone can recognise from the beach. For a mixed group, the most useful place is often beside a signed entrance with a seat and a way to reach the road.",
+        "Use the visitor entrance at Albufeira Old Town and the access point for Praia dos Pescadores as your two map pins. The link between them is the first part of this plan to check locally."
+      ],
+      "photo": {
+        "author": "TheDentist",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:AlbufeiraBeach.jpg",
+        "w": 500,
+        "h": 671,
+        "commonsCopy": true,
+        "file": "tf-albufeira-pt-2.jpg",
+        "caption": "Cliffs and beach · Albufeira",
+        "alt": "Cliffs and beach, Albufeira"
+      }
+    },
+    {
+      "title": "What to see at Albufeira Marina and Olhos de Água",
+      "text": "At Albufeira Marina, give yourself about 50 minutes. Begin on the public side of the water and look for a place where the path actually meets a street. That junction is a better meeting point than a generic pin in the middle of the water.",
+      "more": [
+        "At Olhos de Água, give yourself about 2 hours and 40 minutes. One substantial visit and an unhurried lunch make a better starting plan than a long circuit of unfamiliar streets. Check where the transport actually stops in relation to the area you want to explore.",
+        "Save Albufeira Marina and Olhos de Água separately before leaving the hotel. Check the transfer at the hour you intend to travel and leave the second stop flexible until you know the return options."
+      ]
+    },
+    {
+      "title": "A local food stop in Albufeira",
+      "text": "In Albufeira, look for a cataplana of seafood. Ask how many the hinged copper pot serves. Lift the lid carefully when the steam settles and keep bread ready for the shellfish juices.",
+      "more": []
+    },
+    {
+      "title": "Choosing a month for Albufeira",
+      "text": "A typical August near Albufeira averages 23.8°C across day and night, compared with 12.9°C in January. The difference is large enough to change how long you might enjoy stopping outside.",
+      "more": [
+        "Near Albufeira, the wettest monthly estimate is 94 mm in November, compared with about 1 mm in July. A monthly total cannot tell you whether the rain falls in brief downpours or across several days. Midway through December there are roughly 9.5 hours of daylight here. Around the middle of June you gain about 5.0 hours.",
+        "Keep Praia dos Pescadores for a clear interval. Before leaving the old town, check conditions for the return journey as well as the outward leg. For visitors who prefer mild days and less rain, June and September are the two months I would price first. That comparison favours averages near 20°C, lower precipitation and at least eleven hours of light. It leaves out festivals, room prices and school breaks.",
+        "For a longer stay in Albufeira, the driest calendar quarter in this comparison is July through September. It averages about 23.1°C with 27 mm of precipitation across those three months. In October through December the corresponding figures are 16.5°C and 241 mm. That is roughly 8.9 times as much precipitation, a reason to keep some dates flexible."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Albufeira via FAO",
+      "text": "One gateway to consider for Albufeira is Faro - Gago Coutinho International Airport (FAO). On a map the airport and Praia dos Pescadores are roughly 26 km apart in a direct line. Roads, rail connections and water crossings can add considerably to that figure.",
+      "more": [
+        "Faro airport is east along the coast. Compare a direct transfer with rail via Faro. Albufeira-Ferreiras station is inland and needs another journey to the beach.",
+        "With a late arrival, send the hotel your local landing time and the flight code. Check how to enter after the main desk closes. In Albufeira, as elsewhere, a room needed immediately after a very early landing may require an arrangement for the previous night."
+      ]
+    },
+    {
+      "title": "A short visit built around Albufeira Old Town",
+      "text": "For a window of 3 hours, the suggested 65 minutes at Albufeira Old Town leave 115 minutes for the round trip and any wait. Split that time between the outward and return journeys before considering another visit. Check the real route from the old town. If the transfer alone consumes most of the balance, reserve a longer outing.",
+      "more": [
+        "The old centre and its beach fit between meals on foot. The marina lies west beyond the headland, while Olhos de Água calls for a separate journey east.",
+        "For a second outing, compare the time needed at Albufeira Marina and Olhos de Água. The two stops together account for about 3 hr 30 min before travel. Put the one with the least flexible access on the calendar first and keep the other as a separate option if the connection is awkward."
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Albufeira · Geography and history",
+      "https://en.wikipedia.org/wiki/Albufeira"
+    ],
+    [
+      "Albufeira · Wikivoyage travel notes",
+      "https://en.wikivoyage.org/wiki/Albufeira"
+    ],
+    [
+      "Praia dos Pescadores · Background",
+      "https://en.wikipedia.org/wiki/Praia_dos_Pescadores"
+    ],
+    [
+      "Olhos de Água · Background",
+      "https://en.wikipedia.org/wiki/Olhos_de_%C3%81gua"
+    ],
+    [
+      "NASA POWER · Regional climate data",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-8.246&latitude=37.09&format=JSON"
+    ],
+    [
+      "Faro - Gago Coutinho International Airport (FAO) · Airport profile",
+      "https://ourairports.com/airports/LPFR/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "url": "https://en.wikipedia.org/wiki/Praia_dos_Pescadores",
+      "label": "Praia dos Pescadores · Background"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://en.wikipedia.org/wiki/Olhos_de_%C3%81gua",
+      "label": "Olhos de Água · Background"
+    },
+    {
+      "section": "chapter-3",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-8.246&latitude=37.09&format=JSON",
+      "label": "Check the climate data"
+    },
+    {
+      "section": "chapter-4",
+      "url": "https://ourairports.com/airports/LPFR/",
+      "label": "Faro - Gago Coutinho International Airport (FAO)"
+    },
+    {
+      "section": "stay",
+      "label": "Cascais · The railway to a royal summer shore",
+      "url": "/hotels/europe/pt/Cascais.html"
+    }
+  ],
+  "revised": "2026-12-21"
+}

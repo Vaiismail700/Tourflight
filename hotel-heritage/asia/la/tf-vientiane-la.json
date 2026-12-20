@@ -1,0 +1,259 @@
+{
+  "city": "Vientiane",
+  "heading": "Vientiane",
+  "seoTitle": "Vientiane Hotels and Travel Guide: Pha That Luang",
+  "summary": "Plan a trip to Vientiane with tips on Pha That Luang, where to stay near the Mekong riverfront, local food, four mapped stops and monthly weather.",
+  "historyTitle": "A golden stupa and a modern capital",
+  "focus": "A golden stupa and a modern capital",
+  "history": [
+    "King Setthathirath made Vientiane his capital in the sixteenth century. Wat Si Saket survived the destruction that swept the city in the 1820s. The COPE exhibitions bring the story into the present through the long consequences of unexploded ordnance and the work of rehabilitation teams."
+  ],
+  "photo": {
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:20171118_Vientiane_3220_DxO.jpg",
+    "w": 960,
+    "h": 636,
+    "commonsCopy": true,
+    "file": "tf-vientiane-la-1.jpg",
+    "caption": "A view over the capital · Vientiane",
+    "alt": "A view over the capital, Vientiane"
+  },
+  "walk": {
+    "title": "Four places to explore in Vientiane",
+    "text": "Begin with Pha That Luang if you have only part of a day in Vientiane. Allow 1 hour and 30 minutes for the first two visits and 2 hours and 10 minutes for the other two. These are suggested amounts of time at the places themselves. Add journeys, ticket queues, meals and a margin for the return. Treat this as a shortlist for several outings. The list order is for comparing places, and some excursions need a day of their own."
+  },
+  "stay": {
+    "title": "Where to stay in Vientiane",
+    "text": "Put two areas on your hotel shortlist in Vientiane. Start with the Mekong riverfront, then check the same dates in the area around Nam Phou. The riverfront gives easy evening access to food. For an onward train check the station carefully as the Laos–China line and trains towards Thailand use different facilities. Allow a separate transfer from the centre and carry your booking details. Ask about secure luggage storage and a convenient pickup point. Compare the round trip from each room to Pha That Luang and repeat the exercise for COPE Visitor Centre. If one address saves twenty minutes on a journey you make twice a day, three nights there could free up two hours. That is enough to change what you can see on a short break."
+  },
+  "fieldGuide": {
+    "stops": [
+      [
+        "Pha That Luang",
+        "Walk the outer circuit to compare the smaller stupas with the central spire.",
+        "https://www.google.com/maps/search/?api=1&query=Pha%20That%20Luang%2C%20Vientiane%2C%20Laos"
+      ],
+      [
+        "Patuxai",
+        "Notice the Lao motifs under the arch before looking along the avenue.",
+        "https://www.google.com/maps/search/?api=1&query=Patuxai%2C%20Vientiane%2C%20Laos"
+      ],
+      [
+        "Wat Si Saket",
+        "Study the small niches filled with Buddha images around the cloister.",
+        "https://www.google.com/maps/search/?api=1&query=Wat%20Si%20Saket%2C%20Vientiane%2C%20Laos"
+      ],
+      [
+        "COPE Visitor Centre",
+        "Allow time for personal accounts of life with unexploded ordnance.",
+        "https://www.google.com/maps/search/?api=1&query=COPE%20Visitor%20Centre%2C%20Vientiane%2C%20Laos"
+      ]
+    ],
+    "priority": 0,
+    "minutes": [
+      50,
+      40,
+      50,
+      80
+    ],
+    "climate": [
+      [
+        "January",
+        21.3,
+        8,
+        11.0
+      ],
+      [
+        "February",
+        24.6,
+        13,
+        11.4
+      ],
+      [
+        "March",
+        28.1,
+        35,
+        11.9
+      ],
+      [
+        "April",
+        30.5,
+        61,
+        12.4
+      ],
+      [
+        "May",
+        29.3,
+        168,
+        12.8
+      ],
+      [
+        "June",
+        27.9,
+        170,
+        13.1
+      ],
+      [
+        "July",
+        27.2,
+        203,
+        13.0
+      ],
+      [
+        "August",
+        26.7,
+        246,
+        12.6
+      ],
+      [
+        "September",
+        26.6,
+        204,
+        12.1
+      ],
+      [
+        "October",
+        25.3,
+        85,
+        11.6
+      ],
+      [
+        "November",
+        23.2,
+        16,
+        11.1
+      ],
+      [
+        "December",
+        20.7,
+        6,
+        10.9
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "title": "Pha That Luang and Patuxai",
+      "text": "My allowance for Pha That Luang is 50 minutes. The quietest way to learn here is to ask a local guide to explain a symbol or offering before entering the busiest space. Keep conversations outside active ceremonies and put the camera away whenever permission is unclear.",
+      "more": [
+        "With 40 minutes at Patuxai, choose one clear focus. Look for a plaque or a local interpretation panel before trying to date the building. The name of a founder, the year of a reconstruction and the date of a later dedication can easily be mistaken for one another.",
+        "Between Pha That Luang and Patuxai the direct separation is roughly 1.8 km. That figure excludes bends, crossings and the search for an entrance. Compare the actual walking route with a short ride, especially in the middle of the day."
+      ],
+      "photo": {
+        "author": "Gerd Eichmann",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Vientiane-Wat_Sisaket-02-Sim-gje.jpg",
+        "w": 960,
+        "h": 640,
+        "commonsCopy": true,
+        "file": "tf-vientiane-la-2.jpg",
+        "caption": "Wat Si Saket · Vientiane",
+        "alt": "Wat Si Saket, Vientiane"
+      }
+    },
+    {
+      "title": "Wat Si Saket and COPE Visitor Centre",
+      "text": "With 50 minutes at Wat Si Saket, choose one clear focus. Watch where local visitors pause on arrival. A threshold may mark a change in footwear, dress or photography rules. Follow the guidance on site and keep the route to the place of worship clear.",
+      "more": [
+        "With 1 hour and 20 minutes at COPE Visitor Centre, choose one clear focus. Choose one question to carry through the rooms. Where did the materials come from, who paid for the work and how did it end up here? Allow a few minutes at the end to revisit the object that changed your mind.",
+        "Save Wat Si Saket and COPE Visitor Centre separately before leaving the hotel. Check the transfer at the hour you intend to travel and leave the second stop flexible until you know the return options."
+      ]
+    },
+    {
+      "title": "A taste of Vientiane",
+      "text": "Try a plate of laap with sticky rice during your stay in Vientiane. Ask for a fully cooked version of laap and find out which herbs are in the mixture. Pinch off a small piece of sticky rice and use it to pick up some seasoned mince.",
+      "more": []
+    },
+    {
+      "title": "Choosing a month for Vientiane",
+      "text": "A typical April near Vientiane averages 30.5°C across day and night, compared with 20.7°C in December. The difference is large enough to change how long you might enjoy stopping outside.",
+      "more": [
+        "Near Vientiane, the wettest monthly estimate is 246 mm in August, compared with about 6 mm in December. A monthly total cannot tell you whether the rain falls in brief downpours or across several days. Midway through December there are roughly 10.9 hours of daylight here. Around the middle of June you gain about 2.2 hours.",
+        "Keep Pha That Luang for a clear interval and have COPE Visitor Centre in mind for a change of weather, subject to admission and any outdoor sections of the visit. For a walking holiday my first dates to compare would be January and December. That comparison favours averages near 20°C, lower precipitation and at least eleven hours of light. It leaves out festivals, room prices and school breaks.",
+        "For a longer stay in Vientiane, the driest calendar quarter in this comparison is January through March. It averages about 24.7°C with 56 mm of precipitation across those three months. In July through September the corresponding figures are 26.8°C and 653 mm. That is roughly 11.7 times as much precipitation, a reason to keep some dates flexible."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "From VTE to your accommodation",
+      "text": "One gateway to consider for Vientiane is Wattay International Airport (VTE). To put the scale in perspective, Pha That Luang is about 7.2 km from the airport as the crow flies. That measurement describes geography only. For a realistic door-to-door time, route the trip to your accommodation at the hour you land.",
+      "more": [
+        "Wattay airport is close to the western edge of the city. Check which shuttle stops are operating for your flight and specify your lodging near the Mekong if the road closest to it closes for market activity.",
+        "Compare the total cost for everyone travelling to the area around Nam Phou. Include each person’s ticket, the final local ride and any baggage charge. For the trip home, check the first departure in the opposite direction before relying on the same service."
+      ]
+    },
+    {
+      "title": "A shorter plan around Patuxai",
+      "text": "If you would prefer to organise Vientiane by proximity, try pairing Patuxai with Wat Si Saket. The two map points are about 1.1 km apart in a straight line. Together they call for roughly 1 hr 30 min on site at the suggested pace. Look up the public route before treating this as a walk, particularly where hills or private grounds intervene.",
+      "more": [
+        "With only a morning available, find out when you can enter Wat Si Saket and work backwards. Keep at least 40 minutes for Patuxai plus the actual connection. If that pushes the start too early, reverse the order or choose one place. An extra hour to explore the surrounding streets can be more enjoyable than standing in a second queue."
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Vientiane · Geography and history",
+      "https://en.wikipedia.org/wiki/Vientiane"
+    ],
+    [
+      "Vientiane · Wikivoyage travel notes",
+      "https://en.wikivoyage.org/wiki/Vientiane"
+    ],
+    [
+      "Pha That Luang · Background",
+      "https://en.wikipedia.org/wiki/Pha_That_Luang"
+    ],
+    [
+      "Patuxai · Background",
+      "https://en.wikipedia.org/wiki/Patuxai"
+    ],
+    [
+      "Wat Si Saket · Background",
+      "https://en.wikipedia.org/wiki/Wat_Si_Saket"
+    ],
+    [
+      "NASA POWER · Regional climate data",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=102.63&latitude=17.98&format=JSON"
+    ],
+    [
+      "Wattay International Airport (VTE) · Airport profile",
+      "https://ourairports.com/airports/VLVT/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "url": "https://en.wikipedia.org/wiki/Pha_That_Luang",
+      "label": "Pha That Luang · Background"
+    },
+    {
+      "section": "chapter-0",
+      "url": "https://en.wikipedia.org/wiki/Patuxai",
+      "label": "Patuxai · Background"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://en.wikipedia.org/wiki/Wat_Si_Saket",
+      "label": "Wat Si Saket · Background"
+    },
+    {
+      "section": "chapter-3",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=102.63&latitude=17.98&format=JSON",
+      "label": "Check the climate data"
+    },
+    {
+      "section": "chapter-4",
+      "url": "https://ourairports.com/airports/VLVT/",
+      "label": "Wattay International Airport (VTE)"
+    },
+    {
+      "section": "stay",
+      "label": "Luang Prabang · Where two rivers frame a royal town",
+      "url": "/hotels/asia/la/Luang%20Prabang.html"
+    }
+  ],
+  "revised": "2026-12-20"
+}
