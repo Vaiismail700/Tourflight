@@ -506,7 +506,7 @@ function engagementIcon(name) {
   return '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'+engagementIcons[name]+'</svg>';
 }
 
-const engagementAssets='<link rel="stylesheet" href="/article-masthead.css?v=9a25d275e16b"><link rel="stylesheet" href="/article-engagement.css"><script src="/article-engagement.js?v=5a3daa1d761e" defer></script>';
+const engagementAssets='<link rel="stylesheet" href="/article-masthead.css?v=0e28b34a17f6"><link rel="stylesheet" href="/article-engagement.css"><script src="/article-engagement.js?v=5a3daa1d761e" defer></script>';
 
 function articleEngagement(guide, url, labels, metricsPath=url, heading) {
   const canonical=home+url;
