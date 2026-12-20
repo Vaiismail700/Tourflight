@@ -1,0 +1,251 @@
+{
+  "city": "Alicante",
+  "heading": "Alicante",
+  "seoTitle": "Alicante Hotels and Travel Guide: Santa Bárbara Castle",
+  "summary": "Plan a trip to Alicante with tips on Santa Bárbara Castle, where to stay near the old quarter, local food, four mapped stops and monthly weather.",
+  "historyTitle": "The mountain at the end of the street",
+  "focus": "The mountain at the end of the street",
+  "history": [
+    "Mount Benacantil rises directly behind central Alicante. Over centuries the stronghold above changed hands and acquired new defences, leaving a series of levels that explain the city’s relationship with its port. Look down for the narrow streets of Santa Cruz folded against the slope.",
+    "Notice how the red, dark and pale strips of paving on the Explanada seem to rise and fall. Photograph a small section from directly above and a longer one from a low angle to see how perspective creates the impression of movement."
+  ],
+  "photo": {
+    "author": "Bfoto.ru",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Alicante%2C_Spain.jpg",
+    "w": 700,
+    "h": 467,
+    "commonsCopy": true,
+    "file": "tf-alicante-es-1.jpg",
+    "caption": "Alicante and the Mediterranean · Alicante",
+    "alt": "Alicante and the Mediterranean, Alicante"
+  },
+  "walk": {
+    "title": "Four places to explore in Alicante",
+    "text": "The first stop I would protect in a short Alicante itinerary is Santa Bárbara Castle. Allow 1 hour and 55 minutes for the first two visits and 2 hours and 20 minutes for the other two. These are suggested amounts of time at the places themselves. Add journeys, ticket queues, meals and a margin for the return."
+  },
+  "stay": {
+    "title": "Where to stay in Alicante",
+    "text": "The choice between the old quarter and the Postiguet waterfront depends on which journey you will make most often. The old centre offers late dinners and short walks. The beach side suits a morning swim. Check whether a castle-view apartment is actually uphill in Santa Cruz and how many stairs follow the taxi drop. For this itinerary I would give extra weight to a place to dry towels and store bags after checkout. Before paying more to stay near Santa Bárbara Castle, calculate how many times you expect to go there. For a single outing the premium on every night may exceed the return fare. A saving on the trip back after dinner, repeated throughout the stay, can be worth considerably more."
+  },
+  "fieldGuide": {
+    "stops": [
+      [
+        "Santa Bárbara Castle",
+        "Check the lift arrangements and choose a route through the upper enclosures.",
+        "https://www.google.com/maps/search/?api=1&query=Santa%20B%C3%A1rbara%20Castle%2C%20Alicante%2C%20Spain"
+      ],
+      [
+        "Basilica of Santa Maria",
+        "Look for the ornate entrance against the plain walls of the church.",
+        "https://www.google.com/maps/search/?api=1&query=Basilica%20of%20Santa%20Maria%2C%20Alicante%2C%20Spain"
+      ],
+      [
+        "Explanada de España",
+        "Follow the illusion of waves in the coloured paving.",
+        "https://www.google.com/maps/search/?api=1&query=Explanada%20de%20Espa%C3%B1a%2C%20Alicante%2C%20Spain"
+      ],
+      [
+        "Postiguet Beach",
+        "Notice how short the distance is between the sand and the old centre.",
+        "https://www.google.com/maps/search/?api=1&query=Postiguet%20Beach%2C%20Alicante%2C%20Spain"
+      ]
+    ],
+    "priority": 0,
+    "minutes": [
+      70,
+      45,
+      50,
+      90
+    ],
+    "climate": [
+      [
+        "January",
+        8.8,
+        31,
+        9.6
+      ],
+      [
+        "February",
+        9.3,
+        19,
+        10.6
+      ],
+      [
+        "March",
+        12.0,
+        35,
+        11.7
+      ],
+      [
+        "April",
+        14.6,
+        37,
+        13.0
+      ],
+      [
+        "May",
+        18.3,
+        25,
+        14.1
+      ],
+      [
+        "June",
+        23.0,
+        12,
+        14.7
+      ],
+      [
+        "July",
+        25.8,
+        4,
+        14.4
+      ],
+      [
+        "August",
+        25.7,
+        15,
+        13.5
+      ],
+      [
+        "September",
+        22.2,
+        42,
+        12.2
+      ],
+      [
+        "October",
+        18.2,
+        36,
+        11.0
+      ],
+      [
+        "November",
+        12.6,
+        40,
+        9.9
+      ],
+      [
+        "December",
+        9.6,
+        33,
+        9.3
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "title": "Two visits to compare · Santa Bárbara Castle and Basilica of Santa Maria",
+      "text": "My allowance for Santa Bárbara Castle is 1 hour and 10 minutes. From an authorised viewpoint, find the road, waterway or settlement that gave this position its value. A view towards the place being protected can make more sense of the walls than a photograph of the tallest section.",
+      "more": [
+        "At Basilica of Santa Maria, give yourself about 45 minutes. Check the service calendar before planning a group visit. During worship the best alternative may be to study the exterior quietly and return later. Look for a carved date or a change of material around an entrance.",
+        "Between Santa Bárbara Castle and Basilica of Santa Maria the direct separation is roughly 325 metres. Check the visitor entrances before committing to a walking route. A wall or a one-way entrance can make two neighbours surprisingly far apart on foot."
+      ],
+      "photo": {
+        "author": "Dilema",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Sal%C3%B3n_de_Plenos_del_Ayuntamiento_de_Alicante.JPG",
+        "w": 960,
+        "h": 720,
+        "commonsCopy": true,
+        "file": "tf-alicante-es-2.jpg",
+        "caption": "Council chamber in Alicante · Alicante",
+        "alt": "Council chamber in Alicante, Alicante"
+      }
+    },
+    {
+      "title": "Two visits to compare · Explanada de España and Postiguet Beach",
+      "text": "My allowance for Explanada de España is 50 minutes. Begin on the public side of the water and look for a place where the path actually meets a street. That junction is a better meeting point than a generic pin in the middle of the water.",
+      "more": [
+        "Give Postiguet Beach a block of about 1 hour and 30 minutes. Leave swimming decisions until you have checked the flags, local warnings and actual conditions. Even neighbouring stretches of coast can differ in exposure. A walk within sight of an open exit is a useful alternative.",
+        "Save Explanada de España and Postiguet Beach separately before leaving the hotel. Check the transfer at the hour you intend to travel and leave the second stop flexible until you know the return options."
+      ]
+    },
+    {
+      "title": "What to order in Alicante",
+      "text": "In Alicante, look for arroz del senyoret. The name describes rice prepared so the diner has little shelling left to do. Check the seafood ingredients and minimum order for a shared pan.",
+      "more": []
+    },
+    {
+      "title": "Choosing a month for Alicante",
+      "text": "A typical July near Alicante averages 25.8°C across day and night, compared with 8.8°C in January. The difference is large enough to change how long you might enjoy stopping outside.",
+      "more": [
+        "Near Alicante, for a sense of the seasonal spread, the model gives July about 4 mm of precipitation and September about 42 mm. Those amounts include the water equivalent of any snow. They do not measure the number of rainy days. The June daylight window is about 14.7 hours. By comparison the midpoint of December offers roughly 9.3.",
+        "Keep Explanada de España for a clear interval. Before leaving the old quarter, check conditions for the return journey as well as the outward leg. For a walking holiday my first dates to compare would be May and October. That comparison favours averages near 20°C, lower precipitation and at least eleven hours of light. It leaves out festivals, room prices and school breaks.",
+        "For a longer stay in Alicante, the driest calendar quarter in this comparison is July through September. It averages about 24.6°C with 61 mm of precipitation across those three months. In October through December the corresponding figures are 13.5°C and 109 mm. The difference works out to about 16 mm per month."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "From ALC to your accommodation",
+      "text": "One gateway to consider for Alicante is Alicante–Elche Miguel Hernández Airport (ALC). To put the scale in perspective, Santa Bárbara Castle is about 10 km from the airport as the crow flies. That measurement describes geography only. For a realistic door-to-door time, route the trip to your accommodation at the hour you land.",
+      "more": [
+        "For a city bus, locate the nearest stop to the old quarter and check the return stop separately. A loop through central streets can put it on another road entirely.",
+        "If your first appointment is near Santa Bárbara Castle, check whether reception in the old quarter can take your bags early. Allow time to go back for them before moving on. A sightseeing stop with full luggage can be difficult when a venue limits bag sizes."
+      ]
+    },
+    {
+      "title": "A short visit built around Santa Bárbara Castle",
+      "text": "For a window of 3 hours, the suggested 70 minutes at Santa Bárbara Castle leave 110 minutes for the round trip and any wait. Split that time between the outward and return journeys before considering another visit. Check the real route from the old quarter. If the transfer alone consumes most of the balance, reserve a longer outing.",
+      "more": [
+        "For a second outing, compare the time needed at Explanada de España and Postiguet Beach. The two stops together account for about 2 hr 20 min before travel. Put the one with the least flexible access on the calendar first and keep the other as a separate option if the connection is awkward."
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Alicante · Geography and history",
+      "https://en.wikipedia.org/wiki/Alicante"
+    ],
+    [
+      "Alicante · Wikivoyage travel notes",
+      "https://en.wikivoyage.org/wiki/Alicante"
+    ],
+    [
+      "Santa Bárbara Castle · Background",
+      "https://en.wikipedia.org/wiki/Santa_B%C3%A1rbara_Castle"
+    ],
+    [
+      "Basilica of Santa Maria · Background",
+      "https://en.wikipedia.org/wiki/Basilica_of_Santa_Maria,_Alicante"
+    ],
+    [
+      "NASA POWER · Regional climate data",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-0.483&latitude=38.345&format=JSON"
+    ],
+    [
+      "Alicante–Elche Miguel Hernández Airport (ALC) · Airport profile",
+      "https://en.wikipedia.org/wiki/Alicante%E2%80%93Elche_Miguel_Hern%C3%A1ndez_Airport"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "url": "https://en.wikipedia.org/wiki/Santa_B%C3%A1rbara_Castle",
+      "label": "Santa Bárbara Castle · Background"
+    },
+    {
+      "section": "chapter-0",
+      "url": "https://en.wikipedia.org/wiki/Basilica_of_Santa_Maria,_Alicante",
+      "label": "Basilica of Santa Maria · Background"
+    },
+    {
+      "section": "chapter-3",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-0.483&latitude=38.345&format=JSON",
+      "label": "Check the climate data"
+    },
+    {
+      "section": "chapter-4",
+      "url": "https://en.wikipedia.org/wiki/Alicante%E2%80%93Elche_Miguel_Hern%C3%A1ndez_Airport",
+      "label": "Alicante–Elche Miguel Hernández Airport (ALC)"
+    },
+    {
+      "section": "stay",
+      "label": "Benidorm · The skyline from a former castle site",
+      "url": "/hotels/europe/es/Benidorm.html"
+    }
+  ],
+  "revised": "2026-12-20"
+}

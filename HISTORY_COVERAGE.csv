@@ -263,7 +263,7 @@ Argentina,AR,Mar de Plata,history_pending,/hotels/south-america/ar/Mar%20de%20Pl
 Argentina,AR,Mar del Plata,history_pending,/hotels/south-america/ar/Mar%20del%20Plata.html
 Argentina,AR,Marcos Juárez,history_pending,/hotels/south-america/ar/Marcos%20Ju%C3%A1rez.html
 Argentina,AR,Martínez,history_pending,/hotels/south-america/ar/Mart%C3%ADnez.html
-Argentina,AR,Mendoza,history_pending,/hotels/south-america/ar/Mendoza.html
+Argentina,AR,Mendoza,article_in_package,/hotels/south-america/ar/Mendoza.html
 Argentina,AR,Mercedes,history_pending,/hotels/south-america/ar/Mercedes.html
 Argentina,AR,"Mercedes, Buenos Aires",history_pending,/hotels/south-america/ar/Mercedes%2C%20Buenos%20Aires.html
 Argentina,AR,Merlo,history_pending,/hotels/south-america/ar/Merlo.html
@@ -598,7 +598,7 @@ Australia,AU,"Bridgetown, Western Australia",history_pending,/hotels/oceania/au/
 Australia,AU,"Bridport, Tasmania",history_pending,/hotels/oceania/au/Bridport%2C%20Tasmania.html
 Australia,AU,"Bright, Victoria",history_pending,/hotels/oceania/au/Bright%2C%20Victoria.html
 Australia,AU,Brimpaen,history_pending,/hotels/oceania/au/Brimpaen.html
-Australia,AU,"Brisbane, Queensland",history_pending,/hotels/oceania/au/Brisbane%2C%20Queensland.html
+Australia,AU,"Brisbane, Queensland",article_in_package,/hotels/oceania/au/Brisbane%2C%20Queensland.html
 Australia,AU,"Broadbeach, Queensland",history_pending,/hotels/oceania/au/Broadbeach%2C%20Queensland.html
 Australia,AU,Broadford,history_pending,/hotels/oceania/au/Broadford.html
 Australia,AU,"Broadwater, Western Australia",history_pending,/hotels/oceania/au/Broadwater%2C%20Western%20Australia.html
@@ -1169,7 +1169,7 @@ Australia,AU,Meadowbrook,history_pending,/hotels/oceania/au/Meadowbrook.html
 Australia,AU,Medindie,history_pending,/hotels/oceania/au/Medindie.html
 Australia,AU,"Medlow Bath, New South Wales",history_pending,/hotels/oceania/au/Medlow%20Bath%2C%20New%20South%20Wales.html
 Australia,AU,"Meekatharra, Western Australia",history_pending,/hotels/oceania/au/Meekatharra%2C%20Western%20Australia.html
-Australia,AU,"Melbourne, Victoria",history_pending,/hotels/oceania/au/Melbourne%2C%20Victoria.html
+Australia,AU,"Melbourne, Victoria",article_in_package,/hotels/oceania/au/Melbourne%2C%20Victoria.html
 Australia,AU,"Melrose, South Australia",history_pending,/hotels/oceania/au/Melrose%2C%20South%20Australia.html
 Australia,AU,"Mentone, Victoria",history_pending,/hotels/oceania/au/Mentone%2C%20Victoria.html
 Australia,AU,"Merimbula, New South Wales",history_pending,/hotels/oceania/au/Merimbula%2C%20New%20South%20Wales.html
@@ -1372,7 +1372,7 @@ Australia,AU,"Penola, South Australia",history_pending,/hotels/oceania/au/Penola
 Australia,AU,"Penrith, New South Wales",history_pending,/hotels/oceania/au/Penrith%2C%20New%20South%20Wales.html
 Australia,AU,"Peregian Beach, Queensland",history_pending,/hotels/oceania/au/Peregian%20Beach%2C%20Queensland.html
 Australia,AU,"Perisher Valley, New South Wales",history_pending,/hotels/oceania/au/Perisher%20Valley%2C%20New%20South%20Wales.html
-Australia,AU,"Perth, Western Australia",history_pending,/hotels/oceania/au/Perth%2C%20Western%20Australia.html
+Australia,AU,"Perth, Western Australia",article_in_package,/hotels/oceania/au/Perth%2C%20Western%20Australia.html
 Australia,AU,Perthville,history_pending,/hotels/oceania/au/Perthville.html
 Australia,AU,"Philipp Island, Victoria",history_pending,/hotels/oceania/au/Philipp%20Island%2C%20Victoria.html
 Australia,AU,Phillip,history_pending,/hotels/oceania/au/Phillip.html
@@ -2302,7 +2302,7 @@ Austria,AT,Kirchdorf am Inn,history_pending,/hotels/europe/at/Kirchdorf%20am%20I
 Austria,AT,Kirchdorf an der Krems,history_pending,/hotels/europe/at/Kirchdorf%20an%20der%20Krems.html
 Austria,AT,Kirchdorf in Tirol,history_pending,/hotels/europe/at/Kirchdorf%20in%20Tirol.html
 Austria,AT,Kirchheim,history_pending,/hotels/europe/at/Kirchheim.html
-Austria,AT,Kitzbühel,history_pending,/hotels/europe/at/Kitzb%C3%BChel.html
+Austria,AT,Kitzbühel,article_in_package,/hotels/europe/at/Kitzb%C3%BChel.html
 Austria,AT,Kitzeck im Sausal,history_pending,/hotels/europe/at/Kitzeck%20im%20Sausal.html
 Austria,AT,Klaffer am Hochficht,history_pending,/hotels/europe/at/Klaffer%20am%20Hochficht.html
 Austria,AT,Klagenfurt,history_pending,/hotels/europe/at/Klagenfurt.html
@@ -4400,7 +4400,7 @@ Brazil,BR,Quatro Barras,history_pending,/hotels/south-america/br/Quatro%20Barras
 Brazil,BR,Quedas do Iguaçu,history_pending,/hotels/south-america/br/Quedas%20do%20Igua%C3%A7u.html
 Brazil,BR,Quirinópolis,history_pending,/hotels/south-america/br/Quirin%C3%B3polis.html
 Brazil,BR,Quixada,history_pending,/hotels/south-america/br/Quixada.html
-Brazil,BR,Recife,history_pending,/hotels/south-america/br/Recife.html
+Brazil,BR,Recife,article_in_package,/hotels/south-america/br/Recife.html
 Brazil,BR,Registro,history_pending,/hotels/south-america/br/Registro.html
 Brazil,BR,Resende,history_pending,/hotels/south-america/br/Resende.html
 Brazil,BR,Ribeirão Grande,history_pending,/hotels/south-america/br/Ribeir%C3%A3o%20Grande.html
@@ -4524,7 +4524,7 @@ Brazil,BR,São Miguel das Missões,history_pending,/hotels/south-america/br/S%C3
 Brazil,BR,São Miguel do Araguaia,history_pending,/hotels/south-america/br/S%C3%A3o%20Miguel%20do%20Araguaia.html
 Brazil,BR,São Miguel do Gostoso,history_pending,/hotels/south-america/br/S%C3%A3o%20Miguel%20do%20Gostoso.html
 Brazil,BR,São Miguel dos Milagres,history_pending,/hotels/south-america/br/S%C3%A3o%20Miguel%20dos%20Milagres.html
-Brazil,BR,São Paulo,history_pending,/hotels/south-america/br/S%C3%A3o%20Paulo.html
+Brazil,BR,São Paulo,article_in_package,/hotels/south-america/br/S%C3%A3o%20Paulo.html
 Brazil,BR,São Pedro da Aldeia,history_pending,/hotels/south-america/br/S%C3%A3o%20Pedro%20da%20Aldeia.html
 Brazil,BR,São Raimundo Nonato,history_pending,/hotels/south-america/br/S%C3%A3o%20Raimundo%20Nonato.html
 Brazil,BR,São Roque,history_pending,/hotels/south-america/br/S%C3%A3o%20Roque.html
@@ -4817,12 +4817,12 @@ Cambodia,KH,Koh Sdach (King Island),history_pending,/hotels/asia/kh/Koh%20Sdach%
 Cambodia,KH,Koh Ta Kiev Island,history_pending,/hotels/asia/kh/Koh%20Ta%20Kiev%20Island.html
 Cambodia,KH,Kratie,history_pending,/hotels/asia/kh/Kratie.html
 Cambodia,KH,Pailin,history_pending,/hotels/asia/kh/Pailin.html
-Cambodia,KH,Phnom Penh,history_pending,/hotels/asia/kh/Phnom%20Penh.html
+Cambodia,KH,Phnom Penh,article_in_package,/hotels/asia/kh/Phnom%20Penh.html
 Cambodia,KH,Poipet,history_pending,/hotels/asia/kh/Poipet.html
 Cambodia,KH,Pursat,history_pending,/hotels/asia/kh/Pursat.html
 Cambodia,KH,Saem Village,history_pending,/hotels/asia/kh/Saem%20Village.html
 Cambodia,KH,Sen Monourom,history_pending,/hotels/asia/kh/Sen%20Monourom.html
-Cambodia,KH,Siem Reap,history_pending,/hotels/asia/kh/Siem%20Reap.html
+Cambodia,KH,Siem Reap,article_in_package,/hotels/asia/kh/Siem%20Reap.html
 Cambodia,KH,Sihanoukville,history_pending,/hotels/asia/kh/Sihanoukville.html
 Cambodia,KH,Sisophon,history_pending,/hotels/asia/kh/Sisophon.html
 Cambodia,KH,Stung Treng,history_pending,/hotels/asia/kh/Stung%20Treng.html
@@ -5426,7 +5426,7 @@ Canada,CA,"Mont-Saint-Hilaire, Quebec",history_pending,/hotels/north-america/ca/
 Canada,CA,"Montague, Prince Edward Island",history_pending,/hotels/north-america/ca/Montague%2C%20Prince%20Edward%20Island.html
 Canada,CA,"Montebello, Quebec",history_pending,/hotels/north-america/ca/Montebello%2C%20Quebec.html
 Canada,CA,"Montmagny, Quebec",history_pending,/hotels/north-america/ca/Montmagny%2C%20Quebec.html
-Canada,CA,"Montreal, Quebec",history_pending,/hotels/north-america/ca/Montreal%2C%20Quebec.html
+Canada,CA,"Montreal, Quebec",article_in_package,/hotels/north-america/ca/Montreal%2C%20Quebec.html
 Canada,CA,"Moose Jaw, Saskatchewan",history_pending,/hotels/north-america/ca/Moose%20Jaw%2C%20Saskatchewan.html
 Canada,CA,"Moosomin, SasKatchewan",history_pending,/hotels/north-america/ca/Moosomin%2C%20SasKatchewan.html
 Canada,CA,"Morden, Manitoba",history_pending,/hotels/north-america/ca/Morden%2C%20Manitoba.html
@@ -6049,7 +6049,7 @@ Chile,CL,San José de Maipo,history_pending,/hotels/south-america/cl/San%20Jos%C
 Chile,CL,San Pedro de Atacama,history_pending,/hotels/south-america/cl/San%20Pedro%20de%20Atacama.html
 Chile,CL,Santa Cruz,history_pending,/hotels/south-america/cl/Santa%20Cruz.html
 Chile,CL,Santiago,history_pending,/hotels/south-america/cl/Santiago.html
-Chile,CL,Santiago de Chile,history_pending,/hotels/south-america/cl/Santiago%20de%20Chile.html
+Chile,CL,Santiago de Chile,article_in_package,/hotels/south-america/cl/Santiago%20de%20Chile.html
 Chile,CL,Talca,history_pending,/hotels/south-america/cl/Talca.html
 Chile,CL,Talcahuano,history_pending,/hotels/south-america/cl/Talcahuano.html
 Chile,CL,Taltal,history_pending,/hotels/south-america/cl/Taltal.html
@@ -6066,7 +6066,7 @@ Chile,CL,Vallenar,history_pending,/hotels/south-america/cl/Vallenar.html
 Chile,CL,Valparaiso,article_in_package,/hotels/south-america/cl/Valparaiso.html
 Chile,CL,Vicuna,history_pending,/hotels/south-america/cl/Vicuna.html
 Chile,CL,Villarrica,history_pending,/hotels/south-america/cl/Villarrica.html
-Chile,CL,Vina del Mar,history_pending,/hotels/south-america/cl/Vina%20del%20Mar.html
+Chile,CL,Vina del Mar,article_in_package,/hotels/south-america/cl/Vina%20del%20Mar.html
 Chile,CL,Zapallar,history_pending,/hotels/south-america/cl/Zapallar.html
 China,CN,Aba,history_pending,/hotels/asia/cn/Aba.html
 China,CN,Aksu,history_pending,/hotels/asia/cn/Aksu.html
@@ -6297,7 +6297,7 @@ China,CN,Guangfudao,history_pending,/hotels/asia/cn/Guangfudao.html
 China,CN,Guangkai,history_pending,/hotels/asia/cn/Guangkai.html
 China,CN,Guangning,history_pending,/hotels/asia/cn/Guangning.html
 China,CN,Guangyuan,history_pending,/hotels/asia/cn/Guangyuan.html
-China,CN,Guangzhou,history_pending,/hotels/asia/cn/Guangzhou.html
+China,CN,Guangzhou,article_in_package,/hotels/asia/cn/Guangzhou.html
 China,CN,Guanlan,history_pending,/hotels/asia/cn/Guanlan.html
 China,CN,"Guanshan, Hubei",history_pending,/hotels/asia/cn/Guanshan%2C%20Hubei.html
 China,CN,"Gucun, Shanghai",history_pending,/hotels/asia/cn/Gucun%2C%20Shanghai.html
@@ -6602,7 +6602,7 @@ China,CN,"Nancheng, Guangdong",history_pending,/hotels/asia/cn/Nancheng%2C%20Gua
 China,CN,Nanchong,history_pending,/hotels/asia/cn/Nanchong.html
 China,CN,"Nangang, Guangdong",history_pending,/hotels/asia/cn/Nangang%2C%20Guangdong.html
 China,CN,Nanguan,history_pending,/hotels/asia/cn/Nanguan.html
-China,CN,Nanjing,history_pending,/hotels/asia/cn/Nanjing.html
+China,CN,Nanjing,article_in_package,/hotels/asia/cn/Nanjing.html
 China,CN,"Nanjing, Jiangsu",history_pending,/hotels/asia/cn/Nanjing%2C%20Jiangsu.html
 China,CN,Nanning,history_pending,/hotels/asia/cn/Nanning.html
 China,CN,Nanping,history_pending,/hotels/asia/cn/Nanping.html
@@ -7091,7 +7091,7 @@ Colombia,CO,Barranquilla,history_pending,/hotels/south-america/co/Barranquilla.h
 Colombia,CO,Belen,history_pending,/hotels/south-america/co/Belen.html
 Colombia,CO,Belén de Umbría,history_pending,/hotels/south-america/co/Bel%C3%A9n%20de%20Umbr%C3%ADa.html
 Colombia,CO,Bocagrande,history_pending,/hotels/south-america/co/Bocagrande.html
-Colombia,CO,Bogota,history_pending,/hotels/south-america/co/Bogota.html
+Colombia,CO,Bogota,article_in_package,/hotels/south-america/co/Bogota.html
 Colombia,CO,Boyacá,history_pending,/hotels/south-america/co/Boyac%C3%A1.html
 Colombia,CO,Bucaramanga,history_pending,/hotels/south-america/co/Bucaramanga.html
 Colombia,CO,Buenaventura,history_pending,/hotels/south-america/co/Buenaventura.html
@@ -7099,7 +7099,7 @@ Colombia,CO,Buga,history_pending,/hotels/south-america/co/Buga.html
 Colombia,CO,Calarca,history_pending,/hotels/south-america/co/Calarca.html
 Colombia,CO,Cali,history_pending,/hotels/south-america/co/Cali.html
 Colombia,CO,Carmen de Carupa,history_pending,/hotels/south-america/co/Carmen%20de%20Carupa.html
-Colombia,CO,Cartagena,history_pending,/hotels/south-america/co/Cartagena.html
+Colombia,CO,Cartagena,article_in_package,/hotels/south-america/co/Cartagena.html
 Colombia,CO,Cartago,history_pending,/hotels/south-america/co/Cartago.html
 Colombia,CO,Castilla La Nueva,history_pending,/hotels/south-america/co/Castilla%20La%20Nueva.html
 Colombia,CO,Caucasia,history_pending,/hotels/south-america/co/Caucasia.html
@@ -7154,7 +7154,7 @@ Colombia,CO,Laguna de Fúquene,history_pending,/hotels/south-america/co/Laguna%2
 Colombia,CO,Leticia,history_pending,/hotels/south-america/co/Leticia.html
 Colombia,CO,Manizales,history_pending,/hotels/south-america/co/Manizales.html
 Colombia,CO,Mariquita,history_pending,/hotels/south-america/co/Mariquita.html
-Colombia,CO,Medellin,history_pending,/hotels/south-america/co/Medellin.html
+Colombia,CO,Medellin,article_in_package,/hotels/south-america/co/Medellin.html
 Colombia,CO,Melgar,history_pending,/hotels/south-america/co/Melgar.html
 Colombia,CO,Minca,history_pending,/hotels/south-america/co/Minca.html
 Colombia,CO,Mompos,history_pending,/hotels/south-america/co/Mompos.html
@@ -7812,7 +7812,7 @@ Cyprus,CY,Kouklia,history_pending,/hotels/europe/cy/Kouklia.html
 Cyprus,CY,Kyperounta,history_pending,/hotels/europe/cy/Kyperounta.html
 Cyprus,CY,Kyrenia,history_pending,/hotels/europe/cy/Kyrenia.html
 Cyprus,CY,Lapta,history_pending,/hotels/europe/cy/Lapta.html
-Cyprus,CY,Larnaca,history_pending,/hotels/europe/cy/Larnaca.html
+Cyprus,CY,Larnaca,article_in_package,/hotels/europe/cy/Larnaca.html
 Cyprus,CY,Lefkara,history_pending,/hotels/europe/cy/Lefkara.html
 Cyprus,CY,Limassol,history_pending,/hotels/europe/cy/Limassol.html
 Cyprus,CY,Lofou,history_pending,/hotels/europe/cy/Lofou.html
@@ -8703,7 +8703,7 @@ Ecuador,EC,Puerto López,history_pending,/hotels/south-america/ec/Puerto%20L%C3%
 Ecuador,EC,Puerto Villamil,history_pending,/hotels/south-america/ec/Puerto%20Villamil.html
 Ecuador,EC,Puyo,history_pending,/hotels/south-america/ec/Puyo.html
 Ecuador,EC,Quilotoa,history_pending,/hotels/south-america/ec/Quilotoa.html
-Ecuador,EC,Quito,history_pending,/hotels/south-america/ec/Quito.html
+Ecuador,EC,Quito,article_in_package,/hotels/south-america/ec/Quito.html
 Ecuador,EC,Reserva ecológica Manglares Churute,history_pending,/hotels/south-america/ec/Reserva%20ecol%C3%B3gica%20Manglares%20Churute.html
 Ecuador,EC,Riobamba,history_pending,/hotels/south-america/ec/Riobamba.html
 Ecuador,EC,Salinas,history_pending,/hotels/south-america/ec/Salinas.html
@@ -9909,7 +9909,7 @@ France,FR,Canet-de-Salars,history_pending,/hotels/europe/fr/Canet-de-Salars.html
 France,FR,Canet-Plage,history_pending,/hotels/europe/fr/Canet-Plage.html
 France,FR,Cangey,history_pending,/hotels/europe/fr/Cangey.html
 France,FR,Canisy,history_pending,/hotels/europe/fr/Canisy.html
-France,FR,Cannes,history_pending,/hotels/europe/fr/Cannes.html
+France,FR,Cannes,article_in_package,/hotels/europe/fr/Cannes.html
 France,FR,Cannes-Écluse,history_pending,/hotels/europe/fr/Cannes-%C3%89cluse.html
 France,FR,Cap D'Agde,history_pending,/hotels/europe/fr/Cap%20D%27Agde.html
 France,FR,Cap d'Ail,history_pending,/hotels/europe/fr/Cap%20d%27Ail.html
@@ -13766,7 +13766,7 @@ France,FR,Touffreville,history_pending,/hotels/europe/fr/Touffreville.html
 France,FR,Toul,history_pending,/hotels/europe/fr/Toul.html
 France,FR,Toulon,history_pending,/hotels/europe/fr/Toulon.html
 France,FR,Toulon-sur-Allier,history_pending,/hotels/europe/fr/Toulon-sur-Allier.html
-France,FR,Toulouse,history_pending,/hotels/europe/fr/Toulouse.html
+France,FR,Toulouse,article_in_package,/hotels/europe/fr/Toulouse.html
 France,FR,Touques,history_pending,/hotels/europe/fr/Touques.html
 France,FR,Touquin,history_pending,/hotels/europe/fr/Touquin.html
 France,FR,Tour-de-Faure,history_pending,/hotels/europe/fr/Tour-de-Faure.html
@@ -20199,7 +20199,7 @@ Greece,GR,Ypsos,history_pending,/hotels/europe/gr/Ypsos.html
 Greece,GR,Zacharo,history_pending,/hotels/europe/gr/Zacharo.html
 Greece,GR,Zagora,history_pending,/hotels/europe/gr/Zagora.html
 Greece,GR,Zagori,history_pending,/hotels/europe/gr/Zagori.html
-Greece,GR,Zakynthos,history_pending,/hotels/europe/gr/Zakynthos.html
+Greece,GR,Zakynthos,article_in_package,/hotels/europe/gr/Zakynthos.html
 Greece,GR,Zante,history_pending,/hotels/europe/gr/Zante.html
 Greece,GR,Zaros,history_pending,/hotels/europe/gr/Zaros.html
 Greece,GR,Zipári,history_pending,/hotels/europe/gr/Zip%C3%A1ri.html
@@ -20741,7 +20741,7 @@ India,IN,Balurghat,history_pending,/hotels/asia/in/Balurghat.html
 India,IN,"Bandhavgarh-Nationalpark, Madhya Pradesh",history_pending,/hotels/asia/in/Bandhavgarh-Nationalpark%2C%20Madhya%20Pradesh.html
 India,IN,"Bandipur, Tamil Nadu",history_pending,/hotels/asia/in/Bandipur%2C%20Tamil%20Nadu.html
 India,IN,Bandora,history_pending,/hotels/asia/in/Bandora.html
-India,IN,"Bangalore, Karnataka",history_pending,/hotels/asia/in/Bangalore%2C%20Karnataka.html
+India,IN,"Bangalore, Karnataka",article_in_package,/hotels/asia/in/Bangalore%2C%20Karnataka.html
 India,IN,Bangaram Island,history_pending,/hotels/asia/in/Bangaram%20Island.html
 India,IN,"Baramati, Maharashtra",history_pending,/hotels/asia/in/Baramati%2C%20Maharashtra.html
 India,IN,"Baratang Island, Andaman & Nicobar",history_pending,/hotels/asia/in/Baratang%20Island%2C%20Andaman%20%26%20Nicobar.html
@@ -20826,7 +20826,7 @@ India,IN,Chapora,history_pending,/hotels/asia/in/Chapora.html
 India,IN,"Chaukori, Uttarakhand",history_pending,/hotels/asia/in/Chaukori%2C%20Uttarakhand.html
 India,IN,Chaumu,history_pending,/hotels/asia/in/Chaumu.html
 India,IN,Chennai,history_pending,/hotels/asia/in/Chennai.html
-India,IN,"Chennai, Tamil Nadu",history_pending,/hotels/asia/in/Chennai%2C%20Tamil%20Nadu.html
+India,IN,"Chennai, Tamil Nadu",article_in_package,/hotels/asia/in/Chennai%2C%20Tamil%20Nadu.html
 India,IN,Cherthala,history_pending,/hotels/asia/in/Cherthala.html
 India,IN,"Chhatarpur, Delhi",history_pending,/hotels/asia/in/Chhatarpur%2C%20Delhi.html
 India,IN,Chhindwara,history_pending,/hotels/asia/in/Chhindwara.html
@@ -20921,7 +20921,7 @@ India,IN,George Town,history_pending,/hotels/asia/in/George%20Town.html
 India,IN,Ghaziabad,history_pending,/hotels/asia/in/Ghaziabad.html
 India,IN,Ghitorni,history_pending,/hotels/asia/in/Ghitorni.html
 India,IN,Goa Velha,history_pending,/hotels/asia/in/Goa%20Velha.html
-India,IN,"Goa, GOA",history_pending,/hotels/asia/in/Goa%2C%20GOA.html
+India,IN,"Goa, GOA",article_in_package,/hotels/asia/in/Goa%2C%20GOA.html
 India,IN,"Gokarna, Karnataka",history_pending,/hotels/asia/in/Gokarna%2C%20Karnataka.html
 India,IN,"Gopalpur on Sea, Odisha",history_pending,/hotels/asia/in/Gopalpur%20on%20Sea%2C%20Odisha.html
 India,IN,"Gopālpur, Odisha",history_pending,/hotels/asia/in/Gop%C4%81lpur%2C%20Odisha.html
@@ -20966,7 +20966,7 @@ India,IN,"Hubli, Karnataka",history_pending,/hotels/asia/in/Hubli%2C%20Karnataka
 India,IN,"Hubli-Dharwad, Karnataka",history_pending,/hotels/asia/in/Hubli-Dharwad%2C%20Karnataka.html
 India,IN,Hutagalli,history_pending,/hotels/asia/in/Hutagalli.html
 India,IN,Hyderabad,history_pending,/hotels/asia/in/Hyderabad.html
-India,IN,"Hyderabad, Andra Pradesh",history_pending,/hotels/asia/in/Hyderabad%2C%20Andra%20Pradesh.html
+India,IN,"Hyderabad, Andra Pradesh",article_in_package,/hotels/asia/in/Hyderabad%2C%20Andra%20Pradesh.html
 India,IN,"Hyderabad, Telangana",history_pending,/hotels/asia/in/Hyderabad%2C%20Telangana.html
 India,IN,Ichalkaranji,history_pending,/hotels/asia/in/Ichalkaranji.html
 India,IN,Idukki,history_pending,/hotels/asia/in/Idukki.html
@@ -21054,7 +21054,7 @@ India,IN,Khopoli,history_pending,/hotels/asia/in/Khopoli.html
 India,IN,"Khānpur, Rajasthan",history_pending,/hotels/asia/in/Kh%C4%81npur%2C%20Rajasthan.html
 India,IN,Kihim,history_pending,/hotels/asia/in/Kihim.html
 India,IN,"Kishangarh, Rajasthan",history_pending,/hotels/asia/in/Kishangarh%2C%20Rajasthan.html
-India,IN,Kochi,history_pending,/hotels/asia/in/Kochi.html
+India,IN,Kochi,article_in_package,/hotels/asia/in/Kochi.html
 India,IN,"Kodaikanal, Tamil Nadu",history_pending,/hotels/asia/in/Kodaikanal%2C%20Tamil%20Nadu.html
 India,IN,Kodamthuruth,history_pending,/hotels/asia/in/Kodamthuruth.html
 India,IN,"Kolhapur, Maharashtra",history_pending,/hotels/asia/in/Kolhapur%2C%20Maharashtra.html
@@ -21271,7 +21271,7 @@ India,IN,Puducherry,history_pending,/hotels/asia/in/Puducherry.html
 India,IN,Pudukkotai,history_pending,/hotels/asia/in/Pudukkotai.html
 India,IN,Pulamanthole,history_pending,/hotels/asia/in/Pulamanthole.html
 India,IN,Pune,history_pending,/hotels/asia/in/Pune.html
-India,IN,"Pune, Maharashtra",history_pending,/hotels/asia/in/Pune%2C%20Maharashtra.html
+India,IN,"Pune, Maharashtra",article_in_package,/hotels/asia/in/Pune%2C%20Maharashtra.html
 India,IN,"Puri, Odisha",history_pending,/hotels/asia/in/Puri%2C%20Odisha.html
 India,IN,"Puri, Orissa",history_pending,/hotels/asia/in/Puri%2C%20Orissa.html
 India,IN,"Pushkar, Rajasthan",history_pending,/hotels/asia/in/Pushkar%2C%20Rajasthan.html
@@ -21407,7 +21407,7 @@ India,IN,"Trivandrum, Kerala",history_pending,/hotels/asia/in/Trivandrum%2C%20Ke
 India,IN,Tura,history_pending,/hotels/asia/in/Tura.html
 India,IN,Turia,history_pending,/hotels/asia/in/Turia.html
 India,IN,"Tuticorin, Tamil Nadu",history_pending,/hotels/asia/in/Tuticorin%2C%20Tamil%20Nadu.html
-India,IN,"Udaipur, Rajasthan",history_pending,/hotels/asia/in/Udaipur%2C%20Rajasthan.html
+India,IN,"Udaipur, Rajasthan",article_in_package,/hotels/asia/in/Udaipur%2C%20Rajasthan.html
 India,IN,Uduma,history_pending,/hotels/asia/in/Uduma.html
 India,IN,"Udupi, Karnataka",history_pending,/hotels/asia/in/Udupi%2C%20Karnataka.html
 India,IN,"Ujjain, Madhya Pradesh",history_pending,/hotels/asia/in/Ujjain%2C%20Madhya%20Pradesh.html
@@ -21465,11 +21465,11 @@ Indonesia,ID,Apityeh,history_pending,/hotels/asia/id/Apityeh.html
 Indonesia,ID,Arwea,history_pending,/hotels/asia/id/Arwea.html
 Indonesia,ID,Bajawa,history_pending,/hotels/asia/id/Bajawa.html
 Indonesia,ID,Baki,history_pending,/hotels/asia/id/Baki.html
-Indonesia,ID,Bali,history_pending,/hotels/asia/id/Bali.html
+Indonesia,ID,Bali,article_in_package,/hotels/asia/id/Bali.html
 Indonesia,ID,Balikpapan,history_pending,/hotels/asia/id/Balikpapan.html
 Indonesia,ID,Banda Aceh,history_pending,/hotels/asia/id/Banda%20Aceh.html
 Indonesia,ID,Bandar Lampung,history_pending,/hotels/asia/id/Bandar%20Lampung.html
-Indonesia,ID,Bandung,history_pending,/hotels/asia/id/Bandung.html
+Indonesia,ID,Bandung,article_in_package,/hotels/asia/id/Bandung.html
 Indonesia,ID,"Bandung, West Java",history_pending,/hotels/asia/id/Bandung%2C%20West%20Java.html
 Indonesia,ID,Bandungan,history_pending,/hotels/asia/id/Bandungan.html
 Indonesia,ID,Bangka Island,history_pending,/hotels/asia/id/Bangka%20Island.html
@@ -21898,7 +21898,7 @@ Indonesia,ID,Wonosobo,history_pending,/hotels/asia/id/Wonosobo.html
 Indonesia,ID,Wori,history_pending,/hotels/asia/id/Wori.html
 Indonesia,ID,Wukirsari,history_pending,/hotels/asia/id/Wukirsari.html
 Indonesia,ID,Yehpanas,history_pending,/hotels/asia/id/Yehpanas.html
-Indonesia,ID,Yogyakarta,history_pending,/hotels/asia/id/Yogyakarta.html
+Indonesia,ID,Yogyakarta,article_in_package,/hotels/asia/id/Yogyakarta.html
 "Iran, Islamic Republic of",IR,Amīr Rūd,history_pending,/hotels/middle-east/ir/Am%C4%ABr%20R%C5%ABd.html
 "Iran, Islamic Republic of",IR,Bandar-e Anzalī,history_pending,/hotels/middle-east/ir/Bandar-e%20Anzal%C4%AB.html
 "Iran, Islamic Republic of",IR,Bushehr,history_pending,/hotels/middle-east/ir/Bushehr.html
@@ -22124,7 +22124,7 @@ Ireland(Republic of),IE,Finglas,history_pending,/hotels/europe/ie/Finglas.html
 Ireland(Republic of),IE,Foxford,history_pending,/hotels/europe/ie/Foxford.html
 Ireland(Republic of),IE,Freshford,history_pending,/hotels/europe/ie/Freshford.html
 Ireland(Republic of),IE,Furbo,history_pending,/hotels/europe/ie/Furbo.html
-Ireland(Republic of),IE,Galway,history_pending,/hotels/europe/ie/Galway.html
+Ireland(Republic of),IE,Galway,article_in_package,/hotels/europe/ie/Galway.html
 Ireland(Republic of),IE,Glandore,history_pending,/hotels/europe/ie/Glandore.html
 Ireland(Republic of),IE,Glanmire,history_pending,/hotels/europe/ie/Glanmire.html
 Ireland(Republic of),IE,Glasnevin,history_pending,/hotels/europe/ie/Glasnevin.html
@@ -22968,7 +22968,7 @@ Italy,IT,Brentonico,history_pending,/hotels/europe/it/Brentonico.html
 Italy,IT,Brenzone,history_pending,/hotels/europe/it/Brenzone.html
 Italy,IT,Brenzone-Castelletto,history_pending,/hotels/europe/it/Brenzone-Castelletto.html
 Italy,IT,Brescello,history_pending,/hotels/europe/it/Brescello.html
-Italy,IT,Brescia,history_pending,/hotels/europe/it/Brescia.html
+Italy,IT,Brescia,article_in_package,/hotels/europe/it/Brescia.html
 Italy,IT,Bressanone,history_pending,/hotels/europe/it/Bressanone.html
 Italy,IT,Bresso,history_pending,/hotels/europe/it/Bresso.html
 Italy,IT,Breuil-Cervinia,history_pending,/hotels/europe/it/Breuil-Cervinia.html
@@ -24321,7 +24321,7 @@ Italy,IT,La Massimina-Casal Lumbroso,history_pending,/hotels/europe/it/La%20Mass
 Italy,IT,La Morra,history_pending,/hotels/europe/it/La%20Morra.html
 Italy,IT,La Muddizza,history_pending,/hotels/europe/it/La%20Muddizza.html
 Italy,IT,La Salle,history_pending,/hotels/europe/it/La%20Salle.html
-Italy,IT,La Spezia,history_pending,/hotels/europe/it/La%20Spezia.html
+Italy,IT,La Spezia,article_in_package,/hotels/europe/it/La%20Spezia.html
 Italy,IT,La Thuile,history_pending,/hotels/europe/it/La%20Thuile.html
 Italy,IT,La Valle,history_pending,/hotels/europe/it/La%20Valle.html
 Italy,IT,La Villa,history_pending,/hotels/europe/it/La%20Villa.html
@@ -24468,7 +24468,7 @@ Italy,IT,Lissone,history_pending,/hotels/europe/it/Lissone.html
 Italy,IT,Livigno,history_pending,/hotels/europe/it/Livigno.html
 Italy,IT,Livinallongo del Col di Lana,history_pending,/hotels/europe/it/Livinallongo%20del%20Col%20di%20Lana.html
 Italy,IT,Livo,history_pending,/hotels/europe/it/Livo.html
-Italy,IT,Livorno,history_pending,/hotels/europe/it/Livorno.html
+Italy,IT,Livorno,article_in_package,/hotels/europe/it/Livorno.html
 Italy,IT,Lizzano,history_pending,/hotels/europe/it/Lizzano.html
 Italy,IT,Lizzano in Belvedere,history_pending,/hotels/europe/it/Lizzano%20in%20Belvedere.html
 Italy,IT,Loano,history_pending,/hotels/europe/it/Loano.html
@@ -25290,7 +25290,7 @@ Italy,IT,Perledo,history_pending,/hotels/europe/it/Perledo.html
 Italy,IT,Pero,history_pending,/hotels/europe/it/Pero.html
 Italy,IT,"Pero, Lombardy",history_pending,/hotels/europe/it/Pero%2C%20Lombardy.html
 Italy,IT,Pertosa,history_pending,/hotels/europe/it/Pertosa.html
-Italy,IT,Perugia,history_pending,/hotels/europe/it/Perugia.html
+Italy,IT,Perugia,article_in_package,/hotels/europe/it/Perugia.html
 Italy,IT,Pesaro,history_pending,/hotels/europe/it/Pesaro.html
 Italy,IT,Pescara,history_pending,/hotels/europe/it/Pescara.html
 Italy,IT,Pescasseroli,history_pending,/hotels/europe/it/Pescasseroli.html
@@ -25692,7 +25692,7 @@ Italy,IT,Rignano sull' Arno,history_pending,/hotels/europe/it/Rignano%20sull%27%
 Italy,IT,Rigutino,history_pending,/hotels/europe/it/Rigutino.html
 Italy,IT,Rilievo,history_pending,/hotels/europe/it/Rilievo.html
 Italy,IT,Rimaggio,history_pending,/hotels/europe/it/Rimaggio.html
-Italy,IT,Rimini,history_pending,/hotels/europe/it/Rimini.html
+Italy,IT,Rimini,article_in_package,/hotels/europe/it/Rimini.html
 Italy,IT,Rio di Pusteria,history_pending,/hotels/europe/it/Rio%20di%20Pusteria.html
 Italy,IT,Rio Marina,history_pending,/hotels/europe/it/Rio%20Marina.html
 Italy,IT,Rio nell'Elba,history_pending,/hotels/europe/it/Rio%20nell%27Elba.html
@@ -26180,7 +26180,7 @@ Italy,IT,Sapri,history_pending,/hotels/europe/it/Sapri.html
 Italy,IT,Sarcedo,history_pending,/hotels/europe/it/Sarcedo.html
 Italy,IT,Sardagna,history_pending,/hotels/europe/it/Sardagna.html
 Italy,IT,Sardara,history_pending,/hotels/europe/it/Sardara.html
-Italy,IT,Sardinia,history_pending,/hotels/europe/it/Sardinia.html
+Italy,IT,Sardinia,article_in_package,/hotels/europe/it/Sardinia.html
 Italy,IT,Sarmeola,history_pending,/hotels/europe/it/Sarmeola.html
 Italy,IT,Sarnano,history_pending,/hotels/europe/it/Sarnano.html
 Italy,IT,Sarnico,history_pending,/hotels/europe/it/Sarnico.html
@@ -26703,7 +26703,7 @@ Italy,IT,Tusa,history_pending,/hotels/europe/it/Tusa.html
 Italy,IT,Tuscania,history_pending,/hotels/europe/it/Tuscania.html
 Italy,IT,U. L. Frau im Walde,history_pending,/hotels/europe/it/U.%20L.%20Frau%20im%20Walde.html
 Italy,IT,Uboldo,history_pending,/hotels/europe/it/Uboldo.html
-Italy,IT,Udine,history_pending,/hotels/europe/it/Udine.html
+Italy,IT,Udine,article_in_package,/hotels/europe/it/Udine.html
 Italy,IT,Ugento,history_pending,/hotels/europe/it/Ugento.html
 Italy,IT,Uggiano la Chiesa,history_pending,/hotels/europe/it/Uggiano%20la%20Chiesa.html
 Italy,IT,Uggiate-Trevano,history_pending,/hotels/europe/it/Uggiate-Trevano.html
@@ -28034,7 +28034,7 @@ Malaysia,MY,Janda Baik,history_pending,/hotels/asia/my/Janda%20Baik.html
 Malaysia,MY,Jelutong,history_pending,/hotels/asia/my/Jelutong.html
 Malaysia,MY,Jerantut,history_pending,/hotels/asia/my/Jerantut.html
 Malaysia,MY,Jitra,history_pending,/hotels/asia/my/Jitra.html
-Malaysia,MY,Johor Bahru,history_pending,/hotels/asia/my/Johor%20Bahru.html
+Malaysia,MY,Johor Bahru,article_in_package,/hotels/asia/my/Johor%20Bahru.html
 Malaysia,MY,Johor Jaya,history_pending,/hotels/asia/my/Johor%20Jaya.html
 Malaysia,MY,Kajang,history_pending,/hotels/asia/my/Kajang.html
 Malaysia,MY,Kampar,history_pending,/hotels/asia/my/Kampar.html
@@ -28069,7 +28069,7 @@ Malaysia,MY,Kluang,history_pending,/hotels/asia/my/Kluang.html
 Malaysia,MY,Kota Belud,history_pending,/hotels/asia/my/Kota%20Belud.html
 Malaysia,MY,Kota Bharu,history_pending,/hotels/asia/my/Kota%20Bharu.html
 Malaysia,MY,Kota Damansara,history_pending,/hotels/asia/my/Kota%20Damansara.html
-Malaysia,MY,Kota Kinabalu,history_pending,/hotels/asia/my/Kota%20Kinabalu.html
+Malaysia,MY,Kota Kinabalu,article_in_package,/hotels/asia/my/Kota%20Kinabalu.html
 Malaysia,MY,Kota Tinggi,history_pending,/hotels/asia/my/Kota%20Tinggi.html
 Malaysia,MY,Kuah,history_pending,/hotels/asia/my/Kuah.html
 Malaysia,MY,Kuala Besut,history_pending,/hotels/asia/my/Kuala%20Besut.html
@@ -28100,7 +28100,7 @@ Malaysia,MY,Layang-Layang,history_pending,/hotels/asia/my/Layang-Layang.html
 Malaysia,MY,Limbang,history_pending,/hotels/asia/my/Limbang.html
 Malaysia,MY,Lubok Antu,history_pending,/hotels/asia/my/Lubok%20Antu.html
 Malaysia,MY,Lumut,history_pending,/hotels/asia/my/Lumut.html
-Malaysia,MY,Malacca,history_pending,/hotels/asia/my/Malacca.html
+Malaysia,MY,Malacca,article_in_package,/hotels/asia/my/Malacca.html
 Malaysia,MY,Manukan Island,history_pending,/hotels/asia/my/Manukan%20Island.html
 Malaysia,MY,Marang,history_pending,/hotels/asia/my/Marang.html
 Malaysia,MY,Masai,history_pending,/hotels/asia/my/Masai.html
@@ -28503,7 +28503,7 @@ Mexico,MX,Galindo,history_pending,/hotels/north-america/mx/Galindo.html
 Mexico,MX,"Garza Garcia, Nuevo Leon",history_pending,/hotels/north-america/mx/Garza%20Garcia%2C%20Nuevo%20Leon.html
 Mexico,MX,General Cepeda,history_pending,/hotels/north-america/mx/General%20Cepeda.html
 Mexico,MX,General Lázaro Cárdenas (El Colorado),history_pending,/hotels/north-america/mx/General%20L%C3%A1zaro%20C%C3%A1rdenas%20(El%20Colorado).html
-Mexico,MX,Guadalajara,history_pending,/hotels/north-america/mx/Guadalajara.html
+Mexico,MX,Guadalajara,article_in_package,/hotels/north-america/mx/Guadalajara.html
 Mexico,MX,Guamúchil,history_pending,/hotels/north-america/mx/Guam%C3%BAchil.html
 Mexico,MX,Guanajuato,history_pending,/hotels/north-america/mx/Guanajuato.html
 Mexico,MX,"Guanajuato, Guanajuato",history_pending,/hotels/north-america/mx/Guanajuato%2C%20Guanajuato.html
@@ -29161,7 +29161,7 @@ Nepal,NP,Meghauli,history_pending,/hotels/asia/np/Meghauli.html
 Nepal,NP,Nagarkot,history_pending,/hotels/asia/np/Nagarkot.html
 Nepal,NP,Nepalgunj,history_pending,/hotels/asia/np/Nepalgunj.html
 Nepal,NP,Phakding,history_pending,/hotels/asia/np/Phakding.html
-Nepal,NP,Pokhara,history_pending,/hotels/asia/np/Pokhara.html
+Nepal,NP,Pokhara,article_in_package,/hotels/asia/np/Pokhara.html
 Nepal,NP,Sauraha,history_pending,/hotels/asia/np/Sauraha.html
 Nepal,NP,Siddharthanagar,history_pending,/hotels/asia/np/Siddharthanagar.html
 Nepal,NP,Simara,history_pending,/hotels/asia/np/Simara.html
@@ -30160,7 +30160,7 @@ Nigeria,NG,Ikorodu,history_pending,/hotels/africa/ng/Ikorodu.html
 Nigeria,NG,Ilorin,history_pending,/hotels/africa/ng/Ilorin.html
 Nigeria,NG,Iseyin,history_pending,/hotels/africa/ng/Iseyin.html
 Nigeria,NG,Kano,history_pending,/hotels/africa/ng/Kano.html
-Nigeria,NG,Lagos,history_pending,/hotels/africa/ng/Lagos.html
+Nigeria,NG,Lagos,article_in_package,/hotels/africa/ng/Lagos.html
 Nigeria,NG,Lekki,history_pending,/hotels/africa/ng/Lekki.html
 Nigeria,NG,Obalende,history_pending,/hotels/africa/ng/Obalende.html
 Nigeria,NG,Obudu,history_pending,/hotels/africa/ng/Obudu.html
@@ -30929,7 +30929,7 @@ Philippines,PH,Oslob,history_pending,/hotels/asia/ph/Oslob.html
 Philippines,PH,Ozamis,history_pending,/hotels/asia/ph/Ozamis.html
 Philippines,PH,Pagadian,history_pending,/hotels/asia/ph/Pagadian.html
 Philippines,PH,Pagudpud,history_pending,/hotels/asia/ph/Pagudpud.html
-Philippines,PH,Palawan,history_pending,/hotels/asia/ph/Palawan.html
+Philippines,PH,Palawan,article_in_package,/hotels/asia/ph/Palawan.html
 Philippines,PH,Pamalican Island,history_pending,/hotels/asia/ph/Pamalican%20Island.html
 Philippines,PH,Panalanoy,history_pending,/hotels/asia/ph/Panalanoy.html
 Philippines,PH,Panglao,history_pending,/hotels/asia/ph/Panglao.html
@@ -31743,7 +31743,7 @@ Portugal,PT,Freamunde,history_pending,/hotels/europe/pt/Freamunde.html
 Portugal,PT,Freixinho,history_pending,/hotels/europe/pt/Freixinho.html
 Portugal,PT,Freixo,history_pending,/hotels/europe/pt/Freixo.html
 Portugal,PT,Fronteira,history_pending,/hotels/europe/pt/Fronteira.html
-Portugal,PT,Funchal,history_pending,/hotels/europe/pt/Funchal.html
+Portugal,PT,Funchal,article_in_package,/hotels/europe/pt/Funchal.html
 Portugal,PT,Fundão,history_pending,/hotels/europe/pt/Fund%C3%A3o.html
 Portugal,PT,Furnas,history_pending,/hotels/europe/pt/Furnas.html
 Portugal,PT,Gaeiras,history_pending,/hotels/europe/pt/Gaeiras.html
@@ -31771,7 +31771,7 @@ Portugal,PT,Jardim do Mar,history_pending,/hotels/europe/pt/Jardim%20do%20Mar.ht
 Portugal,PT,Lagoa,history_pending,/hotels/europe/pt/Lagoa.html
 Portugal,PT,"Lagoa, Azores",history_pending,/hotels/europe/pt/Lagoa%2C%20Azores.html
 Portugal,PT,"Lagoa, Faro",history_pending,/hotels/europe/pt/Lagoa%2C%20Faro.html
-Portugal,PT,Lagos,history_pending,/hotels/europe/pt/Lagos.html
+Portugal,PT,Lagos,article_in_package,/hotels/europe/pt/Lagos.html
 Portugal,PT,Lajes do Pico,history_pending,/hotels/europe/pt/Lajes%20do%20Pico.html
 Portugal,PT,"Lamas, Porto",history_pending,/hotels/europe/pt/Lamas%2C%20Porto.html
 Portugal,PT,Lamego,history_pending,/hotels/europe/pt/Lamego.html
@@ -33558,7 +33558,7 @@ South Africa,ZA,Jacobs Bay,history_pending,/hotels/africa/za/Jacobs%20Bay.html
 South Africa,ZA,Jagersrust,history_pending,/hotels/africa/za/Jagersrust.html
 South Africa,ZA,Jamestown,history_pending,/hotels/africa/za/Jamestown.html
 South Africa,ZA,Jeffreys Bay,history_pending,/hotels/africa/za/Jeffreys%20Bay.html
-South Africa,ZA,Johannesburg,history_pending,/hotels/africa/za/Johannesburg.html
+South Africa,ZA,Johannesburg,article_in_package,/hotels/africa/za/Johannesburg.html
 South Africa,ZA,Jongensfontein,history_pending,/hotels/africa/za/Jongensfontein.html
 South Africa,ZA,Jozini,history_pending,/hotels/africa/za/Jozini.html
 South Africa,ZA,Kakamas,history_pending,/hotels/africa/za/Kakamas.html
@@ -33797,7 +33797,7 @@ South Korea,KR,Boryeong,history_pending,/hotels/asia/kr/Boryeong.html
 South Korea,KR,Bucheon,history_pending,/hotels/asia/kr/Bucheon.html
 South Korea,KR,Bugok,history_pending,/hotels/asia/kr/Bugok.html
 South Korea,KR,Bupyeong,history_pending,/hotels/asia/kr/Bupyeong.html
-South Korea,KR,Busan,history_pending,/hotels/asia/kr/Busan.html
+South Korea,KR,Busan,article_in_package,/hotels/asia/kr/Busan.html
 South Korea,KR,Buyeo-gun,history_pending,/hotels/asia/kr/Buyeo-gun.html
 South Korea,KR,Changwon,history_pending,/hotels/asia/kr/Changwon.html
 South Korea,KR,Cheju-Do,history_pending,/hotels/asia/kr/Cheju-Do.html
@@ -33862,7 +33862,7 @@ South Korea,KR,Sanji,history_pending,/hotels/asia/kr/Sanji.html
 South Korea,KR,Seodong,history_pending,/hotels/asia/kr/Seodong.html
 South Korea,KR,Seogwipo,history_pending,/hotels/asia/kr/Seogwipo.html
 South Korea,KR,Seongnam,history_pending,/hotels/asia/kr/Seongnam.html
-South Korea,KR,Seoul,history_pending,/hotels/asia/kr/Seoul.html
+South Korea,KR,Seoul,article_in_package,/hotels/asia/kr/Seoul.html
 South Korea,KR,Siheung,history_pending,/hotels/asia/kr/Siheung.html
 South Korea,KR,Sokcho,history_pending,/hotels/asia/kr/Sokcho.html
 South Korea,KR,Suncheon,history_pending,/hotels/asia/kr/Suncheon.html
@@ -34018,7 +34018,7 @@ Spain,ES,Alhaurin del Grande,history_pending,/hotels/europe/es/Alhaurin%20del%20
 Spain,ES,Alhaurín de la Torre,history_pending,/hotels/europe/es/Alhaur%C3%ADn%20de%20la%20Torre.html
 Spain,ES,Alhaurín el Grande,history_pending,/hotels/europe/es/Alhaur%C3%ADn%20el%20Grande.html
 Spain,ES,Aliaga,history_pending,/hotels/europe/es/Aliaga.html
-Spain,ES,Alicante,history_pending,/hotels/europe/es/Alicante.html
+Spain,ES,Alicante,article_in_package,/hotels/europe/es/Alicante.html
 Spain,ES,Allariz,history_pending,/hotels/europe/es/Allariz.html
 Spain,ES,Allepuz,history_pending,/hotels/europe/es/Allepuz.html
 Spain,ES,Alles,history_pending,/hotels/europe/es/Alles.html
@@ -34281,7 +34281,7 @@ Spain,ES,Beniarbeig,history_pending,/hotels/europe/es/Beniarbeig.html
 Spain,ES,Benicarlo,history_pending,/hotels/europe/es/Benicarlo.html
 Spain,ES,Benicasim,history_pending,/hotels/europe/es/Benicasim.html
 Spain,ES,Benicàssim,history_pending,/hotels/europe/es/Benic%C3%A0ssim.html
-Spain,ES,Benidorm,history_pending,/hotels/europe/es/Benidorm.html
+Spain,ES,Benidorm,article_in_package,/hotels/europe/es/Benidorm.html
 Spain,ES,Benifallet,history_pending,/hotels/europe/es/Benifallet.html
 Spain,ES,Benifayó,history_pending,/hotels/europe/es/Benifay%C3%B3.html
 Spain,ES,Beniflá,history_pending,/hotels/europe/es/Benifl%C3%A1.html
@@ -34422,7 +34422,7 @@ Spain,ES,Caceres,article_in_package,/hotels/europe/es/Caceres.html
 Spain,ES,Cadalso,history_pending,/hotels/europe/es/Cadalso.html
 Spain,ES,Cadaques,history_pending,/hotels/europe/es/Cadaques.html
 Spain,ES,Cadavedo,history_pending,/hotels/europe/es/Cadavedo.html
-Spain,ES,Cadiz,history_pending,/hotels/europe/es/Cadiz.html
+Spain,ES,Cadiz,article_in_package,/hotels/europe/es/Cadiz.html
 Spain,ES,Cadrete,history_pending,/hotels/europe/es/Cadrete.html
 Spain,ES,Caimari,history_pending,/hotels/europe/es/Caimari.html
 Spain,ES,Cain de Valdeon,history_pending,/hotels/europe/es/Cain%20de%20Valdeon.html
@@ -35066,7 +35066,7 @@ Spain,ES,Gorraiz,history_pending,/hotels/europe/es/Gorraiz.html
 Spain,ES,Gozón,history_pending,/hotels/europe/es/Goz%C3%B3n.html
 Spain,ES,Grado,history_pending,/hotels/europe/es/Grado.html
 Spain,ES,Grado del Pico,history_pending,/hotels/europe/es/Grado%20del%20Pico.html
-Spain,ES,Gran Canaria,history_pending,/hotels/europe/es/Gran%20Canaria.html
+Spain,ES,Gran Canaria,article_in_package,/hotels/europe/es/Gran%20Canaria.html
 Spain,ES,Gran Tarajal,history_pending,/hotels/europe/es/Gran%20Tarajal.html
 Spain,ES,Granada,article_in_package,/hotels/europe/es/Granada.html
 Spain,ES,Granadilla,history_pending,/hotels/europe/es/Granadilla.html
@@ -35158,7 +35158,7 @@ Spain,ES,Huévar del Aljarafe,history_pending,/hotels/europe/es/Hu%C3%A9var%20de
 Spain,ES,Ibarrangelu,history_pending,/hotels/europe/es/Ibarrangelu.html
 Spain,ES,Ibi,history_pending,/hotels/europe/es/Ibi.html
 Spain,ES,Ibiza,history_pending,/hotels/europe/es/Ibiza.html
-Spain,ES,Ibiza Island,history_pending,/hotels/europe/es/Ibiza%20Island.html
+Spain,ES,Ibiza Island,article_in_package,/hotels/europe/es/Ibiza%20Island.html
 Spain,ES,Icod de los Vinos,history_pending,/hotels/europe/es/Icod%20de%20los%20Vinos.html
 Spain,ES,Igantzi,history_pending,/hotels/europe/es/Igantzi.html
 Spain,ES,Igualada,history_pending,/hotels/europe/es/Igualada.html
@@ -35533,7 +35533,7 @@ Spain,ES,Manzanares el Real,history_pending,/hotels/europe/es/Manzanares%20el%20
 Spain,ES,Manzaneda,history_pending,/hotels/europe/es/Manzaneda.html
 Spain,ES,Manzanera,history_pending,/hotels/europe/es/Manzanera.html
 Spain,ES,Mar de Cristal,history_pending,/hotels/europe/es/Mar%20de%20Cristal.html
-Spain,ES,Marbella,history_pending,/hotels/europe/es/Marbella.html
+Spain,ES,Marbella,article_in_package,/hotels/europe/es/Marbella.html
 Spain,ES,Marcilla,history_pending,/hotels/europe/es/Marcilla.html
 Spain,ES,Marcilla de Campos,history_pending,/hotels/europe/es/Marcilla%20de%20Campos.html
 Spain,ES,Margarida (Planes),history_pending,/hotels/europe/es/Margarida%20(Planes).html
@@ -35720,7 +35720,7 @@ Spain,ES,Muxía,history_pending,/hotels/europe/es/Mux%C3%ADa.html
 Spain,ES,Mués,history_pending,/hotels/europe/es/Mu%C3%A9s.html
 Spain,ES,Muñana,history_pending,/hotels/europe/es/Mu%C3%B1ana.html
 Spain,ES,Mácher,history_pending,/hotels/europe/es/M%C3%A1cher.html
-Spain,ES,Málaga,history_pending,/hotels/europe/es/M%C3%A1laga.html
+Spain,ES,Málaga,article_in_package,/hotels/europe/es/M%C3%A1laga.html
 Spain,ES,Móstoles,history_pending,/hotels/europe/es/M%C3%B3stoles.html
 Spain,ES,Múgica,history_pending,/hotels/europe/es/M%C3%BAgica.html
 Spain,ES,Narón,history_pending,/hotels/europe/es/Nar%C3%B3n.html
@@ -35754,7 +35754,7 @@ Spain,ES,Neda,history_pending,/hotels/europe/es/Neda.html
 Spain,ES,Negreira,history_pending,/hotels/europe/es/Negreira.html
 Spain,ES,Neila,history_pending,/hotels/europe/es/Neila.html
 Spain,ES,Nerin,history_pending,/hotels/europe/es/Nerin.html
-Spain,ES,Nerja,history_pending,/hotels/europe/es/Nerja.html
+Spain,ES,Nerja,article_in_package,/hotels/europe/es/Nerja.html
 Spain,ES,Nerva,history_pending,/hotels/europe/es/Nerva.html
 Spain,ES,Nigoi,history_pending,/hotels/europe/es/Nigoi.html
 Spain,ES,Nigrán,history_pending,/hotels/europe/es/Nigr%C3%A1n.html
@@ -36272,7 +36272,7 @@ Spain,ES,San Roman,history_pending,/hotels/europe/es/San%20Roman.html
 Spain,ES,San Roque,history_pending,/hotels/europe/es/San%20Roque.html
 Spain,ES,San Roque de Riomiera,history_pending,/hotels/europe/es/San%20Roque%20de%20Riomiera.html
 Spain,ES,"San Roque, Andalusia",history_pending,/hotels/europe/es/San%20Roque%2C%20Andalusia.html
-Spain,ES,San Sebastian,history_pending,/hotels/europe/es/San%20Sebastian.html
+Spain,ES,San Sebastian,article_in_package,/hotels/europe/es/San%20Sebastian.html
 Spain,ES,San Sebastián de Garabandal,history_pending,/hotels/europe/es/San%20Sebasti%C3%A1n%20de%20Garabandal.html
 Spain,ES,San Sebastián de la Gomera,history_pending,/hotels/europe/es/San%20Sebasti%C3%A1n%20de%20la%20Gomera.html
 Spain,ES,San Sebastián de los Reyes,history_pending,/hotels/europe/es/San%20Sebasti%C3%A1n%20de%20los%20Reyes.html
@@ -36356,7 +36356,7 @@ Spain,ES,Santa Cruz de Bezana,history_pending,/hotels/europe/es/Santa%20Cruz%20d
 Spain,ES,Santa Cruz de la Palma,history_pending,/hotels/europe/es/Santa%20Cruz%20de%20la%20Palma.html
 Spain,ES,Santa Cruz de la Serós,history_pending,/hotels/europe/es/Santa%20Cruz%20de%20la%20Ser%C3%B3s.html
 Spain,ES,Santa Cruz de Mudela,history_pending,/hotels/europe/es/Santa%20Cruz%20de%20Mudela.html
-Spain,ES,Santa Cruz de Tenerife,history_pending,/hotels/europe/es/Santa%20Cruz%20de%20Tenerife.html
+Spain,ES,Santa Cruz de Tenerife,article_in_package,/hotels/europe/es/Santa%20Cruz%20de%20Tenerife.html
 Spain,ES,Santa Cruz del Comercio,history_pending,/hotels/europe/es/Santa%20Cruz%20del%20Comercio.html
 Spain,ES,Santa Elena,history_pending,/hotels/europe/es/Santa%20Elena.html
 Spain,ES,Santa Eugenia,history_pending,/hotels/europe/es/Santa%20Eugenia.html
@@ -36986,7 +36986,7 @@ Sri Lanka,LK,Kalmunai,history_pending,/hotels/asia/lk/Kalmunai.html
 Sri Lanka,LK,Kalpitiya,history_pending,/hotels/asia/lk/Kalpitiya.html
 Sri Lanka,LK,Kalutara,history_pending,/hotels/asia/lk/Kalutara.html
 Sri Lanka,LK,Kamburugamuwa,history_pending,/hotels/asia/lk/Kamburugamuwa.html
-Sri Lanka,LK,Kandy,history_pending,/hotels/asia/lk/Kandy.html
+Sri Lanka,LK,Kandy,article_in_package,/hotels/asia/lk/Kandy.html
 Sri Lanka,LK,Kataragama,history_pending,/hotels/asia/lk/Kataragama.html
 Sri Lanka,LK,Katunayaka,history_pending,/hotels/asia/lk/Katunayaka.html
 Sri Lanka,LK,Kelaniya,history_pending,/hotels/asia/lk/Kelaniya.html
@@ -38510,7 +38510,7 @@ Switzerland,CH,Wünnewil-Flamatt,history_pending,/hotels/europe/ch/W%C3%BCnnewil
 Switzerland,CH,Yverdon-les-Bains,history_pending,/hotels/europe/ch/Yverdon-les-Bains.html
 Switzerland,CH,Yvonand,history_pending,/hotels/europe/ch/Yvonand.html
 Switzerland,CH,Zeneggen,history_pending,/hotels/europe/ch/Zeneggen.html
-Switzerland,CH,Zermatt,history_pending,/hotels/europe/ch/Zermatt.html
+Switzerland,CH,Zermatt,article_in_package,/hotels/europe/ch/Zermatt.html
 Switzerland,CH,Zernez,history_pending,/hotels/europe/ch/Zernez.html
 Switzerland,CH,Zillis-Reischen,history_pending,/hotels/europe/ch/Zillis-Reischen.html
 Switzerland,CH,Zinal,history_pending,/hotels/europe/ch/Zinal.html
@@ -38593,8 +38593,8 @@ Taiwan,TW,Shiou Lin Village,history_pending,/hotels/asia/tw/Shiou%20Lin%20Villag
 Taiwan,TW,Shoufeng,history_pending,/hotels/asia/tw/Shoufeng.html
 Taiwan,TW,Taibao,history_pending,/hotels/asia/tw/Taibao.html
 Taiwan,TW,Taichung,history_pending,/hotels/asia/tw/Taichung.html
-Taiwan,TW,Tainan,history_pending,/hotels/asia/tw/Tainan.html
-Taiwan,TW,Taipei,history_pending,/hotels/asia/tw/Taipei.html
+Taiwan,TW,Tainan,article_in_package,/hotels/asia/tw/Tainan.html
+Taiwan,TW,Taipei,article_in_package,/hotels/asia/tw/Taipei.html
 Taiwan,TW,Taitung,history_pending,/hotels/asia/tw/Taitung.html
 Taiwan,TW,Tamsui,history_pending,/hotels/asia/tw/Tamsui.html
 Taiwan,TW,Taoyuan,history_pending,/hotels/asia/tw/Taoyuan.html
@@ -38664,7 +38664,7 @@ Tanzania,TZ,Tanganjikasee,history_pending,/hotels/africa/tz/Tanganjikasee.html
 Tanzania,TZ,Tarangire National Park,history_pending,/hotels/africa/tz/Tarangire%20National%20Park.html
 Tanzania,TZ,Uroa,history_pending,/hotels/africa/tz/Uroa.html
 Tanzania,TZ,Zanzibar,history_pending,/hotels/africa/tz/Zanzibar.html
-Tanzania,TZ,Zanzibar City,history_pending,/hotels/africa/tz/Zanzibar%20City.html
+Tanzania,TZ,Zanzibar City,article_in_package,/hotels/africa/tz/Zanzibar%20City.html
 Thailand,TH,Amphawa,history_pending,/hotels/asia/th/Amphawa.html
 Thailand,TH,Amphoe Ban Ta Khun,history_pending,/hotels/asia/th/Amphoe%20Ban%20Ta%20Khun.html
 Thailand,TH,Amphoe Doem Bang Nang Buat,history_pending,/hotels/asia/th/Amphoe%20Doem%20Bang%20Nang%20Buat.html
@@ -38735,7 +38735,7 @@ Thailand,TH,Cherng Talay,history_pending,/hotels/asia/th/Cherng%20Talay.html
 Thailand,TH,Chiang Dao,history_pending,/hotels/asia/th/Chiang%20Dao.html
 Thailand,TH,Chiang Khan,history_pending,/hotels/asia/th/Chiang%20Khan.html
 Thailand,TH,Chiang Khong,history_pending,/hotels/asia/th/Chiang%20Khong.html
-Thailand,TH,Chiang Mai,history_pending,/hotels/asia/th/Chiang%20Mai.html
+Thailand,TH,Chiang Mai,article_in_package,/hotels/asia/th/Chiang%20Mai.html
 Thailand,TH,Chiang Rai,history_pending,/hotels/asia/th/Chiang%20Rai.html
 Thailand,TH,Chiang Saen,history_pending,/hotels/asia/th/Chiang%20Saen.html
 Thailand,TH,"Chom Thong, Chiang Mai",history_pending,/hotels/asia/th/Chom%20Thong%2C%20Chiang%20Mai.html
@@ -38756,7 +38756,7 @@ Thailand,TH,Haad Rin,history_pending,/hotels/asia/th/Haad%20Rin.html
 Thailand,TH,Hang Dong,history_pending,/hotels/asia/th/Hang%20Dong.html
 Thailand,TH,Hat Chao Samran,history_pending,/hotels/asia/th/Hat%20Chao%20Samran.html
 Thailand,TH,Hat Yai,history_pending,/hotels/asia/th/Hat%20Yai.html
-Thailand,TH,Hua Hin,history_pending,/hotels/asia/th/Hua%20Hin.html
+Thailand,TH,Hua Hin,article_in_package,/hotels/asia/th/Hua%20Hin.html
 Thailand,TH,Hua Thanon,history_pending,/hotels/asia/th/Hua%20Thanon.html
 Thailand,TH,Huai Khwang,history_pending,/hotels/asia/th/Huai%20Khwang.html
 Thailand,TH,Insel Cham,history_pending,/hotels/asia/th/Insel%20Cham.html
@@ -38812,9 +38812,9 @@ Thailand,TH,Ko Yao,history_pending,/hotels/asia/th/Ko%20Yao.html
 Thailand,TH,Koh Jum,history_pending,/hotels/asia/th/Koh%20Jum.html
 Thailand,TH,Koh Lan,history_pending,/hotels/asia/th/Koh%20Lan.html
 Thailand,TH,Koh Muk,history_pending,/hotels/asia/th/Koh%20Muk.html
-Thailand,TH,Koh Samui,history_pending,/hotels/asia/th/Koh%20Samui.html
+Thailand,TH,Koh Samui,article_in_package,/hotels/asia/th/Koh%20Samui.html
 Thailand,TH,Koh Tao,history_pending,/hotels/asia/th/Koh%20Tao.html
-Thailand,TH,Krabi,history_pending,/hotels/asia/th/Krabi.html
+Thailand,TH,Krabi,article_in_package,/hotels/asia/th/Krabi.html
 Thailand,TH,Kranuan,history_pending,/hotels/asia/th/Kranuan.html
 Thailand,TH,Kui Buri,history_pending,/hotels/asia/th/Kui%20Buri.html
 Thailand,TH,La-ngu,history_pending,/hotels/asia/th/La-ngu.html
@@ -38873,9 +38873,9 @@ Thailand,TH,Pathio,history_pending,/hotels/asia/th/Pathio.html
 Thailand,TH,Pathum Thani,history_pending,/hotels/asia/th/Pathum%20Thani.html
 Thailand,TH,Pathum Wan,history_pending,/hotels/asia/th/Pathum%20Wan.html
 Thailand,TH,Pathumthani,history_pending,/hotels/asia/th/Pathumthani.html
-Thailand,TH,Patong,history_pending,/hotels/asia/th/Patong.html
+Thailand,TH,Patong,article_in_package,/hotels/asia/th/Patong.html
 Thailand,TH,Pattani,history_pending,/hotels/asia/th/Pattani.html
-Thailand,TH,Pattaya,history_pending,/hotels/asia/th/Pattaya.html
+Thailand,TH,Pattaya,article_in_package,/hotels/asia/th/Pattaya.html
 Thailand,TH,Phang Nga,history_pending,/hotels/asia/th/Phang%20Nga.html
 Thailand,TH,Phanom Sarakham,history_pending,/hotels/asia/th/Phanom%20Sarakham.html
 Thailand,TH,Phatthalung,history_pending,/hotels/asia/th/Phatthalung.html
@@ -38895,7 +38895,7 @@ Thailand,TH,Phra Nakhon Si Ayutthaya,history_pending,/hotels/asia/th/Phra%20Nakh
 Thailand,TH,Phrae,history_pending,/hotels/asia/th/Phrae.html
 Thailand,TH,Phu Ruea,history_pending,/hotels/asia/th/Phu%20Ruea.html
 Thailand,TH,Phu Wiang,history_pending,/hotels/asia/th/Phu%20Wiang.html
-Thailand,TH,Phuket,history_pending,/hotels/asia/th/Phuket.html
+Thailand,TH,Phuket,article_in_package,/hotels/asia/th/Phuket.html
 Thailand,TH,Pom Prap Sattru Phai,history_pending,/hotels/asia/th/Pom%20Prap%20Sattru%20Phai.html
 Thailand,TH,Pong,history_pending,/hotels/asia/th/Pong.html
 Thailand,TH,Prachinburi,history_pending,/hotels/asia/th/Prachinburi.html
@@ -39961,7 +39961,7 @@ United Kingdom,GB,Blackawton,history_pending,/hotels/europe/gb/Blackawton.html
 United Kingdom,GB,Blackburn,history_pending,/hotels/europe/gb/Blackburn.html
 United Kingdom,GB,"Blackburn, Scotland",history_pending,/hotels/europe/gb/Blackburn%2C%20Scotland.html
 United Kingdom,GB,Blackheath,history_pending,/hotels/europe/gb/Blackheath.html
-United Kingdom,GB,Blackpool,history_pending,/hotels/europe/gb/Blackpool.html
+United Kingdom,GB,Blackpool,article_in_package,/hotels/europe/gb/Blackpool.html
 United Kingdom,GB,Blackrod,history_pending,/hotels/europe/gb/Blackrod.html
 United Kingdom,GB,Blackwaterfoot,history_pending,/hotels/europe/gb/Blackwaterfoot.html
 United Kingdom,GB,Blacon,history_pending,/hotels/europe/gb/Blacon.html
@@ -40323,7 +40323,7 @@ United Kingdom,GB,Copthorne,history_pending,/hotels/europe/gb/Copthorne.html
 United Kingdom,GB,Corbridge,history_pending,/hotels/europe/gb/Corbridge.html
 United Kingdom,GB,Corby,history_pending,/hotels/europe/gb/Corby.html
 United Kingdom,GB,Cornhill-on-Tweed,history_pending,/hotels/europe/gb/Cornhill-on-Tweed.html
-United Kingdom,GB,Cornwall,history_pending,/hotels/europe/gb/Cornwall.html
+United Kingdom,GB,Cornwall,article_in_package,/hotels/europe/gb/Cornwall.html
 United Kingdom,GB,Corpach,history_pending,/hotels/europe/gb/Corpach.html
 United Kingdom,GB,Corsham,history_pending,/hotels/europe/gb/Corsham.html
 United Kingdom,GB,Corton,history_pending,/hotels/europe/gb/Corton.html
@@ -40990,7 +40990,7 @@ United Kingdom,GB,Isle of North Uist,history_pending,/hotels/europe/gb/Isle%20of
 United Kingdom,GB,Isle of Raasay,history_pending,/hotels/europe/gb/Isle%20of%20Raasay.html
 United Kingdom,GB,Isle of Skye,history_pending,/hotels/europe/gb/Isle%20of%20Skye.html
 United Kingdom,GB,Isle of Whithorn,history_pending,/hotels/europe/gb/Isle%20of%20Whithorn.html
-United Kingdom,GB,Isle of Wight,history_pending,/hotels/europe/gb/Isle%20of%20Wight.html
+United Kingdom,GB,Isle of Wight,article_in_package,/hotels/europe/gb/Isle%20of%20Wight.html
 United Kingdom,GB,"Isles Of Scilly, England",history_pending,/hotels/europe/gb/Isles%20Of%20Scilly%2C%20England.html
 United Kingdom,GB,"Isleworth, England",history_pending,/hotels/europe/gb/Isleworth%2C%20England.html
 United Kingdom,GB,Islington,history_pending,/hotels/europe/gb/Islington.html
@@ -41278,7 +41278,7 @@ United Kingdom,GB,Malmesbury,history_pending,/hotels/europe/gb/Malmesbury.html
 United Kingdom,GB,Malpas,history_pending,/hotels/europe/gb/Malpas.html
 United Kingdom,GB,Malton,history_pending,/hotels/europe/gb/Malton.html
 United Kingdom,GB,Malvern,history_pending,/hotels/europe/gb/Malvern.html
-United Kingdom,GB,Manchester,history_pending,/hotels/europe/gb/Manchester.html
+United Kingdom,GB,Manchester,article_in_package,/hotels/europe/gb/Manchester.html
 United Kingdom,GB,Manor Park,history_pending,/hotels/europe/gb/Manor%20Park.html
 United Kingdom,GB,Manorbier,history_pending,/hotels/europe/gb/Manorbier.html
 United Kingdom,GB,Mansfield,history_pending,/hotels/europe/gb/Mansfield.html
@@ -42602,7 +42602,7 @@ United States,US,"Athens, Texas",history_pending,/hotels/north-america/us/Athens
 United States,US,Atherton,history_pending,/hotels/north-america/us/Atherton.html
 United States,US,"Atkins, Virginia",history_pending,/hotels/north-america/us/Atkins%2C%20Virginia.html
 United States,US,"Atkinson, Nebraska",history_pending,/hotels/north-america/us/Atkinson%2C%20Nebraska.html
-United States,US,"Atlanta, Georgia",history_pending,/hotels/north-america/us/Atlanta%2C%20Georgia.html
+United States,US,"Atlanta, Georgia",article_in_package,/hotels/north-america/us/Atlanta%2C%20Georgia.html
 United States,US,"Atlanta, Idaho",history_pending,/hotels/north-america/us/Atlanta%2C%20Idaho.html
 United States,US,"Atlanta, Illinois",history_pending,/hotels/north-america/us/Atlanta%2C%20Illinois.html
 United States,US,"Atlanta, Michigan",history_pending,/hotels/north-america/us/Atlanta%2C%20Michigan.html
@@ -42642,7 +42642,7 @@ United States,US,"Aurora, Illinois",history_pending,/hotels/north-america/us/Aur
 United States,US,"Aurora, Ohio",history_pending,/hotels/north-america/us/Aurora%2C%20Ohio.html
 United States,US,"Austell, Georgia",history_pending,/hotels/north-america/us/Austell%2C%20Georgia.html
 United States,US,"Austin, Minnesota",history_pending,/hotels/north-america/us/Austin%2C%20Minnesota.html
-United States,US,"Austin, Texas",history_pending,/hotels/north-america/us/Austin%2C%20Texas.html
+United States,US,"Austin, Texas",article_in_package,/hotels/north-america/us/Austin%2C%20Texas.html
 United States,US,"Austinburg, Ohio",history_pending,/hotels/north-america/us/Austinburg%2C%20Ohio.html
 United States,US,"Austintown, Ohio",history_pending,/hotels/north-america/us/Austintown%2C%20Ohio.html
 United States,US,"Ava, Missouri",history_pending,/hotels/north-america/us/Ava%2C%20Missouri.html
@@ -43053,7 +43053,7 @@ United States,US,Boronda,history_pending,/hotels/north-america/us/Boronda.html
 United States,US,"Borrego Springs, California",history_pending,/hotels/north-america/us/Borrego%20Springs%2C%20California.html
 United States,US,"Bossier City, Louisiana",history_pending,/hotels/north-america/us/Bossier%20City%2C%20Louisiana.html
 United States,US,"Boston Heights, Ohio",history_pending,/hotels/north-america/us/Boston%20Heights%2C%20Ohio.html
-United States,US,"Boston, Massachusetts",history_pending,/hotels/north-america/us/Boston%2C%20Massachusetts.html
+United States,US,"Boston, Massachusetts",article_in_package,/hotels/north-america/us/Boston%2C%20Massachusetts.html
 United States,US,Bostonia,history_pending,/hotels/north-america/us/Bostonia.html
 United States,US,Boswell's Corner,history_pending,/hotels/north-america/us/Boswell%27s%20Corner.html
 United States,US,Bothell West,history_pending,/hotels/north-america/us/Bothell%20West.html
@@ -43563,7 +43563,7 @@ United States,US,"Charles City, Iowa",history_pending,/hotels/north-america/us/C
 United States,US,"Charles Town, West Virginia",history_pending,/hotels/north-america/us/Charles%20Town%2C%20West%20Virginia.html
 United States,US,"Charleston, Illinois",history_pending,/hotels/north-america/us/Charleston%2C%20Illinois.html
 United States,US,"Charleston, Missouri",history_pending,/hotels/north-america/us/Charleston%2C%20Missouri.html
-United States,US,"Charleston, South Carolina",history_pending,/hotels/north-america/us/Charleston%2C%20South%20Carolina.html
+United States,US,"Charleston, South Carolina",article_in_package,/hotels/north-america/us/Charleston%2C%20South%20Carolina.html
 United States,US,"Charleston, West Virginia",history_pending,/hotels/north-america/us/Charleston%2C%20West%20Virginia.html
 United States,US,"Charlestown, Maryland",history_pending,/hotels/north-america/us/Charlestown%2C%20Maryland.html
 United States,US,"Charlestown, Massachusetts",history_pending,/hotels/north-america/us/Charlestown%2C%20Massachusetts.html
@@ -43621,7 +43621,7 @@ United States,US,"Cheverly, Maryland",history_pending,/hotels/north-america/us/C
 United States,US,"Chevy Chase, Maryland",history_pending,/hotels/north-america/us/Chevy%20Chase%2C%20Maryland.html
 United States,US,"Cheyenne, Wyoming",history_pending,/hotels/north-america/us/Cheyenne%2C%20Wyoming.html
 United States,US,"Cheyneyville, Louisiana",history_pending,/hotels/north-america/us/Cheyneyville%2C%20Louisiana.html
-United States,US,"Chicago, Illinois",history_pending,/hotels/north-america/us/Chicago%2C%20Illinois.html
+United States,US,"Chicago, Illinois",article_in_package,/hotels/north-america/us/Chicago%2C%20Illinois.html
 United States,US,Chickasaw,history_pending,/hotels/north-america/us/Chickasaw.html
 United States,US,"Chickasha, Oklahoma",history_pending,/hotels/north-america/us/Chickasha%2C%20Oklahoma.html
 United States,US,"Chico, California",history_pending,/hotels/north-america/us/Chico%2C%20California.html
@@ -44026,7 +44026,7 @@ United States,US,"Dalhart, Texas",history_pending,/hotels/north-america/us/Dalha
 United States,US,"Dallas, Georgia",history_pending,/hotels/north-america/us/Dallas%2C%20Georgia.html
 United States,US,"Dallas, Oregon",history_pending,/hotels/north-america/us/Dallas%2C%20Oregon.html
 United States,US,"Dallas, Pennsylvania",history_pending,/hotels/north-america/us/Dallas%2C%20Pennsylvania.html
-United States,US,"Dallas, Texas",history_pending,/hotels/north-america/us/Dallas%2C%20Texas.html
+United States,US,"Dallas, Texas",article_in_package,/hotels/north-america/us/Dallas%2C%20Texas.html
 United States,US,"Dalton, Georgia",history_pending,/hotels/north-america/us/Dalton%2C%20Georgia.html
 United States,US,"Daly City, California",history_pending,/hotels/north-america/us/Daly%20City%2C%20California.html
 United States,US,"Damascus, Virginia",history_pending,/hotels/north-america/us/Damascus%2C%20Virginia.html
@@ -44739,7 +44739,7 @@ United States,US,Fort George G Mead Junction,history_pending,/hotels/north-ameri
 United States,US,"Fort Hood, Texas",history_pending,/hotels/north-america/us/Fort%20Hood%2C%20Texas.html
 United States,US,"Fort Irwin, California",history_pending,/hotels/north-america/us/Fort%20Irwin%2C%20California.html
 United States,US,"Fort Klamath, Oregon",history_pending,/hotels/north-america/us/Fort%20Klamath%2C%20Oregon.html
-United States,US,"Fort Lauderdale, Florida",history_pending,/hotels/north-america/us/Fort%20Lauderdale%2C%20Florida.html
+United States,US,"Fort Lauderdale, Florida",article_in_package,/hotels/north-america/us/Fort%20Lauderdale%2C%20Florida.html
 United States,US,"Fort Lee, New Jersey",history_pending,/hotels/north-america/us/Fort%20Lee%2C%20New%20Jersey.html
 United States,US,"Fort Lee, Virginia",history_pending,/hotels/north-america/us/Fort%20Lee%2C%20Virginia.html
 United States,US,Fort Lincoln,history_pending,/hotels/north-america/us/Fort%20Lincoln.html
@@ -45533,7 +45533,7 @@ United States,US,"Houghton, Michigan",history_pending,/hotels/north-america/us/H
 United States,US,"Houlton, Maine",history_pending,/hotels/north-america/us/Houlton%2C%20Maine.html
 United States,US,"Houma, Louisiana",history_pending,/hotels/north-america/us/Houma%2C%20Louisiana.html
 United States,US,"Houston, Minnesota",history_pending,/hotels/north-america/us/Houston%2C%20Minnesota.html
-United States,US,"Houston, Texas",history_pending,/hotels/north-america/us/Houston%2C%20Texas.html
+United States,US,"Houston, Texas",article_in_package,/hotels/north-america/us/Houston%2C%20Texas.html
 United States,US,"Howard, Wisconsin",history_pending,/hotels/north-america/us/Howard%2C%20Wisconsin.html
 United States,US,"Howe, Indiana",history_pending,/hotels/north-america/us/Howe%2C%20Indiana.html
 United States,US,"Howell, Michigan",history_pending,/hotels/north-america/us/Howell%2C%20Michigan.html
@@ -45936,7 +45936,7 @@ United States,US,"Kirkland, Washington",history_pending,/hotels/north-america/us
 United States,US,"Kirksville, Missouri",history_pending,/hotels/north-america/us/Kirksville%2C%20Missouri.html
 United States,US,"Kirkwood, Missouri",history_pending,/hotels/north-america/us/Kirkwood%2C%20Missouri.html
 United States,US,"Kirtland, Ohio",history_pending,/hotels/north-america/us/Kirtland%2C%20Ohio.html
-United States,US,"Kissimmee, Florida",history_pending,/hotels/north-america/us/Kissimmee%2C%20Florida.html
+United States,US,"Kissimmee, Florida",article_in_package,/hotels/north-america/us/Kissimmee%2C%20Florida.html
 United States,US,"Kit Carson, California",history_pending,/hotels/north-america/us/Kit%20Carson%2C%20California.html
 United States,US,"Kittanning, Pennsylvania",history_pending,/hotels/north-america/us/Kittanning%2C%20Pennsylvania.html
 United States,US,"Kittery, Maine",history_pending,/hotels/north-america/us/Kittery%2C%20Maine.html
@@ -46390,7 +46390,7 @@ United States,US,"Los Alamitos, California",history_pending,/hotels/north-americ
 United States,US,"Los Alamos, California",history_pending,/hotels/north-america/us/Los%20Alamos%2C%20California.html
 United States,US,"Los Alamos, New Mexico",history_pending,/hotels/north-america/us/Los%20Alamos%2C%20New%20Mexico.html
 United States,US,"Los Altos, California",history_pending,/hotels/north-america/us/Los%20Altos%2C%20California.html
-United States,US,"Los Angeles, California",history_pending,/hotels/north-america/us/Los%20Angeles%2C%20California.html
+United States,US,"Los Angeles, California",article_in_package,/hotels/north-america/us/Los%20Angeles%2C%20California.html
 United States,US,"Los Banos, California",history_pending,/hotels/north-america/us/Los%20Banos%2C%20California.html
 United States,US,"Los Fresnos, Texas",history_pending,/hotels/north-america/us/Los%20Fresnos%2C%20Texas.html
 United States,US,"Los Gatos, California",history_pending,/hotels/north-america/us/Los%20Gatos%2C%20California.html
@@ -46644,7 +46644,7 @@ United States,US,"Matteson, Illinois",history_pending,/hotels/north-america/us/M
 United States,US,"Matthews, North Carolina",history_pending,/hotels/north-america/us/Matthews%2C%20North%20Carolina.html
 United States,US,"Mattoon, Illinois",history_pending,/hotels/north-america/us/Mattoon%2C%20Illinois.html
 United States,US,Maugansville,history_pending,/hotels/north-america/us/Maugansville.html
-United States,US,"Maui, Hawaii",history_pending,/hotels/north-america/us/Maui%2C%20Hawaii.html
+United States,US,"Maui, Hawaii",article_in_package,/hotels/north-america/us/Maui%2C%20Hawaii.html
 United States,US,"Mauldin, South Carolina",history_pending,/hotels/north-america/us/Mauldin%2C%20South%20Carolina.html
 United States,US,"Maumee, Ohio",history_pending,/hotels/north-america/us/Maumee%2C%20Ohio.html
 United States,US,"Maumelle, Arkansas",history_pending,/hotels/north-america/us/Maumelle%2C%20Arkansas.html
@@ -46770,12 +46770,12 @@ United States,US,Mexico Beach,history_pending,/hotels/north-america/us/Mexico%20
 United States,US,"Mexico, Indiana",history_pending,/hotels/north-america/us/Mexico%2C%20Indiana.html
 United States,US,"Mexico, Missouri",history_pending,/hotels/north-america/us/Mexico%2C%20Missouri.html
 United States,US,"Miami Beach - Sunny Isles, Florida",history_pending,/hotels/north-america/us/Miami%20Beach%20-%20Sunny%20Isles%2C%20Florida.html
-United States,US,"Miami Beach, Florida",history_pending,/hotels/north-america/us/Miami%20Beach%2C%20Florida.html
+United States,US,"Miami Beach, Florida",article_in_package,/hotels/north-america/us/Miami%20Beach%2C%20Florida.html
 United States,US,"Miami Lakes, Florida",history_pending,/hotels/north-america/us/Miami%20Lakes%2C%20Florida.html
 United States,US,"Miami South Beach, Florida",history_pending,/hotels/north-america/us/Miami%20South%20Beach%2C%20Florida.html
 United States,US,"Miami Springs, Florida",history_pending,/hotels/north-america/us/Miami%20Springs%2C%20Florida.html
 United States,US,"Miami, Arizona",history_pending,/hotels/north-america/us/Miami%2C%20Arizona.html
-United States,US,"Miami, Florida",history_pending,/hotels/north-america/us/Miami%2C%20Florida.html
+United States,US,"Miami, Florida",article_in_package,/hotels/north-america/us/Miami%2C%20Florida.html
 United States,US,"Miami, Oklahoma",history_pending,/hotels/north-america/us/Miami%2C%20Oklahoma.html
 United States,US,"Miamisburg, Ohio",history_pending,/hotels/north-america/us/Miamisburg%2C%20Ohio.html
 United States,US,"Micanopy, Florida",history_pending,/hotels/north-america/us/Micanopy%2C%20Florida.html
@@ -47084,7 +47084,7 @@ United States,US,Muskegon Heights,history_pending,/hotels/north-america/us/Muske
 United States,US,"Muskegon, Michigan",history_pending,/hotels/north-america/us/Muskegon%2C%20Michigan.html
 United States,US,"Muskogee, Oklahoma",history_pending,/hotels/north-america/us/Muskogee%2C%20Oklahoma.html
 United States,US,Myerstown,history_pending,/hotels/north-america/us/Myerstown.html
-United States,US,"Myrtle Beach, South Carolina",history_pending,/hotels/north-america/us/Myrtle%20Beach%2C%20South%20Carolina.html
+United States,US,"Myrtle Beach, South Carolina",article_in_package,/hotels/north-america/us/Myrtle%20Beach%2C%20South%20Carolina.html
 United States,US,"Myrtle Grove, North Carolina",history_pending,/hotels/north-america/us/Myrtle%20Grove%2C%20North%20Carolina.html
 United States,US,"Mystic, Connecticut",history_pending,/hotels/north-america/us/Mystic%2C%20Connecticut.html
 United States,US,Mākaha Valley,history_pending,/hotels/north-america/us/M%C4%81kaha%20Valley.html
@@ -47114,7 +47114,7 @@ United States,US,"Nashua, New Hampshire",history_pending,/hotels/north-america/u
 United States,US,"Nashville, Arkansas",history_pending,/hotels/north-america/us/Nashville%2C%20Arkansas.html
 United States,US,"Nashville, Georgia",history_pending,/hotels/north-america/us/Nashville%2C%20Georgia.html
 United States,US,"Nashville, Indiana",history_pending,/hotels/north-america/us/Nashville%2C%20Indiana.html
-United States,US,"Nashville, Tennessee",history_pending,/hotels/north-america/us/Nashville%2C%20Tennessee.html
+United States,US,"Nashville, Tennessee",article_in_package,/hotels/north-america/us/Nashville%2C%20Tennessee.html
 United States,US,Nassau Bay,history_pending,/hotels/north-america/us/Nassau%20Bay.html
 United States,US,"Nassawadox, Virginia",history_pending,/hotels/north-america/us/Nassawadox%2C%20Virginia.html
 United States,US,"Natchez, Mississippi",history_pending,/hotels/north-america/us/Natchez%2C%20Mississippi.html
@@ -47526,7 +47526,7 @@ United States,US,Oriole Beach,history_pending,/hotels/north-america/us/Oriole%20
 United States,US,"Oriskany, New York",history_pending,/hotels/north-america/us/Oriskany%2C%20New%20York.html
 United States,US,Orland Hills,history_pending,/hotels/north-america/us/Orland%20Hills.html
 United States,US,"Orland Park, Illinois",history_pending,/hotels/north-america/us/Orland%20Park%2C%20Illinois.html
-United States,US,"Orlando, Florida",history_pending,/hotels/north-america/us/Orlando%2C%20Florida.html
+United States,US,"Orlando, Florida",article_in_package,/hotels/north-america/us/Orlando%2C%20Florida.html
 United States,US,"Orleans, Massachusetts",history_pending,/hotels/north-america/us/Orleans%2C%20Massachusetts.html
 United States,US,"Ormond Beach, Florida",history_pending,/hotels/north-america/us/Ormond%20Beach%2C%20Florida.html
 United States,US,"Oro Valley, Arizona",history_pending,/hotels/north-america/us/Oro%20Valley%2C%20Arizona.html
@@ -47756,7 +47756,7 @@ United States,US,"Phillips, Wisconsin",history_pending,/hotels/north-america/us/
 United States,US,"Phillipsburg, Georgia",history_pending,/hotels/north-america/us/Phillipsburg%2C%20Georgia.html
 United States,US,"Phillipsburg, Kansas",history_pending,/hotels/north-america/us/Phillipsburg%2C%20Kansas.html
 United States,US,"Phillipsburg, New Jersey",history_pending,/hotels/north-america/us/Phillipsburg%2C%20New%20Jersey.html
-United States,US,"Phoenix, Arizona",history_pending,/hotels/north-america/us/Phoenix%2C%20Arizona.html
+United States,US,"Phoenix, Arizona",article_in_package,/hotels/north-america/us/Phoenix%2C%20Arizona.html
 United States,US,"Phoenix, Illinois",history_pending,/hotels/north-america/us/Phoenix%2C%20Illinois.html
 United States,US,"Phoenix, Oregon",history_pending,/hotels/north-america/us/Phoenix%2C%20Oregon.html
 United States,US,"Phoenixville, Pennsylvania",history_pending,/hotels/north-america/us/Phoenixville%2C%20Pennsylvania.html
@@ -48411,9 +48411,9 @@ United States,US,"San Carlos, Arizona",history_pending,/hotels/north-america/us/
 United States,US,"San Carlos, California",history_pending,/hotels/north-america/us/San%20Carlos%2C%20California.html
 United States,US,"San Clemente, California",history_pending,/hotels/north-america/us/San%20Clemente%2C%20California.html
 United States,US,San Diego Country Estates,history_pending,/hotels/north-america/us/San%20Diego%20Country%20Estates.html
-United States,US,"San Diego, California",history_pending,/hotels/north-america/us/San%20Diego%2C%20California.html
+United States,US,"San Diego, California",article_in_package,/hotels/north-america/us/San%20Diego%2C%20California.html
 United States,US,"San Dimas, California",history_pending,/hotels/north-america/us/San%20Dimas%2C%20California.html
-United States,US,"San Francisco, California",history_pending,/hotels/north-america/us/San%20Francisco%2C%20California.html
+United States,US,"San Francisco, California",article_in_package,/hotels/north-america/us/San%20Francisco%2C%20California.html
 United States,US,"San Gabriel, California",history_pending,/hotels/north-america/us/San%20Gabriel%2C%20California.html
 United States,US,"San José, California",history_pending,/hotels/north-america/us/San%20Jos%C3%A9%2C%20California.html
 United States,US,"San Juan Capistrano, California",history_pending,/hotels/north-america/us/San%20Juan%20Capistrano%2C%20California.html
@@ -48553,7 +48553,7 @@ United States,US,"Seaside, California",history_pending,/hotels/north-america/us/
 United States,US,"Seaside, Florida",history_pending,/hotels/north-america/us/Seaside%2C%20Florida.html
 United States,US,"Seaside, Oregon",history_pending,/hotels/north-america/us/Seaside%2C%20Oregon.html
 United States,US,"SeaTac, Washington",history_pending,/hotels/north-america/us/SeaTac%2C%20Washington.html
-United States,US,"Seattle, Washington",history_pending,/hotels/north-america/us/Seattle%2C%20Washington.html
+United States,US,"Seattle, Washington",article_in_package,/hotels/north-america/us/Seattle%2C%20Washington.html
 United States,US,"Seaward, Alaska",history_pending,/hotels/north-america/us/Seaward%2C%20Alaska.html
 United States,US,"Sebasco Estates, North Carolina",history_pending,/hotels/north-america/us/Sebasco%20Estates%2C%20North%20Carolina.html
 United States,US,"Sebastian, Florida",history_pending,/hotels/north-america/us/Sebastian%2C%20Florida.html
@@ -48797,7 +48797,7 @@ United States,US,South Hutchinson,history_pending,/hotels/north-america/us/South
 United States,US,South Jacksonville,history_pending,/hotels/north-america/us/South%20Jacksonville.html
 United States,US,"South Jordan, Utah",history_pending,/hotels/north-america/us/South%20Jordan%2C%20Utah.html
 United States,US,"South Kingstown, Rhode Island",history_pending,/hotels/north-america/us/South%20Kingstown%2C%20Rhode%20Island.html
-United States,US,"South Lake Tahoe, California",history_pending,/hotels/north-america/us/South%20Lake%20Tahoe%2C%20California.html
+United States,US,"South Lake Tahoe, California",article_in_package,/hotels/north-america/us/South%20Lake%20Tahoe%2C%20California.html
 United States,US,South Lockport,history_pending,/hotels/north-america/us/South%20Lockport.html
 United States,US,South Miami,history_pending,/hotels/north-america/us/South%20Miami.html
 United States,US,South Ogden,history_pending,/hotels/north-america/us/South%20Ogden.html
@@ -49559,7 +49559,7 @@ United States,US,"Washburn, North Dakota",history_pending,/hotels/north-america/
 United States,US,"Washburn, Wisconsin",history_pending,/hotels/north-america/us/Washburn%2C%20Wisconsin.html
 United States,US,"Washington Court House, Ohio",history_pending,/hotels/north-america/us/Washington%20Court%20House%2C%20Ohio.html
 United States,US,"Washington, Connecticut",history_pending,/hotels/north-america/us/Washington%2C%20Connecticut.html
-United States,US,"Washington, District of Columbia",history_pending,/hotels/north-america/us/Washington%2C%20District%20of%20Columbia.html
+United States,US,"Washington, District of Columbia",article_in_package,/hotels/north-america/us/Washington%2C%20District%20of%20Columbia.html
 United States,US,"Washington, Georgia",history_pending,/hotels/north-america/us/Washington%2C%20Georgia.html
 United States,US,"Washington, Illinois",history_pending,/hotels/north-america/us/Washington%2C%20Illinois.html
 United States,US,"Washington, Indiana",history_pending,/hotels/north-america/us/Washington%2C%20Indiana.html

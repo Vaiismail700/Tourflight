@@ -1,0 +1,263 @@
+{
+  "city": "Palawan",
+  "heading": "Palawan",
+  "seoTitle": "Palawan Travel Guide: Puerto Princesa Underground River",
+  "summary": "Plan a trip to Palawan with tips on Puerto Princesa Underground River, where to stay near Puerto Princesa, local food, four mapped stops and monthly weather.",
+  "historyTitle": "One province and several journeys",
+  "focus": "One province and several journeys",
+  "history": [
+    "Palawan stretches far enough that a photograph tagged with the province can be a full travel day from your hotel. The limestone of the underground river and the cliffs of Bacuit Bay belong to different outings. Coron adds a sea crossing or a separate flight to the calculation."
+  ],
+  "photo": {
+    "author": "Herbertkikoy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Immaculate_Conception_Cathedral_-_Puerto_Princesa_City.jpg",
+    "w": 500,
+    "h": 667,
+    "commonsCopy": true,
+    "file": "tf-palawan-ph-1.jpg",
+    "caption": "Cathedral in Puerto Princesa · Palawan",
+    "alt": "Cathedral in Puerto Princesa, Palawan"
+  },
+  "walk": {
+    "title": "Four places to explore in Palawan",
+    "text": "The first stop I would protect in a short Palawan itinerary is Puerto Princesa Underground River. Allow 5 hours and 50 minutes for the first two visits and 8 hours for the other two. These are suggested amounts of time at the places themselves. Add journeys, ticket queues, meals and a margin for the return. Treat this as a shortlist for several outings. The list order is for comparing places, and some excursions need a day of their own."
+  },
+  "stay": {
+    "title": "Where to stay in Palawan",
+    "text": "The choice between Puerto Princesa and El Nido depends on which journey you will make most often. For a short holiday choose either the capital and nearby excursions or a northern base. A trip combining El Nido and Coron requires its own transfer day and weather margin. Never treat the four stops as a day tour. For this itinerary I would give extra weight to a place to dry towels and store bags after checkout. Price the same room conditions in both areas, including breakfast, compulsory charges and the cancellation deadline. Then add the transport you expect to use for Puerto Princesa Underground River. For two people compare the price of two return tickets with one shared ride, using the local fare for the time you actually plan to leave."
+  },
+  "fieldGuide": {
+    "stops": [
+      [
+        "Puerto Princesa Underground River",
+        "Verify the park permit and the road transfer to Sabang.",
+        "https://www.google.com/maps/search/?api=1&query=Puerto%20Princesa%20Underground%20River%2C%20Palawan%2C%20Philippines"
+      ],
+      [
+        "Honda Bay",
+        "Confirm the exact islands and permitted landings with a local operator.",
+        "https://www.google.com/maps/search/?api=1&query=Honda%20Bay%2C%20Palawan%2C%20Philippines"
+      ],
+      [
+        "El Nido",
+        "Choose one lagoon excursion from the Bacuit Bay departures.",
+        "https://www.google.com/maps/search/?api=1&query=El%20Nido%2C%20Palawan%2C%20Philippines"
+      ],
+      [
+        "Coron",
+        "Distinguish the town on Busuanga from the island across the water.",
+        "https://www.google.com/maps/search/?api=1&query=Coron%2C%20Palawan%2C%20Philippines"
+      ]
+    ],
+    "priority": 0,
+    "minutes": [
+      170,
+      180,
+      240,
+      240
+    ],
+    "climate": [
+      [
+        "January",
+        26.8,
+        56,
+        11.5
+      ],
+      [
+        "February",
+        26.9,
+        29,
+        11.7
+      ],
+      [
+        "March",
+        27.9,
+        29,
+        11.9
+      ],
+      [
+        "April",
+        29.1,
+        52,
+        12.2
+      ],
+      [
+        "May",
+        29.1,
+        125,
+        12.5
+      ],
+      [
+        "June",
+        28.2,
+        212,
+        12.6
+      ],
+      [
+        "July",
+        27.7,
+        224,
+        12.5
+      ],
+      [
+        "August",
+        27.6,
+        207,
+        12.3
+      ],
+      [
+        "September",
+        27.6,
+        202,
+        12.1
+      ],
+      [
+        "October",
+        27.6,
+        216,
+        11.8
+      ],
+      [
+        "November",
+        27.7,
+        174,
+        11.5
+      ],
+      [
+        "December",
+        27.3,
+        137,
+        11.4
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "title": "What to see at Puerto Princesa Underground River and Honda Bay",
+      "text": "For Puerto Princesa Underground River, set aside 2 hours and 50 minutes on site. Find out which parts are open on your date and what protection rules are in force. A restricted area can be important even when there is little visible activity. Keep to approved visitor routes and never offer food to wildlife.",
+      "more": [
+        "Give Honda Bay a block of about 3 hours. Keep a flexible interval between this outing and any onward journey. Establish who will notify you of a change, where to wait and what happens if the planned return becomes unavailable.",
+        "Between Puerto Princesa Underground River and Honda Bay the direct separation is roughly 33 km. Plan independent outings. The overland or water route can add considerable distance, and either visit may take most of a day once the journey is included."
+      ],
+      "photo": {
+        "author": "Nicko Melendres",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Coron_island_-_Straight_out_of_a_dream.jpg",
+        "w": 500,
+        "h": 625,
+        "commonsCopy": true,
+        "file": "tf-palawan-ph-2.jpg",
+        "caption": "Limestone coast around Coron · Palawan",
+        "alt": "Limestone coast around Coron, Palawan"
+      }
+    },
+    {
+      "title": "What to see at El Nido and Coron",
+      "text": "For El Nido, set aside 4 hours on site. For a longer stay, compare visiting twice with spending a night here. The early morning before other arrivals can feel quite different, and an overnight bag is often easier to manage than the whole party’s luggage.",
+      "more": [
+        "My allowance for Coron is 4 hours. Treat this as a destination in its own right. Start by locating the return pickup and work back from the last departure you would be comfortable taking. Keep a second departure in reserve where the timetable permits.",
+        "Between El Nido and Coron the direct separation is roughly 127 km. Plan independent outings. The overland or water route can add considerable distance, and either visit may take most of a day once the journey is included."
+      ]
+    },
+    {
+      "title": "What to order in Palawan",
+      "text": "In Palawan, look for grilled fish with calamansi. Find out which fish is being served and ask about bones. Calamansi and a little savoury dipping sauce let the flavour of a simple grill come through.",
+      "more": []
+    },
+    {
+      "title": "When to visit Palawan",
+      "text": "Temperature changes relatively little around Palawan. The monthly means range from 26.8°C in January to 29.1°C in April. For a day with long outdoor sections, rainfall is the more revealing comparison. The reference point is near 10.00°, 118.83°. Elevation and exposure vary across this trip, so use a separate local forecast for each outing.",
+      "more": [
+        "Near Palawan, for a sense of the seasonal spread, the model gives February about 29 mm of precipitation and July about 224 mm. Those amounts include the water equivalent of any snow. They do not measure the number of rainy days. Daylight stays within a fairly narrow band of 11.4 to 12.6 hours. Changing the month buys relatively little extra time outside.",
+        "Keep Puerto Princesa Underground River for a clear interval. Before leaving Puerto Princesa, check conditions for the return journey as well as the outward leg. For visitors who prefer mild days and less rain, January and February are the two months I would price first. That comparison favours averages near 20°C, lower precipitation and at least eleven hours of light. It leaves out festivals, room prices and school breaks.",
+        "For a longer stay in Palawan, the driest calendar quarter in this comparison is January through March. It averages about 27.2°C with 114 mm of precipitation across those three months. In July through September the corresponding figures are 27.6°C and 633 mm. That is roughly 5.6 times as much precipitation, a reason to keep some dates flexible."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Palawan via PPS",
+      "text": "One gateway to consider for Palawan is Puerto Princesa International Airport (PPS). On a map the airport and Puerto Princesa Underground River are roughly 50 km apart in a direct line. Use that as a sense of scale. An actual transfer depends on the route, terminal and time of arrival.",
+      "more": [
+        "For a holiday entirely around El Nido or Coron, compare flights serving those areas before accepting a long van or ferry transfer. Coron town is served via Busuanga airport, coded USU.",
+        "For a transfer booked through a hotel in Puerto Princesa, get the pickup point and any waiting charge in writing. A price per vehicle can work well for several people until large suitcases or beach equipment require a second car. Include the last leg to reception in the quote."
+      ]
+    },
+    {
+      "title": "How to split a Palawan holiday",
+      "text": "For three nights around Puerto Princesa, give the underground river and Honda Bay different days. Check the permit before deciding their order. A delayed flight or a rough crossing is much easier to absorb when the last evening belongs to the same town as the following departure.",
+      "more": [
+        "For a longer stay, choose between the limestone lagoons of El Nido and the waters around Coron before adding both. A published ferry time only covers part of the journey. Include check-in at the port, unloading, the transfer to your new accommodation and a spare night if your international flight depends on the connection."
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Palawan · Geography and history",
+      "https://en.wikipedia.org/wiki/Palawan"
+    ],
+    [
+      "Palawan · Wikivoyage travel notes",
+      "https://en.wikivoyage.org/wiki/Palawan"
+    ],
+    [
+      "Puerto Princesa Underground River · Background",
+      "https://en.wikipedia.org/wiki/Puerto_Princesa_Subterranean_River_National_Park"
+    ],
+    [
+      "Honda Bay · Background",
+      "https://en.wikipedia.org/wiki/Honda_Bay"
+    ],
+    [
+      "El Nido · Background",
+      "https://en.wikipedia.org/wiki/El_Nido,_Palawan"
+    ],
+    [
+      "Coron · Background",
+      "https://en.wikipedia.org/wiki/Coron,_Palawan"
+    ],
+    [
+      "NASA POWER · Regional climate data",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=118.83&latitude=10.0&format=JSON"
+    ],
+    [
+      "Puerto Princesa International Airport (PPS) · Airport profile",
+      "https://en.wikipedia.org/wiki/Puerto_Princesa_International_Airport"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "url": "https://en.wikipedia.org/wiki/Puerto_Princesa_Subterranean_River_National_Park",
+      "label": "Puerto Princesa Underground River · Background"
+    },
+    {
+      "section": "chapter-0",
+      "url": "https://en.wikipedia.org/wiki/Honda_Bay",
+      "label": "Honda Bay · Background"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://en.wikipedia.org/wiki/El_Nido,_Palawan",
+      "label": "El Nido · Background"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://en.wikipedia.org/wiki/Coron,_Palawan",
+      "label": "Coron · Background"
+    },
+    {
+      "section": "chapter-3",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=118.83&latitude=10.0&format=JSON",
+      "label": "Check the climate data"
+    },
+    {
+      "section": "chapter-4",
+      "url": "https://en.wikipedia.org/wiki/Puerto_Princesa_International_Airport",
+      "label": "Puerto Princesa International Airport (PPS)"
+    }
+  ],
+  "revised": "2026-12-20"
+}
