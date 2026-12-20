@@ -29,4 +29,4 @@ Use the flight search to choose your departure city, destination, dates and pass
 - [Terms and conditions](https://tourflight.fly/terms.html)
 - [Sitemap](https://tourflight.fly/sitemap.xml)
 
-Email [Tourflight support](mailto:support@tourflight.fly).
+Email [Tourflight support](mailto:info@tourflight.fly).
