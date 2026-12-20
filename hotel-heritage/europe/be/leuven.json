@@ -1,0 +1,237 @@
+{
+  "city": "Leuven",
+  "heading": "Leuven",
+  "historyTitle": "The women of the Great Beguinage",
+  "focus": "The women of the Great Beguinage",
+  "seoTitle": "Leuven travel guide · The women of the Great Beguinage",
+  "summary": "Explore Leuven from Leuven Town Hall to Groot Begijnhof. Plan your stops, meals and transfers.",
+  "history": [
+    "A visitor expecting a single convent meets streets, gardens, bridges and front doors. That distinction is the key to understanding why this quarter feels so much like a small town."
+  ],
+  "chapters": [
+    {
+      "title": "How Leuven took shape",
+      "text": "Beguines pursued religious lives while retaining freedoms that differed from permanent monastic vows. Work and property supported their communities. The university later took on the restoration of Leuven’s Great Beguinage, where people still live.",
+      "more": [
+        "The Great Beguinage sits apart from the commercial centre near branches of the Dijle. Water and enclosing walls helped give the settlement a distinct boundary. Its separate houses also complicate the common assumption that religious women always lived in a single institution with shared sleeping quarters.",
+        "Flemish Béguinages first entered the World Heritage List in 1998. The Great Beguinage is one of the communities included in the group."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Compare the elaborate figures on the civic façade with the small identifying details above residential doors. Speak at the edge of the quarter and keep the lanes quiet.",
+      "more": []
+    },
+    {
+      "title": "A library rebuilt twice",
+      "text": "Use the university library on Ladeuzeplein to take the discussion into modern times. Collections were devastated in both world wars. The rebuilding prompts a question about continuity that also applies to the beguinage. Which matters more for a place of learning, an original interior or the people using it?",
+      "more": []
+    },
+    {
+      "title": "When to go to Leuven",
+      "text": "For an outdoor visit to Leuven, compare June (16.9°C, about 63 mm of precipitation and 16.3 hours of daylight) with September (15.0°C, about 54 mm of precipitation and 12.4 hours of daylight). The earlier trip gives you roughly 3.9 more hours of light for the last stop at Groot Begijnhof.",
+      "more": [
+        "July has the highest monthly mean near Leuven at 18.7°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to 2.3°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "August averages about 79 mm of precipitation over the month, compared with 40 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Leuven",
+      "text": "Use Leuven on the departure board. Louvain-la-Neuve is a different university town. Bondgenotenlaan gives a straightforward introduction from the station towards the town hall.",
+      "more": [
+        "Brussels Airport (BRU) is one possible gateway, roughly 15 km from Leuven in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "How can we visit without disturbing student housing?",
+      "text": "Discuss the daily life of the beguines before entering and agree to explore in pairs. The bridges, whitewashed walls and street names provide ample material. Reserve conversation and group photographs for a wider space outside the residential lanes.",
+      "more": []
+    },
+    {
+      "title": "Where to go next from Leuven",
+      "text": "The Antwerp route begins at Grote Markt. Follow the guide “A printer’s city on the Scheldt”. The two centres are about 43 km apart as the crow flies. Allow for the actual road or rail journey before deciding whether to return to Leuven for the night.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Leuven",
+    "text": "If you can make only one stop, choose Groot Begijnhof and set aside about 1 hour. For all three, budget 2 hours 10 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the centre near Oude Markt for lively evenings or the quieter south near the beguinage. For a food break in Leuven, look for a bowl of chicory soup or a Belgian endive gratin."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Vandevorst, Kris",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "file": "eu-Leuven.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tafelrond_Leuven_-_385956_-_onroerenderfgoed.jpg",
+    "w": 960,
+    "h": 780,
+    "alt": "The Tafelrond in Leuven",
+    "caption": "The Tafelrond in Leuven",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Flemish Béguinages",
+      "https://whc.unesco.org/en/list/855/"
+    ],
+    [
+      "Leuven · background and bibliography",
+      "https://en.wikipedia.org/wiki/Leuven"
+    ],
+    [
+      "NASA POWER · monthly climate data for Leuven",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=4.7&latitude=50.883&format=JSON"
+    ],
+    [
+      "BRU · OurAirports",
+      "https://ourairports.com/airports/EBBR/"
+    ],
+    [
+      "Leuven · local information",
+      "https://www.leuven.be"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Flemish Béguinages",
+      "url": "https://whc.unesco.org/en/list/855/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Local information for Leuven",
+      "url": "https://www.leuven.be",
+      "section": "stay"
+    },
+    {
+      "label": "Antwerp · A printer’s city on the Scheldt",
+      "section": "next",
+      "url": "/hotels/europe/be/Antwerp.html"
+    },
+    {
+      "label": "Brussels · Guilds behind the gold",
+      "section": "next",
+      "url": "/hotels/europe/be/Brussels.html"
+    },
+    {
+      "label": "Explore Antwerp",
+      "url": "/hotels/europe/be/Antwerp.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Leuven · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=4.7&latitude=50.883&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "BRU · airport reference",
+      "url": "https://ourairports.com/airports/EBBR/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        2.3,
+        69,
+        8.2
+      ],
+      [
+        "February",
+        2.9,
+        61,
+        9.7
+      ],
+      [
+        "March",
+        5.8,
+        56,
+        11.5
+      ],
+      [
+        "April",
+        9.8,
+        40,
+        13.6
+      ],
+      [
+        "May",
+        13.6,
+        60,
+        15.3
+      ],
+      [
+        "June",
+        16.9,
+        63,
+        16.3
+      ],
+      [
+        "July",
+        18.7,
+        74,
+        15.9
+      ],
+      [
+        "August",
+        18.2,
+        79,
+        14.4
+      ],
+      [
+        "September",
+        15.0,
+        54,
+        12.4
+      ],
+      [
+        "October",
+        11.0,
+        61,
+        10.4
+      ],
+      [
+        "November",
+        6.5,
+        68,
+        8.6
+      ],
+      [
+        "December",
+        3.1,
+        77,
+        7.7
+      ]
+    ],
+    "minutes": [
+      25,
+      45,
+      60
+    ],
+    "priority": 2,
+    "stops": [
+      [
+        "Leuven Town Hall",
+        "Choose a patch of pavement away from cycle traffic. Find statues set into the niches and distinguish their nineteenth-century addition from the older building.",
+        "https://www.google.com/maps/search/?api=1&query=Leuven%20Town%20Hall%2C%20Leuven%2C%20Belgium"
+      ],
+      [
+        "Saint Peter’s Church",
+        "Look for Dieric Bouts’ Last Supper if on display. Compare the painted interior with the church around you.",
+        "https://www.google.com/maps/search/?api=1&query=Saint%20Peter%E2%80%99s%20Church%2C%20Leuven%2C%20Belgium"
+      ],
+      [
+        "Groot Begijnhof",
+        "Approach along the Dijle. There are several bridges, so agree on one entrance for meeting again and avoid treating a residential courtyard as a museum.",
+        "https://www.google.com/maps/search/?api=1&query=Groot%20Begijnhof%2C%20Leuven%2C%20Belgium"
+      ]
+    ]
+  }
+}

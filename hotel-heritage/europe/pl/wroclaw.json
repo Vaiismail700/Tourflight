@@ -1,0 +1,237 @@
+{
+  "city": "Wroclaw",
+  "heading": "Wrocław",
+  "historyTitle": "An experiment in spanning space",
+  "focus": "An experiment in spanning space",
+  "seoTitle": "Wrocław travel guide · An experiment in spanning space",
+  "summary": "Explore Wrocław from Wrocław Market Square to Wrocław Pergola. Plan your stops, meals and transfers.",
+  "history": [
+    "Stand beneath the dome of Centennial Hall and try to find a column interrupting the central floor. The absence of one explains why the building attracted engineers as well as audiences."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Max Berg’s hall opened in 1913 in what was then Breslau. Its great reinforced-concrete ribs allowed large crowds to share an uninterrupted space. The surrounding exhibition grounds added gardens and outdoor gathering areas to the project.",
+      "more": [
+        "The hall commemorated the centenary of the 1813 events associated with resistance to Napoleon. In 1913 it was also a demonstration of contemporary engineering. Ask why a sponsor might choose an experimental structure to mark an anniversary rooted in the past.",
+        "Centennial Hall in Wrocław first entered the World Heritage List in 2006."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Take a tram or ride east after the square. Compare the width of a townhouse with the span of the hall. If an event limits entry, trace the ribs from the exterior.",
+      "more": []
+    },
+    {
+      "title": "A meeting place after war",
+      "text": "The city changed national borders and populations after the Second World War. A longer trip to the city museum gives room to discuss German Breslau and Polish Wrocław without assuming that every family experienced the transition in the same way. Bring an old map to compare street names.",
+      "more": []
+    },
+    {
+      "title": "When to go to Wrocław",
+      "text": "For an outdoor visit to Wrocław, compare June (18.2°C, about 74 mm of precipitation and 16.3 hours of daylight) with September (14.8°C, about 57 mm of precipitation and 12.4 hours of daylight). The earlier trip gives you roughly 3.9 more hours of light for the last stop at Wrocław Pergola.",
+      "more": [
+        "July has the highest monthly mean near Wrocław at 20.4°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to -2.3°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "July averages about 84 mm of precipitation over the month, compared with 34 mm in February. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Wrocław",
+      "text": "Allow time for an airport road connection and a second journey east towards the hall. If arriving by rail, check trams from Wrocław Główny.",
+      "more": [
+        "Copernicus Wrocław Airport (WRO) is one possible gateway, roughly 10 km from Wrocław in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "What if a major event occupies Centennial Hall?",
+      "text": "Check public access to the surrounding exhibition grounds and pergola separately. A view of the exterior, a structural model or a plan can explain the span. Return towards the centre rather than waiting for access that the event organiser has not offered.",
+      "more": []
+    },
+    {
+      "title": "Another destination to explore",
+      "text": "The Toruń route begins at Old Town Hall Toruń. Follow the guide “Brick warehouses and gingerbread”. The two centres are about 238 km apart as the crow flies. Price the onward leg as a separate journey, including the transfer between accommodation and the departure point.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Wrocław",
+    "text": "If you can make only one stop, choose Centennial Hall Wrocław and set aside about 1 hour 10 minutes. For all three, budget 2 hours 25 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the old town for dining or near the exhibition grounds for an event. For a food break in Wrocław, look for a plate of Silesian potato dumplings."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Merangs",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "eu-Wroclaw.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wroclaw_Ratusz.jpg",
+    "w": 960,
+    "h": 758,
+    "alt": "Wrocław’s historic town hall",
+    "caption": "Wrocław’s historic town hall",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Centennial Hall in Wrocław",
+      "https://whc.unesco.org/en/list/1165/"
+    ],
+    [
+      "Wrocław · background and bibliography",
+      "https://en.wikipedia.org/wiki/Wroc%C5%82aw"
+    ],
+    [
+      "NASA POWER · monthly climate data for Wrocław",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=17.032&latitude=51.11&format=JSON"
+    ],
+    [
+      "WRO · OurAirports",
+      "https://ourairports.com/airports/EPWR/"
+    ],
+    [
+      "Wrocław · local information",
+      "https://www.wroclaw.pl"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Centennial Hall in Wrocław",
+      "url": "https://whc.unesco.org/en/list/1165/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Local information for Wrocław",
+      "url": "https://www.wroclaw.pl",
+      "section": "stay"
+    },
+    {
+      "label": "Toruń · Brick warehouses and gingerbread",
+      "section": "next",
+      "url": "/hotels/europe/pl/Torun.html"
+    },
+    {
+      "label": "Warsaw · A city reconstructed from evidence",
+      "section": "next",
+      "url": "/hotels/europe/pl/Warsaw.html"
+    },
+    {
+      "label": "Explore Toruń",
+      "url": "/hotels/europe/pl/Torun.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Wrocław · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=17.032&latitude=51.11&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "WRO · airport reference",
+      "url": "https://ourairports.com/airports/EPWR/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        -2.3,
+        43,
+        8.1
+      ],
+      [
+        "February",
+        -0.7,
+        34,
+        9.7
+      ],
+      [
+        "March",
+        3.1,
+        41,
+        11.5
+      ],
+      [
+        "April",
+        8.9,
+        37,
+        13.6
+      ],
+      [
+        "May",
+        14.0,
+        69,
+        15.3
+      ],
+      [
+        "June",
+        18.2,
+        74,
+        16.3
+      ],
+      [
+        "July",
+        20.4,
+        84,
+        15.9
+      ],
+      [
+        "August",
+        20.0,
+        68,
+        14.4
+      ],
+      [
+        "September",
+        14.8,
+        57,
+        12.4
+      ],
+      [
+        "October",
+        9.1,
+        47,
+        10.4
+      ],
+      [
+        "November",
+        4.1,
+        41,
+        8.6
+      ],
+      [
+        "December",
+        -0.4,
+        39,
+        7.7
+      ]
+    ],
+    "minutes": [
+      35,
+      70,
+      40
+    ],
+    "priority": 1,
+    "stops": [
+      [
+        "Wrocław Market Square",
+        "Find the richly detailed town hall to establish a scale for traditional public building. Confirm the stop for onward travel towards the exhibition grounds.",
+        "https://www.google.com/maps/search/?api=1&query=Wroc%C5%82aw%20Market%20Square%2C%20Wroc%C5%82aw%2C%20Poland"
+      ],
+      [
+        "Centennial Hall Wrocław",
+        "Walk around the outer curves if an exhibition occupies the interior. Check the visitor centre for plans showing how the roof carries its load.",
+        "https://www.google.com/maps/search/?api=1&query=Centennial%20Hall%20Wroc%C5%82aw%2C%20Wroc%C5%82aw%2C%20Poland"
+      ],
+      [
+        "Wrocław Pergola",
+        "Follow the shaded arc near the pond. The view back towards the hall is useful even when the seasonal fountain is inactive.",
+        "https://www.google.com/maps/search/?api=1&query=Wroc%C5%82aw%20Pergola%2C%20Wroc%C5%82aw%2C%20Poland"
+      ]
+    ]
+  }
+}

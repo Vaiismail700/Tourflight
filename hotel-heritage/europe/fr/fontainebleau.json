@@ -1,0 +1,228 @@
+{
+  "city": "Fontainebleau",
+  "heading": "Fontainebleau",
+  "historyTitle": "A palace written over many reigns",
+  "focus": "A palace written over many reigns",
+  "seoTitle": "Fontainebleau travel guide · A palace written over many reigns",
+  "summary": "Explore Fontainebleau from Cour du Cheval Blanc to Étang des Carpes. Plan your stops, meals and transfers.",
+  "history": [
+    "Look for the letter F, a salamander or a crowned initial. The royal residents of Fontainebleau left signatures that make a large sequence of rooms easier to remember."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Francis I invited Italian artists to decorate his residence beside the hunting forest. Painted scenes and elaborate stucco frames helped shape French Renaissance decoration. Centuries later Napoleon took leave of his guard at the horseshoe staircase.",
+      "more": [
+        "Rosso Fiorentino and Francesco Primaticcio were among the Italian artists associated with the Fontainebleau court. Their work circulated beyond the palace through prints and designs. An ornament that seems permanently fixed to a wall could travel to another country in the form of a small sheet of paper.",
+        "Palace and Park of Fontainebleau first entered the World Heritage List in 1981."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Give each visitor one emblem to follow. Finish outside by comparing the width of the stair with a doorway used by a single person.",
+      "more": []
+    },
+    {
+      "title": "A place for painters",
+      "text": "Nearby Barbizon links the royal forest to landscape painting. Artists interested in working outdoors studied trees, rocks and changing light close to the village. A separate journey here offers an alternative to another palace circuit. Check paths carefully because the forest extends well beyond the town.",
+      "more": []
+    },
+    {
+      "title": "When to go to Fontainebleau",
+      "text": "For an outdoor visit to Fontainebleau, compare June (17.7°C, about 60 mm of precipitation and 15.9 hours of daylight) with September (15.8°C, about 42 mm of precipitation and 12.3 hours of daylight). The earlier trip gives you roughly 3.6 more hours of light for the last stop at Étang des Carpes.",
+      "more": [
+        "July has the highest monthly mean near Fontainebleau at 19.7°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to 3.0°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "December averages about 66 mm of precipitation over the month, compared with 41 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Fontainebleau",
+      "text": "Rail passengers arrive at Fontainebleau-Avon. Plan the local transfer to the palace before reserving a tour, especially if arriving from Paris with a group.",
+      "more": [
+        "Paris-Orly Airport (ORY) is one possible gateway, roughly 44 km from Fontainebleau in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Which visit should we drop if the weather turns?",
+      "text": "Keep the indoor rooms and the courtyard view. A lengthy walk past the pond is less important than understanding the layers of royal decoration. Use a window view to relate the palace to the water and confirm the next connection back to Avon.",
+      "more": []
+    },
+    {
+      "title": "Where to go next from Fontainebleau",
+      "text": "The Provins route begins at Porte Saint-Jean. Follow the guide “Merchants at the Champagne fairs”. The two centres are about 47 km apart as the crow flies. Allow for the actual road or rail journey before deciding whether to return to Fontainebleau for the night.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Fontainebleau",
+    "text": "If you can make only one stop, choose Gallery of Francis I and set aside about 1 hour 30 minutes. For all three, budget 2 hours 35 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the palace neighbourhood for an early start, remembering that the rail station is in Avon. For a food break in Fontainebleau, look for the local Fontainebleau dessert of fresh cheese and whipped cream."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Jean-Pierre Dalbéra from Paris, France",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "file": "eu-Fontainebleau.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Le_bassin_des_cascades_%28Ch%C3%A2teau_de_Fontainebleau%29_%282935087125%29.jpg",
+    "w": 960,
+    "h": 720,
+    "alt": "The Bassin des Cascades at Fontainebleau",
+    "caption": "The Bassin des Cascades at Fontainebleau",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Palace and Park of Fontainebleau",
+      "https://whc.unesco.org/en/list/160/"
+    ],
+    [
+      "Fontainebleau · background and bibliography",
+      "https://en.wikipedia.org/wiki/Fontainebleau"
+    ],
+    [
+      "NASA POWER · monthly climate data for Fontainebleau",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=2.703&latitude=48.41&format=JSON"
+    ],
+    [
+      "ORY · OurAirports",
+      "https://ourairports.com/airports/LFPO/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Palace and Park of Fontainebleau",
+      "url": "https://whc.unesco.org/en/list/160/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Provins · Merchants at the Champagne fairs",
+      "section": "next",
+      "url": "/hotels/europe/fr/Provins.html"
+    },
+    {
+      "label": "Versailles · The court beyond the mirrors",
+      "section": "next",
+      "url": "/hotels/europe/fr/Versailles.html"
+    },
+    {
+      "label": "Explore Provins",
+      "url": "/hotels/europe/fr/Provins.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Fontainebleau · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=2.703&latitude=48.41&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "ORY · airport reference",
+      "url": "https://ourairports.com/airports/LFPO/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        3.0,
+        53,
+        8.5
+      ],
+      [
+        "February",
+        3.7,
+        48,
+        9.9
+      ],
+      [
+        "March",
+        6.8,
+        51,
+        11.6
+      ],
+      [
+        "April",
+        10.5,
+        41,
+        13.4
+      ],
+      [
+        "May",
+        14.0,
+        65,
+        15.0
+      ],
+      [
+        "June",
+        17.7,
+        60,
+        15.9
+      ],
+      [
+        "July",
+        19.7,
+        55,
+        15.5
+      ],
+      [
+        "August",
+        19.3,
+        57,
+        14.2
+      ],
+      [
+        "September",
+        15.8,
+        42,
+        12.3
+      ],
+      [
+        "October",
+        11.8,
+        59,
+        10.6
+      ],
+      [
+        "November",
+        6.9,
+        60,
+        8.9
+      ],
+      [
+        "December",
+        3.6,
+        66,
+        8.1
+      ]
+    ],
+    "minutes": [
+      25,
+      90,
+      40
+    ],
+    "priority": 1,
+    "stops": [
+      [
+        "Cour du Cheval Blanc",
+        "Step back to see the sweep of both staircases. Reconstruct the movement of a crowd watching a formal departure from this courtyard.",
+        "https://www.google.com/maps/search/?api=1&query=Cour%20du%20Cheval%20Blanc%2C%20Fontainebleau%2C%20France"
+      ],
+      [
+        "Gallery of Francis I",
+        "Choose a single painted scene and look for the way its sculpted surround crosses the edge of the frame. Access follows the palace circuit.",
+        "https://www.google.com/maps/search/?api=1&query=Gallery%20of%20Francis%20I%2C%20Fontainebleau%2C%20France"
+      ],
+      [
+        "Étang des Carpes",
+        "Walk the nearest edge of the pond for a lower view of the building. Forest hikes need a separate route plan beyond the palace grounds.",
+        "https://www.google.com/maps/search/?api=1&query=%C3%89tang%20des%20Carpes%2C%20Fontainebleau%2C%20France"
+      ]
+    ]
+  }
+}

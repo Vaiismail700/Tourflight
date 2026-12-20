@@ -1,0 +1,237 @@
+{
+  "city": "Helsinki",
+  "heading": "Helsinki",
+  "historyTitle": "An island fortress across the harbour",
+  "focus": "An island fortress across the harbour",
+  "seoTitle": "Helsinki travel guide · An island fortress across the harbour",
+  "summary": "Explore Helsinki from Helsinki Market Square to King’s Gate. Plan your stops, meals and transfers.",
+  "history": [
+    "The short trip out of Market Square makes Helsinki recede behind a scatter of low islands. From the water it becomes obvious why the spaces between them mattered."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Sweden began building the maritime fortress in 1748. Russian rule brought another phase of construction before independent Finland gave the site its present name. Homes, a dry dock and defensive works share a compact archipelago.",
+      "more": [
+        "Sveaborg, Viapori and Suomenlinna are names connected with the same fortress. The changes in language and political authority are part of the site’s history. Look for Swedish and Finnish forms on signs and explain why a Swedish name can remain in use in an independent, bilingual Finland.",
+        "Fortress of Suomenlinna first entered the World Heritage List in 1991."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Identify a channel that ships had to use. Then look for the position from which it could be defended. Check the actual return pier and allow time to retrace the island path.",
+      "more": []
+    },
+    {
+      "title": "The working side of the islands",
+      "text": "The historic dry dock offers a way to talk about repair. Building a warship was only the beginning of its costs. Timber, tools, skilled workers and protected water had to be available throughout its life. Use a public viewpoint and keep clear of the active work area.",
+      "more": []
+    },
+    {
+      "title": "When to go to Helsinki",
+      "text": "For an outdoor visit to Helsinki, compare June (13.5°C, about 66 mm of precipitation and 18.5 hours of daylight) with August (17.3°C, about 71 mm of precipitation and 15.4 hours of daylight). The earlier trip gives you roughly 3.1 more hours of light for the last stop at King’s Gate.",
+      "more": [
+        "July has the highest monthly mean near Helsinki at 17.6°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In February the mean falls to -3.9°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "October averages about 80 mm of precipitation over the month, compared with 40 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Helsinki",
+      "text": "The airport train brings you towards the central station. Leave time to reach Market Square and check the ferry departure point separately from any sightseeing cruise.",
+      "more": [
+        "Helsinki Vantaa Airport (HEL) is one possible gateway, roughly 16 km from Helsinki in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "How early should we decide on the return from the islands?",
+      "text": "Select a departure before walking away from the landing, and identify a later service as backup. With limited daylight, walk towards the far end only until you reach your turnaround time. Ferry frequency matters more here than a count of individual monuments.",
+      "more": []
+    },
+    {
+      "title": "Where to go next from Helsinki",
+      "text": "The Tallinn route begins at Town Hall Square. Follow the guide “Two towns on one hill”. The two centres are about 82 km apart as the crow flies. Treat it as a separate journey and check connections, particularly any ferry or flight you need between the two.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Helsinki",
+    "text": "If you can make only one stop, choose King’s Gate and set aside about 50 minutes. For all three, budget 2 hours on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the mainland harbour for ferry access or Central Station for airport connections. For a food break in Helsinki, look for salmon soup with dill or a Karelian pasty."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Otso Kivekäs; retouched & uploaded (with permission) to Wikimedia Commons by Jonik.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "file": "eu-Helsinki.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Helsingin_ydinkeskustaa_ja_Mannerheimintien_alkup%C3%A4%C3%A4t%C3%A4_Erottajan_paloaseman_tornista_%28cropped%29.jpg",
+    "w": 960,
+    "h": 318,
+    "alt": "Central Helsinki from above",
+    "caption": "Central Helsinki from above",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Fortress of Suomenlinna",
+      "https://whc.unesco.org/en/list/583/"
+    ],
+    [
+      "Helsinki · background and bibliography",
+      "https://en.wikipedia.org/wiki/Helsinki"
+    ],
+    [
+      "NASA POWER · monthly climate data for Helsinki",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=24.938&latitude=60.171&format=JSON"
+    ],
+    [
+      "HEL · OurAirports",
+      "https://ourairports.com/airports/EFHK/"
+    ],
+    [
+      "Helsinki · local information",
+      "https://www.hel.fi/en"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Fortress of Suomenlinna",
+      "url": "https://whc.unesco.org/en/list/583/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Local information for Helsinki",
+      "url": "https://www.hel.fi/en",
+      "section": "stay"
+    },
+    {
+      "label": "Tallinn · Two towns on one hill",
+      "section": "next",
+      "url": "/hotels/europe/ee/Tallinn.html"
+    },
+    {
+      "label": "Rauma · Wooden lanes and a seafarer’s home",
+      "section": "next",
+      "url": "/hotels/europe/fi/Rauma.html"
+    },
+    {
+      "label": "Explore Tallinn",
+      "url": "/hotels/europe/ee/Tallinn.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Helsinki · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=24.938&latitude=60.171&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "HEL · airport reference",
+      "url": "https://ourairports.com/airports/EFHK/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        -2.9,
+        56,
+        6.3
+      ],
+      [
+        "February",
+        -3.9,
+        45,
+        8.7
+      ],
+      [
+        "March",
+        -1.5,
+        42,
+        11.3
+      ],
+      [
+        "April",
+        3.1,
+        40,
+        14.2
+      ],
+      [
+        "May",
+        8.7,
+        48,
+        16.8
+      ],
+      [
+        "June",
+        13.5,
+        66,
+        18.5
+      ],
+      [
+        "July",
+        17.6,
+        59,
+        17.8
+      ],
+      [
+        "August",
+        17.3,
+        71,
+        15.4
+      ],
+      [
+        "September",
+        13.3,
+        63,
+        12.5
+      ],
+      [
+        "October",
+        7.4,
+        80,
+        9.7
+      ],
+      [
+        "November",
+        3.4,
+        75,
+        7.1
+      ],
+      [
+        "December",
+        -0.1,
+        67,
+        5.5
+      ]
+    ],
+    "minutes": [
+      25,
+      45,
+      50
+    ],
+    "priority": 2,
+    "stops": [
+      [
+        "Helsinki Market Square",
+        "Confirm the public ferry pier and return departure. Have everyone photograph the pier sign before boarding, particularly if using different boats later.",
+        "https://www.google.com/maps/search/?api=1&query=Helsinki%20Market%20Square%2C%20Helsinki%2C%20Finland"
+      ],
+      [
+        "Suomenlinna Visitor Centre",
+        "Collect a route map and mark shelters. A museum visit can replace part of the outdoor route when wind or ice makes long exposed sections uncomfortable.",
+        "https://www.google.com/maps/search/?api=1&query=Suomenlinna%20Visitor%20Centre%2C%20Helsinki%2C%20Finland"
+      ],
+      [
+        "King’s Gate",
+        "Follow the principal signed path across the islands. Set a firm turn-back time at the gate so the last few minutes to the ferry stay unhurried.",
+        "https://www.google.com/maps/search/?api=1&query=King%E2%80%99s%20Gate%2C%20Helsinki%2C%20Finland"
+      ]
+    ]
+  }
+}

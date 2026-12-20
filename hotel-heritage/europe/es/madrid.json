@@ -1,0 +1,228 @@
+{
+  "city": "Madrid",
+  "heading": "Madrid",
+  "historyTitle": "Science and shade along the Prado",
+  "focus": "Science and shade along the Prado",
+  "seoTitle": "Madrid travel guide · Science and shade along the Prado",
+  "summary": "Explore Madrid from Museo del Prado to Retiro Park. Plan your stops, meals and transfers.",
+  "history": [
+    "Leave a gap between two museum visits for a walk among trees. The space around the Prado was itself part of a plan for public life and learning."
+  ],
+  "chapters": [
+    {
+      "title": "How Madrid took shape",
+      "text": "The Enlightenment reshaped the Paseo del Prado as a promenade lined with institutions for natural science. The building that became the Prado Museum was intended for natural history. The former royal retreat at El Retiro brought a different kind of garden into public use.",
+      "more": [
+        "The botanical garden and the museum stand close together because the Bourbon improvement programme made collecting and classifying part of urban culture. The Prado opened as a painting museum in 1819. A room of portraits arranged by painter tells a different story from one arranged by royal patron.",
+        "Paseo del Prado and Buen Retiro, a landscape of Arts and Sciences first entered the World Heritage List in 2021."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Find three ways to organise a collection, using the frames in a gallery, labels in a plant bed and the ordered avenues of a park. Which helps a stranger explore alone?",
+      "more": []
+    },
+    {
+      "title": "Books along the slope",
+      "text": "Near the southern edge of the botanical garden, the bookstalls of Cuesta de Moyano offer a smaller-scale continuation of the learning district. A bookseller can organise subjects differently from a national museum. The uphill connection towards Retiro gives this browsing stop a natural place in the walk.",
+      "more": []
+    },
+    {
+      "title": "When to go to Madrid",
+      "text": "For an outdoor visit to Madrid, compare May (15.7°C, about 42 mm of precipitation and 14.2 hours of daylight) with September (20.0°C, about 24 mm of precipitation and 12.3 hours of daylight). The earlier trip gives you roughly 1.9 more hours of light for the last stop at Retiro Park.",
+      "more": [
+        "July has the highest monthly mean near Madrid at 25.3°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 3.8°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "October averages about 66 mm of precipitation over the month, compared with 9 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Madrid",
+      "text": "Check your terminal before choosing a suburban train or metro. Atocha is convenient for the southern Prado, while other parts of the long boulevard may suit a different stop.",
+      "more": [
+        "Adolfo Suárez Madrid–Barajas Airport (MAD) is one possible gateway, roughly 14 km from Madrid in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Which two stops suit someone who tires in galleries?",
+      "text": "Choose a small cluster of paintings and then cross to the botanical collection. The two experiences use different kinds of attention. A long loop through Retiro is optional and can be replaced by a short rest just inside the park.",
+      "more": []
+    },
+    {
+      "title": "Where to go next from Madrid",
+      "text": "The Alcalá de Henares route begins at Colegio Mayor de San Ildefonso. Follow the guide “A town laid out for students”. The two centres are about 29 km apart as the crow flies. Allow for the actual road or rail journey before deciding whether to return to Madrid for the night.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Madrid",
+    "text": "If you can make only one stop, choose Museo del Prado and set aside about 2 hours. For all three, budget 3 hours 55 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the Literary Quarter for museums or Atocha for rail departures. For a food break in Madrid, look for a bocadillo de calamares or a slice of tortilla."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Español: Felipe Gabaldón",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "file": "eu-Madrid.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gran_V%C3%ADa_%28Madrid%29_1.jpg",
+    "w": 960,
+    "h": 639,
+    "alt": "Gran Vía in Madrid",
+    "caption": "Gran Vía in Madrid",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Paseo del Prado and Buen Retiro, a landscape of Arts and Sciences",
+      "https://whc.unesco.org/en/list/1618/"
+    ],
+    [
+      "Madrid · background and bibliography",
+      "https://en.wikipedia.org/wiki/Madrid"
+    ],
+    [
+      "NASA POWER · monthly climate data for Madrid",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-3.703&latitude=40.417&format=JSON"
+    ],
+    [
+      "MAD · OurAirports",
+      "https://ourairports.com/airports/LEMD/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Paseo del Prado and Buen Retiro, a landscape of Arts and Sciences",
+      "url": "https://whc.unesco.org/en/list/1618/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Alcalá de Henares · A town laid out for students",
+      "section": "next",
+      "url": "/hotels/europe/es/Alcala%20de%20Henares.html"
+    },
+    {
+      "label": "Aranjuez · Gardens shaped by two rivers",
+      "section": "next",
+      "url": "/hotels/europe/es/Aranjuez.html"
+    },
+    {
+      "label": "Explore Alcalá de Henares",
+      "url": "/hotels/europe/es/Alcala%20de%20Henares.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Madrid · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-3.703&latitude=40.417&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "MAD · airport reference",
+      "url": "https://ourairports.com/airports/LEMD/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        3.8,
+        38,
+        9.4
+      ],
+      [
+        "February",
+        4.7,
+        38,
+        10.4
+      ],
+      [
+        "March",
+        7.9,
+        48,
+        11.7
+      ],
+      [
+        "April",
+        11.2,
+        52,
+        13.1
+      ],
+      [
+        "May",
+        15.7,
+        42,
+        14.2
+      ],
+      [
+        "June",
+        21.8,
+        22,
+        14.9
+      ],
+      [
+        "July",
+        25.3,
+        9,
+        14.6
+      ],
+      [
+        "August",
+        24.8,
+        14,
+        13.6
+      ],
+      [
+        "September",
+        20.0,
+        24,
+        12.3
+      ],
+      [
+        "October",
+        14.1,
+        66,
+        10.9
+      ],
+      [
+        "November",
+        7.6,
+        54,
+        9.7
+      ],
+      [
+        "December",
+        4.4,
+        40,
+        9.1
+      ]
+    ],
+    "minutes": [
+      120,
+      60,
+      55
+    ],
+    "priority": 0,
+    "stops": [
+      [
+        "Museo del Prado",
+        "Pick two painters or one room sequence before buying a time slot. The museum can absorb the whole morning if the group follows every side gallery.",
+        "https://www.google.com/maps/search/?api=1&query=Museo%20del%20Prado%2C%20Madrid%2C%20Spain"
+      ],
+      [
+        "Royal Botanical Garden of Madrid",
+        "Use the entrance near the Prado. Look at how a label records origin and classification, then enjoy one shaded section without a checklist.",
+        "https://www.google.com/maps/search/?api=1&query=Royal%20Botanical%20Garden%20of%20Madrid%2C%20Madrid%2C%20Spain"
+      ],
+      [
+        "Retiro Park",
+        "Choose the lake as an initial destination. A garden gate on the wrong side can add a surprisingly long walk back to the hotel.",
+        "https://www.google.com/maps/search/?api=1&query=Retiro%20Park%2C%20Madrid%2C%20Spain"
+      ]
+    ]
+  }
+}

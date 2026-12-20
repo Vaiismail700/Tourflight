@@ -1,0 +1,228 @@
+{
+  "city": "Nimes",
+  "heading": "Nîmes",
+  "historyTitle": "Roman power at street level",
+  "focus": "Roman power at street level",
+  "seoTitle": "Nîmes travel guide · Roman power at street level",
+  "summary": "Explore Nîmes from Maison Carrée to Musée de la Romanité. Plan your stops, meals and transfers.",
+  "history": [
+    "Stand beside the Maison Carrée and count the steps. Even this small change of level tells you something about the difference between a public square and a sacred platform."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "The temple honoured the grandsons of Augustus as the imperial family established its public presence in Roman Gaul. The amphitheatre gathered a very different audience. Its entrances channelled thousands of people towards seats arranged by social position.",
+      "more": [
+        "The ancient dedication can be investigated through the holes that once held metal letters. Reconstructing a text from its fastenings is a memorable example of how historians recover evidence even when the valuable bronze itself has disappeared. The names of Gaius and Lucius Caesar place the building within a family succession.",
+        "The Maison Carrée of Nîmes first entered the World Heritage List in 2023."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Compare the single formal ascent to the temple with the repeated arches around the arena. Ask which design would empty most quickly after a gathering.",
+      "more": []
+    },
+    {
+      "title": "Where the water reached town",
+      "text": "The Castellum aquae preserves the distribution end of the Roman water supply. A journey to the Pont du Gard makes more sense after seeing where that long engineering project ended. Keep the aqueduct excursion separate and allow time to understand the small openings that distributed the flow.",
+      "more": []
+    },
+    {
+      "title": "When to go to Nîmes",
+      "text": "For an outdoor visit to Nîmes, compare May (16.6°C, about 65 mm of precipitation and 14.5 hours of daylight) with September (19.6°C, about 65 mm of precipitation and 12.3 hours of daylight). The earlier trip gives you roughly 2.2 more hours of light for the last stop at Musée de la Romanité.",
+      "more": [
+        "July has the highest monthly mean near Nîmes at 25.1°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 4.4°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "October averages about 106 mm of precipitation over the month, compared with 30 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Nîmes",
+      "text": "Distinguish Nîmes Centre from Nîmes Pont du Gard when buying train tickets. The latter needs another connection to reach the arena.",
+      "more": [
+        "Nîmes-Arles-Camargue Airport (FNI) is one possible gateway, roughly 10 km from Nîmes in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Which Roman building gives the best introduction for children?",
+      "text": "The arena makes crowd management easy to imagine. Ask children to find an arch that leads towards seating and one that frames the outside street. Bring the temple into the discussion afterwards as a place built for a different kind of gathering.",
+      "more": []
+    },
+    {
+      "title": "Where to go next from Nîmes",
+      "text": "The Orange route begins at Arc de Triomphe d’Orange. Follow the guide “A Roman stage with its wall intact”. The two centres are about 49 km apart as the crow flies. Allow for the actual road or rail journey before deciding whether to return to Nîmes for the night.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Nîmes",
+    "text": "If you can make only one stop, choose Maison Carrée and set aside about 40 minutes. For all three, budget 3 hours on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider between the arena and the station for rail arrivals. For a food break in Nîmes, look for brandade de Nîmes made with salt cod and olive oil."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Shadowgate from Novara, ITALY",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "file": "eu-Nimes.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nimes_2012_%288579722371%29.jpg",
+    "w": 960,
+    "h": 640,
+    "alt": "A view of Nîmes",
+    "caption": "A view of Nîmes",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · The Maison Carrée of Nîmes",
+      "https://whc.unesco.org/en/list/1569/"
+    ],
+    [
+      "Nîmes · background and bibliography",
+      "https://en.wikipedia.org/wiki/N%C3%AEmes"
+    ],
+    [
+      "NASA POWER · monthly climate data for Nîmes",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=4.36&latitude=43.838&format=JSON"
+    ],
+    [
+      "FNI · OurAirports",
+      "https://ourairports.com/airports/LFTW/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · The Maison Carrée of Nîmes",
+      "url": "https://whc.unesco.org/en/list/1569/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Orange · A Roman stage with its wall intact",
+      "section": "next",
+      "url": "/hotels/europe/fr/Orange.html"
+    },
+    {
+      "label": "Albi · Brick authority above the Tarn",
+      "section": "next",
+      "url": "/hotels/europe/fr/Albi.html"
+    },
+    {
+      "label": "Explore Orange",
+      "url": "/hotels/europe/fr/Orange.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Nîmes · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=4.36&latitude=43.838&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "FNI · airport reference",
+      "url": "https://ourairports.com/airports/LFTW/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        4.4,
+        61,
+        9.1
+      ],
+      [
+        "February",
+        5.1,
+        47,
+        10.2
+      ],
+      [
+        "March",
+        8.8,
+        54,
+        11.6
+      ],
+      [
+        "April",
+        12.5,
+        69,
+        13.2
+      ],
+      [
+        "May",
+        16.6,
+        65,
+        14.5
+      ],
+      [
+        "June",
+        21.9,
+        42,
+        15.3
+      ],
+      [
+        "July",
+        25.1,
+        30,
+        15.0
+      ],
+      [
+        "August",
+        24.4,
+        36,
+        13.8
+      ],
+      [
+        "September",
+        19.6,
+        65,
+        12.3
+      ],
+      [
+        "October",
+        14.7,
+        106,
+        10.8
+      ],
+      [
+        "November",
+        9.0,
+        104,
+        9.4
+      ],
+      [
+        "December",
+        5.1,
+        61,
+        8.7
+      ]
+    ],
+    "minutes": [
+      40,
+      60,
+      80
+    ],
+    "priority": 0,
+    "stops": [
+      [
+        "Maison Carrée",
+        "Walk along one flank to see how columns merge into the wall. Compare them with the free-standing columns of the front porch.",
+        "https://www.google.com/maps/search/?api=1&query=Maison%20Carr%C3%A9e%2C%20N%C3%AEmes%2C%20France"
+      ],
+      [
+        "Nîmes Arena",
+        "Look for the numbered divisions and repeated openings. Check event arrangements before taking a group up steep sections of seating.",
+        "https://www.google.com/maps/search/?api=1&query=N%C3%AEmes%20Arena%2C%20N%C3%AEmes%2C%20France"
+      ],
+      [
+        "Musée de la Romanité",
+        "Choose a mosaic or a domestic object to balance the two monumental sites. The museum is a good sheltered finish opposite the arena.",
+        "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20de%20la%20Romanit%C3%A9%2C%20N%C3%AEmes%2C%20France"
+      ]
+    ]
+  }
+}

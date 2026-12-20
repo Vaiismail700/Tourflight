@@ -1,0 +1,30 @@
+/* Shared article masthead. The brand keeps its original lettering. */
+header.tf-article-header{
+  background:linear-gradient(105deg,#fff 15%,#f4fcff 47%,#d9f1fb);
+  position:relative;isolation:isolate;overflow:hidden;
+  border-bottom:1px solid #b8d5df;
+}
+.tf-article-header .tf-horizon{
+  width:min(100% - 2rem,69rem);margin-inline:auto;
+  display:flex;align-items:center;height:118px;direction:ltr;
+}
+.tf-article-header .tf-home{
+  display:block;position:relative;z-index:1;
+  border-radius:10px;outline-offset:3px;mix-blend-mode:multiply;
+}
+.tf-article-header .tf-home:focus-visible{outline:3px solid #1357a1}
+.tf-article-header .tf-home img{display:block;width:102px;height:auto}
+.tf-article-header .tf-horizon:before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:url("/tourflight-horizon.svg") right bottom / min(86%,1300px) 100% no-repeat;
+}
+@media(max-width:930px){
+  .tf-article-header .tf-horizon{height:100px}
+  .tf-article-header .tf-home img{width:84px}
+}
+@media(min-width:475px) and (max-width:930px){.tf-article-header .tf-horizon:before{background-size:calc(100% - 104px) 100%;background-image:url("/tourflight-horizon-mid.svg")}}
+@media(max-width:474px){
+  .tf-article-header .tf-horizon{width:calc(100% - 1.5rem);height:89px}
+  .tf-article-header .tf-home img{width:76px}
+  .tf-article-header .tf-horizon:before{background-size:calc(100% - 90px) 100%;background-image:url("/tourflight-horizon-small.svg")}
+}

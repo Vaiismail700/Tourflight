@@ -1,0 +1,228 @@
+{
+  "city": "Kazanlak",
+  "heading": "Kazanlak",
+  "historyTitle": "A painted feast beneath a mound",
+  "focus": "A painted feast beneath a mound",
+  "seoTitle": "Kazanlak travel guide · A painted feast beneath a mound",
+  "summary": "Explore Kazanlak from Iskra History Museum to Rose Museum. Plan your stops, meals and transfers.",
+  "history": [
+    "A pair of hands meeting across a painted banquet makes a powerful starting point for discussing what the living wished to remember about the dead."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "The Thracian tomb found in 1944 preserves Hellenistic painting inside a round chamber. Horses, attendants and the central couple turn a confined surface into a procession. The replica protects the original while making the composition easier to study.",
+      "more": [
+        "The approach corridor and the round chamber tell different parts of the painted story. Armed figures appear in the passage, while the seated pair occupies the heart of the banquet. The change in imagery can suggest a passage between worlds without settling exactly how the original audience understood it.",
+        "Thracian Tomb of Kazanlak first entered the World Heritage List in 1979. The designation concerns the ancient tomb itself. The replica serves a separate purpose for visitors."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Be explicit about the replica before anyone enters. Ask visitors to follow the direction of the horses around the vault and find where the rhythm changes.",
+      "more": []
+    },
+    {
+      "title": "A flower with a short season",
+      "text": "For a second morning investigate the rose harvest calendar before planning a field visit. Picking, transport and distillation depend on timing. A bottle of rose oil hides the volume of petals required and the physical effort of gathering them. Outside harvest time use equipment displays to tell that story.",
+      "more": []
+    },
+    {
+      "title": "When to go to Kazanlak",
+      "text": "For an outdoor visit to Kazanlak, compare May (16.3°C, about 74 mm of precipitation and 14.4 hours of daylight) with September (18.4°C, about 54 mm of precipitation and 12.3 hours of daylight). The earlier trip gives you roughly 2.1 more hours of light for the last stop at Rose Museum.",
+      "more": [
+        "August has the highest monthly mean near Kazanlak at 23.7°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to -0.5°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "June averages about 75 mm of precipitation over the month, compared with 42 mm in August. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Kazanlak",
+      "text": "Compare road transfers from Plovdiv and Sofia before choosing an airfare. Crossing the mountains by road or changing between trains can dominate a short stay in the valley.",
+      "more": [
+        "Plovdiv International Airport (PDV) is one possible gateway, roughly 76 km from Kazanlak in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Is the Rose Valley worthwhile after flowering?",
+      "text": "The tomb and the archaeological collections are independent of the harvest. For a trip later in the year, put the painted chamber first and ask about distillation history at the museum. Skip long drives in search of flowering fields.",
+      "more": []
+    },
+    {
+      "title": "Another destination to explore",
+      "text": "The Sofia route begins at Serdica archaeological complex. Follow the guide “Portraits at the foot of Vitosha”. The two centres are about 170 km apart as the crow flies. Price the onward leg as a separate journey, including the transfer between accommodation and the departure point.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Kazanlak",
+    "text": "If you can make only one stop, choose Kazanlak Tomb replica and set aside about 35 minutes. For all three, budget 2 hours 15 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the town centre for both museums or the park side for a slower start. For a food break in Kazanlak, look for rose-petal preserve with bread."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Nikolai Karaneschev",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "file": "eu-Kazanlak.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D0%BB%D1%8A%D0%BA_-_panoramio_%2833%29.jpg",
+    "w": 960,
+    "h": 720,
+    "alt": "Kazanlak in the Valley of Roses",
+    "caption": "Kazanlak in the Valley of Roses",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Thracian Tomb of Kazanlak",
+      "https://whc.unesco.org/en/list/44/"
+    ],
+    [
+      "Kazanlak · background and bibliography",
+      "https://en.wikipedia.org/wiki/Kazanlak"
+    ],
+    [
+      "NASA POWER · monthly climate data for Kazanlak",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=25.4&latitude=42.617&format=JSON"
+    ],
+    [
+      "PDV · OurAirports",
+      "https://ourairports.com/airports/LBPD/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Thracian Tomb of Kazanlak",
+      "url": "https://whc.unesco.org/en/list/44/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Sofia · Portraits at the foot of Vitosha",
+      "section": "next",
+      "url": "/hotels/europe/bg/Sofia.html"
+    },
+    {
+      "label": "Thessaloniki · Roman arches and Byzantine gold",
+      "section": "next",
+      "url": "/hotels/europe/gr/Thessaloniki.html"
+    },
+    {
+      "label": "Explore Sofia",
+      "url": "/hotels/europe/bg/Sofia.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Kazanlak · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=25.4&latitude=42.617&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "PDV · airport reference",
+      "url": "https://ourairports.com/airports/LBPD/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        -0.5,
+        54,
+        9.2
+      ],
+      [
+        "February",
+        1.5,
+        44,
+        10.3
+      ],
+      [
+        "March",
+        5.9,
+        51,
+        11.6
+      ],
+      [
+        "April",
+        10.6,
+        44,
+        13.2
+      ],
+      [
+        "May",
+        16.3,
+        74,
+        14.4
+      ],
+      [
+        "June",
+        20.8,
+        75,
+        15.1
+      ],
+      [
+        "July",
+        23.5,
+        64,
+        14.8
+      ],
+      [
+        "August",
+        23.7,
+        42,
+        13.7
+      ],
+      [
+        "September",
+        18.4,
+        54,
+        12.3
+      ],
+      [
+        "October",
+        12.2,
+        55,
+        10.8
+      ],
+      [
+        "November",
+        6.7,
+        43,
+        9.5
+      ],
+      [
+        "December",
+        1.1,
+        58,
+        8.9
+      ]
+    ],
+    "minutes": [
+      60,
+      35,
+      40
+    ],
+    "priority": 1,
+    "stops": [
+      [
+        "Iskra History Museum",
+        "Ask which displayed objects were made to be worn and which were deposited as offerings. Keep a particular vessel shape in mind for the painted banquet.",
+        "https://www.google.com/maps/search/?api=1&query=Iskra%20History%20Museum%2C%20Kazanlak%2C%20Bulgaria"
+      ],
+      [
+        "Kazanlak Tomb replica",
+        "Use the replica to study the circular frieze without crowding the doorway. A sketch of the room helps people who find the enclosed space uncomfortable.",
+        "https://www.google.com/maps/search/?api=1&query=Kazanlak%20Tomb%20replica%2C%20Kazanlak%2C%20Bulgaria"
+      ],
+      [
+        "Rose Museum",
+        "Treat rose cultivation as a separate history of local labour. The museum offers context outside flowering time when the fields cannot supply a display.",
+        "https://www.google.com/maps/search/?api=1&query=Rose%20Museum%2C%20Kazanlak%2C%20Bulgaria"
+      ]
+    ]
+  }
+}

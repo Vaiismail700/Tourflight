@@ -1,0 +1,228 @@
+{
+  "city": "Burgos",
+  "heading": "Burgos",
+  "historyTitle": "Pilgrim streets and Gothic stone",
+  "focus": "Pilgrim streets and Gothic stone",
+  "seoTitle": "Burgos travel guide · Pilgrim streets and Gothic stone",
+  "summary": "Explore Burgos from Arco de Santa María to Church of San Nicolás de Bari. Plan your stops, meals and transfers.",
+  "history": [
+    "The first view through the arch of Santa María compresses centuries of civic pride into a short walk from the river."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Work on the Gothic cathedral began in 1221. French influences shaped its early design while later workshops gave the towers elaborate open spires. Trade in wool and the passage of pilgrims helped connect inland Castile to a wider world.",
+      "more": [
+        "The spires recall northern European Gothic models, while the crossing tower records a later phase of building after a collapse. A pilgrim approaching from outside and a worshipper looking up from within see different architectural achievements. Use these two views to avoid treating the building as a single campaign.",
+        "Burgos Cathedral first entered the World Heritage List in 1984."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Look down the steps towards the river and ask how a procession would change direction. Then compare delicate stone tracery outside with the carved altarpiece at San Nicolás.",
+      "more": []
+    },
+    {
+      "title": "A different journey into the past",
+      "text": "The Museum of Human Evolution brings evidence from nearby Atapuerca into the city. Choose a tool or a reconstructed skull and talk about the different timescales of pilgrimage and human movement. Access to the archaeological sites themselves involves separate planning outside Burgos.",
+      "more": []
+    },
+    {
+      "title": "When to go to Burgos",
+      "text": "For an outdoor visit to Burgos, compare June (16.4°C, about 45 mm of precipitation and 15.1 hours of daylight) with August (18.7°C, about 25 mm of precipitation and 13.7 hours of daylight). The later option averages 20 mm less precipitation, useful if you plan to spend most of the day outside.",
+      "more": [
+        "August has the highest monthly mean near Burgos at 18.7°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to 2.7°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "November averages about 78 mm of precipitation over the month, compared with 25 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Burgos",
+      "text": "Burgos Rosa Manzano railway station lies outside the historic core. The long-distance bus station is much closer to the old centre across the river.",
+      "more": [
+        "Bilbao Airport (BIO) is one possible gateway, roughly 124 km from Burgos in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Is this a suitable rest stop for someone walking the Camino?",
+      "text": "The arch, a short cathedral visit and lunch near the river form a compact break. With a heavy pack, establish a permitted storage option before queueing. The extra church climb can be left for a second visit without losing the main pilgrim story.",
+      "more": []
+    },
+    {
+      "title": "Another destination to explore",
+      "text": "The Oviedo route begins at Oviedo Cathedral. Follow the guide “A royal hall on Naranco”. The two centres are about 207 km apart as the crow flies. Price the onward leg as a separate journey, including the transfer between accommodation and the departure point.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Burgos",
+    "text": "If you can make only one stop, choose Burgos Cathedral and set aside about 1 hour 30 minutes. For all three, budget 2 hours 20 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the river near Santa María for an easy approach to the centre. For a food break in Burgos, look for fresh Burgos cheese with honey."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Jardoz",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "file": "eu-Burgos.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Burgos_city_view_facing_south_east.jpg",
+    "w": 960,
+    "h": 640,
+    "alt": "Burgos seen from above",
+    "caption": "Burgos seen from above",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Burgos Cathedral",
+      "https://whc.unesco.org/en/list/316/"
+    ],
+    [
+      "Burgos · background and bibliography",
+      "https://en.wikipedia.org/wiki/Burgos"
+    ],
+    [
+      "NASA POWER · monthly climate data for Burgos",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-3.707&latitude=42.35&format=JSON"
+    ],
+    [
+      "BIO · OurAirports",
+      "https://ourairports.com/airports/LEBB/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Burgos Cathedral",
+      "url": "https://whc.unesco.org/en/list/316/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Oviedo · A royal hall on Naranco",
+      "section": "next",
+      "url": "/hotels/europe/es/Oviedo.html"
+    },
+    {
+      "label": "Alcalá de Henares · A town laid out for students",
+      "section": "next",
+      "url": "/hotels/europe/es/Alcala%20de%20Henares.html"
+    },
+    {
+      "label": "Explore Oviedo",
+      "url": "/hotels/europe/es/Oviedo.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Burgos · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-3.707&latitude=42.35&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "BIO · airport reference",
+      "url": "https://ourairports.com/airports/LEBB/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        2.7,
+        64,
+        9.2
+      ],
+      [
+        "February",
+        3.2,
+        50,
+        10.3
+      ],
+      [
+        "March",
+        6.0,
+        59,
+        11.6
+      ],
+      [
+        "April",
+        8.7,
+        63,
+        13.1
+      ],
+      [
+        "May",
+        12.0,
+        55,
+        14.4
+      ],
+      [
+        "June",
+        16.4,
+        45,
+        15.1
+      ],
+      [
+        "July",
+        18.6,
+        25,
+        14.8
+      ],
+      [
+        "August",
+        18.7,
+        25,
+        13.7
+      ],
+      [
+        "September",
+        15.6,
+        35,
+        12.3
+      ],
+      [
+        "October",
+        11.5,
+        68,
+        10.8
+      ],
+      [
+        "November",
+        6.1,
+        78,
+        9.5
+      ],
+      [
+        "December",
+        3.1,
+        63,
+        8.9
+      ]
+    ],
+    "minutes": [
+      20,
+      90,
+      30
+    ],
+    "priority": 1,
+    "stops": [
+      [
+        "Arco de Santa María",
+        "Approach from the bridge to see the gate as a traveller would have done. Pick out the niches of civic figures before going underneath.",
+        "https://www.google.com/maps/search/?api=1&query=Arco%20de%20Santa%20Mar%C3%ADa%2C%20Burgos%2C%20Spain"
+      ],
+      [
+        "Burgos Cathedral",
+        "Reserve the main block for the cathedral. The star-like vault above the crossing and the chapel of the Constable offer two contrasting views upwards.",
+        "https://www.google.com/maps/search/?api=1&query=Burgos%20Cathedral%2C%20Burgos%2C%20Spain"
+      ],
+      [
+        "Church of San Nicolás de Bari",
+        "The church is a short but rising detour. If the altarpiece is unavailable, use the steps for a final view across the cathedral roofs.",
+        "https://www.google.com/maps/search/?api=1&query=Church%20of%20San%20Nicol%C3%A1s%20de%20Bari%2C%20Burgos%2C%20Spain"
+      ]
+    ]
+  }
+}

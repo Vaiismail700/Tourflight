@@ -1,0 +1,237 @@
+{
+  "city": "Český Krumlov",
+  "heading": "Český Krumlov",
+  "historyTitle": "A theatre above the Vltava",
+  "focus": "A theatre above the Vltava",
+  "seoTitle": "Český Krumlov travel guide · A theatre above the Vltava",
+  "summary": "Explore Český Krumlov from Svornosti Square to Castle courtyards. Plan your stops, meals and transfers.",
+  "history": [
+    "A river loop makes the castle reappear at unexpected angles. From one bridge it looks like a painted wall, from another a chain of buildings on separate levels."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "The Rosenberg family shaped the Renaissance residence. Later owners developed a courtly world that included a Baroque theatre where scenery and machinery survive. The settlement below had to fit workshops and homes into the bends of the Vltava.",
+      "more": [
+        "The Rosenberg rose appears repeatedly in the region. A five-petalled emblem on a doorway could associate a workshop, an estate or a public building with a powerful family. For a group with children, drawing one example is often a better introduction to patronage than learning the whole succession of owners.",
+        "Historic Centre of Český Krumlov first entered the World Heritage List in 1992."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Find a painted architectural detail that imitates depth. Compare the illusion with the way theatre scenery could make a shallow stage suggest a long street.",
+      "more": []
+    },
+    {
+      "title": "A river used twice",
+      "text": "Follow a lower public path for a second perspective on the Vltava. Where the river loops back, a building that towers above one bank seems almost level with another. The castle’s covered passage over the gorge makes an unusually clear demonstration of solving a steep crossing at height.",
+      "more": []
+    },
+    {
+      "title": "When to go to Český Krumlov",
+      "text": "For an outdoor visit to Český Krumlov, compare June (17.2°C, about 94 mm of precipitation and 15.9 hours of daylight) with August (18.7°C, about 92 mm of precipitation and 14.2 hours of daylight). The earlier trip gives you roughly 1.7 more hours of light for the last stop at Castle courtyards.",
+      "more": [
+        "July has the highest monthly mean near Český Krumlov at 19.2°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to -2.7°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "June averages about 94 mm of precipitation over the month, compared with 34 mm in February. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Český Krumlov",
+      "text": "Compare a through coach from Prague with a rail journey via České Budějovice. Ask which Český Krumlov stop is closest to the bridge serving your accommodation.",
+      "more": [
+        "Václav Havel Airport Prague (PRG) is one possible gateway, roughly 143 km from Český Krumlov in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Should we stay overnight if we have already seen the castle?",
+      "text": "An evening in the old streets gives time to follow the Vltava after many day visitors have departed. An early morning offers another chance to photograph the tower in different light. Choose a night here for those quieter walks rather than extra admissions.",
+      "more": []
+    },
+    {
+      "title": "Another destination to explore",
+      "text": "The Semmering route begins at Semmering railway station. Follow the guide “A railway that learned to climb”. The two centres are about 171 km apart as the crow flies. Price the onward leg as a separate journey, including the transfer between accommodation and the departure point.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Český Krumlov",
+    "text": "If you can make only one stop, choose Castle courtyards and set aside about 1 hour 10 minutes. For all three, budget 1 hour 55 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider Latrán for castle access or the edge of the centre for easier luggage drop-off. For a food break in Český Krumlov, look for a slice of South Bohemian fruit cake."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "DominikCK1999",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "file": "eu-Cesky_Krumlov.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Blick_auf_das_Stadtzentrum_von_Krumau_%282026%29.jpg",
+    "w": 960,
+    "h": 723,
+    "alt": "Looking towards the centre of Český Krumlov",
+    "caption": "Looking towards the centre of Český Krumlov",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Historic Centre of Český Krumlov",
+      "https://whc.unesco.org/en/list/617/"
+    ],
+    [
+      "Český Krumlov · background and bibliography",
+      "https://en.wikipedia.org/wiki/%C4%8Cesk%C3%BD_Krumlov"
+    ],
+    [
+      "NASA POWER · monthly climate data for Český Krumlov",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=14.315&latitude=48.811&format=JSON"
+    ],
+    [
+      "PRG · OurAirports",
+      "https://ourairports.com/airports/LKPR/"
+    ],
+    [
+      "Český Krumlov · local information",
+      "https://www.ckrumlov.cz/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Historic Centre of Český Krumlov",
+      "url": "https://whc.unesco.org/en/list/617/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Local information for Český Krumlov",
+      "url": "https://www.ckrumlov.cz/",
+      "section": "stay"
+    },
+    {
+      "label": "Semmering · A railway that learned to climb",
+      "section": "next",
+      "url": "/hotels/europe/at/Semmering.html"
+    },
+    {
+      "label": "Wrocław · An experiment in spanning space",
+      "section": "next",
+      "url": "/hotels/europe/pl/Wroclaw.html"
+    },
+    {
+      "label": "Explore Semmering",
+      "url": "/hotels/europe/at/Semmering.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Český Krumlov · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=14.315&latitude=48.811&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "PRG · airport reference",
+      "url": "https://ourairports.com/airports/LKPR/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        -2.7,
+        46,
+        8.5
+      ],
+      [
+        "February",
+        -1.4,
+        34,
+        9.9
+      ],
+      [
+        "March",
+        2.8,
+        46,
+        11.6
+      ],
+      [
+        "April",
+        8.3,
+        41,
+        13.4
+      ],
+      [
+        "May",
+        13.0,
+        81,
+        15.0
+      ],
+      [
+        "June",
+        17.2,
+        94,
+        15.9
+      ],
+      [
+        "July",
+        19.2,
+        94,
+        15.6
+      ],
+      [
+        "August",
+        18.7,
+        92,
+        14.2
+      ],
+      [
+        "September",
+        13.5,
+        61,
+        12.4
+      ],
+      [
+        "October",
+        8.3,
+        47,
+        10.5
+      ],
+      [
+        "November",
+        3.2,
+        39,
+        8.9
+      ],
+      [
+        "December",
+        -1.1,
+        39,
+        8.1
+      ]
+    ],
+    "minutes": [
+      30,
+      15,
+      70
+    ],
+    "priority": 2,
+    "stops": [
+      [
+        "Svornosti Square",
+        "Pick out the painted façades around the square. A short detour to the river will make the tight bend in the town plan easier to see.",
+        "https://www.google.com/maps/search/?api=1&query=Svornosti%20Square%2C%20%C4%8Cesk%C3%BD%20Krumlov%2C%20Czech%20Republic"
+      ],
+      [
+        "Lazebnický Bridge",
+        "Cross without stopping in the narrowest part. Regroup on the Latrán side and look back at the tower framed by the houses.",
+        "https://www.google.com/maps/search/?api=1&query=Lazebnick%C3%BD%20Bridge%2C%20%C4%8Cesk%C3%BD%20Krumlov%2C%20Czech%20Republic"
+      ],
+      [
+        "Castle courtyards",
+        "Choose the courtyards before deciding on a timed interior. The theatre can require a different reservation from the standard rooms.",
+        "https://www.google.com/maps/search/?api=1&query=Castle%20courtyards%2C%20%C4%8Cesk%C3%BD%20Krumlov%2C%20Czech%20Republic"
+      ]
+    ]
+  }
+}

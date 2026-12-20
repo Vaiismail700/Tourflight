@@ -1,0 +1,237 @@
+{
+  "city": "Amiens",
+  "heading": "Amiens",
+  "historyTitle": "A cathedral on the edge of water",
+  "focus": "A cathedral on the edge of water",
+  "seoTitle": "Amiens travel guide · A cathedral on the edge of water",
+  "summary": "Explore Amiens from Amiens Cathedral to Hortillonnages boat landing. Plan your stops, meals and transfers.",
+  "history": [
+    "The narrow channels of Saint-Leu explain why workshops grew close to a church of extraordinary height. Water, trade and skilled hands all mattered to medieval Amiens."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Work on the present cathedral began in 1220. The west portals offered a public sequence of carved stories, including scenes of seasonal labour. In the wet ground east of the centre, generations of gardeners cultivated plots divided by channels.",
+      "more": [
+        "The celebrated façade colours associated with Amiens recall evidence of pigment on medieval sculpture. Stone that looks almost monochrome today could have carried a much brighter surface. Ask about any scheduled projection separately and explain the distinction between a modern light display and a surviving original colour.",
+        "Amiens Cathedral first entered the World Heritage List in 1981."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Find a carved task associated with a month and compare it with the work needed to maintain a garden reached by boat. Confirm departures before walking to the landing.",
+      "more": []
+    },
+    {
+      "title": "A novelist’s view of Amiens",
+      "text": "The house of Jules Verne offers an interior alternative to a second trip on the water. The author lived in Amiens and took part in civic life. Pick a map or an object connected with travel and consider how far an imaginative journey can begin from a study at home.",
+      "more": []
+    },
+    {
+      "title": "When to go to Amiens",
+      "text": "For an outdoor visit to Amiens, compare June (15.8°C, about 59 mm of precipitation and 16.1 hours of daylight) with August (17.4°C, about 73 mm of precipitation and 14.3 hours of daylight). The earlier trip gives you roughly 1.8 more hours of light for the last stop at Hortillonnages boat landing.",
+      "more": [
+        "July has the highest monthly mean near Amiens at 17.7°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to 2.9°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "December averages about 78 mm of precipitation over the month, compared with 42 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Amiens",
+      "text": "A flight into Charles de Gaulle does not place you at Paris Gare du Nord. Compare a regional connection from the airport with the total journey via central Paris.",
+      "more": [
+        "Charles de Gaulle International Airport (CDG) is one possible gateway, roughly 100 km from Amiens in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "How can we see the gardens without getting into a small boat?",
+      "text": "Use a public path beside the waterways for a limited view and ask the operator about boarding arrangements before deciding. Some areas are best understood from the boat, but the canal edges already show the narrow relationship between water and cultivated ground.",
+      "more": []
+    },
+    {
+      "title": "Another destination to explore",
+      "text": "The Versailles route begins at Place d’Armes. Follow the guide “The court beyond the mirrors”. The two centres are about 122 km apart as the crow flies. Price the onward leg as a separate journey, including the transfer between accommodation and the departure point.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Amiens",
+    "text": "If you can make only one stop, choose Amiens Cathedral and set aside about 1 hour. For all three, budget 2 hours 40 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider Saint-Leu for waterside dining or the station district for a morning departure. For a food break in Amiens, look for ficelle picarde, a savoury crêpe often filled with ham and mushrooms."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Jean-Pol GRANDMONT",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "file": "eu-Amiens.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:0_Amiens_-_Place_du_Don_-_Cath%C3%A9drale_%281%29.JPG",
+    "w": 960,
+    "h": 640,
+    "alt": "Amiens Cathedral seen from Place du Don",
+    "caption": "Amiens Cathedral seen from Place du Don",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Amiens Cathedral",
+      "https://whc.unesco.org/en/list/162/"
+    ],
+    [
+      "Amiens · background and bibliography",
+      "https://en.wikipedia.org/wiki/Amiens"
+    ],
+    [
+      "NASA POWER · monthly climate data for Amiens",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=2.299&latitude=49.892&format=JSON"
+    ],
+    [
+      "CDG · OurAirports",
+      "https://ourairports.com/airports/LFPG/"
+    ],
+    [
+      "Amiens · local information",
+      "https://www.amiens.fr"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Amiens Cathedral",
+      "url": "https://whc.unesco.org/en/list/162/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Local information for Amiens",
+      "url": "https://www.amiens.fr",
+      "section": "stay"
+    },
+    {
+      "label": "Versailles · The court beyond the mirrors",
+      "section": "next",
+      "url": "/hotels/europe/fr/Versailles.html"
+    },
+    {
+      "label": "Tournai · Five towers above the Scheldt",
+      "section": "next",
+      "url": "/hotels/europe/be/Tournai.html"
+    },
+    {
+      "label": "Explore Versailles",
+      "url": "/hotels/europe/fr/Versailles.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Amiens · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=2.299&latitude=49.892&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "CDG · airport reference",
+      "url": "https://ourairports.com/airports/LFPG/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        2.9,
+        63,
+        8.3
+      ],
+      [
+        "February",
+        3.3,
+        56,
+        9.8
+      ],
+      [
+        "March",
+        6.0,
+        55,
+        11.5
+      ],
+      [
+        "April",
+        9.3,
+        42,
+        13.5
+      ],
+      [
+        "May",
+        12.7,
+        65,
+        15.2
+      ],
+      [
+        "June",
+        15.8,
+        59,
+        16.1
+      ],
+      [
+        "July",
+        17.7,
+        65,
+        15.7
+      ],
+      [
+        "August",
+        17.4,
+        73,
+        14.3
+      ],
+      [
+        "September",
+        14.5,
+        51,
+        12.4
+      ],
+      [
+        "October",
+        11.0,
+        67,
+        10.5
+      ],
+      [
+        "November",
+        6.7,
+        74,
+        8.8
+      ],
+      [
+        "December",
+        3.5,
+        78,
+        7.9
+      ]
+    ],
+    "minutes": [
+      60,
+      35,
+      65
+    ],
+    "priority": 0,
+    "stops": [
+      [
+        "Amiens Cathedral",
+        "Bring the group to the west front while the carvings are still legible in daylight. Choose one portal before entering the nave.",
+        "https://www.google.com/maps/search/?api=1&query=Amiens%20Cathedral%2C%20Amiens%2C%20France"
+      ],
+      [
+        "Quai Bélu",
+        "Follow a short section beside the Somme. A pause here gives a practical explanation of how workshops used water and access to boats.",
+        "https://www.google.com/maps/search/?api=1&query=Quai%20B%C3%A9lu%2C%20Amiens%2C%20France"
+      ],
+      [
+        "Hortillonnages boat landing",
+        "Only use public landings and authorised operators. If a trip is unavailable, follow a public canal path without entering the privately cultivated plots.",
+        "https://www.google.com/maps/search/?api=1&query=Hortillonnages%20boat%20landing%2C%20Amiens%2C%20France"
+      ]
+    ]
+  }
+}

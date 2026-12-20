@@ -1,0 +1,228 @@
+{
+  "city": "Turin",
+  "heading": "Turin",
+  "historyTitle": "Royal squares and long sight lines",
+  "focus": "Royal squares and long sight lines",
+  "seoTitle": "Turin travel guide · Royal squares and long sight lines",
+  "summary": "Explore Turin from Piazza San Carlo to Piazza Castello. Plan your stops, meals and transfers.",
+  "history": [
+    "Choose a point under an arcade and look towards the next square. Turin makes a particularly good walk for anyone interested in how a capital stages an arrival."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "The House of Savoy transferred its capital to Turin in the 1560s. Palaces, straight avenues and planned extensions displayed dynastic ambition. The royal residences outside the centre extended the same programme across hunting estates and country retreats.",
+      "more": [
+        "The Palazzo Madama incorporates much older defensive fabric behind its grand formal front. Move around the building to see the contrast with the towers. A single view from the main square gives only part of the history and makes an excellent test of architectural first impressions.",
+        "Residences of the Royal House of Savoy first entered the World Heritage List in 1997."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Compare the broad view from the centre of a square with the sheltered route under the arcade. Which would suit a parade and which would suit a winter shopping trip?",
+      "more": []
+    },
+    {
+      "title": "A royal escape to Venaria",
+      "text": "La Venaria Reale lies outside the compact central circuit. A second day here can pair the long gallery with the surrounding gardens and the settlement serving the palace. Notice how approaching along the town street prepares a visitor for a large ceremonial space.",
+      "more": []
+    },
+    {
+      "title": "When to go to Turin",
+      "text": "For an outdoor visit to Turin, compare June (19.4°C, about 76 mm of precipitation and 15.4 hours of daylight) with September (16.9°C, about 58 mm of precipitation and 12.3 hours of daylight). The earlier trip gives you roughly 3.1 more hours of light for the last stop at Piazza Castello.",
+      "more": [
+        "July has the highest monthly mean near Turin at 21.8°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to 1.2°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "November averages about 105 mm of precipitation over the month, compared with 37 mm in January. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Turin",
+      "text": "Check whether the airport connection arrives at Porta Susa or nearer Porta Nuova. The latter places you on the direct axis towards Piazza San Carlo.",
+      "more": [
+        "Turin Airport (TRN) is one possible gateway, roughly 14 km from Turin in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Is a second palace necessary for understanding Savoy Turin?",
+      "text": "The exterior circuit already establishes the way streets and residences work together. Choose a single interior for ceremonial rooms and materials. Add Venaria only if the group specifically wants to see how the family extended this programme into the countryside.",
+      "more": []
+    },
+    {
+      "title": "Another destination to explore",
+      "text": "The Milan route begins at Santa Maria delle Grazie Milan. Follow the guide “A painted meal inside a dining room”. The two centres are about 126 km apart as the crow flies. Price the onward leg as a separate journey, including the transfer between accommodation and the departure point.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Turin",
+    "text": "If you can make only one stop, choose Piazza Castello and set aside about 1 hour 5 minutes. For all three, budget 1 hour 55 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider near Porta Nuova for trains or the Quadrilatero for historic evening streets. For a food break in Turin, look for a bicerin of coffee, chocolate and milk cream."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file": "eu-Turin.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Torino_Piazza_Castello_11.jpg",
+    "w": 960,
+    "h": 483,
+    "alt": "Piazza Castello in Turin",
+    "caption": "Piazza Castello in Turin",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Residences of the Royal House of Savoy",
+      "https://whc.unesco.org/en/list/823/"
+    ],
+    [
+      "Turin · background and bibliography",
+      "https://en.wikipedia.org/wiki/Turin"
+    ],
+    [
+      "NASA POWER · monthly climate data for Turin",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=7.676&latitude=45.079&format=JSON"
+    ],
+    [
+      "TRN · OurAirports",
+      "https://ourairports.com/airports/LIMF/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Residences of the Royal House of Savoy",
+      "url": "https://whc.unesco.org/en/list/823/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Milan · A painted meal inside a dining room",
+      "section": "next",
+      "url": "/hotels/europe/it/Milan.html"
+    },
+    {
+      "label": "Nice · Winter visitors and a seaside promenade",
+      "section": "next",
+      "url": "/hotels/europe/fr/Nice.html"
+    },
+    {
+      "label": "Explore Milan",
+      "url": "/hotels/europe/it/Milan.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Turin · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=7.676&latitude=45.079&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "TRN · airport reference",
+      "url": "https://ourairports.com/airports/LIMF/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        1.2,
+        37,
+        8.9
+      ],
+      [
+        "February",
+        2.3,
+        43,
+        10.2
+      ],
+      [
+        "March",
+        6.3,
+        54,
+        11.6
+      ],
+      [
+        "April",
+        10.4,
+        76,
+        13.3
+      ],
+      [
+        "May",
+        14.6,
+        93,
+        14.6
+      ],
+      [
+        "June",
+        19.4,
+        76,
+        15.4
+      ],
+      [
+        "July",
+        21.8,
+        59,
+        15.1
+      ],
+      [
+        "August",
+        21.4,
+        59,
+        13.9
+      ],
+      [
+        "September",
+        16.9,
+        58,
+        12.3
+      ],
+      [
+        "October",
+        11.7,
+        66,
+        10.7
+      ],
+      [
+        "November",
+        6.1,
+        105,
+        9.3
+      ],
+      [
+        "December",
+        1.9,
+        52,
+        8.6
+      ]
+    ],
+    "minutes": [
+      25,
+      25,
+      65
+    ],
+    "priority": 2,
+    "stops": [
+      [
+        "Piazza San Carlo",
+        "Compare the twin church fronts at one end of the square. Look for small differences in proportion once the first impression of symmetry fades.",
+        "https://www.google.com/maps/search/?api=1&query=Piazza%20San%20Carlo%2C%20Turin%2C%20Italy"
+      ],
+      [
+        "Via Roma Turin",
+        "Follow the covered route. Parts of this avenue reflect major twentieth-century rebuilding, useful context for anyone assuming a single period throughout.",
+        "https://www.google.com/maps/search/?api=1&query=Via%20Roma%20Turin%2C%20Turin%2C%20Italy"
+      ],
+      [
+        "Piazza Castello",
+        "Choose one palace or museum after seeing the exterior of Palazzo Madama. The long approaches are best understood from outside.",
+        "https://www.google.com/maps/search/?api=1&query=Piazza%20Castello%2C%20Turin%2C%20Italy"
+      ]
+    ]
+  }
+}

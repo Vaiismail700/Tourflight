@@ -1,0 +1,228 @@
+{
+  "city": "St. Gallen",
+  "heading": "St. Gallen",
+  "historyTitle": "A working library in a Baroque hall",
+  "focus": "A working library in a Baroque hall",
+  "seoTitle": "St. Gallen travel guide · A working library in a Baroque hall",
+  "summary": "Explore St. Gallen from Abbey precinct to Gallusplatz. Plan your stops, meals and transfers.",
+  "history": [
+    "Let the shelves lead the visit. A curved gallery, carefully numbered volumes and a decorated ceiling raise a practical question about finding a particular text."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "The community associated with Gall grew into an influential medieval monastery. Manuscripts survived changes in learning and patronage. The ornate eighteenth-century library hall is centuries younger than many works it protects.",
+      "more": [
+        "The famous monastery plan is a drawing on parchment from the early Middle Ages. Its value lies partly in everyday details. Space for brewing, baking and caring for sick people appears alongside the church. The vaulted library room that protects this inheritance belongs to the much later Baroque rebuilding.",
+        "Abbey of St Gall first entered the World Heritage List in 1983."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Ask what a reader would need before opening a manuscript. Compare the labour of preparing a page with the later labour of cataloguing and conserving it.",
+      "more": []
+    },
+    {
+      "title": "A plan for an ideal community",
+      "text": "Ask whether the famous Plan of St Gall is on view or represented by a facsimile. Its separate spaces for guests, sick people, gardens and work demonstrate the complexity of a monastery. Treat it as an ideal scheme rather than an exact plan of the buildings outside.",
+      "more": []
+    },
+    {
+      "title": "When to go to St. Gallen",
+      "text": "For an outdoor visit to St. Gallen, compare June (16.6°C, about 156 mm of precipitation and 15.7 hours of daylight) with August (17.8°C, about 166 mm of precipitation and 14.1 hours of daylight). The earlier trip gives you roughly 1.6 more hours of light for the last stop at Gallusplatz.",
+      "more": [
+        "July has the highest monthly mean near St. Gallen at 18.2°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to -1.4°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "August averages about 166 mm of precipitation over the month, compared with 77 mm in February. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to St. Gallen",
+      "text": "Look up trains from Zürich Flughafen to St Gallen. At the main station take the old-town exit and use the twin towers as a guide to the abbey precinct.",
+      "more": [
+        "Zürich Airport (ZRH) is one possible gateway, roughly 62 km from St. Gallen in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Is the abbey visit useful without knowing Latin?",
+      "text": "A page layout tells its own story. Find the largest decorated initial, a change of ink and the space left in a margin. These can suggest where a section begins or a reader added information even if the words remain unfamiliar.",
+      "more": []
+    },
+    {
+      "title": "Another destination to explore",
+      "text": "The Bellinzona route begins at Piazza Collegiata. Follow the guide “Three castles and one narrow valley”. The two centres are about 139 km apart as the crow flies. Price the onward leg as a separate journey, including the transfer between accommodation and the departure point.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in St. Gallen",
+    "text": "If you can make only one stop, choose Abbey Library of St Gall and set aside about 1 hour 5 minutes. For all three, budget 2 hours on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the old town for the abbey or the station area for rail excursions. For a food break in St. Gallen, look for a St Gallen bratwurst with a bread roll."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Petar Marjanovic",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "file": "eu-St_Gallen.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:StiftskircheSt.Gallen.jpg",
+    "w": 500,
+    "h": 667,
+    "alt": "The abbey church of St Gallen",
+    "caption": "The abbey church of St Gallen",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Abbey of St Gall",
+      "https://whc.unesco.org/en/list/268/"
+    ],
+    [
+      "St. Gallen · background and bibliography",
+      "https://en.wikipedia.org/wiki/St._Gallen"
+    ],
+    [
+      "NASA POWER · monthly climate data for St. Gallen",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=9.371&latitude=47.424&format=JSON"
+    ],
+    [
+      "ZRH · OurAirports",
+      "https://ourairports.com/airports/LSZH/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Abbey of St Gall",
+      "url": "https://whc.unesco.org/en/list/268/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Bellinzona · Three castles and one narrow valley",
+      "section": "next",
+      "url": "/hotels/europe/ch/Bellinzona.html"
+    },
+    {
+      "label": "Bern · Arcades on a bend in the Aare",
+      "section": "next",
+      "url": "/hotels/europe/ch/Bern.html"
+    },
+    {
+      "label": "Explore Bellinzona",
+      "url": "/hotels/europe/ch/Bellinzona.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "St. Gallen · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=9.371&latitude=47.424&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "ZRH · airport reference",
+      "url": "https://ourairports.com/airports/LSZH/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        -1.4,
+        99,
+        8.7
+      ],
+      [
+        "February",
+        -0.7,
+        77,
+        10.0
+      ],
+      [
+        "March",
+        3.6,
+        95,
+        11.6
+      ],
+      [
+        "April",
+        8.3,
+        92,
+        13.4
+      ],
+      [
+        "May",
+        12.4,
+        147,
+        14.9
+      ],
+      [
+        "June",
+        16.6,
+        156,
+        15.7
+      ],
+      [
+        "July",
+        18.2,
+        157,
+        15.4
+      ],
+      [
+        "August",
+        17.8,
+        166,
+        14.1
+      ],
+      [
+        "September",
+        13.6,
+        116,
+        12.3
+      ],
+      [
+        "October",
+        9.5,
+        101,
+        10.6
+      ],
+      [
+        "November",
+        3.9,
+        88,
+        9.1
+      ],
+      [
+        "December",
+        -0.4,
+        104,
+        8.3
+      ]
+    ],
+    "minutes": [
+      30,
+      65,
+      25
+    ],
+    "priority": 1,
+    "stops": [
+      [
+        "Abbey precinct",
+        "Begin outside between the cathedral and the monastic buildings. Decide which part of the precinct will serve as the meeting point after the library.",
+        "https://www.google.com/maps/search/?api=1&query=Abbey%20precinct%2C%20St.%20Gallen%2C%20Switzerland"
+      ],
+      [
+        "Abbey Library of St Gall",
+        "Check bag and footwear rules before entry. The book spines are part of the room, but fragile works on display can change with exhibitions.",
+        "https://www.google.com/maps/search/?api=1&query=Abbey%20Library%20of%20St%20Gall%2C%20St.%20Gallen%2C%20Switzerland"
+      ],
+      [
+        "Gallusplatz",
+        "Take a quiet break beside the old façades. Compare a domestic projecting window with the large formal windows lighting the library.",
+        "https://www.google.com/maps/search/?api=1&query=Gallusplatz%2C%20St.%20Gallen%2C%20Switzerland"
+      ]
+    ]
+  }
+}

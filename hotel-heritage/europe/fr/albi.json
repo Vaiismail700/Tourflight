@@ -1,0 +1,228 @@
+{
+  "city": "Albi",
+  "heading": "Albi",
+  "historyTitle": "Brick authority above the Tarn",
+  "focus": "Brick authority above the Tarn",
+  "seoTitle": "Albi travel guide · Brick authority above the Tarn",
+  "summary": "Explore Albi from Pont Vieux to Sainte-Cécile Cathedral. Plan your stops, meals and transfers.",
+  "history": [
+    "From the riverbank, the cathedral and the bishop’s palace seem to form one formidable mass. Inside Sainte-Cécile, painted vaults overturn the first impression of austerity."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "After the conflicts over Cathar belief in the south of France, bishops asserted their authority through monumental building. Local brick gave the ensemble a unity visible from the medieval bridge. The palace now houses works by Albi-born Henri de Toulouse-Lautrec.",
+      "more": [
+        "The reddish clay of the Tarn country made brick a practical choice for both ordinary and powerful patrons. A small repeated unit can turn a vertical curve or form a massive buttress. Look for the cylindrical supports that rise along the outside of the cathedral.",
+        "Episcopal City of Albi first entered the World Heritage List in 2010."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Ask how the same building can look defensive outside and intricate within. Use a single painted panel to give the group a manageable scale after the skyline.",
+      "more": []
+    },
+    {
+      "title": "A bridge that earned money",
+      "text": "Revisit the Pont Vieux with the idea of tolls in mind. A permanent crossing concentrated travellers, animals and merchandise in a place where payment could be collected. The changing use of space along the Tarn offers another explanation for the prosperity visible in the bishop’s quarter.",
+      "more": []
+    },
+    {
+      "title": "When to go to Albi",
+      "text": "For an outdoor visit to Albi, compare June (19.7°C, about 55 mm of precipitation and 15.3 hours of daylight) with September (18.2°C, about 46 mm of precipitation and 12.3 hours of daylight). The earlier trip gives you roughly 3.0 more hours of light for the last stop at Sainte-Cécile Cathedral.",
+      "more": [
+        "July has the highest monthly mean near Albi at 22.1°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 4.2°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "May averages about 73 mm of precipitation over the month, compared with 42 mm in July. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Albi",
+      "text": "Toulouse Matabiau is a useful rail starting point after the airport transfer. Compare Albi-Ville with Madeleine on the north side of the river.",
+      "more": [
+        "Toulouse-Blagnac Airport (TLS) is one possible gateway, roughly 71 km from Albi in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Is it worth crossing the Tarn for a short visit?",
+      "text": "The silhouette is the strongest reason to cross. If access to the far bank would make you miss the cathedral interior, use a nearer public river viewpoint and save the crossing. Allow for any bridge diversions before separating a group.",
+      "more": []
+    },
+    {
+      "title": "Another destination to explore",
+      "text": "The Nîmes route begins at Maison Carrée. Follow the guide “Roman power at street level”. The two centres are about 178 km apart as the crow flies. Price the onward leg as a separate journey, including the transfer between accommodation and the departure point.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Albi",
+    "text": "If you can make only one stop, choose Sainte-Cécile Cathedral and set aside about 50 minutes. For all three, budget 2 hours 30 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider near the covered market for the cathedral and museum on foot. For a food break in Albi, look for a crisp croquant aux amandes from the Albi area."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file": "eu-Albi.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Town_hall_of_Albi_01.jpg",
+    "w": 330,
+    "h": 664,
+    "alt": "The town hall in Albi",
+    "caption": "The town hall in Albi",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Episcopal City of Albi",
+      "https://whc.unesco.org/en/list/1337/"
+    ],
+    [
+      "Albi · background and bibliography",
+      "https://en.wikipedia.org/wiki/Albi"
+    ],
+    [
+      "NASA POWER · monthly climate data for Albi",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=2.146&latitude=43.929&format=JSON"
+    ],
+    [
+      "TLS · OurAirports",
+      "https://ourairports.com/airports/LFBO/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Episcopal City of Albi",
+      "url": "https://whc.unesco.org/en/list/1337/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Nîmes · Roman power at street level",
+      "section": "next",
+      "url": "/hotels/europe/fr/Nimes.html"
+    },
+    {
+      "label": "Orange · A Roman stage with its wall intact",
+      "section": "next",
+      "url": "/hotels/europe/fr/Orange.html"
+    },
+    {
+      "label": "Explore Nîmes",
+      "url": "/hotels/europe/fr/Nimes.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Albi · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=2.146&latitude=43.929&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "TLS · airport reference",
+      "url": "https://ourairports.com/airports/LFBO/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        4.2,
+        66,
+        9.1
+      ],
+      [
+        "February",
+        4.7,
+        46,
+        10.2
+      ],
+      [
+        "March",
+        8.2,
+        59,
+        11.6
+      ],
+      [
+        "April",
+        11.4,
+        68,
+        13.2
+      ],
+      [
+        "May",
+        15.0,
+        73,
+        14.5
+      ],
+      [
+        "June",
+        19.7,
+        55,
+        15.3
+      ],
+      [
+        "July",
+        22.1,
+        42,
+        15.0
+      ],
+      [
+        "August",
+        22.1,
+        47,
+        13.8
+      ],
+      [
+        "September",
+        18.2,
+        46,
+        12.3
+      ],
+      [
+        "October",
+        14.1,
+        60,
+        10.8
+      ],
+      [
+        "November",
+        8.2,
+        68,
+        9.4
+      ],
+      [
+        "December",
+        4.8,
+        62,
+        8.7
+      ]
+    ],
+    "minutes": [
+      25,
+      75,
+      50
+    ],
+    "priority": 2,
+    "stops": [
+      [
+        "Pont Vieux",
+        "Stop on the bank for a long view across the Tarn. Verify the crossing in use before bringing a party towards the historic bridge.",
+        "https://www.google.com/maps/search/?api=1&query=Pont%20Vieux%2C%20Albi%2C%20France"
+      ],
+      [
+        "Palais de la Berbie",
+        "Use the garden outlook where open, then choose a Toulouse-Lautrec poster to compare with the mass of brick outside.",
+        "https://www.google.com/maps/search/?api=1&query=Palais%20de%20la%20Berbie%2C%20Albi%2C%20France"
+      ],
+      [
+        "Sainte-Cécile Cathedral",
+        "Enter quietly and let the colours register before seeking the Last Judgement. Some areas may have different admission conditions from the nave.",
+        "https://www.google.com/maps/search/?api=1&query=Sainte-C%C3%A9cile%20Cathedral%2C%20Albi%2C%20France"
+      ]
+    ]
+  }
+}

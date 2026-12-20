@@ -1,0 +1,237 @@
+{
+  "city": "Rotterdam",
+  "heading": "Rotterdam",
+  "historyTitle": "A factory that put work on display",
+  "focus": "A factory that put work on display",
+  "seoTitle": "Rotterdam travel guide · A factory that put work on display",
+  "summary": "Explore Rotterdam from Rotterdam Centraal to Delfshaven. Plan your stops, meals and transfers.",
+  "history": [
+    "At Van Nelle the glass walls make the structure unusually easy to read from outside. Follow a diagonal bridge with your eyes and imagine a package moving between floors."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "In the interwar years the factory processed coffee, tea and tobacco. Daylight, steel and reinforced concrete helped organise industrial production. The building also connects Rotterdam’s design history to the colonial systems through which raw materials reached its port.",
+      "more": [
+        "The factory’s bridges once linked buildings involved in successive stages of production. Their sloping profiles make an abstract flow diagram visible at full scale. Ask whether people and materials always needed the same route, then examine where the bridges arrive on each floor.",
+        "Van Nellefabriek first entered the World Heritage List in 2014."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "This is a transit itinerary. Check authorised tour access before travelling to the factory. Ask where the raw product entered and which parts of its wider journey remain invisible here.",
+      "more": []
+    },
+    {
+      "title": "A rebuilt shopping street",
+      "text": "Lijnbaan opened in the postwar city as a pedestrian shopping area. Watch how deliveries and shoppers use different sides of the blocks. This gives a useful companion to the factory visit, where separating movement by function was also part of the design problem.",
+      "more": []
+    },
+    {
+      "title": "When to go to Rotterdam",
+      "text": "For an outdoor visit to Rotterdam, compare June (15.8°C, about 62 mm of precipitation and 16.4 hours of daylight) with September (15.8°C, about 70 mm of precipitation and 12.4 hours of daylight). The earlier trip gives you roughly 4.0 more hours of light for the last stop at Delfshaven.",
+      "more": [
+        "August has the highest monthly mean near Rotterdam at 18.3°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to 3.8°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "August averages about 87 mm of precipitation over the month, compared with 38 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Rotterdam",
+      "text": "Rotterdam The Hague Airport and Amsterdam Schiphol both merit comparison. Check the onward transfer to Centraal and make a separate booking for a factory outing.",
+      "more": [
+        "Rotterdam The Hague Airport (RTM) is one possible gateway, roughly 5 km from Rotterdam in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Is a trip out to Van Nelle worthwhile without a tour?",
+      "text": "For a study of industrial design, an authorised exterior view may still justify the journey. With limited time and no confirmed access, stay near the central station and Lijnbaan for the reconstruction story, then visit the old harbour district.",
+      "more": []
+    },
+    {
+      "title": "Where to go next from Rotterdam",
+      "text": "The Utrecht route begins at Oudegracht Utrecht. Follow the guide “A house whose rooms could change”. The two centres are about 48 km apart as the crow flies. Allow for the actual road or rail journey before deciding whether to return to Rotterdam for the night.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Rotterdam",
+    "text": "If you can make only one stop, choose Van Nelle Factory and set aside about 1 hour 15 minutes. For all three, budget 2 hours 30 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the central station area for transfers or Delfshaven for a canal evening. For a food break in Rotterdam, look for a warm stroopwafel or a Surinamese roti lunch."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Rob Oo",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "file": "eu-Rotterdam.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:A_view_of_Rotterdam%2C_taken_from_the_roof_of_the_Maassilo%2C_Rotterdam%2C_The_Netherlands.jpg",
+    "w": 960,
+    "h": 640,
+    "alt": "Rotterdam from the roof of the Maassilo",
+    "caption": "Rotterdam from the roof of the Maassilo",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Van Nellefabriek",
+      "https://whc.unesco.org/en/list/1441/"
+    ],
+    [
+      "Rotterdam · background and bibliography",
+      "https://en.wikipedia.org/wiki/Rotterdam"
+    ],
+    [
+      "NASA POWER · monthly climate data for Rotterdam",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=4.48&latitude=51.92&format=JSON"
+    ],
+    [
+      "RTM · OurAirports",
+      "https://ourairports.com/airports/EHRD/"
+    ],
+    [
+      "Rotterdam · local information",
+      "https://www.rotterdam.nl/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Van Nellefabriek",
+      "url": "https://whc.unesco.org/en/list/1441/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Local information for Rotterdam",
+      "url": "https://www.rotterdam.nl/",
+      "section": "stay"
+    },
+    {
+      "label": "Utrecht · A house whose rooms could change",
+      "section": "next",
+      "url": "/hotels/europe/nl/Utrecht.html"
+    },
+    {
+      "label": "Antwerp · A printer’s city on the Scheldt",
+      "section": "next",
+      "url": "/hotels/europe/be/Antwerp.html"
+    },
+    {
+      "label": "Explore Utrecht",
+      "url": "/hotels/europe/nl/Utrecht.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Rotterdam · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=4.48&latitude=51.92&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "RTM · airport reference",
+      "url": "https://ourairports.com/airports/EHRD/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        3.8,
+        77,
+        8.0
+      ],
+      [
+        "February",
+        3.9,
+        65,
+        9.6
+      ],
+      [
+        "March",
+        5.8,
+        55,
+        11.5
+      ],
+      [
+        "April",
+        9.2,
+        38,
+        13.6
+      ],
+      [
+        "May",
+        12.7,
+        56,
+        15.4
+      ],
+      [
+        "June",
+        15.8,
+        62,
+        16.4
+      ],
+      [
+        "July",
+        18.1,
+        78,
+        16.0
+      ],
+      [
+        "August",
+        18.3,
+        87,
+        14.4
+      ],
+      [
+        "September",
+        15.8,
+        70,
+        12.4
+      ],
+      [
+        "October",
+        12.1,
+        79,
+        10.4
+      ],
+      [
+        "November",
+        8.1,
+        81,
+        8.5
+      ],
+      [
+        "December",
+        5.0,
+        85,
+        7.6
+      ]
+    ],
+    "minutes": [
+      25,
+      75,
+      50
+    ],
+    "priority": 1,
+    "stops": [
+      [
+        "Rotterdam Centraal",
+        "Stand on the public square for the angled station roof. Notice the direction of the pedestrian route towards the rebuilt city centre.",
+        "https://www.google.com/maps/search/?api=1&query=Rotterdam%20Centraal%2C%20Rotterdam%2C%20Netherlands"
+      ],
+      [
+        "Van Nelle Factory",
+        "The factory lies outside the central walk. Arrange a confirmed visit or choose a legal public viewpoint and leave occupied offices undisturbed.",
+        "https://www.google.com/maps/search/?api=1&query=Van%20Nelle%20Factory%2C%20Rotterdam%2C%20Netherlands"
+      ],
+      [
+        "Delfshaven",
+        "Return towards the older harbour streets. Compare the width of a historic waterside workshop with the factory’s extended glazing.",
+        "https://www.google.com/maps/search/?api=1&query=Delfshaven%2C%20Rotterdam%2C%20Netherlands"
+      ]
+    ]
+  }
+}

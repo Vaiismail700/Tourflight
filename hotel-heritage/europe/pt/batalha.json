@@ -1,0 +1,237 @@
+{
+  "city": "Batalha",
+  "heading": "Batalha",
+  "historyTitle": "A royal promise left open to the sky",
+  "focus": "A royal promise left open to the sky",
+  "seoTitle": "Batalha travel guide · A royal promise left open to the sky",
+  "summary": "Explore Batalha from Batalha Monastery west portal to Unfinished Chapels Batalha. Plan your stops, meals and transfers.",
+  "history": [
+    "The most memorable room at Batalha has no roof. Stand below the carved doorway of the Unfinished Chapels and let the open sky supply the final part of the design."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "João I founded the monastery after victory at Aljubarrota in 1385. Successive royal patrons employed different workshops over generations. The Founder’s Chapel and the later unfinished mausoleum reveal changing plans for dynastic remembrance.",
+      "more": [
+        "The monastery’s formal name, Santa Maria da Vitória, makes the association with victory explicit. Its construction continued long beyond the reign that began it. Look for the shift from pointed Gothic forms towards the more intricate ornament associated with the Manueline period.",
+        "Monastery of Batalha first entered the World Heritage List in 1983."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Check the separate approach to the unfinished section. Compare the joint tomb of João and Philippa with the scale of the later project. What does a ruler gain from a family burial place?",
+      "more": []
+    },
+    {
+      "title": "The landscape of a battle",
+      "text": "The interpretation centre at nearby Aljubarrota provides a different introduction to the monastery’s foundation. Begin with the terrain and the positions of opposing forces. The victory celebrated at Batalha had real costs for the participants. Give the battlefield its own journey and check the correct meeting address.",
+      "more": []
+    },
+    {
+      "title": "When to go to Batalha",
+      "text": "For an outdoor visit to Batalha, compare May (17.1°C, about 42 mm of precipitation and 14.2 hours of daylight) with September (20.5°C, about 32 mm of precipitation and 12.3 hours of daylight). The earlier trip gives you roughly 1.9 more hours of light for the last stop at Unfinished Chapels Batalha.",
+      "more": [
+        "August has the highest monthly mean near Batalha at 21.9°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to 9.4°C. Check evening conditions before deciding how far to walk back after dinner.",
+        "November averages about 100 mm of precipitation over the month, compared with 6 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Batalha",
+      "text": "Long-distance coaches and regional services through Leiria are worth comparing. Verify the Batalha stop before committing to a timed monastery visit.",
+      "more": [
+        "Lisbon Humberto Delgado Airport (LIS) is one possible gateway, roughly 101 km from Batalha in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "How does rain affect the Unfinished Chapels visit?",
+      "text": "The lack of a roof is central to the experience and can make the paving wet. Spend the longer indoor interval in the Founder’s Chapel, then use an authorised sheltered position for a short view of the unfinished work where possible.",
+      "more": []
+    },
+    {
+      "title": "Where to go next from Batalha",
+      "text": "The Alcobaça route begins at Alcobaça Monastery church. Follow the guide “Stone, silence and two royal tombs”. The two centres are about 18 km apart as the crow flies. Allow for the actual road or rail journey before deciding whether to return to Batalha for the night.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Batalha",
+    "text": "If you can make only one stop, choose Unfinished Chapels Batalha and set aside about 30 minutes. For all three, budget 1 hour 40 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the monastery square for early light or Leiria as a regional transport base. For a food break in Batalha, look for a small pastry made with egg yolks and almonds."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Kent Wang",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "file": "eu-Batalha.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Est%C3%A1tua_Equestre_de_D._Nuno_%C3%81lvares_Pereira_083.jpg",
+    "w": 960,
+    "h": 720,
+    "alt": "The equestrian statue of Nuno Álvares Pereira at Batalha",
+    "caption": "The equestrian statue of Nuno Álvares Pereira at Batalha",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Monastery of Batalha",
+      "https://whc.unesco.org/en/list/264/"
+    ],
+    [
+      "Batalha · background and bibliography",
+      "https://en.wikipedia.org/wiki/Batalha%2C_Portugal"
+    ],
+    [
+      "NASA POWER · monthly climate data for Batalha",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-8.824&latitude=39.658&format=JSON"
+    ],
+    [
+      "LIS · OurAirports",
+      "https://ourairports.com/airports/LPPT/"
+    ],
+    [
+      "Batalha · local information",
+      "https://www.cm-batalha.pt/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Monastery of Batalha",
+      "url": "https://whc.unesco.org/en/list/264/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Local information for Batalha",
+      "url": "https://www.cm-batalha.pt/",
+      "section": "stay"
+    },
+    {
+      "label": "Alcobaça · Stone, silence and two royal tombs",
+      "section": "next",
+      "url": "/hotels/europe/pt/Alcobaca.html"
+    },
+    {
+      "label": "Évora · Roman columns and a university town",
+      "section": "next",
+      "url": "/hotels/europe/pt/%C3%89vora.html"
+    },
+    {
+      "label": "Explore Alcobaça",
+      "url": "/hotels/europe/pt/Alcobaca.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Batalha · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-8.824&latitude=39.658&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "LIS · airport reference",
+      "url": "https://ourairports.com/airports/LPPT/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        9.4,
+        84,
+        9.5
+      ],
+      [
+        "February",
+        10.0,
+        62,
+        10.5
+      ],
+      [
+        "March",
+        12.2,
+        71,
+        11.7
+      ],
+      [
+        "April",
+        14.3,
+        64,
+        13.0
+      ],
+      [
+        "May",
+        17.1,
+        42,
+        14.2
+      ],
+      [
+        "June",
+        20.0,
+        18,
+        14.8
+      ],
+      [
+        "July",
+        21.5,
+        6,
+        14.5
+      ],
+      [
+        "August",
+        21.9,
+        10,
+        13.6
+      ],
+      [
+        "September",
+        20.5,
+        32,
+        12.3
+      ],
+      [
+        "October",
+        17.2,
+        94,
+        10.9
+      ],
+      [
+        "November",
+        12.4,
+        100,
+        9.8
+      ],
+      [
+        "December",
+        9.8,
+        76,
+        9.2
+      ]
+    ],
+    "minutes": [
+      35,
+      35,
+      30
+    ],
+    "priority": 2,
+    "stops": [
+      [
+        "Batalha Monastery west portal",
+        "Read the doorway from the outside in. Identify the outer figures first, then watch the scale change under the high vault.",
+        "https://www.google.com/maps/search/?api=1&query=Batalha%20Monastery%20west%20portal%2C%20Batalha%2C%20Portugal"
+      ],
+      [
+        "Founder’s Chapel Batalha",
+        "Observe the joined hands of the royal couple. Compare the central tomb with the burial spaces set into the surrounding walls.",
+        "https://www.google.com/maps/search/?api=1&query=Founder%E2%80%99s%20Chapel%20Batalha%2C%20Batalha%2C%20Portugal"
+      ],
+      [
+        "Unfinished Chapels Batalha",
+        "Approach through the signed entrance for the chapels. The richly cut stone portal repays a close look even if rain restricts the open-air portion.",
+        "https://www.google.com/maps/search/?api=1&query=Unfinished%20Chapels%20Batalha%2C%20Batalha%2C%20Portugal"
+      ]
+    ]
+  }
+}

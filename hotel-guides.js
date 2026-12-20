@@ -179,20 +179,164 @@ function load(dir) {
       groups.get(code).set(name,id);
     });
     const byCountryName = (a,b) => compare(countries[a],countries[b]);
+    // Sort once so the A–Z pages and neighbour links use the same order.
+    const alphabetical = new Map();
+    for (const [code, group] of groups) {
+      const ordered=[...group.keys()].sort(compare);
+      alphabetical.set(code,{ordered,positions:new Map(ordered.map((name,i)=>[name,i]))});
+    }
     const guides = await readGuides(groups);
     const featured = [...guides.values()].sort((a,b)=>compare(a.city,b.city));
     const localized = await readLocalizations(featured);
-    return {countries, groups, byCountryName, guides, featured, localized};
+    return {countries, groups, byCountryName, guides, featured, localized, alphabetical};
   }).catch(error=>{directory=null;throw error});
   return directory;
 }
 
-function pagination(url, number, total) {
-  if (total <= 1) return '';
+function pagination(url, number, total, ordered) {
+  if(total<=1)return '';
+  const ranges=[];
+  for(let page=1;page<=total;page++){
+    const start=(page-1)*pageSize;
+    const first=ordered?.[start],last=ordered?.[Math.min(ordered.length,start+pageSize)-1];
+    const label=ordered ? first+(first!==last?' – '+last:'') : 'Page '+page;
+    ranges.push(page===number?'<span aria-current="page">'+escape(label)+'</span>':link(paged(url,page),label));
+  }
   return '<nav class="pagination" aria-label="Directory pages">'+
     (number>1?link(paged(url,number-1),'Previous page'):'')+
     '<span>Page '+number+' of '+total+'</span>'+
-    (number<total?link(paged(url,number+1),'Next page'):'')+'</nav>';
+    (number<total?link(paged(url,number+1),'Next page'):'')+
+    '<details class="tf-pages"><summary>'+(ordered?'Find a destination by name':'Go to a page')+'</summary><div>'+ranges.join('')+'</div></details></nav>';
+}
+
+const topicTitles=new Map(Object.entries({
+  "/hotels/lang/bn/london/": "লন্ডন ভ্রমণ · স্যাভয়, ক্ল্যারিজেস ও মেফেয়ার",
+  "/hotels/lang/ru/makhachkala/": "Махачкала · Музей Дагестана, побережье и отели",
+  "/hotels/lang/fr/paris/": "Paris · Seine, Notre-Dame, Quartier latin et hôtels",
+  "/hotels/lang/es/buenos-aires/": "Buenos Aires · Recoleta, avenida Alvear y hoteles",
+  "/hotels/north-america/ca/Prince%20Edward%20Island%20National%20Park%2C%20Prince%20Edward%20Island.html": "Hotels near Prince Edward Island National Park, Canada",
+  "/hotels/europe/at/Schwarzenberg%20im%20B%C3%B6hmerwald%20(in%20the%20Bohemian%20nForest).html": "Hotels in Schwarzenberg im Böhmerwald, Austria",
+  "/hotels/europe/fr/Saint-Bonnet-en-Champsaur%2C%20Provence-Alpes-C%C3%B4te%20d%27Azur.html": "Hotels in Saint-Bonnet-en-Champsaur, France",
+  "/hotels/europe/ru/Poselok%20Turisticheskogo%20pansionata%20%22Klyazminskoe%20vodohranilische%22.html": "Klyazminskoe Vodokhranilishche · Places to stay, Russia"
+,
+  "/hotels/history/ahsan-manzil/": "Ahsan Manzil in Dhaka · Palace and Museum",
+  "/hotels/history/dubai-creek/": "Dubai Creek Walk · Al Fahidi, Al Shindagha and Deira",
+  "/hotels/history/chandgazi-mosque/": "Chandgazi Bhuiyan Mosque · History and Architecture",
+  "/hotels/history/savoy-strand/": "The Savoy, London · Richard D’Oyly Carte and the Strand",
+  "/hotels/history/stralsund-old-market-brickwork/": "Stralsund’s Old Market · A Guide to Brick Architecture",
+  "/hotels/history/wismar-wasserkunst-market/": "Wismar’s Wasserkunst and the Old Market",
+  "/hotels/history/wismar-furstenhof-swedish-tribunal/": "Wismar’s Fürstenhof · From Palace to Tribunal",
+  "/hotels/history/wittenberg-melanchthon-house/": "Melanchthon House and University Life in Wittenberg",
+  "/hotels/history/wittenberg-castle-and-town-churches/": "Wittenberg’s Two Reformation Churches",
+  "/hotels/history/naumburg-market-and-town-gate/": "Naumburg · Market Square and the Marientor",
+  "/hotels/history/potsdam-cecilienhof/": "Cecilienhof and the Potsdam Conference",
+  "/hotels/history/hildesheim-bernward-bronzes/": "Hildesheim · Bernward’s Bronze Doors and Column",
+  "/hotels/history/hildesheim-market-reconstruction/": "Rebuilding Hildesheim’s Butchers’ Guildhall",
+  "/hotels/history/schwerin-alter-garten/": "Schwerin · The Alter Garten and the Ducal Court",
+  "/hotels/history/dresden-frauenkirche-reconstruction/": "Dresden · Rebuilding the Frauenkirche",
+  "/hotels/history/dresden-zwinger-collections/": "Dresden · A Guide to the Zwinger Collections",
+  "/hotels/history/bayreuth-opera-auditorium/": "Inside Bayreuth’s Margravial Opera House",
+  "/hotels/history/bayreuth-hermitage-walk/": "A Walk Through the Hermitage in Bayreuth",
+  "/hotels/history/wurzburg-residence-fire/": "Fire and Restoration at the Würzburg Residence",
+  "/hotels/history/maulbronn-water-landscape/": "Maulbronn · How Water Shaped the Monastery",
+  "/hotels/history/bad-ems-kesselbrunnen/": "Bad Ems · A Visit to the Kesselbrunnen",
+  "/hotels/history/bad-ems-imperial-wing/": "Bad Ems · The Imperial Wing",
+  "/hotels/history/bad-kissingen-wandelhalle/": "Bad Kissingen · Inside the Wandelhalle",
+  "/hotels/history/baden-baden-trinkhalle/": "Baden-Baden · A Walk Through the Trinkhalle",
+  "/hotels/history/baden-baden-conversation-house/": "Baden-Baden · The Story of the Conversation House",
+  "/hotels/history/montecatini-tettuccio/": "Montecatini Terme · The Tettuccio Spa",
+  "/hotels/history/montecatini-alto-funicular/": "Riding the Montecatini Alto Funicular",
+  "/hotels/history/karlovy-vary-mill-and-market/": "Karlovy Vary · Mill and Market Colonnades",
+  "/hotels/history/karlovy-vary-park-colonnade/": "Karlovy Vary · A Walk Along the Park Colonnade",
+  "/hotels/history/marianske-lazne-cross-spring/": "Mariánské Lázně · The Cross Spring",
+  "/hotels/history/frantiskovy-lazne-spa-parks/": "The Spa Parks of Františkovy Lázně",
+  "/hotels/history/baden-bei-wien-kurpark/": "Baden bei Wien · A Walk in the Kurpark",
+  "/hotels/history/baden-bei-wien-museum-route/": "Baden bei Wien · A Museum Walk",
+  "/hotels/history/trebic-st-procopius/": "Třebíč · St Procopius Basilica",
+  "/hotels/history/litomysl-courtyard-arcades/": "Litomyšl Castle · Courtyard Arcades",
+  "/hotels/history/lednice-and-valtice-estate/": "The Lednice and Valtice Estate",
+  "/hotels/history/hallstatt-salt-and-lake/": "Hallstatt · Salt, Settlement and the Lake",
+  "/hotels/history/hallstatt-iron-age-cemetery/": "Hallstatt · The Iron Age Cemetery",
+  "/hotels/history/steyr-stadtplatz-bummerlhaus/": "Steyr · The Bummerlhaus on Stadtplatz",
+  "/hotels/history/krems-stein-and-art-mile/": "Krems · From Stein to the Art Mile",
+  "/hotels/history/krems-wachau-vineyards/": "Krems and the Vineyards of the Wachau",
+  "/hotels/history/bratislava-coronation-streets/": "Bratislava · The Coronation Route",
+  "/hotels/history/bratislava-castle-rebuilding/": "How Bratislava Castle Was Rebuilt",
+  "/hotels/history/banska-stiavnica-old-new-castle/": "Banská Štiavnica · The Old and New Castles",
+  "/hotels/history/trnava-university-quarter/": "Trnava · The University Quarter",
+  "/hotels/history/eger-castle-two-sieges/": "Eger Castle · A Tale of Two Sieges",
+  "/hotels/history/szeged-votive-church-1879-1913/": "Szeged · The Flood and the Votive Church",
+  "/hotels/history/debrecen-reformed-college-library/": "Debrecen · The Reformed College Library",
+  "/hotels/history/kecskemet-cifra-palace-majolica/": "Kecskemét · Majolica on the Cifra Palace",
+  "/hotels/history/szentendre-preobrazienska-facade/": "Szentendre · The Preobraženska Church Façade",
+  "/hotels/history/visegrad-matthias-court/": "Visegrád · The Court of King Matthias",
+  "/hotels/history/godollo-grassalkovich-to-royalty/": "Gödöllő · From the Grassalkovich Family to Royalty",
+  "/hotels/history/szekesfehervar-ruin-garden/": "Székesfehérvár · The Ruin Garden",
+  "/hotels/history/szekesfehervar-coronations-and-burials/": "Székesfehérvár · Royal Coronations and Burials",
+  "/hotels/history/ljubljana-vegova-promenade/": "Ljubljana · A Walk Along the Vegova Promenade",
+  "/hotels/history/ptuj-povoden-open-air-museum/": "Ptuj · The Povoden Open-Air Museum",
+  "/hotels/history/piran-tartini-statue-and-benecanka/": "Piran · Tartini’s Statue and the Benečanka",
+  "/hotels/history/koper-palace-civic-rooms/": "Koper · Civic Life in the Praetorian Palace",
+  "/hotels/history/celje-counts-and-castle/": "Celje · The Counts and Their Castle",
+  "/hotels/history/skofja-loka-freising-museum/": "Škofja Loka · Freising and the Castle Museum",
+  "/hotels/history/split-cathedral-and-mausoleum/": "Split · From Roman Mausoleum to Cathedral",
+  "/hotels/history/trogir-romanesque-and-venetian/": "Trogir · Romanesque and Venetian Architecture",
+  "/hotels/history/porec-atrium-and-baptistery/": "Poreč · The Basilica Atrium and Baptistery",
+  "/hotels/history/dubrovnik-restoration-1990s/": "Dubrovnik · Restoration After the 1990s Conflict",
+  "/hotels/history/pula-museum-slope-and-fortress/": "Pula · A Walk from the Museum to the Fortress",
+  "/hotels/history/zagreb-stone-gate-chapel/": "Zagreb · The Chapel at the Stone Gate",
+  "/hotels/history/hvar-arsenal-restoration/": "Restoring the Arsenal in Hvar",
+  "/hotels/history/osijek-tvrda-square-view/": "Osijek · A Walk Around Tvrđa Square",
+  "/hotels/history/banja-luka-ferhadija-reconstruction/": "Banja Luka · Rebuilding the Ferhadija Mosque",
+  "/hotels/history/blagaj-buna-source/": "Blagaj · The Source of the Buna",
+  "/hotels/history/blagaj-tekke-turbe-guest-house/": "Blagaj Tekke · The Tomb and Guest House",
+  "/hotels/history/travnik-fortress-uncertain-founder/": "Travnik Fortress · The Question of Its Founder",
+  "/hotels/history/tirana-skanderbeg-statue-1968/": "Tirana · The Skanderbeg Monument of 1968",
+  "/hotels/history/tirana-mosque-clock-and-square/": "Tirana · The Mosque, Clock Tower and Main Square",
+  "/hotels/history/tirana-palace-of-culture-square/": "Tirana · The Palace of Culture on Skanderbeg Square",
+  "/hotels/history/bagerhat-mosque-city/": "Bagerhat · Khan Jahan Ali and the Sixty Dome Mosque",
+  "/hotels/history/mahasthangarh-ancient-city/": "Mahasthangarh · Ancient Fortifications near Bogura"
+}));
+const topicDescriptions=new Map(Object.entries({
+  "/hotels/dagestan/": "Follow Imam Shamil’s story from Gimry to Gunib, then explore Derbent and Makhachkala with historical photographs and practical travel advice.",
+  "/hotels/history/bagerhat-mosque-city/": "Explore Bagerhat’s historic mosques, the legacy of Khan Jahan Ali and the Sixty Dome Mosque, with advice for visiting this World Heritage site.",
+  "/hotels/history/mahasthangarh-ancient-city/": "Visit Mahasthangarh near Bogura to explore ancient ramparts, the Karatoya River, the Brahmi inscription and the ruins at Gokul Medh."
+}));
+function compactTitle(title,guide,locale){
+  const brand=' | Tourflight';
+  const base=(guide?.seoTitle || title).trim();
+  if(base.length+brand.length<=60)return base+brand;
+  if(base.length<=60)return base;
+  if(guide?.city && locale==='en'){
+    const place=guide.heading || guide.city;
+    if(guide.focus && (place+' · '+guide.focus).length<=60)return place+' · '+guide.focus;
+    const short=place+' travel guide';
+    return short.length+brand.length<=60 ? short+brand : short;
+  }
+  if(title.startsWith('Places to stay in ')){
+    const concise=title.replace('Places to stay in ','Hotels in ');
+    return concise.length>60?title.slice(18):concise;
+  }
+  // Keep meaningful multilingual names intact rather than splitting a word.
+  const left=base.split(/ [—|·] /)[0];
+  if(left.length>=16 && left.length<=60 && locale!=='en')return left;
+  return base;
+}
+function snippet(summary,guide,locale){
+  if(locale!=='en')return summary;
+  if(summary.length>160){
+    const complete=summary.slice(0,160).match(/^(.{100,}[.!?])\s/);
+    if(complete)return complete[1];
+  }
+  if(guide && summary.length<110){
+    if (guide.city && summary.length>=70 && summary.length<=109) return summary+' Browse local places to stay for your visit.';
+    const names=guide.chapters?.map(ch=>ch.title).filter(x=>x&&x.length<=50)||[];
+    for(const name of names) {
+      const more=summary+' Explore “'+name+'” in the guide.';
+      if(!summary.includes(name)&&!/[.!?]$/.test(name)&&more.length>=110 && more.length<=158)return more;
+    }
+  }
+  return summary;
 }
 
 function articleLanguageMenu(guide,url,locale,variants) {
@@ -222,7 +366,7 @@ function articleLanguageMenu(guide,url,locale,variants) {
       '</p><ul>'+translatedLinks.join('')+'</ul><p>'+escape(labels.browserTranslation)+'</p>':'')+'</nav></details>';
 }
 
-const articleHeader = '<header class="tf-article-header" style="background:#142c3c;text-align:center;padding:10px 0"><a href="/" style="display:inline-block;vertical-align:middle"><img src="/logo.png" width="88" height="87" alt="Tourflight" style="display:block;background:white;border-radius:8px"></a></header>';
+const articleHeader = '<header class="tf-article-header"><div class="tf-horizon"><a class="tf-home" href="/"><img src="/logo.png" width="102" height="101" alt="Tourflight"></a></div></header>';
 
 function page({title,summary,url,crumbs,content,region='',intro='',index=true,guide=null,locale='en',variants=null,engagementPath=null,code=null}) {
   const labels=language[locale];
@@ -230,7 +374,8 @@ function page({title,summary,url,crumbs,content,region='',intro='',index=true,gu
   const breadcrumb = {'@type':'BreadcrumbList',itemListElement:
     trail.map(([route,name],i)=>({'@type':'ListItem',position:i+1,name,item:home+route}))};
   const graph = [breadcrumb];
-  const pageTitle = title+' | Tourflight';
+  const pageTitle = topicTitles.get(url) || compactTitle(title,guide,locale);
+  const description=topicDescriptions.get(url)||snippet(summary,guide,locale);
   const visibleTitle = guide ? (guide.heading || guide.city)+' — '+guide.historyTitle : title;
   const imageUrl = guide?.photo ? home+media+guide.photo.file : '';
   const meta = (property,value) => '<meta property="'+property+'" content="'+escape(value)+'">';
@@ -249,18 +394,21 @@ function page({title,summary,url,crumbs,content,region='',intro='',index=true,gu
       '@type':'ImageObject',contentUrl:home+media+photo.file,caption:photo.caption,
       creditText:photo.author,license:photo.licenseUrl
     })));
-    social = meta('og:type','article')+meta('og:title',pageTitle)+meta('og:description',summary)+
+    social = meta('og:type','article')+meta('og:title',pageTitle)+meta('og:description',description)+
       meta('og:url',home+url)+meta('og:site_name','Tourflight')+
       (imageUrl?meta('og:image',imageUrl)+meta('og:image:alt',guide.photo.alt)+
         meta('og:image:width',guide.photo.w)+meta('og:image:height',guide.photo.h):'');
   }
+  const card=(name,value)=>'<meta name="twitter:'+name+'" content="'+escape(value)+'">';
+  social+=card('card',imageUrl?'summary_large_image':'summary')+card('title',pageTitle)+card('description',description)+
+    card('image',imageUrl||home+'/logo.png')+card('image:alt',guide?.photo?.alt||'Tourflight');
   const schema = {'@context':'https://schema.org','@graph':graph};
   const structured = JSON.stringify(schema).replace(/</g,'\\u003c');
   const alternatives = variants ? [...variants,['x-default',variants.get('en')]].map(([code,target])=>
     '<link rel="alternate" hreflang="'+escape(code)+'" href="'+escape(home+target)+'">').join('') : '';
   const switcher = (guide || engagementPath) ? articleLanguageMenu(guide || {code},url,locale,variants) : '';
   return '<!doctype html><html lang="'+escape(locale)+'" dir="'+escape(labels.dir || 'ltr')+'"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+
-    '<title>'+escape(pageTitle)+'</title><meta name="description" content="'+escape(summary)+'">'+
+    '<title>'+escape(pageTitle)+'</title><meta name="description" content="'+escape(description)+'">'+
     (!index?'<meta name="robots" content="noindex,follow">':guide?.photo?'<meta name="robots" content="max-image-preview:large">':'')+
     '<link rel="canonical" href="'+escape(home+url)+'"><link rel="stylesheet" href="'+root+'directory.css">'+
     alternatives+social+'<script type="application/ld+json">'+structured+'</script>'+
@@ -292,7 +440,7 @@ function photograph(photo,labels,lazy=false,context=false) {
     '<figcaption>'+(context?'<strong>'+escape(labels.contextPhoto)+'</strong> · ':'')+
     escape(photo.caption)+' · '+escape(labels.credit)+' '+escape(photo.author)+' · '+
     link(photo.source,labels.original)+' · '+link(photo.licenseUrl,photo.license)+
-    ' · '+escape(labels.converted)+'</figcaption></figure>';
+    (photo.commonsCopy?'':' · '+escape(labels.converted))+'</figcaption></figure>';
 }
 
 function readingLinks(guide, section, locale, localized, cited) {
@@ -320,9 +468,9 @@ function chapterId(chapter,index) {
 function articleNavigation(guide,labels,walkTitle,stayTitle) {
   const histories=(guide.chapters || []).map((chapter,index)=>
     '<li>'+link('#'+chapterId(chapter,index),chapter.title)+'</li>').join('');
-  const parts=[['what-to-see',walkTitle],['where-to-stay',stayTitle],['article-sources',labels.sources]];
+  const parts=[...(guide.fieldGuide?[]:[['what-to-see',walkTitle]]),['where-to-stay',stayTitle],['article-sources',labels.sources]];
   return '<nav class="article-contents" aria-labelledby="contents-heading"><h2 id="contents-heading">'+
-    escape(labels.exploreHistories)+'</h2><ul class="history-index">'+histories+'</ul>'+
+    escape(labels.exploreHistories)+'</h2><ul class="history-index">'+(guide.fieldGuide?'<li>'+link('#what-to-see',walkTitle)+'</li>':'')+histories+'</ul>'+
     '<ul class="guide-destinations">'+parts.map(([id,title])=>'<li>'+link('#'+id,title)+'</li>').join('')+'</ul></nav>';
 }
 
@@ -358,7 +506,7 @@ function engagementIcon(name) {
   return '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'+engagementIcons[name]+'</svg>';
 }
 
-const engagementAssets='<link rel="stylesheet" href="/article-engagement.css"><script src="/article-engagement.js" defer></script>';
+const engagementAssets='<link rel="stylesheet" href="/article-masthead.css"><link rel="stylesheet" href="/article-engagement.css"><script src="/article-engagement.js" defer></script>';
 
 function articleEngagement(guide, url, labels, metricsPath=url, heading) {
   const canonical=home+url;
@@ -421,6 +569,18 @@ const stockAdvice = new Set([
   "যে পাড়া থেকে প্রথম সফর শুরু করবেন, তার সঙ্গে হোটেলের যাতায়াত মিলিয়ে নিন।",
   "সময়কাল ধরে জায়গাগুলো বেছে নিন। একই দিনে সব দেখতে না চাইলে সবচেয়ে আগ্রহের অংশ দিয়ে শুরু করুন।"
 ]);
+function tripCalendar(rows) {
+  return '<details class="eu-months" open><summary>Compare all twelve months</summary>'+
+    '<table><caption>Typical conditions near the destination</caption><thead><tr><th scope="col">Month</th><th scope="col">Mean °C</th><th scope="col">Precip. mm</th><th scope="col">Light hrs</th></tr></thead><tbody>'+
+    rows.map(([month,temp,mm,hours])=>'<tr><th scope="row">'+escape(month.slice(0,3))+'</th><td>'+Number(temp).toFixed(1)+'</td><td>'+Number(mm)+'</td><td style="--day:'+Math.round(hours/24*100)+'%">'+Number(hours).toFixed(1)+'</td></tr>').join('')+
+    '</tbody></table><small>NASA POWER, 2001–2025. These are regional means including nights, with precipitation estimated for a whole month. Light is the approximate time the sun’s centre is above a level horizon on the 15th, excluding twilight, refraction and local hills. Check the forecast for your dates.</small></details>';
+}
+
+function tripStops(field) {
+  return '<ol class="eu-stops">'+field.stops.map(([place,note,url],index)=>
+    '<li><h3>'+escape(place)+'</h3><small class="eu-estimate">'+Number(field.minutes[index])+' min'+(index===field.priority?' · First choice for a short visit':'')+'</small><p>'+escape(note)+'</p><a class="eu-map" href="'+escape(url)+'" aria-label="Find '+escape(place)+' on Google Maps">Find on Google Maps ↗</a></li>').join('')+'</ol>';
+}
+
 function heritage(guide, url, names, searchLink, locale='en', localized=null, metricsPath=url) {
   const labels=language[locale];
   const listed = new Set(names);
@@ -507,7 +667,7 @@ function heritage(guide, url, names, searchLink, locale='en', localized=null, me
     const paragraphs=[chapter.text,...(Array.isArray(chapter.more) ? chapter.more : [chapter.more])].filter(Boolean);
     return '<section class="history-feature" id="'+escape(id)+'" aria-labelledby="'+escape(id+'-title')+'">'+
       '<h2 id="'+escape(id+'-title')+'">'+escape(chapter.title)+'</h2>'+
-      prose(paragraphs)+uniquePhoto(chapter.photo,Boolean(chapter.photo?.context))+
+      prose(paragraphs)+(chapter.calendar && guide.fieldGuide?tripCalendar(guide.fieldGuide.climate):'')+uniquePhoto(chapter.photo,Boolean(chapter.photo?.context))+
       (chapter.referencePhoto?'<p class="context-link">'+link(chapter.referencePhoto.source,chapter.referencePhoto.caption)+
         ' · '+escape(labels.credit)+' '+escape(chapter.referencePhoto.author)+' · '+
         link(chapter.referencePhoto.licenseUrl,chapter.referencePhoto.license)+'</p>':'')+
@@ -517,13 +677,13 @@ function heritage(guide, url, names, searchLink, locale='en', localized=null, me
   const notice = guide.notice ? '<aside class="travel-notice"><h2>'+escape(guide.notice.title)+'</h2><p>'+
     escape(guide.notice.text)+'</p><ul class="sources">'+guide.notice.links.map(([label,url])=>'<li>'+
     link(url,label)+'</li>').join('')+'</ul></aside>' : '';
+  const walkBlock='<section id="what-to-see"><h2>'+escape(walkTitle)+'</h2>'+walkText+(guide.fieldGuide?tripStops(guide.fieldGuide):'')+
+    (guide.explore?.length?'<h3>'+escape(labels.places)+'</h3><dl class="places-by-area">'+
+      guide.explore.map(([area,places])=>'<div><dt>'+escape(area)+'</dt><dd>'+escape(places)+'</dd></div>').join('')+'</dl>':'')+'</section>';
   return '<article class="heritage">'+
     notice+
     (start?'<div class="opening">'+start+'</div>':'')+
-    articleNavigation(guide,labels,walkTitle,stayTitle)+openingPhoto+chapters+
-    '<section id="what-to-see"><h2>'+escape(walkTitle)+'</h2>'+walkText+
-    (guide.explore?.length?'<h3>'+escape(labels.places)+'</h3><dl class="places-by-area">'+
-      guide.explore.map(([area,places])=>'<div><dt>'+escape(area)+'</dt><dd>'+escape(places)+'</dd></div>').join('')+'</dl>':'')+'</section>'+
+    articleNavigation(guide,labels,walkTitle,stayTitle)+openingPhoto+(guide.fieldGuide?walkBlock:'')+chapters+(guide.fieldGuide?'':walkBlock)+
     '<section id="where-to-stay"><h2>'+escape(stayTitle)+'</h2>'+stayText+
     hotelProfiles+(searchLink?'<p class="actions">'+searchLink+'</p>':'')+'</section>'+
     continueReading(guide,locale,localized,cited)+
@@ -592,7 +752,7 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
   const redirect=location=>{res.writeHead(301,{Location:location});res.end();};
   const missing=()=>send(404,'Destination not found','text/plain');
   try {
-    const {countries,groups,byCountryName,guides,featured,localized}=await load(dir);
+    const {countries,groups,byCountryName,guides,featured,localized,alphabetical}=await load(dir);
     const route=u.pathname.slice(root.length);
     const crumb=[['/','Home'],[root,'Hotel destinations']];
     const destinationSitemap = /^sitemap-destinations-([a-z-]+)\.xml$/.exec(route);
@@ -630,12 +790,12 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
     }
     if (route==='history') return redirect(historyPath);
     if (route==='history/') {
-      return send(200,page({title:'Travel history articles',summary:'Read detailed histories of places and hotels featured in Tourflight’s city guides.',
+      return send(200,page({title:'Travel history articles',summary:'Explore the stories of historic streets, ports and landmarks around the world, with links to the cities and neighbourhoods they shaped.',
         url:historyPath,crumbs:crumb,content:historyCards(localized.topicsByPath)}));
     }
     if (route==='properties') return redirect(propertyPath);
     if (route==='properties/') {
-      return send(200,page({title:'Hotel histories',summary:'Explore the origins, architecture and changes of individual hotels.',
+      return send(200,page({title:'Hotel histories',summary:'Read about the origins, architecture and changing roles of historic hotels, then explore the surrounding neighbourhoods in our city guides.',
         url:propertyPath,crumbs:crumb,content:historyCards(localized.topicsByPath,true)}));
     }
     if (route.startsWith('lang/')) {
@@ -686,7 +846,7 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
       return send(200,sitemap(urls),'application/xml');
     }
     if (!route) {
-      return send(200,page({title:headline,summary:'Explore city histories, storied hotels and places to stay around the world.',url:root,
+      return send(200,page({title:headline,summary:'Explore city histories and heritage hotels worldwide. Find walking routes, local landmarks and places to stay by region or country.',url:root,
         crumbs:crumb.slice(0,1),content:languageLinks(localized.byLanguage.keys())+guideFeature()+
         '<section><h2>'+link(historyPath,'Travel history articles')+'</h2><p>'+link(propertyPath,'Hotel histories')+
         '</p></section>'+guideCards(featured)+'<section><h2>Browse hotel listings by region</h2><div class="region-grid">'+Object.entries(regions).map(([key,r])=>{
@@ -721,6 +881,7 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
       return redirect(target + (query ? '?' + query : ''));
     }
     const country=countries[code];
+    const {ordered,positions}=alphabetical.get(code);
     const countryUrl=countryPath(region,code);
     crumb.push([regionPath(region),regionName]);
     let title,summary,url,items,count,intro='',content='',afterDirectory='',index,articleGuide=null;
@@ -742,9 +903,21 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
       const guide=guides.get(id);
       const heading=guide?.heading || city;
       articleGuide=num===1 ? guide : null;
-      title=articleGuide ? heading+' Heritage Guide — '+(guide.focus || 'Historic Sights and Hotels') : 'Places to stay in '+heading;
+      title=articleGuide?.fieldGuide ? articleGuide.seoTitle : articleGuide ? heading+' Heritage Guide — '+(guide.focus || 'Historic Sights and Hotels') : 'Places to stay in '+heading+', '+country;
       count=names.length;
-      summary=guide && num===1 ? guide.summary : 'Browse '+formatNumber(count)+' listed places to stay in '+city+', '+country+'.';
+      const place=city+', '+country;
+      const range=names.slice((num-1)*pageSize,num*pageSize);
+      const sample=range.find(x=>x.length>=4 && x.length<=34 && !/[<>]/.test(x));
+      const introText=num===1 ? 'Explore '+formatNumber(count)+(count===1?' accommodation listing':' places to stay')+' in '+place : 'Browse stays in '+place+' on page '+num;
+      const example=sample?', including '+sample:'';
+      const full=introText+example+'. Check your travel dates in the hotel search to compare available offers.';
+      const concise=introText+'. Search by date to compare hotel offers and check availability for your trip.';
+      summary=articleGuide ? guide.summary : (full.length<=160 ? full : concise.length<=160 ? concise : introText+'. Check dates and offers in the hotel search.');
+      const pos=positions.get(city);
+      const neighbours=[ordered[pos-1],ordered[pos+1]].filter(Boolean);
+      const back=paged(countryUrl,1+Math.floor(pos/pageSize));
+      const az='<nav class="tf-neighbours" aria-label="Destination directory">'+link(back,country+' A–Z')+
+        neighbours.map(n=>link(cityPath(region,code,n),n)).join('')+'</nav>';
       crumb.push([countryUrl,country]);
       items=names.slice((num-1)*pageSize,num*pageSize).map(escape);
       const search=new URLSearchParams({stay:city+' · '+country});
@@ -761,6 +934,7 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
         if (guide) intro+='<p class="back-to-guide">'+link(url,'Read the '+heading+' heritage guide')+'</p>';
         content='<section id="places-to-stay"><h2>Tourflight hotel directory</h2>';
       }
+      afterDirectory+=az;
       content+='<p class="directory-note">Select dates in hotel search to check offers for these properties.</p>';
       index=count>0 && num===1;
     } else {
@@ -769,8 +943,11 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
       title='Hotel destinations in '+country;
       count=group.size;
       const countryGuides=guidesIn(featured,g=>g.code===code);
-      summary='Browse '+formatNumber(count)+' destinations in '+country+' and open a city to see its places to stay.';
-      items=[...group.keys()].sort(compare).slice((num-1)*pageSize,num*pageSize).map(n=>link(cityPath(region,code,n),n));
+      const first=ordered[(num-1)*pageSize],last=ordered[Math.min(num*pageSize,ordered.length)-1];
+      summary='Find places to stay in '+country+'. Browse '+formatNumber(count)+(count===1?' destination':' destinations')+
+        (count>pageSize?' from '+first+' to '+last+' on this page':' in the hotel directory')+'. Select a city to explore accommodation and search by date.';
+      if(summary.length>160)summary='Browse the '+country+' hotel directory, page '+num+' of '+Math.ceil(count/pageSize)+'. Select a destination to view listed stays and search by travel dates.';
+      items=ordered.slice((num-1)*pageSize,num*pageSize).map(n=>link(cityPath(region,code,n),n));
       content=(num===1 && code==='RU'?guideFeature():'')+
         (num===1 && countryGuides.length?guideCards(countryGuides):'')+'<section><h2>Destinations A–Z</h2>';
       index=Boolean(countryGuides.length) && num===1;
@@ -783,7 +960,7 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
     if (num>1) title+=' · Page '+num;
     return send(200,page({title,summary,url:canonical,crumbs:crumb,region,intro,index,guide:articleGuide,code,engagementPath:rawCity?url:null,
       variants:articleGuide?localized.byOriginal.get(url):null,
-      content:content+menu(items)+pagination(url,num,pages)+directoryEnd+afterDirectory+
+      content:content+menu(items)+pagination(url,num,pages,rawCity?null:ordered)+directoryEnd+afterDirectory+
         (rawCity && !articleGuide ? articleEngagement(null,canonical,language.en,url,title) : '')}));
   } catch (error) {
     console.error('Hotel directory page failed',JSON.stringify({path:u.pathname,code:error.code || '',message:error.message}));

@@ -1,0 +1,228 @@
+{
+  "city": "Milan",
+  "heading": "Milan",
+  "historyTitle": "A painted meal inside a dining room",
+  "focus": "A painted meal inside a dining room",
+  "seoTitle": "Milan travel guide · A painted meal inside a dining room",
+  "summary": "Explore Milan from Santa Maria delle Grazie Milan to Castello Sforzesco. Plan your stops, meals and transfers.",
+  "history": [
+    "The first thing to notice about Leonardo’s Last Supper is the room around it. The monks eating here would have faced a painted table apparently continuing their own space."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Ludovico Sforza supported the transformation of Santa Maria delle Grazie. Leonardo worked on the refectory wall in the late fifteenth century using an experimental technique that left the surface exceptionally fragile. Conservation shapes how visitors enter today.",
+      "more": [
+        "Across the refectory, a Crucifixion by Giovanni Donato da Montorfano shares the room with Leonardo’s painting. Compare the condition of the two wall surfaces and remember that the works used different techniques. The allocation here includes time for the entrance procedure and discussion outside.",
+        "Church and Dominican Convent of Santa Maria delle Grazie with “The Last Supper” by Leonardo da Vinci first entered the World Heritage List in 1980."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Secure a viewing slot before building the route. If none is available, study the church exterior and the Sforza court at the castle. Ask where the lines of the painted ceiling converge.",
+      "more": []
+    },
+    {
+      "title": "Engineering at the canals",
+      "text": "Head out to the Navigli to consider how heavy materials moved through a city without a seafront. Canal traffic helped carry marble for the cathedral. Locate a towpath and think about the labour required to move a load when a channel was too narrow to turn a vessel around.",
+      "more": []
+    },
+    {
+      "title": "When to go to Milan",
+      "text": "For an outdoor visit to Milan, compare May (17.2°C, about 106 mm of precipitation and 14.7 hours of daylight) with September (19.1°C, about 80 mm of precipitation and 12.3 hours of daylight). The earlier trip gives you roughly 2.4 more hours of light for the last stop at Castello Sforzesco.",
+      "more": [
+        "July has the highest monthly mean near Milan at 24.1°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 2.7°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "November averages about 137 mm of precipitation over the month, compared with 47 mm in January. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Milan",
+      "text": "For a Malpensa arrival compare trains to Cadorna and Centrale. Cadorna is usually the more natural approach to the convent, while Centrale suits other onward journeys.",
+      "more": [
+        "Milan Malpensa International Airport (MXP) is one possible gateway, roughly 40 km from Milan in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "What makes a sensible meeting place for separate entry times?",
+      "text": "Choose a precise spot in the public square clear of the ticket queue. Give each party the meeting time and the name of the next destination. One party can study the church exterior while another follows the controlled museum route.",
+      "more": []
+    },
+    {
+      "title": "Another destination to explore",
+      "text": "The Turin route begins at Piazza San Carlo. Follow the guide “Royal squares and long sight lines”. The two centres are about 126 km apart as the crow flies. Price the onward leg as a separate journey, including the transfer between accommodation and the departure point.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Milan",
+    "text": "If you can make only one stop, choose Cenacolo Vinciano and set aside about 35 minutes including entry formalities. For all three, budget 2 hours 15 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider Magenta for the refectory or Cadorna for onward travel. For a food break in Milan, look for risotto alla milanese coloured with saffron."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Jean-Christophe BENOIST",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "file": "eu-Milan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Milan_-_Scala_-_Facade.jpg",
+    "w": 960,
+    "h": 676,
+    "alt": "The façade of La Scala in Milan",
+    "caption": "The façade of La Scala in Milan",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Church and Dominican Convent of Santa Maria delle Grazie with “The Last Supper” by Leonardo da Vinci",
+      "https://whc.unesco.org/en/list/93/"
+    ],
+    [
+      "Milan · background and bibliography",
+      "https://en.wikipedia.org/wiki/Milan"
+    ],
+    [
+      "NASA POWER · monthly climate data for Milan",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=9.19&latitude=45.467&format=JSON"
+    ],
+    [
+      "MXP · OurAirports",
+      "https://ourairports.com/airports/LIMC/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Church and Dominican Convent of Santa Maria delle Grazie with “The Last Supper” by Leonardo da Vinci",
+      "url": "https://whc.unesco.org/en/list/93/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Turin · Royal squares and long sight lines",
+      "section": "next",
+      "url": "/hotels/europe/it/Turin.html"
+    },
+    {
+      "label": "Bellinzona · Three castles and one narrow valley",
+      "section": "next",
+      "url": "/hotels/europe/ch/Bellinzona.html"
+    },
+    {
+      "label": "Explore Turin",
+      "url": "/hotels/europe/it/Turin.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Milan · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=9.19&latitude=45.467&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "MXP · airport reference",
+      "url": "https://ourairports.com/airports/LIMC/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        2.7,
+        47,
+        8.9
+      ],
+      [
+        "February",
+        4.4,
+        61,
+        10.1
+      ],
+      [
+        "March",
+        8.6,
+        64,
+        11.6
+      ],
+      [
+        "April",
+        12.8,
+        87,
+        13.3
+      ],
+      [
+        "May",
+        17.2,
+        106,
+        14.7
+      ],
+      [
+        "June",
+        21.7,
+        81,
+        15.5
+      ],
+      [
+        "July",
+        24.1,
+        68,
+        15.2
+      ],
+      [
+        "August",
+        23.7,
+        89,
+        13.9
+      ],
+      [
+        "September",
+        19.1,
+        80,
+        12.3
+      ],
+      [
+        "October",
+        13.9,
+        95,
+        10.7
+      ],
+      [
+        "November",
+        8.3,
+        137,
+        9.3
+      ],
+      [
+        "December",
+        3.6,
+        69,
+        8.5
+      ]
+    ],
+    "minutes": [
+      25,
+      35,
+      75
+    ],
+    "priority": 1,
+    "stops": [
+      [
+        "Santa Maria delle Grazie Milan",
+        "View the church from the piazza to distinguish the dome and brick decoration from the convent entrance. A church visit alone does not include the mural.",
+        "https://www.google.com/maps/search/?api=1&query=Santa%20Maria%20delle%20Grazie%20Milan%2C%20Milan%2C%20Italy"
+      ],
+      [
+        "Cenacolo Vinciano",
+        "Confirm the ticket holder’s instructions and arrive with enough time for controlled entry. Discuss the perspective before entering to protect the limited viewing period.",
+        "https://www.google.com/maps/search/?api=1&query=Cenacolo%20Vinciano%2C%20Milan%2C%20Italy"
+      ],
+      [
+        "Castello Sforzesco",
+        "Continue to the public approaches of the castle. Choose a museum collection only if the group still has time after the timed visit.",
+        "https://www.google.com/maps/search/?api=1&query=Castello%20Sforzesco%2C%20Milan%2C%20Italy"
+      ]
+    ]
+  }
+}

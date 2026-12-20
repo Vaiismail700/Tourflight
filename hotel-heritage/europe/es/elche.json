@@ -1,0 +1,228 @@
+{
+  "city": "Elche",
+  "heading": "Elche",
+  "historyTitle": "A garden built from channels",
+  "focus": "A garden built from channels",
+  "seoTitle": "Elche travel guide · A garden built from channels",
+  "summary": "Explore Elche from Elche Municipal Park to Huerto del Cura. Plan your stops, meals and transfers.",
+  "history": [
+    "From a distance the Palmeral appears to be a continuous forest. At ground level, its rectangular plots and carefully placed channels reveal a cultivated landscape."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Irrigation developed under Muslim rule made an oasis agriculture possible here. Date palms sheltered lower crops from fierce sunlight. The boundaries of individual orchards still explain why a city park and a commercial garden can feel quite different.",
+      "more": [
+        "The word huerto here can describe an irrigated plot organised around palms. Traditionally several levels of vegetation occupied the same ground. Picture a tall canopy, lower fruit trees and crops near the soil. Losing a palm changes the microclimate for everything below it.",
+        "Palmeral of Elche first entered the World Heritage List in 2000."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Follow one channel without stepping across planted beds. Ask what can grow beneath a palm and who must agree on the order in which water reaches each plot.",
+      "more": []
+    },
+    {
+      "title": "White palms and patient work",
+      "text": "Find an example of the pale palm leaves traditionally woven for Palm Sunday. Shielding growing leaves from light produces a different colour and flexibility. The craft makes an interesting contrast with the shade that green leaves cast over food crops in the grove.",
+      "more": []
+    },
+    {
+      "title": "When to go to Elche",
+      "text": "For an outdoor visit to Elche, compare May (18.3°C, about 25 mm of precipitation and 14.1 hours of daylight) with October (18.2°C, about 36 mm of precipitation and 11 hours of daylight). The earlier trip gives you roughly 3.1 more hours of light for the last stop at Huerto del Cura.",
+      "more": [
+        "July has the highest monthly mean near Elche at 25.8°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 8.8°C. Check evening conditions before deciding how far to walk back after dinner.",
+        "September averages about 42 mm of precipitation over the month, compared with 4 mm in July. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Elche",
+      "text": "The airport name includes both Alicante and Elche. Check that the bus is actually travelling towards Elche before committing to a connection through Alicante.",
+      "more": [
+        "Alicante-Elche Miguel Hernández Airport (ALC) is one possible gateway, roughly 12 km from Elche in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Is the garden worth a separate ticket after the public grove?",
+      "text": "Choose the managed garden for botanical variety and a closer look at the Imperial Palm. The public grove alone can explain irrigation and layered cultivation. A family on a budget can focus on the channels and the basilica instead.",
+      "more": []
+    },
+    {
+      "title": "Another destination to explore",
+      "text": "The Valencia route begins at Mercado Central de Valencia. Follow the guide “Silk contracts and market stalls”. The two centres are about 137 km apart as the crow flies. Price the onward leg as a separate journey, including the transfer between accommodation and the departure point.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Elche",
+    "text": "If you can make only one stop, choose Elche Municipal Park and set aside about 55 minutes. For all three, budget 2 hours 20 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the historic centre between the basilica and gardens for shaded breaks. For a food break in Elche, look for dates from Elche and an almond sweet."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Paco Rives Manresa",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "file": "eu-Elche.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:ELCHE_EN_EL_ZOOM_400MM_%28cropped%29.jpg",
+    "w": 960,
+    "h": 426,
+    "alt": "An overview of Elche",
+    "caption": "An overview of Elche",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Palmeral of Elche",
+      "https://whc.unesco.org/en/list/930/"
+    ],
+    [
+      "Elche · background and bibliography",
+      "https://en.wikipedia.org/wiki/Elche"
+    ],
+    [
+      "NASA POWER · monthly climate data for Elche",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-0.698&latitude=38.267&format=JSON"
+    ],
+    [
+      "ALC · OurAirports",
+      "https://ourairports.com/airports/LEAL/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Palmeral of Elche",
+      "url": "https://whc.unesco.org/en/list/930/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Valencia · Silk contracts and market stalls",
+      "section": "next",
+      "url": "/hotels/europe/es/Valencia.html"
+    },
+    {
+      "label": "Úbeda · A secretary’s Renaissance square",
+      "section": "next",
+      "url": "/hotels/europe/es/Ubeda.html"
+    },
+    {
+      "label": "Explore Valencia",
+      "url": "/hotels/europe/es/Valencia.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Elche · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-0.698&latitude=38.267&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "ALC · airport reference",
+      "url": "https://ourairports.com/airports/LEAL/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        8.8,
+        31,
+        9.6
+      ],
+      [
+        "February",
+        9.3,
+        19,
+        10.6
+      ],
+      [
+        "March",
+        12.0,
+        35,
+        11.7
+      ],
+      [
+        "April",
+        14.6,
+        37,
+        13.0
+      ],
+      [
+        "May",
+        18.3,
+        25,
+        14.1
+      ],
+      [
+        "June",
+        23.0,
+        12,
+        14.6
+      ],
+      [
+        "July",
+        25.8,
+        4,
+        14.4
+      ],
+      [
+        "August",
+        25.7,
+        15,
+        13.5
+      ],
+      [
+        "September",
+        22.2,
+        42,
+        12.2
+      ],
+      [
+        "October",
+        18.2,
+        36,
+        11.0
+      ],
+      [
+        "November",
+        12.6,
+        40,
+        9.9
+      ],
+      [
+        "December",
+        9.6,
+        33,
+        9.4
+      ]
+    ],
+    "minutes": [
+      55,
+      25,
+      60
+    ],
+    "priority": 0,
+    "stops": [
+      [
+        "Elche Municipal Park",
+        "Use this public grove for an introduction to rows, shadows and channels. Compare the temperature of a shaded seat with the open pavement outside.",
+        "https://www.google.com/maps/search/?api=1&query=Elche%20Municipal%20Park%2C%20Elche%2C%20Spain"
+      ],
+      [
+        "Basilica of Santa María",
+        "Locate the tower from outside and consider why the Mystery Play of Elche belongs to this particular religious space. Performances require separate planning.",
+        "https://www.google.com/maps/search/?api=1&query=Basilica%20of%20Santa%20Mar%C3%ADa%2C%20Elche%2C%20Spain"
+      ],
+      [
+        "Huerto del Cura",
+        "Give the botanical collection its own admission decision. The many stems of the Imperial Palm make a good finale after the ordered lines in the first grove.",
+        "https://www.google.com/maps/search/?api=1&query=Huerto%20del%20Cura%2C%20Elche%2C%20Spain"
+      ]
+    ]
+  }
+}

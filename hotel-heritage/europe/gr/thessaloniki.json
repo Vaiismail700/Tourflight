@@ -1,0 +1,228 @@
+{
+  "city": "Thessaloniki",
+  "heading": "Thessaloniki",
+  "historyTitle": "Roman arches and Byzantine gold",
+  "focus": "Roman arches and Byzantine gold",
+  "seoTitle": "Thessaloniki travel guide · Roman arches and Byzantine gold",
+  "summary": "Explore Thessaloniki from Galerius Palace Thessaloniki to Rotunda Thessaloniki. Plan your stops, meals and transfers.",
+  "history": [
+    "Follow a short line inland from the sea and the city changes century several times. The most useful clue is often a change of surface from carved marble to brick and then glittering mosaic."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Galerius built an imperial complex here around the turn of the fourth century. The Rotunda later became a Christian sanctuary and subsequently a mosque. Its surviving minaret and mosaics allow several periods to be discussed at a single stop.",
+      "more": [
+        "Galerius belonged to a system in which several emperors shared rule. For a city hosting an imperial residence, roads, ceremonial entrances and spectacle facilities were part of political communication. The monuments are easier to understand together than as three isolated ruins.",
+        "Paleochristian and Byzantine Monuments of Thessalonika first entered the World Heritage List in 1988."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Find a carved scene of imperial victory on the arch. Inside the Rotunda look for figures standing before imagined architecture. How has the audience changed between these images?",
+      "more": []
+    },
+    {
+      "title": "A port remembered through its people",
+      "text": "The Jewish Museum of Thessaloniki offers a deeper introduction to a Sephardic community central to the history of the port. Allow time for personal histories as well as the events of the Holocaust. Plan this as a dedicated visit with an unhurried return to the waterfront.",
+      "more": []
+    },
+    {
+      "title": "When to go to Thessaloniki",
+      "text": "For an outdoor visit to Thessaloniki, compare May (18.7°C, about 46 mm of precipitation and 14.3 hours of daylight) with October (16.0°C, about 51 mm of precipitation and 10.9 hours of daylight). The earlier trip gives you roughly 3.4 more hours of light for the last stop at Rotunda Thessaloniki.",
+      "more": [
+        "July has the highest monthly mean near Thessaloniki at 27.0°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 4.5°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "December averages about 64 mm of precipitation over the month, compared with 24 mm in August. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Thessaloniki",
+      "text": "Compare an airport bus towards the central waterfront with a direct transfer to the eastern centre near the arch. Allow time for traffic on the coastal approach.",
+      "more": [
+        "Thessaloniki Macedonia International Airport (SKG) is one possible gateway, roughly 14 km from Thessaloniki in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "How do we follow the Roman axis across modern streets?",
+      "text": "Use the arch as the central marker and point towards the Rotunda before walking. Make the actual crossings at designated places. An alignment visible on an archaeological plan does not guarantee a direct pedestrian route through modern traffic.",
+      "more": []
+    },
+    {
+      "title": "Another destination to explore",
+      "text": "The Sofia route begins at Serdica archaeological complex. Follow the guide “Portraits at the foot of Vitosha”. The two centres are about 231 km apart as the crow flies. Price the onward leg as a separate journey, including the transfer between accommodation and the departure point.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Thessaloniki",
+    "text": "If you can make only one stop, choose Rotunda Thessaloniki and set aside about 50 minutes. For all three, budget 1 hour 45 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the Navarinou area for the Roman sites or the waterfront for evening walks. For a food break in Thessaloniki, look for a warm bougatsa with custard or cheese."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Berthold Werner",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "file": "eu-Thessaloniki.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tessaloniki_BW_2017-10-05_18-22-47.jpg",
+    "w": 960,
+    "h": 594,
+    "alt": "Thessaloniki by the gulf",
+    "caption": "Thessaloniki by the gulf",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Paleochristian and Byzantine Monuments of Thessalonika",
+      "https://whc.unesco.org/en/list/456/"
+    ],
+    [
+      "Thessaloniki · background and bibliography",
+      "https://en.wikipedia.org/wiki/Thessaloniki"
+    ],
+    [
+      "NASA POWER · monthly climate data for Thessaloniki",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=22.936&latitude=40.64&format=JSON"
+    ],
+    [
+      "SKG · OurAirports",
+      "https://ourairports.com/airports/LGTS/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Paleochristian and Byzantine Monuments of Thessalonika",
+      "url": "https://whc.unesco.org/en/list/456/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Sofia · Portraits at the foot of Vitosha",
+      "section": "next",
+      "url": "/hotels/europe/bg/Sofia.html"
+    },
+    {
+      "label": "Delphi · Gifts on the Sacred Way",
+      "section": "next",
+      "url": "/hotels/europe/gr/Delphi.html"
+    },
+    {
+      "label": "Explore Sofia",
+      "url": "/hotels/europe/bg/Sofia.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Thessaloniki · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=22.936&latitude=40.64&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "SKG · airport reference",
+      "url": "https://ourairports.com/airports/LGTS/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        4.5,
+        47,
+        9.4
+      ],
+      [
+        "February",
+        6.0,
+        38,
+        10.4
+      ],
+      [
+        "March",
+        9.2,
+        48,
+        11.7
+      ],
+      [
+        "April",
+        13.0,
+        40,
+        13.1
+      ],
+      [
+        "May",
+        18.7,
+        46,
+        14.3
+      ],
+      [
+        "June",
+        23.9,
+        38,
+        14.9
+      ],
+      [
+        "July",
+        27.0,
+        29,
+        14.6
+      ],
+      [
+        "August",
+        26.9,
+        24,
+        13.6
+      ],
+      [
+        "September",
+        21.8,
+        47,
+        12.3
+      ],
+      [
+        "October",
+        16.0,
+        51,
+        10.9
+      ],
+      [
+        "November",
+        10.9,
+        44,
+        9.7
+      ],
+      [
+        "December",
+        5.9,
+        64,
+        9.1
+      ]
+    ],
+    "minutes": [
+      30,
+      25,
+      50
+    ],
+    "priority": 2,
+    "stops": [
+      [
+        "Galerius Palace Thessaloniki",
+        "Look down into the excavated rooms at Navarinou Square. Modern ground level helps the group picture how earlier surfaces became buried.",
+        "https://www.google.com/maps/search/?api=1&query=Galerius%20Palace%20Thessaloniki%2C%20Thessaloniki%2C%20Greece"
+      ],
+      [
+        "Arch of Galerius",
+        "Pick one relief on a surviving pier. Use the relation between arch and Rotunda to recover a monumental axis now interrupted by traffic.",
+        "https://www.google.com/maps/search/?api=1&query=Arch%20of%20Galerius%2C%20Thessaloniki%2C%20Greece"
+      ],
+      [
+        "Rotunda Thessaloniki",
+        "Walk around the exterior before entering. The minaret is easy to overlook if everyone concentrates immediately on the mosaics.",
+        "https://www.google.com/maps/search/?api=1&query=Rotunda%20Thessaloniki%2C%20Thessaloniki%2C%20Greece"
+      ]
+    ]
+  }
+}

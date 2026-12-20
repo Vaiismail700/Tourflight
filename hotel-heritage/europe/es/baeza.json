@@ -1,0 +1,237 @@
+{
+  "city": "Baeza",
+  "heading": "Baeza",
+  "historyTitle": "A university among olive groves",
+  "focus": "A university among olive groves",
+  "seoTitle": "Baeza travel guide · A university among olive groves",
+  "summary": "Explore Baeza from Plaza del Pópulo to Baeza Cathedral. Plan your stops, meals and transfers.",
+  "history": [
+    "Walk from the stone lions to the old university and listen to how quickly the noise of the square falls away. The contrast suits a town shaped by scholarship and agriculture."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Sixteenth-century patrons supported a university and remade civic and religious buildings in Renaissance forms. Around the cathedral, reused structures and changes to the street plan show how that new ambition worked within an older Andalusian settlement.",
+      "more": [
+        "In the sixteenth century parts of inland Andalusia became centres of learning linked to new printing and teaching networks. In Baeza the old university buildings survived changes in educational use. A classroom can tell a longer story than the date its façade was finished.",
+        "Renaissance Monumental Ensembles of Úbeda and Baeza first entered the World Heritage List in 2003."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Compare the scale of an academic doorway with the cathedral frontage. Who passed through each, and how would a public ceremony have moved between them?",
+      "more": []
+    },
+    {
+      "title": "A two-city comparison",
+      "text": "Save Úbeda for another half day if possible. Compare Baeza’s spaces for teaching with the way a royal official chose to commemorate his family in Úbeda. The short geographical distance makes the differences in ambition and use easier to grasp when both squares are fresh in memory.",
+      "more": []
+    },
+    {
+      "title": "When to go to Baeza",
+      "text": "For an outdoor visit to Baeza, compare May (18.6°C, about 32 mm of precipitation and 14 hours of daylight) with October (17.5°C, about 51 mm of precipitation and 11 hours of daylight). The earlier trip gives you roughly 3.0 more hours of light for the last stop at Baeza Cathedral.",
+      "more": [
+        "July has the highest monthly mean near Baeza at 28.2°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 6.7°C. Check evening conditions before deciding how far to walk back after dinner.",
+        "March averages about 59 mm of precipitation over the month, compared with 2 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Baeza",
+      "text": "Compare direct coaches with a transfer from Linares-Baeza. Ask for a stop in Baeza itself and establish the return time before adding Úbeda to the day.",
+      "more": [
+        "F.G.L. Airport Granada-Jaén Airport (GRX) is one possible gateway, roughly 92 km from Baeza in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "What changes if we also plan to visit Úbeda?",
+      "text": "In Baeza give attention to education and the university precinct. In Úbeda concentrate on private patrons and the chapel. This prevents the second walk becoming a repeat of Renaissance doorways and gives the group two different questions to answer.",
+      "more": []
+    },
+    {
+      "title": "Where to go next from Baeza",
+      "text": "The Úbeda route begins at Plaza Vázquez de Molina. Follow the guide “A secretary’s Renaissance square”. The two centres are about 9 km apart as the crow flies. Allow for the actual road or rail journey before deciding whether to return to Baeza for the night.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Baeza",
+    "text": "If you can make only one stop, choose Baeza Cathedral and set aside about 50 minutes. For all three, budget 1 hour 55 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the Paseo de la Constitución for meals and a gentle start to the old quarter. For a food break in Baeza, look for ochíos, local rolls often seasoned with paprika."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Fernando",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file": "eu-Baeza.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_de_Baeza%2C_2023.jpg",
+    "w": 960,
+    "h": 540,
+    "alt": "A panorama of Baeza",
+    "caption": "A panorama of Baeza",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Renaissance Monumental Ensembles of Úbeda and Baeza",
+      "https://whc.unesco.org/en/list/522/"
+    ],
+    [
+      "Baeza · background and bibliography",
+      "https://en.wikipedia.org/wiki/Baeza%2C_Spain"
+    ],
+    [
+      "NASA POWER · monthly climate data for Baeza",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-3.467&latitude=37.983&format=JSON"
+    ],
+    [
+      "GRX · OurAirports",
+      "https://ourairports.com/airports/LEGR/"
+    ],
+    [
+      "Baeza · local information",
+      "https://www.baeza.net"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Renaissance Monumental Ensembles of Úbeda and Baeza",
+      "url": "https://whc.unesco.org/en/list/522/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Local information for Baeza",
+      "url": "https://www.baeza.net",
+      "section": "stay"
+    },
+    {
+      "label": "Úbeda · A secretary’s Renaissance square",
+      "section": "next",
+      "url": "/hotels/europe/es/Ubeda.html"
+    },
+    {
+      "label": "Antequera · Stone chambers facing a mountain",
+      "section": "next",
+      "url": "/hotels/europe/es/Antequera.html"
+    },
+    {
+      "label": "Explore Úbeda",
+      "url": "/hotels/europe/es/Ubeda.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Baeza · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-3.467&latitude=37.983&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "GRX · airport reference",
+      "url": "https://ourairports.com/airports/LEGR/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        6.7,
+        39,
+        9.6
+      ],
+      [
+        "February",
+        7.8,
+        44,
+        10.6
+      ],
+      [
+        "March",
+        10.8,
+        59,
+        11.7
+      ],
+      [
+        "April",
+        14.0,
+        49,
+        13.0
+      ],
+      [
+        "May",
+        18.6,
+        32,
+        14.0
+      ],
+      [
+        "June",
+        24.6,
+        7,
+        14.6
+      ],
+      [
+        "July",
+        28.2,
+        2,
+        14.4
+      ],
+      [
+        "August",
+        27.9,
+        6,
+        13.5
+      ],
+      [
+        "September",
+        22.9,
+        28,
+        12.2
+      ],
+      [
+        "October",
+        17.5,
+        51,
+        11.0
+      ],
+      [
+        "November",
+        10.7,
+        55,
+        9.9
+      ],
+      [
+        "December",
+        7.6,
+        50,
+        9.4
+      ]
+    ],
+    "minutes": [
+      25,
+      40,
+      50
+    ],
+    "priority": 2,
+    "stops": [
+      [
+        "Plaza del Pópulo",
+        "Look for the fountain and animal sculptures before heading into the lanes. This square offers more room for a group than the college entrances.",
+        "https://www.google.com/maps/search/?api=1&query=Plaza%20del%20P%C3%B3pulo%2C%20Baeza%2C%20Spain"
+      ],
+      [
+        "Antigua Universidad de Baeza",
+        "Find the former teaching spaces associated with Antonio Machado if public access permits. His time here adds a twentieth-century voice to the Renaissance walk.",
+        "https://www.google.com/maps/search/?api=1&query=Antigua%20Universidad%20de%20Baeza%2C%20Baeza%2C%20Spain"
+      ],
+      [
+        "Baeza Cathedral",
+        "Walk around the building towards the edge of town. The view of olive groves gives context to the agricultural wealth behind the stone streets.",
+        "https://www.google.com/maps/search/?api=1&query=Baeza%20Cathedral%2C%20Baeza%2C%20Spain"
+      ]
+    ]
+  }
+}

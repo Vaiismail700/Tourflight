@@ -1,0 +1,228 @@
+{
+  "city": "Bourges",
+  "heading": "Bourges",
+  "historyTitle": "Five aisles of coloured light",
+  "focus": "Five aisles of coloured light",
+  "seoTitle": "Bourges travel guide · Five aisles of coloured light",
+  "summary": "Explore Bourges from Bourges Cathedral to Palais Jacques-Cœur. Plan your stops, meals and transfers.",
+  "history": [
+    "Enter the cathedral and move sideways before looking towards the altar. Each step changes the overlap of arches and the amount of coloured light reaching the floor."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Builders of Saint-Étienne organised the Gothic cathedral without a projecting transept. A succession of aisles of different heights produced a stepped section that can be read from outside. Merchant wealth later found a different expression at the palace of Jacques Cœur.",
+      "more": [
+        "Seen in section, the central vessel and its paired aisles rise at different levels. Light can enter through more than one band of windows. Follow a shaft of light to the floor and ask which wall contains the opening that produced it.",
+        "Bourges Cathedral first entered the World Heritage List in 1992."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Count the aisles and sketch a simple roof outline before stepping into the garden to check it. At the palace, look for a heart as a play on the owner’s name.",
+      "more": []
+    },
+    {
+      "title": "A wetland inside the city",
+      "text": "On another morning walk beside the Marais de Bourges, where plots of garden meet a network of water channels. The contrast with the ordered palace courtyard is striking. Paths may run beside private gardens, so follow the public way and plan for mud after sustained rain.",
+      "more": []
+    },
+    {
+      "title": "When to go to Bourges",
+      "text": "For an outdoor visit to Bourges, compare June (18.1°C, about 63 mm of precipitation and 15.7 hours of daylight) with September (16.3°C, about 48 mm of precipitation and 12.3 hours of daylight). The earlier trip gives you roughly 3.4 more hours of light for the last stop at Palais Jacques-Cœur.",
+      "more": [
+        "July has the highest monthly mean near Bourges at 20.3°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to 3.0°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "May averages about 78 mm of precipitation over the month, compared with 48 mm in February. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Bourges",
+      "text": "Compare flights with a train from Paris Austerlitz. From Bourges station the cathedral stands beyond the lower streets and gardens.",
+      "more": [
+        "Paris-Orly Airport (ORY) is one possible gateway, roughly 184 km from Bourges in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Where should we stand to understand the cathedral’s width?",
+      "text": "Choose the western approach for the five entrances, then move around to the garden to see the differing roof levels. Visitors with limited energy can learn the main idea from these two outside views and a few minutes in the nearest aisle.",
+      "more": []
+    },
+    {
+      "title": "Another destination to explore",
+      "text": "The Fontainebleau route begins at Cour du Cheval Blanc. Follow the guide “A palace written over many reigns”. The two centres are about 150 km apart as the crow flies. Price the onward leg as a separate journey, including the transfer between accommodation and the departure point.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Bourges",
+    "text": "If you can make only one stop, choose Bourges Cathedral and set aside about 1 hour 5 minutes. For all three, budget 2 hours 40 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider near the cathedral gardens for a quiet base or the station side for transfers. For a food break in Bourges, look for a lentil dish from Berry with local goat cheese."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Benjamin Smith",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file": "eu-Bourges.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bourges_-_Rue_Pelvoysin.jpg",
+    "w": 960,
+    "h": 798,
+    "alt": "Rue Pelvoysin in Bourges",
+    "caption": "Rue Pelvoysin in Bourges",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Bourges Cathedral",
+      "https://whc.unesco.org/en/list/635/"
+    ],
+    [
+      "Bourges · background and bibliography",
+      "https://en.wikipedia.org/wiki/Bourges"
+    ],
+    [
+      "NASA POWER · monthly climate data for Bourges",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=2.396&latitude=47.079&format=JSON"
+    ],
+    [
+      "ORY · OurAirports",
+      "https://ourairports.com/airports/LFPO/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Bourges Cathedral",
+      "url": "https://whc.unesco.org/en/list/635/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Fontainebleau · A palace written over many reigns",
+      "section": "next",
+      "url": "/hotels/europe/fr/Fontainebleau.html"
+    },
+    {
+      "label": "Provins · Merchants at the Champagne fairs",
+      "section": "next",
+      "url": "/hotels/europe/fr/Provins.html"
+    },
+    {
+      "label": "Explore Fontainebleau",
+      "url": "/hotels/europe/fr/Fontainebleau.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Bourges · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=2.396&latitude=47.079&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "ORY · airport reference",
+      "url": "https://ourairports.com/airports/LFPO/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        3.0,
+        62,
+        8.7
+      ],
+      [
+        "February",
+        3.6,
+        48,
+        10.0
+      ],
+      [
+        "March",
+        6.9,
+        59,
+        11.6
+      ],
+      [
+        "April",
+        10.5,
+        58,
+        13.4
+      ],
+      [
+        "May",
+        14.1,
+        78,
+        14.9
+      ],
+      [
+        "June",
+        18.1,
+        63,
+        15.7
+      ],
+      [
+        "July",
+        20.3,
+        60,
+        15.4
+      ],
+      [
+        "August",
+        20.0,
+        59,
+        14.1
+      ],
+      [
+        "September",
+        16.3,
+        48,
+        12.3
+      ],
+      [
+        "October",
+        12.2,
+        73,
+        10.6
+      ],
+      [
+        "November",
+        7.0,
+        66,
+        9.1
+      ],
+      [
+        "December",
+        3.6,
+        71,
+        8.3
+      ]
+    ],
+    "minutes": [
+      65,
+      25,
+      70
+    ],
+    "priority": 0,
+    "stops": [
+      [
+        "Bourges Cathedral",
+        "Use a side aisle to trace a sequence of stained-glass scenes. Binoculars help more than a rushed attempt to cover every window.",
+        "https://www.google.com/maps/search/?api=1&query=Bourges%20Cathedral%2C%20Bourges%2C%20France"
+      ],
+      [
+        "Jardin de l’Archevêché",
+        "Compare the garden elevation with the drawing made inside. This is also a convenient rest between the sacred and domestic parts of the day.",
+        "https://www.google.com/maps/search/?api=1&query=Jardin%20de%20l%E2%80%99Archev%C3%AAch%C3%A9%2C%20Bourges%2C%20France"
+      ],
+      [
+        "Palais Jacques-Cœur",
+        "Look for the distinction between a service door and a formal entrance. Ask how supplies could enter while a guest was being received.",
+        "https://www.google.com/maps/search/?api=1&query=Palais%20Jacques-C%C5%93ur%2C%20Bourges%2C%20France"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "city": "Nice",
+  "heading": "Nice",
+  "historyTitle": "Winter visitors and a seaside promenade",
+  "focus": "Winter visitors and a seaside promenade",
+  "seoTitle": "Nice travel guide · Winter visitors and a seaside promenade",
+  "summary": "Explore Nice from Cours Saleya to Promenade des Anglais. Plan your stops, meals and transfers.",
+  "history": [
+    "Stand facing the hotels for a minute with the sea behind you. The balconies reveal how completely the view across the bay became part of the architecture."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Affluent visitors from northern Europe came to Nice for mild winters. The nineteenth-century resort expanded beyond the old streets, adding gardens, villas and a promenade associated with its English community. Summer beach tourism came to dominate much later.",
+      "more": [
+        "The English promenade grew from a much smaller path along the sea. The history of the resort involves the work of gardeners, builders and hotel staff as well as affluent guests. Look for the less prominent service entrances behind the most elaborate public frontages.",
+        "Nice, Winter Resort Town of the Riviera first entered the World Heritage List in 2021."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Pick a building set back behind trees and another beside the pavement. Which parts of a winter visitor’s daily routine could be seen from the street?",
+      "more": []
+    },
+    {
+      "title": "The city above the market",
+      "text": "Use Castle Hill for a wider look at the edge of the older streets. The harbour on one side and the long curve of the promenade on the other explain the difference between a port arrival and a resort arrival. Choose a return method before climbing in summer heat.",
+      "more": []
+    },
+    {
+      "title": "When to go to Nice",
+      "text": "For an outdoor visit to Nice, compare May (17.4°C, about 48 mm of precipitation and 14.5 hours of daylight) with October (18.2°C, about 88 mm of precipitation and 10.8 hours of daylight). The earlier trip gives you roughly 3.7 more hours of light for the last stop at Promenade des Anglais.",
+      "more": [
+        "August has the highest monthly mean near Nice at 24.2°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In February the mean falls to 10.5°C. Check evening conditions before deciding how far to walk back after dinner.",
+        "November averages about 123 mm of precipitation over the month, compared with 17 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Nice",
+      "text": "Check which tram stop serves the old town or your hotel. The airport is west of the city, while the port and Castle Hill are towards the eastern end of the promenade.",
+      "more": [
+        "Nice-Côte d'Azur Airport (NCE) is one possible gateway, roughly 6 km from Nice in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "What if we are travelling with someone who wants the sea but dislikes beach activity?",
+      "text": "Stay on the promenade and choose a seat near the garden. The water, passing walkers and resort façades provide the central experience without going down onto the pebbles. Market lanes nearby offer a change of scene.",
+      "more": []
+    },
+    {
+      "title": "Another destination to explore",
+      "text": "The Orange route begins at Arc de Triomphe d’Orange. Follow the guide “A Roman stage with its wall intact”. The two centres are about 203 km apart as the crow flies. Price the onward leg as a separate journey, including the transfer between accommodation and the departure point.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Nice",
+    "text": "If you can make only one stop, choose Promenade des Anglais and set aside about 45 minutes. For all three, budget 1 hour 55 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the edge of Vieux Nice for markets or the tram corridor for airport travel. For a food break in Nice, look for socca, a thin chickpea pancake best eaten hot."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Spike",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file": "eu-Nice.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nice_from_Castle_Hill_01.jpg",
+    "w": 960,
+    "h": 325,
+    "alt": "Nice seen from Castle Hill",
+    "caption": "Nice seen from Castle Hill",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Nice, Winter Resort Town of the Riviera",
+      "https://whc.unesco.org/en/list/1635/"
+    ],
+    [
+      "Nice · background and bibliography",
+      "https://en.wikipedia.org/wiki/Nice"
+    ],
+    [
+      "NASA POWER · monthly climate data for Nice",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=7.266&latitude=43.703&format=JSON"
+    ],
+    [
+      "NCE · OurAirports",
+      "https://ourairports.com/airports/LFMN/"
+    ],
+    [
+      "Nice · local information",
+      "https://www.nice.fr/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Nice, Winter Resort Town of the Riviera",
+      "url": "https://whc.unesco.org/en/list/1635/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Local information for Nice",
+      "url": "https://www.nice.fr/",
+      "section": "stay"
+    },
+    {
+      "label": "Orange · A Roman stage with its wall intact",
+      "section": "next",
+      "url": "/hotels/europe/fr/Orange.html"
+    },
+    {
+      "label": "Turin · Royal squares and long sight lines",
+      "section": "next",
+      "url": "/hotels/europe/it/Turin.html"
+    },
+    {
+      "label": "Explore Orange",
+      "url": "/hotels/europe/fr/Orange.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Nice · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=7.266&latitude=43.703&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "NCE · airport reference",
+      "url": "https://ourairports.com/airports/LFMN/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        10.7,
+        55,
+        9.1
+      ],
+      [
+        "February",
+        10.5,
+        53,
+        10.2
+      ],
+      [
+        "March",
+        12.1,
+        62,
+        11.6
+      ],
+      [
+        "April",
+        14.2,
+        56,
+        13.2
+      ],
+      [
+        "May",
+        17.4,
+        48,
+        14.5
+      ],
+      [
+        "June",
+        21.3,
+        29,
+        15.2
+      ],
+      [
+        "July",
+        23.9,
+        17,
+        15.0
+      ],
+      [
+        "August",
+        24.2,
+        23,
+        13.8
+      ],
+      [
+        "September",
+        21.5,
+        46,
+        12.3
+      ],
+      [
+        "October",
+        18.2,
+        88,
+        10.8
+      ],
+      [
+        "November",
+        14.6,
+        123,
+        9.4
+      ],
+      [
+        "December",
+        11.9,
+        81,
+        8.8
+      ]
+    ],
+    "minutes": [
+      45,
+      25,
+      45
+    ],
+    "priority": 2,
+    "stops": [
+      [
+        "Cours Saleya",
+        "Arrive during market hours if stalls are a priority. On a quieter day, use the surrounding shutters and balconies to introduce the older town.",
+        "https://www.google.com/maps/search/?api=1&query=Cours%20Saleya%2C%20Nice%2C%20France"
+      ],
+      [
+        "Jardin Albert Ier",
+        "Walk west into the garden for a seated pause. The change from close streets to open planting marks the transition to the resort.",
+        "https://www.google.com/maps/search/?api=1&query=Jardin%20Albert%20Ier%2C%20Nice%2C%20France"
+      ],
+      [
+        "Promenade des Anglais",
+        "Set a turnaround landmark along the promenade. A short stretch includes the bay, palms and grand hotels, with no need to walk the whole seafront.",
+        "https://www.google.com/maps/search/?api=1&query=Promenade%20des%20Anglais%2C%20Nice%2C%20France"
+      ]
+    ]
+  }
+}

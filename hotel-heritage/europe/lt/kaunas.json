@@ -1,0 +1,228 @@
+{
+  "city": "Kaunas",
+  "heading": "Kaunas",
+  "historyTitle": "A temporary capital in modern lines",
+  "focus": "A temporary capital in modern lines",
+  "seoTitle": "Kaunas travel guide · A temporary capital in modern lines",
+  "summary": "Explore Kaunas from Kaunas Central Post Office to Žaliakalnis Funicular. Plan your stops, meals and transfers.",
+  "history": [
+    "Look for curved corners, circular windows and lettering built into façades. A walk through Kaunas can feel like browsing an interwar design catalogue at the scale of an entire street."
+  ],
+  "chapters": [
+    {
+      "title": "How Kaunas took shape",
+      "text": "Between the world wars Kaunas served as Lithuania’s provisional capital. Offices, schools and apartment houses rose quickly as the state needed institutions and people needed homes. Local architects adapted international modernism to a city divided between a valley and steep residential hills.",
+      "more": [
+        "A temporary capital still needed permanent water, housing, postal services and cultural institutions. That tension is central to Kaunas. Compare a building representing national government with one designed to earn rent, then look for the same practical concern with daylight in both.",
+        "Modernist Kaunas: Architecture of Optimism, 1919-1939 first entered the World Heritage List in 2023."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Choose an office and an apartment block. Ask where a person would find the staircase from the pattern of windows alone. Confirm funicular operation before promising the ascent.",
+      "more": []
+    },
+    {
+      "title": "A building designed for the sky",
+      "text": "The long history of Christ’s Resurrection Basilica includes decades of industrial use during the Soviet period. From the hill its scale is clearer than in a photograph of the front. Find a view back to the lower town and connect the white monument to the interwar desire for a national landmark.",
+      "more": []
+    },
+    {
+      "title": "When to go to Kaunas",
+      "text": "For an outdoor visit to Kaunas, compare June (16.0°C, about 81 mm of precipitation and 17 hours of daylight) with August (17.6°C, about 86 mm of precipitation and 14.7 hours of daylight). The earlier trip gives you roughly 2.3 more hours of light for the last stop at Žaliakalnis Funicular.",
+      "more": [
+        "July has the highest monthly mean near Kaunas at 18.5°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to -5.6°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "July averages about 99 mm of precipitation over the month, compared with 44 mm in February. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Kaunas",
+      "text": "Plan the airport bus or transfer around the central avenue. A stop in the lower city can be geographically close to a hotel on the hill but leave a considerable climb.",
+      "more": [
+        "Kaunas International Airport (KUN) is one possible gateway, roughly 15 km from Kaunas in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "What is the most useful photograph to bring to Kaunas?",
+      "text": "A street view taken between the world wars helps the group separate the original façade from modern ground-floor alterations. Match window spacing and corners first, as shop signs and street names are less reliable guides to the same building.",
+      "more": []
+    },
+    {
+      "title": "Another destination to explore",
+      "text": "The Vilnius route begins at Cathedral Square Vilnius. Follow the guide “Courtyards in a capital of many faiths”. The two centres are about 92 km apart as the crow flies. Allow for the actual road or rail journey before deciding whether to return to Kaunas for the night.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Kaunas",
+    "text": "If you can make only one stop, choose Laisvės alėja and set aside about 45 minutes. For all three, budget 1 hour 40 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider Naujamiestis for the modernist avenue or Žaliakalnis for residential architecture. For a food break in Kaunas, look for a potato pancake with sour cream."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "BigHead",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file": "eu-Kaunas.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kauno_senamiestis_by_Augustas_Didzgalvis.jpg",
+    "w": 960,
+    "h": 640,
+    "alt": "The old town of Kaunas",
+    "caption": "The old town of Kaunas",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Modernist Kaunas: Architecture of Optimism, 1919-1939",
+      "https://whc.unesco.org/en/list/1661/"
+    ],
+    [
+      "Kaunas · background and bibliography",
+      "https://en.wikipedia.org/wiki/Kaunas"
+    ],
+    [
+      "NASA POWER · monthly climate data for Kaunas",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=23.886&latitude=54.897&format=JSON"
+    ],
+    [
+      "KUN · OurAirports",
+      "https://ourairports.com/airports/EYKA/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Modernist Kaunas: Architecture of Optimism, 1919-1939",
+      "url": "https://whc.unesco.org/en/list/1661/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Vilnius · Courtyards in a capital of many faiths",
+      "section": "next",
+      "url": "/hotels/europe/lt/Vilnius.html"
+    },
+    {
+      "label": "Riga · From merchant yards to Art Nouveau",
+      "section": "next",
+      "url": "/hotels/europe/lv/Riga.html"
+    },
+    {
+      "label": "Explore Vilnius",
+      "url": "/hotels/europe/lt/Vilnius.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Kaunas · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=23.886&latitude=54.897&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "KUN · airport reference",
+      "url": "https://ourairports.com/airports/EYKA/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        -5.6,
+        58,
+        7.5
+      ],
+      [
+        "February",
+        -4.6,
+        44,
+        9.4
+      ],
+      [
+        "March",
+        0.1,
+        46,
+        11.4
+      ],
+      [
+        "April",
+        6.5,
+        44,
+        13.8
+      ],
+      [
+        "May",
+        12.6,
+        65,
+        15.8
+      ],
+      [
+        "June",
+        16.0,
+        81,
+        17.0
+      ],
+      [
+        "July",
+        18.5,
+        99,
+        16.6
+      ],
+      [
+        "August",
+        17.6,
+        86,
+        14.7
+      ],
+      [
+        "September",
+        12.8,
+        56,
+        12.4
+      ],
+      [
+        "October",
+        6.6,
+        70,
+        10.2
+      ],
+      [
+        "November",
+        2.1,
+        60,
+        8.1
+      ],
+      [
+        "December",
+        -2.6,
+        57,
+        7.0
+      ]
+    ],
+    "minutes": [
+      20,
+      45,
+      35
+    ],
+    "priority": 1,
+    "stops": [
+      [
+        "Kaunas Central Post Office",
+        "Study the exterior from across the avenue and look for the transition between large public windows and smaller offices. Check whether any interior programme is available.",
+        "https://www.google.com/maps/search/?api=1&query=Kaunas%20Central%20Post%20Office%2C%20Kaunas%2C%20Lithuania"
+      ],
+      [
+        "Laisvės alėja",
+        "Choose two adjoining façades and find the different ways architects treated corners. The pedestrian avenue also works for a lunch break.",
+        "https://www.google.com/maps/search/?api=1&query=Laisv%C4%97s%20al%C4%97ja%2C%20Kaunas%2C%20Lithuania"
+      ],
+      [
+        "Žaliakalnis Funicular",
+        "Locate the lower station before setting a meeting point above. If services are suspended, use a separate ride instead of assuming stairs suit everyone.",
+        "https://www.google.com/maps/search/?api=1&query=%C5%BDaliakalnis%20Funicular%2C%20Kaunas%2C%20Lithuania"
+      ]
+    ]
+  }
+}

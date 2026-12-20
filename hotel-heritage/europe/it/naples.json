@@ -1,0 +1,237 @@
+{
+  "city": "Naples",
+  "heading": "Naples",
+  "historyTitle": "Naples beneath the laundry lines",
+  "focus": "Naples beneath the laundry lines",
+  "seoTitle": "Naples travel guide · Naples beneath the laundry lines",
+  "summary": "Explore Naples from Piazza San Gaetano to Via San Gregorio Armeno. Plan your stops, meals and transfers.",
+  "history": [
+    "At a crossroads on the decumani, look in four directions. Long street alignments reveal an ancient plan beneath balconies, shop signs and contemporary street life."
+  ],
+  "chapters": [
+    {
+      "title": "How Naples took shape",
+      "text": "Greek Neapolis grew on a regular street grid adapted by Roman settlers. Beneath San Lorenzo Maggiore, remains of commercial spaces show how later religious buildings occupied older urban ground. The craft of making nativity scenes still supports workshops on San Gregorio Armeno.",
+      "more": [
+        "The Via dei Tribunali follows one of the principal ancient alignments. At a much smaller scale, workshops make figures for the presepe, the traditional nativity scene. Both the street and the model city allow ordinary traders and familiar contemporary faces to occupy a historic setting.",
+        "Historic Centre of Naples first entered the World Heritage List in 1995."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Choose one workshop window and look for a figure from modern public life. Why would a maker place a contemporary personality in an ancient story? Keep doorways free for customers.",
+      "more": []
+    },
+    {
+      "title": "A collection across the bay",
+      "text": "The National Archaeological Museum holds important works from the Vesuvian towns. A mosaic seen in isolation can be difficult to place, so ask whether it belonged under feet, above a doorway or on a garden wall. Use the room label to check the answer before planning a day at Pompeii.",
+      "more": []
+    },
+    {
+      "title": "When to go to Naples",
+      "text": "For an outdoor visit to Naples, compare May (17.5°C, about 47 mm of precipitation and 14.3 hours of daylight) with October (17.1°C, about 76 mm of precipitation and 10.9 hours of daylight). The earlier trip gives you roughly 3.4 more hours of light for the last stop at Via San Gregorio Armeno.",
+      "more": [
+        "August has the highest monthly mean near Naples at 25.7°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 7.2°C. Check evening conditions before deciding how far to walk back after dinner.",
+        "November averages about 116 mm of precipitation over the month, compared with 24 mm in August. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Naples",
+      "text": "An airport transfer to Napoli Centrale still leaves a local journey. A stop near Piazza Cavour can suit the northern edge of the historic street network.",
+      "more": [
+        "Naples International Airport (NAP) is one possible gateway, roughly 7 km from Naples in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Can we stay above ground and still understand ancient Naples?",
+      "text": "Use two parallel streets and one cross lane to reconstruct the grid. A visit to a church or an open courtyard can show how large buildings fill earlier blocks. The underground circuit adds evidence but is unnecessary for the basic orientation.",
+      "more": []
+    },
+    {
+      "title": "Where to go next from Naples",
+      "text": "The Pompei route begins at Porta Marina Pompeii. Follow the guide “A Roman street before the eruption”. The two centres are about 23 km apart as the crow flies. Allow for the actual road or rail journey before deciding whether to return to Naples for the night.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Naples",
+    "text": "If you can make only one stop, choose San Lorenzo Maggiore Naples and set aside about 1 hour 5 minutes. For all three, budget 2 hours on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the historic centre for street life or Toledo for metro connections. For a food break in Naples, look for a folded pizza a portafoglio."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Richard Nevell",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file": "eu-Naples.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Napoli_-_Maschio_Angioino_-_202209302342_3.jpg",
+    "w": 960,
+    "h": 540,
+    "alt": "Castel Nuovo in Naples",
+    "caption": "Castel Nuovo in Naples",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Historic Centre of Naples",
+      "https://whc.unesco.org/en/list/726/"
+    ],
+    [
+      "Naples · background and bibliography",
+      "https://en.wikipedia.org/wiki/Naples"
+    ],
+    [
+      "NASA POWER · monthly climate data for Naples",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=14.249&latitude=40.836&format=JSON"
+    ],
+    [
+      "NAP · OurAirports",
+      "https://ourairports.com/airports/LIRN/"
+    ],
+    [
+      "Naples · local information",
+      "https://comune.napoli.it"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Historic Centre of Naples",
+      "url": "https://whc.unesco.org/en/list/726/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Local information for Naples",
+      "url": "https://comune.napoli.it",
+      "section": "stay"
+    },
+    {
+      "label": "Pompei · A Roman street before the eruption",
+      "section": "next",
+      "url": "/hotels/europe/it/Pompei.html"
+    },
+    {
+      "label": "Caserta · The long view from a Bourbon palace",
+      "section": "next",
+      "url": "/hotels/europe/it/Caserta.html"
+    },
+    {
+      "label": "Explore Pompei",
+      "url": "/hotels/europe/it/Pompei.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Naples · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=14.249&latitude=40.836&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "NAP · airport reference",
+      "url": "https://ourairports.com/airports/LIRN/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        7.2,
+        88,
+        9.4
+      ],
+      [
+        "February",
+        7.6,
+        67,
+        10.4
+      ],
+      [
+        "March",
+        10.0,
+        70,
+        11.7
+      ],
+      [
+        "April",
+        13.3,
+        56,
+        13.1
+      ],
+      [
+        "May",
+        17.5,
+        47,
+        14.3
+      ],
+      [
+        "June",
+        22.5,
+        33,
+        14.9
+      ],
+      [
+        "July",
+        25.5,
+        25,
+        14.7
+      ],
+      [
+        "August",
+        25.7,
+        24,
+        13.6
+      ],
+      [
+        "September",
+        21.1,
+        68,
+        12.3
+      ],
+      [
+        "October",
+        17.1,
+        76,
+        10.9
+      ],
+      [
+        "November",
+        12.6,
+        116,
+        9.7
+      ],
+      [
+        "December",
+        8.5,
+        84,
+        9.1
+      ]
+    ],
+    "minutes": [
+      20,
+      65,
+      35
+    ],
+    "priority": 1,
+    "stops": [
+      [
+        "Piazza San Gaetano",
+        "Stand away from the crossing and find the long east–west street. The nearby churches make useful markers in a complicated network of lanes.",
+        "https://www.google.com/maps/search/?api=1&query=Piazza%20San%20Gaetano%2C%20Naples%2C%20Italy"
+      ],
+      [
+        "San Lorenzo Maggiore Naples",
+        "Check the underground circuit and its stairs before paying. Identify the old shopfronts in relation to today’s street above.",
+        "https://www.google.com/maps/search/?api=1&query=San%20Lorenzo%20Maggiore%20Naples%2C%20Naples%2C%20Italy"
+      ],
+      [
+        "Via San Gregorio Armeno",
+        "Use a single short stretch for the workshops. During the Christmas season agree on an exit point before entering the densest shopping area.",
+        "https://www.google.com/maps/search/?api=1&query=Via%20San%20Gregorio%20Armeno%2C%20Naples%2C%20Italy"
+      ]
+    ]
+  }
+}

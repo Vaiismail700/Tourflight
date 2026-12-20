@@ -1,0 +1,237 @@
+{
+  "city": "Ubeda",
+  "heading": "Úbeda",
+  "historyTitle": "A secretary’s Renaissance square",
+  "focus": "A secretary’s Renaissance square",
+  "seoTitle": "Úbeda travel guide · A secretary’s Renaissance square",
+  "summary": "Explore Úbeda from Plaza Vázquez de Molina to Palacio de las Cadenas. Plan your stops, meals and transfers.",
+  "history": [
+    "The finest introduction to Úbeda is to turn slowly in the Plaza Vázquez de Molina. A chapel, a palace and a public building each address the square with a different degree of ceremony."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Francisco de los Cobos rose to influence in the service of Charles V. His funerary chapel brought the language of the Italian Renaissance into an Andalusian town enriched by agriculture and elite patronage. Andrés de Vandelvira helped turn that ambition into stone.",
+      "more": [
+        "The palace now associated with the town council was commissioned for Juan Vázquez de Molina, another powerful royal secretary. Connecting the two patrons explains why such elaborate private commissions face the same open space. Official rank translated into a lasting public claim on the townscape.",
+        "Renaissance Monumental Ensembles of Úbeda and Baeza first entered the World Heritage List in 2003."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Look for the difference between a family coat of arms and a religious image. Ask which of them an approaching visitor could read from the opposite end of the square.",
+      "more": []
+    },
+    {
+      "title": "A potter’s town",
+      "text": "The San Millán neighbourhood offers a change of pace from the formal square. Look for green-glazed pottery and ask a seller how the surface changes in firing. A workshop visit by arrangement can connect the clay of ordinary containers with the town’s more celebrated work in stone.",
+      "more": []
+    },
+    {
+      "title": "When to go to Úbeda",
+      "text": "For an outdoor visit to Úbeda, compare May (17.8°C, about 28 mm of precipitation and 14 hours of daylight) with October (16.6°C, about 42 mm of precipitation and 11 hours of daylight). The earlier trip gives you roughly 3.0 more hours of light for the last stop at Palacio de las Cadenas.",
+      "more": [
+        "July has the highest monthly mean near Úbeda at 27.6°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 5.9°C. Check evening conditions before deciding how far to walk back after dinner.",
+        "March averages about 50 mm of precipitation over the month, compared with 3 mm in July. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Úbeda",
+      "text": "Look for an intercity coach into Úbeda or a connection from Linares-Baeza rail station. Despite the station name, it is outside both Renaissance centres.",
+      "more": [
+        "F.G.L. Airport Granada-Jaén Airport (GRX) is one possible gateway, roughly 98 km from Úbeda in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Can a visitor interested in crafts enjoy the square?",
+      "text": "Look for tool marks, repeating ornaments and material changes around the chapel door. Pair this with a pottery visit by arrangement. That combination shows what can be achieved by subtracting material from stone and by shaping wet clay before firing.",
+      "more": []
+    },
+    {
+      "title": "Where to go next from Úbeda",
+      "text": "The Baeza route begins at Plaza del Pópulo. Follow the guide “A university among olive groves”. The two centres are about 9 km apart as the crow flies. Allow for the actual road or rail journey before deciding whether to return to Úbeda for the night.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Úbeda",
+    "text": "If you can make only one stop, choose Plaza Vázquez de Molina and set aside about 25 minutes. For all three, budget 1 hour 40 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider near Calle Real for a short approach to the main square. For a food break in Úbeda, look for olive oil from the surrounding Jaén groves on toasted bread."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Mihael Grmek",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "file": "eu-Ubeda.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ubeda_001.jpg",
+    "w": 960,
+    "h": 642,
+    "alt": "The historic townscape of Úbeda",
+    "caption": "The historic townscape of Úbeda",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Renaissance Monumental Ensembles of Úbeda and Baeza",
+      "https://whc.unesco.org/en/list/522/"
+    ],
+    [
+      "Úbeda · background and bibliography",
+      "https://en.wikipedia.org/wiki/%C3%9Abeda"
+    ],
+    [
+      "NASA POWER · monthly climate data for Úbeda",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-3.372&latitude=38.014&format=JSON"
+    ],
+    [
+      "GRX · OurAirports",
+      "https://ourairports.com/airports/LEGR/"
+    ],
+    [
+      "Úbeda · local information",
+      "https://www.ubeda.es/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Renaissance Monumental Ensembles of Úbeda and Baeza",
+      "url": "https://whc.unesco.org/en/list/522/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Local information for Úbeda",
+      "url": "https://www.ubeda.es/",
+      "section": "stay"
+    },
+    {
+      "label": "Baeza · A university among olive groves",
+      "section": "next",
+      "url": "/hotels/europe/es/Baeza.html"
+    },
+    {
+      "label": "Antequera · Stone chambers facing a mountain",
+      "section": "next",
+      "url": "/hotels/europe/es/Antequera.html"
+    },
+    {
+      "label": "Explore Baeza",
+      "url": "/hotels/europe/es/Baeza.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Úbeda · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-3.372&latitude=38.014&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "GRX · airport reference",
+      "url": "https://ourairports.com/airports/LEGR/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        5.9,
+        34,
+        9.6
+      ],
+      [
+        "February",
+        6.9,
+        36,
+        10.6
+      ],
+      [
+        "March",
+        9.9,
+        50,
+        11.7
+      ],
+      [
+        "April",
+        13.1,
+        43,
+        13.0
+      ],
+      [
+        "May",
+        17.8,
+        28,
+        14.0
+      ],
+      [
+        "June",
+        23.9,
+        10,
+        14.6
+      ],
+      [
+        "July",
+        27.6,
+        3,
+        14.4
+      ],
+      [
+        "August",
+        27.1,
+        7,
+        13.5
+      ],
+      [
+        "September",
+        21.9,
+        28,
+        12.2
+      ],
+      [
+        "October",
+        16.6,
+        42,
+        11.0
+      ],
+      [
+        "November",
+        9.7,
+        47,
+        9.9
+      ],
+      [
+        "December",
+        6.8,
+        40,
+        9.4
+      ]
+    ],
+    "minutes": [
+      25,
+      50,
+      25
+    ],
+    "priority": 0,
+    "stops": [
+      [
+        "Plaza Vázquez de Molina",
+        "Stand near the centre and find the chapel and palace facing different parts of the open space. Morning light is useful for reading relief carving.",
+        "https://www.google.com/maps/search/?api=1&query=Plaza%20V%C3%A1zquez%20de%20Molina%2C%20%C3%9Abeda%2C%20Spain"
+      ],
+      [
+        "Sacra Capilla del Salvador",
+        "Look for the sculpted programme framing the entrance. If the chapel is in use, consider how its dome contributes to the view from the square.",
+        "https://www.google.com/maps/search/?api=1&query=Sacra%20Capilla%20del%20Salvador%2C%20%C3%9Abeda%2C%20Spain"
+      ],
+      [
+        "Palacio de las Cadenas",
+        "Compare the many evenly spaced windows with the more concentrated decoration at the chapel door. The exterior is enough for this part of the discussion.",
+        "https://www.google.com/maps/search/?api=1&query=Palacio%20de%20las%20Cadenas%2C%20%C3%9Abeda%2C%20Spain"
+      ]
+    ]
+  }
+}

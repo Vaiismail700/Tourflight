@@ -190,3 +190,26 @@ html[lang="bn"] .article-contents, html[lang="ar"] .article-contents { font-fami
 .history-feature .context-photo { max-width: 30rem; }
 .history-feature .context-photo figcaption strong { color: var(--ink); }
 
+
+.eu-stops{list-style:none;margin:1.6rem 0 0;padding:0;counter-reset:tour}
+.eu-stops li{position:relative;padding:0 0 1.6rem 2.9rem;counter-increment:tour}
+.eu-stops li:before{content:counter(tour);position:absolute;left:0;top:-.15rem;display:grid;place-items:center;width:2.1rem;height:2.1rem;background:#175b57;color:#fff;border-radius:50%;font-weight:700}
+.eu-stops li:not(:last-child):after{content:"";position:absolute;left:1rem;top:2.2rem;bottom:.5rem;border-left:2px dotted #a6bfba}
+.eu-stops h3{margin:0 0 .6rem}.eu-stops p{margin:0}.eu-map{display:inline-flex;align-items:center;min-height:44px;font-weight:650}
+.eu-months{border:1px solid #c0d9d1;border-radius:12px;padding:1rem;background:#fff;margin-top:1.3rem}
+.eu-months summary{color:#175b57;font-weight:700;cursor:pointer}
+.eu-months table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:clamp(.81rem,2.4vw,.95rem)}
+.eu-months caption{text-align:left;padding:.65rem 0}.eu-months th,.eu-months td{padding:.36rem;text-align:right;border-bottom:1px solid #dee9e5}
+.eu-months th:first-child{text-align:left}.eu-months td:last-child{background:linear-gradient(90deg,#d4efe8 var(--day),transparent var(--day))}
+.eu-months small{display:block;line-height:1.55;margin-top:1rem;color:#465b64}
+@media(max-width:430px){.eu-months{padding:.65rem}.eu-months th,.eu-months td{padding:.32rem .12rem}.eu-stops li{padding-left:2.6rem}}
+
+.eu-estimate{display:inline-block;padding:.18rem .6rem;background:#e5f2ed;color:#15514b;border-radius:.4rem;font-weight:650;margin:.1rem 0 .55rem}
+
+.tf-pages{flex-basis:100%;padding:12px;background:var(--wash);border-radius:8px}
+.tf-pages summary{cursor:pointer;font-weight:650}
+.tf-pages div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:8px;margin-top:12px}
+.tf-pages div>*{padding:10px;background:white;border-radius:5px;overflow-wrap:anywhere}
+.tf-pages [aria-current]{background:var(--teal);color:white}
+.tf-neighbours{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;margin-block:20px}
+.tf-neighbours a{display:inline-block;padding:8px 0}.tf-neighbours a:first-child{font-weight:700}

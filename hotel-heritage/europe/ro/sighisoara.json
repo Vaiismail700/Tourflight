@@ -1,0 +1,237 @@
+{
+  "city": "Sighișoara",
+  "heading": "Sighișoara",
+  "historyTitle": "Guild towers on a Transylvanian hill",
+  "focus": "Guild towers on a Transylvanian hill",
+  "seoTitle": "Sighișoara travel guide · Guild towers on a Transylvanian hill",
+  "summary": "Explore Sighișoara from Clock Tower Sighișoara to Scholars’ Stairs. Plan your stops, meals and transfers.",
+  "history": [
+    "Each turn around the citadel changes which tower dominates the skyline. Their names offer a way to reconstruct the working lives of the people who maintained the walls."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "German-speaking settlers known as Transylvanian Saxons helped develop this trading town. Craft guilds took responsibility for sections of the defences. A covered wooden stair linked the inhabited citadel with the school and church higher on the hill.",
+      "more": [
+        "Several towers take their names from crafts such as tailoring, rope making and tinsmithing. The labels preserve a social map of the fortified settlement. Look for a difference between the public clock tower serving the whole town and smaller positions entrusted to occupational groups.",
+        "Historic Centre of Sighişoara first entered the World Heritage List in 1999."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Choose a guild tower and ask which tools of its trade might help with repairs. Offer the square as a meeting place for anyone skipping the long covered climb.",
+      "more": []
+    },
+    {
+      "title": "Music, school and language",
+      "text": "On the hill the school and church give an opening to discuss how language was transmitted through education and worship. Look at inscriptions from different periods before deciding what language a street once spoke. A modern souvenir about Dracula offers a very different, literary image of the town.",
+      "more": []
+    },
+    {
+      "title": "When to go to Sighișoara",
+      "text": "For an outdoor visit to Sighișoara, compare June (18.4°C, about 108 mm of precipitation and 15.6 hours of daylight) with September (15.6°C, about 56 mm of precipitation and 12.3 hours of daylight). The earlier trip gives you roughly 3.3 more hours of light for the last stop at Scholars’ Stairs.",
+      "more": [
+        "August has the highest monthly mean near Sighișoara at 20.8°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to -3.6°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "June averages about 108 mm of precipitation over the month, compared with 32 mm in February. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Sighișoara",
+      "text": "Compare road connections from Târgu Mureș with a longer rail approach through another Transylvanian city. A station pickup simplifies the climb to the citadel.",
+      "more": [
+        "Târgu Mureş Transilvania International Airport (TGM) is one possible gateway, roughly 40 km from Sighișoara in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Can companions split up for the hill climb?",
+      "text": "Use Citadel Square for the reunion and agree on a latest return before going to the stairs. Visitors staying below can look for the guild towers or enjoy a café break. Avoid choosing two different sides of the Clock Tower as the meeting point.",
+      "more": []
+    },
+    {
+      "title": "Another destination to explore",
+      "text": "The Kazanlak route begins at Iskra History Museum. Follow the guide “A painted feast beneath a mound”. The two centres are about 403 km apart as the crow flies. Price the onward leg as a separate journey, including the transfer between accommodation and the departure point.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Sighișoara",
+    "text": "If you can make only one stop, choose Clock Tower Sighișoara and set aside about 45 minutes. For all three, budget 2 hours on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the lower town for luggage or the citadel for a quiet morning among the lanes. For a food break in Sighișoara, look for a bowl of sour soup or a piece of walnut cake."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Cezar Suceveanu",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file": "eu-Sighisoara.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Biserica_Manastirii_din_Sighisoara.JPG",
+    "w": 960,
+    "h": 720,
+    "alt": "The monastery church at Sighișoara",
+    "caption": "The monastery church at Sighișoara",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Historic Centre of Sighişoara",
+      "https://whc.unesco.org/en/list/902/"
+    ],
+    [
+      "Sighișoara · background and bibliography",
+      "https://en.wikipedia.org/wiki/Sighi%C8%99oara"
+    ],
+    [
+      "NASA POWER · monthly climate data for Sighișoara",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=24.791&latitude=46.217&format=JSON"
+    ],
+    [
+      "TGM · OurAirports",
+      "https://ourairports.com/airports/LRTM/"
+    ],
+    [
+      "Sighișoara · local information",
+      "https://primariasighisoara.ro/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Historic Centre of Sighişoara",
+      "url": "https://whc.unesco.org/en/list/902/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Local information for Sighișoara",
+      "url": "https://primariasighisoara.ro/",
+      "section": "stay"
+    },
+    {
+      "label": "Kazanlak · A painted feast beneath a mound",
+      "section": "next",
+      "url": "/hotels/europe/bg/Kazanlak.html"
+    },
+    {
+      "label": "Sofia · Portraits at the foot of Vitosha",
+      "section": "next",
+      "url": "/hotels/europe/bg/Sofia.html"
+    },
+    {
+      "label": "Explore Kazanlak",
+      "url": "/hotels/europe/bg/Kazanlak.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Sighișoara · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=24.791&latitude=46.217&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "TGM · airport reference",
+      "url": "https://ourairports.com/airports/LRTM/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        -3.6,
+        35,
+        8.8
+      ],
+      [
+        "February",
+        -1.6,
+        32,
+        10.1
+      ],
+      [
+        "March",
+        3.3,
+        42,
+        11.6
+      ],
+      [
+        "April",
+        9.1,
+        56,
+        13.3
+      ],
+      [
+        "May",
+        14.6,
+        85,
+        14.8
+      ],
+      [
+        "June",
+        18.4,
+        108,
+        15.6
+      ],
+      [
+        "July",
+        20.7,
+        98,
+        15.2
+      ],
+      [
+        "August",
+        20.8,
+        72,
+        14.0
+      ],
+      [
+        "September",
+        15.6,
+        56,
+        12.3
+      ],
+      [
+        "October",
+        9.5,
+        52,
+        10.7
+      ],
+      [
+        "November",
+        3.9,
+        40,
+        9.2
+      ],
+      [
+        "December",
+        -2.1,
+        38,
+        8.4
+      ]
+    ],
+    "minutes": [
+      45,
+      30,
+      45
+    ],
+    "priority": 0,
+    "stops": [
+      [
+        "Clock Tower Sighișoara",
+        "Study the clock figures from the street first. If climbing, agree to regroup at the base so visitors can move through the small levels at their own pace.",
+        "https://www.google.com/maps/search/?api=1&query=Clock%20Tower%20Sighi%C8%99oara%2C%20Sighi%C8%99oara%2C%20Romania"
+      ],
+      [
+        "Citadel Square Sighișoara",
+        "Use the square to locate a quiet lane towards the guild towers. Colourful houses still have ordinary entrances that need to remain clear.",
+        "https://www.google.com/maps/search/?api=1&query=Citadel%20Square%20Sighi%C8%99oara%2C%20Sighi%C8%99oara%2C%20Romania"
+      ],
+      [
+        "Scholars’ Stairs",
+        "The timber cover protects part of the ascent but leaves many steps. Fit the hilltop church into a longer walk with a rest before returning.",
+        "https://www.google.com/maps/search/?api=1&query=Scholars%E2%80%99%20Stairs%2C%20Sighi%C8%99oara%2C%20Romania"
+      ]
+    ]
+  }
+}

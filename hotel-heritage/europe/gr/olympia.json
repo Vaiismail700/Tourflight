@@ -1,0 +1,228 @@
+{
+  "city": "Olympia",
+  "heading": "Olympia",
+  "historyTitle": "A sanctuary before a stadium",
+  "focus": "A sanctuary before a stadium",
+  "seoTitle": "Olympia travel guide · A sanctuary before a stadium",
+  "summary": "Explore Olympia from Archaeological Museum of Olympia to Ancient Stadium Olympia. Plan your stops, meals and transfers.",
+  "history": [
+    "Try entering the ancient stadium only after exploring the sacred precinct. The short transition helps explain why games, sacrifice and political display belonged to the same meeting."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Competitors travelled to Olympia for a festival in honour of Zeus. A traditional list of Olympic victors begins in 776 BCE. Treasuries and dedications represented communities as well as successful individuals, and the Temple of Zeus gave sculpture a monumental setting.",
+      "more": [
+        "The ancient pentathlon and running events belonged to a religious calendar. Spectators encountered sacrificial activity and dedications as well as athletes. Ask why someone would give a precious bronze object to a sanctuary and how that public gift could extend the memory of a victory.",
+        "Archaeological Site of Olympia first entered the World Heritage List in 1989."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Compare the starting line with the sculpted preparations for a chariot race from the temple pediment. Ask which moment each object preserves and what evidence is missing.",
+      "more": []
+    },
+    {
+      "title": "Before lighting the flame",
+      "text": "Compare a contemporary photograph of the Olympic flame ceremony with the archaeological plan. The modern ritual draws meaning from a much older site. Ask which buildings frame the images used today and which features would have mattered most to an athlete arriving with a trainer.",
+      "more": []
+    },
+    {
+      "title": "When to go to Olympia",
+      "text": "For an outdoor visit to Olympia, compare May (18.0°C, about 23 mm of precipitation and 14 hours of daylight) with October (16.9°C, about 70 mm of precipitation and 11 hours of daylight). The earlier trip gives you roughly 3.0 more hours of light for the last stop at Ancient Stadium Olympia.",
+      "more": [
+        "August has the highest monthly mean near Olympia at 26.4°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 6.5°C. Check evening conditions before deciding how far to walk back after dinner.",
+        "December averages about 114 mm of precipitation over the month, compared with 11 mm in August. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Olympia",
+      "text": "Kalamata is one possible gateway with limited seasonal choices. Compare the full road connection with a trip through Pyrgos before choosing an airport.",
+      "more": [
+        "Kalamata Airport (KLX) is one possible gateway, roughly 72 km from Olympia in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Is there enough to see for someone with no interest in sport?",
+      "text": "Concentrate on the sculpture and the sacred enclosure. The stories carved for the temple, the dedications and the workshops raise questions about religion, art and prestige. A brief view down the stadium entrance completes the context without a long athletic history.",
+      "more": []
+    },
+    {
+      "title": "Another destination to explore",
+      "text": "The Delphi route begins at Delphi Archaeological Museum. Follow the guide “Gifts on the Sacred Way”. The two centres are about 121 km apart as the crow flies. Price the onward leg as a separate journey, including the transfer between accommodation and the departure point.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Olympia",
+    "text": "If you can make only one stop, choose Archaeological Museum of Olympia and set aside about 1 hour 15 minutes. For all three, budget 2 hours 30 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the modern village near the site approach to minimise road transfers. For a food break in Olympia, look for local honey over thick yoghurt."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "John Karakatsanis from Athens, Greece",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "file": "eu-Olympia.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ancient_Olympia%2C_Greece2.jpg",
+    "w": 960,
+    "h": 720,
+    "alt": "The sanctuary at ancient Olympia",
+    "caption": "The sanctuary at ancient Olympia",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Archaeological Site of Olympia",
+      "https://whc.unesco.org/en/list/517/"
+    ],
+    [
+      "Olympia · background and bibliography",
+      "https://en.wikipedia.org/wiki/Olympia%2C_Greece"
+    ],
+    [
+      "NASA POWER · monthly climate data for Olympia",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=21.63&latitude=37.638&format=JSON"
+    ],
+    [
+      "KLX · OurAirports",
+      "https://ourairports.com/airports/LGKL/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Archaeological Site of Olympia",
+      "url": "https://whc.unesco.org/en/list/517/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Delphi · Gifts on the Sacred Way",
+      "section": "next",
+      "url": "/hotels/europe/gr/Delphi.html"
+    },
+    {
+      "label": "Athens · The approach to the Acropolis",
+      "section": "next",
+      "url": "/hotels/europe/gr/Athens.html"
+    },
+    {
+      "label": "Explore Delphi",
+      "url": "/hotels/europe/gr/Delphi.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Olympia · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=21.63&latitude=37.638&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "KLX · airport reference",
+      "url": "https://ourairports.com/airports/LGKL/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        6.5,
+        106,
+        9.7
+      ],
+      [
+        "February",
+        7.2,
+        79,
+        10.6
+      ],
+      [
+        "March",
+        10.0,
+        60,
+        11.7
+      ],
+      [
+        "April",
+        13.4,
+        32,
+        13.0
+      ],
+      [
+        "May",
+        18.0,
+        23,
+        14.0
+      ],
+      [
+        "June",
+        22.8,
+        23,
+        14.6
+      ],
+      [
+        "July",
+        26.1,
+        15,
+        14.4
+      ],
+      [
+        "August",
+        26.4,
+        11,
+        13.5
+      ],
+      [
+        "September",
+        21.7,
+        49,
+        12.2
+      ],
+      [
+        "October",
+        16.9,
+        70,
+        11.0
+      ],
+      [
+        "November",
+        12.2,
+        100,
+        9.9
+      ],
+      [
+        "December",
+        8.0,
+        114,
+        9.4
+      ]
+    ],
+    "minutes": [
+      75,
+      45,
+      30
+    ],
+    "priority": 0,
+    "stops": [
+      [
+        "Archaeological Museum of Olympia",
+        "Use the pediment groups to identify the characters of a local myth. Find the position of the central figure and work outwards.",
+        "https://www.google.com/maps/search/?api=1&query=Archaeological%20Museum%20of%20Olympia%2C%20Olympia%2C%20Greece"
+      ],
+      [
+        "Temple of Zeus Olympia",
+        "The great fallen drums give a clue to the diameter of a single support. Stay on the authorised path and avoid touching stone surfaces.",
+        "https://www.google.com/maps/search/?api=1&query=Temple%20of%20Zeus%20Olympia%2C%20Olympia%2C%20Greece"
+      ],
+      [
+        "Ancient Stadium Olympia",
+        "Walk through the vaulted passage and turn back towards it. Compare the narrow entrance with the broad banks that held spectators.",
+        "https://www.google.com/maps/search/?api=1&query=Ancient%20Stadium%20Olympia%2C%20Olympia%2C%20Greece"
+      ]
+    ]
+  }
+}

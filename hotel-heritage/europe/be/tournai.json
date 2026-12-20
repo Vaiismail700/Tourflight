@@ -1,0 +1,228 @@
+{
+  "city": "Tournai",
+  "heading": "Tournai",
+  "historyTitle": "Five towers above the Scheldt",
+  "focus": "Five towers above the Scheldt",
+  "seoTitle": "Tournai travel guide · Five towers above the Scheldt",
+  "summary": "Explore Tournai from Pont des Trous to Grand-Place. Plan your stops, meals and transfers.",
+  "history": [
+    "Stand far enough back for the cathedral towers to separate. The changing outline as you approach the church makes a useful introduction to a building assembled across centuries."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "A massive Romanesque nave belongs to the twelfth-century campaign. The later Gothic choir uses height and light differently. Close by, the civic belfry gave the town another way to mark time and announce authority.",
+      "more": [
+        "Look for the change from rounded arches to pointed forms. The transition was a decision by later builders working with an existing structure. A tower should not be dated from its silhouette alone. Roof coverings and repairs can be much younger than the masonry below them.",
+        "Notre-Dame Cathedral in Tournai first entered the World Heritage List in 2000."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Where can a thick wall give way to a larger window? Use the exterior if conservation work closes a section, and trace the supports before naming the style.",
+      "more": []
+    },
+    {
+      "title": "Pictures made from thread",
+      "text": "If rain keeps the party inside, investigate the tapestry collections at TAMAT. Tournai supplied elaborate woven pictures to wealthy patrons. A tapestry could travel with a court, dress a room and tell a story in a place where a permanent painted wall would have been impractical.",
+      "more": []
+    },
+    {
+      "title": "When to go to Tournai",
+      "text": "For an outdoor visit to Tournai, compare June (16.3°C, about 61 mm of precipitation and 16.2 hours of daylight) with August (17.8°C, about 73 mm of precipitation and 14.3 hours of daylight). The earlier trip gives you roughly 1.9 more hours of light for the last stop at Grand-Place.",
+      "more": [
+        "July has the highest monthly mean near Tournai at 18.1°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to 3.0°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "August averages about 73 mm of precipitation over the month, compared with 40 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Tournai",
+      "text": "Check the rail connection via Brussels and allow time to cross the Scheldt from Tournai station. The station square and the cathedral quarter are separate meeting points.",
+      "more": [
+        "Brussels Airport (BRU) is one possible gateway, roughly 84 km from Tournai in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Is a view from above essential to understand the five towers?",
+      "text": "The clearest lesson comes from moving sideways at street level. Take two photographs from different approaches. Where towers overlap in one view, a small change in angle can bring an apparently missing tower back into sight.",
+      "more": []
+    },
+    {
+      "title": "Where to go next from Tournai",
+      "text": "The Brussels route begins at Brussels Town Hall. Follow the guide “Guilds behind the gold”. The two centres are about 73 km apart as the crow flies. Allow for the actual road or rail journey before deciding whether to return to Tournai for the night.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Tournai",
+    "text": "If you can make only one stop, choose Tournai Cathedral and set aside about 1 hour 5 minutes. For all three, budget 2 hours on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the cathedral side of the river for sightseeing or the station approach for a short connection. For a food break in Tournai, look for a bowl of local rabbit with prunes if available."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "stephane martin",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "file": "eu-Tournai.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:La_Grand-Place_de_Tournai.jpg",
+    "w": 960,
+    "h": 405,
+    "alt": "The Grand-Place in Tournai",
+    "caption": "The Grand-Place in Tournai",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Notre-Dame Cathedral in Tournai",
+      "https://whc.unesco.org/en/list/1009/"
+    ],
+    [
+      "Tournai · background and bibliography",
+      "https://en.wikipedia.org/wiki/Tournai"
+    ],
+    [
+      "NASA POWER · monthly climate data for Tournai",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=3.388&latitude=50.606&format=JSON"
+    ],
+    [
+      "BRU · OurAirports",
+      "https://ourairports.com/airports/EBBR/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Notre-Dame Cathedral in Tournai",
+      "url": "https://whc.unesco.org/en/list/1009/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Brussels · Guilds behind the gold",
+      "section": "next",
+      "url": "/hotels/europe/be/Brussels.html"
+    },
+    {
+      "label": "Leuven · The women of the Great Beguinage",
+      "section": "next",
+      "url": "/hotels/europe/be/Leuven.html"
+    },
+    {
+      "label": "Explore Brussels",
+      "url": "/hotels/europe/be/Brussels.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Tournai · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=3.388&latitude=50.606&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "BRU · airport reference",
+      "url": "https://ourairports.com/airports/EBBR/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        3.0,
+        60,
+        8.2
+      ],
+      [
+        "February",
+        3.5,
+        55,
+        9.8
+      ],
+      [
+        "March",
+        6.2,
+        53,
+        11.5
+      ],
+      [
+        "April",
+        9.7,
+        40,
+        13.5
+      ],
+      [
+        "May",
+        13.1,
+        59,
+        15.3
+      ],
+      [
+        "June",
+        16.3,
+        61,
+        16.2
+      ],
+      [
+        "July",
+        18.1,
+        68,
+        15.8
+      ],
+      [
+        "August",
+        17.8,
+        73,
+        14.3
+      ],
+      [
+        "September",
+        14.8,
+        52,
+        12.4
+      ],
+      [
+        "October",
+        11.2,
+        65,
+        10.4
+      ],
+      [
+        "November",
+        6.9,
+        71,
+        8.7
+      ],
+      [
+        "December",
+        3.6,
+        73,
+        7.8
+      ]
+    ],
+    "minutes": [
+      25,
+      65,
+      30
+    ],
+    "priority": 1,
+    "stops": [
+      [
+        "Pont des Trous",
+        "View the water gate from the bank to see how the opening accommodates traffic on the Scheldt. Parts of the bridge are modern reconstructions.",
+        "https://www.google.com/maps/search/?api=1&query=Pont%20des%20Trous%2C%20Tournai%2C%20Belgium"
+      ],
+      [
+        "Tournai Cathedral",
+        "Circle the exterior first. Scaffolding or worship may limit what can be seen inside, while the five towers remain a useful orientation point.",
+        "https://www.google.com/maps/search/?api=1&query=Tournai%20Cathedral%2C%20Tournai%2C%20Belgium"
+      ],
+      [
+        "Grand-Place",
+        "Trace the perimeter towards the belfry. This is a better place to gather a large group than the narrow approaches around the cathedral.",
+        "https://www.google.com/maps/search/?api=1&query=Grand-Place%2C%20Tournai%2C%20Belgium"
+      ]
+    ]
+  }
+}

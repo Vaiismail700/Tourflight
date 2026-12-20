@@ -1,0 +1,228 @@
+{
+  "city": "Tallinn",
+  "heading": "Tallinn",
+  "historyTitle": "Two towns on one hill",
+  "focus": "Two towns on one hill",
+  "seoTitle": "Tallinn travel guide · Two towns on one hill",
+  "summary": "Explore Tallinn from Town Hall Square to Kohtuotsa viewing platform. Plan your stops, meals and transfers.",
+  "history": [
+    "Start below the hill where the shopfronts crowd together. On Toompea the spaces open out, and a view over warehouse roofs makes the division of authority visible."
+  ],
+  "chapters": [
+    {
+      "title": "How Tallinn took shape",
+      "text": "Hanseatic merchants in the lower town depended on Baltic trade. The hill above housed rulers and religious institutions. A high gable with a lifting beam offers evidence of goods stored above living quarters.",
+      "more": [
+        "Merchant associations regulated membership and provided settings for business and social gatherings. A prestigious hall facing the street made collective authority visible. Compare that public presence with an upper warehouse door that had to fit a hoist and a practical flow of goods.",
+        "Historic Centre (Old Town) of Tallinn first entered the World Heritage List in 1997."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Find a high opening too inconvenient for a normal doorway. Ask how a bale might reach it and why the storage floor would be kept above street level.",
+      "more": []
+    },
+    {
+      "title": "Beyond the gates",
+      "text": "A second outing to the former industrial area of Rotermann shows what happened when trade needed machinery, larger buildings and access to the port. Compare a converted brick industrial building there with the vertical storage arrangements of a medieval merchant house in the old town.",
+      "more": []
+    },
+    {
+      "title": "When to go to Tallinn",
+      "text": "For an outdoor visit to Tallinn, compare June (14.2°C, about 72 mm of precipitation and 18.2 hours of daylight) with August (17.5°C, about 72 mm of precipitation and 15.3 hours of daylight). The earlier trip gives you roughly 2.9 more hours of light for the last stop at Kohtuotsa viewing platform.",
+      "more": [
+        "July has the highest monthly mean near Tallinn at 18.2°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In February the mean falls to -4.7°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "June averages about 72 mm of precipitation over the month, compared with 40 mm in March. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Tallinn",
+      "text": "Arrivals by ferry and by air approach opposite sides of the capital. Pick a named gate near the hotel instead of asking a driver to reach a pedestrian lane.",
+      "more": [
+        "Lennart Meri Tallinn Airport (TLL) is one possible gateway, roughly 6 km from Tallinn in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "What would you change for a winter afternoon?",
+      "text": "Start on the hill for the distant view before daylight fades, then descend carefully towards the lower town. If cobbles are icy, drop the climb entirely. The town hall square and Great Guild area can support a shorter introduction to trade.",
+      "more": []
+    },
+    {
+      "title": "Where to go next from Tallinn",
+      "text": "The Helsinki route begins at Helsinki Market Square. Follow the guide “An island fortress across the harbour”. The two centres are about 82 km apart as the crow flies. Treat it as a separate journey and check connections, particularly any ferry or flight you need between the two.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Tallinn",
+    "text": "If you can make only one stop, choose Pikk Street and set aside about 45 minutes. For all three, budget 1 hour 40 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the lower town for restaurants or the edge near the tram network for luggage. For a food break in Tallinn, look for dark rye bread with a sprat sandwich."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Jorge Franganillo",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "file": "eu-Tallinn.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Raekoja_plats_at_night.jpg",
+    "w": 960,
+    "h": 640,
+    "alt": "Tallinn Town Hall Square at night",
+    "caption": "Tallinn Town Hall Square at night",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Historic Centre (Old Town) of Tallinn",
+      "https://whc.unesco.org/en/list/822/"
+    ],
+    [
+      "Tallinn · background and bibliography",
+      "https://en.wikipedia.org/wiki/Tallinn"
+    ],
+    [
+      "NASA POWER · monthly climate data for Tallinn",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=24.745&latitude=59.437&format=JSON"
+    ],
+    [
+      "TLL · OurAirports",
+      "https://ourairports.com/airports/EETN/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Historic Centre (Old Town) of Tallinn",
+      "url": "https://whc.unesco.org/en/list/822/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Helsinki · An island fortress across the harbour",
+      "section": "next",
+      "url": "/hotels/europe/fi/Helsinki.html"
+    },
+    {
+      "label": "Rauma · Wooden lanes and a seafarer’s home",
+      "section": "next",
+      "url": "/hotels/europe/fi/Rauma.html"
+    },
+    {
+      "label": "Explore Helsinki",
+      "url": "/hotels/europe/fi/Helsinki.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Tallinn · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=24.745&latitude=59.437&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "TLL · airport reference",
+      "url": "https://ourairports.com/airports/EETN/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        -3.9,
+        52,
+        6.5
+      ],
+      [
+        "February",
+        -4.7,
+        42,
+        8.8
+      ],
+      [
+        "March",
+        -1.8,
+        40,
+        11.3
+      ],
+      [
+        "April",
+        3.6,
+        40,
+        14.2
+      ],
+      [
+        "May",
+        9.6,
+        48,
+        16.7
+      ],
+      [
+        "June",
+        14.2,
+        72,
+        18.2
+      ],
+      [
+        "July",
+        18.2,
+        65,
+        17.6
+      ],
+      [
+        "August",
+        17.5,
+        72,
+        15.3
+      ],
+      [
+        "September",
+        13.2,
+        57,
+        12.5
+      ],
+      [
+        "October",
+        7.0,
+        71,
+        9.8
+      ],
+      [
+        "November",
+        2.5,
+        68,
+        7.2
+      ],
+      [
+        "December",
+        -1.2,
+        57,
+        5.8
+      ]
+    ],
+    "minutes": [
+      25,
+      45,
+      30
+    ],
+    "priority": 1,
+    "stops": [
+      [
+        "Town Hall Square",
+        "Find the weather vane above the town hall. From the edge of the square compare the height of the gables with the width of each plot.",
+        "https://www.google.com/maps/search/?api=1&query=Town%20Hall%20Square%2C%20Tallinn%2C%20Estonia"
+      ],
+      [
+        "Pikk Street",
+        "Stop by the Great Guild Hall and follow the street towards the old trading quarter. A detour back towards the hill is needed for the last viewpoint.",
+        "https://www.google.com/maps/search/?api=1&query=Pikk%20Street%2C%20Tallinn%2C%20Estonia"
+      ],
+      [
+        "Kohtuotsa viewing platform",
+        "Choose a gentler climb via Pikk Jalg if stairs are difficult. At the rail, leave room for others and identify the church spires before descending.",
+        "https://www.google.com/maps/search/?api=1&query=Kohtuotsa%20viewing%20platform%2C%20Tallinn%2C%20Estonia"
+      ]
+    ]
+  }
+}

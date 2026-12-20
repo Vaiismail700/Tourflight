@@ -1,0 +1,237 @@
+{
+  "city": "Helsingor",
+  "heading": "Helsingør",
+  "historyTitle": "The toll at the narrow sea",
+  "focus": "The toll at the narrow sea",
+  "seoTitle": "Helsingør travel guide · The toll at the narrow sea",
+  "summary": "Explore Helsingør from Helsingør Station to Kronborg Castle. Plan your stops, meals and transfers.",
+  "history": [
+    "Count the ships visible between Helsingør and Sweden. A stretch of water that visitors cross for pleasure once offered the Danish Crown a remarkably effective place to collect revenue."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "The Sound Dues made passing vessels a source of wealth. Frederik II transformed an older stronghold into Renaissance Kronborg. Shakespeare gave Elsinore an afterlife that can obscure the practical business of inspecting ships.",
+      "more": [
+        "The Sound Dues were collected for centuries before being abolished in 1857. Shipping records could preserve vessel names, places of origin and cargo. Make the economic scale vivid by choosing a single imaginary shipload of timber and tracing who would have an interest in its declared value.",
+        "Kronborg Castle first entered the World Heritage List in 2000."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Compare the low museum built around a dry dock with the castle designed to be seen from sea. Ask whose attention each building seeks.",
+      "more": []
+    },
+    {
+      "title": "A Danish house with an English name",
+      "text": "Shakespeare’s setting rewards a little literary preparation. Read a short description of the watch on the battlements before going outside. Wind, cold and distance make the problem of recognising a figure at night more immediate. Keep the fictional prince separate from the documented history of the tolls.",
+      "more": []
+    },
+    {
+      "title": "When to go to Helsingør",
+      "text": "For an outdoor visit to Helsingør, compare June (15.3°C, about 73 mm of precipitation and 17.3 hours of daylight) with August (17.6°C, about 88 mm of precipitation and 14.9 hours of daylight). The earlier trip gives you roughly 2.4 more hours of light for the last stop at Kronborg Castle.",
+      "more": [
+        "July has the highest monthly mean near Helsingør at 17.8°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In February the mean falls to 0.5°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "August averages about 88 mm of precipitation over the month, compared with 37 mm in April. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Helsingør",
+      "text": "Follow the coastal railway north from Copenhagen when available. Check that the destination is Helsingør in Denmark, rather than Helsingborg across the water in Sweden.",
+      "more": [
+        "Copenhagen Kastrup Airport (CPH) is one possible gateway, roughly 47 km from Helsingør in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Can a literature group skip the maritime museum?",
+      "text": "Yes, although even the shape of the museum’s dock helps explain why Shakespeare placed a watch on a coast facing other kingdoms. Cross the public approach, carry the question of visibility into the castle and save indoor time for Kronborg.",
+      "more": []
+    },
+    {
+      "title": "Where to go next from Helsingør",
+      "text": "The Roskilde route begins at Stændertorvet. Follow the guide “Royal tombs above the fjord”. The two centres are about 54 km apart as the crow flies. Allow for the actual road or rail journey before deciding whether to return to Helsingør for the night.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Helsingør",
+    "text": "If you can make only one stop, choose Kronborg Castle and set aside about 1 hour 35 minutes. For all three, budget 3 hours 5 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the harbour side of the centre for ferries or streets inland for quieter nights. For a food break in Helsingør, look for a fish cake on rye bread."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Karen Rustad",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "file": "eu-Helsingor.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Helsing%C3%B8r_Elsinore_from_sea_01.jpg",
+    "w": 960,
+    "h": 404,
+    "alt": "Helsingør seen from the water",
+    "caption": "Helsingør seen from the water",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Kronborg Castle",
+      "https://whc.unesco.org/en/list/696/"
+    ],
+    [
+      "Helsingør · background and bibliography",
+      "https://en.wikipedia.org/wiki/Helsing%C3%B8r"
+    ],
+    [
+      "NASA POWER · monthly climate data for Helsingør",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=12.608&latitude=56.036&format=JSON"
+    ],
+    [
+      "CPH · OurAirports",
+      "https://ourairports.com/airports/EKCH/"
+    ],
+    [
+      "Helsingør · local information",
+      "https://www.helsingor.dk/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Kronborg Castle",
+      "url": "https://whc.unesco.org/en/list/696/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Local information for Helsingør",
+      "url": "https://www.helsingor.dk/",
+      "section": "stay"
+    },
+    {
+      "label": "Roskilde · Royal tombs above the fjord",
+      "section": "next",
+      "url": "/hotels/europe/dk/Roskilde.html"
+    },
+    {
+      "label": "Karlskrona · A naval city built across islands",
+      "section": "next",
+      "url": "/hotels/europe/se/Karlskrona.html"
+    },
+    {
+      "label": "Explore Roskilde",
+      "url": "/hotels/europe/dk/Roskilde.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Helsingør · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=12.608&latitude=56.036&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "CPH · airport reference",
+      "url": "https://ourairports.com/airports/EKCH/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        0.7,
+        67,
+        7.3
+      ],
+      [
+        "February",
+        0.5,
+        53,
+        9.2
+      ],
+      [
+        "March",
+        2.4,
+        45,
+        11.4
+      ],
+      [
+        "April",
+        6.7,
+        37,
+        13.9
+      ],
+      [
+        "May",
+        11.6,
+        51,
+        16.0
+      ],
+      [
+        "June",
+        15.3,
+        73,
+        17.3
+      ],
+      [
+        "July",
+        17.8,
+        79,
+        16.8
+      ],
+      [
+        "August",
+        17.6,
+        88,
+        14.9
+      ],
+      [
+        "September",
+        14.3,
+        57,
+        12.5
+      ],
+      [
+        "October",
+        9.7,
+        77,
+        10.1
+      ],
+      [
+        "November",
+        5.8,
+        68,
+        7.9
+      ],
+      [
+        "December",
+        2.5,
+        70,
+        6.7
+      ]
+    ],
+    "minutes": [
+      15,
+      75,
+      95
+    ],
+    "priority": 2,
+    "stops": [
+      [
+        "Helsingør Station",
+        "Look towards Helsingborg across the sound. The opposite coast can be hard to pick out in fog, so keep a map available.",
+        "https://www.google.com/maps/search/?api=1&query=Helsing%C3%B8r%20Station%2C%20Helsing%C3%B8r%2C%20Denmark"
+      ],
+      [
+        "M/S Maritime Museum of Denmark",
+        "Find the outline of the old dock before descending. Follow one display about the crew’s daily work rather than attempting the entire shipping collection.",
+        "https://www.google.com/maps/search/?api=1&query=M/S%20Maritime%20Museum%20of%20Denmark%2C%20Helsing%C3%B8r%2C%20Denmark"
+      ],
+      [
+        "Kronborg Castle",
+        "Cross the defensive works in daylight. The ramparts explain the channel better than the underground rooms, especially for visitors uneasy in confined spaces.",
+        "https://www.google.com/maps/search/?api=1&query=Kronborg%20Castle%2C%20Helsing%C3%B8r%2C%20Denmark"
+      ]
+    ]
+  }
+}

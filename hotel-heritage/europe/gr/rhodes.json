@@ -1,0 +1,237 @@
+{
+  "city": "Rhodes",
+  "heading": "Rhodes",
+  "historyTitle": "Knights, merchants and a harbour gate",
+  "focus": "Knights, merchants and a harbour gate",
+  "seoTitle": "Rhodes travel guide · Knights, merchants and a harbour gate",
+  "summary": "Explore Rhodes from Marine Gate Rhodes to Palace of the Grand Master. Plan your stops, meals and transfers.",
+  "history": [
+    "Enter from the water and notice how many turns it takes before a ship disappears from view. The medieval city had to welcome trade while controlling the approach."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "The Knights of St John ruled Rhodes from 1309 until the Ottoman conquest of 1522. Their inns along the Street of the Knights organised members by language group. Ottoman mosques and the Jewish quarter add histories that a palace-only itinerary can easily miss.",
+      "more": [
+        "The word langue referred to a division of the order whose members shared regional or linguistic ties. A stone shield can therefore identify a group rather than the private owner of a house. The inns were places for collective affairs as well as monumental façades.",
+        "Medieval City of Rhodes first entered the World Heritage List in 1988."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Compare door emblems along the street. Explain the extensive twentieth-century rebuilding of the palace before treating a room as evidence of medieval life.",
+      "more": []
+    },
+    {
+      "title": "The memory of La Judería",
+      "text": "Allow a separate visit to the Kahal Shalom synagogue and Jewish museum when open. The Sephardic community’s language, family histories and deportations during the Second World War deserve time of their own. Ask about photography and group arrangements before coming to a place of worship.",
+      "more": []
+    },
+    {
+      "title": "When to go to Rhodes",
+      "text": "For an outdoor visit to Rhodes, compare April (17.2°C, about 41 mm of precipitation and 12.9 hours of daylight) with November (18.8°C, about 95 mm of precipitation and 10 hours of daylight). The earlier trip gives you roughly 2.9 more hours of light for the last stop at Palace of the Grand Master.",
+      "more": [
+        "August has the highest monthly mean near Rhodes at 28.8°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 13.5°C. Check evening conditions before deciding how far to walk back after dinner.",
+        "January averages about 167 mm of precipitation over the month, compared with 3 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Rhodes",
+      "text": "Plan an airport drop near the gate used by your hotel. Wheeled luggage is difficult on the patterned stone paving inside the walls.",
+      "more": [
+        "Rhodes International Airport \"Diagoras\" (RHO) is one possible gateway, roughly 12 km from Rhodes in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "What if the stone streets are crowded with arrivals from the port?",
+      "text": "Reverse the indoor and outdoor emphasis when possible. Keep the palace appointment, move the explanation of the knights’ groups to a quieter square and return to the inns when there is room to see the details above the doorways.",
+      "more": []
+    },
+    {
+      "title": "Another destination to explore",
+      "text": "The Heraklion route begins at Heraklion Archaeological Museum. Follow the guide “Knossos through a museum case”. The two centres are about 303 km apart as the crow flies. Treat it as a separate journey and check connections, particularly any ferry or flight you need between the two.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Rhodes",
+    "text": "If you can make only one stop, choose Street of the Knights and set aside about 35 minutes. For all three, budget 2 hours 10 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider just outside a convenient gate for luggage or within the walls for early walks. For a food break in Rhodes, look for pitaroudia, fritters often made with chickpeas."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Julian Lupyan",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "eu-Rhodes.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fortifications_of_the_Medieval_City_of_Rhodes_Viewed_from_the_East.jpg",
+    "w": 960,
+    "h": 589,
+    "alt": "The medieval defences of Rhodes from the east",
+    "caption": "The medieval defences of Rhodes from the east",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Medieval City of Rhodes",
+      "https://whc.unesco.org/en/list/493/"
+    ],
+    [
+      "Rhodes · background and bibliography",
+      "https://en.wikipedia.org/wiki/Rhodes_%28city%29"
+    ],
+    [
+      "NASA POWER · monthly climate data for Rhodes",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=28.217&latitude=36.433&format=JSON"
+    ],
+    [
+      "RHO · OurAirports",
+      "https://ourairports.com/airports/LGRP/"
+    ],
+    [
+      "Rhodes · local information",
+      "https://www.rhodes.gr"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Medieval City of Rhodes",
+      "url": "https://whc.unesco.org/en/list/493/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Local information for Rhodes",
+      "url": "https://www.rhodes.gr",
+      "section": "stay"
+    },
+    {
+      "label": "Heraklion · Knossos through a museum case",
+      "section": "next",
+      "url": "/hotels/europe/gr/Heraklion.html"
+    },
+    {
+      "label": "Paphos · Mosaic floors beside the sea",
+      "section": "next",
+      "url": "/hotels/europe/cy/Paphos.html"
+    },
+    {
+      "label": "Explore Heraklion",
+      "url": "/hotels/europe/gr/Heraklion.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Rhodes · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=28.217&latitude=36.433&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "RHO · airport reference",
+      "url": "https://ourairports.com/airports/LGRP/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        13.5,
+        167,
+        9.8
+      ],
+      [
+        "February",
+        13.6,
+        111,
+        10.7
+      ],
+      [
+        "March",
+        15.0,
+        63,
+        11.7
+      ],
+      [
+        "April",
+        17.2,
+        41,
+        12.9
+      ],
+      [
+        "May",
+        21.0,
+        22,
+        13.9
+      ],
+      [
+        "June",
+        25.2,
+        6,
+        14.5
+      ],
+      [
+        "July",
+        28.2,
+        3,
+        14.3
+      ],
+      [
+        "August",
+        28.8,
+        3,
+        13.4
+      ],
+      [
+        "September",
+        26.3,
+        18,
+        12.2
+      ],
+      [
+        "October",
+        22.6,
+        52,
+        11.1
+      ],
+      [
+        "November",
+        18.8,
+        95,
+        10.0
+      ],
+      [
+        "December",
+        15.2,
+        161,
+        9.5
+      ]
+    ],
+    "minutes": [
+      20,
+      35,
+      75
+    ],
+    "priority": 1,
+    "stops": [
+      [
+        "Marine Gate Rhodes",
+        "Study the paired towers from the port side, then pass through to the shopping lanes. Keep clear of service traffic around the opening.",
+        "https://www.google.com/maps/search/?api=1&query=Marine%20Gate%20Rhodes%2C%20Rhodes%2C%20Greece"
+      ],
+      [
+        "Street of the Knights",
+        "Walk one side slowly to pick out heraldic shields. Worn paving can be slippery after a shower, especially on the incline.",
+        "https://www.google.com/maps/search/?api=1&query=Street%20of%20the%20Knights%2C%20Rhodes%2C%20Greece"
+      ],
+      [
+        "Palace of the Grand Master",
+        "Compare the reconstructed ceremonial rooms with the exterior fortifications. If a long queue develops, follow an accessible stretch outside the palace instead.",
+        "https://www.google.com/maps/search/?api=1&query=Palace%20of%20the%20Grand%20Master%2C%20Rhodes%2C%20Greece"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "city": "Ironbridge",
+  "heading": "Ironbridge",
+  "historyTitle": "Iron cast like timber",
+  "focus": "Iron cast like timber",
+  "seoTitle": "Ironbridge travel guide · Iron cast like timber",
+  "summary": "Explore Ironbridge from Museum of Iron Coalbrookdale to Ironbridge Tollhouse. Plan your stops, meals and transfers.",
+  "history": [
+    "At the bridge, look for joints that resemble wooden carpentry. Making a familiar form in an unfamiliar material was part of the experiment."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Abraham Darby’s use of coke to smelt iron at Coalbrookdale in 1709 helped change production in the gorge. The cast-iron bridge erected in 1779 carried people over the Severn and advertised what local foundries could achieve.",
+      "more": [
+        "The bridge opened to traffic in 1781. Construction and first public use therefore belong to different dates. The namesake town grew around a crossing that made it easier to move between the sides of the gorge while industrial work was spread across several settlements.",
+        "Ironbridge Gorge first entered the World Heritage List in 1986."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Arrange the transfer down the gorge. Compare a cast rib with the shape a mason might make in stone and ask what a mould allows a foundry to repeat.",
+      "more": []
+    },
+    {
+      "title": "The village where a factory whistle mattered",
+      "text": "Allow another session for Blists Hill Victorian Town. Its reconstructed commercial streets interpret a later industrial community. Ask how a family paid for food, travelled to work and obtained household fuel. Explain that the visitor experience brings together structures and activities for interpretation.",
+      "more": []
+    },
+    {
+      "title": "When to go to Ironbridge",
+      "text": "For an outdoor visit to Ironbridge, compare June (14.2°C, about 70 mm of precipitation and 16.6 hours of daylight) with August (15.5°C, about 73 mm of precipitation and 14.5 hours of daylight). The earlier trip gives you roughly 2.1 more hours of light for the last stop at Ironbridge Tollhouse.",
+      "more": [
+        "July has the highest monthly mean near Ironbridge at 15.9°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to 3.6°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "October averages about 82 mm of precipitation over the month, compared with 51 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Ironbridge",
+      "text": "Telford Central is a practical rail gateway. Plan the onward road journey to Coalbrookdale separately and check how to return from the bridge after the museum day.",
+      "more": [
+        "Birmingham Airport (BHX) is one possible gateway, roughly 53 km from Ironbridge in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "How do we prioritise a visit with limited transport?",
+      "text": "If the group is based beside the bridge, spend time on both banks and at the tollhouse. Go to Coalbrookdale only with a confirmed return. Visitors especially interested in furnaces may choose the reverse and allow just one bridge crossing.",
+      "more": []
+    },
+    {
+      "title": "Another destination to explore",
+      "text": "The Conwy route begins at Conwy Quay. Follow the guide “A castle and a planted town”. The two centres are about 116 km apart as the crow flies. Price the onward leg as a separate journey, including the transfer between accommodation and the departure point.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Ironbridge",
+    "text": "If you can make only one stop, choose The Iron Bridge and set aside about 40 minutes. For all three, budget 2 hours 5 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the river near the bridge for a short visit or nearby Telford for rail connections. For a food break in Ironbridge, look for a savoury pie or a piece of Shropshire cake."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Tk420",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file": "eu-Ironbridge.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Iron_Bridge_east_side_in_February_2019.jpg",
+    "w": 960,
+    "h": 357,
+    "alt": "The Iron Bridge over the Severn",
+    "caption": "The Iron Bridge over the Severn",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Ironbridge Gorge",
+      "https://whc.unesco.org/en/list/371/"
+    ],
+    [
+      "Ironbridge · background and bibliography",
+      "https://en.wikipedia.org/wiki/Ironbridge"
+    ],
+    [
+      "NASA POWER · monthly climate data for Ironbridge",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-2.485&latitude=52.628&format=JSON"
+    ],
+    [
+      "BHX · OurAirports",
+      "https://ourairports.com/airports/EGBB/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Ironbridge Gorge",
+      "url": "https://whc.unesco.org/en/list/371/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Conwy · A castle and a planted town",
+      "section": "next",
+      "url": "/hotels/europe/gb/Conwy.html"
+    },
+    {
+      "label": "Caernarfon · A castle built to be seen",
+      "section": "next",
+      "url": "/hotels/europe/gb/Caernarfon.html"
+    },
+    {
+      "label": "Explore Conwy",
+      "url": "/hotels/europe/gb/Conwy.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Ironbridge · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-2.485&latitude=52.628&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "BHX · airport reference",
+      "url": "https://ourairports.com/airports/EGBB/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        3.6,
+        68,
+        7.9
+      ],
+      [
+        "February",
+        3.7,
+        55,
+        9.6
+      ],
+      [
+        "March",
+        5.3,
+        57,
+        11.5
+      ],
+      [
+        "April",
+        8.1,
+        51,
+        13.7
+      ],
+      [
+        "May",
+        11.2,
+        64,
+        15.5
+      ],
+      [
+        "June",
+        14.2,
+        70,
+        16.6
+      ],
+      [
+        "July",
+        15.9,
+        74,
+        16.2
+      ],
+      [
+        "August",
+        15.5,
+        73,
+        14.5
+      ],
+      [
+        "September",
+        13.2,
+        56,
+        12.4
+      ],
+      [
+        "October",
+        10.0,
+        82,
+        10.3
+      ],
+      [
+        "November",
+        6.4,
+        79,
+        8.4
+      ],
+      [
+        "December",
+        4.2,
+        76,
+        7.4
+      ]
+    ],
+    "minutes": [
+      65,
+      40,
+      20
+    ],
+    "priority": 1,
+    "stops": [
+      [
+        "Museum of Iron Coalbrookdale",
+        "Begin at Coalbrookdale and find the furnace setting. Explain the route from fuel to finished metal before travelling down towards the river.",
+        "https://www.google.com/maps/search/?api=1&query=Museum%20of%20Iron%20Coalbrookdale%2C%20Ironbridge%2C%20United%20Kingdom"
+      ],
+      [
+        "The Iron Bridge",
+        "Cross once without stopping, then view the main arch from the side. The joins are more legible against the sky than from the deck.",
+        "https://www.google.com/maps/search/?api=1&query=The%20Iron%20Bridge%2C%20Ironbridge%2C%20United%20Kingdom"
+      ],
+      [
+        "Ironbridge Tollhouse",
+        "The tollhouse makes a good place to discuss who financed a crossing. Confirm which exhibitions are available before adding a museum admission.",
+        "https://www.google.com/maps/search/?api=1&query=Ironbridge%20Tollhouse%2C%20Ironbridge%2C%20United%20Kingdom"
+      ]
+    ]
+  }
+}

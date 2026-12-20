@@ -1,0 +1,237 @@
+{
+  "city": "Barcelona",
+  "heading": "Barcelona",
+  "historyTitle": "Gaudí behind the street façade",
+  "focus": "Gaudí behind the street façade",
+  "seoTitle": "Barcelona travel guide · Gaudí behind the street façade",
+  "summary": "Explore Barcelona from Passeig de Gràcia to Casa Milà. Plan your stops, meals and transfers.",
+  "history": [
+    "A curved balcony draws the eye first. Then look for a chimney, a light well and a handle. The smaller objects reveal how a celebrated architect thought a home should work."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Barcelona expanded onto the Eixample grid in the nineteenth century. Industrial wealth gave patrons the means to commission individual buildings within regular blocks. Gaudí remodelled Casa Batlló and later designed Casa Milà around courtyards that let light penetrate deep inside.",
+      "more": [
+        "The design of Casa Milà allowed unusual freedom in the arrangement of apartment interiors. The attic’s repeated brick arches supported the roof landscape. From below the roof looks almost sculptural, while from inside the repeated structure looks remarkably economical. Check which areas your chosen admission includes.",
+        "Casa Milà was part of the original 1984 World Heritage inscription. Casa Batlló joined the expanded group of Gaudí works in 2005."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Choose one paid interior and compare both façades from across the avenue. Ask how much daylight would reach a room in the middle of a deep apartment block.",
+      "more": []
+    },
+    {
+      "title": "The block behind the balcony",
+      "text": "At an Eixample crossing, look diagonally across the junction. Cut corners open up what would have been a tight crossroads and give the buildings unusually broad corner fronts. Gaudí’s irregular surfaces look different once you recognise the discipline of Ildefons Cerdà’s underlying plan.",
+      "more": []
+    },
+    {
+      "title": "When to go to Barcelona",
+      "text": "For an outdoor visit to Barcelona, compare May (17.4°C, about 49 mm of precipitation and 14.3 hours of daylight) with October (17.1°C, about 70 mm of precipitation and 10.9 hours of daylight). The earlier trip gives you roughly 3.4 more hours of light for the last stop at Casa Milà.",
+      "more": [
+        "July has the highest monthly mean near Barcelona at 24.7°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 7.4°C. Check evening conditions before deciding how far to walk back after dinner.",
+        "October averages about 70 mm of precipitation over the month, compared with 27 mm in June. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Barcelona",
+      "text": "The airport railway and metro use different approaches. Check the terminal and compare a connection towards Passeig de Gràcia with a bus into Plaça de Catalunya.",
+      "more": [
+        "Josep Tarradellas Barcelona-El Prat Airport (BCN) is one possible gateway, roughly 13 km from Barcelona in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Do we need to pay to enter both houses?",
+      "text": "One interior normally gives enough material for comparison. Choose Casa Milà for roof structures or Casa Batlló for changes in colour and domestic details. Observe the other from the avenue and avoid arranging two inflexible admissions close together.",
+      "more": []
+    },
+    {
+      "title": "Another destination to explore",
+      "text": "The Zaragoza route begins at La Seo del Salvador. Follow the guide “Brick patterns of the Ebro”. The two centres are about 256 km apart as the crow flies. Price the onward leg as a separate journey, including the transfer between accommodation and the departure point.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Barcelona",
+    "text": "If you can make only one stop, choose Casa Milà and set aside about 1 hour 20 minutes. For two interiors and the avenue, budget 3 hours 5 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the Eixample near a metro stop for shorter transfers between scattered works. For a food break in Barcelona, look for pa amb tomàquet with olive oil."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "M McBey",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "file": "eu-Barcelona.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Evening_light_over_Barcelona.jpg",
+    "w": 960,
+    "h": 448,
+    "alt": "Evening light over Barcelona",
+    "caption": "Evening light over Barcelona",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Works of Antoni Gaudí",
+      "https://whc.unesco.org/en/list/320/"
+    ],
+    [
+      "Barcelona · background and bibliography",
+      "https://en.wikipedia.org/wiki/Barcelona"
+    ],
+    [
+      "NASA POWER · monthly climate data for Barcelona",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=2.177&latitude=41.383&format=JSON"
+    ],
+    [
+      "BCN · OurAirports",
+      "https://ourairports.com/airports/LEBL/"
+    ],
+    [
+      "Barcelona · local information",
+      "https://barcelona.cat"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Works of Antoni Gaudí",
+      "url": "https://whc.unesco.org/en/list/320/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Local information for Barcelona",
+      "url": "https://barcelona.cat",
+      "section": "stay"
+    },
+    {
+      "label": "Zaragoza · Brick patterns of the Ebro",
+      "section": "next",
+      "url": "/hotels/europe/es/Zaragoza.html"
+    },
+    {
+      "label": "Albi · Brick authority above the Tarn",
+      "section": "next",
+      "url": "/hotels/europe/fr/Albi.html"
+    },
+    {
+      "label": "Explore Zaragoza",
+      "url": "/hotels/europe/es/Zaragoza.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Barcelona · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=2.177&latitude=41.383&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "BCN · airport reference",
+      "url": "https://ourairports.com/airports/LEBL/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        7.4,
+        34,
+        9.3
+      ],
+      [
+        "February",
+        8.1,
+        32,
+        10.4
+      ],
+      [
+        "March",
+        10.8,
+        43,
+        11.7
+      ],
+      [
+        "April",
+        13.7,
+        50,
+        13.1
+      ],
+      [
+        "May",
+        17.4,
+        49,
+        14.3
+      ],
+      [
+        "June",
+        22.1,
+        27,
+        15.0
+      ],
+      [
+        "July",
+        24.7,
+        28,
+        14.7
+      ],
+      [
+        "August",
+        24.6,
+        41,
+        13.7
+      ],
+      [
+        "September",
+        21.0,
+        59,
+        12.3
+      ],
+      [
+        "October",
+        17.1,
+        70,
+        10.9
+      ],
+      [
+        "November",
+        11.6,
+        54,
+        9.6
+      ],
+      [
+        "December",
+        8.1,
+        31,
+        9.0
+      ]
+    ],
+    "minutes": [
+      30,
+      75,
+      80
+    ],
+    "priority": 2,
+    "stops": [
+      [
+        "Passeig de Gràcia",
+        "Begin at the street surface and look for specially designed paving, lamps and benches. They bring design into daily life before the first admission fee.",
+        "https://www.google.com/maps/search/?api=1&query=Passeig%20de%20Gr%C3%A0cia%2C%20Barcelona%2C%20Spain"
+      ],
+      [
+        "Casa Batlló",
+        "View the colourful frontage from a safe position across the street. Inside, compare the changes in tile colour at different heights in the light well.",
+        "https://www.google.com/maps/search/?api=1&query=Casa%20Batll%C3%B3%2C%20Barcelona%2C%20Spain"
+      ],
+      [
+        "Casa Milà",
+        "Leave room for the attic and roof if available. In poor weather choose the apartment spaces for a more direct account of ordinary domestic routines.",
+        "https://www.google.com/maps/search/?api=1&query=Casa%20Mil%C3%A0%2C%20Barcelona%2C%20Spain"
+      ]
+    ]
+  }
+}

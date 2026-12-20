@@ -1,0 +1,237 @@
+{
+  "city": "Pompei",
+  "heading": "Pompei",
+  "historyTitle": "A Roman street before the eruption",
+  "focus": "A Roman street before the eruption",
+  "seoTitle": "Pompei travel guide · A Roman street before the eruption",
+  "summary": "Explore Pompei from Porta Marina Pompeii to Via dell’Abbondanza. Plan your stops, meals and transfers.",
+  "history": [
+    "A stepping stone can tell a richer story than an entire wall of dates. Look at the spaces left between stones and decide what could still travel down the street."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "The eruption of Vesuvius in 79 CE buried a town where workshops, homes and religious buildings stood close together. Excavations revealed a community still repairing earthquake damage. Doorways and counters preserve traces of work interrupted on an ordinary street.",
+      "more": [
+        "Deep wheel ruts invite discussion of the vehicles that used an ancient street. A rut shows repeated contact at one point, while stepping stones reveal decisions about pedestrians and drainage. Neither alone is a complete explanation of traffic rules across the city.",
+        "Archaeological Areas of Pompei, Herculaneum and Torre Annunziata first entered the World Heritage List in 1997."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Check the day’s open routes and choose one domestic space and one shop. Ask how a passer-by would know where public business ended and family life began.",
+      "more": []
+    },
+    {
+      "title": "A household outside the centre",
+      "text": "Allow an additional visit for the Villa of the Mysteries if the route is open. The sequence of painted figures around a room invites several interpretations. Sketch the positions of doors and windows first to see what a visitor entering the ancient room would have encountered.",
+      "more": []
+    },
+    {
+      "title": "When to go to Pompei",
+      "text": "For an outdoor visit to Pompei, compare May (18.6°C, about 41 mm of precipitation and 14.3 hours of daylight) with November (17.1°C, about 130 mm of precipitation and 9.7 hours of daylight). The earlier trip gives you roughly 4.6 more hours of light for the last stop at Via dell’Abbondanza.",
+      "more": [
+        "August has the highest monthly mean near Pompei at 25.8°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In February the mean falls to 11.8°C. Check evening conditions before deciding how far to walk back after dinner.",
+        "November averages about 130 mm of precipitation over the month, compared with 21 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Pompei",
+      "text": "Pompei Scavi-Villa dei Misteri and Pompei station serve different sides of the site. Choose the station after checking your entry gate and the route you plan to finish.",
+      "more": [
+        "Naples International Airport (NAP) is one possible gateway, roughly 23 km from Pompei in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "What is the best way to avoid a long return across the excavations?",
+      "text": "Choose the exit and station before deciding how far east to continue. If you need the same gate for bags or a waiting vehicle, turn back via a different open street and make that part of the interpretation.",
+      "more": []
+    },
+    {
+      "title": "Where to go next from Pompei",
+      "text": "The Amalfi route begins at Amalfi harbour. Follow the guide “Paper mills behind a maritime town”. The two centres are about 16 km apart as the crow flies. Allow for the actual road or rail journey before deciding whether to return to Pompei for the night.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Pompei",
+    "text": "If you can make only one stop, choose Via dell’Abbondanza and set aside about 1 hour 20 minutes. For all three, budget 2 hours 40 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider modern Pompei near the correct entrance for your train line. For a food break in Pompei, look for a tomato and mozzarella sandwich in modern Pompei."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "McLillo",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "file": "eu-Pompei.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Napoli_pompei_023.JPG",
+    "w": 960,
+    "h": 638,
+    "alt": "The archaeological site of Pompeii",
+    "caption": "The archaeological site of Pompeii",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Archaeological Areas of Pompei, Herculaneum and Torre Annunziata",
+      "https://whc.unesco.org/en/list/829/"
+    ],
+    [
+      "Pompei · background and bibliography",
+      "https://en.wikipedia.org/wiki/Pompei"
+    ],
+    [
+      "NASA POWER · monthly climate data for Pompei",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=14.501&latitude=40.749&format=JSON"
+    ],
+    [
+      "NAP · OurAirports",
+      "https://ourairports.com/airports/LIRN/"
+    ],
+    [
+      "Pompei · local information",
+      "https://www.comune.pompei.na.it/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Archaeological Areas of Pompei, Herculaneum and Torre Annunziata",
+      "url": "https://whc.unesco.org/en/list/829/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Local information for Pompei",
+      "url": "https://www.comune.pompei.na.it/",
+      "section": "stay"
+    },
+    {
+      "label": "Amalfi · Paper mills behind a maritime town",
+      "section": "next",
+      "url": "/hotels/europe/it/Amalfi.html"
+    },
+    {
+      "label": "Naples · Naples beneath the laundry lines",
+      "section": "next",
+      "url": "/hotels/europe/it/Naples.html"
+    },
+    {
+      "label": "Explore Amalfi",
+      "url": "/hotels/europe/it/Amalfi.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Pompei · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=14.501&latitude=40.749&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "NAP · airport reference",
+      "url": "https://ourairports.com/airports/LIRN/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        12.2,
+        102,
+        9.4
+      ],
+      [
+        "February",
+        11.8,
+        81,
+        10.4
+      ],
+      [
+        "March",
+        13.1,
+        74,
+        11.7
+      ],
+      [
+        "April",
+        15.2,
+        57,
+        13.1
+      ],
+      [
+        "May",
+        18.6,
+        41,
+        14.3
+      ],
+      [
+        "June",
+        22.6,
+        30,
+        14.9
+      ],
+      [
+        "July",
+        25.3,
+        21,
+        14.7
+      ],
+      [
+        "August",
+        25.8,
+        24,
+        13.6
+      ],
+      [
+        "September",
+        23.4,
+        77,
+        12.3
+      ],
+      [
+        "October",
+        20.4,
+        88,
+        10.9
+      ],
+      [
+        "November",
+        17.1,
+        130,
+        9.7
+      ],
+      [
+        "December",
+        13.8,
+        101,
+        9.1
+      ]
+    ],
+    "minutes": [
+      25,
+      55,
+      80
+    ],
+    "priority": 2,
+    "stops": [
+      [
+        "Porta Marina Pompeii",
+        "Check the entrance on the current park plan. The station nearest the ruins and the station serving the modern town have different approaches.",
+        "https://www.google.com/maps/search/?api=1&query=Porta%20Marina%20Pompeii%2C%20Pompei%2C%20Italy"
+      ],
+      [
+        "Pompeii Forum",
+        "Orient the group using Vesuvius when visible. Identify the edges of the public square before heading towards smaller commercial spaces.",
+        "https://www.google.com/maps/search/?api=1&query=Pompeii%20Forum%2C%20Pompei%2C%20Italy"
+      ],
+      [
+        "Via dell’Abbondanza",
+        "Choose one or two open blocks. A counter with containers and a house courtyard tell more about daily activity than a long march towards a distant gate.",
+        "https://www.google.com/maps/search/?api=1&query=Via%20dell%E2%80%99Abbondanza%2C%20Pompei%2C%20Italy"
+      ]
+    ]
+  }
+}

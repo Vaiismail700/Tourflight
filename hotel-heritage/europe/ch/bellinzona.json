@@ -1,0 +1,228 @@
+{
+  "city": "Bellinzona",
+  "heading": "Bellinzona",
+  "historyTitle": "Three castles and one narrow valley",
+  "focus": "Three castles and one narrow valley",
+  "seoTitle": "Bellinzona travel guide · Three castles and one narrow valley",
+  "summary": "Explore Bellinzona from Piazza Collegiata to Montebello. Plan your stops, meals and transfers.",
+  "history": [
+    "Imagine moving a loaded cart through this part of Ticino. The mountains limit the choices, and a single wall across the valley could make a road easy to control."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Milanese rulers strengthened the defences guarding approaches to Alpine passes. Castelgrande held the rock above the town, Montebello covered another slope and the higher Sasso Corbaro extended surveillance over the valley.",
+      "more": [
+        "The word Murata refers to the barrier running away from the castle rather than to a fourth castle. Part of the system once reached towards the Ticino river. The modern gaps are useful for imagining just how difficult it would be to maintain an unbroken defence where water and traffic shift.",
+        "Three Castles, Defensive Wall and Ramparts of the Market-Town of Bellinzona first entered the World Heritage List in 2000."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Trace the line of the Murata from above. Invite the group to find a route past it, then discuss why a toll collector and a soldier might choose the same position.",
+      "more": []
+    },
+    {
+      "title": "The fourth element",
+      "text": "Allow a second session for Sasso Corbaro if the weather is clear. Looking back down reveals the missing member of the castle group, the traffic corridor itself. Watch where modern roads and rail tracks converge and compare those choices with the medieval positions on the slopes.",
+      "more": []
+    },
+    {
+      "title": "When to go to Bellinzona",
+      "text": "For an outdoor visit to Bellinzona, compare June (18.1°C, about 120 mm of precipitation and 15.6 hours of daylight) with September (15.4°C, about 99 mm of precipitation and 12.3 hours of daylight). The earlier trip gives you roughly 3.3 more hours of light for the last stop at Montebello.",
+      "more": [
+        "July has the highest monthly mean near Bellinzona at 20.2°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to -0.9°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "November averages about 147 mm of precipitation over the month, compared with 51 mm in January. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Bellinzona",
+      "text": "A Milan arrival involves travel from Italy into Switzerland. Compare the full connection to Bellinzona with arrival from Zürich and check currency and ticket coverage on both sides.",
+      "more": [
+        "Milan Malpensa International Airport (MXP) is one possible gateway, roughly 67 km from Bellinzona in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Does seeing all three castles add much in one afternoon?",
+      "text": "For most groups Castelgrande and a view across to Montebello are enough. The third position pays off in clear weather for someone tracing mountain passes. Give up a second interior before sacrificing the long view across the transport corridor.",
+      "more": []
+    },
+    {
+      "title": "Another destination to explore",
+      "text": "The St. Gallen route begins at Abbey precinct. Follow the guide “A working library in a Baroque hall”. The two centres are about 139 km apart as the crow flies. Price the onward leg as a separate journey, including the transfer between accommodation and the departure point.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Bellinzona",
+    "text": "If you can make only one stop, choose Castelgrande and set aside about 1 hour 15 minutes. For all three, budget 2 hours 30 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the station-to-centre corridor if carrying bags or the old squares for evening cafés. For a food break in Bellinzona, look for polenta with a Ticino cheese."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Ealgiuas",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file": "eu-Bellinzona.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Town_and_Castelgrande_castle_of_Bellinzona.jpg",
+    "w": 960,
+    "h": 720,
+    "alt": "Castelgrande above Bellinzona",
+    "caption": "Castelgrande above Bellinzona",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Three Castles, Defensive Wall and Ramparts of the Market-Town of Bellinzona",
+      "https://whc.unesco.org/en/list/884/"
+    ],
+    [
+      "Bellinzona · background and bibliography",
+      "https://en.wikipedia.org/wiki/Bellinzona"
+    ],
+    [
+      "NASA POWER · monthly climate data for Bellinzona",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=9.03&latitude=46.195&format=JSON"
+    ],
+    [
+      "MXP · OurAirports",
+      "https://ourairports.com/airports/LIMC/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Three Castles, Defensive Wall and Ramparts of the Market-Town of Bellinzona",
+      "url": "https://whc.unesco.org/en/list/884/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "St. Gallen · A working library in a Baroque hall",
+      "section": "next",
+      "url": "/hotels/europe/ch/St.%20Gallen.html"
+    },
+    {
+      "label": "Milan · A painted meal inside a dining room",
+      "section": "next",
+      "url": "/hotels/europe/it/Milan.html"
+    },
+    {
+      "label": "Explore St. Gallen",
+      "url": "/hotels/europe/ch/St.%20Gallen.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Bellinzona · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=9.03&latitude=46.195&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "MXP · airport reference",
+      "url": "https://ourairports.com/airports/LIMC/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        -0.9,
+        51,
+        8.8
+      ],
+      [
+        "February",
+        0.5,
+        59,
+        10.1
+      ],
+      [
+        "March",
+        4.9,
+        70,
+        11.6
+      ],
+      [
+        "April",
+        9.3,
+        102,
+        13.3
+      ],
+      [
+        "May",
+        13.6,
+        139,
+        14.8
+      ],
+      [
+        "June",
+        18.1,
+        120,
+        15.6
+      ],
+      [
+        "July",
+        20.2,
+        107,
+        15.2
+      ],
+      [
+        "August",
+        19.6,
+        129,
+        14.0
+      ],
+      [
+        "September",
+        15.4,
+        99,
+        12.3
+      ],
+      [
+        "October",
+        10.6,
+        112,
+        10.7
+      ],
+      [
+        "November",
+        5.1,
+        147,
+        9.2
+      ],
+      [
+        "December",
+        0.2,
+        73,
+        8.4
+      ]
+    ],
+    "minutes": [
+      20,
+      75,
+      55
+    ],
+    "priority": 1,
+    "stops": [
+      [
+        "Piazza Collegiata",
+        "Read the shape of the square beneath the stairway and note how the slope already directs people towards the castle rock.",
+        "https://www.google.com/maps/search/?api=1&query=Piazza%20Collegiata%2C%20Bellinzona%2C%20Switzerland"
+      ],
+      [
+        "Castelgrande",
+        "Check the lift approach from Piazza del Sole for a shorter ascent. Allow time on the open grounds even if the museum is closed.",
+        "https://www.google.com/maps/search/?api=1&query=Castelgrande%2C%20Bellinzona%2C%20Switzerland"
+      ],
+      [
+        "Montebello",
+        "Save this climb for a second session if the first castle takes longer. From higher ground it becomes easier to distinguish the different lines of defence.",
+        "https://www.google.com/maps/search/?api=1&query=Montebello%2C%20Bellinzona%2C%20Switzerland"
+      ]
+    ]
+  }
+}

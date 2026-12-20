@@ -1,0 +1,228 @@
+{
+  "city": "Antwerp",
+  "heading": "Antwerp",
+  "historyTitle": "A printer’s city on the Scheldt",
+  "focus": "A printer’s city on the Scheldt",
+  "seoTitle": "Antwerp travel guide · A printer’s city on the Scheldt",
+  "summary": "Explore Antwerp from Grote Markt to Sint-Annatunnel entrance. Plan your stops, meals and transfers.",
+  "history": [
+    "Begin with the size of a book. A pocket volume and a large illustrated atlas asked very different things of a printer, a warehouse and a ship."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Christophe Plantin built an international publishing business here in the sixteenth century. The Moretus family continued it. At the surviving workshop, presses and cases of type sit close to comfortable domestic rooms, joining skilled labour to a family history.",
+      "more": [
+        "A large publishing project such as Plantin’s multilingual Bible needed scholars to check different scripts as well as craftspeople to set them. Think about what would happen if a printer ran out of one character halfway down a page. Technology, scholarship and access to capital all affected what a reader could buy.",
+        "Plantin-Moretus House-Workshops-Museum Complex first entered the World Heritage List in 2005."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Ask how many separate jobs went into one printed page. Follow a letter from the type case to a proof and look for the point at which a mistake became expensive.",
+      "more": []
+    },
+    {
+      "title": "A second port on the map",
+      "text": "Head north to the docks around MAS on a longer stay. Turn towards the old centre and imagine a publisher seeking customers abroad. A printed map was a commodity in its own right as well as a tool for a voyage. The change in scale from Vrijdagmarkt to the docks makes that connection tangible.",
+      "more": []
+    },
+    {
+      "title": "When to go to Antwerp",
+      "text": "For an outdoor visit to Antwerp, compare June (16.7°C, about 63 mm of precipitation and 16.3 hours of daylight) with September (15.0°C, about 55 mm of precipitation and 12.4 hours of daylight). The earlier trip gives you roughly 3.9 more hours of light for the last stop at Sint-Annatunnel entrance.",
+      "more": [
+        "July has the highest monthly mean near Antwerp at 18.6°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to 2.6°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "August averages about 79 mm of precipitation over the month, compared with 38 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Antwerp",
+      "text": "Antwerpen-Centraal merits a few minutes for the station hall itself. Compare the walk along the Meir with a tram connection if the family has large cases.",
+      "more": [
+        "Brussels Airport (BRU) is one possible gateway, roughly 36 km from Antwerp in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Can the printing visit work for a child who cannot read yet?",
+      "text": "Try a picture hunt. Choose a decorative initial, an animal in a woodcut and a plant in a printed illustration. The child can then select the page they would use to explain a story without words.",
+      "more": []
+    },
+    {
+      "title": "Where to go next from Antwerp",
+      "text": "The Brussels route begins at Brussels Town Hall. Follow the guide “Guilds behind the gold”. The two centres are about 41 km apart as the crow flies. Allow for the actual road or rail journey before deciding whether to return to Antwerp for the night.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Antwerp",
+    "text": "If you can make only one stop, choose Plantin-Moretus Museum and set aside about 1 hour 40 minutes. For all three, budget 2 hours 30 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider Vrijdagmarkt for the printing quarter or Centraal for early trains. For a food break in Antwerp, look for an Antwerp hand-shaped biscuit."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "LBM1948",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file": "eu-Antwerp.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Amberes%3B_vistas_MAS_2.jpg",
+    "w": 960,
+    "h": 656,
+    "alt": "Antwerp seen from the MAS",
+    "caption": "Antwerp seen from the MAS",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Plantin-Moretus House-Workshops-Museum Complex",
+      "https://whc.unesco.org/en/list/1185/"
+    ],
+    [
+      "Antwerp · background and bibliography",
+      "https://en.wikipedia.org/wiki/Antwerp"
+    ],
+    [
+      "NASA POWER · monthly climate data for Antwerp",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=4.4&latitude=51.218&format=JSON"
+    ],
+    [
+      "BRU · OurAirports",
+      "https://ourairports.com/airports/EBBR/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Plantin-Moretus House-Workshops-Museum Complex",
+      "url": "https://whc.unesco.org/en/list/1185/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Brussels · Guilds behind the gold",
+      "section": "next",
+      "url": "/hotels/europe/be/Brussels.html"
+    },
+    {
+      "label": "Leuven · The women of the Great Beguinage",
+      "section": "next",
+      "url": "/hotels/europe/be/Leuven.html"
+    },
+    {
+      "label": "Explore Brussels",
+      "url": "/hotels/europe/be/Brussels.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Antwerp · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=4.4&latitude=51.218&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "BRU · airport reference",
+      "url": "https://ourairports.com/airports/EBBR/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        2.6,
+        69,
+        8.1
+      ],
+      [
+        "February",
+        3.2,
+        60,
+        9.7
+      ],
+      [
+        "March",
+        5.9,
+        55,
+        11.5
+      ],
+      [
+        "April",
+        9.7,
+        38,
+        13.6
+      ],
+      [
+        "May",
+        13.4,
+        59,
+        15.3
+      ],
+      [
+        "June",
+        16.7,
+        63,
+        16.3
+      ],
+      [
+        "July",
+        18.6,
+        75,
+        15.9
+      ],
+      [
+        "August",
+        18.1,
+        79,
+        14.4
+      ],
+      [
+        "September",
+        15.0,
+        55,
+        12.4
+      ],
+      [
+        "October",
+        11.1,
+        63,
+        10.4
+      ],
+      [
+        "November",
+        6.7,
+        69,
+        8.6
+      ],
+      [
+        "December",
+        3.4,
+        78,
+        7.7
+      ]
+    ],
+    "minutes": [
+      30,
+      100,
+      20
+    ],
+    "priority": 1,
+    "stops": [
+      [
+        "Grote Markt",
+        "Turn from the fountain to the guild houses and find a trade represented by an animal or tool.",
+        "https://www.google.com/maps/search/?api=1&query=Grote%20Markt%2C%20Antwerp%2C%20Belgium"
+      ],
+      [
+        "Plantin-Moretus Museum",
+        "Block out the longest part of the day for the print rooms. Children can look for a reversed letter and predict the impression it would make.",
+        "https://www.google.com/maps/search/?api=1&query=Plantin-Moretus%20Museum%2C%20Antwerp%2C%20Belgium"
+      ],
+      [
+        "Sint-Annatunnel entrance",
+        "Finish on the riverbank even if the pedestrian tunnel is unavailable. The width of the Scheldt puts a printer’s overseas market into perspective.",
+        "https://www.google.com/maps/search/?api=1&query=Sint-Annatunnel%20entrance%2C%20Antwerp%2C%20Belgium"
+      ]
+    ]
+  }
+}

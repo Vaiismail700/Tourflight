@@ -1,0 +1,228 @@
+{
+  "city": "Visby",
+  "heading": "Visby",
+  "historyTitle": "Merchant wealth inside a limestone wall",
+  "focus": "Merchant wealth inside a limestone wall",
+  "seoTitle": "Visby travel guide · Merchant wealth inside a limestone wall",
+  "summary": "Explore Visby from Almedalen to Dalman Gate. Plan your stops, meals and transfers.",
+  "history": [
+    "Approach Visby from the harbour and look for the difference between a church tower and a warehouse gable. Both once announced a trading community to people arriving by sea."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Medieval Visby connected Gotland to the Hanseatic commercial network. Limestone warehouses, churches serving different communities and a wall facing the island’s interior reveal the wealth and tensions of that trade. Several churches now survive as open ruins.",
+      "more": [
+        "The landward wall protected an urban community whose commercial interests could differ from those of farmers on the island. The conflict of 1288 is a reminder that a harbour facing outward to trade could also draw a contested boundary against its own hinterland.",
+        "Hanseatic Town of Visby first entered the World Heritage List in 1995."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Start at the former harbour basin. Ask why merchants would invest in a wall facing inland as well as one facing the sea. Keep off unstable masonry around ruins.",
+      "more": []
+    },
+    {
+      "title": "Why so many churches?",
+      "text": "Compare the remains of Saint Nicholas with a surviving church in use today. Medieval merchants, religious communities and foreign visitors did not all depend on one building. Check event access before entering a ruin. The exterior can tell much of the story through window and doorway patterns.",
+      "more": []
+    },
+    {
+      "title": "When to go to Visby",
+      "text": "For an outdoor visit to Visby, compare June (14.3°C, about 50 mm of precipitation and 17.7 hours of daylight) with August (18.0°C, about 70 mm of precipitation and 15.1 hours of daylight). The earlier trip gives you roughly 2.6 more hours of light for the last stop at Dalman Gate.",
+      "more": [
+        "August has the highest monthly mean near Visby at 18.0°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In February the mean falls to 0.6°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "November averages about 74 mm of precipitation over the month, compared with 31 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Visby",
+      "text": "Decide between a flight and a ferry to Gotland before comparing hotels. The airport and ferry terminal lie on different sides of the historic town.",
+      "more": [
+        "Visby Airport (VBY) is one possible gateway, roughly 4 km from Visby in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "How would you adapt this to a short ferry call?",
+      "text": "Start with the lower streets around Almedalen. Add the cathedral before deciding on the wall. The actual berth and the walk back to it matter more than the moment the vessel first appears in view from a hill.",
+      "more": []
+    },
+    {
+      "title": "Another destination to explore",
+      "text": "The Stockholm route begins at Stockholm City Museum. Follow the guide “A woodland designed for remembrance”. The two centres are about 189 km apart as the crow flies. Treat it as a separate journey and check connections, particularly any ferry or flight you need between the two.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Visby",
+    "text": "If you can make only one stop, choose Almedalen and set aside about 25 minutes. For all three, budget 1 hour 50 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the lower streets inside the walls for the harbour or near an eastern gate for vehicle access. For a food break in Visby, look for Gotland saffron pancake with berry jam."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Jürgen Howaldt",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "file": "eu-Visby.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Visby-StNicolaus_01.jpg",
+    "w": 960,
+    "h": 720,
+    "alt": "The ruins of Saint Nicholas in Visby",
+    "caption": "The ruins of Saint Nicholas in Visby",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Hanseatic Town of Visby",
+      "https://whc.unesco.org/en/list/731/"
+    ],
+    [
+      "Visby · background and bibliography",
+      "https://en.wikipedia.org/wiki/Visby"
+    ],
+    [
+      "NASA POWER · monthly climate data for Visby",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=18.299&latitude=57.635&format=JSON"
+    ],
+    [
+      "VBY · OurAirports",
+      "https://ourairports.com/airports/ESSV/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Hanseatic Town of Visby",
+      "url": "https://whc.unesco.org/en/list/731/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Stockholm · A woodland designed for remembrance",
+      "section": "next",
+      "url": "/hotels/europe/se/Stockholm.html"
+    },
+    {
+      "label": "Karlskrona · A naval city built across islands",
+      "section": "next",
+      "url": "/hotels/europe/se/Karlskrona.html"
+    },
+    {
+      "label": "Explore Stockholm",
+      "url": "/hotels/europe/se/Stockholm.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Visby · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=18.299&latitude=57.635&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "VBY · airport reference",
+      "url": "https://ourairports.com/airports/ESSV/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        1.1,
+        54,
+        6.9
+      ],
+      [
+        "February",
+        0.6,
+        43,
+        9.1
+      ],
+      [
+        "March",
+        1.7,
+        38,
+        11.4
+      ],
+      [
+        "April",
+        4.9,
+        31,
+        14.0
+      ],
+      [
+        "May",
+        9.5,
+        36,
+        16.3
+      ],
+      [
+        "June",
+        14.3,
+        50,
+        17.7
+      ],
+      [
+        "July",
+        17.9,
+        65,
+        17.1
+      ],
+      [
+        "August",
+        18.0,
+        70,
+        15.1
+      ],
+      [
+        "September",
+        14.4,
+        52,
+        12.5
+      ],
+      [
+        "October",
+        9.5,
+        70,
+        10.0
+      ],
+      [
+        "November",
+        5.8,
+        74,
+        7.6
+      ],
+      [
+        "December",
+        2.9,
+        64,
+        6.3
+      ]
+    ],
+    "minutes": [
+      25,
+      45,
+      40
+    ],
+    "priority": 0,
+    "stops": [
+      [
+        "Almedalen",
+        "Look up towards the town from the park. The modern ground surface makes the historic extent of the harbour difficult to guess without a map.",
+        "https://www.google.com/maps/search/?api=1&query=Almedalen%2C%20Visby%2C%20Sweden"
+      ],
+      [
+        "Visby Cathedral",
+        "Approach the cathedral from below and compare the three towers. Use the adjacent streets for discussion if a service is underway.",
+        "https://www.google.com/maps/search/?api=1&query=Visby%20Cathedral%2C%20Visby%2C%20Sweden"
+      ],
+      [
+        "Dalman Gate",
+        "Check which paths follow the wall safely. Choose a short return via public streets rather than trying to follow every surviving stretch.",
+        "https://www.google.com/maps/search/?api=1&query=Dalman%20Gate%2C%20Visby%2C%20Sweden"
+      ]
+    ]
+  }
+}

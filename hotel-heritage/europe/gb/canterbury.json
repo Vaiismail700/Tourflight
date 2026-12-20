@@ -1,0 +1,228 @@
+{
+  "city": "Canterbury",
+  "heading": "Canterbury",
+  "historyTitle": "Pilgrims between church and abbey",
+  "focus": "Pilgrims between church and abbey",
+  "seoTitle": "Canterbury travel guide · Pilgrims between church and abbey",
+  "summary": "Explore Canterbury from Westgate Towers to St Augustine’s Abbey. Plan your stops, meals and transfers.",
+  "history": [
+    "Approach through the commercial streets and imagine the business of housing, feeding and guiding pilgrims. A sacred destination depended on a working town."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Augustine arrived in Kent in 597 and established a Christian mission. The murder of Thomas Becket in the cathedral in 1170 drew pilgrims from across Europe. The abbey ruins preserve a separate monastic story beyond the centre.",
+      "more": [
+        "The shrine of Thomas Becket became an important medieval destination before its destruction during the English Reformation. Its absence is part of the visit. Think about how a pilgrim badge could carry a memory of the shrine to a household that had never travelled to Canterbury.",
+        "Canterbury Cathedral, St Augustine's Abbey, and St Martin's Church first entered the World Heritage List in 1988."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Ask which objects a medieval pilgrim might carry home. Look for where a crowd could wait before entering the precinct and leave time for a service to finish.",
+      "more": []
+    },
+    {
+      "title": "A church outside the gates",
+      "text": "Saint Martin’s Church adds a third place to the Christian history of Canterbury. Its association with Queen Bertha reaches back before Augustine’s mission. Visit on a permitted schedule and pay attention to reused brick, which raises questions about what a builder could obtain from earlier remains.",
+      "more": []
+    },
+    {
+      "title": "When to go to Canterbury",
+      "text": "For an outdoor visit to Canterbury, compare June (15.0°C, about 54 mm of precipitation and 16.3 hours of daylight) with September (16.1°C, about 47 mm of precipitation and 12.4 hours of daylight). The earlier trip gives you roughly 3.9 more hours of light for the last stop at St Augustine’s Abbey.",
+      "more": [
+        "August has the highest monthly mean near Canterbury at 17.8°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In February the mean falls to 5.6°C. Check evening conditions before deciding how far to walk back after dinner.",
+        "October averages about 76 mm of precipitation over the month, compared with 36 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Canterbury",
+      "text": "Canterbury West and Canterbury East serve different approaches. Pick the station before setting a walking tour rendezvous, especially if people are travelling independently from London.",
+      "more": [
+        "London Gatwick Airport (LGW) is one possible gateway, roughly 89 km from Canterbury in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "How should we choose between the cathedral and abbey ruins?",
+      "text": "Choose the cathedral to follow the Becket story and the lives of pilgrims. Choose the abbey for early monastic history and a quieter outdoor visit. The walk between them is the best way to see how religious institutions occupied separate parts of the city.",
+      "more": []
+    },
+    {
+      "title": "Another destination to explore",
+      "text": "The Salisbury route begins at Salisbury Cathedral Close. Follow the guide “Two ways to build a skyline”. The two centres are about 202 km apart as the crow flies. Price the onward leg as a separate journey, including the transfer between accommodation and the departure point.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Canterbury",
+    "text": "If you can make only one stop, choose Canterbury Cathedral and set aside about 1 hour 35 minutes. For all three, budget 2 hours 50 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider inside the walls for evening walks or near Canterbury West for London trains. For a food break in Canterbury, look for a slice of Kentish apple cake."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Antony McCallum / WyrdLight.com",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file": "eu-Canterbury.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Canterbury-cathedral-wyrdlight.jpg",
+    "w": 960,
+    "h": 639,
+    "alt": "Canterbury Cathedral",
+    "caption": "Canterbury Cathedral",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Canterbury Cathedral, St Augustine's Abbey, and St Martin's Church",
+      "https://whc.unesco.org/en/list/496/"
+    ],
+    [
+      "Canterbury · background and bibliography",
+      "https://en.wikipedia.org/wiki/Canterbury"
+    ],
+    [
+      "NASA POWER · monthly climate data for Canterbury",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=1.08&latitude=51.28&format=JSON"
+    ],
+    [
+      "LGW · OurAirports",
+      "https://ourairports.com/airports/EGKK/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Canterbury Cathedral, St Augustine's Abbey, and St Martin's Church",
+      "url": "https://whc.unesco.org/en/list/496/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Salisbury · Two ways to build a skyline",
+      "section": "next",
+      "url": "/hotels/europe/gb/Salisbury.html"
+    },
+    {
+      "label": "Amiens · A cathedral on the edge of water",
+      "section": "next",
+      "url": "/hotels/europe/fr/Amiens.html"
+    },
+    {
+      "label": "Explore Salisbury",
+      "url": "/hotels/europe/gb/Salisbury.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Canterbury · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=1.08&latitude=51.28&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "LGW · airport reference",
+      "url": "https://ourairports.com/airports/EGKK/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        6.0,
+        64,
+        8.1
+      ],
+      [
+        "February",
+        5.6,
+        53,
+        9.7
+      ],
+      [
+        "March",
+        6.7,
+        48,
+        11.5
+      ],
+      [
+        "April",
+        9.1,
+        36,
+        13.6
+      ],
+      [
+        "May",
+        12.1,
+        48,
+        15.3
+      ],
+      [
+        "June",
+        15.0,
+        54,
+        16.3
+      ],
+      [
+        "July",
+        17.4,
+        57,
+        15.9
+      ],
+      [
+        "August",
+        17.8,
+        63,
+        14.4
+      ],
+      [
+        "September",
+        16.1,
+        47,
+        12.4
+      ],
+      [
+        "October",
+        13.3,
+        76,
+        10.4
+      ],
+      [
+        "November",
+        9.8,
+        76,
+        8.6
+      ],
+      [
+        "December",
+        7.1,
+        73,
+        7.7
+      ]
+    ],
+    "minutes": [
+      20,
+      95,
+      55
+    ],
+    "priority": 1,
+    "stops": [
+      [
+        "Westgate Towers",
+        "Look for the bridge and the constricted entrance to the high street. Follow the water briefly before joining the old approach into town.",
+        "https://www.google.com/maps/search/?api=1&query=Westgate%20Towers%2C%20Canterbury%2C%20United%20Kingdom"
+      ],
+      [
+        "Canterbury Cathedral",
+        "Choose the site associated with Becket and the later shrine area as two distinct stops. Leave a margin for changes to the worship schedule.",
+        "https://www.google.com/maps/search/?api=1&query=Canterbury%20Cathedral%2C%20Canterbury%2C%20United%20Kingdom"
+      ],
+      [
+        "St Augustine’s Abbey",
+        "The surviving outlines are easiest to understand with a plan. Locate the cloister first and compare the quiet enclosure with the high street.",
+        "https://www.google.com/maps/search/?api=1&query=St%20Augustine%E2%80%99s%20Abbey%2C%20Canterbury%2C%20United%20Kingdom"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "city": "Corfu",
+  "heading": "Corfu",
+  "historyTitle": "The city between Venetian forts",
+  "focus": "The city between Venetian forts",
+  "seoTitle": "Corfu travel guide · The city between Venetian forts",
+  "summary": "Explore Corfu from Old Fortress Corfu to New Fortress Corfu. Plan your stops, meals and transfers.",
+  "history": [
+    "At the edge of the Spianada a broad stretch of open ground abruptly gives way to tight residential lanes. That contrast once had a military purpose."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Venetian engineers developed the fortifications facing the Adriatic and the approaches from land. The open field helped defenders see movement. French and British administrations later contributed arcades, public buildings and new uses for the space.",
+      "more": [
+        "The old fortress was separated from town by a defensive channel. Crossing the bridge creates a distinct threshold between the open promenade and the enclosed military site. Ask what an approaching attacker would have seen at water level before climbing to a viewpoint.",
+        "Old Town of Corfu first entered the World Heritage List in 2007."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Walk the distance between the forts at street level before deciding on a climb. Ask how a firing ground could become the island’s social gathering place.",
+      "more": []
+    },
+    {
+      "title": "The sound of a procession",
+      "text": "Corfu’s philharmonic societies provide music for civic and religious events. An exhibition about band life can be as rewarding as a parade. Ask how a marching group adapts its formation to narrow lanes and then picture the sound opening out as the musicians reach the Spianada.",
+      "more": []
+    },
+    {
+      "title": "When to go to Corfu",
+      "text": "For an outdoor visit to Corfu, compare April (15.6°C, about 55 mm of precipitation and 13 hours of daylight) with October (20.0°C, about 115 mm of precipitation and 10.9 hours of daylight). The earlier trip gives you roughly 2.1 more hours of light for the last stop at New Fortress Corfu.",
+      "more": [
+        "August has the highest monthly mean near Corfu at 26.8°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 11.0°C. Check evening conditions before deciding how far to walk back after dinner.",
+        "December averages about 155 mm of precipitation over the month, compared with 16 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Corfu",
+      "text": "The airport and the intercity coach terminal are outside the heart of the old town. Confirm whether a local bus calls near San Rocco or the harbour.",
+      "more": [
+        "Corfu Ioannis Kapodistrias International Airport (CFU) is one possible gateway, roughly 3 km from Corfu in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Which fortress should a first-time visitor choose?",
+      "text": "The Old Fortress makes the relationship with the open ground particularly clear. The New Fortress provides a different view towards the working harbour. In hot weather choose one and save the shaded arcades for the interval before returning to your accommodation.",
+      "more": []
+    },
+    {
+      "title": "Where to go next from Corfu",
+      "text": "The Gjirokastër route begins at Old Bazaar. Follow the guide “A city roofed in stone”. The two centres are about 52 km apart as the crow flies. Treat it as a separate journey and check connections, particularly any ferry or flight you need between the two.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Corfu",
+    "text": "If you can make only one stop, choose Old Fortress Corfu and set aside about 1 hour 10 minutes. For all three, budget 2 hours 35 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the edge of the old town near San Rocco for buses or near Liston for evenings. For a food break in Corfu, look for pastitsada, a spiced pasta dish often served with beef."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Robin",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "file": "eu-Corfu.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Temple_at_Kardaki_in_Corfu.jpg",
+    "w": 960,
+    "h": 637,
+    "alt": "The ancient temple at Kardaki on Corfu",
+    "caption": "The ancient temple at Kardaki on Corfu",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Old Town of Corfu",
+      "https://whc.unesco.org/en/list/978/"
+    ],
+    [
+      "Corfu · background and bibliography",
+      "https://en.wikipedia.org/wiki/Corfu_%28city%29"
+    ],
+    [
+      "NASA POWER · monthly climate data for Corfu",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=19.921&latitude=39.624&format=JSON"
+    ],
+    [
+      "CFU · OurAirports",
+      "https://ourairports.com/airports/LGKR/"
+    ],
+    [
+      "Corfu · local information",
+      "https://www.corfu.gr/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Old Town of Corfu",
+      "url": "https://whc.unesco.org/en/list/978/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Local information for Corfu",
+      "url": "https://www.corfu.gr/",
+      "section": "stay"
+    },
+    {
+      "label": "Gjirokastër · A city roofed in stone",
+      "section": "next",
+      "url": "/hotels/europe/al/Gjirokast%C3%ABr.html"
+    },
+    {
+      "label": "Berat · The windows above the Osum",
+      "section": "next",
+      "url": "/hotels/europe/al/Berat.html"
+    },
+    {
+      "label": "Explore Gjirokastër",
+      "url": "/hotels/europe/al/Gjirokast%C3%ABr.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Corfu · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=19.921&latitude=39.624&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "CFU · airport reference",
+      "url": "https://ourairports.com/airports/LGKR/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        11.0,
+        125,
+        9.5
+      ],
+      [
+        "February",
+        11.2,
+        109,
+        10.5
+      ],
+      [
+        "March",
+        13.0,
+        96,
+        11.7
+      ],
+      [
+        "April",
+        15.6,
+        55,
+        13.0
+      ],
+      [
+        "May",
+        19.4,
+        42,
+        14.2
+      ],
+      [
+        "June",
+        23.5,
+        27,
+        14.8
+      ],
+      [
+        "July",
+        26.1,
+        16,
+        14.5
+      ],
+      [
+        "August",
+        26.8,
+        25,
+        13.6
+      ],
+      [
+        "September",
+        23.6,
+        81,
+        12.3
+      ],
+      [
+        "October",
+        20.0,
+        115,
+        10.9
+      ],
+      [
+        "November",
+        16.4,
+        151,
+        9.8
+      ],
+      [
+        "December",
+        12.6,
+        155,
+        9.2
+      ]
+    ],
+    "minutes": [
+      70,
+      35,
+      50
+    ],
+    "priority": 0,
+    "stops": [
+      [
+        "Old Fortress Corfu",
+        "Cross the approach only after checking access and wind. The first terrace is sufficient for an introduction to the channel and town.",
+        "https://www.google.com/maps/search/?api=1&query=Old%20Fortress%20Corfu%2C%20Corfu%2C%20Greece"
+      ],
+      [
+        "Liston Corfu",
+        "Stop under the arcades facing the open ground. The shaded seating gives time to explain how the use of the open space changed.",
+        "https://www.google.com/maps/search/?api=1&query=Liston%20Corfu%2C%20Corfu%2C%20Greece"
+      ],
+      [
+        "New Fortress Corfu",
+        "End at the lower entrance if the climb is closed or too demanding. From here the port side of the defences becomes easier to recognise.",
+        "https://www.google.com/maps/search/?api=1&query=New%20Fortress%20Corfu%2C%20Corfu%2C%20Greece"
+      ]
+    ]
+  }
+}

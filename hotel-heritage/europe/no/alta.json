@@ -1,0 +1,228 @@
+{
+  "city": "Alta",
+  "heading": "Alta",
+  "historyTitle": "Carved shorelines of the far north",
+  "focus": "Carved shorelines of the far north",
+  "seoTitle": "Alta travel guide · Carvings and Arctic light",
+  "summary": "Explore Alta from Northern Lights Cathedral Alta to Hjemmeluft rock carvings. Plan your stops, meals and transfers.",
+  "history": [
+    "The water is now far below some panels of rock art at Hjemmeluft. That gap is one of the most interesting things a guide can show before looking for a single animal."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "The land rose after the retreat of heavy ice. People carved scenes near successive shorelines over thousands of years. Images of boats, animals and human figures invite close study, while their precise stories remain beyond certainty.",
+      "more": [
+        "Look for relationships between figures instead of trying to identify every mark. A boat containing a row of people, an animal group and a line resembling an enclosure can suggest activities. Some markings were made at very different times even when they appear close together now.",
+        "Rock Art of Alta first entered the World Heritage List in 1985."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Arrange a transfer to the museum and check whether snow covers the outdoor panels. Ask why older shorelines may be higher today. Use the indoor displays whenever paths are closed.",
+      "more": []
+    },
+    {
+      "title": "Winter and summer are different visits",
+      "text": "During the darkest part of winter, concentrate on indoor interpretation and the changing colour of the midday sky. Summer offers longer access to visible rock surfaces, subject to the paths being open. For a Sámi cultural experience, choose a programme led by local Sámi hosts who explain their own traditions.",
+      "more": []
+    },
+    {
+      "title": "When to go to Alta",
+      "text": "The calendar near Alta has two extremes. The sun stays below the horizon for part of the winter, while summer brings nights without a sunset. Choose a trip by the availability of the outdoor rock art trail first. Long daylight does not guarantee a snow-free path.",
+      "more": [
+        "July has the highest monthly mean near Alta at 11.2°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to -10.0°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "July averages about 111 mm of precipitation over the month, compared with 59 mm in February. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Alta",
+      "text": "The airport, central cathedral and museum at Hjemmeluft are separate stops. Confirm a return ride from the museum, particularly outside the main outdoor season.",
+      "more": [
+        "Alta Airport (ALF) is one possible gateway, roughly 4 km from Alta in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "How do we plan when the carvings are under snow?",
+      "text": "Check the indoor museum programme first. Allocate time to maps and photographs showing the panels in different light, and move the cathedral visit into the brighter hours. Never clear a panel yourself or leave an authorised path to find an exposed area.",
+      "more": []
+    },
+    {
+      "title": "Another destination to explore",
+      "text": "The Bergen route begins at Bergen Fish Market. Follow the guide “Life behind the Bryggen gables”. The two centres are about 1344 km apart as the crow flies. Treat it as a separate journey and check connections, particularly any ferry or flight you need between the two.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Alta",
+    "text": "If you can make only one stop, choose Alta Museum and set aside about 1 hour 10 minutes. For all three, budget 2 hours 55 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider central Alta for transport or near the fjord for a quieter evening. For a food break in Alta, look for a bowl of fish soup or a locally prepared reindeer dish."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Lars Palczak",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file": "eu-Alta.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Alta_Church_from_Air_-_Oct_2018.jpg",
+    "w": 960,
+    "h": 720,
+    "alt": "Alta Church from the air",
+    "caption": "Alta Church from the air",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Rock Art of Alta",
+      "https://whc.unesco.org/en/list/352/"
+    ],
+    [
+      "Alta · background and bibliography",
+      "https://en.wikipedia.org/wiki/Alta_%28town%29"
+    ],
+    [
+      "NASA POWER · monthly climate data for Alta",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=23.273&latitude=69.967&format=JSON"
+    ],
+    [
+      "ALF · OurAirports",
+      "https://ourairports.com/airports/ENAT/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Rock Art of Alta",
+      "url": "https://whc.unesco.org/en/list/352/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Bergen · Life behind the Bryggen gables",
+      "section": "next",
+      "url": "/hotels/europe/no/Bergen.html"
+    },
+    {
+      "label": "Stockholm · A woodland designed for remembrance",
+      "section": "next",
+      "url": "/hotels/europe/se/Stockholm.html"
+    },
+    {
+      "label": "Explore Bergen",
+      "url": "/hotels/europe/no/Bergen.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Alta · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=23.273&latitude=69.967&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "ALF · airport reference",
+      "url": "https://ourairports.com/airports/ENAT/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        -10.0,
+        61,
+        0.0
+      ],
+      [
+        "February",
+        -9.8,
+        59,
+        6.6
+      ],
+      [
+        "March",
+        -7.0,
+        72,
+        10.9
+      ],
+      [
+        "April",
+        -3.0,
+        59,
+        15.6
+      ],
+      [
+        "May",
+        1.6,
+        82,
+        21.1
+      ],
+      [
+        "June",
+        7.0,
+        108,
+        24.0
+      ],
+      [
+        "July",
+        11.2,
+        111,
+        24.0
+      ],
+      [
+        "August",
+        9.5,
+        100,
+        17.7
+      ],
+      [
+        "September",
+        5.2,
+        82,
+        12.8
+      ],
+      [
+        "October",
+        -1.0,
+        82,
+        8.4
+      ],
+      [
+        "November",
+        -5.6,
+        67,
+        2.5
+      ],
+      [
+        "December",
+        -7.9,
+        73,
+        0.0
+      ]
+    ],
+    "minutes": [
+      25,
+      70,
+      80
+    ],
+    "priority": 1,
+    "stops": [
+      [
+        "Northern Lights Cathedral Alta",
+        "Use the public square to introduce a modern landmark of the Arctic town. The curved cladding responds visibly to changes in light.",
+        "https://www.google.com/maps/search/?api=1&query=Northern%20Lights%20Cathedral%20Alta%2C%20Alta%2C%20Norway"
+      ],
+      [
+        "Alta Museum",
+        "Start with a map showing the postglacial shoreline. Confirm the usable portion of the outdoor route and the time needed to return from it.",
+        "https://www.google.com/maps/search/?api=1&query=Alta%20Museum%2C%20Alta%2C%20Norway"
+      ],
+      [
+        "Hjemmeluft rock carvings",
+        "Keep to boardwalks and look from different legal angles. Low light can reveal pecked lines, but never wet or trace the panels to improve a photograph.",
+        "https://www.google.com/maps/search/?api=1&query=Hjemmeluft%20rock%20carvings%2C%20Alta%2C%20Norway"
+      ]
+    ]
+  }
+}

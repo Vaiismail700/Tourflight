@@ -1,0 +1,237 @@
+{
+  "city": "Berat",
+  "heading": "Berat",
+  "historyTitle": "The windows above the Osum",
+  "focus": "The windows above the Osum",
+  "seoTitle": "Berat travel guide · The windows above the Osum",
+  "summary": "Explore Berat from Gorica Bridge to Onufri Museum. Plan your stops, meals and transfers.",
+  "history": [
+    "Cross the river before climbing. At a distance the pale fronts of Mangalem seem to share a single great staircase. Up close, each household had to solve the problem of fitting a room to a steep patch of ground."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "The walled Kala preserved a Christian community and its churches through centuries of Ottoman administration. Icons associated with the painter Onufri carry that story indoors. Below, mosques and merchants occupied a different part of the settlement.",
+      "more": [
+        "The hillside seen from the bridge is the image many people come for, but a few turns through Mangalem explain why the windows are arranged that way. The place name is often associated with Ottoman-era trade, while the surviving castle follows much older lines of settlement. Avoid calling the houses medieval simply because the hill was fortified early.",
+        "Gjirokastër entered the World Heritage List in 2005. The 2008 extension brought Berat into the shared property."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Ask which windows belong to one house. Follow a roof edge to test the answer, then see how the slope disguises the lower storeys.",
+      "more": []
+    },
+    {
+      "title": "Two banks, two views",
+      "text": "Spend the last hour in Gorica. The southern bank gives a much clearer reading of the window rows than a close walk under them. Turn back to notice that Gorica has its own hillside houses. The bridge links two neighbourhoods with lives of their own.",
+      "more": []
+    },
+    {
+      "title": "When to go to Berat",
+      "text": "For an outdoor visit to Berat, compare May (16.5°C, about 58 mm of precipitation and 14.3 hours of daylight) with September (19.7°C, about 79 mm of precipitation and 12.3 hours of daylight). The earlier trip gives you roughly 2.0 more hours of light for the last stop at Onufri Museum.",
+      "more": [
+        "July has the highest monthly mean near Berat at 25.2°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 3.6°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "December averages about 131 mm of precipitation over the month, compared with 21 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Berat",
+      "text": "Ask whether your Tirana connection ends at the regional terminal outside the historic centre. Arrange the final ride before trying to locate an uphill guesthouse in the dark.",
+      "more": [
+        "Tirana International Airport Mother Teresa (TIA) is one possible gateway, roughly 82 km from Berat in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Can we see the houses without climbing to the castle?",
+      "text": "Yes. Keep to the Osum and view Mangalem from Gorica. A traveller with limited time can choose a riverside seat while others explore the upper lanes. The group can meet again at the bridge on the same bank where it separated.",
+      "more": []
+    },
+    {
+      "title": "Where to go next from Berat",
+      "text": "The Gjirokastër route begins at Old Bazaar. Follow the guide “A city roofed in stone”. The two centres are about 72 km apart as the crow flies. Allow for the actual road or rail journey before deciding whether to return to Berat for the night.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Berat",
+    "text": "If you can make only one stop, choose Mangalem and set aside about 45 minutes. For all three, budget 2 hours 5 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider Mangalem for evening walks or the lower boulevard for luggage. For a food break in Berat, look for Berat olives and a slice of byrek."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Arianit",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file": "eu-Berat.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Berat_57.jpg",
+    "w": 960,
+    "h": 540,
+    "alt": "Berat and its hillside neighbourhoods",
+    "caption": "Berat and its hillside neighbourhoods",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Historic Centres of Berat and Gjirokastra",
+      "https://whc.unesco.org/en/list/569/"
+    ],
+    [
+      "Berat · background and bibliography",
+      "https://en.wikipedia.org/wiki/Berat"
+    ],
+    [
+      "NASA POWER · monthly climate data for Berat",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=19.958&latitude=40.702&format=JSON"
+    ],
+    [
+      "TIA · OurAirports",
+      "https://ourairports.com/airports/LATI/"
+    ],
+    [
+      "Berat · local information",
+      "https://bashkiaberat.gov.al/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Historic Centres of Berat and Gjirokastra",
+      "url": "https://whc.unesco.org/en/list/569/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Local information for Berat",
+      "url": "https://bashkiaberat.gov.al/",
+      "section": "stay"
+    },
+    {
+      "label": "Gjirokastër · A city roofed in stone",
+      "section": "next",
+      "url": "/hotels/europe/al/Gjirokast%C3%ABr.html"
+    },
+    {
+      "label": "Corfu · The city between Venetian forts",
+      "section": "next",
+      "url": "/hotels/europe/gr/Corfu.html"
+    },
+    {
+      "label": "Explore Gjirokastër",
+      "url": "/hotels/europe/al/Gjirokast%C3%ABr.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Berat · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=19.958&latitude=40.702&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "TIA · airport reference",
+      "url": "https://ourairports.com/airports/LATI/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        3.6,
+        104,
+        9.4
+      ],
+      [
+        "February",
+        4.7,
+        91,
+        10.4
+      ],
+      [
+        "March",
+        7.9,
+        82,
+        11.7
+      ],
+      [
+        "April",
+        11.7,
+        61,
+        13.1
+      ],
+      [
+        "May",
+        16.5,
+        58,
+        14.3
+      ],
+      [
+        "June",
+        21.6,
+        37,
+        14.9
+      ],
+      [
+        "July",
+        25.2,
+        21,
+        14.6
+      ],
+      [
+        "August",
+        25.2,
+        25,
+        13.6
+      ],
+      [
+        "September",
+        19.7,
+        79,
+        12.3
+      ],
+      [
+        "October",
+        14.6,
+        98,
+        10.9
+      ],
+      [
+        "November",
+        9.7,
+        125,
+        9.7
+      ],
+      [
+        "December",
+        5.0,
+        131,
+        9.1
+      ]
+    ],
+    "minutes": [
+      20,
+      45,
+      60
+    ],
+    "priority": 1,
+    "stops": [
+      [
+        "Gorica Bridge",
+        "Walk only far enough across the bridge to frame both banks. Return via the river path if wet stones make the climb uncomfortable.",
+        "https://www.google.com/maps/search/?api=1&query=Gorica%20Bridge%2C%20Berat%2C%20Albania"
+      ],
+      [
+        "Mangalem",
+        "Take the public lane uphill in stages. The white houses are occupied and the space under a projecting window can be someone’s entrance.",
+        "https://www.google.com/maps/search/?api=1&query=Mangalem%2C%20Berat%2C%20Albania"
+      ],
+      [
+        "Onufri Museum",
+        "Arrange a lift to the castle for a mixed-mobility group. Inside the former church, find the painted icon screen before studying individual panels.",
+        "https://www.google.com/maps/search/?api=1&query=Onufri%20Museum%2C%20Berat%2C%20Albania"
+      ]
+    ]
+  }
+}

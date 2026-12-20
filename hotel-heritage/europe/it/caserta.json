@@ -1,0 +1,237 @@
+{
+  "city": "Caserta",
+  "heading": "Caserta",
+  "historyTitle": "The long view from a Bourbon palace",
+  "focus": "The long view from a Bourbon palace",
+  "seoTitle": "Caserta travel guide · The long view from a Bourbon palace",
+  "summary": "Explore Caserta from Caserta Royal Palace to Royal Park Caserta. Plan your stops, meals and transfers.",
+  "history": [
+    "At the centre of the palace, the garden seems to continue through the building. The distant cascade can look deceptively close from a shaded doorway."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Charles of Bourbon commissioned Luigi Vanvitelli to design an eighteenth-century royal complex. The Carolino Aqueduct brought water across challenging ground to the estate. At nearby San Leucio royal interest extended to the organisation of silk production.",
+      "more": [
+        "The long central arrangement links a sequence of water features with sculpture based on classical stories. Pick one figure and consider how water completes the action. A photograph of the entire axis gives little idea of the scale of an individual group.",
+        "18th-Century Royal Palace at Caserta with the Park, the Aqueduct of Vanvitelli, and the San Leucio Complex first entered the World Heritage List in 1997."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Ask visitors to estimate the distance to the cascade before consulting the park map. Choose a partial garden visit or check internal transport before committing to the full axis.",
+      "more": []
+    },
+    {
+      "title": "Silk and a planned community",
+      "text": "San Leucio adds a manufacturing settlement to the royal story. A visit to the silk displays can trace the process from thread to patterned cloth and raise questions about housing and schooling for workers. Arrange transport separately from the palace appointment.",
+      "more": []
+    },
+    {
+      "title": "When to go to Caserta",
+      "text": "For an outdoor visit to Caserta, compare May (17.5°C, about 47 mm of precipitation and 14.3 hours of daylight) with October (17.1°C, about 76 mm of precipitation and 10.9 hours of daylight). The earlier trip gives you roughly 3.4 more hours of light for the last stop at Royal Park Caserta.",
+      "more": [
+        "August has the highest monthly mean near Caserta at 25.7°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 7.2°C. Check evening conditions before deciding how far to walk back after dinner.",
+        "November averages about 116 mm of precipitation over the month, compared with 24 mm in August. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Caserta",
+      "text": "A train to Caserta puts you opposite the main palace approach. Check where to leave bags before beginning the long crossing of the forecourt.",
+      "more": [
+        "Naples International Airport (NAP) is one possible gateway, roughly 20 km from Caserta in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "What if the garden takes longer than expected?",
+      "text": "Choose a named fountain as the turnaround and preserve the return journey. The apparent distance can be misleading from the palace. Save the English Garden for another visit if getting back would mean rushing through the state apartments.",
+      "more": []
+    },
+    {
+      "title": "Where to go next from Caserta",
+      "text": "The Naples route begins at Piazza San Gaetano. Follow the guide “Naples beneath the laundry lines”. The two centres are about 27 km apart as the crow flies. Allow for the actual road or rail journey before deciding whether to return to Caserta for the night.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Caserta",
+    "text": "If you can make only one stop, choose Royal Park Caserta and set aside about 1 hour 40 minutes. For all three, budget 3 hours 15 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the station side of the palace for rail access and a short arrival walk. For a food break in Caserta, look for buffalo mozzarella from Campania with tomatoes."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Lucamato",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file": "eu-Caserta.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Maddaloni_-_Panorama_di_Caserta_dal_Santuario_di_San_Michele.jpg",
+    "w": 960,
+    "h": 640,
+    "alt": "Caserta seen from the hills near Maddaloni",
+    "caption": "Caserta seen from the hills near Maddaloni",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · 18th-Century Royal Palace at Caserta with the Park, the Aqueduct of Vanvitelli, and the San Leucio Complex",
+      "https://whc.unesco.org/en/list/549/"
+    ],
+    [
+      "Caserta · background and bibliography",
+      "https://en.wikipedia.org/wiki/Caserta"
+    ],
+    [
+      "NASA POWER · monthly climate data for Caserta",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=14.333&latitude=41.067&format=JSON"
+    ],
+    [
+      "NAP · OurAirports",
+      "https://ourairports.com/airports/LIRN/"
+    ],
+    [
+      "Caserta · local information",
+      "https://www.comune.caserta.it"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · 18th-Century Royal Palace at Caserta with the Park, the Aqueduct of Vanvitelli, and the San Leucio Complex",
+      "url": "https://whc.unesco.org/en/list/549/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Local information for Caserta",
+      "url": "https://www.comune.caserta.it",
+      "section": "stay"
+    },
+    {
+      "label": "Naples · Naples beneath the laundry lines",
+      "section": "next",
+      "url": "/hotels/europe/it/Naples.html"
+    },
+    {
+      "label": "Pompei · A Roman street before the eruption",
+      "section": "next",
+      "url": "/hotels/europe/it/Pompei.html"
+    },
+    {
+      "label": "Explore Naples",
+      "url": "/hotels/europe/it/Naples.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Caserta · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=14.333&latitude=41.067&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "NAP · airport reference",
+      "url": "https://ourairports.com/airports/LIRN/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        7.2,
+        88,
+        9.4
+      ],
+      [
+        "February",
+        7.6,
+        67,
+        10.4
+      ],
+      [
+        "March",
+        10.0,
+        70,
+        11.7
+      ],
+      [
+        "April",
+        13.3,
+        56,
+        13.1
+      ],
+      [
+        "May",
+        17.5,
+        47,
+        14.3
+      ],
+      [
+        "June",
+        22.5,
+        33,
+        14.9
+      ],
+      [
+        "July",
+        25.5,
+        25,
+        14.7
+      ],
+      [
+        "August",
+        25.7,
+        24,
+        13.7
+      ],
+      [
+        "September",
+        21.1,
+        68,
+        12.3
+      ],
+      [
+        "October",
+        17.1,
+        76,
+        10.9
+      ],
+      [
+        "November",
+        12.6,
+        116,
+        9.7
+      ],
+      [
+        "December",
+        8.5,
+        84,
+        9.1
+      ]
+    ],
+    "minutes": [
+      70,
+      25,
+      100
+    ],
+    "priority": 2,
+    "stops": [
+      [
+        "Caserta Royal Palace",
+        "Stand on the approach aligned with the central opening. Look through towards the park before following the apartments circuit.",
+        "https://www.google.com/maps/search/?api=1&query=Caserta%20Royal%20Palace%2C%20Caserta%2C%20Italy"
+      ],
+      [
+        "Grand Staircase Caserta",
+        "Use the landing to compare the scale of a person with the stair flights. Check the accessible alternative before the group separates.",
+        "https://www.google.com/maps/search/?api=1&query=Grand%20Staircase%20Caserta%2C%20Caserta%2C%20Italy"
+      ],
+      [
+        "Royal Park Caserta",
+        "Pick a fountain as a turnaround point. The English Garden and upper cascade require a longer schedule than a quick palace visit.",
+        "https://www.google.com/maps/search/?api=1&query=Royal%20Park%20Caserta%2C%20Caserta%2C%20Italy"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "city": "Ragusa",
+  "heading": "Ragusa",
+  "historyTitle": "Two towns after one earthquake",
+  "focus": "Two towns after one earthquake",
+  "seoTitle": "Ragusa travel guide · Two towns after one earthquake",
+  "summary": "Explore Ragusa from Cathedral of San Giovanni Battista Ragusa to Duomo di San Giorgio Ragusa. Compare seasons and plan your route.",
+  "history": [
+    "Start above Ibla. A compact hill of roofs gathers around a distant dome, while behind you the upper town opens into straighter streets."
+  ],
+  "chapters": [
+    {
+      "title": "How Ragusa took shape",
+      "text": "The earthquake of 1693 led to two different choices. Some residents rebuilt on older streets in Ibla while others established a more regular settlement higher up. Competing parish identities helped give Ragusa two great church fronts and two civic centres.",
+      "more": [
+        "The lower cathedral of San Giorgio is associated with the architect Rosario Gagliardi. Its curving central tower rises above a flight of steps. Arriving at an angle can reveal the depth of the façade more effectively than the familiar straight-on photograph.",
+        "Late Baroque Towns of the Val di Noto (South-Eastern Sicily) first entered the World Heritage List in 2002."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Plan the return uphill before descending. Ask the group where a wheeled cart would meet the sharpest turn. Compare that point with the approach to the upper cathedral.",
+      "more": []
+    },
+    {
+      "title": "A garden at the end of Ibla",
+      "text": "Follow the street beyond the cathedral towards Giardino Ibleo. The shade and valley views make a useful pause after the steps from the upper town. Several religious buildings stand around the garden, a reminder that Ibla’s social life extended well beyond the main cathedral square.",
+      "more": []
+    },
+    {
+      "title": "When to go to Ragusa",
+      "text": "For an outdoor visit to Ragusa, compare May (18.9°C, about 13 mm of precipitation and 14 hours of daylight) with October (19.5°C, about 70 mm of precipitation and 11 hours of daylight). The earlier trip gives you roughly 3.0 more hours of light for the last stop at Duomo di San Giorgio Ragusa.",
+      "more": [
+        "July has the highest monthly mean near Ragusa at 27.9°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 9.6°C. Check evening conditions before deciding how far to walk back after dinner.",
+        "November averages about 87 mm of precipitation over the month, compared with 4 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Ragusa",
+      "text": "Comiso has a limited network, so compare a transfer from Catania as well. Ask whether the final ride serves Ibla or ends in the upper town.",
+      "more": [
+        "Comiso Airport (CIY) is one possible gateway, roughly 14 km from Ragusa in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Which town is the best starting point for a downhill walk?",
+      "text": "Start in the upper settlement if the plan is to finish in Ibla. First arrange the return climb by transport. Someone unable to manage the steps can travel directly to a named meeting point in Ibla and join the lower section.",
+      "more": []
+    },
+    {
+      "title": "Where to go next from Ragusa",
+      "text": "The Noto route begins at Porta Reale Noto. Follow the guide “A new town in honey-coloured stone”. The two centres are about 30 km apart as the crow flies. Allow for the actual road or rail journey before deciding whether to return to Ragusa for the night.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Ragusa",
+    "text": "If you can make only one stop, choose Duomo di San Giorgio Ragusa and set aside about 50 minutes. For all three, budget 2 hours on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider Ibla for the lower squares or Ragusa Superiore for rail and bus access. For a food break in Ragusa, look for scaccia ragusana, thin folded layers of dough with a savoury filling."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "August Dominus",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "file": "eu-Ragusa.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ragusa%2C_barokni_grad_na_otoku_Siciliji.jpg",
+    "w": 960,
+    "h": 720,
+    "alt": "Ragusa in the hills of southeastern Sicily",
+    "caption": "Ragusa in the hills of southeastern Sicily",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Late Baroque Towns of the Val di Noto (South-Eastern Sicily)",
+      "https://whc.unesco.org/en/list/1024/"
+    ],
+    [
+      "Ragusa · background and bibliography",
+      "https://en.wikipedia.org/wiki/Ragusa%2C_Sicily"
+    ],
+    [
+      "NASA POWER · monthly climate data for Ragusa",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=14.75&latitude=36.933&format=JSON"
+    ],
+    [
+      "CIY · OurAirports",
+      "https://ourairports.com/airports/LICB/"
+    ],
+    [
+      "Ragusa · local information",
+      "https://www.comune.ragusa.it"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Late Baroque Towns of the Val di Noto (South-Eastern Sicily)",
+      "url": "https://whc.unesco.org/en/list/1024/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Local information for Ragusa",
+      "url": "https://www.comune.ragusa.it",
+      "section": "stay"
+    },
+    {
+      "label": "Noto · A new town in honey-coloured stone",
+      "section": "next",
+      "url": "/hotels/europe/it/Noto.html"
+    },
+    {
+      "label": "Syracuse · A Greek temple inside a cathedral",
+      "section": "next",
+      "url": "/hotels/europe/it/Syracuse.html"
+    },
+    {
+      "label": "Explore Noto",
+      "url": "/hotels/europe/it/Noto.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Ragusa · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=14.75&latitude=36.933&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "CIY · airport reference",
+      "url": "https://ourairports.com/airports/LICB/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        9.6,
+        70,
+        9.7
+      ],
+      [
+        "February",
+        9.7,
+        61,
+        10.6
+      ],
+      [
+        "March",
+        11.8,
+        48,
+        11.7
+      ],
+      [
+        "April",
+        14.6,
+        31,
+        12.9
+      ],
+      [
+        "May",
+        18.9,
+        13,
+        14.0
+      ],
+      [
+        "June",
+        24.2,
+        9,
+        14.5
+      ],
+      [
+        "July",
+        27.9,
+        4,
+        14.3
+      ],
+      [
+        "August",
+        27.8,
+        9,
+        13.4
+      ],
+      [
+        "September",
+        23.6,
+        54,
+        12.2
+      ],
+      [
+        "October",
+        19.5,
+        70,
+        11.0
+      ],
+      [
+        "November",
+        15.1,
+        87,
+        10.0
+      ],
+      [
+        "December",
+        11.1,
+        82,
+        9.5
+      ]
+    ],
+    "minutes": [
+      35,
+      35,
+      50
+    ],
+    "priority": 2,
+    "stops": [
+      [
+        "Cathedral of San Giovanni Battista Ragusa",
+        "Use the open square and regular street entrances to illustrate the upper settlement. Plan water and a break before leaving this level.",
+        "https://www.google.com/maps/search/?api=1&query=Cathedral%20of%20San%20Giovanni%20Battista%20Ragusa%2C%20Ragusa%2C%20Italy"
+      ],
+      [
+        "Santa Maria delle Scale",
+        "Choose a lookout near the church before tackling the descending route. The view over Ibla gives a valuable alternative to completing every step.",
+        "https://www.google.com/maps/search/?api=1&query=Santa%20Maria%20delle%20Scale%2C%20Ragusa%2C%20Italy"
+      ],
+      [
+        "Duomo di San Giorgio Ragusa",
+        "Look along the rising steps towards the curved façade. Check the return bus or taxi arrangement while still in the lower centre.",
+        "https://www.google.com/maps/search/?api=1&query=Duomo%20di%20San%20Giorgio%20Ragusa%2C%20Ragusa%2C%20Italy"
+      ]
+    ]
+  }
+}

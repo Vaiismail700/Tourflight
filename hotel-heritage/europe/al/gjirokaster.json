@@ -1,0 +1,228 @@
+{
+  "city": "Gjirokastër",
+  "heading": "Gjirokastër",
+  "historyTitle": "A city roofed in stone",
+  "focus": "A city roofed in stone",
+  "seoTitle": "Gjirokastër travel guide · A city roofed in stone",
+  "summary": "Explore Gjirokastër from Old Bazaar to Skenduli House. Plan your stops, meals and transfers.",
+  "history": [
+    "Look down from the castle for the best introduction to a Gjirokastër house. Heavy grey roofs overlap like scales and each projecting upper room seems to reach beyond its supporting walls."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Prosperous landowners in the Ottoman period built tall houses with secure lower floors and generous reception rooms above. At the Skenduli house, the division of domestic space tells a different story from the military displays on the ridge.",
+      "more": [
+        "The fortress also contains memories of imprisonment and twentieth-century conflict. Begin with a view of the Drino valley to establish the strategic setting before encountering exhibits about these later events. The city’s stone roofs make a strong first impression but say little by themselves about wealth, land ownership or political power.",
+        "Gjirokastër entered the World Heritage List in 2005 and was joined by Berat in 2008."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Have the group imagine receiving a guest in winter. Look for a hearth, the size of the windows and a way of closing off a smaller room.",
+      "more": []
+    },
+    {
+      "title": "The house as an archive",
+      "text": "Leave a second morning for Zekate House. A reception room designed to impress a guest can be read through the decorated ceiling, the seating around the perimeter and the view available to the host. The climb suits a smaller group more than a long queue in the lane.",
+      "more": []
+    },
+    {
+      "title": "When to go to Gjirokastër",
+      "text": "For an outdoor visit to Gjirokastër, compare May (17.7°C, about 50 mm of precipitation and 14.2 hours of daylight) with October (16.7°C, about 110 mm of precipitation and 10.9 hours of daylight). The earlier trip gives you roughly 3.3 more hours of light for the last stop at Skenduli House.",
+      "more": [
+        "August has the highest monthly mean near Gjirokastër at 26.2°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 6.5°C. Check evening conditions before deciding how far to walk back after dinner.",
+        "December averages about 150 mm of precipitation over the month, compared with 16 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Gjirokastër",
+      "text": "An intercity coach can leave you well below the old bazaar. A taxi up with bags and a walk down after check-in is a sensible division of effort.",
+      "more": [
+        "Tirana International Airport Mother Teresa (TIA) is one possible gateway, roughly 154 km from Gjirokastër in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Would you choose a house or the castle with children?",
+      "text": "Choose a house if the children enjoy finding signs of everyday life, such as storage cupboards and built-in seating. The castle works better for an older child interested in defensive positions and the shape of the valley. Check the stone staircases either way.",
+      "more": []
+    },
+    {
+      "title": "Where to go next from Gjirokastër",
+      "text": "The Berat route begins at Gorica Bridge. Follow the guide “The windows above the Osum”. The two centres are about 72 km apart as the crow flies. Allow for the actual road or rail journey before deciding whether to return to Gjirokastër for the night.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Gjirokastër",
+    "text": "If you can make only one stop, choose Gjirokastër Castle and set aside about 1 hour 30 minutes. For all three, budget 3 hours on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the bazaar for atmosphere or the lower town for easier vehicle access. For a food break in Gjirokastër, look for qifqi, rice balls seasoned with mint."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Sali Jonuzi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file": "eu-Gjirokaster.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Banese_ne_Gjirokaster.jpg",
+    "w": 960,
+    "h": 599,
+    "alt": "A traditional Gjirokastër house",
+    "caption": "A traditional Gjirokastër house",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Historic Centres of Berat and Gjirokastra",
+      "https://whc.unesco.org/en/list/569/"
+    ],
+    [
+      "Gjirokastër · background and bibliography",
+      "https://en.wikipedia.org/wiki/Gjirokast%C3%ABr"
+    ],
+    [
+      "NASA POWER · monthly climate data for Gjirokastër",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=20.133&latitude=40.067&format=JSON"
+    ],
+    [
+      "TIA · OurAirports",
+      "https://ourairports.com/airports/LATI/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Historic Centres of Berat and Gjirokastra",
+      "url": "https://whc.unesco.org/en/list/569/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Berat · The windows above the Osum",
+      "section": "next",
+      "url": "/hotels/europe/al/Berat.html"
+    },
+    {
+      "label": "Corfu · The city between Venetian forts",
+      "section": "next",
+      "url": "/hotels/europe/gr/Corfu.html"
+    },
+    {
+      "label": "Explore Berat",
+      "url": "/hotels/europe/al/Berat.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Gjirokastër · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=20.133&latitude=40.067&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "TIA · airport reference",
+      "url": "https://ourairports.com/airports/LATI/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        6.5,
+        119,
+        9.4
+      ],
+      [
+        "February",
+        7.2,
+        103,
+        10.5
+      ],
+      [
+        "March",
+        9.8,
+        91,
+        11.7
+      ],
+      [
+        "April",
+        13.1,
+        58,
+        13.1
+      ],
+      [
+        "May",
+        17.7,
+        50,
+        14.2
+      ],
+      [
+        "June",
+        22.8,
+        28,
+        14.8
+      ],
+      [
+        "July",
+        26.1,
+        16,
+        14.6
+      ],
+      [
+        "August",
+        26.2,
+        24,
+        13.6
+      ],
+      [
+        "September",
+        21.3,
+        84,
+        12.3
+      ],
+      [
+        "October",
+        16.7,
+        110,
+        10.9
+      ],
+      [
+        "November",
+        12.3,
+        140,
+        9.7
+      ],
+      [
+        "December",
+        8.0,
+        150,
+        9.2
+      ]
+    ],
+    "minutes": [
+      45,
+      90,
+      45
+    ],
+    "priority": 1,
+    "stops": [
+      [
+        "Old Bazaar",
+        "Choose the central junction as a rendezvous. The steep stone streets radiating from it are much easier with shoes that grip.",
+        "https://www.google.com/maps/search/?api=1&query=Old%20Bazaar%2C%20Gjirokast%C3%ABr%2C%20Albania"
+      ],
+      [
+        "Gjirokastër Castle",
+        "Give the castle its own hour. First trace the valley route beneath the walls, then decide how much time to give the military collections.",
+        "https://www.google.com/maps/search/?api=1&query=Gjirokast%C3%ABr%20Castle%2C%20Gjirokast%C3%ABr%2C%20Albania"
+      ],
+      [
+        "Skenduli House",
+        "Check whether a house visit is offered that day. If the rooms are closed, use the public lane to compare the stone ground floor and the lighter upper storey.",
+        "https://www.google.com/maps/search/?api=1&query=Skenduli%20House%2C%20Gjirokast%C3%ABr%2C%20Albania"
+      ]
+    ]
+  }
+}

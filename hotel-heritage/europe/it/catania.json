@@ -1,0 +1,228 @@
+{
+  "city": "Catania",
+  "heading": "Catania",
+  "historyTitle": "Black lava and Baroque rebuilding",
+  "focus": "Black lava and Baroque rebuilding",
+  "seoTitle": "Catania travel guide · Black lava and Baroque rebuilding",
+  "summary": "Explore Catania from Piazza del Duomo Catania to Via Etnea. Plan your stops, meals and transfers.",
+  "history": [
+    "At the elephant fountain, look for the contrast between dark volcanic stone and pale carved details. The materials make the nearby volcano part of an ordinary city walk."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Lava reached Catania in 1669, and the earthquake of 1693 devastated much of eastern Sicily. Reconstruction provided broad streets and theatrical church fronts. The straight line of Via Etnea links the rebuilt centre visually to the mountain on clear days.",
+      "more": [
+        "The elephant known locally as Liotru supports an obelisk in the centre of the fountain. The eighteenth-century arrangement associated with Giovanni Battista Vaccarini made an older stone object part of a new civic composition. Use the silhouette as a reference on the return walk.",
+        "Late Baroque Towns of the Val di Noto (South-Eastern Sicily) first entered the World Heritage List in 2002."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Give the market time early in its trading day. Ask how a straight street helps people find their bearings when a cloud hides the volcano and compare paving with the fountain stone.",
+      "more": []
+    },
+    {
+      "title": "Stone beneath a church",
+      "text": "The Benedictine Monastery of San Nicolò l’Arena became part of the university. Guided access can show how Roman remains, lava and Baroque construction overlap in a single complex. Reserve independently and respect students using the buildings. A street view cannot reveal all the changes in ground level.",
+      "more": []
+    },
+    {
+      "title": "When to go to Catania",
+      "text": "For an outdoor visit to Catania, compare May (18.4°C, about 16 mm of precipitation and 14 hours of daylight) with October (18.6°C, about 70 mm of precipitation and 11 hours of daylight). The earlier trip gives you roughly 3.0 more hours of light for the last stop at Via Etnea.",
+      "more": [
+        "August has the highest monthly mean near Catania at 27.3°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 8.4°C. Check evening conditions before deciding how far to walk back after dinner.",
+        "November averages about 83 mm of precipitation over the month, compared with 7 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Catania",
+      "text": "Confirm whether your airport connection serves the centre near the cathedral or continues to the main station. The two stops give different approaches to the market.",
+      "more": [
+        "Catania-Fontanarossa Airport (CTA) is one possible gateway, roughly 4 km from Catania in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Can we fit Etna into this city itinerary?",
+      "text": "Treat the mountain as a separate excursion. Transport, altitude, visibility and access controls change the experience substantially. Staying in town allows a closer look at what people actually did with volcanic stone and how they rebuilt after disaster.",
+      "more": []
+    },
+    {
+      "title": "Where to go next from Catania",
+      "text": "The Syracuse route begins at Neapolis Archaeological Park. Follow the guide “A Greek temple inside a cathedral”. The two centres are about 51 km apart as the crow flies. Allow for the actual road or rail journey before deciding whether to return to Catania for the night.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Catania",
+    "text": "If you can make only one stop, choose Piazza del Duomo Catania and set aside about 25 minutes. For all three, budget 1 hour 40 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider near Piazza Università for short central walks away from early market noise. For a food break in Catania, look for pasta alla Norma with aubergine and salted ricotta."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Dariolp83",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file": "eu-Catania.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Catania_vista_dall%27alto_e_il_vulcano_Etna_a_sovrastarla.jpg",
+    "w": 960,
+    "h": 639,
+    "alt": "Catania beneath Mount Etna",
+    "caption": "Catania beneath Mount Etna",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Late Baroque Towns of the Val di Noto (South-Eastern Sicily)",
+      "https://whc.unesco.org/en/list/1024/"
+    ],
+    [
+      "Catania · background and bibliography",
+      "https://en.wikipedia.org/wiki/Catania"
+    ],
+    [
+      "NASA POWER · monthly climate data for Catania",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=15.09&latitude=37.5&format=JSON"
+    ],
+    [
+      "CTA · OurAirports",
+      "https://ourairports.com/airports/LICC/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Late Baroque Towns of the Val di Noto (South-Eastern Sicily)",
+      "url": "https://whc.unesco.org/en/list/1024/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Syracuse · A Greek temple inside a cathedral",
+      "section": "next",
+      "url": "/hotels/europe/it/Syracuse.html"
+    },
+    {
+      "label": "Noto · A new town in honey-coloured stone",
+      "section": "next",
+      "url": "/hotels/europe/it/Noto.html"
+    },
+    {
+      "label": "Explore Syracuse",
+      "url": "/hotels/europe/it/Syracuse.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Catania · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=15.09&latitude=37.5&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "CTA · airport reference",
+      "url": "https://ourairports.com/airports/LICC/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        8.4,
+        67,
+        9.7
+      ],
+      [
+        "February",
+        8.6,
+        60,
+        10.6
+      ],
+      [
+        "March",
+        11.1,
+        51,
+        11.7
+      ],
+      [
+        "April",
+        14.1,
+        36,
+        13.0
+      ],
+      [
+        "May",
+        18.4,
+        16,
+        14.0
+      ],
+      [
+        "June",
+        23.6,
+        13,
+        14.6
+      ],
+      [
+        "July",
+        27.2,
+        7,
+        14.4
+      ],
+      [
+        "August",
+        27.3,
+        11,
+        13.5
+      ],
+      [
+        "September",
+        22.8,
+        53,
+        12.2
+      ],
+      [
+        "October",
+        18.6,
+        70,
+        11.0
+      ],
+      [
+        "November",
+        13.8,
+        83,
+        9.9
+      ],
+      [
+        "December",
+        9.9,
+        80,
+        9.4
+      ]
+    ],
+    "minutes": [
+      25,
+      30,
+      45
+    ],
+    "priority": 0,
+    "stops": [
+      [
+        "Piazza del Duomo Catania",
+        "Start at the lava elephant and find the cathedral frontage. The compact square is a practical place for discussing the rebuilding plan.",
+        "https://www.google.com/maps/search/?api=1&query=Piazza%20del%20Duomo%20Catania%2C%20Catania%2C%20Italy"
+      ],
+      [
+        "La Pescheria",
+        "Expect wet ground around fish stalls. Stay at the edge of work areas, seek permission for pictures and make a plan for days without trading.",
+        "https://www.google.com/maps/search/?api=1&query=La%20Pescheria%2C%20Catania%2C%20Italy"
+      ],
+      [
+        "Via Etnea",
+        "Follow the avenue towards Piazza Stesicoro. A short stretch reveals the long alignment, leaving time for a shaded stop in the gardens.",
+        "https://www.google.com/maps/search/?api=1&query=Via%20Etnea%2C%20Catania%2C%20Italy"
+      ]
+    ]
+  }
+}

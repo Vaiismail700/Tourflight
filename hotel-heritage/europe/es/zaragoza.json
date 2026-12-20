@@ -1,0 +1,228 @@
+{
+  "city": "Zaragoza",
+  "heading": "Zaragoza",
+  "historyTitle": "Brick patterns of the Ebro",
+  "focus": "Brick patterns of the Ebro",
+  "seoTitle": "Zaragoza travel guide · Brick patterns of the Ebro",
+  "summary": "Explore Zaragoza from La Seo del Salvador to Aljafería Palace. Plan your stops, meals and transfers.",
+  "history": [
+    "Walk around La Seo until the wall changes from plain masonry to a surface of interlocking geometry. A small patch of ceramic colour can carry across a surprisingly wide street."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Aragonese Mudéjar developed as Muslim building traditions continued under Christian rule. Decorative brickwork, timber and glazed tiles crossed boundaries between palace and church. The Aljafería preserves layers of Islamic court life and later royal alterations.",
+      "more": [
+        "The wall of the chapel known as La Parroquieta combines brick with glazed ceramics. A design assembled from repeated units changes character at a distance, where a viewer sees broad coloured bands instead of individual pieces. Stand close and far away before looking for the same process in the palace.",
+        "The Aragonese Mudéjar listing began with monuments in Teruel in 1986 and expanded in 2001 to include examples in Zaragoza."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Use a ride for the palace leg. Find the smallest repeating shape on the cathedral wall and see whether anyone can draw the next row from memory.",
+      "more": []
+    },
+    {
+      "title": "A second river crossing",
+      "text": "From the Puente de Piedra look back at the Basilica del Pilar. The skyline can give the mistaken impression that all the towers were built together. Compare their outlines with those of the more compact churches encountered in the inner streets, where brick pattern matters at much closer range.",
+      "more": []
+    },
+    {
+      "title": "When to go to Zaragoza",
+      "text": "For an outdoor visit to Zaragoza, compare May (17.4°C, about 44 mm of precipitation and 14.3 hours of daylight) with October (15.9°C, about 40 mm of precipitation and 10.9 hours of daylight). The earlier trip gives you roughly 3.4 more hours of light for the last stop at Aljafería Palace.",
+      "more": [
+        "July has the highest monthly mean near Zaragoza at 25.1°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 6.1°C. Check evening conditions before deciding how far to walk back after dinner.",
+        "April averages about 46 mm of precipitation over the month, compared with 18 mm in July. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Zaragoza",
+      "text": "For a rail arrival choose a local connection from Zaragoza-Delicias. The station is useful for high-speed services but is well west of the old centre.",
+      "more": [
+        "Zaragoza Airport (ZAZ) is one possible gateway, roughly 13 km from Zaragoza in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Can we skip the Aljafería if the legislature is meeting?",
+      "text": "Use the public exterior where permitted and give the extra time to the brick and tile work of La Seo. The two settings differ, so explain that the palace court belongs to an earlier Islamic history that the street visit only introduces.",
+      "more": []
+    },
+    {
+      "title": "Another destination to explore",
+      "text": "The Valencia route begins at Mercado Central de Valencia. Follow the guide “Silk contracts and market stalls”. The two centres are about 246 km apart as the crow flies. Price the onward leg as a separate journey, including the transfer between accommodation and the departure point.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Zaragoza",
+    "text": "If you can make only one stop, choose La Seo del Salvador and set aside about 40 minutes. For all three, budget 2 hours 30 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the old town near the Ebro or the western side near Delicias for an early train. For a food break in Zaragoza, look for migas aragonesas made with breadcrumbs, often served with meat."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Fernando",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file": "eu-Zaragoza.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Aljafer%C3%ADa_Palace.jpg",
+    "w": 960,
+    "h": 640,
+    "alt": "The Aljafería in Zaragoza",
+    "caption": "The Aljafería in Zaragoza",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Mudejar Architecture of Aragon",
+      "https://whc.unesco.org/en/list/378/"
+    ],
+    [
+      "Zaragoza · background and bibliography",
+      "https://en.wikipedia.org/wiki/Zaragoza"
+    ],
+    [
+      "NASA POWER · monthly climate data for Zaragoza",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-0.883&latitude=41.65&format=JSON"
+    ],
+    [
+      "ZAZ · OurAirports",
+      "https://ourairports.com/airports/LEZG/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Mudejar Architecture of Aragon",
+      "url": "https://whc.unesco.org/en/list/378/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Valencia · Silk contracts and market stalls",
+      "section": "next",
+      "url": "/hotels/europe/es/Valencia.html"
+    },
+    {
+      "label": "Burgos · Pilgrim streets and Gothic stone",
+      "section": "next",
+      "url": "/hotels/europe/es/Burgos.html"
+    },
+    {
+      "label": "Explore Valencia",
+      "url": "/hotels/europe/es/Valencia.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Zaragoza · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-0.883&latitude=41.65&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "ZAZ · airport reference",
+      "url": "https://ourairports.com/airports/LEZG/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        6.1,
+        26,
+        9.3
+      ],
+      [
+        "February",
+        6.7,
+        20,
+        10.4
+      ],
+      [
+        "March",
+        10.2,
+        35,
+        11.7
+      ],
+      [
+        "April",
+        13.4,
+        46,
+        13.1
+      ],
+      [
+        "May",
+        17.4,
+        44,
+        14.3
+      ],
+      [
+        "June",
+        22.4,
+        32,
+        15.0
+      ],
+      [
+        "July",
+        25.1,
+        18,
+        14.7
+      ],
+      [
+        "August",
+        24.9,
+        18,
+        13.7
+      ],
+      [
+        "September",
+        20.5,
+        31,
+        12.3
+      ],
+      [
+        "October",
+        15.9,
+        40,
+        10.9
+      ],
+      [
+        "November",
+        9.7,
+        38,
+        9.6
+      ],
+      [
+        "December",
+        6.4,
+        19,
+        9.0
+      ]
+    ],
+    "minutes": [
+      40,
+      30,
+      80
+    ],
+    "priority": 0,
+    "stops": [
+      [
+        "La Seo del Salvador",
+        "Begin on the side of the cathedral facing the decorated exterior wall. Use the small repeated brick units to explain how an enormous surface was assembled.",
+        "https://www.google.com/maps/search/?api=1&query=La%20Seo%20del%20Salvador%2C%20Zaragoza%2C%20Spain"
+      ],
+      [
+        "Basílica del Pilar",
+        "Cross the plaza for a view of the domes. Distinguish this later sanctuary clearly from the medieval fabric discussed at the first stop.",
+        "https://www.google.com/maps/search/?api=1&query=Bas%C3%ADlica%20del%20Pilar%2C%20Zaragoza%2C%20Spain"
+      ],
+      [
+        "Aljafería Palace",
+        "Check parliamentary and visitor access before setting out. Leave room for the courtyard and carved arches, where light makes the relief easier to read.",
+        "https://www.google.com/maps/search/?api=1&query=Aljafer%C3%ADa%20Palace%2C%20Zaragoza%2C%20Spain"
+      ]
+    ]
+  }
+}

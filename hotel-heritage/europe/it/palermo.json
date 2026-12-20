@@ -1,0 +1,237 @@
+{
+  "city": "Palermo",
+  "heading": "Palermo",
+  "historyTitle": "Royal mosaics in a Mediterranean capital",
+  "focus": "Royal mosaics in a Mediterranean capital",
+  "seoTitle": "Palermo travel guide · Royal mosaics in a Mediterranean capital",
+  "summary": "Explore Palermo from Palazzo dei Normanni to Palermo Cathedral. Plan your stops, meals and transfers.",
+  "history": [
+    "At the Palatine Chapel, give the ceiling as much attention as the gold walls. Different craft traditions meet above a single place of worship."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Norman kings in twelfth-century Sicily employed artisans skilled in Byzantine mosaic, Islamic decorative techniques and Latin church planning. The palace chapel combines them in a carefully ordered image of kingship. Successive changes at the cathedral tell a longer story.",
+      "more": [
+        "A muqarnas ceiling uses projecting cells arranged in tiers to create depth and shadow. In Palermo the painted wooden cells can be difficult to study from floor level. A small pair of binoculars lets the group explore details without using a flash or crowding the sanctuary.",
+        "Arab-Norman Palermo and the Cathedral Churches of Cefalú and Monreale first entered the World Heritage List in 2015."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Check palace access first. Ask the group to compare the folded wooden forms overhead with a mosaic surface and describe how each catches light from a small opening.",
+      "more": []
+    },
+    {
+      "title": "A cathedral beyond the city",
+      "text": "Monreale rewards a second trip with a large programme of mosaics. Choose the same subject or gesture in two churches and compare the scale of the figures and the distance to the viewer. Confirm the return service before leaving Palermo, especially for a late afternoon visit.",
+      "more": []
+    },
+    {
+      "title": "When to go to Palermo",
+      "text": "For an outdoor visit to Palermo, compare May (18.1°C, about 27 mm of precipitation and 14.1 hours of daylight) with November (15.4°C, about 87 mm of precipitation and 9.9 hours of daylight). The earlier trip gives you roughly 4.2 more hours of light for the last stop at Palermo Cathedral.",
+      "more": [
+        "August has the highest monthly mean near Palermo at 26.4°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In February the mean falls to 10.1°C. Check evening conditions before deciding how far to walk back after dinner.",
+        "January averages about 97 mm of precipitation over the month, compared with 7 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Palermo",
+      "text": "Compare the airport train and coach according to the side of the old city you need. Palazzo Reale-Orleans is worth checking for a palace-first itinerary.",
+      "more": [
+        "Falcone–Borsellino Airport (PMO) is one possible gateway, roughly 24 km from Palermo in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "What should a family compare in the two religious buildings?",
+      "text": "Choose a simple repeated motif and look for the difference between a flat pattern and a projecting carved surface. A short search for an arch or star shape can be more engaging than trying to identify every ruler involved in the building work.",
+      "more": []
+    },
+    {
+      "title": "Where to go next from Palermo",
+      "text": "The Cefalù route begins at Porta Pescara Cefalù. Follow the guide “A Norman cathedral beside a fishing harbour”. The two centres are about 59 km apart as the crow flies. Allow for the actual road or rail journey before deciding whether to return to Palermo for the night.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Palermo",
+    "text": "If you can make only one stop, choose Cappella Palatina and set aside about 45 minutes. For all three, budget 2 hours 15 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the upper Cassaro for royal buildings or the harbour end for evening walks. For a food break in Palermo, look for panelle, chickpea fritters often served in bread."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Kiban",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "file": "eu-Palermo.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Panoramica_Cattedrale_di_Palermo.jpg",
+    "w": 960,
+    "h": 382,
+    "alt": "Palermo Cathedral",
+    "caption": "Palermo Cathedral",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Arab-Norman Palermo and the Cathedral Churches of Cefalú and Monreale",
+      "https://whc.unesco.org/en/list/1487/"
+    ],
+    [
+      "Palermo · background and bibliography",
+      "https://en.wikipedia.org/wiki/Palermo"
+    ],
+    [
+      "NASA POWER · monthly climate data for Palermo",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=13.352&latitude=38.111&format=JSON"
+    ],
+    [
+      "PMO · OurAirports",
+      "https://ourairports.com/airports/LICJ/"
+    ],
+    [
+      "Palermo · local information",
+      "https://www.comune.palermo.it"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Arab-Norman Palermo and the Cathedral Churches of Cefalú and Monreale",
+      "url": "https://whc.unesco.org/en/list/1487/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Local information for Palermo",
+      "url": "https://www.comune.palermo.it",
+      "section": "stay"
+    },
+    {
+      "label": "Cefalù · A Norman cathedral beside a fishing harbour",
+      "section": "next",
+      "url": "/hotels/europe/it/Cefalu.html"
+    },
+    {
+      "label": "Agrigento · A line of temples above the sea",
+      "section": "next",
+      "url": "/hotels/europe/it/Agrigento.html"
+    },
+    {
+      "label": "Explore Cefalù",
+      "url": "/hotels/europe/it/Cefalu.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Palermo · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=13.352&latitude=38.111&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "PMO · airport reference",
+      "url": "https://ourairports.com/airports/LICJ/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        10.3,
+        97,
+        9.6
+      ],
+      [
+        "February",
+        10.1,
+        86,
+        10.6
+      ],
+      [
+        "March",
+        11.9,
+        74,
+        11.7
+      ],
+      [
+        "April",
+        14.5,
+        56,
+        13.0
+      ],
+      [
+        "May",
+        18.1,
+        27,
+        14.1
+      ],
+      [
+        "June",
+        22.7,
+        18,
+        14.6
+      ],
+      [
+        "July",
+        26.0,
+        7,
+        14.4
+      ],
+      [
+        "August",
+        26.4,
+        13,
+        13.5
+      ],
+      [
+        "September",
+        23.0,
+        61,
+        12.2
+      ],
+      [
+        "October",
+        19.6,
+        91,
+        11.0
+      ],
+      [
+        "November",
+        15.4,
+        87,
+        9.9
+      ],
+      [
+        "December",
+        11.8,
+        95,
+        9.4
+      ]
+    ],
+    "minutes": [
+      35,
+      45,
+      55
+    ],
+    "priority": 1,
+    "stops": [
+      [
+        "Palazzo dei Normanni",
+        "Confirm which royal rooms are available. The palace is a working institution, and security or official business can alter the visit.",
+        "https://www.google.com/maps/search/?api=1&query=Palazzo%20dei%20Normanni%2C%20Palermo%2C%20Italy"
+      ],
+      [
+        "Cappella Palatina",
+        "Study a small section of the wooden ceiling and one mosaic figure. A compact pair of observations is easier to remember than a catalogue of saints.",
+        "https://www.google.com/maps/search/?api=1&query=Cappella%20Palatina%2C%20Palermo%2C%20Italy"
+      ],
+      [
+        "Palermo Cathedral",
+        "Walk along the public frontage and identify later additions. If the roof route is unavailable, focus on the different arches visible from the street.",
+        "https://www.google.com/maps/search/?api=1&query=Palermo%20Cathedral%2C%20Palermo%2C%20Italy"
+      ]
+    ]
+  }
+}

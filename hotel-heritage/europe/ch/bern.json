@@ -1,0 +1,237 @@
+{
+  "city": "Bern",
+  "heading": "Bern",
+  "historyTitle": "Arcades on a bend in the Aare",
+  "focus": "Arcades on a bend in the Aare",
+  "seoTitle": "Bern travel guide · Arcades on a bend in the Aare",
+  "summary": "Explore Bern from Zytglogge to Nydeggbrücke. Plan your stops, meals and transfers.",
+  "history": [
+    "Find a fountain in the middle of a shopping street and watch how people move around it. Under the arcades, the same street works almost like a second, sheltered thoroughfare."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "The medieval foundation made use of a narrow peninsula protected by the river. Rebuilding after the great fire of 1405 encouraged stone construction. The clock tower once stood at a town boundary that later growth pushed westward.",
+      "more": [
+        "The covered walkways are called Lauben. Their practical advantage appears when a shower begins and people can continue in the dry. Cellar entrances set into the pavement show that the same frontage could connect several layers of commerce. Look for the folded covers beside an entrance before trying to descend.",
+        "Old City of Berne first entered the World Heritage List in 1983."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Which direction did the town expand? Locate the steep end over the river and use the position of the clock tower to reconstruct an earlier edge.",
+      "more": []
+    },
+    {
+      "title": "Water for ordinary households",
+      "text": "Pick two fountains on different streets. Before piped supplies reached every house these were places to collect water as well as to exchange news. The figure above a basin helped people distinguish one meeting place from another long before a visitor could send a location pin.",
+      "more": []
+    },
+    {
+      "title": "When to go to Bern",
+      "text": "For an outdoor visit to Bern, compare June (16.4°C, about 117 mm of precipitation and 15.7 hours of daylight) with August (17.7°C, about 126 mm of precipitation and 14 hours of daylight). The earlier trip gives you roughly 1.7 more hours of light for the last stop at Nydeggbrücke.",
+      "more": [
+        "July has the highest monthly mean near Bern at 18.1°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to -0.8°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "May averages about 130 mm of precipitation over the month, compared with 61 mm in February. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Bern",
+      "text": "Check the rail itinerary to Bern directly from Zürich Flughafen before adding a city-centre transfer. The old town extends eastwards from the main station.",
+      "more": [
+        "Zürich Airport (ZRH) is one possible gateway, roughly 101 km from Bern in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "How far should we follow the river with a pushchair?",
+      "text": "The major decision is the descent from the arcades. From the bridge the river bend is already visible. Check the gradient back towards the old town before adding the riverside paths to a route that otherwise stays mostly on the ridge.",
+      "more": []
+    },
+    {
+      "title": "Where to go next from Bern",
+      "text": "The Lausanne route begins at Lausanne Cathedral. Follow the guide “From the cathedral hill to Lavaux”. The two centres are about 78 km apart as the crow flies. Allow for the actual road or rail journey before deciding whether to return to Bern for the night.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Bern",
+    "text": "If you can make only one stop, choose Kramgasse and set aside about 45 minutes. For all three, budget 1 hour 35 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the arcades east of the station for a sheltered walk to the old town. For a food break in Bern, look for a Berner Haselnusslebkuchen hazelnut cake."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Flooffy",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "file": "eu-Bern.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bundeshaus_Bern_2009%2C_Flooffy.jpg",
+    "w": 960,
+    "h": 632,
+    "alt": "The Federal Palace in Bern",
+    "caption": "The Federal Palace in Bern",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Old City of Berne",
+      "https://whc.unesco.org/en/list/267/"
+    ],
+    [
+      "Bern · background and bibliography",
+      "https://en.wikipedia.org/wiki/Bern"
+    ],
+    [
+      "NASA POWER · monthly climate data for Bern",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=7.447&latitude=46.948&format=JSON"
+    ],
+    [
+      "ZRH · OurAirports",
+      "https://ourairports.com/airports/LSZH/"
+    ],
+    [
+      "Bern · local information",
+      "https://bern.ch"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Old City of Berne",
+      "url": "https://whc.unesco.org/en/list/267/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Local information for Bern",
+      "url": "https://bern.ch",
+      "section": "stay"
+    },
+    {
+      "label": "Lausanne · From the cathedral hill to Lavaux",
+      "section": "next",
+      "url": "/hotels/europe/ch/Lausanne.html"
+    },
+    {
+      "label": "Bellinzona · Three castles and one narrow valley",
+      "section": "next",
+      "url": "/hotels/europe/ch/Bellinzona.html"
+    },
+    {
+      "label": "Explore Lausanne",
+      "url": "/hotels/europe/ch/Lausanne.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Bern · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=7.447&latitude=46.948&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "ZRH · airport reference",
+      "url": "https://ourairports.com/airports/LSZH/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        -0.8,
+        77,
+        8.7
+      ],
+      [
+        "February",
+        -0.2,
+        61,
+        10.0
+      ],
+      [
+        "March",
+        3.8,
+        80,
+        11.6
+      ],
+      [
+        "April",
+        8.1,
+        83,
+        13.3
+      ],
+      [
+        "May",
+        12.1,
+        130,
+        14.8
+      ],
+      [
+        "June",
+        16.4,
+        117,
+        15.7
+      ],
+      [
+        "July",
+        18.1,
+        121,
+        15.3
+      ],
+      [
+        "August",
+        17.7,
+        126,
+        14.0
+      ],
+      [
+        "September",
+        13.6,
+        83,
+        12.3
+      ],
+      [
+        "October",
+        9.5,
+        94,
+        10.6
+      ],
+      [
+        "November",
+        3.9,
+        82,
+        9.1
+      ],
+      [
+        "December",
+        0.1,
+        87,
+        8.3
+      ]
+    ],
+    "minutes": [
+      25,
+      45,
+      25
+    ],
+    "priority": 1,
+    "stops": [
+      [
+        "Zytglogge",
+        "Approach along the arcade and stand back from tram lines. Look for the old gateway beneath the elaborate astronomical face.",
+        "https://www.google.com/maps/search/?api=1&query=Zytglogge%2C%20Bern%2C%20Switzerland"
+      ],
+      [
+        "Kramgasse",
+        "Follow the sheltered side past the fountains. Several shops have steep basement entrances, so keep a group with children together at pavement level.",
+        "https://www.google.com/maps/search/?api=1&query=Kramgasse%2C%20Bern%2C%20Switzerland"
+      ],
+      [
+        "Nydeggbrücke",
+        "Look back from the bridge to see how the city rises from the river. A return by public transport can save the climb.",
+        "https://www.google.com/maps/search/?api=1&query=Nydeggbr%C3%BCcke%2C%20Bern%2C%20Switzerland"
+      ]
+    ]
+  }
+}

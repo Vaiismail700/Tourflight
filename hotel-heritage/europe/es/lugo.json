@@ -1,0 +1,228 @@
+{
+  "city": "Lugo",
+  "heading": "Lugo",
+  "historyTitle": "Walking the Roman perimeter",
+  "focus": "Walking the Roman perimeter",
+  "seoTitle": "Lugo travel guide · Walking the Roman perimeter",
+  "summary": "Explore Lugo from Porta de Santiago to Porta Miñá. Plan your stops, meals and transfers.",
+  "history": [
+    "Above Lugo, washing lines, modern streets and ancient masonry share the same field of view. The wall is both a monument and a way of moving around town."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Late Roman builders enclosed Lucus Augusti with massive defences in the third century. The surviving circuit absorbed changes to gates and approaches as the town grew. A broad opening for modern traffic tells a different story from a narrow historic entrance.",
+      "more": [
+        "The Roman town was known as Lucus Augusti. Dense rows of projecting towers offered overlapping views along the wall. The gates became useful again and again as streets and traffic changed, one reason the monument remained part of a living town rather than an isolated archaeological fragment.",
+        "Roman Walls of Lugo first entered the World Heritage List in 2000."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Take one section on top and return through interior streets. Ask which doors would admit a cart and where someone defending the gate could see an approaching traveller.",
+      "more": []
+    },
+    {
+      "title": "Hot water below the wall",
+      "text": "The Roman bridge and the thermal district beside the Miño form a separate downhill excursion. The surviving bath remains are associated with a working spa, so establish visitor arrangements first. A visit to the river alone explains the distance between the defensive ring and a crossing point.",
+      "more": []
+    },
+    {
+      "title": "When to go to Lugo",
+      "text": "For an outdoor visit to Lugo, compare June (17.1°C, about 44 mm of precipitation and 15.2 hours of daylight) with September (17.6°C, about 37 mm of precipitation and 12.3 hours of daylight). The earlier trip gives you roughly 2.9 more hours of light for the last stop at Porta Miñá.",
+      "more": [
+        "August has the highest monthly mean near Lugo at 19.8°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to 5.9°C. Check evening conditions before deciding how far to walk back after dinner.",
+        "November averages about 124 mm of precipitation over the month, compared with 27 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Lugo",
+      "text": "Compare a road connection through Santiago with arrival via A Coruña. The rail station and the central bus arrival have different approaches to the gates of Lugo.",
+      "more": [
+        "Santiago-Rosalía de Castro Airport (SCQ) is one possible gateway, roughly 72 km from Lugo in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Do we need to finish the whole wall circuit?",
+      "text": "A section between two gates followed by a return through the centre is enough to compare both sides. Look for access points on the current visitor map before climbing, since the nearest stair down may be behind you.",
+      "more": []
+    },
+    {
+      "title": "Where to go next from Lugo",
+      "text": "The A Coruña route begins at Plaza de María Pita. Follow the guide “The Roman light on the Atlantic”. The two centres are about 79 km apart as the crow flies. Allow for the actual road or rail journey before deciding whether to return to Lugo for the night.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Lugo",
+    "text": "If you can make only one stop, choose Porta Miñá and set aside about 35 minutes. For all three, budget 1 hour 35 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider inside the walls near a gate for shorter walks with luggage. For a food break in Lugo, look for Galician octopus with paprika or a vegetable empanada."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "HombreDHojalata",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "file": "eu-Lugo.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lugo%2C_C%C3%ADrculo_das_Artes.jpg",
+    "w": 960,
+    "h": 768,
+    "alt": "Círculo das Artes in Lugo",
+    "caption": "Círculo das Artes in Lugo",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Roman Walls of Lugo",
+      "https://whc.unesco.org/en/list/987/"
+    ],
+    [
+      "Lugo · background and bibliography",
+      "https://en.wikipedia.org/wiki/Lugo"
+    ],
+    [
+      "NASA POWER · monthly climate data for Lugo",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-7.55&latitude=43.017&format=JSON"
+    ],
+    [
+      "SCQ · OurAirports",
+      "https://ourairports.com/airports/LEST/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Roman Walls of Lugo",
+      "url": "https://whc.unesco.org/en/list/987/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "A Coruña · The Roman light on the Atlantic",
+      "section": "next",
+      "url": "/hotels/europe/es/A%20Coru%C3%B1a.html"
+    },
+    {
+      "label": "Oviedo · A royal hall on Naranco",
+      "section": "next",
+      "url": "/hotels/europe/es/Oviedo.html"
+    },
+    {
+      "label": "Explore A Coruña",
+      "url": "/hotels/europe/es/A%20Coru%C3%B1a.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Lugo · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-7.55&latitude=43.017&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "SCQ · airport reference",
+      "url": "https://ourairports.com/airports/LEST/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        5.9,
+        116,
+        9.2
+      ],
+      [
+        "February",
+        6.0,
+        84,
+        10.3
+      ],
+      [
+        "March",
+        8.2,
+        97,
+        11.6
+      ],
+      [
+        "April",
+        10.3,
+        79,
+        13.2
+      ],
+      [
+        "May",
+        13.2,
+        61,
+        14.5
+      ],
+      [
+        "June",
+        17.1,
+        44,
+        15.2
+      ],
+      [
+        "July",
+        19.6,
+        27,
+        14.9
+      ],
+      [
+        "August",
+        19.8,
+        32,
+        13.8
+      ],
+      [
+        "September",
+        17.6,
+        37,
+        12.3
+      ],
+      [
+        "October",
+        13.5,
+        119,
+        10.8
+      ],
+      [
+        "November",
+        8.6,
+        124,
+        9.5
+      ],
+      [
+        "December",
+        6.2,
+        118,
+        8.8
+      ]
+    ],
+    "minutes": [
+      20,
+      40,
+      35
+    ],
+    "priority": 2,
+    "stops": [
+      [
+        "Porta de Santiago",
+        "Start on the inside of the gate and identify the access to the wall walk. Avoid planning a full circuit until everyone has tested the surface.",
+        "https://www.google.com/maps/search/?api=1&query=Porta%20de%20Santiago%2C%20Lugo%2C%20Spain"
+      ],
+      [
+        "Lugo Cathedral",
+        "Look for the change in level between the cathedral square and the rampart. This gives a shorter alternative to walking all the defences.",
+        "https://www.google.com/maps/search/?api=1&query=Lugo%20Cathedral%2C%20Lugo%2C%20Spain"
+      ],
+      [
+        "Porta Miñá",
+        "Compare the opening with the wider modern gates. Allow time for the descent and return through the old streets rather than walking back along the same rampart.",
+        "https://www.google.com/maps/search/?api=1&query=Porta%20Mi%C3%B1%C3%A1%2C%20Lugo%2C%20Spain"
+      ]
+    ]
+  }
+}

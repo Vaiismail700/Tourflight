@@ -1,0 +1,228 @@
+{
+  "city": "Orange",
+  "heading": "Orange",
+  "historyTitle": "A Roman stage with its wall intact",
+  "focus": "A Roman stage with its wall intact",
+  "seoTitle": "Orange travel guide · A Roman stage with its wall intact",
+  "summary": "Explore Orange from Arc de Triomphe d’Orange to Théâtre antique d’Orange. Plan your stops, meals and transfers.",
+  "history": [
+    "Sit where a spectator would have looked towards the stage. The enormous surviving wall changes the experience completely for anyone used to theatres that open onto a distant landscape."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Roman Arausio was settled by veterans. Its theatre presented imperial imagery to a crowd while the triumphal arch addressed travellers approaching by road. The two monuments used different kinds of spectacle to express the reach of Rome.",
+      "more": [
+        "The high stage wall formed an architectural backdrop even before actors entered. Its openings provided different ways to make an entrance. Compare that permanent scenery with the movable lighting and scenery used for performances today and be clear about which parts have been restored.",
+        "Roman Theatre and its Surroundings and the \"Triumphal Arch\" of Orange first entered the World Heritage List in 1981."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Compare the distance from which an inscription on an arch could be read with the view from an upper seat. Check performance preparations before planning access to the stage area.",
+      "more": []
+    },
+    {
+      "title": "A different kind of audience",
+      "text": "Find a plan of the Roman land survey preserved in the museum collections at Orange. The fragments of carved cadastral maps show the administration of land at a level quite different from the spectacle of the theatre. Check what is currently exhibited before building a lesson around the originals.",
+      "more": []
+    },
+    {
+      "title": "When to go to Orange",
+      "text": "For an outdoor visit to Orange, compare May (16.4°C, about 56 mm of precipitation and 14.6 hours of daylight) with September (19.1°C, about 62 mm of precipitation and 12.3 hours of daylight). The earlier trip gives you roughly 2.3 more hours of light for the last stop at Théâtre antique d’Orange.",
+      "more": [
+        "July has the highest monthly mean near Orange at 24.6°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 4.2°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "November averages about 98 mm of precipitation over the month, compared with 25 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Orange",
+      "text": "For a train via Avignon check whether the connection uses Avignon Centre or the separate TGV station. Orange station is east of the historic streets.",
+      "more": [
+        "Marseille Provence Airport (MRS) is one possible gateway, roughly 84 km from Orange in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Can the theatre be appreciated without a performance?",
+      "text": "During a normal visit, move between a lower and a higher position if permitted. Compare the apparent size of the central niche. A staged event brings atmosphere but can obscure the very stone surfaces an architecture group wants to study.",
+      "more": []
+    },
+    {
+      "title": "Where to go next from Orange",
+      "text": "The Nîmes route begins at Maison Carrée. Follow the guide “Roman power at street level”. The two centres are about 49 km apart as the crow flies. Allow for the actual road or rail journey before deciding whether to return to Orange for the night.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Orange",
+    "text": "If you can make only one stop, choose Théâtre antique d’Orange and set aside about 1 hour 5 minutes. For all three, budget 1 hour 55 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the streets between the theatre and the station for a one-night stop. For a food break in Orange, look for a Provençal olive spread with bread."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Jeanlouiszimmermann",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "file": "eu-Orange.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:ORANGE-centreville_aerienne.jpg",
+    "w": 960,
+    "h": 559,
+    "alt": "An aerial view of Orange",
+    "caption": "An aerial view of Orange",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Roman Theatre and its Surroundings and the \"Triumphal Arch\" of Orange",
+      "https://whc.unesco.org/en/list/163/"
+    ],
+    [
+      "Orange · background and bibliography",
+      "https://en.wikipedia.org/wiki/Orange%2C_Vaucluse"
+    ],
+    [
+      "NASA POWER · monthly climate data for Orange",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=4.81&latitude=44.138&format=JSON"
+    ],
+    [
+      "MRS · OurAirports",
+      "https://ourairports.com/airports/LFML/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Roman Theatre and its Surroundings and the \"Triumphal Arch\" of Orange",
+      "url": "https://whc.unesco.org/en/list/163/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Nîmes · Roman power at street level",
+      "section": "next",
+      "url": "/hotels/europe/fr/Nimes.html"
+    },
+    {
+      "label": "Nice · Winter visitors and a seaside promenade",
+      "section": "next",
+      "url": "/hotels/europe/fr/Nice.html"
+    },
+    {
+      "label": "Explore Nîmes",
+      "url": "/hotels/europe/fr/Nimes.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Orange · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=4.81&latitude=44.138&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "MRS · airport reference",
+      "url": "https://ourairports.com/airports/LFML/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        4.2,
+        49,
+        9.0
+      ],
+      [
+        "February",
+        4.8,
+        39,
+        10.2
+      ],
+      [
+        "March",
+        8.4,
+        44,
+        11.6
+      ],
+      [
+        "April",
+        12.2,
+        56,
+        13.2
+      ],
+      [
+        "May",
+        16.4,
+        56,
+        14.6
+      ],
+      [
+        "June",
+        21.7,
+        37,
+        15.3
+      ],
+      [
+        "July",
+        24.6,
+        25,
+        15.0
+      ],
+      [
+        "August",
+        23.9,
+        31,
+        13.8
+      ],
+      [
+        "September",
+        19.1,
+        62,
+        12.3
+      ],
+      [
+        "October",
+        14.5,
+        85,
+        10.8
+      ],
+      [
+        "November",
+        8.7,
+        98,
+        9.4
+      ],
+      [
+        "December",
+        5.0,
+        52,
+        8.7
+      ]
+    ],
+    "minutes": [
+      25,
+      25,
+      65
+    ],
+    "priority": 2,
+    "stops": [
+      [
+        "Arc de Triomphe d’Orange",
+        "Begin on the public approach and read the reliefs from different sides. A pair of binoculars can help with the upper panels.",
+        "https://www.google.com/maps/search/?api=1&query=Arc%20de%20Triomphe%20d%E2%80%99Orange%2C%20Orange%2C%20France"
+      ],
+      [
+        "Place aux Herbes",
+        "Choose a café or fountain as a regrouping point. Compare the scale of the market streets with the monumental entrance behind you.",
+        "https://www.google.com/maps/search/?api=1&query=Place%20aux%20Herbes%2C%20Orange%2C%20France"
+      ],
+      [
+        "Théâtre antique d’Orange",
+        "Look for the central statue recess and changes of stone in the wall. Upper seats involve extra climbing and are unnecessary for understanding the stage.",
+        "https://www.google.com/maps/search/?api=1&query=Th%C3%A9%C3%A2tre%20antique%20d%E2%80%99Orange%2C%20Orange%2C%20France"
+      ]
+    ]
+  }
+}

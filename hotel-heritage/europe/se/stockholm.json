@@ -1,0 +1,237 @@
+{
+  "city": "Stockholm",
+  "heading": "Stockholm",
+  "historyTitle": "A woodland designed for remembrance",
+  "focus": "A woodland designed for remembrance",
+  "seoTitle": "Stockholm travel guide · A woodland designed for remembrance",
+  "summary": "Explore Stockholm from Stockholm City Museum to Woodland Chapel Stockholm. Plan your stops, meals and transfers.",
+  "history": [
+    "The first impression at Skogskyrkogården is a stretch of open ground and a line of trees. Buildings appear gradually as the path turns, leaving space for a visitor to slow down."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Gunnar Asplund and Sigurd Lewerentz transformed a former gravel landscape into a woodland cemetery in the twentieth century. Woodland, chapels and a carefully staged approach changed the relationship between modern architecture and burial practice.",
+      "more": [
+        "The Woodland Chapel stands under a steep protective roof with a line of columns at the approach. Notice how little of the entrance is visible at once. The transition from open air to shelter prepares people for a smaller interior while allowing privacy.",
+        "Skogskyrkogården first entered the World Heritage List in 1994."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Use the metro between Södermalm and the cemetery. Keep the group small and quiet. Discuss the transition from open land to dense trees away from mourners and never interrupt a ceremony.",
+      "more": []
+    },
+    {
+      "title": "A second design by Asplund",
+      "text": "For another side of Gunnar Asplund investigate Stockholm Public Library from the streets around its cylindrical reading room. Verify renovation access separately. Compare the invitation to gather around books with the carefully spaced approaches to a cemetery. The same architect worked with very different kinds of quiet.",
+      "more": []
+    },
+    {
+      "title": "When to go to Stockholm",
+      "text": "For an outdoor visit to Stockholm, compare June (15.1°C, about 78 mm of precipitation and 18.2 hours of daylight) with August (17.4°C, about 72 mm of precipitation and 15.3 hours of daylight). The earlier trip gives you roughly 2.9 more hours of light for the last stop at Woodland Chapel Stockholm.",
+      "more": [
+        "July has the highest monthly mean near Stockholm at 18.4°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to -3.1°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "June averages about 78 mm of precipitation over the month, compared with 37 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Stockholm",
+      "text": "Compare airport trains and coaches from Arlanda. From the central area, check the correct southbound metro branch before setting out for the cemetery.",
+      "more": [
+        "Stockholm-Arlanda Airport (ARN) is one possible gateway, roughly 36 km from Stockholm in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Is photography appropriate in the woodland cemetery?",
+      "text": "Keep cameras away from ceremonies, mourners and identifiable inscriptions unless permission is clear. For an architecture exercise a sketch of the route between trees and chapel can be more revealing than a close photograph. Respect any posted restrictions.",
+      "more": []
+    },
+    {
+      "title": "Another destination to explore",
+      "text": "The Visby route begins at Almedalen. Follow the guide “Merchant wealth inside a limestone wall”. The two centres are about 189 km apart as the crow flies. Treat it as a separate journey and check connections, particularly any ferry or flight you need between the two.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Stockholm",
+    "text": "If you can make only one stop, choose Woodland Chapel Stockholm and set aside about 45 minutes. For all three, budget 2 hours 15 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider Södermalm near the green metro line for the cemetery and city centre. For a food break in Stockholm, look for a cardamom bun during a café stop back in Södermalm."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Holger.Ellgaard",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "file": "eu-Stockholm.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Skeppsbron_20-48%2C_2006.jpg",
+    "w": 960,
+    "h": 295,
+    "alt": "The buildings along Skeppsbron in Stockholm",
+    "caption": "The buildings along Skeppsbron in Stockholm",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Skogskyrkogården",
+      "https://whc.unesco.org/en/list/558/"
+    ],
+    [
+      "Stockholm · background and bibliography",
+      "https://en.wikipedia.org/wiki/Stockholm"
+    ],
+    [
+      "NASA POWER · monthly climate data for Stockholm",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=18.069&latitude=59.329&format=JSON"
+    ],
+    [
+      "ARN · OurAirports",
+      "https://ourairports.com/airports/ESSA/"
+    ],
+    [
+      "Stockholm · local information",
+      "https://start.stockholm/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Skogskyrkogården",
+      "url": "https://whc.unesco.org/en/list/558/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Local information for Stockholm",
+      "url": "https://start.stockholm/",
+      "section": "stay"
+    },
+    {
+      "label": "Visby · Merchant wealth inside a limestone wall",
+      "section": "next",
+      "url": "/hotels/europe/se/Visby.html"
+    },
+    {
+      "label": "Rauma · Wooden lanes and a seafarer’s home",
+      "section": "next",
+      "url": "/hotels/europe/fi/Rauma.html"
+    },
+    {
+      "label": "Explore Visby",
+      "url": "/hotels/europe/se/Visby.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Stockholm · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=18.069&latitude=59.329&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "ARN · airport reference",
+      "url": "https://ourairports.com/airports/ESSA/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        -3.1,
+        46,
+        6.5
+      ],
+      [
+        "February",
+        -2.7,
+        39,
+        8.9
+      ],
+      [
+        "March",
+        0.1,
+        39,
+        11.3
+      ],
+      [
+        "April",
+        5.1,
+        37,
+        14.1
+      ],
+      [
+        "May",
+        10.5,
+        50,
+        16.6
+      ],
+      [
+        "June",
+        15.1,
+        78,
+        18.2
+      ],
+      [
+        "July",
+        18.4,
+        70,
+        17.6
+      ],
+      [
+        "August",
+        17.4,
+        72,
+        15.3
+      ],
+      [
+        "September",
+        12.8,
+        55,
+        12.5
+      ],
+      [
+        "October",
+        6.9,
+        63,
+        9.8
+      ],
+      [
+        "November",
+        2.5,
+        61,
+        7.2
+      ],
+      [
+        "December",
+        -1.2,
+        54,
+        5.8
+      ]
+    ],
+    "minutes": [
+      55,
+      35,
+      45
+    ],
+    "priority": 2,
+    "stops": [
+      [
+        "Stockholm City Museum",
+        "Start with the shape of Stockholm’s islands and the growth of its southern districts. Reserve the cemetery for a separate, quieter session.",
+        "https://www.google.com/maps/search/?api=1&query=Stockholm%20City%20Museum%2C%20Stockholm%2C%20Sweden"
+      ],
+      [
+        "Skogskyrkogården main entrance",
+        "Check the entrance map and current funeral activity. Let the approach across open ground set the pace before entering the woodland.",
+        "https://www.google.com/maps/search/?api=1&query=Skogskyrkog%C3%A5rden%20main%20entrance%2C%20Stockholm%2C%20Sweden"
+      ],
+      [
+        "Woodland Chapel Stockholm",
+        "View the portico from a respectful distance. A closed chapel still permits a conversation about scale and the shelter offered by the trees.",
+        "https://www.google.com/maps/search/?api=1&query=Woodland%20Chapel%20Stockholm%2C%20Stockholm%2C%20Sweden"
+      ]
+    ]
+  }
+}

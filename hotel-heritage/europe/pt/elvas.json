@@ -1,0 +1,228 @@
+{
+  "city": "Elvas",
+  "heading": "Elvas",
+  "historyTitle": "A frontier drawn in angles",
+  "focus": "A frontier drawn in angles",
+  "seoTitle": "Elvas travel guide · A frontier drawn in angles",
+  "summary": "Explore Elvas from Amoreira Aqueduct to Forte da Graça. Plan your stops, meals and transfers.",
+  "history": [
+    "Look along the ditch of a bastion before climbing to a viewpoint. A star on a map becomes a way of seeing along a neighbouring wall at ground level."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "After Portugal restored independence in 1640, Elvas became central to defence against Spain. Engineers developed overlapping ramparts, outlying forts and protected supply systems. The Amoreira aqueduct makes the need for reliable water especially vivid.",
+      "more": [
+        "A projecting bastion allowed defenders to observe the wall beside it. Detached positions could push a defensive perimeter farther out. Draw the line of a wall and then add a single angled projection to see how the field of view changes.",
+        "Garrison Border Town of Elvas and its Fortifications first entered the World Heritage List in 2012."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Arrange a separate ride for the hill fort. Ask where a defender could see the foot of the next wall and how a prolonged siege might change the value of a water source.",
+      "more": []
+    },
+    {
+      "title": "Across a modern border",
+      "text": "Badajoz makes an instructive separate excursion for people interested in how a frontier looks from the other side. Confirm transport and the time difference between mainland Portugal and Spain before arranging a meeting. A map that shows both fortification systems explains why the same corridor attracted repeated investment.",
+      "more": []
+    },
+    {
+      "title": "When to go to Elvas",
+      "text": "For an outdoor visit to Elvas, compare May (18.0°C, about 38 mm of precipitation and 14.1 hours of daylight) with October (17.4°C, about 88 mm of precipitation and 11 hours of daylight). The earlier trip gives you roughly 3.1 more hours of light for the last stop at Forte da Graça.",
+      "more": [
+        "August has the highest monthly mean near Elvas at 27.1°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 7.1°C. Check evening conditions before deciding how far to walk back after dinner.",
+        "October averages about 88 mm of precipitation over the month, compared with 4 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Elvas",
+      "text": "Compare a Portuguese coach via the Alentejo with a road journey from Spain. Agree on a meeting time in Portuguese local time if arriving across the frontier.",
+      "more": [
+        "Lisbon Humberto Delgado Airport (LIS) is one possible gateway, roughly 172 km from Elvas in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "How do we decide between the old centre and the fort?",
+      "text": "Stay in the centre if the aim is to understand an inhabited garrison town. Choose the outlying fort for geometry and views back to the walls. A confirmed ride between them makes both possible without an exposed roadside walk.",
+      "more": []
+    },
+    {
+      "title": "Where to go next from Elvas",
+      "text": "The Évora route begins at Praça do Giraldo. Follow the guide “Roman columns and a university town”. The two centres are about 73 km apart as the crow flies. Allow for the actual road or rail journey before deciding whether to return to Elvas for the night.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Elvas",
+    "text": "If you can make only one stop, choose Forte da Graça and set aside about 1 hour 15 minutes. For all three, budget 2 hours 25 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the central square for the old town or outside the walls for road excursions. For a food break in Elvas, look for sericaia with a preserved Elvas plum."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Alvesgaspar",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file": "eu-Elvas.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Elvas_September_2013-19_%28cropped%29.jpg",
+    "w": 500,
+    "h": 741,
+    "alt": "Elvas near the Portuguese border",
+    "caption": "Elvas near the Portuguese border",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Garrison Border Town of Elvas and its Fortifications",
+      "https://whc.unesco.org/en/list/1367/"
+    ],
+    [
+      "Elvas · background and bibliography",
+      "https://en.wikipedia.org/wiki/Elvas"
+    ],
+    [
+      "NASA POWER · monthly climate data for Elvas",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-7.15&latitude=38.867&format=JSON"
+    ],
+    [
+      "LIS · OurAirports",
+      "https://ourairports.com/airports/LPPT/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Garrison Border Town of Elvas and its Fortifications",
+      "url": "https://whc.unesco.org/en/list/1367/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Évora · Roman columns and a university town",
+      "section": "next",
+      "url": "/hotels/europe/pt/%C3%89vora.html"
+    },
+    {
+      "label": "Batalha · A royal promise left open to the sky",
+      "section": "next",
+      "url": "/hotels/europe/pt/Batalha.html"
+    },
+    {
+      "label": "Explore Évora",
+      "url": "/hotels/europe/pt/%C3%89vora.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Elvas · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-7.15&latitude=38.867&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "LIS · airport reference",
+      "url": "https://ourairports.com/airports/LPPT/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        7.1,
+        57,
+        9.6
+      ],
+      [
+        "February",
+        8.2,
+        53,
+        10.5
+      ],
+      [
+        "March",
+        10.9,
+        66,
+        11.7
+      ],
+      [
+        "April",
+        13.8,
+        56,
+        13.0
+      ],
+      [
+        "May",
+        18.0,
+        38,
+        14.1
+      ],
+      [
+        "June",
+        23.4,
+        13,
+        14.7
+      ],
+      [
+        "July",
+        26.9,
+        4,
+        14.5
+      ],
+      [
+        "August",
+        27.1,
+        5,
+        13.5
+      ],
+      [
+        "September",
+        23.2,
+        28,
+        12.2
+      ],
+      [
+        "October",
+        17.4,
+        88,
+        11.0
+      ],
+      [
+        "November",
+        10.9,
+        76,
+        9.8
+      ],
+      [
+        "December",
+        7.7,
+        59,
+        9.3
+      ]
+    ],
+    "minutes": [
+      25,
+      45,
+      75
+    ],
+    "priority": 2,
+    "stops": [
+      [
+        "Amoreira Aqueduct",
+        "Stand back to see how the number of stacked arches changes with the ground level. Keep clear of roads while choosing a viewpoint.",
+        "https://www.google.com/maps/search/?api=1&query=Amoreira%20Aqueduct%2C%20Elvas%2C%20Portugal"
+      ],
+      [
+        "Praça da República Elvas",
+        "Visit the higher streets by a public route into the walled town. The square allows a seated pause before the more exposed fort.",
+        "https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a%20da%20Rep%C3%BAblica%20Elvas%2C%20Elvas%2C%20Portugal"
+      ],
+      [
+        "Forte da Graça",
+        "Check whether the interior and upper positions are open. Identify the town below before trying to understand the outlying fort’s role.",
+        "https://www.google.com/maps/search/?api=1&query=Forte%20da%20Gra%C3%A7a%2C%20Elvas%2C%20Portugal"
+      ]
+    ]
+  }
+}

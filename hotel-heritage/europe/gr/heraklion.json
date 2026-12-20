@@ -1,0 +1,228 @@
+{
+  "city": "Heraklion",
+  "heading": "Heraklion",
+  "historyTitle": "Knossos through a museum case",
+  "focus": "Knossos through a museum case",
+  "seoTitle": "Heraklion travel guide · Knossos through a museum case",
+  "summary": "Explore Heraklion from Heraklion Archaeological Museum to Heraklion Venetian Harbour. Plan your stops, meals and transfers.",
+  "history": [
+    "Begin with a vessel small enough to hold and then look for the room that might have stored hundreds of its kind. This change of scale is the best reason to pair Heraklion with Knossos."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Bronze Age Cretan palatial centres brought craft production, storage and ceremony together around courts. Arthur Evans excavated and reconstructed parts of Knossos in the twentieth century. The reconstructed surfaces make the plan vivid while also recording his interpretation.",
+      "more": [
+        "Large storage jars are known as pithoi. Their size invites a practical question about handling a heavy container once it is full. Long storage rooms, doorways and paths through the complex tell us as much about administration as a highly decorated room does.",
+        "Minoan Palatial Centres first entered the World Heritage List in 2025. Knossos is one of the sites in this group."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Use transport between the palace and town. Ask the group to distinguish an ancient fragment from a modern completion before interpreting a fresco or a brightly coloured column.",
+      "more": []
+    },
+    {
+      "title": "A walled capital of Crete",
+      "text": "Walk a public section beside the Venetian walls and find a bastion that projects beyond the line of the city. A port storing goods and maintaining ships required landward defences as well. The wall makes a productive second-day alternative to another excursion to a Bronze Age site.",
+      "more": []
+    },
+    {
+      "title": "When to go to Heraklion",
+      "text": "For an outdoor visit to Heraklion, compare April (16.4°C, about 22 mm of precipitation and 12.9 hours of daylight) with November (17.9°C, about 58 mm of precipitation and 10.1 hours of daylight). The earlier trip gives you roughly 2.8 more hours of light for the last stop at Heraklion Venetian Harbour.",
+      "more": [
+        "August has the highest monthly mean near Heraklion at 26.2°C. Put the longest exposed stretch early in the day. The mean includes cooler nights, so check the daytime maximum before committing to a long outdoor visit. In January the mean falls to 12.9°C. Check evening conditions before deciding how far to walk back after dinner.",
+        "January averages about 88 mm of precipitation over the month, compared with 2 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Heraklion",
+      "text": "Airport, passenger port and the bus for Knossos are three different departure points. Check the correct stop for your date and leave larger bags at your base.",
+      "more": [
+        "Heraklion International Nikos Kazantzakis Airport (HER) is one possible gateway, roughly 4 km from Heraklion in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "What can we do if the group has already visited Knossos?",
+      "text": "Focus on the museum and a harbour walk. Choose objects from more than one Cretan site and compare the island’s Bronze Age trade with the strategic importance of the later port. This keeps a second visit fresh without repeating the palace.",
+      "more": []
+    },
+    {
+      "title": "Another destination to explore",
+      "text": "The Paphos route begins at Paphos Harbour. Follow the guide “Mosaic floors beside the sea”. The two centres are about 666 km apart as the crow flies. Treat it as a separate journey and check connections, particularly any ferry or flight you need between the two.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Heraklion",
+    "text": "If you can make only one stop, choose Knossos Palace and set aside about 1 hour 35 minutes. For all three, budget 3 hours 40 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the museum side of the centre for the Knossos connection and harbour. For a food break in Heraklion, look for a dakos barley rusk topped with tomato and soft cheese."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Theofanis Ampatzidis",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file": "eu-Heraklion.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Knossos_palace.jpg",
+    "w": 960,
+    "h": 640,
+    "alt": "The palace site at Knossos near Heraklion",
+    "caption": "The palace site at Knossos near Heraklion",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Minoan Palatial Centres",
+      "https://whc.unesco.org/en/list/1733/"
+    ],
+    [
+      "Heraklion · background and bibliography",
+      "https://en.wikipedia.org/wiki/Heraklion"
+    ],
+    [
+      "NASA POWER · monthly climate data for Heraklion",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=25.134&latitude=35.34&format=JSON"
+    ],
+    [
+      "HER · OurAirports",
+      "https://ourairports.com/airports/LGIR/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Minoan Palatial Centres",
+      "url": "https://whc.unesco.org/en/list/1733/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Paphos · Mosaic floors beside the sea",
+      "section": "next",
+      "url": "/hotels/europe/cy/Paphos.html"
+    },
+    {
+      "label": "Rhodes · Knights, merchants and a harbour gate",
+      "section": "next",
+      "url": "/hotels/europe/gr/Rhodes.html"
+    },
+    {
+      "label": "Explore Paphos",
+      "url": "/hotels/europe/cy/Paphos.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Heraklion · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=25.134&latitude=35.34&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "HER · airport reference",
+      "url": "https://ourairports.com/airports/LGIR/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        12.9,
+        88,
+        9.9
+      ],
+      [
+        "February",
+        12.9,
+        74,
+        10.7
+      ],
+      [
+        "March",
+        14.3,
+        42,
+        11.7
+      ],
+      [
+        "April",
+        16.4,
+        22,
+        12.9
+      ],
+      [
+        "May",
+        20.0,
+        15,
+        13.9
+      ],
+      [
+        "June",
+        23.7,
+        5,
+        14.4
+      ],
+      [
+        "July",
+        25.9,
+        2,
+        14.2
+      ],
+      [
+        "August",
+        26.2,
+        4,
+        13.3
+      ],
+      [
+        "September",
+        24.3,
+        18,
+        12.2
+      ],
+      [
+        "October",
+        21.1,
+        46,
+        11.1
+      ],
+      [
+        "November",
+        17.9,
+        58,
+        10.1
+      ],
+      [
+        "December",
+        14.7,
+        86,
+        9.6
+      ]
+    ],
+    "minutes": [
+      90,
+      95,
+      35
+    ],
+    "priority": 1,
+    "stops": [
+      [
+        "Heraklion Archaeological Museum",
+        "Find a palace storage jar and a painted fragment. Remember the surviving areas of pigment before looking at reconstructed surfaces at Knossos.",
+        "https://www.google.com/maps/search/?api=1&query=Heraklion%20Archaeological%20Museum%2C%20Heraklion%2C%20Greece"
+      ],
+      [
+        "Knossos Palace",
+        "Follow the marked route towards a view of the central court. Let a guide distinguish excavated masonry from modern concrete additions.",
+        "https://www.google.com/maps/search/?api=1&query=Knossos%20Palace%2C%20Heraklion%2C%20Greece"
+      ],
+      [
+        "Heraklion Venetian Harbour",
+        "Return to town for the Venetian harbour. View the fortress from shore if wind or waves make the breakwater unsuitable.",
+        "https://www.google.com/maps/search/?api=1&query=Heraklion%20Venetian%20Harbour%2C%20Heraklion%2C%20Greece"
+      ]
+    ]
+  }
+}

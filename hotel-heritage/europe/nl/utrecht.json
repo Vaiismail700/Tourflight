@@ -1,0 +1,237 @@
+{
+  "city": "Utrecht",
+  "heading": "Utrecht",
+  "historyTitle": "A house whose rooms could change",
+  "focus": "A house whose rooms could change",
+  "seoTitle": "Utrecht travel guide · A house whose rooms could change",
+  "summary": "Explore Utrecht from Oudegracht Utrecht to Rietveld Schröder House. Plan your stops, meals and transfers.",
+  "history": [
+    "Start beside the canal at the level of the wharves. Then visit a house where even the idea of a fixed room was open to question."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Medieval waterfront cellars gave merchants direct access to boats below the street. In 1924 Gerrit Rietveld and Truus Schröder created a home with sliding partitions and planes of primary colour. Both designs show people adapting rooms to very specific routines.",
+      "more": [
+        "The Schröder House was built at what was then the edge of the city. Its opening corner and expansive view were part of living beside open land. The surrounding roads and buildings have since changed, which makes an older photograph useful for understanding the original commission.",
+        "Rietveld Schröderhuis (Rietveld Schröder House) first entered the World Heritage List in 2000."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Use transport for the eastern leg and reserve the small house separately. Ask how an open upstairs space might become private bedrooms and where furniture would need to move.",
+      "more": []
+    },
+    {
+      "title": "A room for music machines",
+      "text": "Museum Speelklok looks at instruments designed to play automatically. A roll, cylinder or perforated book can store instructions as surely as a drawing directs a carpenter. Try to hear how one mechanism changes the tune. A demonstration is especially helpful for families with younger visitors.",
+      "more": []
+    },
+    {
+      "title": "When to go to Utrecht",
+      "text": "For an outdoor visit to Utrecht, compare June (16.3°C, about 63 mm of precipitation and 16.5 hours of daylight) with August (18.1°C, about 83 mm of precipitation and 14.5 hours of daylight). The earlier trip gives you roughly 2.0 more hours of light for the last stop at Rietveld Schröder House.",
+      "more": [
+        "July has the highest monthly mean near Utrecht at 18.3°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In January the mean falls to 2.6°C. Allow extra time for frosty surfaces and agree on a warm meeting point.",
+        "August averages about 83 mm of precipitation over the month, compared with 38 mm in April. The difference is small enough that a reliable short-range forecast is especially valuable for choosing a day out."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Utrecht",
+      "text": "Check a train from Schiphol to Utrecht Centraal. The main station opens into a large shopping complex, so share an exact exit with anyone meeting you.",
+      "more": [
+        "Amsterdam Airport Schiphol (AMS) is one possible gateway, roughly 34 km from Utrecht in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "What can a visitor see if the Schröder House is sold out?",
+      "text": "Use the street view for the open corner and consider a design collection at the Centraal Museum if relevant works are on display. Combine the visit with the canal wharves to keep the focus on changing uses of domestic space.",
+      "more": []
+    },
+    {
+      "title": "Where to go next from Utrecht",
+      "text": "The Rotterdam route begins at Rotterdam Centraal. Follow the guide “A factory that put work on display”. The two centres are about 48 km apart as the crow flies. Allow for the actual road or rail journey before deciding whether to return to Utrecht for the night.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Utrecht",
+    "text": "If you can make only one stop, choose Rietveld Schröder House and set aside about 55 minutes. For all three, budget 2 hours on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the museum quarter for walking or a canal-side address with confirmed street-level access. For a food break in Utrecht, look for a Utrechtse sprits butter biscuit."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Marion Golsteijn",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "file": "eu-Utrecht.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Spoorwegmuseum_Utrecht_003.JPG",
+    "w": 960,
+    "h": 720,
+    "alt": "The railway museum in Utrecht",
+    "caption": "The railway museum in Utrecht",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Rietveld Schröderhuis (Rietveld Schröder House)",
+      "https://whc.unesco.org/en/list/965/"
+    ],
+    [
+      "Utrecht · background and bibliography",
+      "https://en.wikipedia.org/wiki/Utrecht"
+    ],
+    [
+      "NASA POWER · monthly climate data for Utrecht",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=5.122&latitude=52.091&format=JSON"
+    ],
+    [
+      "AMS · OurAirports",
+      "https://ourairports.com/airports/EHAM/"
+    ],
+    [
+      "Utrecht · local information",
+      "https://www.utrecht.nl"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Rietveld Schröderhuis (Rietveld Schröder House)",
+      "url": "https://whc.unesco.org/en/list/965/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Local information for Utrecht",
+      "url": "https://www.utrecht.nl",
+      "section": "stay"
+    },
+    {
+      "label": "Rotterdam · A factory that put work on display",
+      "section": "next",
+      "url": "/hotels/europe/nl/Rotterdam.html"
+    },
+    {
+      "label": "Antwerp · A printer’s city on the Scheldt",
+      "section": "next",
+      "url": "/hotels/europe/be/Antwerp.html"
+    },
+    {
+      "label": "Explore Rotterdam",
+      "url": "/hotels/europe/nl/Rotterdam.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Utrecht · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=5.122&latitude=52.091&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "AMS · airport reference",
+      "url": "https://ourairports.com/airports/EHAM/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        2.6,
+        74,
+        8.0
+      ],
+      [
+        "February",
+        3.0,
+        63,
+        9.6
+      ],
+      [
+        "March",
+        5.6,
+        54,
+        11.5
+      ],
+      [
+        "April",
+        9.4,
+        38,
+        13.6
+      ],
+      [
+        "May",
+        13.1,
+        59,
+        15.4
+      ],
+      [
+        "June",
+        16.3,
+        63,
+        16.5
+      ],
+      [
+        "July",
+        18.3,
+        80,
+        16.1
+      ],
+      [
+        "August",
+        18.1,
+        83,
+        14.5
+      ],
+      [
+        "September",
+        15.0,
+        63,
+        12.4
+      ],
+      [
+        "October",
+        11.0,
+        71,
+        10.3
+      ],
+      [
+        "November",
+        6.8,
+        72,
+        8.5
+      ],
+      [
+        "December",
+        3.5,
+        79,
+        7.5
+      ]
+    ],
+    "minutes": [
+      35,
+      30,
+      55
+    ],
+    "priority": 2,
+    "stops": [
+      [
+        "Oudegracht Utrecht",
+        "Locate the stair down to a wharf before descending. The upper bridge is a good viewing point for visitors who want to avoid steps.",
+        "https://www.google.com/maps/search/?api=1&query=Oudegracht%20Utrecht%2C%20Utrecht%2C%20Netherlands"
+      ],
+      [
+        "Domplein",
+        "Look for the gap separating the tower and the cathedral. Paving can help trace the lost nave after the seventeenth-century storm.",
+        "https://www.google.com/maps/search/?api=1&query=Domplein%2C%20Utrecht%2C%20Netherlands"
+      ],
+      [
+        "Rietveld Schröder House",
+        "Check the meeting address supplied with your reservation. The small rooms require controlled visits, and an exterior view can illustrate the projecting colour planes.",
+        "https://www.google.com/maps/search/?api=1&query=Rietveld%20Schr%C3%B6der%20House%2C%20Utrecht%2C%20Netherlands"
+      ]
+    ]
+  }
+}

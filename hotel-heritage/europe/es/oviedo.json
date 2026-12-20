@@ -1,0 +1,228 @@
+{
+  "city": "Oviedo",
+  "heading": "Oviedo",
+  "historyTitle": "A royal hall on Naranco",
+  "focus": "A royal hall on Naranco",
+  "seoTitle": "Oviedo travel guide · A royal hall on Naranco",
+  "summary": "Explore Oviedo from Oviedo Cathedral to San Miguel de Lillo. Plan your stops, meals and transfers.",
+  "history": [
+    "On the hillside above Oviedo a long narrow building frames the landscape through open arches. Imagine the effect on a guest arriving to see a king."
+  ],
+  "chapters": [
+    {
+      "title": "Historical background",
+      "text": "Ramiro I commissioned a palace complex in the ninth century. Santa María del Naranco began as a secular hall and later served as a church. Nearby San Miguel de Lillo preserves part of a religious building from the same royal setting.",
+      "more": [
+        "The two Naranco buildings date to the Asturian kingdom before the centre of royal power shifted south. The raised hall’s short ends are open through sets of arches. This makes the landscape seem part of the reception space, a quality that survives its later adaptation for worship.",
+        "The Naranco monuments were included in the 1985 inscription, which expanded to cover more Asturian buildings in 1998."
+      ]
+    },
+    {
+      "title": "A question for the group",
+      "text": "Arrange a ride up Naranco and compare the ends of the hall with the entrance of the church. How would a royal appearance differ from a religious procession?",
+      "more": []
+    },
+    {
+      "title": "An Asturian table",
+      "text": "Return to Calle Gascona for an introduction to the local cider-house tradition. The height of the pour is part of serving small portions with brief aeration. Visitors who prefer no alcohol can explore the same regional food culture through cheeses, bean dishes and apple desserts.",
+      "more": []
+    },
+    {
+      "title": "When to go to Oviedo",
+      "text": "For an outdoor visit to Oviedo, compare June (17.4°C, about 53 mm of precipitation and 15.2 hours of daylight) with September (18.5°C, about 47 mm of precipitation and 12.3 hours of daylight). The earlier trip gives you roughly 2.9 more hours of light for the last stop at San Miguel de Lillo.",
+      "more": [
+        "August has the highest monthly mean near Oviedo at 19.9°C. Even the warmest monthly average leaves room for cool mornings. A removable layer makes the change from a sheltered interior to open ground easier. In February the mean falls to 8.9°C. Check evening conditions before deciding how far to walk back after dinner.",
+        "November averages about 124 mm of precipitation over the month, compared with 32 mm in July. Keep the rainier part of the year in mind if the group has just one chance to make an outdoor visit."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Oviedo",
+      "text": "Asturias Airport serves several cities. Confirm Oviedo as the destination before boarding and treat the journey up Monte Naranco as a separate local outing.",
+      "more": [
+        "Asturias Airport (OVD) is one possible gateway, roughly 27 km from Oviedo in a straight line. Compare actual ground transport and flight availability for your dates."
+      ]
+    },
+    {
+      "title": "Can we understand the hill buildings from outside?",
+      "text": "The arcades, footprint and relationship to the hillside can all be studied outdoors. Small interior details and vaulting need admission. If time slots clash, choose the hall for its unusual original function and look at the church from the public approach.",
+      "more": []
+    },
+    {
+      "title": "Another destination to explore",
+      "text": "The Lugo route begins at Porta de Santiago. Follow the guide “Walking the Roman perimeter”. The two centres are about 143 km apart as the crow flies. Price the onward leg as a separate journey, including the transfer between accommodation and the departure point.",
+      "more": []
+    }
+  ],
+  "walk": {
+    "title": "Three stops in Oviedo",
+    "text": "If you can make only one stop, choose Santa María del Naranco and set aside about 45 minutes. For all three, budget 2 hours 15 minutes on site. Travel, queues and meals are extra. Check the entrance shown by each map search before sharing it with your group."
+  },
+  "stay": {
+    "title": "Where to stay and what to try",
+    "text": "Consider the cathedral quarter for evenings or the station district for regional journeys. For a food break in Oviedo, look for fabada asturiana, a substantial bean stew traditionally made with pork."
+  },
+  "hotels": [],
+  "photo": {
+    "author": "Simon Burchell",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file": "eu-Oviedo.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Catedral_de_Oviedo_03.jpg",
+    "w": 960,
+    "h": 720,
+    "alt": "Oviedo Cathedral",
+    "caption": "Oviedo Cathedral",
+    "commonsCopy": true
+  },
+  "sources": [
+    [
+      "UNESCO World Heritage Centre · Monuments of Oviedo and the Kingdom of the Asturias",
+      "https://whc.unesco.org/en/list/312/"
+    ],
+    [
+      "Oviedo · background and bibliography",
+      "https://en.wikipedia.org/wiki/Oviedo"
+    ],
+    [
+      "NASA POWER · monthly climate data for Oviedo",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-5.845&latitude=43.36&format=JSON"
+    ],
+    [
+      "OVD · OurAirports",
+      "https://ourairports.com/airports/LEAS/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "label": "UNESCO · Monuments of Oviedo and the Kingdom of the Asturias",
+      "url": "https://whc.unesco.org/en/list/312/",
+      "section": "chapter-0"
+    },
+    {
+      "label": "Lugo · Walking the Roman perimeter",
+      "section": "next",
+      "url": "/hotels/europe/es/Lugo.html"
+    },
+    {
+      "label": "A Coruña · The Roman light on the Atlantic",
+      "section": "next",
+      "url": "/hotels/europe/es/A%20Coru%C3%B1a.html"
+    },
+    {
+      "label": "Explore Lugo",
+      "url": "/hotels/europe/es/Lugo.html",
+      "section": "chapter-6"
+    },
+    {
+      "label": "Oviedo · climate data",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-5.845&latitude=43.36&format=JSON",
+      "section": "chapter-3"
+    },
+    {
+      "label": "OVD · airport reference",
+      "url": "https://ourairports.com/airports/LEAS/",
+      "section": "chapter-4"
+    }
+  ],
+  "revised": "2026-12-20",
+  "fieldGuide": {
+    "climate": [
+      [
+        "January",
+        9.1,
+        107,
+        9.1
+      ],
+      [
+        "February",
+        8.9,
+        85,
+        10.3
+      ],
+      [
+        "March",
+        10.6,
+        82,
+        11.6
+      ],
+      [
+        "April",
+        12.1,
+        72,
+        13.2
+      ],
+      [
+        "May",
+        14.4,
+        62,
+        14.5
+      ],
+      [
+        "June",
+        17.4,
+        53,
+        15.2
+      ],
+      [
+        "July",
+        19.3,
+        32,
+        14.9
+      ],
+      [
+        "August",
+        19.9,
+        40,
+        13.8
+      ],
+      [
+        "September",
+        18.5,
+        47,
+        12.3
+      ],
+      [
+        "October",
+        16.0,
+        91,
+        10.8
+      ],
+      [
+        "November",
+        11.7,
+        124,
+        9.5
+      ],
+      [
+        "December",
+        9.7,
+        108,
+        8.8
+      ]
+    ],
+    "minutes": [
+      60,
+      45,
+      30
+    ],
+    "priority": 1,
+    "stops": [
+      [
+        "Oviedo Cathedral",
+        "Begin in the old centre and locate the Holy Chamber on a plan. The treasures and the later Gothic shell belong to different building campaigns.",
+        "https://www.google.com/maps/search/?api=1&query=Oviedo%20Cathedral%2C%20Oviedo%2C%20Spain"
+      ],
+      [
+        "Santa María del Naranco",
+        "Step far enough down the slope to read both levels. The long side and short end give quite different impressions of the hall’s shape.",
+        "https://www.google.com/maps/search/?api=1&query=Santa%20Mar%C3%ADa%20del%20Naranco%2C%20Oviedo%2C%20Spain"
+      ],
+      [
+        "San Miguel de Lillo",
+        "Use the marked connection uphill. Check the permitted visiting arrangement before planning an interior discussion because the surviving space is small.",
+        "https://www.google.com/maps/search/?api=1&query=San%20Miguel%20de%20Lillo%2C%20Oviedo%2C%20Spain"
+      ]
+    ]
+  }
+}
