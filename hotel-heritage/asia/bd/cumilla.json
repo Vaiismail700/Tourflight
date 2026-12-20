@@ -116,6 +116,12 @@
         "caption": "A Victoria College academic building in Cumilla",
         "context": true
       }
+    },
+    {
+      "id": "visit-6",
+      "title": "A closer look at Shalban Vihara",
+      "text": "Look at the repeated small cells around the court and then locate the larger central structure. A single cell introduces the scale of an individual life. The whole perimeter suggests the organisation needed to sustain a community of scholars. A seal or fragment of pottery in the museum can tell you something that the impressive geometry of the foundations cannot.",
+      "more": []
     }
   ],
   "editorialLinks": [
@@ -153,6 +159,11 @@
       "section": "walk",
       "label": "Continue to the Feni district history and heritage guide",
       "url": "/hotels/asia/bd/Feni.html"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Map search for Shalban Vihara",
+      "url": "https://www.google.com/maps/search/?api=1&query=Shalban%20Vihara%2C%20Cumilla"
     }
   ],
   "sources": [

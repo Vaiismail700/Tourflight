@@ -113,7 +113,20 @@
     {
       "id": "extended-3",
       "title": "Give the Sursock Museum time for a different subject",
-      "text": "The Sursock Museum in Ashrafieh offers a different focus on art and its setting. Check the programme and give the building an exterior look before going inside. An exhibition with a few works from a distinct time brings a perspective far removed from using a national archaeological collection to follow changes over centuries. Consider what is known about an artist’s context and how the choice of room affects the view. The museum has a named address and practical entry information; consult it separately when planning alongside the National Museum. A day centred on one exhibition can be more useful than treating the two museums as interchangeable indoor stops."
+      "text": "The Sursock Museum in Ashrafieh offers a different focus on art and its setting. Check the programme and give the building an exterior look before going inside. An exhibition with a few works from a distinct time brings a perspective far removed from using a national archaeological collection to follow changes over centuries. Consider what is known about an artist’s context and how the choice of room affects the view. The museum has a named address and practical entry information; consult it separately when planning alongside the National Museum. A day centred on one exhibition can be more useful than treating the two museums as interchangeable indoor stops.",
+      "photo": {
+        "author": "Richardsaad75",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-beirut.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Platinum_Tower_3_-_Beirut_-_Nabil_Gholam_Achitects.jpg",
+        "w": 960,
+        "h": 526,
+        "commonsCopy": true,
+        "caption": "Platinum Tower and waterfront · Beirut",
+        "alt": "Platinum Tower and waterfront · Beirut",
+        "context": false
+      }
     },
     {
       "id": "extended-4",

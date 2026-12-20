@@ -47,7 +47,20 @@
     {
       "id": "extended-4",
       "title": "Look at the old town away from the widest view",
-      "text": "Choose a circuit in the lanes between the Cathedral and one of the banks. The size and forms of the streets make it possible to see housing, public buildings and commerce at a different scale from the viewpoint. It can be worth following a route once in each direction, allowing time to see when the ground changes level and when the view opens again. Use space at the edge of a square for a stop, leaving room for people making ordinary journeys through the town. A quiet interior or a meal near this route can have a place even when a planned larger visit cannot be made."
+      "text": "Choose a circuit in the lanes between the Cathedral and one of the banks. The size and forms of the streets make it possible to see housing, public buildings and commerce at a different scale from the viewpoint. It can be worth following a route once in each direction, allowing time to see when the ground changes level and when the view opens again. Use space at the edge of a square for a stop, leaving room for people making ordinary journeys through the town. A quiet interior or a meal near this route can have a place even when a planned larger visit cannot be made.",
+      "photo": {
+        "author": "Compiled by Viceskeeni2",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "file": "views-passau.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:PassauCollection2025.jpg",
+        "w": 500,
+        "h": 625,
+        "commonsCopy": true,
+        "caption": "Views of the city · Passau",
+        "alt": "Views of the city · Passau",
+        "context": false
+      }
     },
     {
       "id": "extended-5",

@@ -81,6 +81,32 @@
         "alt": "The Tahkhana complex in Shibganj",
         "caption": "The Tahkhana complex in Shibganj"
       }
+    },
+    {
+      "id": "visit-4",
+      "title": "A closer look at Choto Sona Mosque",
+      "text": "Follow the outline of a carved panel until it meets the edge of the next stone. The surface can suggest a textile hanging or a suspended lamp even though the material is hard and heavy. Photographs taken in light from the side show the relief particularly well. On a district map compare the location of the mosque with the wider extent of Gaur.",
+      "more": [
+        "The modern land port and the historic mosque share a place name. Save the actual monument on your map. A vehicle heading towards the border crossing may pass through the wider district without reaching the entrance you need. Stay on public routes and respect the controls around the frontier."
+      ]
+    },
+    {
+      "id": "visit-5",
+      "title": "A detail worth a second look",
+      "text": "A maker can exaggerate a feature that will eventually be seen high above the viewer. A hand that looks too large in a close photograph may read perfectly from below. Consider the effect of a dark background and the direction of light before deciding what catches the eye. A detail in deep shadow at one hour can dominate a picture made at another. On delicate surfaces use the light already available and keep hands and equipment away from the work.",
+      "more": [
+        "For Choto Sona Mosque, a useful starting point is the outline that remains visible at a distance. Look for a small change of texture, gesture or colour. Compare the needs of a craftsperson working at arm’s length with those of someone seeing the finished work from across a room or street. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "What to expect outdoors in Sona Masjid (Shibganj)",
+      "text": "If an evening walk matters to you, compare October with January. At the latitude of Sona Masjid (Shibganj), the two offer roughly 11.4 and 10.6 hours of light a day. Mean temperatures are 25.6°C and 16.3°C respectively. January has about 110 mm less precipitation over the month.",
+      "more": [
+        "At the warm end of the calendar, May (32.1°C, about 140 mm of precipitation) presents a different packing problem from January (16.3°C, about 7 mm of precipitation). On a hot day, leave the exposed part of the visit to Choto Sona Mosque for early morning. A hotel within easy reach of a midday rest can make a second outing near Darasbari Mosque much more comfortable. For a long day outdoors compare that with the 10.6 hours of light around the middle of January.",
+        "July averages about 282 mm near Sona Masjid (Shibganj), against 3 mm in December. In the wetter period, keep a gap before any timed appointment near Choto Sona Mosque. An unexpected shower matters more on a tight connection than it does on a walk you can shorten.",
+        "For Sona Masjid (Shibganj) the comparison uses NASA POWER data averaged over January 2001 to December 2025. The totals use the daily precipitation rate multiplied by days in a typical year’s month. The daylight estimate is for midmonth over an unobstructed horizon. Check a local forecast shortly before travelling."
+      ]
     }
   ],
   "editorialLinks": [
@@ -108,6 +134,16 @@
       "section": "walk",
       "label": "Explore the history of Rajshahi",
       "url": "/hotels/asia/bd/Rajshahi.html"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Map search for Choto Sona Mosque",
+      "url": "https://www.google.com/maps/search/?api=1&query=Choto%20Sona%20Mosque%2C%20Sona%20Masjid%20%28Shibganj%29"
+    },
+    {
+      "section": "chapter-6",
+      "label": "NASA POWER data for Sona Masjid (Shibganj)",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=88.143&latitude=24.814&format=JSON"
     }
   ],
   "sources": [

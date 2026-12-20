@@ -36,7 +36,20 @@
     {
       "id": "extended-4",
       "title": "Use the Main to put the centre and skyline together",
-      "text": "Choose an available public bridge where there is room to view the river and the streets on both banks. Looking from beside the water makes it easier to see how the older centre and modern skyline share the same geography. Decide whether your return will follow the south bank or cross back towards the Römerberg. A shorter circuit works as a first or last part of the day even if an exhibition has taken up the main block of time. Use current route information if the trip involves a particular bridge or approach from the station. Give the banks a meaningful place in the itinerary independent of a quick view on the way elsewhere."
+      "text": "Choose an available public bridge where there is room to view the river and the streets on both banks. Looking from beside the water makes it easier to see how the older centre and modern skyline share the same geography. Decide whether your return will follow the south bank or cross back towards the Römerberg. A shorter circuit works as a first or last part of the day even if an exhibition has taken up the main block of time. Use current route information if the trip involves a particular bridge or approach from the station. Give the banks a meaningful place in the itinerary independent of a quick view on the way elsewhere.",
+      "photo": {
+        "author": "Dr. Thomas Liptak",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-frankfurt.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main%2C_Central_business_district_%282024%29.jpg",
+        "w": 960,
+        "h": 540,
+        "commonsCopy": true,
+        "caption": "Central business district · Frankfurt",
+        "alt": "Central business district · Frankfurt",
+        "context": false
+      }
     },
     {
       "id": "extended-5",

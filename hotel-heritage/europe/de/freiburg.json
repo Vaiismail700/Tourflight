@@ -47,7 +47,20 @@
     {
       "id": "featured-4",
       "title": "See how the gates frame the city",
-      "text": "Martinstor and Schwabentor help orient a short walk between the central streets and their surroundings. Use a point where you can see the gate along with the route passing through it. This shows why a gate works as a threshold and how the streets and buildings continued around it in later periods. Take a different approach to the second gate so you can compare the way each becomes visible. A gate photographed on its own can look like an isolated monument. In the street, it gives you evidence for how a historical centre marked movement between inside and outside."
+      "text": "Martinstor and Schwabentor help orient a short walk between the central streets and their surroundings. Use a point where you can see the gate along with the route passing through it. This shows why a gate works as a threshold and how the streets and buildings continued around it in later periods. Take a different approach to the second gate so you can compare the way each becomes visible. A gate photographed on its own can look like an isolated monument. In the street, it gives you evidence for how a historical centre marked movement between inside and outside.",
+      "photo": {
+        "author": "C. M.",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-freiburg.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau_M%C3%BCnster.jpg",
+        "w": 960,
+        "h": 837,
+        "commonsCopy": true,
+        "caption": "Cathedral rising above the roofs · Freiburg",
+        "alt": "Cathedral rising above the roofs · Freiburg",
+        "context": false
+      }
     },
     {
       "id": "featured-5",

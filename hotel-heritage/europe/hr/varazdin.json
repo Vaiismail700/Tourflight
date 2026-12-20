@@ -31,7 +31,20 @@
     {
       "id": "extended-2",
       "title": "Read the market and palace façades together",
-      "text": "Start from King Tomislav Square and look towards the town hall and the routes that converge around it. Varaždin was for a period a seat of Croatian administration, and its civic and aristocratic buildings give a record of that importance within a small space. Follow a route past a palace or public institution and pay attention to how its entrance is announced from the street. The distance between an official purpose and ordinary commercial activity is often no more than the width of a lane or square.\n\nThe fire of 1776 is a reminder that the centre contains different phases of building and rebuilding. Use a municipal or museum source to establish the dates of features where they matter. A short architectural walk is rich enough if it includes time with two or three documented buildings and room to see how their frontages affect present-day movement."
+      "text": "Start from King Tomislav Square and look towards the town hall and the routes that converge around it. Varaždin was for a period a seat of Croatian administration, and its civic and aristocratic buildings give a record of that importance within a small space. Follow a route past a palace or public institution and pay attention to how its entrance is announced from the street. The distance between an official purpose and ordinary commercial activity is often no more than the width of a lane or square.\n\nThe fire of 1776 is a reminder that the centre contains different phases of building and rebuilding. Use a municipal or museum source to establish the dates of features where they matter. A short architectural walk is rich enough if it includes time with two or three documented buildings and room to see how their frontages affect present-day movement.",
+      "photo": {
+        "author": "Krzysztof Golik",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-varazdin.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Cathedral_of_Varazdin_%282%29.jpg",
+        "w": 960,
+        "h": 1035,
+        "commonsCopy": true,
+        "caption": "Cathedral · Varaždin",
+        "alt": "Cathedral · Varaždin",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

@@ -66,6 +66,40 @@
         "caption": "Plaza de Armas in Cusco",
         "context": true
       }
+    },
+    {
+      "id": "visit-3",
+      "title": "A closer look at Qorikancha",
+      "text": "Choose a short run of masonry and follow a joint around the corner of a block. A fitted stone may meet several neighbours at different angles. Compare the work with the later building above the Inca walls at Qorikancha. Give yourself time to adjust to the elevation before planning a steep climb beyond the centre.",
+      "more": [
+        "Cusco and Cuzco appear in different publications. Qorikancha is also written Coricancha. Save the local label on your map and compare the entrance to the Santo Domingo complex with the location of the archaeological remains before arranging a meeting."
+      ]
+    },
+    {
+      "id": "visit-4",
+      "title": "A detail worth a second look",
+      "text": "A maker can exaggerate a feature that will eventually be seen high above the viewer. A hand that looks too large in a close photograph may read perfectly from below. Consider the effect of a dark background and the direction of light before deciding what catches the eye. A detail in deep shadow at one hour can dominate a picture made at another. On delicate surfaces use the light already available and keep hands and equipment away from the work.",
+      "more": [
+        "For Qorikancha, a useful starting point is the outline that remains visible at a distance. Look for a small change of texture, gesture or colour. Compare the needs of a craftsperson working at arm’s length with those of someone seeing the finished work from across a room or street. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-5",
+      "title": "What to expect outdoors in Cusco",
+      "text": "If an evening walk matters to you, compare August with May. At the latitude of Cusco, the two offer roughly 11.6 and 11.4 hours of light a day. Mean temperatures are 7.9°C and 7.9°C respectively. The monthly precipitation estimates are close enough that the short-range forecast would sway my choice.",
+      "more": [
+        "At the warm end of the calendar, November (9.1°C, about 72 mm of precipitation) presents a different packing problem from July (7.2°C, about 11 mm of precipitation). The monthly mean includes cool nights. On a sunny afternoon at Qorikancha, the temperature on exposed paving can feel quite different from a shaded street. Carry a layer that will work for the return from Hatun Rumiyoc. For a long day outdoors compare that with the 11.3 hours of light around the middle of July.",
+        "December averages about 137 mm near Cusco, against 4 mm in June. In the wetter period, keep a gap before any timed appointment near Qorikancha. An unexpected shower matters more on a tight connection than it does on a walk you can shorten.",
+        "For Cusco the comparison uses NASA POWER data averaged over January 2001 to December 2025. The totals use the daily precipitation rate multiplied by days in a typical year’s month. The daylight estimate is for midmonth over an unobstructed horizon. Check a local forecast shortly before travelling."
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "How much time to set aside",
+      "text": "If you have a morning in Cusco, set aside 65 minutes for Qorikancha. Spend the first 20 finding a public viewpoint and identifying the outline that remains visible at a distance. The remaining 45 minutes are for the part you came to see. When admission involves a tour or a service is in progress, adapt the plan to the host’s arrangements.",
+      "more": [
+        "With three hours available, a further 30 minutes at Hatun Rumiyoc would leave 85 minutes for the entire journey between stops, a break and any waiting. Check those costs in time before booking a second entrance. If the margin disappears, keep Qorikancha and leave the comparison for a separate visit."
+      ]
     }
   ],
   "editorialLinks": [
@@ -93,6 +127,16 @@
       "section": "chapter-2",
       "label": "UNESCO · Cusco conservation after the 1950 earthquake",
       "url": "https://whc.unesco.org/archive/2013/whc13-37com-8e-en.pdf#page=210"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Map search for Qorikancha",
+      "url": "https://www.google.com/maps/search/?api=1&query=Qorikancha%2C%20Cusco"
+    },
+    {
+      "section": "chapter-5",
+      "label": "NASA POWER data for Cusco",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-71.979&latitude=-13.517&format=JSON"
     }
   ],
   "sources": [

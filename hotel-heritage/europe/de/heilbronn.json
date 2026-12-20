@@ -52,7 +52,20 @@
     {
       "id": "extended-2",
       "title": "Give Kilianskirche and the market time together",
-      "text": "The architecture of Kilianskirche deserves a view from more than one position. Look up at its tower and then compare that vertical form with the public structures and commercial frontages around the market. The city archive's material links the church to building phases and the longer story of the town. Check interior access and worship times separately. A walk from the church towards a nearby street helps identify the scale of the district before you turn back. Allow time to see places where reconstruction and later building have changed the texture of the centre. Do not read the date of every structure from the position of the old town alone; the evidence can differ from street to street."
+      "text": "The architecture of Kilianskirche deserves a view from more than one position. Look up at its tower and then compare that vertical form with the public structures and commercial frontages around the market. The city archive's material links the church to building phases and the longer story of the town. Check interior access and worship times separately. A walk from the church towards a nearby street helps identify the scale of the district before you turn back. Allow time to see places where reconstruction and later building have changed the texture of the centre. Do not read the date of every structure from the position of the old town alone; the evidence can differ from street to street.",
+      "photo": {
+        "author": "Joachim Köhler",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "views-heilbronn.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:DeutschHof_HN.JPG",
+        "w": 960,
+        "h": 720,
+        "commonsCopy": true,
+        "caption": "Deutschhof · Heilbronn",
+        "alt": "Deutschhof · Heilbronn",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

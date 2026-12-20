@@ -81,6 +81,32 @@
         "caption": "The area outside Osaka Station after the air raid",
         "alt": "The area outside Osaka Station after the air raid"
       }
+    },
+    {
+      "id": "visit-4",
+      "title": "A closer look at Nakanoshima Osaka",
+      "text": "Rice arriving from distant domains had to be stored, valued and sold. It could also stand behind a paper claim changing hands elsewhere. Looking across the channels around Nakanoshima, imagine the physical size of a shipment beside the small piece of paper that could represent it. The city’s commercial power depended on trust and information as well as convenient waterways.",
+      "more": [
+        "Dōjima is the useful place name to keep beside Nakanoshima when reading about the rice exchange. A short crossing today joins places that once had distinct roles in recording commercial transactions and handling supplies."
+      ]
+    },
+    {
+      "id": "visit-5",
+      "title": "The cost of changing hands",
+      "text": "A boat can carry the equivalent of many cartloads, yet the advantage vanishes for a while at the point of unloading. A landing needs a level surface, somewhere to hold goods out of the weather and a way to settle who received them. Examine a historic image for small craft beside larger vessels. Shallow boats could complete the journey when depth, tides or a crowded bank kept a ship from drawing alongside. Their crews knew routes that changed with the water.",
+      "more": [
+        "For Nakanoshima Osaka, a useful starting point is the point where water meets a working bank. Look for a ramp, a mooring or an opening for storage. Compare the needs of a carrier with a heavy load with those of a buyer checking a delivery. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "What to expect outdoors in Osaka",
+      "text": "If an evening walk matters to you, compare May with October. At the latitude of Osaka, the two offer roughly 13.8 and 11.1 hours of light a day. Mean temperatures are 17.1°C and 16.3°C respectively. May has about 33 mm less precipitation over the month.",
+      "more": [
+        "At the warm end of the calendar, August (25.9°C, about 178 mm of precipitation) presents a different packing problem from January (2.6°C, about 66 mm of precipitation). On a hot day, leave the exposed part of the visit to Nakanoshima Osaka for early morning. A hotel within easy reach of a midday rest can make a second outing near Osaka Museum of History much more comfortable. With only about 9.9 hours of light around mid-January, take the outdoor views first and check the return path for ice after a freeze.",
+        "September averages about 225 mm near Osaka, against 66 mm in January. In the wetter period, keep a gap before any timed appointment near Nakanoshima Osaka. An unexpected shower matters more on a tight connection than it does on a walk you can shorten.",
+        "For Osaka the comparison uses NASA POWER data averaged over January 2001 to December 2025. The totals use the daily precipitation rate multiplied by days in a typical year’s month. The daylight estimate is for midmonth over an unobstructed horizon. Check a local forecast shortly before travelling."
+      ]
     }
   ],
   "editorialLinks": [
@@ -108,6 +134,16 @@
       "section": "walk",
       "label": "Read about Japan’s capital, Tokyo",
       "url": "/hotels/asia/jp/Tokyo.html"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Map search for Nakanoshima Osaka",
+      "url": "https://www.google.com/maps/search/?api=1&query=Nakanoshima%20Osaka%2C%20Osaka"
+    },
+    {
+      "section": "chapter-6",
+      "label": "NASA POWER data for Osaka",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=135.502&latitude=34.694&format=JSON"
     }
   ],
   "sources": [

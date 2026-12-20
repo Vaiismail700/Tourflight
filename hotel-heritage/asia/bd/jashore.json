@@ -83,6 +83,32 @@
         "caption": "Rail Road in Jashore",
         "context": true
       }
+    },
+    {
+      "id": "visit-4",
+      "title": "A closer look at Jashore railway station",
+      "text": "A journey to the childhood landscape of Michael Madhusudan Dutt makes an interesting contrast with the railway town. Locate the Kapotaksha on a map before reading his sonnet addressed to the river. The emotional distance of someone remembering a river from abroad can be much greater than the measured distance between two points in the district.",
+      "more": [
+        "Search for Jessore as well as Jashore on historical maps. The change in English spelling can hide useful records in a catalogue, particularly material on the older district and its road and rail connections."
+      ]
+    },
+    {
+      "id": "visit-5",
+      "title": "Who needed the words?",
+      "text": "Try to identify what someone was supposed to do after reading. A grant might establish a boundary, a letter call for a reply, a printed page lead a class through a lesson. A useful exercise is to cover the modern description on a reproduction and look first at the organisation of the page. Large initials, lists and blank spaces suggest where a reader was expected to pause. A later annotation may record a disagreement that a clean modern transcription quietly loses.",
+      "more": [
+        "For Jashore railway station, a useful starting point is the place where a text names its audience. Look for a correction, a margin or a change in lettering. Compare the needs of a reader searching for a particular name with those of a clerk making a second copy. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "What to expect outdoors in Jashore",
+      "text": "For a trip built around Jashore railway station, two months worth comparing near Jashore are April (31°C, about 77 mm of precipitation) and January (17.7°C, about 9 mm of precipitation). The longer day in April gives about 114 extra minutes of light. January has about 68 mm less precipitation over the month.",
+      "more": [
+        "The warmest monthly mean in this part of Jashore is 31°C in April. The coolest is 17.7°C in January. For a long day outdoors compare that with the 10.7 hours of light around the middle of January. On a hot day, leave the exposed part of the visit to Jashore railway station for early morning. A hotel within easy reach of a midday rest can make a second outing near Sagardari much more comfortable.",
+        "For a route including Sagardari, the largest contrast in wet weather is between July and January. The estimates are 374 and 9 mm respectively. A monthly total gives no count of rainy days. It can include a few heavy storms or many short showers.",
+        "These figures use NASA POWER regional averages for 2001–2025 around Jashore. Temperatures include nights. Monthly precipitation is estimated from the daily mean. Day length uses the latitude and a level horizon around the fifteenth of the month. Buildings and hills can cut the light short."
+      ]
     }
   ],
   "editorialLinks": [
@@ -110,6 +136,16 @@
       "section": "walk",
       "label": "Explore the history of Benapole",
       "url": "/hotels/asia/bd/Benapole.html"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Map search for Jashore railway station",
+      "url": "https://www.google.com/maps/search/?api=1&query=Jashore%20railway%20station%2C%20Jashore"
+    },
+    {
+      "section": "chapter-6",
+      "label": "NASA POWER data for Jashore",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=89.209&latitude=23.167&format=JSON"
     }
   ],
   "sources": [

@@ -36,7 +36,20 @@
     {
       "id": "extended-2",
       "title": "Use the bridge as a cross-section of the town",
-      "text": "Take a little time on the Alte Mainbrücke to compare the river and the two sides of the city. The view toward Marienberg gives the fortified hill a clear position, while the reverse view brings attention to the lower streets and church towers. See how the line of the river changes depending on where you are crossing. A bridge at the busiest hour offers a different experience from a walk earlier in the morning. If stopping to look or take a photo, leave a clear path. Once on the other side, orient yourself for the climb or choose a lower stretch of the river route where there is another way to see back towards the bridge."
+      "text": "Take a little time on the Alte Mainbrücke to compare the river and the two sides of the city. The view toward Marienberg gives the fortified hill a clear position, while the reverse view brings attention to the lower streets and church towers. See how the line of the river changes depending on where you are crossing. A bridge at the busiest hour offers a different experience from a walk earlier in the morning. If stopping to look or take a photo, leave a clear path. Once on the other side, orient yourself for the climb or choose a lower stretch of the river route where there is another way to see back towards the bridge.",
+      "photo": {
+        "author": "DXR",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "views-wurzburg.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Friedensbr%C3%BCcke%2C_W%C3%BCrzburg_as_seen_from_Br%C3%BCcke_der_Deutschen_Einheit_20130514_1.jpg",
+        "w": 960,
+        "h": 600,
+        "commonsCopy": true,
+        "caption": "Friedensbrücke and river · Würzburg",
+        "alt": "Friedensbrücke and river · Würzburg",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

@@ -36,7 +36,20 @@
     {
       "id": "extended-4",
       "title": "Use ZKM for art that has practical and technical settings",
-      "text": "The ZKM Center for Art and Media gives Karlsruhe a site for seeing how media and technology affect artistic work. Check the actual exhibitions and facilities open on your date and decide whether you are interested in a particular interactive or historic exhibit. In a collection involving time and sound or moving images, allow enough time to encounter a work in full. Look at what belongs to the material and technical conditions of a project and what is being communicated through it. A well chosen visit offers a different line through the city than a palace and square route."
+      "text": "The ZKM Center for Art and Media gives Karlsruhe a site for seeing how media and technology affect artistic work. Check the actual exhibitions and facilities open on your date and decide whether you are interested in a particular interactive or historic exhibit. In a collection involving time and sound or moving images, allow enough time to encounter a work in full. Look at what belongs to the material and technical conditions of a project and what is being communicated through it. A well chosen visit offers a different line through the city than a palace and square route.",
+      "photo": {
+        "author": "Carsten Steger",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-karlsruhe.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Karlsruhe_Schlossgarten_%28view_from_the_south%29.jpg",
+        "w": 960,
+        "h": 658,
+        "commonsCopy": true,
+        "caption": "Palace and grounds · Karlsruhe",
+        "alt": "Palace and grounds · Karlsruhe",
+        "context": false
+      }
     },
     {
       "id": "extended-5",

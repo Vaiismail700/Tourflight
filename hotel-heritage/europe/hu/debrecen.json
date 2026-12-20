@@ -31,7 +31,20 @@
     {
       "id": "extended-2",
       "title": "Tie the church to worship and public memory",
-      "text": "The Reformed Great Church is an important religious building and is associated with the declaration of Hungarian independence in 1849. Use the church's current visitor information to learn which places can be seen around services, events or restoration. If an interior is open, take time to see the size of the room in relation to sightlines and the movement of people during worship or a public occasion. The architecture has purposes beyond its association with one political event.\n\nCheck access to any tower independently and give the public frontage its own time. A higher view can reveal the organization of the central streets if conditions suit the climb. Otherwise a short exterior route and a documented account give another way to understand the building in relation to the town. A return to Kossuth Square can make a useful point between the Great Church and an exhibit about a separate institution."
+      "text": "The Reformed Great Church is an important religious building and is associated with the declaration of Hungarian independence in 1849. Use the church's current visitor information to learn which places can be seen around services, events or restoration. If an interior is open, take time to see the size of the room in relation to sightlines and the movement of people during worship or a public occasion. The architecture has purposes beyond its association with one political event.\n\nCheck access to any tower independently and give the public frontage its own time. A higher view can reveal the organization of the central streets if conditions suit the climb. Otherwise a short exterior route and a documented account give another way to understand the building in relation to the town. A return to Kossuth Square can make a useful point between the Great Church and an exhibit about a separate institution.",
+      "photo": {
+        "author": "Björn Láczay",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "file": "views-debrecen.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Universit%C3%A4t_Debrecen_Nr._3.jpg",
+        "w": 960,
+        "h": 720,
+        "commonsCopy": true,
+        "caption": "University main building · Debrecen",
+        "alt": "University main building · Debrecen",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

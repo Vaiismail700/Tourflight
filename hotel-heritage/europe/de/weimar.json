@@ -40,7 +40,20 @@
     {
       "id": "extended-2",
       "title": "Make a decision about the two writers' houses",
-      "text": "Goethe's house and Schiller's house support different stories of domestic life, work and the formation of literary memory. Check whether the planned visit includes the historic rooms, a collection or a separate exhibition. A room where somebody worked prompts practical questions about writing and visitors that differ from questions about a published text. Ask which objects are documented and how a period room is presented. Try a short walk between the houses after giving one exhibit enough time to absorb. This can also fit an itinerary for people who have read one of the writers and would prefer to save the other house for a separate day."
+      "text": "Goethe's house and Schiller's house support different stories of domestic life, work and the formation of literary memory. Check whether the planned visit includes the historic rooms, a collection or a separate exhibition. A room where somebody worked prompts practical questions about writing and visitors that differ from questions about a published text. Ask which objects are documented and how a period room is presented. Try a short walk between the houses after giving one exhibit enough time to absorb. This can also fit an itinerary for people who have read one of the writers and would prefer to save the other house for a separate day.",
+      "photo": {
+        "author": "Thuringius",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "file": "views-weimar.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Weimar_stadtschloss_front_2025.jpg",
+        "w": 960,
+        "h": 640,
+        "commonsCopy": true,
+        "caption": "Town palace · Weimar",
+        "alt": "Town palace · Weimar",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

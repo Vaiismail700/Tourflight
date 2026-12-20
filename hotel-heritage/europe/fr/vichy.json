@@ -36,7 +36,20 @@
     {
       "id": "extended-2",
       "title": "Give the Hall des Sources and Parc des Sources distinct observations",
-      "text": "Look at the Hall des Sources in relation to the park and the places where visitors could spend time before or after an appointment. Check current public access and where a specific visit begins. A route through a public area may have different current arrangements from one intended for booked guests. Give particular features a documented date if you want to separate original construction, later adaptation and what you can use now.\n\nLook at how sheltered movement relates to the open park paths. Hotels and bathing facilities relied on connections between rooms, gardens and streets that served several kinds of daily routine. On a quieter walk through the precinct, notice where boundaries separate places for an appointment from those for sitting or passing through. A park and architectural route provides a complete outing on its own even when you have no interest in booking a spa treatment."
+      "text": "Look at the Hall des Sources in relation to the park and the places where visitors could spend time before or after an appointment. Check current public access and where a specific visit begins. A route through a public area may have different current arrangements from one intended for booked guests. Give particular features a documented date if you want to separate original construction, later adaptation and what you can use now.\n\nLook at how sheltered movement relates to the open park paths. Hotels and bathing facilities relied on connections between rooms, gardens and streets that served several kinds of daily routine. On a quieter walk through the precinct, notice where boundaries separate places for an appointment from those for sitting or passing through. A park and architectural route provides a complete outing on its own even when you have no interest in booking a spa treatment.",
+      "photo": {
+        "author": "Tabl-trai",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-vichy.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Palais_des_congr%C3%A8s_et_op%C3%A9ra_de_Vichy_depuis_l%27all%C3%A9e_centrale_du_parc_des_Sources_%28%C3%A0_la_limite_nord_de_l%27espace_des_fontaines%29_2025-06-21.JPG",
+        "w": 960,
+        "h": 640,
+        "commonsCopy": true,
+        "caption": "Opera and congress centre · Vichy",
+        "alt": "Opera and congress centre · Vichy",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

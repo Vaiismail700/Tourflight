@@ -104,6 +104,24 @@
         "caption": "The front of Tajhat Palace, Rangpur",
         "context": true
       }
+    },
+    {
+      "id": "visit-5",
+      "title": "A closer look at Carmichael College Rangpur",
+      "text": "Study the distance between a classroom and the next sheltered space at Carmichael College from publicly accessible ground. A large educational campus brought together students from different parts of the region. At the palace the order of rooms reflected a very different set of relationships. Both institutions used conspicuous architecture, but the people expected to walk through their doors differed.",
+      "more": [
+        "The place name Tajhat appears on both local directions and museum material. A photograph of the palace does not establish that a particular collection is open. Ask about the galleries separately if the history of the district is your main interest."
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "What to expect outdoors in Rangpur",
+      "text": "For a trip built around Carmichael College Rangpur, two months worth comparing near Rangpur are March (26.1°C, about 31 mm of precipitation) and December (17.8°C, about 3 mm of precipitation). The longer day in March gives about 84 extra minutes of light. December has about 28 mm less precipitation over the month.",
+      "more": [
+        "The warmest monthly mean in this part of Rangpur is 30.3°C in May. The coolest is 16.6°C in January. For a long day outdoors compare that with the 10.6 hours of light around the middle of January. On a hot day, leave the exposed part of the visit to Carmichael College Rangpur for early morning. A hotel within easy reach of a midday rest can make a second outing near Tajhat Palace much more comfortable.",
+        "For a route including Tajhat Palace, the largest contrast in wet weather is between July and December. The estimates are 388 and 3 mm respectively. A monthly total gives no count of rainy days. It can include a few heavy storms or many short showers.",
+        "These figures use NASA POWER regional averages for 2001–2025 around Rangpur. Temperatures include nights. Monthly precipitation is estimated from the daily mean. Day length uses the latitude and a level horizon around the fifteenth of the month. Buildings and hills can cut the light short."
+      ]
     }
   ],
   "editorialLinks": [
@@ -136,6 +154,16 @@
       "section": "walk",
       "label": "Explore the history of Dinajpur",
       "url": "/hotels/asia/bd/Dinajpur.html"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Map search for Carmichael College Rangpur",
+      "url": "https://www.google.com/maps/search/?api=1&query=Carmichael%20College%20Rangpur%2C%20Rangpur"
+    },
+    {
+      "section": "chapter-6",
+      "label": "NASA POWER data for Rangpur",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=89.247&latitude=25.749&format=JSON"
     }
   ],
   "sources": [

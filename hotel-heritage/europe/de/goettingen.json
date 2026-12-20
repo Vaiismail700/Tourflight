@@ -36,7 +36,20 @@
     {
       "id": "featured-4",
       "title": "Find a particular university address",
-      "text": "The Georg-August University has buildings in more than one part of Göttingen. Select a collection, programme or particular building before setting out. If you are visiting for an event, let the address on the invitation guide your route, even if a different university building looks closer to your hotel. For a visitor interested in academic history, the city-centre spaces make a useful beginning because you can connect them with a walk through the older town. The date 1737 gives an early point of reference for the university, although the buildings and institutions you visit have their own separate timelines."
+      "text": "The Georg-August University has buildings in more than one part of Göttingen. Select a collection, programme or particular building before setting out. If you are visiting for an event, let the address on the invitation guide your route, even if a different university building looks closer to your hotel. For a visitor interested in academic history, the city-centre spaces make a useful beginning because you can connect them with a walk through the older town. The date 1737 gives an early point of reference for the university, although the buildings and institutions you visit have their own separate timelines.",
+      "photo": {
+        "author": "Daniel Schwen",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "views-gottingen.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Goettingen_Marktplatz_Oct06_Antilived.jpg",
+        "w": 960,
+        "h": 531,
+        "commonsCopy": true,
+        "caption": "Market street · Göttingen",
+        "alt": "Market street · Göttingen",
+        "context": false
+      }
     },
     {
       "id": "featured-5",

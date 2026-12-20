@@ -81,6 +81,32 @@
         "caption": "Damage in the 1906 Valparaíso earthquake",
         "alt": "Damage in the 1906 Valparaíso earthquake"
       }
+    },
+    {
+      "id": "visit-4",
+      "title": "A closer look at Ascensor El Peral",
+      "text": "A steep staircase and a mechanical lift can connect nearly the same points while serving very different journeys. Imagine making the climb with groceries after a shift at the port. On the upper street the view suddenly opens beyond the warehouses to the sea. Confirm the lift is operating before depending on it for the return.",
+      "more": [
+        "The word ascensor in a local address may identify a particular line as well as a way uphill. Save the names of the lower and upper stations. Ask about an alternative road route if a member of the group cannot use stairs."
+      ]
+    },
+    {
+      "id": "visit-5",
+      "title": "Follow the bottleneck",
+      "text": "Try working backwards from a finished product or a completed journey. Identify the last task that had to be finished before delivery. What happened if the person or machine responsible was unavailable for an hour? A store of partly completed work can sometimes keep a line moving through an interruption. In other circumstances the whole operation stops. The room allowed for waiting and the distance between successive operations help explain why a seemingly simple change in equipment could alter an entire workplace.",
+      "more": [
+        "For Ascensor El Peral, a useful starting point is the narrowest point in the production sequence. Look for a space where goods or people could wait. Compare the needs of a worker handling raw material with those of the person responsible for dispatch. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "What to expect outdoors in Valparaiso",
+      "text": "If an evening walk matters to you, compare January with April. At the latitude of Valparaiso, the two offer roughly 13.9 and 11.1 hours of light a day. Mean temperatures are 17.1°C and 15°C respectively. January has about 7 mm less precipitation over the month.",
+      "more": [
+        "At the warm end of the calendar, February (17.4°C, about 1 mm of precipitation) presents a different packing problem from July (11.8°C, about 47 mm of precipitation). The monthly mean includes cool nights. On a sunny afternoon at Ascensor El Peral, the temperature on exposed paving can feel quite different from a shaded street. Carry a layer that will work for the return from Plaza Sotomayor. For a long day outdoors compare that with the 10 hours of light around the middle of July.",
+        "June averages about 55 mm near Valparaiso, against 1 mm in February. In the wetter period, keep a gap before any timed appointment near Ascensor El Peral. An unexpected shower matters more on a tight connection than it does on a walk you can shorten.",
+        "For Valparaiso the comparison uses NASA POWER data averaged over January 2001 to December 2025. The totals use the daily precipitation rate multiplied by days in a typical year’s month. The daylight estimate is for midmonth over an unobstructed horizon. Check a local forecast shortly before travelling."
+      ]
     }
   ],
   "editorialLinks": [
@@ -108,6 +134,16 @@
       "section": "walk",
       "label": "Read about another port city in Buenos Aires",
       "url": "/hotels/south-america/ar/Buenos%20Aires.html"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Map search for Ascensor El Peral",
+      "url": "https://www.google.com/maps/search/?api=1&query=Ascensor%20El%20Peral%2C%20Valparaiso"
+    },
+    {
+      "section": "chapter-6",
+      "label": "NASA POWER data for Valparaiso",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-71.62&latitude=-33.046&format=JSON"
     }
   ],
   "sources": [

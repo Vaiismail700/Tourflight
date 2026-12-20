@@ -103,6 +103,22 @@
         "caption": "Maijdee in Noakhali",
         "context": true
       }
+    },
+    {
+      "id": "visit-5",
+      "title": "A closer look at Maijdee Court",
+      "text": "An administrative office can move inland with its records. A family may have much less chance to carry the physical evidence of its old address. Ask how the former town survives in a place name or a story about an older relative. Bring a district map from before the river erosion alongside a modern one to make the absence of a familiar street intelligible.",
+      "more": []
+    },
+    {
+      "id": "visit-6",
+      "title": "What to expect outdoors in Noakhali (Maijdee)",
+      "text": "For a trip built around Maijdee Court, two months worth comparing near Noakhali (Maijdee) are March (25.8°C, about 51 mm of precipitation) and December (18.4°C, about 19 mm of precipitation). The longer day in March gives about 78 extra minutes of light. December has about 32 mm less precipitation over the month.",
+      "more": [
+        "The warmest monthly mean in this part of Noakhali (Maijdee) is 28.8°C in May. The coolest is 16.9°C in January. For a long day outdoors compare that with the 10.8 hours of light around the middle of January. On a hot day, leave the exposed part of the visit to Maijdee Court for early morning. A hotel within easy reach of a midday rest can make a second outing near Gandhi Ashram Jayag much more comfortable.",
+        "For a route including Gandhi Ashram Jayag, the largest contrast in wet weather is between July and January. The estimates are 637 and 11 mm respectively. A monthly total gives no count of rainy days. It can include a few heavy storms or many short showers.",
+        "These figures use NASA POWER regional averages for 2001–2025 around Noakhali (Maijdee). Temperatures include nights. Monthly precipitation is estimated from the daily mean. Day length uses the latitude and a level horizon around the fifteenth of the month. Buildings and hills can cut the light short."
+      ]
     }
   ],
   "editorialLinks": [
@@ -135,6 +151,16 @@
       "section": "walk",
       "label": "Explore the history of Feni",
       "url": "/hotels/asia/bd/Feni.html"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Map search for Maijdee Court",
+      "url": "https://www.google.com/maps/search/?api=1&query=Maijdee%20Court%2C%20Noakhali%20%28Maijdee%29"
+    },
+    {
+      "section": "chapter-6",
+      "label": "NASA POWER data for Noakhali (Maijdee)",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=91.1&latitude=22.833&format=JSON"
     }
   ],
   "sources": [

@@ -64,6 +64,40 @@
         "alt": "The Registan square in Samarkand",
         "caption": "The Registan square in Samarkand"
       }
+    },
+    {
+      "id": "visit-3",
+      "title": "A closer look at Registan Samarkand",
+      "text": "The three great façades facing the square did not rise together. Look for a change in the handling of animals, lettering and geometric borders as you turn from one to another. Then study a reproduction of the much earlier painted ambassadors at Afrasiab. The idea of a city receiving visitors from distant courts predates the skyline for which Samarkand is famous.",
+      "more": [
+        "The museum at Afrasiab and the observatory associated with Ulugh Beg offer different ways of reconstructing the past. In one case the surviving evidence includes an image of people. In the other it includes part of an instrument used to measure the heavens."
+      ]
+    },
+    {
+      "id": "visit-4",
+      "title": "A detail worth a second look",
+      "text": "A maker can exaggerate a feature that will eventually be seen high above the viewer. A hand that looks too large in a close photograph may read perfectly from below. Consider the effect of a dark background and the direction of light before deciding what catches the eye. A detail in deep shadow at one hour can dominate a picture made at another. On delicate surfaces use the light already available and keep hands and equipment away from the work.",
+      "more": [
+        "For Registan Samarkand, a useful starting point is the outline that remains visible at a distance. Look for a small change of texture, gesture or colour. Compare the needs of a craftsperson working at arm’s length with those of someone seeing the finished work from across a room or street. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-5",
+      "title": "What to expect outdoors in Samarkand",
+      "text": "If an evening walk matters to you, compare May with September. At the latitude of Samarkand, the two offer roughly 14.2 and 12.2 hours of light a day. Mean temperatures are 20.1°C and 21°C respectively. September has about 28 mm less precipitation over the month.",
+      "more": [
+        "At the warm end of the calendar, July (27.9°C, about 2 mm of precipitation) presents a different packing problem from January (0.9°C, about 35 mm of precipitation). On a hot day, leave the exposed part of the visit to Registan Samarkand for early morning. A hotel within easy reach of a midday rest can make a second outing near Afrasiab Museum much more comfortable. With only about 9.5 hours of light around mid-January, take the outdoor views first and check the return path for ice after a freeze.",
+        "March averages about 58 mm near Samarkand, against 1 mm in August. In the wetter period, keep a gap before any timed appointment near Registan Samarkand. An unexpected shower matters more on a tight connection than it does on a walk you can shorten.",
+        "For Samarkand the comparison uses NASA POWER data averaged over January 2001 to December 2025. The totals use the daily precipitation rate multiplied by days in a typical year’s month. The daylight estimate is for midmonth over an unobstructed horizon. Check a local forecast shortly before travelling."
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "How much time to set aside",
+      "text": "If you have a morning in Samarkand, set aside 65 minutes for Registan Samarkand. Spend the first 20 finding a public viewpoint and identifying the outline that remains visible at a distance. The remaining 45 minutes are for the part you came to see. When admission involves a tour or a service is in progress, adapt the plan to the host’s arrangements.",
+      "more": [
+        "With three hours available, a further 30 minutes at Afrasiab Museum would leave 85 minutes for the entire journey between stops, a break and any waiting. Check those costs in time before booking a second entrance. If the margin disappears, keep Registan Samarkand and leave the comparison for a separate visit."
+      ]
     }
   ],
   "editorialLinks": [
@@ -91,6 +125,16 @@
       "section": "chapter-2",
       "label": "Samarkand regional history · Imperial period and the railway",
       "url": "https://sam.uz/en/history"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Map search for Registan Samarkand",
+      "url": "https://www.google.com/maps/search/?api=1&query=Registan%20Samarkand%2C%20Samarkand"
+    },
+    {
+      "section": "chapter-5",
+      "label": "NASA POWER data for Samarkand",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=66.976&latitude=39.655&format=JSON"
     }
   ],
   "sources": [

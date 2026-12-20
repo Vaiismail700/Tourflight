@@ -47,7 +47,20 @@
     {
       "id": "extended-1",
       "title": "Use the hill to connect several parts of town",
-      "text": "Marburg's castle above the upper town gives a ready-made visual reference. Start at a lower point where you can see it and work your way into the upper streets. The change in level shapes the way markets, houses and institutional buildings connect. Check public lifts or bus routes if gradients or stairs affect your visit. A route that looks short on a map can involve several climbs. Once in the Oberstadt, identify where a route across the slope differs from a direct way up. Take the crossings at a pace that gives time to read the street fronts safely. Upper and lower town are best understood with a few back views once you have seen both."
+      "text": "Marburg's castle above the upper town gives a ready-made visual reference. Start at a lower point where you can see it and work your way into the upper streets. The change in level shapes the way markets, houses and institutional buildings connect. Check public lifts or bus routes if gradients or stairs affect your visit. A route that looks short on a map can involve several climbs. Once in the Oberstadt, identify where a route across the slope differs from a direct way up. Take the crossings at a pace that gives time to read the street fronts safely. Upper and lower town are best understood with a few back views once you have seen both.",
+      "photo": {
+        "author": "Ludwig Sebastian Micheler",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-marburg.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Town_hall_Marburg_and_market_place_fountain_in_fog-night_2016-01-25.JPG",
+        "w": 960,
+        "h": 720,
+        "commonsCopy": true,
+        "caption": "Town hall and market · Marburg",
+        "alt": "Town hall and market · Marburg",
+        "context": false
+      }
     },
     {
       "id": "extended-2",

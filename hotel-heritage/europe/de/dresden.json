@@ -40,7 +40,20 @@
     {
       "id": "extended-2",
       "title": "Give Neumarkt and the Frauenkirche time to tell two periods",
-      "text": "The church and the surrounding square help visitors think about the Baroque city and the choices made after its destruction. The reconstructed Frauenkirche incorporates a record of the earlier building and of decisions made decades later. Use the church's account of the reconstruction and look carefully at the masonry once you understand how material was treated. A view of Neumarkt provides the wider context of rebuilding around a prominent church. If a concert or visit is planned, check the current access and event times from the venue. Reserve an outdoor interval nearby. Taking in the wider street scene after studying the church makes it possible to compare a civic space and a building viewed from within."
+      "text": "The church and the surrounding square help visitors think about the Baroque city and the choices made after its destruction. The reconstructed Frauenkirche incorporates a record of the earlier building and of decisions made decades later. Use the church's account of the reconstruction and look carefully at the masonry once you understand how material was treated. A view of Neumarkt provides the wider context of rebuilding around a prominent church. If a concert or visit is planned, check the current access and event times from the venue. Reserve an outdoor interval nearby. Taking in the wider street scene after studying the church makes it possible to compare a civic space and a building viewed from within.",
+      "photo": {
+        "author": "Netopyr",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "views-dresden.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:100130_150006_Dresden_Frauenkirche_winter_blue_sky-2.jpg",
+        "w": 500,
+        "h": 741,
+        "commonsCopy": true,
+        "caption": "Frauenkirche · Dresden",
+        "alt": "Frauenkirche · Dresden",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

@@ -84,6 +84,45 @@
         "caption": "The old well at Kuakata",
         "context": true
       }
+    },
+    {
+      "id": "visit-4",
+      "title": "A closer look at Kuakata beach",
+      "text": "At the edge of a seemingly endless supply of water, finding a reliable drink was a problem of settlement. The story of digging wells gives the seafront a second meaning. Look inland for the places where families would have needed a dependable freshwater supply. Treat community accounts of the name as local history and bring questions about particular wells to a knowledgeable local host.",
+      "more": [
+        "The observation that the sea is visible towards both ends of the day depends on season, horizon and cloud. Check the direction of sunrise for the date and use a recognised public access point. Never plan the return around an exposed strip of sand at low tide."
+      ],
+      "photo": {
+        "author": "ArifHossainFC",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-kuakata.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kuakata_SeaBeach.jpg",
+        "w": 960,
+        "h": 720,
+        "commonsCopy": true,
+        "caption": "Sea beach · Kuakata",
+        "alt": "Sea beach · Kuakata",
+        "context": false
+      }
+    },
+    {
+      "id": "visit-5",
+      "title": "Where the water goes next",
+      "text": "Follow the difference between storing water and keeping it moving. A still basin allows suspended material to settle. A narrow passage can accelerate the flow and wear away its edges. Wherever a channel changes direction somebody may have had to remove debris, sometimes after every storm. The least decorative features, especially a plain opening wide enough to give access for cleaning, can explain how a system kept working once its original builders had gone.",
+      "more": [
+        "For Kuakata beach, a useful starting point is the highest point water can reach without a pump. Look for an outlet or a controlled drop in level. Compare the needs of a person maintaining a channel with those of a household relying on a regular supply. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "What to expect outdoors in Kuakata",
+      "text": "For a trip built around Kuakata beach, two months worth comparing near Kuakata are April (29°C, about 96 mm of precipitation) and January (19.4°C, about 10 mm of precipitation). The longer day in April gives about 102 extra minutes of light. January has about 86 mm less precipitation over the month.",
+      "more": [
+        "The warmest monthly mean in this part of Kuakata is 29.4°C in May. The coolest is 19.4°C in January. For a long day outdoors compare that with the 10.8 hours of light around the middle of January. On a hot day, leave the exposed part of the visit to Kuakata beach for early morning. A hotel within easy reach of a midday rest can make a second outing near Rakhine well Kuakata much more comfortable.",
+        "For a route including Rakhine well Kuakata, the largest contrast in wet weather is between July and January. The estimates are 701 and 10 mm respectively. A monthly total gives no count of rainy days. It can include a few heavy storms or many short showers.",
+        "These figures use NASA POWER regional averages for 2001–2025 around Kuakata. Temperatures include nights. Monthly precipitation is estimated from the daily mean. Day length uses the latitude and a level horizon around the fifteenth of the month. Buildings and hills can cut the light short."
+      ]
     }
   ],
   "editorialLinks": [
@@ -111,6 +150,16 @@
       "section": "walk",
       "label": "Explore the history of Mongla",
       "url": "/hotels/asia/bd/Mongla.html"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Map search for Kuakata beach",
+      "url": "https://www.google.com/maps/search/?api=1&query=Kuakata%20beach%2C%20Kuakata"
+    },
+    {
+      "section": "chapter-6",
+      "label": "NASA POWER data for Kuakata",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=90.12&latitude=21.821&format=JSON"
     }
   ],
   "sources": [

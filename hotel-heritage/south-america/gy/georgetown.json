@@ -65,6 +65,53 @@
         "caption": "Stabroek Market in Georgetown, Guyana",
         "alt": "Stabroek Market in Georgetown, Guyana"
       }
+    },
+    {
+      "id": "visit-3",
+      "title": "A closer look at Stabroek Market",
+      "text": "Observe the channel beside a street from a safe crossing. In low-lying Georgetown, rainwater and the level of the tide can determine when drainage towards the coast is possible. The market clock gives one measure of the working day. A tide table offers another for the people responsible for keeping streets and businesses dry.",
+      "more": [
+        "Georgetown in Guyana shares its name with destinations in several countries. Add Demerara to a search for historical views. The British Guiana label on earlier material can also help establish which period a photograph belongs to."
+      ],
+      "photo": {
+        "author": "David Stanley",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "file": "views-georgetown.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Guyana_Parliament_Building.jpg",
+        "w": 960,
+        "h": 640,
+        "commonsCopy": true,
+        "caption": "Parliament Building · Georgetown",
+        "alt": "Parliament Building · Georgetown",
+        "context": false
+      }
+    },
+    {
+      "id": "visit-4",
+      "title": "Where the water goes next",
+      "text": "Follow the difference between storing water and keeping it moving. A still basin allows suspended material to settle. A narrow passage can accelerate the flow and wear away its edges. Wherever a channel changes direction somebody may have had to remove debris, sometimes after every storm. The least decorative features, especially a plain opening wide enough to give access for cleaning, can explain how a system kept working once its original builders had gone.",
+      "more": [
+        "For Stabroek Market, a useful starting point is the highest point water can reach without a pump. Look for an outlet or a controlled drop in level. Compare the needs of a person maintaining a channel with those of a household relying on a regular supply. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-5",
+      "title": "What to expect outdoors in Georgetown",
+      "text": "For a trip built around Stabroek Market, two months worth comparing near Georgetown are March (26.5°C, about 94 mm of precipitation) and September (27.8°C, about 102 mm of precipitation). The available daylight is about the same in both months. March has about 8 mm less precipitation over the month.",
+      "more": [
+        "The warmest monthly mean in this part of Georgetown is 27.8°C in September. The coolest is 26.2°C in February. For a long day outdoors compare that with the 11.8 hours of light around the middle of February. On a hot day, leave the exposed part of the visit to Stabroek Market for early morning. A hotel within easy reach of a midday rest can make a second outing near Kingston Seawall much more comfortable.",
+        "For a route including Kingston Seawall, the largest contrast in wet weather is between May and March. The estimates are 315 and 94 mm respectively. A monthly total gives no count of rainy days. It can include a few heavy storms or many short showers.",
+        "These figures use NASA POWER regional averages for 2001–2025 around Georgetown. Temperatures include nights. Monthly precipitation is estimated from the daily mean. Day length uses the latitude and a level horizon around the fifteenth of the month. Buildings and hills can cut the light short."
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "How much time to set aside",
+      "text": "For a first visit I would give Stabroek Market about 35 minutes of attention, allowing a separate 15 minutes to find a useful viewpoint and get oriented. Start with the highest point water can reach without a pump. If someone else is leading the group, ask about an outlet or a controlled drop in level while the surroundings are still in view.",
+      "more": [
+        "A three-hour block can also accommodate a 50-minute look at Kingston Seawall if the journeys, any queues and a rest together fit within 80 minutes. That is the time left in this example, not a prediction of local transport. Check the public entrance before deciding to combine the two. A guided visit with a fixed duration takes priority over these estimates."
+      ]
     }
   ],
   "editorialLinks": [
@@ -97,6 +144,16 @@
       "section": "chapter-1",
       "label": "National Archives of Guyana · Indentureship and arrival records",
       "url": "https://nationalarchives.gov.gy/how-to-do-research/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Map search for Stabroek Market",
+      "url": "https://www.google.com/maps/search/?api=1&query=Stabroek%20Market%2C%20Georgetown"
+    },
+    {
+      "section": "chapter-5",
+      "label": "NASA POWER data for Georgetown",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-58.155&latitude=6.801&format=JSON"
     }
   ],
   "sources": [

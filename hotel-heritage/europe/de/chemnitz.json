@@ -55,7 +55,20 @@
     {
       "id": "expanded-4",
       "title": "What objects can tell you about consumption",
-      "text": "The Industrial Museum uses the history of consumption to give context to production. After looking at something designed to last, choose an item or an example of packaging associated with frequent purchases. Consider what the two kinds of object suggest about materials, price and the people expected to use them. The exercise works even if the objects represent different eras. Look for links between new production techniques and new expectations about how goods would be made available to households."
+      "text": "The Industrial Museum uses the history of consumption to give context to production. After looking at something designed to last, choose an item or an example of packaging associated with frequent purchases. Consider what the two kinds of object suggest about materials, price and the people expected to use them. The exercise works even if the objects represent different eras. Look for links between new production techniques and new expectations about how goods would be made available to households.",
+      "photo": {
+        "author": "Kora27",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "views-chemnitz.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Schlo%C3%9Fkirche_am_Schlo%C3%9Fteich.jpg",
+        "w": 960,
+        "h": 640,
+        "commonsCopy": true,
+        "caption": "Castle church and pond · Chemnitz",
+        "alt": "Castle church and pond · Chemnitz",
+        "context": false
+      }
     },
     {
       "id": "feature-3",

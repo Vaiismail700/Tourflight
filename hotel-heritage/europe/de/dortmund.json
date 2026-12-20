@@ -36,7 +36,20 @@
     {
       "id": "expanded-4",
       "title": "What a coal heritage museum can explain about working life",
-      "text": "After the machinery, see what the exhibitions say about the experiences of mineworkers. Read around one task or object long enough to ask who used it, when it was needed and how it fitted into the working day. It may help to compare information in a label about procedure with a testimony or photograph about individual circumstances. Coal was an economic resource, and earning a living from it created particular working conditions and communities. Those are part of the reason the site has been saved for public visits."
+      "text": "After the machinery, see what the exhibitions say about the experiences of mineworkers. Read around one task or object long enough to ask who used it, when it was needed and how it fitted into the working day. It may help to compare information in a label about procedure with a testimony or photograph about individual circumstances. Coal was an economic resource, and earning a living from it created particular working conditions and communities. Those are part of the reason the site has been saved for public visits.",
+      "photo": {
+        "author": "Lucas Kaufmann",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-dortmund.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Platz_der_Deutschen_Einheit.jpg",
+        "w": 960,
+        "h": 640,
+        "commonsCopy": true,
+        "caption": "Platz der Deutschen Einheit · Dortmund",
+        "alt": "Platz der Deutschen Einheit · Dortmund",
+        "context": false
+      }
     },
     {
       "id": "stay-option-2",

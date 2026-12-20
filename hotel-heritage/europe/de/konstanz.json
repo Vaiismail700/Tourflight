@@ -55,7 +55,20 @@
     {
       "id": "featured-4",
       "title": "Spend time in the Niederburg",
-      "text": "The Niederburg is the oldest district identified in the city’s visitor guide. Start at its edge and spend a stretch walking without an ambitious list of buildings. Look at the building fronts, widths of streets and places where two routes meet. A narrower street brings entrances closer together and makes the heights of houses more prominent. Walk back towards the cathedral area to see how buildings for worship and civic life sit within the older fabric. Keep to public routes, particularly near residential doors. The district is valuable for the relationship between its parts even if you only have time to see a few lanes."
+      "text": "The Niederburg is the oldest district identified in the city’s visitor guide. Start at its edge and spend a stretch walking without an ambitious list of buildings. Look at the building fronts, widths of streets and places where two routes meet. A narrower street brings entrances closer together and makes the heights of houses more prominent. Walk back towards the cathedral area to see how buildings for worship and civic life sit within the older fabric. Keep to public routes, particularly near residential doors. The district is valuable for the relationship between its parts even if you only have time to see a few lanes.",
+      "photo": {
+        "author": "JoachimKohler-HB",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-konstanz.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Rheintorturm_in_Konstanz.jpg",
+        "w": 960,
+        "h": 640,
+        "commonsCopy": true,
+        "caption": "Rhine gate tower · Konstanz",
+        "alt": "Rhine gate tower · Konstanz",
+        "context": false
+      }
     },
     {
       "id": "featured-5",

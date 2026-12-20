@@ -36,7 +36,20 @@
     {
       "id": "feature-3",
       "title": "Follow the university into the western part of the centre",
-      "text": "The university was founded in 1419. Universitätsplatz is a useful place to consider the institution’s long connection to a trading city, especially after seeing the town hall and church. Allow time to look at the historic façades around the square, keeping in mind that the founding date belongs to the institution rather than to every building it occupies. Nearby, you can continue towards the monastery complex associated with the cultural history museum. Check what is currently on view before planning the rest of the afternoon. This walk brings built heritage and a museum option into the same outing, with little need to return to the station between stops."
+      "text": "The university was founded in 1419. Universitätsplatz is a useful place to consider the institution’s long connection to a trading city, especially after seeing the town hall and church. Allow time to look at the historic façades around the square, keeping in mind that the founding date belongs to the institution rather than to every building it occupies. Nearby, you can continue towards the monastery complex associated with the cultural history museum. Check what is currently on view before planning the rest of the afternoon. This walk brings built heritage and a museum option into the same outing, with little need to return to the station between stops.",
+      "photo": {
+        "author": "Moahim",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-rostock.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_-_Petrikirche_-_Rostock.jpg",
+        "w": 960,
+        "h": 598,
+        "commonsCopy": true,
+        "caption": "St Peter’s Church · Rostock",
+        "alt": "St Peter’s Church · Rostock",
+        "context": false
+      }
     },
     {
       "id": "expanded-5",

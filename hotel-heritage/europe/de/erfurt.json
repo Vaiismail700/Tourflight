@@ -41,7 +41,20 @@
     {
       "id": "extended-1",
       "title": "Follow the water to the merchants' bridge",
-      "text": "Approach the Krämerbrücke first from the water. From nearby streets, the row of houses can initially read as an ordinary piece of the old town. Seeing the bridge across the Gera reveals the base beneath the buildings, making the way the street and river are stacked easy to understand. Cross once to orient yourself, then take a route along the water to see where the bridge fits among its neighbours. Give the shops a separate visit when they are open. If the passage is busy, choose a quiet stopping point beside the river to compare the street view with the view from below."
+      "text": "Approach the Krämerbrücke first from the water. From nearby streets, the row of houses can initially read as an ordinary piece of the old town. Seeing the bridge across the Gera reveals the base beneath the buildings, making the way the street and river are stacked easy to understand. Cross once to orient yourself, then take a route along the water to see where the bridge fits among its neighbours. Give the shops a separate visit when they are open. If the passage is busy, choose a quiet stopping point beside the river to compare the street view with the view from below.",
+      "photo": {
+        "author": "Eremeev",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "views-erfurt.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kr%C3%A4merbr%C3%BCcke%2C_Erfurt_6.jpg",
+        "w": 960,
+        "h": 640,
+        "commonsCopy": true,
+        "caption": "Krämerbrücke from the river · Erfurt",
+        "alt": "Krämerbrücke from the river · Erfurt",
+        "context": false
+      }
     },
     {
       "id": "extended-2",

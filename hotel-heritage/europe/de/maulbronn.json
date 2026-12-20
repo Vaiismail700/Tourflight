@@ -36,7 +36,20 @@
     {
       "id": "extended-2",
       "title": "Give the church and its entrance their own time",
-      "text": "As you approach the church, see how the transition from open courtyard to porch to interior changes the way you walk and look. UNESCO identifies the complex as a major surviving Cistercian monastery. Looking at the sequence of spaces helps you see how it became a centre for worship before considering its later uses. Check which portions are open to visitors at the hour you arrive. Photos of an empty interior do not capture how separate groups of people would have passed through it. Ask a guide about routes for religious services and the way specific rooms related to recurring duties. Make space in the visit to return to the first courtyard afterwards and think about what the threshold separated."
+      "text": "As you approach the church, see how the transition from open courtyard to porch to interior changes the way you walk and look. UNESCO identifies the complex as a major surviving Cistercian monastery. Looking at the sequence of spaces helps you see how it became a centre for worship before considering its later uses. Check which portions are open to visitors at the hour you arrive. Photos of an empty interior do not capture how separate groups of people would have passed through it. Ask a guide about routes for religious services and the way specific rooms related to recurring duties. Make space in the visit to return to the first courtyard afterwards and think about what the threshold separated.",
+      "photo": {
+        "author": "Elke Wetzig (Elya)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "more-maulbronn.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kloster_Maulbronn_2009.jpg",
+        "w": 960,
+        "h": 485,
+        "commonsCopy": true,
+        "caption": "Monastery courtyard · Maulbronn",
+        "alt": "Monastery courtyard · Maulbronn",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

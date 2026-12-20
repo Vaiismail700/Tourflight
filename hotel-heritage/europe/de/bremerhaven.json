@@ -55,7 +55,20 @@
     {
       "id": "expanded-4",
       "title": "How an exhibition changed as the museum grew",
-      "text": "The museum’s 2012 extension made the immigration side of the story a more substantial part of a modern visit. In the earlier galleries, an individual biography can establish which documents people needed when leaving Europe. Later, consider the ways that a chance to settle, keep in touch or find familiar services mattered when someone arrived in Germany. The periods and experiences vary. Ask which comparisons the museum invites you to make and give yourself time to read the dates attached to the examples."
+      "text": "The museum’s 2012 extension made the immigration side of the story a more substantial part of a modern visit. In the earlier galleries, an individual biography can establish which documents people needed when leaving Europe. Later, consider the ways that a chance to settle, keep in touch or find familiar services mattered when someone arrived in Germany. The periods and experiences vary. Ask which comparisons the museum invites you to make and give yourself time to read the dates attached to the examples.",
+      "photo": {
+        "author": "Tuxyso",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "views-bremerhaven.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Havenwelten_%C3%9Cberblick_Bremerhaven_2013.jpg",
+        "w": 960,
+        "h": 644,
+        "commonsCopy": true,
+        "caption": "Havenwelten harbour district · Bremerhaven",
+        "alt": "Havenwelten harbour district · Bremerhaven",
+        "context": false
+      }
     },
     {
       "id": "feature-3",

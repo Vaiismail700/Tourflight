@@ -43,7 +43,20 @@
     {
       "id": "extended-1",
       "title": "Orient yourself using the numbered blocks",
-      "text": "Mannheim's centre is known for its grid of squares. Use the property address as printed on the booking and check where the building number lies within the named block. The letters and numbers are valuable clues when you are walking between the palace, shops and a transport hub. At first, choose a route that stays near a familiar axis and allow time to see where a street opens out. The regular pattern makes it possible to choose parallel routes quickly once you know which way the blocks run. It also turns an ordinary walk into an introduction to how an urban plan structured movement and public action. Give yourself a recognizable landmark as well as a block number for the return."
+      "text": "Mannheim's centre is known for its grid of squares. Use the property address as printed on the booking and check where the building number lies within the named block. The letters and numbers are valuable clues when you are walking between the palace, shops and a transport hub. At first, choose a route that stays near a familiar axis and allow time to see where a street opens out. The regular pattern makes it possible to choose parallel routes quickly once you know which way the blocks run. It also turns an ordinary walk into an introduction to how an urban plan structured movement and public action. Give yourself a recognizable landmark as well as a block number for the return.",
+      "photo": {
+        "author": "Georg Buzin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-mannheim.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Altes_Rathaus_und_Sankt_Sebastianskirche_auf_dem_Mannheimer_Marktplatz.jpg",
+        "w": 960,
+        "h": 640,
+        "commonsCopy": true,
+        "caption": "Old town hall and St Sebastian · Mannheim",
+        "alt": "Old town hall and St Sebastian · Mannheim",
+        "context": false
+      }
     },
     {
       "id": "extended-2",

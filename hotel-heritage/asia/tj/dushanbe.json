@@ -74,7 +74,20 @@
     {
       "id": "extended-2",
       "title": "Read the Ismoili Somoni monument in context",
-      "text": "At the Ismoili Somoni monument, first look at how the figure and decorative arch face the public space. It is a place where a medieval name has been given a prominent role in the present capital. The association with the Samanid period can provide a way into a history far older than modern Dushanbe. Keep track of which dates refer to the dynasty and which describe the city’s later decisions about whom to commemorate. A modern monument does work in the present, even when it takes a historical figure as its subject. That distinction makes its scale and setting worth studying rather than simply walking past."
+      "text": "At the Ismoili Somoni monument, first look at how the figure and decorative arch face the public space. It is a place where a medieval name has been given a prominent role in the present capital. The association with the Samanid period can provide a way into a history far older than modern Dushanbe. Keep track of which dates refer to the dynasty and which describe the city’s later decisions about whom to commemorate. A modern monument does work in the present, even when it takes a historical figure as its subject. That distinction makes its scale and setting worth studying rather than simply walking past.",
+      "photo": {
+        "author": "Adam Harangozó",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-dushanbe.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Panorama_with_buildings%2C_Dushanbe.jpg",
+        "w": 960,
+        "h": 640,
+        "commonsCopy": true,
+        "caption": "Urban panorama · Dushanbe",
+        "alt": "Urban panorama · Dushanbe",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

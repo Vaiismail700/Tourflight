@@ -31,7 +31,20 @@
     {
       "id": "extended-2",
       "title": "Follow the Clock Tower into the upper squares",
-      "text": "The Clock Tower provides a clear point of orientation near the upper town's public spaces. Give the streets and smaller squares time to show where people enter and leave. Read local interpretation for the history of specific structures. Herceg Novi passed through several periods of rule, including Ottoman and Venetian government. Each period can matter in a different way, and a feature visible now may reflect later repairs or uses. Avoid guessing a date from the appearance of a stone front alone.\n\nUse a few minutes at a public square to compare the outward approach, a church or civic entrance and ordinary delivery or shopping routes. A narrow connecting lane may be a route people use throughout the day. Leave room for those journeys and choose a suitable place to stop. A morning walk is easier to adapt when you know which paths return to the waterfront without repeating all of the stairs."
+      "text": "The Clock Tower provides a clear point of orientation near the upper town's public spaces. Give the streets and smaller squares time to show where people enter and leave. Read local interpretation for the history of specific structures. Herceg Novi passed through several periods of rule, including Ottoman and Venetian government. Each period can matter in a different way, and a feature visible now may reflect later repairs or uses. Avoid guessing a date from the appearance of a stone front alone.\n\nUse a few minutes at a public square to compare the outward approach, a church or civic entrance and ordinary delivery or shopping routes. A narrow connecting lane may be a route people use throughout the day. Leave room for those journeys and choose a suitable place to stop. A morning walk is easier to adapt when you know which paths return to the waterfront without repeating all of the stairs.",
+      "photo": {
+        "author": "Michal Klajban",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-herceg-novi.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:View_from_%C5%BDvinje%2C_Herceg_Novi%2C_Montenegro_08.jpg",
+        "w": 960,
+        "h": 640,
+        "commonsCopy": true,
+        "caption": "View across the bay · Herceg Novi",
+        "alt": "View across the bay · Herceg Novi",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

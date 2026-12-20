@@ -36,7 +36,20 @@
     {
       "id": "extended-4",
       "title": "Linen, industry and the working city",
-      "text": "Follow the city's linen history at the Museum Wäschefabrik or Historisches Museum Bielefeld. Linen supplies a link between households and industrial workplaces. The useful question to carry around these exhibits is how a fabric moved from raw material to a finished item someone could buy. Workspaces, tools and records can each answer a different part of that question. Check the particular museum's opening arrangements before deciding on a sequence. Take a short walk afterwards in the surrounding district and look for changes in street width, the way work buildings meet the street and how a large floor plate differs from older commercial plots."
+      "text": "Follow the city's linen history at the Museum Wäschefabrik or Historisches Museum Bielefeld. Linen supplies a link between households and industrial workplaces. The useful question to carry around these exhibits is how a fabric moved from raw material to a finished item someone could buy. Workspaces, tools and records can each answer a different part of that question. Check the particular museum's opening arrangements before deciding on a sequence. Take a short walk afterwards in the surrounding district and look for changes in street width, the way work buildings meet the street and how a large floor plate differs from older commercial plots.",
+      "photo": {
+        "author": "Users Fab on de.wikipedia",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "views-bielefeld.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Bielefeld_City.jpg",
+        "w": 960,
+        "h": 202,
+        "commonsCopy": true,
+        "caption": "City panorama · Bielefeld",
+        "alt": "City panorama · Bielefeld",
+        "context": false
+      }
     },
     {
       "id": "extended-5",

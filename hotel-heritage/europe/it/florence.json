@@ -81,6 +81,38 @@
         "caption": "Pitti Palace on the south bank of the Arno",
         "alt": "Pitti Palace on the south bank of the Arno"
       }
+    },
+    {
+      "id": "visit-4",
+      "title": "A closer look at Ponte Vecchio",
+      "text": "Watch for the enclosed route passing above ordinary shops on the bridge. The Vasari Corridor allowed members of the ruling household to cross the river without mixing with the commerce below. Two people could make nearly the same journey at the same moment and experience completely different versions of the city.",
+      "more": []
+    },
+    {
+      "id": "visit-5",
+      "title": "A crossing in three parts",
+      "text": "Divide a crossing into the two approaches and the span between them. Engineering drawings often emphasise the middle, while a traveller with a heavy load may remember the steepest approach. A bank protected from erosion can move the start of the climb away from the water. Compare a view taken along the deck with one from a lawful riverside path. The side view reveals the supports and the space left for high water, which can be difficult to judge from above.",
+      "more": [
+        "For Ponte Vecchio, a useful starting point is the point where the approach becomes a crossing. Look for a change in paving, gradient or width. Compare the needs of a pedestrian approaching from the lower bank with those of someone carrying goods across the span. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "What to expect outdoors in Florence",
+      "text": "For a trip built around Ponte Vecchio, two months worth comparing near Florence are June (19.7°C, about 44 mm of precipitation) and September (17.3°C, about 66 mm of precipitation). The longer day in June gives about 186 extra minutes of light. June has about 22 mm less precipitation over the month.",
+      "more": [
+        "The warmest monthly mean in this part of Florence is 22.8°C in July. The coolest is 2.2°C in January. With only about 9.1 hours of light around mid-January, take the outdoor views first and check the return path for ice after a freeze. The monthly mean includes cool nights. On a sunny afternoon at Ponte Vecchio, the temperature on exposed paving can feel quite different from a shaded street. Carry a layer that will work for the return from Palazzo Pitti.",
+        "For a route including Palazzo Pitti, the largest contrast in wet weather is between November and July. The estimates are 96 and 33 mm respectively. A monthly total gives no count of rainy days. It can include a few heavy storms or many short showers.",
+        "These figures use NASA POWER regional averages for 2001–2025 around Florence. Temperatures include nights. Monthly precipitation is estimated from the daily mean. Day length uses the latitude and a level horizon around the fifteenth of the month. Buildings and hills can cut the light short."
+      ]
+    },
+    {
+      "id": "visit-7",
+      "title": "How much time to set aside",
+      "text": "For a first visit I would give Ponte Vecchio about 25 minutes of attention, allowing a separate 15 minutes to find a useful viewpoint and get oriented. Start with the point where the approach becomes a crossing. If someone else is leading the group, ask about a change in paving, gradient or width while the surroundings are still in view.",
+      "more": [
+        "A three-hour block can also accommodate a 30-minute look at Palazzo Pitti if the journeys, any queues and a rest together fit within 110 minutes. That is the time left in this example, not a prediction of local transport. Check the public entrance before deciding to combine the two. A guided visit with a fixed duration takes priority over these estimates."
+      ]
     }
   ],
   "editorialLinks": [
@@ -108,6 +140,16 @@
       "section": "walk",
       "label": "Read how another Italian trading city grew in Venice",
       "url": "/hotels/europe/it/Venice.html"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Map search for Ponte Vecchio",
+      "url": "https://www.google.com/maps/search/?api=1&query=Ponte%20Vecchio%2C%20Florence"
+    },
+    {
+      "section": "chapter-6",
+      "label": "NASA POWER data for Florence",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=11.254&latitude=43.771&format=JSON"
     }
   ],
   "sources": [

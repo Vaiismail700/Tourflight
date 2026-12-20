@@ -40,7 +40,20 @@
     {
       "id": "extended-2",
       "title": "Read a Carolingian institution from several kinds of evidence",
-      "text": "The abbey had connections to politics, religious culture and written records in the Carolingian world. UNESCO lists the abbey and the Altenmünster together, which offers an opportunity to see how the same institutional story can involve more than one physical location. Start with the building that remains visible, then look up the associated archaeological setting and interpretation. Ground plans or excavated material serve a different purpose from a standing wall. They tell visitors about extent, arrangement or activity where a building can no longer be walked through. Use that difference to guide the visit. Photograph a site map if permitted and compare its proportions with your own route between the visible parts."
+      "text": "The abbey had connections to politics, religious culture and written records in the Carolingian world. UNESCO lists the abbey and the Altenmünster together, which offers an opportunity to see how the same institutional story can involve more than one physical location. Start with the building that remains visible, then look up the associated archaeological setting and interpretation. Ground plans or excavated material serve a different purpose from a standing wall. They tell visitors about extent, arrangement or activity where a building can no longer be walked through. Use that difference to guide the visit. Photograph a site map if permitted and compare its proportions with your own route between the visible parts.",
+      "photo": {
+        "author": "Kuebi - Armin Kübelbeck",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "views-lorsch.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kloster_Lorsch_04.jpg",
+        "w": 960,
+        "h": 731,
+        "commonsCopy": true,
+        "caption": "Abbey gate hall · Lorsch",
+        "alt": "Abbey gate hall · Lorsch",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

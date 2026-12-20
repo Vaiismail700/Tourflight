@@ -36,7 +36,20 @@
     {
       "id": "featured-4",
       "title": "Look at the Bartholomäus Chapel at a different scale",
-      "text": "The city’s tour dates the Bartholomäus Chapel to 1017 and describes it as a hall church with notable acoustics. Use it as a counterpoint to the cathedral. A smaller building encourages attention to the spacing of its interior supports and the way the different surfaces shape the space. Verify when it is possible to go inside and respect any activities under way. Even on an exterior-only visit, its position gives you a place to notice how buildings of notably different sizes sit close together near the cathedral and palace. Their proximity makes them an easy sequence with separate points of interest."
+      "text": "The city’s tour dates the Bartholomäus Chapel to 1017 and describes it as a hall church with notable acoustics. Use it as a counterpoint to the cathedral. A smaller building encourages attention to the spacing of its interior supports and the way the different surfaces shape the space. Verify when it is possible to go inside and respect any activities under way. Even on an exterior-only visit, its position gives you a place to notice how buildings of notably different sizes sit close together near the cathedral and palace. Their proximity makes them an easy sequence with separate points of interest.",
+      "photo": {
+        "author": "Sunnysteffen",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-paderborn.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Rathaus_Paderborn_April_2016.jpg",
+        "w": 893,
+        "h": 1061,
+        "commonsCopy": true,
+        "caption": "Town hall · Paderborn",
+        "alt": "Town hall · Paderborn",
+        "context": false
+      }
     },
     {
       "id": "featured-5",

@@ -40,7 +40,20 @@
     {
       "id": "extended-2",
       "title": "Visit the market as a civic centre",
-      "text": "The market gives a view of how political and religious memory sits within an ordinary town. Look at the town hall and the public statues near it, and think about who was represented there in later periods. Move onward to the Town Church of St Mary and allow time for its setting and visual culture. If the interior is open, use the interpretation to look at the Reformation altarpiece and ask how its scenes communicated to people in the congregation. Religious use can change visitor hours, so build an outside walk into the same part of the day. The market makes a useful midpoint for lunch or for deciding how many interiors to see."
+      "text": "The market gives a view of how political and religious memory sits within an ordinary town. Look at the town hall and the public statues near it, and think about who was represented there in later periods. Move onward to the Town Church of St Mary and allow time for its setting and visual culture. If the interior is open, use the interpretation to look at the Reformation altarpiece and ask how its scenes communicated to people in the congregation. Religious use can change visitor hours, so build an outside walk into the same part of the day. The market makes a useful midpoint for lunch or for deciding how many interiors to see.",
+      "photo": {
+        "author": "Toniklemm",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-wittenberg.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Schloss_und_Schlosskirche_Wittenberg_Luftbild_2024_Toni_Klemm.jpg",
+        "w": 960,
+        "h": 720,
+        "commonsCopy": true,
+        "caption": "Castle and castle church · Wittenberg",
+        "alt": "Castle and castle church · Wittenberg",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

@@ -84,6 +84,45 @@
         "caption": "Kaptai Lake in Rangamati",
         "context": true
       }
+    },
+    {
+      "id": "visit-4",
+      "title": "A closer look at Kaptai Lake Rangamati",
+      "text": "In a photograph the long inlets can look like a natural mountain shoreline. A contour map from before impoundment shows a different landscape of routes, cultivated land and settlements. Ask whose journeys became longer when water rose between two places. The experience of a boat excursion is only one of the many relationships families here have with the reservoir.",
+      "more": [
+        "In an account of the reservoir look for the location of a former village and the location to which people moved. The water visible from a lookout does not record how far a family travelled to recover farmland or rebuild a community. Let residents decide whether to discuss that history."
+      ],
+      "photo": {
+        "author": "Josephite 25",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "more-rangamati.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kaptai_Lake_in_Karnafuly%2C_Rangamati.jpg",
+        "w": 960,
+        "h": 720,
+        "commonsCopy": true,
+        "caption": "Kaptai Lake · Rangamati",
+        "alt": "Kaptai Lake · Rangamati",
+        "context": false
+      }
+    },
+    {
+      "id": "visit-5",
+      "title": "What changed between two pictures?",
+      "text": "A photograph taken soon after a major event can show temporary works that later disappear from the public record. Look for barriers, scaffolding, handwritten signs or a path worn across open ground. These tell you how ordinary life continued while decisions were being made. Check who commissioned the picture and whether it was made to document damage, celebrate recovery or explain an official position. Each purpose gives the photographer a reason to include some details and leave others outside the frame.",
+      "more": [
+        "For Kaptai Lake Rangamati, a useful starting point is a surviving point that fixes an older view. Look for a roofline, a missing corner or a changed street edge. Compare the needs of someone who knew the place before it changed with those of a person seeing the later version for the first time. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "What to expect outdoors in Rangamati",
+      "text": "If an evening walk matters to you, compare March with December. At the latitude of Rangamati, the two offer roughly 11.9 and 10.6 hours of light a day. Mean temperatures are 26.1°C and 19.8°C respectively. December has about 27 mm less precipitation over the month.",
+      "more": [
+        "At the warm end of the calendar, May (28.8°C, about 305 mm of precipitation) presents a different packing problem from January (18.4°C, about 9 mm of precipitation). On a hot day, leave the exposed part of the visit to Kaptai Lake Rangamati for early morning. A hotel within easy reach of a midday rest can make a second outing near Rangamati town much more comfortable. For a long day outdoors compare that with the 10.8 hours of light around the middle of January.",
+        "July averages about 782 mm near Rangamati, against 9 mm in January. In the wetter period, keep a gap before any timed appointment near Kaptai Lake Rangamati. An unexpected shower matters more on a tight connection than it does on a walk you can shorten.",
+        "For Rangamati the comparison uses NASA POWER data averaged over January 2001 to December 2025. The totals use the daily precipitation rate multiplied by days in a typical year’s month. The daylight estimate is for midmonth over an unobstructed horizon. Check a local forecast shortly before travelling."
+      ]
     }
   ],
   "editorialLinks": [
@@ -116,6 +155,16 @@
       "section": "walk",
       "label": "Explore the history of Bandarban",
       "url": "/hotels/asia/bd/Bandarban.html"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Map search for Kaptai Lake Rangamati",
+      "url": "https://www.google.com/maps/search/?api=1&query=Kaptai%20Lake%20Rangamati%2C%20Rangamati"
+    },
+    {
+      "section": "chapter-6",
+      "label": "NASA POWER data for Rangamati",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=92.18&latitude=22.65&format=JSON"
     }
   ],
   "sources": [

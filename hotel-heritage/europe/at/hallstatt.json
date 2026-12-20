@@ -31,7 +31,20 @@
     {
       "id": "extended-2",
       "title": "Follow the specific historical evidence for salt",
-      "text": "The UNESCO Hallstatt-Dachstein/Salzkammergut Cultural Landscape includes the salt-related setting, not only the village view. Use a museum or the operator's own account to see how salt work, transport and settlement are connected. Find a period or process you want to understand. How did people reach working areas, move material and maintain supplies at a location with steep approaches? A heritage visit about mining brings different evidence from a photograph of the lake.\n\nVerify current operating dates and access to any salt mine tour, funicular or upper route. Construction, seasonal closures and operator rules can change what is available. Confirm the meeting point and include time for the approach and return before trying to combine it with another booking. If a mine tour is unavailable, the museum or documented interpretation in the village can support a realistic alternative without depending on entering an active or restricted area."
+      "text": "The UNESCO Hallstatt-Dachstein/Salzkammergut Cultural Landscape includes the salt-related setting, not only the village view. Use a museum or the operator's own account to see how salt work, transport and settlement are connected. Find a period or process you want to understand. How did people reach working areas, move material and maintain supplies at a location with steep approaches? A heritage visit about mining brings different evidence from a photograph of the lake.\n\nVerify current operating dates and access to any salt mine tour, funicular or upper route. Construction, seasonal closures and operator rules can change what is available. Confirm the meeting point and include time for the approach and return before trying to combine it with another booking. If a mine tour is unavailable, the museum or documented interpretation in the village can support a realistic alternative without depending on entering an active or restricted area.",
+      "photo": {
+        "author": "C.Stadler/Bwag",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-hallstatt.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Hallstatt_-_Zentrum_.JPG",
+        "w": 960,
+        "h": 663,
+        "commonsCopy": true,
+        "caption": "Lakeside town centre · Hallstatt",
+        "alt": "Lakeside town centre · Hallstatt",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

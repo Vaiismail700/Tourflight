@@ -36,7 +36,20 @@
     {
       "id": "feature-3",
       "title": "Contrast the Great Garden with the Berggarten",
-      "text": "Make time for the Berggarten across Herrenhäuser Straße if plants interest you as much as the form of the Baroque garden. The two stops reward different habits of looking. In the Great Garden you can begin with space and symmetry. In the Berggarten you can approach smaller features closely and read about individual plants. Check what the site says about current sections, glasshouses and seasonal displays when choosing your visit. Set aside time for a break between the two gardens. Anyone who reads collection labels carefully is likely to use more time than the distances on a map suggest, especially when scenery and exhibitions compete for attention."
+      "text": "Make time for the Berggarten across Herrenhäuser Straße if plants interest you as much as the form of the Baroque garden. The two stops reward different habits of looking. In the Great Garden you can begin with space and symmetry. In the Berggarten you can approach smaller features closely and read about individual plants. Check what the site says about current sections, glasshouses and seasonal displays when choosing your visit. Set aside time for a break between the two gardens. Anyone who reads collection labels carefully is likely to use more time than the distances on a map suggest, especially when scenery and exhibitions compete for attention.",
+      "photo": {
+        "author": "Christian A. Schröder (ChristianSchd)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-hannover.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Hannover_old_townhall_Karmarschstrasse_Mitte_Hannover_Germany_01.jpg",
+        "w": 960,
+        "h": 640,
+        "commonsCopy": true,
+        "caption": "Old town hall · Hannover",
+        "alt": "Old town hall · Hannover",
+        "context": false
+      }
     },
     {
       "id": "expanded-4",

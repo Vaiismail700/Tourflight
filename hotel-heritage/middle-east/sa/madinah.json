@@ -113,7 +113,20 @@
     {
       "id": "extended-3",
       "title": "Make Quba a visit grounded in the Hijra account",
-      "text": "Quba Mosque is historically associated with the Islamic tradition of the Prophet’s arrival in the area after the journey from Makkah. Read official visitor and historical information for the mosque as its own site. Give the journey from central Madinah, current public entry and the return a separate place in your plans. The fact that the two mosques are related to the history of the same community makes the distinction among their locations useful. For a worship-focused itinerary, keep time for current arrangements rather than treating a historic reference as a reliable guide to present-day access."
+      "text": "Quba Mosque is historically associated with the Islamic tradition of the Prophet’s arrival in the area after the journey from Makkah. Read official visitor and historical information for the mosque as its own site. Give the journey from central Madinah, current public entry and the return a separate place in your plans. The fact that the two mosques are related to the history of the same community makes the distinction among their locations useful. For a worship-focused itinerary, keep time for current arrangements rather than treating a historic reference as a reliable guide to present-day access.",
+      "photo": {
+        "author": "Konevi",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "file": "views-madinah.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Al-Masjid_An-Nabawi_%28Bird%27s_Eye_View%29.jpg",
+        "w": 960,
+        "h": 640,
+        "commonsCopy": true,
+        "caption": "Prophet’s Mosque · Madinah",
+        "alt": "Prophet’s Mosque · Madinah",
+        "context": false
+      }
     },
     {
       "id": "extended-4",

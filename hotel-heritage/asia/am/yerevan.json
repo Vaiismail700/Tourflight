@@ -64,6 +64,40 @@
         "caption": "The Armenian Government House at Republic Square, Yerevan",
         "alt": "The Armenian Government House at Republic Square, Yerevan"
       }
+    },
+    {
+      "id": "visit-3",
+      "title": "A closer look at Erebuni Fortress",
+      "text": "A wedge-shaped mark impressed in a surface and a huge block of pink tuff are two ways of making a capital visible. At Erebuni start with a translation of the inscription associated with Argishti I. Later look at how volcanic stone gives the modern centre its colour. The inscription records a particular act of foundation. It cannot describe every community that subsequently lived in the valley.",
+      "more": [
+        "For a second view of the city’s volcanic stone, choose a plain wall away from Republic Square and look for the small cavities left by gas in the original material. Light across the surface reveals textures that disappear in a distant skyline photograph."
+      ]
+    },
+    {
+      "id": "visit-4",
+      "title": "How much can the ground tell us?",
+      "text": "The top of a low wall may have been capped recently to protect fragile material beneath it. Look for changes in the mortar and check the site key for a line distinguishing conservation work from an excavated surface. A plan also flattens time. Two walls drawn beside each other may never have stood to full height together. Where a drawing uses different colours for successive phases, hide all but one in turn and watch the apparent size of the site change.",
+      "more": [
+        "For Erebuni Fortress, a useful starting point is the edge of the surviving evidence. Look for a joint, a cut in the ground or an interruption in a line. Compare the needs of an excavator recording a layer with those of a visitor imagining a complete building. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-5",
+      "title": "What to expect outdoors in Yerevan",
+      "text": "If an evening walk matters to you, compare May with September. At the latitude of Yerevan, the two offer roughly 14.3 and 12.2 hours of light a day. Mean temperatures are 17.9°C and 22°C respectively. September has about 42 mm less precipitation over the month.",
+      "more": [
+        "At the warm end of the calendar, July (27.2°C, about 29 mm of precipitation) presents a different packing problem from January (-0.3°C, about 19 mm of precipitation). On a hot day, leave the exposed part of the visit to Erebuni Fortress for early morning. A hotel within easy reach of a midday rest can make a second outing near Republic Square Yerevan much more comfortable. With only about 9.5 hours of light around mid-January, take the outdoor views first and check the return path for ice after a freeze.",
+        "May averages about 60 mm near Yerevan, against 16 mm in February. In the wetter period, keep a gap before any timed appointment near Erebuni Fortress. An unexpected shower matters more on a tight connection than it does on a walk you can shorten.",
+        "For Yerevan the comparison uses NASA POWER data averaged over January 2001 to December 2025. The totals use the daily precipitation rate multiplied by days in a typical year’s month. The daylight estimate is for midmonth over an unobstructed horizon. Check a local forecast shortly before travelling."
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "How much time to set aside",
+      "text": "If you have a morning in Yerevan, set aside 80 minutes for Erebuni Fortress. Spend the first 30 finding a public viewpoint and identifying the edge of the surviving evidence. The remaining 50 minutes are for the part you came to see. When admission involves a tour or a service is in progress, adapt the plan to the host’s arrangements.",
+      "more": [
+        "With three hours available, a further 30 minutes at Republic Square Yerevan would leave 70 minutes for the entire journey between stops, a break and any waiting. Check those costs in time before booking a second entrance. If the margin disappears, keep Erebuni Fortress and leave the comparison for a separate visit."
+      ]
     }
   ],
   "editorialLinks": [
@@ -91,6 +125,16 @@
       "section": "chapter-1",
       "label": "Visit Yerevan · Blue Mosque and its inscription",
       "url": "https://www.visityerevan.am/places/details/251/en/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Map search for Erebuni Fortress",
+      "url": "https://www.google.com/maps/search/?api=1&query=Erebuni%20Fortress%2C%20Yerevan"
+    },
+    {
+      "section": "chapter-5",
+      "label": "NASA POWER data for Yerevan",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=44.513&latitude=40.178&format=JSON"
     }
   ],
   "sources": [

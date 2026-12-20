@@ -36,7 +36,20 @@
     {
       "id": "featured-4",
       "title": "Read the city wall as an edge between land and river",
-      "text": "At the Danube, use the historic city wall as the connection between the smaller streets and the wider landscape. Follow a suitable public stretch and look back into Ulm as well as across the water. From close to the wall, streets and houses make up much of the view. When there is a clear line across the river, the position of the entire town is easier to see. You can use this contrast to decide how much time to allocate on either bank. A short walk near the wall is worthwhile even if your visit is too brief for a separate outing across the river."
+      "text": "At the Danube, use the historic city wall as the connection between the smaller streets and the wider landscape. Follow a suitable public stretch and look back into Ulm as well as across the water. From close to the wall, streets and houses make up much of the view. When there is a clear line across the river, the position of the entire town is easier to see. You can use this contrast to decide how much time to allocate on either bank. A short walk near the wall is worthwhile even if your visit is too brief for a separate outing across the river.",
+      "photo": {
+        "author": "Uoaei1",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-ulm.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Ulm_Panorama_01.jpg",
+        "w": 960,
+        "h": 468,
+        "commonsCopy": true,
+        "caption": "Riverfront · Ulm",
+        "alt": "Riverfront · Ulm",
+        "context": false
+      }
     },
     {
       "id": "featured-5",

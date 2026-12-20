@@ -36,7 +36,20 @@
     {
       "id": "featured-4",
       "title": "Put the slag heaps on a map of the district",
-      "text": "The Beckstraße hill and the nearby Prosperstraße site give a physical sense of the land that industrial activity affected. Use the city’s visitor or planning information if you want to distinguish the routes and the places open to the public. Present-day attractions in this area have different entrances and functions. A short visit that only goes to the Tetrahedron can still reveal what made a hill of this size possible. On a longer outing, note how the roads and other land around the hills connect to the city. The changing uses of these areas are part of Bottrop’s contemporary story."
+      "text": "The Beckstraße hill and the nearby Prosperstraße site give a physical sense of the land that industrial activity affected. Use the city’s visitor or planning information if you want to distinguish the routes and the places open to the public. Present-day attractions in this area have different entrances and functions. A short visit that only goes to the Tetrahedron can still reveal what made a hill of this size possible. On a longer outing, note how the roads and other land around the hills connect to the city. The changing uses of these areas are part of Bottrop’s contemporary story.",
+      "photo": {
+        "author": "noebse",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "views-bottrop.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Propsteikirche_St._Cyriakus_Bottrop.JPG",
+        "w": 500,
+        "h": 667,
+        "commonsCopy": true,
+        "caption": "St Cyriacus · Bottrop",
+        "alt": "St Cyriacus · Bottrop",
+        "context": false
+      }
     },
     {
       "id": "featured-5",

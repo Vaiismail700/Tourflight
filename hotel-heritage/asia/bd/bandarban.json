@@ -84,6 +84,45 @@
         "caption": "The Sangu River in Bandarban",
         "context": true
       }
+    },
+    {
+      "id": "visit-4",
+      "title": "A closer look at Sangu River Bandarban",
+      "text": "A load carried down a steep hillside is likely to travel in different packaging from one moved along a river. From the public market look for baskets, bundles and the ways produce is protected from rain. Ask a vendor about a familiar fruit before attempting to identify a community from its clothes. People who come here to work have a story beyond their appearance.",
+      "more": [
+        "Take the name of the river along when comparing older accounts of the valley. The spelling Sanghu also appears. Check the district administration’s current guidance before arranging an excursion beyond the town, especially where a route crosses community land."
+      ],
+      "photo": {
+        "author": "IqbalHossain",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-bandarban.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Bandarban_City_02.jpg",
+        "w": 960,
+        "h": 720,
+        "commonsCopy": true,
+        "caption": "Street scene · Bandarban",
+        "alt": "Street scene · Bandarban",
+        "context": false
+      }
+    },
+    {
+      "id": "visit-5",
+      "title": "The cost of changing hands",
+      "text": "A boat can carry the equivalent of many cartloads, yet the advantage vanishes for a while at the point of unloading. A landing needs a level surface, somewhere to hold goods out of the weather and a way to settle who received them. Examine a historic image for small craft beside larger vessels. Shallow boats could complete the journey when depth, tides or a crowded bank kept a ship from drawing alongside. Their crews knew routes that changed with the water.",
+      "more": [
+        "For Sangu River Bandarban, a useful starting point is the point where water meets a working bank. Look for a ramp, a mooring or an opening for storage. Compare the needs of a carrier with a heavy load with those of a buyer checking a delivery. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "What to expect outdoors in Bandarban",
+      "text": "For a trip built around Sangu River Bandarban, two months worth comparing near Bandarban are April (27.3°C, about 96 mm of precipitation) and January (17.7°C, about 7 mm of precipitation). The longer day in April gives about 102 extra minutes of light. January has about 89 mm less precipitation over the month.",
+      "more": [
+        "The warmest monthly mean in this part of Bandarban is 27.3°C in April. The coolest is 17.7°C in January. For a long day outdoors compare that with the 10.8 hours of light around the middle of January. On a hot day, leave the exposed part of the visit to Sangu River Bandarban for early morning. A hotel within easy reach of a midday rest can make a second outing near Bandarban bazaar much more comfortable.",
+        "For a route including Bandarban bazaar, the largest contrast in wet weather is between July and January. The estimates are 776 and 7 mm respectively. A monthly total gives no count of rainy days. It can include a few heavy storms or many short showers.",
+        "These figures use NASA POWER regional averages for 2001–2025 around Bandarban. Temperatures include nights. Monthly precipitation is estimated from the daily mean. Day length uses the latitude and a level horizon around the fifteenth of the month. Buildings and hills can cut the light short."
+      ]
     }
   ],
   "editorialLinks": [
@@ -111,6 +150,16 @@
       "section": "walk",
       "label": "Explore the history of Rangamati",
       "url": "/hotels/asia/bd/Rangamati.html"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Map search for Sangu River Bandarban",
+      "url": "https://www.google.com/maps/search/?api=1&query=Sangu%20River%20Bandarban%2C%20Bandarban"
+    },
+    {
+      "section": "chapter-6",
+      "label": "NASA POWER data for Bandarban",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=92.22&latitude=22.198&format=JSON"
     }
   ],
   "sources": [

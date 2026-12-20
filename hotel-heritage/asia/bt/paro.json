@@ -65,6 +65,53 @@
         "alt": "Rinpung Dzong in the Paro valley, Bhutan",
         "context": true
       }
+    },
+    {
+      "id": "visit-3",
+      "title": "A closer look at Rinpung Dzong",
+      "text": "Compare the view up from the approach with a view back down the valley from a permitted point near the old watchtower. A building placed for observation can remain conspicuous long after its use has changed. The relationship between the river crossing and the dzong brings everyday movement into the same landscape as the great religious occasions for which the valley is known.",
+      "more": [
+        "The Bhutanese name Ta Dzong can appear in directions to the museum. Distinguish that destination from the larger Rinpung Dzong below it. If you have luggage, agree on a vehicle meeting point before taking a route that continues on foot between different levels of the valley."
+      ],
+      "photo": {
+        "author": "Doctor 17",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-paro.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:View_of_Paro_from_Tenchen_Gonpa.jpg",
+        "w": 960,
+        "h": 720,
+        "commonsCopy": true,
+        "caption": "Valley from above · Paro",
+        "alt": "Valley from above · Paro",
+        "context": false
+      }
+    },
+    {
+      "id": "visit-4",
+      "title": "How an approach was controlled",
+      "text": "A fortress had to admit supplies in ordinary conditions and control movement in an emergency. A narrow opening makes an arrival easier to check but can also delay essential deliveries. Look for space beside a gateway where an animal or cart might wait while another passed. Modern roads often take a much gentler line than an old approach. Compare the gradient on a historical plan before using a convenient modern path to explain how the original entrance worked.",
+      "more": [
+        "For Rinpung Dzong, a useful starting point is the first point at which an arrival can be seen. Look for a bend, a change of height or a restricted opening. Compare the needs of an arrival carrying provisions with those of a lookout responsible for the approach. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-5",
+      "title": "What to expect outdoors in Paro",
+      "text": "If an evening walk matters to you, compare June with October. At the latitude of Paro, the two offer roughly 13.7 and 11.3 hours of light a day. Mean temperatures are 12.1°C and 7.1°C respectively. October has about 102 mm less precipitation over the month.",
+      "more": [
+        "At the warm end of the calendar, July (12.6°C, about 259 mm of precipitation) presents a different packing problem from January (-1.6°C, about 5 mm of precipitation). The monthly mean includes cool nights. On a sunny afternoon at Rinpung Dzong, the temperature on exposed paving can feel quite different from a shaded street. Carry a layer that will work for the return from National Museum of Bhutan. With only about 10.5 hours of light around mid-January, take the outdoor views first and check the return path for ice after a freeze.",
+        "July averages about 259 mm near Paro, against 2 mm in December. In the wetter period, keep a gap before any timed appointment near Rinpung Dzong. An unexpected shower matters more on a tight connection than it does on a walk you can shorten.",
+        "For Paro the comparison uses NASA POWER data averaged over January 2001 to December 2025. The totals use the daily precipitation rate multiplied by days in a typical year’s month. The daylight estimate is for midmonth over an unobstructed horizon. Check a local forecast shortly before travelling."
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "How much time to set aside",
+      "text": "If you have a morning in Paro, set aside 70 minutes for Rinpung Dzong. Spend the first 20 finding a public viewpoint and identifying the first point at which an arrival can be seen. The remaining 50 minutes are for the part you came to see. When admission involves a tour or a service is in progress, adapt the plan to the host’s arrangements.",
+      "more": [
+        "With three hours available, a further 50 minutes at National Museum of Bhutan would leave 60 minutes for the entire journey between stops, a break and any waiting. Check those costs in time before booking a second entrance. If the margin disappears, keep Rinpung Dzong and leave the comparison for a separate visit."
+      ]
     }
   ],
   "editorialLinks": [
@@ -92,6 +139,16 @@
       "section": "chapter-2",
       "label": "Drukair · The 1983 opening of the air link",
       "url": "https://drukair.com.bt/wp-content/uploads/2026/04/ECOPY-Druk-Air-Annual-Report_2024-updated.pdf#page=7"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Map search for Rinpung Dzong",
+      "url": "https://www.google.com/maps/search/?api=1&query=Rinpung%20Dzong%2C%20Paro"
+    },
+    {
+      "section": "chapter-5",
+      "label": "NASA POWER data for Paro",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=89.417&latitude=27.433&format=JSON"
     }
   ],
   "sources": [

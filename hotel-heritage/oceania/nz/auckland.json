@@ -66,6 +66,53 @@
         "caption": "Auckland viewed from the Sky Tower",
         "context": true
       }
+    },
+    {
+      "id": "visit-3",
+      "title": "A closer look at Maungawhau",
+      "text": "Look from a permitted path across the volcanic field towards the water. The narrow land between harbours made journeys possible across what looks like a substantial barrier on a road map. Terraces on a volcanic cone can be traces of occupation. Respect signs protecting the summit and use a plan to understand the older pā.",
+      "more": [
+        "The Māori and English forms of a place name can appear side by side. Keeping both Maungawhau and Mount Eden on a saved map makes older accounts and newer visitor signs easier to connect."
+      ],
+      "photo": {
+        "author": "elpinto007",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "file": "views-auckland.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Auckland_skyline_-_May_2024_%282%29.jpg",
+        "w": 960,
+        "h": 522,
+        "commonsCopy": true,
+        "caption": "Skyline from the harbour · Auckland",
+        "alt": "Skyline from the harbour · Auckland",
+        "context": false
+      }
+    },
+    {
+      "id": "visit-4",
+      "title": "A landscape made by work",
+      "text": "A view through trees depends on years of decisions about pruning, replacement and the height at which branches begin. Look for a stem much younger than its neighbours. Replacing a single tree keeps the avenue alive but changes the shade and the rhythm of the approach for decades. Near a slope the width of a path also determines whether equipment can reach a planting bed easily. A service entrance can explain an unexpected interruption in a formal design.",
+      "more": [
+        "For Maungawhau, a useful starting point is the first bend that changes a distant view. Look for a path edge, retaining wall or break in planting. Compare the needs of a gardener carrying tools with those of a visitor following the planned view. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-5",
+      "title": "What to expect outdoors in Auckland",
+      "text": "For a trip built around Maungawhau, two months worth comparing near Auckland are December (18.2°C, about 81 mm of precipitation) and March (19.1°C, about 72 mm of precipitation). The longer day in December gives about 138 extra minutes of light. March has about 9 mm less precipitation over the month.",
+      "more": [
+        "The warmest monthly mean in this part of Auckland is 20.4°C in February. The coolest is 11.4°C in July. For a long day outdoors compare that with the 9.7 hours of light around the middle of July. The monthly mean includes cool nights. On a sunny afternoon at Maungawhau, the temperature on exposed paving can feel quite different from a shaded street. Carry a layer that will work for the return from Waitematā Harbour.",
+        "For a route including Waitematā Harbour, the largest contrast in wet weather is between May and November. The estimates are 118 and 52 mm respectively. A monthly total gives no count of rainy days. It can include a few heavy storms or many short showers.",
+        "These figures use NASA POWER regional averages for 2001–2025 around Auckland. Temperatures include nights. Monthly precipitation is estimated from the daily mean. Day length uses the latitude and a level horizon around the fifteenth of the month. Buildings and hills can cut the light short."
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "How much time to set aside",
+      "text": "For a first visit I would give Maungawhau about 45 minutes of attention, allowing a separate 25 minutes to find a useful viewpoint and get oriented. Start with the first bend that changes a distant view. If someone else is leading the group, ask about a path edge, retaining wall or break in planting while the surroundings are still in view.",
+      "more": [
+        "A three-hour block can also accommodate a 30-minute look at Waitematā Harbour if the journeys, any queues and a rest together fit within 80 minutes. That is the time left in this example, not a prediction of local transport. Check the public entrance before deciding to combine the two. A guided visit with a fixed duration takes priority over these estimates."
+      ]
     }
   ],
   "editorialLinks": [
@@ -98,6 +145,16 @@
       "section": "chapter-1",
       "label": "Auckland Council · Central waterfront and the Waihorotiu Stream",
       "url": "https://www.aucklandcouncil.govt.nz/ResourceConsentDocuments/CST60441513-2%20-%20AEE%20%28updated%20version%20April%202025%29.pdf#page=13"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Map search for Maungawhau",
+      "url": "https://www.google.com/maps/search/?api=1&query=Maungawhau%2C%20Auckland"
+    },
+    {
+      "section": "chapter-5",
+      "label": "NASA POWER data for Auckland",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=174.765&latitude=-36.849&format=JSON"
     }
   ],
   "sources": [

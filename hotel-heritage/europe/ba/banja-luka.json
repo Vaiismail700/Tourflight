@@ -36,7 +36,20 @@
     {
       "id": "extended-3",
       "title": "Give Ferhadija and the civic buildings distinct time",
-      "text": "The Ferhadija Mosque is an Ottoman landmark reconstructed after destruction in the 1990s. Read about its history and the reconstruction through a reliable source before making an inference about the date of anything visible on site. Respect its religious use and verify visitor arrangements separately. Take time outside to consider how the mosque is approached from adjacent streets and how its scale affects a wider public way.\n\nIn another part of the centre, Banski Dvor and the ensemble associated with the Vrbas Banovina bring a later administrative period into view. Check current venue programmes if you intend to enter for a public event. Walk between the two settings instead of expecting an individual landmark to represent the whole city. The distance brings different institutions into the same map and leaves room to understand what each did."
+      "text": "The Ferhadija Mosque is an Ottoman landmark reconstructed after destruction in the 1990s. Read about its history and the reconstruction through a reliable source before making an inference about the date of anything visible on site. Respect its religious use and verify visitor arrangements separately. Take time outside to consider how the mosque is approached from adjacent streets and how its scale affects a wider public way.\n\nIn another part of the centre, Banski Dvor and the ensemble associated with the Vrbas Banovina bring a later administrative period into view. Check current venue programmes if you intend to enter for a public event. Walk between the two settings instead of expecting an individual landmark to represent the whole city. The distance brings different institutions into the same map and leaves room to understand what each did.",
+      "photo": {
+        "author": "Tomas Damjanovic Banjaluka",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-banja-luka.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:NKD115_Saborna_crkva_Hrista_spasitelja_Banja_Luka_RS_BiH.jpg",
+        "w": 960,
+        "h": 540,
+        "commonsCopy": true,
+        "caption": "Cathedral of Christ the Saviour · Banja Luka",
+        "alt": "Cathedral of Christ the Saviour · Banja Luka",
+        "context": false
+      }
     },
     {
       "id": "extended-4",

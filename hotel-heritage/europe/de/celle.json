@@ -47,7 +47,20 @@
     {
       "id": "extended-4",
       "title": "Use the Bomann Museum to read domestic and regional work",
-      "text": "The Bomann Museum provides a visit that can complement the hours spent around the castle and town centre. Check what is displayed and choose a theme such as domestic life, farming or crafts. A group of objects or a reconstructed setting gives evidence at a different scale from the public architecture outside. Look at how a tool or furnishing was used and where in the region it came from. The comparison helps give a more precise account of Celle than taking the preserved streets as an illustration of a whole landscape. Set enough of the morning or afternoon aside that you can read a few labels carefully."
+      "text": "The Bomann Museum provides a visit that can complement the hours spent around the castle and town centre. Check what is displayed and choose a theme such as domestic life, farming or crafts. A group of objects or a reconstructed setting gives evidence at a different scale from the public architecture outside. Look at how a tool or furnishing was used and where in the region it came from. The comparison helps give a more precise account of Celle than taking the preserved streets as an illustration of a whole landscape. Set enough of the morning or afternoon aside that you can read a few labels carefully.",
+      "photo": {
+        "author": "No machine-readable author provided. Pschemp assumed (based on copyright claims).",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "views-celle.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Celle4.jpg",
+        "w": 960,
+        "h": 707,
+        "commonsCopy": true,
+        "caption": "Old town streets · Celle",
+        "alt": "Old town streets · Celle",
+        "context": false
+      }
     },
     {
       "id": "extended-5",

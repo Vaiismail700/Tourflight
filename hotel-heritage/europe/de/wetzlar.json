@@ -47,7 +47,20 @@
     {
       "id": "extended-1",
       "title": "Approach the cathedral as a public landmark",
-      "text": "The old town of Wetzlar has steep approaches and short changes of view. Start near a public square where you can see how the cathedral's unfinished and layered form relates to the buildings around it. Give a walk around the exterior as much attention as a fixed interior visit. The building contains evidence of changes in design over time; a local guide or published interpretation can help make sense of the different parts. It also has a history of serving different Christian communities. Check current visitor arrangements and remember that worship may determine access. Take one approach down toward the river and a different return if the terrain suits the group. This gives an idea of how quickly religious and mercantile settings change scale."
+      "text": "The old town of Wetzlar has steep approaches and short changes of view. Start near a public square where you can see how the cathedral's unfinished and layered form relates to the buildings around it. Give a walk around the exterior as much attention as a fixed interior visit. The building contains evidence of changes in design over time; a local guide or published interpretation can help make sense of the different parts. It also has a history of serving different Christian communities. Check current visitor arrangements and remember that worship may determine access. Take one approach down toward the river and a different return if the terrain suits the group. This gives an idea of how quickly religious and mercantile settings change scale.",
+      "photo": {
+        "author": "Krusto",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "file": "views-wetzlar.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Wetzlarskyline.jpg",
+        "w": 960,
+        "h": 720,
+        "commonsCopy": true,
+        "caption": "River and skyline · Wetzlar",
+        "alt": "River and skyline · Wetzlar",
+        "context": false
+      }
     },
     {
       "id": "extended-2",

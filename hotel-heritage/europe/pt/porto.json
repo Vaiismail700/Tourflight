@@ -81,6 +81,32 @@
         "caption": "Tile panels in the entrance hall of São Bento station",
         "alt": "Tile panels in the entrance hall of São Bento station"
       }
+    },
+    {
+      "id": "visit-4",
+      "title": "A closer look at Dom Luís I Bridge",
+      "text": "Compare the two levels of the crossing from the bank. Imagine delivering a load to a riverside warehouse and then travelling between the higher parts of the two settlements. A bridge with two decks can save an enormous amount of climbing if the traveller starts on the right level.",
+      "more": [
+        "The opposite riverbank belongs to Vila Nova de Gaia. Many photographs labelled Porto are taken looking back from there. Mark which bank contains your accommodation before selecting an evening meal and a route home. The lowest riverside streets are particularly deceptive when the destination lies well above them."
+      ]
+    },
+    {
+      "id": "visit-5",
+      "title": "A crossing in three parts",
+      "text": "Divide a crossing into the two approaches and the span between them. Engineering drawings often emphasise the middle, while a traveller with a heavy load may remember the steepest approach. A bank protected from erosion can move the start of the climb away from the water. Compare a view taken along the deck with one from a lawful riverside path. The side view reveals the supports and the space left for high water, which can be difficult to judge from above.",
+      "more": [
+        "For Dom Luís I Bridge, a useful starting point is the point where the approach becomes a crossing. Look for a change in paving, gradient or width. Compare the needs of a pedestrian approaching from the lower bank with those of someone carrying goods across the span. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "What to expect outdoors in Porto",
+      "text": "If an evening walk matters to you, compare July with April. At the latitude of Porto, the two offer roughly 14.7 and 13.2 hours of light a day. Mean temperatures are 19.9°C and 13.7°C respectively. July has about 78 mm less precipitation over the month.",
+      "more": [
+        "At the warm end of the calendar, August (20.3°C, about 22 mm of precipitation) presents a different packing problem from January (10.5°C, about 138 mm of precipitation). The monthly mean includes cool nights. On a sunny afternoon at Dom Luís I Bridge, the temperature on exposed paving can feel quite different from a shaded street. Carry a layer that will work for the return from Ribeira Porto. For a long day outdoors compare that with the 9.4 hours of light around the middle of January.",
+        "January averages about 138 mm near Porto, against 13 mm in July. In the wetter period, keep a gap before any timed appointment near Dom Luís I Bridge. An unexpected shower matters more on a tight connection than it does on a walk you can shorten.",
+        "For Porto the comparison uses NASA POWER data averaged over January 2001 to December 2025. The totals use the daily precipitation rate multiplied by days in a typical year’s month. The daylight estimate is for midmonth over an unobstructed horizon. Check a local forecast shortly before travelling."
+      ]
     }
   ],
   "editorialLinks": [
@@ -113,6 +139,16 @@
       "section": "walk",
       "label": "Read about Lisbon’s seafaring heritage",
       "url": "/hotels/europe/pt/Lisbon.html"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Map search for Dom Luís I Bridge",
+      "url": "https://www.google.com/maps/search/?api=1&query=Dom%20Lu%C3%ADs%20I%20Bridge%2C%20Porto"
+    },
+    {
+      "section": "chapter-6",
+      "label": "NASA POWER data for Porto",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-8.611&latitude=41.15&format=JSON"
     }
   ],
   "sources": [

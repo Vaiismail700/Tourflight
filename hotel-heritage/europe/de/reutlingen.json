@@ -47,7 +47,20 @@
     {
       "id": "extended-1",
       "title": "Read the market as something people still use",
-      "text": "Start at the market square. Look along the pedestrian routes to see where shopfronts become public space and how a landmark helps visitors find their way back. Reutlingen's history as a free imperial city makes its civic institutions a useful starting point. Consult the city archive for the actual dates and histories of particular buildings. The surviving shape of an old centre reflects changes in trade and rebuilding as well as earlier decisions about where to establish a market. Watch for a smaller lane that lets you see the space on the return from a different angle. Under an hour is enough for a first circuit if you leave time to stop. Give another part of the day to an interior or a longer outing."
+      "text": "Start at the market square. Look along the pedestrian routes to see where shopfronts become public space and how a landmark helps visitors find their way back. Reutlingen's history as a free imperial city makes its civic institutions a useful starting point. Consult the city archive for the actual dates and histories of particular buildings. The surviving shape of an old centre reflects changes in trade and rebuilding as well as earlier decisions about where to establish a market. Watch for a smaller lane that lets you see the space on the return from a different angle. Under an hour is enough for a first circuit if you leave time to stop. Give another part of the day to an interior or a longer outing.",
+      "photo": {
+        "author": "Ra Boe",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "views-reutlingen.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Reutlingen_04_%28RaBoe%29.jpg",
+        "w": 500,
+        "h": 667,
+        "commonsCopy": true,
+        "caption": "Old town lane · Reutlingen",
+        "alt": "Old town lane · Reutlingen",
+        "context": false
+      }
     },
     {
       "id": "extended-2",

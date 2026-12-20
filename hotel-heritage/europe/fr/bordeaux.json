@@ -73,7 +73,20 @@
     {
       "id": "extended-2",
       "title": "Walk from the river towards the commercial streets",
-      "text": "Choose one route from the quays into the streets and keep a second route for the return. The buildings nearer the water gave the city a public face, but the lanes and squares farther inland offer other evidence about how trade and daily life were organised. Look for changes in the space available to stand, sell things or move goods. This walk will be more informative after you have seen a stretch of the river and its curve. For a short visit, choose a single square or market district for a longer pause instead of trying to follow every riverfront building to its inland counterpart."
+      "text": "Choose one route from the quays into the streets and keep a second route for the return. The buildings nearer the water gave the city a public face, but the lanes and squares farther inland offer other evidence about how trade and daily life were organised. Look for changes in the space available to stand, sell things or move goods. This walk will be more informative after you have seen a stretch of the river and its curve. For a short visit, choose a single square or market district for a longer pause instead of trying to follow every riverfront building to its inland counterpart.",
+      "photo": {
+        "author": "Phillip Maiwald (Nikopol)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "views-bordeaux.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Bordeaux_place_de_la_bourse_with_tram.JPG",
+        "w": 960,
+        "h": 642,
+        "commonsCopy": true,
+        "caption": "Place de la Bourse · Bordeaux",
+        "alt": "Place de la Bourse · Bordeaux",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

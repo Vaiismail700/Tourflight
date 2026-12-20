@@ -31,7 +31,20 @@
     {
       "id": "extended-2",
       "title": "Give the mining museum a focused question",
-      "text": "The Slovak Mining Museum operates individual venues with different access and programmes. If you are considering an underground visit, confirm its current requirements, entry point and what clothing or footwear is advised. Treat that experience as a scheduled outing distinct from walking around historic squares. Ask how workers reached or moved through the mine, how material came out, or how the same space dealt with water. Focusing on one operation gives the visit clear purpose.\n\nAfterwards, use an ordinary public walk back towards town to consider the relation between the work and where people lived. Some museum objects describe mining in a wider region and should be placed by their recorded origin. The industrial heritage is best understood when an outdoor or interior stop is given enough room to explain how practical work was done, and how an institution later preserved evidence of it."
+      "text": "The Slovak Mining Museum operates individual venues with different access and programmes. If you are considering an underground visit, confirm its current requirements, entry point and what clothing or footwear is advised. Treat that experience as a scheduled outing distinct from walking around historic squares. Ask how workers reached or moved through the mine, how material came out, or how the same space dealt with water. Focusing on one operation gives the visit clear purpose.\n\nAfterwards, use an ordinary public walk back towards town to consider the relation between the work and where people lived. Some museum objects describe mining in a wider region and should be placed by their recorded origin. The industrial heritage is best understood when an outdoor or interior stop is given enough room to explain how practical work was done, and how an institution later preserved evidence of it.",
+      "photo": {
+        "author": "Jacquesverlaeken",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "views-banska-stiavnica-schemnitz.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Bansk%C3%A1_%C5%A0tiavnica_40326.jpg",
+        "w": 960,
+        "h": 720,
+        "commonsCopy": true,
+        "caption": "Town square · Banska Stiavnica (Schemnitz)",
+        "alt": "Town square · Banska Stiavnica (Schemnitz)",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

@@ -84,6 +84,51 @@
         "caption": "A tea garden in Sreemangal",
         "context": true
       }
+    },
+    {
+      "id": "visit-4",
+      "title": "A closer look at Bangladesh Tea Research Institute",
+      "text": "An unopened packet of tea hides a chain of judgements. Workers select leaves in the field, the factory controls the transformation of the leaf and tasters compare batches. Ask a seller which difference in preparation explains the contrast between two cups. An answer based on grade, brewing time or blending is often more revealing than a description of the colour of the hills.",
+      "more": [],
+      "photo": {
+        "author": "Abu Sayeed",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-sreemangal.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Adi_nilkonto_tea_cabin%2C_srimongol.jpg",
+        "w": 960,
+        "h": 720,
+        "commonsCopy": true,
+        "caption": "Tea cabin · Sreemangal",
+        "alt": "Tea cabin · Sreemangal",
+        "context": false
+      }
+    },
+    {
+      "id": "visit-5",
+      "title": "Follow the bottleneck",
+      "text": "Try working backwards from a finished product or a completed journey. Identify the last task that had to be finished before delivery. What happened if the person or machine responsible was unavailable for an hour? A store of partly completed work can sometimes keep a line moving through an interruption. In other circumstances the whole operation stops. The room allowed for waiting and the distance between successive operations help explain why a seemingly simple change in equipment could alter an entire workplace.",
+      "more": [
+        "For Bangladesh Tea Research Institute, a useful starting point is the narrowest point in the production sequence. Look for a space where goods or people could wait. Compare the needs of a worker handling raw material with those of the person responsible for dispatch. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "What to expect outdoors in Sreemangal",
+      "text": "For a trip built around Bangladesh Tea Research Institute, two months worth comparing near Sreemangal are October (26°C, about 203 mm of precipitation) and January (17.2°C, about 11 mm of precipitation). The longer day in October gives about 42 extra minutes of light. January has about 192 mm less precipitation over the month.",
+      "more": [
+        "The warmest monthly mean in this part of Sreemangal is 28.5°C in July. The coolest is 17.2°C in January. For a long day outdoors compare that with the 10.7 hours of light around the middle of January. On a hot day, leave the exposed part of the visit to Bangladesh Tea Research Institute for early morning. A hotel within easy reach of a midday rest can make a second outing near Sreemangal tea market much more comfortable.",
+        "For a route including Sreemangal tea market, the largest contrast in wet weather is between June and January. The estimates are 574 and 11 mm respectively. A monthly total gives no count of rainy days. It can include a few heavy storms or many short showers.",
+        "These figures use NASA POWER regional averages for 2001–2025 around Sreemangal. Temperatures include nights. Monthly precipitation is estimated from the daily mean. Day length uses the latitude and a level horizon around the fifteenth of the month. Buildings and hills can cut the light short."
+      ]
+    },
+    {
+      "id": "visit-7",
+      "title": "How much time to set aside",
+      "text": "For a first visit I would give Bangladesh Tea Research Institute about 50 minutes of attention, allowing a separate 15 minutes to find a useful viewpoint and get oriented. Start with the narrowest point in the production sequence. If someone else is leading the group, ask about a space where goods or people could wait while the surroundings are still in view.",
+      "more": [
+        "A three-hour block can also accommodate a 40-minute look at Sreemangal tea market if the journeys, any queues and a rest together fit within 75 minutes. That is the time left in this example, not a prediction of local transport. Check the public entrance before deciding to combine the two. A guided visit with a fixed duration takes priority over these estimates."
+      ]
     }
   ],
   "editorialLinks": [
@@ -111,6 +156,16 @@
       "section": "walk",
       "label": "Explore the history of Sylhet",
       "url": "/hotels/asia/bd/Sylhet.html"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Map search for Bangladesh Tea Research Institute",
+      "url": "https://www.google.com/maps/search/?api=1&query=Bangladesh%20Tea%20Research%20Institute%2C%20Sreemangal"
+    },
+    {
+      "section": "chapter-6",
+      "label": "NASA POWER data for Sreemangal",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=91.733&latitude=24.308&format=JSON"
     }
   ],
   "sources": [

@@ -31,7 +31,20 @@
     {
       "id": "extended-2",
       "title": "Read the abbey as a living institution",
-      "text": "Melk Abbey is Benedictine, and the visitor spaces are part of an institution with continuing religious and educational functions. Check the abbey's published admissions, opening times and whether a particular tour or collection needs a booking. Notice what the public approach brings into view first and where access changes. When a route passes formal and quieter spaces, consider how the building allowed activities to take place at different scales.\n\nGive one set of rooms a particular question about residence, learning or public ceremony. At an exhibition, distinguish the long history of the place from later architectural decisions about its Baroque form. An account of an earlier institution and a view of a later major room can both be relevant without describing precisely the same period. Reserve enough time to go outside after your visit so the scale of the whole complex becomes apparent again."
+      "text": "Melk Abbey is Benedictine, and the visitor spaces are part of an institution with continuing religious and educational functions. Check the abbey's published admissions, opening times and whether a particular tour or collection needs a booking. Notice what the public approach brings into view first and where access changes. When a route passes formal and quieter spaces, consider how the building allowed activities to take place at different scales.\n\nGive one set of rooms a particular question about residence, learning or public ceremony. At an exhibition, distinguish the long history of the place from later architectural decisions about its Baroque form. An account of an earlier institution and a view of a later major room can both be relevant without describing precisely the same period. Reserve enough time to go outside after your visit so the scale of the whole complex becomes apparent again.",
+      "photo": {
+        "author": "C.Stadler/Bwag",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-melk.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Melk_-_Stift_%281%29.JPG",
+        "w": 960,
+        "h": 602,
+        "commonsCopy": true,
+        "caption": "Abbey above the town · Melk",
+        "alt": "Abbey above the town · Melk",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

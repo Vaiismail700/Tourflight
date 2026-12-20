@@ -40,7 +40,20 @@
     {
       "id": "extended-2",
       "title": "Explore the cathedral beyond its long view",
-      "text": "The cathedral was a major achievement of Romanesque architecture and is associated with the Salian dynasty. In the interior, look at the repeated bays and their effect on the length of the building. Learn where burial and commemorative functions were placed if the relevant area is open. Compare those spaces with the view from the open ground outside. The contrast makes it easier to understand the building both as a place of worship and as an expression of authority. Check current access to special areas independently of opening hours for the main church. If a service is taking place, make an exterior circuit and return at a suitable time. Leave enough room in the day to adjust to the schedule."
+      "text": "The cathedral was a major achievement of Romanesque architecture and is associated with the Salian dynasty. In the interior, look at the repeated bays and their effect on the length of the building. Learn where burial and commemorative functions were placed if the relevant area is open. Compare those spaces with the view from the open ground outside. The contrast makes it easier to understand the building both as a place of worship and as an expression of authority. Check current access to special areas independently of opening hours for the main church. If a service is taking place, make an exterior circuit and return at a suitable time. Leave enough room in the day to adjust to the schedule.",
+      "photo": {
+        "author": "Gerd Eichmann",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-speyer.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Speyer-08-Gedaechtniskirche-gje.jpg",
+        "w": 500,
+        "h": 625,
+        "commonsCopy": true,
+        "caption": "Memorial church · Speyer",
+        "alt": "Memorial church · Speyer",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

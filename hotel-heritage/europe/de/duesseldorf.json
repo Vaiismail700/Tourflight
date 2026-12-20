@@ -36,7 +36,20 @@
     {
       "id": "expanded-4",
       "title": "Climb from the water towards the streets",
-      "text": "Compare the steps by Burgplatz with a passage leading back into the Altstadt. On the river side, broad steps give people room to sit and take in the view. Coming back inland, look at how quickly the experience changes as the river disappears from view. This part of the article’s route takes little time and does much to connect the cities visitors encounter at ground level: a set of narrow streets and a broad public riverfront."
+      "text": "Compare the steps by Burgplatz with a passage leading back into the Altstadt. On the river side, broad steps give people room to sit and take in the view. Coming back inland, look at how quickly the experience changes as the river disappears from view. This part of the article’s route takes little time and does much to connect the cities visitors encounter at ground level: a set of narrow streets and a broad public riverfront.",
+      "photo": {
+        "author": "Dirk Eubel from Berlin",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "file": "views-dusseldorf.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Rheinkniebr%C3%BCcke_at_night.jpg",
+        "w": 640,
+        "h": 427,
+        "commonsCopy": true,
+        "caption": "Rhine crossing after dark · Düsseldorf",
+        "alt": "Rhine crossing after dark · Düsseldorf",
+        "context": false
+      }
     },
     {
       "id": "feature-3",

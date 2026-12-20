@@ -36,7 +36,20 @@
     {
       "id": "featured-4",
       "title": "View the palace and Löwenburg as different buildings",
-      "text": "Schloss Wilhelmshöhe and the Löwenburg can add an architectural visit to the landscape walk. Look up the building and entrance individually if you intend to see an exhibition or join a tour. The palace and the castle-like forms of the Löwenburg offer distinctly different ways of presenting a building within a planned landscape. A useful outdoor comparison is to see how each position changes the relationship between the building, open ground and nearby trees. If your group wants more time inside the palace, make that the main stop and use only a selected stretch of the park for the walk."
+      "text": "Schloss Wilhelmshöhe and the Löwenburg can add an architectural visit to the landscape walk. Look up the building and entrance individually if you intend to see an exhibition or join a tour. The palace and the castle-like forms of the Löwenburg offer distinctly different ways of presenting a building within a planned landscape. A useful outdoor comparison is to see how each position changes the relationship between the building, open ground and nearby trees. If your group wants more time inside the palace, make that the main stop and use only a selected stretch of the park for the walk.",
+      "photo": {
+        "author": "Tsungam",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-kassel.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kassel_-_2017-09-21_-_Schloss_Wilhelmsh%C3%B6he_%2807%29.jpg",
+        "w": 960,
+        "h": 640,
+        "commonsCopy": true,
+        "caption": "Palace façade · Kassel",
+        "alt": "Palace façade · Kassel",
+        "context": false
+      }
     },
     {
       "id": "featured-5",

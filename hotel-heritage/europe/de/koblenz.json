@@ -36,7 +36,20 @@
     {
       "id": "extended-4",
       "title": "Walk the older streets after seeing the broad view",
-      "text": "Choose a route from the confluence into a series of smaller streets and squares in the Altstadt. Look at how the routes change from open public space near the rivers to closer commercial and residential fronts in the centre. At a named square, consider which buildings are civic, religious or used for trade. A short walk around the Basilica of St Castor and nearby public approaches gives another scale beside the higher fortress. Check worship and visitor arrangements if you plan to enter any church. For a brief visit, a slow exterior route can connect the main public places without relying on several admission schedules."
+      "text": "Choose a route from the confluence into a series of smaller streets and squares in the Altstadt. Look at how the routes change from open public space near the rivers to closer commercial and residential fronts in the centre. At a named square, consider which buildings are civic, religious or used for trade. A short walk around the Basilica of St Castor and nearby public approaches gives another scale beside the higher fortress. Check worship and visitor arrangements if you plan to enter any church. For a brief visit, a slow exterior route can connect the main public places without relying on several admission schedules.",
+      "photo": {
+        "author": "Holger Weinandt",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "views-koblenz.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Schloss_Stolzenfels_01_Koblenz_2015.jpg",
+        "w": 960,
+        "h": 640,
+        "commonsCopy": true,
+        "caption": "Stolzenfels Castle · Koblenz",
+        "alt": "Stolzenfels Castle · Koblenz",
+        "context": false
+      }
     },
     {
       "id": "extended-5",

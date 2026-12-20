@@ -81,6 +81,38 @@
         "caption": "The Ten Wijngaerde beguinage in Bruges",
         "alt": "The Ten Wijngaerde beguinage in Bruges"
       }
+    },
+    {
+      "id": "visit-4",
+      "title": "A closer look at Bruges Markt",
+      "text": "A painted reflection on a metal jug can take the eye straight into the domestic world of a prosperous trading household. Study a small object in an early Netherlandish painting and ask where its material might have come from. A market square explains how a merchant met a customer. A painted interior shows what that customer might have wanted to take home.",
+      "more": []
+    },
+    {
+      "id": "visit-5",
+      "title": "A detail worth a second look",
+      "text": "A maker can exaggerate a feature that will eventually be seen high above the viewer. A hand that looks too large in a close photograph may read perfectly from below. Consider the effect of a dark background and the direction of light before deciding what catches the eye. A detail in deep shadow at one hour can dominate a picture made at another. On delicate surfaces use the light already available and keep hands and equipment away from the work.",
+      "more": [
+        "For Bruges Markt, a useful starting point is the outline that remains visible at a distance. Look for a small change of texture, gesture or colour. Compare the needs of a craftsperson working at arm’s length with those of someone seeing the finished work from across a room or street. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "What to expect outdoors in Bruges",
+      "text": "For a trip built around Bruges Markt, two months worth comparing near Bruges are July (17.9°C, about 74 mm of precipitation) and April (9.4°C, about 39 mm of precipitation). The longer day in July gives about 132 extra minutes of light. April has about 35 mm less precipitation over the month.",
+      "more": [
+        "The warmest monthly mean in this part of Bruges is 17.9°C in July. The coolest is 3.4°C in January. With only about 8.2 hours of light around mid-January, take the outdoor views first and check the return path for ice after a freeze. The monthly mean includes cool nights. On a sunny afternoon at Bruges Markt, the temperature on exposed paving can feel quite different from a shaded street. Carry a layer that will work for the return from Groeningemuseum.",
+        "For a route including Groeningemuseum, the largest contrast in wet weather is between August and April. The estimates are 80 and 39 mm respectively. A monthly total gives no count of rainy days. It can include a few heavy storms or many short showers.",
+        "These figures use NASA POWER regional averages for 2001–2025 around Bruges. Temperatures include nights. Monthly precipitation is estimated from the daily mean. Day length uses the latitude and a level horizon around the fifteenth of the month. Buildings and hills can cut the light short."
+      ]
+    },
+    {
+      "id": "visit-7",
+      "title": "How much time to set aside",
+      "text": "For a first visit I would give Bruges Markt about 45 minutes of attention, allowing a separate 15 minutes to find a useful viewpoint and get oriented. Start with the outline that remains visible at a distance. If someone else is leading the group, ask about a small change of texture, gesture or colour while the surroundings are still in view.",
+      "more": [
+        "A three-hour block can also accommodate a 30-minute look at Groeningemuseum if the journeys, any queues and a rest together fit within 90 minutes. That is the time left in this example, not a prediction of local transport. Check the public entrance before deciding to combine the two. A guided visit with a fixed duration takes priority over these estimates."
+      ]
     }
   ],
   "editorialLinks": [
@@ -113,6 +145,16 @@
       "section": "walk",
       "label": "Follow the history of trade and canals in Amsterdam",
       "url": "/hotels/europe/nl/Amsterdam.html"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Map search for Bruges Markt",
+      "url": "https://www.google.com/maps/search/?api=1&query=Bruges%20Markt%2C%20Bruges"
+    },
+    {
+      "section": "chapter-6",
+      "label": "NASA POWER data for Bruges",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=3.224&latitude=51.209&format=JSON"
     }
   ],
   "sources": [

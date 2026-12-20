@@ -47,7 +47,20 @@
     {
       "id": "extended-1",
       "title": "Start in an industrial town rather than its neighbour",
-      "text": "Offenbach stands on the Main beside Frankfurt and has a separate history of production, migration and design. Make the approach to the centre from a known station or stop rather than focusing only on the distance to Frankfurt. A useful first walk links a commercial street near the market to the areas around the leather museum or Main. Notice how each point changes the character of the walk. A market supports everyday exchanges while a factory or museum reveals activity at a larger scale. Mark a crossing or transport stop for the return so you can follow the district where it interests you. The visit becomes easier when you have a purpose here as well as a good connection to other parts of the Rhine-Main area."
+      "text": "Offenbach stands on the Main beside Frankfurt and has a separate history of production, migration and design. Make the approach to the centre from a known station or stop rather than focusing only on the distance to Frankfurt. A useful first walk links a commercial street near the market to the areas around the leather museum or Main. Notice how each point changes the character of the walk. A market supports everyday exchanges while a factory or museum reveals activity at a larger scale. Mark a crossing or transport stop for the return so you can follow the district where it interests you. The visit becomes easier when you have a purpose here as well as a good connection to other parts of the Rhine-Main area.",
+      "photo": {
+        "author": "Adrianflamind",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-offenbach.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Offenbach_am_main_from_drone.jpg",
+        "w": 960,
+        "h": 540,
+        "commonsCopy": true,
+        "caption": "River and city · Offenbach",
+        "alt": "River and city · Offenbach",
+        "context": false
+      }
     },
     {
       "id": "extended-2",

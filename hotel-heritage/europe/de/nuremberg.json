@@ -36,7 +36,20 @@
     {
       "id": "featured-4",
       "title": "Use the Pegnitz to read the older streets",
-      "text": "Follow the river between public bridges for a second view of the centre. The Pegnitz runs through the old town, so short walks near the water can connect places that look like separate attractions on a list. Compare the views along the water with the busier streets a block or two away. There is no need to cross every bridge. Choose two viewpoints that show different relationships between the buildings and river and use them as the beginning and end of a loop. If you have luggage or limited walking time, locate the points where you can return most directly to your station or hotel."
+      "text": "Follow the river between public bridges for a second view of the centre. The Pegnitz runs through the old town, so short walks near the water can connect places that look like separate attractions on a list. Compare the views along the water with the busier streets a block or two away. There is no need to cross every bridge. Choose two viewpoints that show different relationships between the buildings and river and use them as the beginning and end of a loop. If you have luggage or limited walking time, locate the points where you can return most directly to your station or hotel.",
+      "photo": {
+        "author": "DALIBRI",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "views-nuremberg.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberger_Burg_im_Herbst_2013.jpg",
+        "w": 960,
+        "h": 638,
+        "commonsCopy": true,
+        "caption": "Castle in autumn · Nuremberg",
+        "alt": "Castle in autumn · Nuremberg",
+        "context": false
+      }
     },
     {
       "id": "featured-5",

@@ -31,7 +31,20 @@
     {
       "id": "extended-2",
       "title": "Compare the main square with the smaller streets around it",
-      "text": "The main square gathers civic buildings, religious architecture, museum premises and public memorials. Spend time in its edges, where a narrow street approaches a relatively broad public space. If you want to see the Goat Church or an interior connected with the square, verify opening and worship arrangements independently. Read local interpretation for the period of a specific building or sculpture rather than attributing the whole setting to a single style.\n\nTake a shorter walk through related streets after a museum or church. See how the width and rhythm of building fronts change within the small area. Some facades can be seen together from a central position, while others only appear in a sequence of short turns. That difference makes a return worthwhile after a meal or at a time when public activity is quieter. It also makes the walk around the historic core easy to adapt when an entrance is temporarily unavailable."
+      "text": "The main square gathers civic buildings, religious architecture, museum premises and public memorials. Spend time in its edges, where a narrow street approaches a relatively broad public space. If you want to see the Goat Church or an interior connected with the square, verify opening and worship arrangements independently. Read local interpretation for the period of a specific building or sculpture rather than attributing the whole setting to a single style.\n\nTake a shorter walk through related streets after a museum or church. See how the width and rhythm of building fronts change within the small area. Some facades can be seen together from a central position, while others only appear in a sequence of short turns. That difference makes a return worthwhile after a meal or at a time when public activity is quieter. It also makes the walk around the historic core easy to adapt when an entrance is temporarily unavailable.",
+      "photo": {
+        "author": "Thaler",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "views-sopron.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Storno-h%C3%A1z_T%C5%B1ztorony_%C3%A9s_V%C3%A1rosh%C3%A1za.jpg",
+        "w": 960,
+        "h": 640,
+        "commonsCopy": true,
+        "caption": "Storno House and Fire Tower · Sopron",
+        "alt": "Storno House and Fire Tower · Sopron",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

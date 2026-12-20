@@ -66,6 +66,53 @@
         "caption": "Frere Hall and Library in Karachi",
         "context": true
       }
+    },
+    {
+      "id": "visit-3",
+      "title": "A closer look at Frere Hall",
+      "text": "The stone of a civic building may have made a long journey before reaching a mason. Look for contrasting colours around an arch at Frere Hall. The harbour connected builders with distant suppliers, while local materials shaped the character of the city. At the coast, consider how the geography of commercial shipping differs from a shore used by families for an evening walk.",
+      "more": [
+        "The term Bandar Road survives in older accounts and public memory. Look for M. A. Jinnah Road on a current map when tracing the older commercial axis. It is a useful example of how a historic address can disappear from a search result while the street remains busy."
+      ],
+      "photo": {
+        "author": "Ktownboy103",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "file": "views-karachi.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Clifton_Karachi_View.jpg",
+        "w": 960,
+        "h": 516,
+        "commonsCopy": true,
+        "caption": "Clifton skyline · Karachi",
+        "alt": "Clifton skyline · Karachi",
+        "context": false
+      }
+    },
+    {
+      "id": "visit-4",
+      "title": "The cost of changing hands",
+      "text": "A boat can carry the equivalent of many cartloads, yet the advantage vanishes for a while at the point of unloading. A landing needs a level surface, somewhere to hold goods out of the weather and a way to settle who received them. Examine a historic image for small craft beside larger vessels. Shallow boats could complete the journey when depth, tides or a crowded bank kept a ship from drawing alongside. Their crews knew routes that changed with the water.",
+      "more": [
+        "For Frere Hall, a useful starting point is the point where water meets a working bank. Look for a ramp, a mooring or an opening for storage. Compare the needs of a carrier with a heavy load with those of a buyer checking a delivery. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-5",
+      "title": "What to expect outdoors in Karachi",
+      "text": "For a trip built around Frere Hall, two months worth comparing near Karachi are April (27.6°C, about 1 mm of precipitation) and January (19.6°C, about 6 mm of precipitation). The longer day in April gives about 120 extra minutes of light. April has about 5 mm less precipitation over the month.",
+      "more": [
+        "The warmest monthly mean in this part of Karachi is 30.5°C in June. The coolest is 19.6°C in January. For a long day outdoors compare that with the 10.6 hours of light around the middle of January. On a hot day, leave the exposed part of the visit to Frere Hall for early morning. A hotel within easy reach of a midday rest can make a second outing near Clifton Karachi much more comfortable.",
+        "For a route including Clifton Karachi, the largest contrast in wet weather is between August and April. The estimates are 73 and 1 mm respectively. A monthly total gives no count of rainy days. It can include a few heavy storms or many short showers.",
+        "These figures use NASA POWER regional averages for 2001–2025 around Karachi. Temperatures include nights. Monthly precipitation is estimated from the daily mean. Day length uses the latitude and a level horizon around the fifteenth of the month. Buildings and hills can cut the light short."
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "How much time to set aside",
+      "text": "For a first visit I would give Frere Hall about 30 minutes of attention, allowing a separate 15 minutes to find a useful viewpoint and get oriented. Start with the point where water meets a working bank. If someone else is leading the group, ask about a ramp, a mooring or an opening for storage while the surroundings are still in view.",
+      "more": [
+        "A three-hour block can also accommodate a 50-minute look at Clifton Karachi if the journeys, any queues and a rest together fit within 85 minutes. That is the time left in this example, not a prediction of local transport. Check the public entrance before deciding to combine the two. A guided visit with a fixed duration takes priority over these estimates."
+      ]
     }
   ],
   "editorialLinks": [
@@ -93,6 +140,16 @@
       "section": "chapter-2",
       "label": "State Bank of Pakistan · Historic opening of the central bank",
       "url": "https://archive.sbp.org.pk/about/history/h_moments.htm"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Map search for Frere Hall",
+      "url": "https://www.google.com/maps/search/?api=1&query=Frere%20Hall%2C%20Karachi"
+    },
+    {
+      "section": "chapter-5",
+      "label": "NASA POWER data for Karachi",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=67.01&latitude=24.86&format=JSON"
     }
   ],
   "sources": [

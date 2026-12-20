@@ -40,7 +40,20 @@
     {
       "id": "extended-2",
       "title": "Keep Luther's stay and the castle's later history distinct",
-      "text": "Martin Luther stayed at Wartburg after the Diet of Worms and worked there on a German translation of the New Testament. The site helps a visitor see what a stay under protection meant in terms of distance and living space. Ask how the room associated with him is interpreted and which characteristics of its present appearance belong to later commemoration. The castle also contains evidence from its life as a residence and from later building and restoration. Use the tour to distinguish its major phases by purpose. When you reach the town's Lutherhaus in another part of the day, you can compare a story set within a fortified site to one told in the streets of Eisenach."
+      "text": "Martin Luther stayed at Wartburg after the Diet of Worms and worked there on a German translation of the New Testament. The site helps a visitor see what a stay under protection meant in terms of distance and living space. Ask how the room associated with him is interpreted and which characteristics of its present appearance belong to later commemoration. The castle also contains evidence from its life as a residence and from later building and restoration. Use the tour to distinguish its major phases by purpose. When you reach the town's Lutherhaus in another part of the day, you can compare a story set within a fortified site to one told in the streets of Eisenach.",
+      "photo": {
+        "author": "Robert Scarth",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "file": "views-eisenach.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Nikolaikirche_and_Nikoliator.jpg",
+        "w": 500,
+        "h": 733,
+        "commonsCopy": true,
+        "caption": "St Nicholas and the gate · Eisenach",
+        "alt": "St Nicholas and the gate · Eisenach",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

@@ -36,7 +36,20 @@
     {
       "id": "featured-4",
       "title": "Make a gallery visit fit the city walk",
-      "text": "The LWL Museum for Art and Culture is another reason to allow time around Domplatz. Look up the exhibitions and collection on view and decide whether you want a short visit focused on one room or a longer stay. A collection visit can add something different to a walk framed around reconstructed architecture. It gives you objects you can date and whose material and purpose you can consider. Break the day at this point if your morning has been mainly on foot. The central location makes it practical to return to the cathedral or town hall area afterwards if weather or opening times affect your sequence."
+      "text": "The LWL Museum for Art and Culture is another reason to allow time around Domplatz. Look up the exhibitions and collection on view and decide whether you want a short visit focused on one room or a longer stay. A collection visit can add something different to a walk framed around reconstructed architecture. It gives you objects you can date and whose material and purpose you can consider. Break the day at this point if your morning has been mainly on foot. The central location makes it practical to return to the cathedral or town hall area afterwards if weather or opening times affect your sequence.",
+      "photo": {
+        "author": "Bernhard Kils",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "views-munster.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Muenster_Innenstadt.jpg",
+        "w": 960,
+        "h": 640,
+        "commonsCopy": true,
+        "caption": "City centre · Münster",
+        "alt": "City centre · Münster",
+        "context": false
+      }
     },
     {
       "id": "featured-5",

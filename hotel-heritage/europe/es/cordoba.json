@@ -81,6 +81,38 @@
         "caption": "Decorated west wall of Córdoba’s medieval synagogue",
         "alt": "Decorated west wall of Córdoba’s medieval synagogue"
       }
+    },
+    {
+      "id": "visit-4",
+      "title": "A closer look at Roman Bridge Córdoba",
+      "text": "Stand far enough back to see the line between the bridge and the religious precinct. Inside, compare the repeated low arches with the higher space of the cathedral crossing. The difference in height can be felt before the eye has sorted out the dates. Treat the ordinary movement of worshippers through the building as part of its current life.",
+      "more": []
+    },
+    {
+      "id": "visit-5",
+      "title": "Making space for devotion",
+      "text": "Begin by finding out which areas are intended for visitors. A quiet interior can be in active use even without a large congregation. From a permitted space, notice how a person arriving alone can pause without disturbing a gathering. Small arrangements for light, water, seating or the keeping of personal objects often reveal more about repeated visits than an ornate entrance. Save a group discussion for a public place outside and leave people at prayer or in mourning out of photographs.",
+      "more": [
+        "For Roman Bridge Córdoba, a useful starting point is the transition from a public route to a place of devotion. Look for a threshold or a place where movement pauses. Compare the needs of a regular member of the community with those of a guest attending for the first time. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "What to expect outdoors in Cordoba",
+      "text": "For a trip built around Roman Bridge Córdoba, two months worth comparing near Cordoba are May (18.8°C, about 33 mm of precipitation) and October (17.9°C, about 69 mm of precipitation). The longer day in May gives about 186 extra minutes of light. May has about 36 mm less precipitation over the month.",
+      "more": [
+        "The warmest monthly mean in this part of Cordoba is 28.1°C in August. The coolest is 7.3°C in January. For a long day outdoors compare that with the 9.7 hours of light around the middle of January. On a hot day, leave the exposed part of the visit to Roman Bridge Córdoba for early morning. A hotel within easy reach of a midday rest can make a second outing near Mezquita-Catedral much more comfortable.",
+        "For a route including Mezquita-Catedral, the largest contrast in wet weather is between October and July. The estimates are 69 and 1 mm respectively. A monthly total gives no count of rainy days. It can include a few heavy storms or many short showers.",
+        "These figures use NASA POWER regional averages for 2001–2025 around Cordoba. Temperatures include nights. Monthly precipitation is estimated from the daily mean. Day length uses the latitude and a level horizon around the fifteenth of the month. Buildings and hills can cut the light short."
+      ]
+    },
+    {
+      "id": "visit-7",
+      "title": "How much time to set aside",
+      "text": "For a first visit I would give Roman Bridge Córdoba about 30 minutes of attention, allowing a separate 25 minutes to find a useful viewpoint and get oriented. Start with the transition from a public route to a place of devotion. If someone else is leading the group, ask about a threshold or a place where movement pauses while the surroundings are still in view.",
+      "more": [
+        "A three-hour block can also accommodate a 30-minute look at Mezquita-Catedral if the journeys, any queues and a rest together fit within 95 minutes. That is the time left in this example, not a prediction of local transport. Check the public entrance before deciding to combine the two. A guided visit with a fixed duration takes priority over these estimates."
+      ]
     }
   ],
   "editorialLinks": [
@@ -113,6 +145,16 @@
       "section": "walk",
       "label": "Explore the history of Rome and its river city",
       "url": "/hotels/europe/it/Rome.html"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Map search for Roman Bridge Córdoba",
+      "url": "https://www.google.com/maps/search/?api=1&query=Roman%20Bridge%20C%C3%B3rdoba%2C%20Cordoba"
+    },
+    {
+      "section": "chapter-6",
+      "label": "NASA POWER data for Cordoba",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-4.78&latitude=37.89&format=JSON"
     }
   ],
   "sources": [

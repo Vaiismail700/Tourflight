@@ -31,7 +31,20 @@
     {
       "id": "extended-2",
       "title": "Give the brewery a question about production",
-      "text": "The Pilsner Urquell brewery is associated with the pale lager first brewed here in 1842. Check the operator's current route, booking and access before setting out. An industrial visit is most useful when you pick a stage of production to follow through the exhibition. Ask what the brewery needed in terms of materials, storage, vessels and distribution. Those requirements explain the scale of the site differently from a brief history of a name or a tasting.\n\nTreat any tasting on the tour and arrangements for admission according to the published venue rules. A visit can focus on the design and work of the brewery independently. Find out where the tour ends and how long you need to return to the central squares. Save a flexible meal, river walk or museum visit until afterward so that an overrun at one venue does not compromise another appointment."
+      "text": "The Pilsner Urquell brewery is associated with the pale lager first brewed here in 1842. Check the operator's current route, booking and access before setting out. An industrial visit is most useful when you pick a stage of production to follow through the exhibition. Ask what the brewery needed in terms of materials, storage, vessels and distribution. Those requirements explain the scale of the site differently from a brief history of a name or a tasting.\n\nTreat any tasting on the tour and arrangements for admission according to the published venue rules. A visit can focus on the design and work of the brewery independently. Find out where the tour ends and how long you need to return to the central squares. Save a flexible meal, river walk or museum visit until afterward so that an overrun at one venue does not compromise another appointment.",
+      "photo": {
+        "author": "Mister No",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "file": "views-plzen.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:N%C3%A1m%C4%9Bst%C3%AD_Republiky_-_panoramio_%286%29.jpg",
+        "w": 960,
+        "h": 539,
+        "commonsCopy": true,
+        "caption": "Republic Square · Plzen",
+        "alt": "Republic Square · Plzen",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

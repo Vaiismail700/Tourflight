@@ -40,7 +40,20 @@
     {
       "id": "extended-2",
       "title": "Give the Palatine Chapel and treasury different time",
-      "text": "The chapel's architectural design makes sense from both outside and inside. On a suitable visit, ask where the space privileged a high or long view and what the proportions communicate about ceremony. Read the cathedral's information about separate admission or tours for the spaces that matter to you. The treasury brings visitors closer to small objects and materials, while architecture gives scale to the activity that surrounded them. Study a few works in detail rather than trying to give every case limited attention. After visiting, return briefly to the exterior and see where you can identify a building phase or spatial feature you first noticed indoors. This is a compact circuit that still requires unhurried time."
+      "text": "The chapel's architectural design makes sense from both outside and inside. On a suitable visit, ask where the space privileged a high or long view and what the proportions communicate about ceremony. Read the cathedral's information about separate admission or tours for the spaces that matter to you. The treasury brings visitors closer to small objects and materials, while architecture gives scale to the activity that surrounded them. Study a few works in detail rather than trying to give every case limited attention. After visiting, return briefly to the exterior and see where you can identify a building phase or spatial feature you first noticed indoors. This is a compact circuit that still requires unhurried time.",
+      "photo": {
+        "author": "Sascha Faber",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-aachen.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Blick_auf_das_Rathaus_und_den_Dom_Aachens_aufgenommen_von_St_Jakob.jpg",
+        "w": 960,
+        "h": 540,
+        "commonsCopy": true,
+        "caption": "Town hall and cathedral · Aachen",
+        "alt": "Town hall and cathedral · Aachen",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

@@ -36,7 +36,20 @@
     {
       "id": "extended-4",
       "title": "Put Roman Cologne into a route based on evidence",
-      "text": "Cologne’s Roman history can be followed through museums and surviving archaeological sites, with several locations and opening arrangements. Check the current position of a museum exhibition before assuming that a particular permanent address is where a collection can be seen. Give a known object or remnant time to set the date and use of the site. A fragment visible at ground level tells a different story from a painted city view or a large later church. Think about which parts of the modern city still use older routes and which details require documents or excavations to interpret. An informed walk makes more of small pieces of evidence."
+      "text": "Cologne’s Roman history can be followed through museums and surviving archaeological sites, with several locations and opening arrangements. Check the current position of a museum exhibition before assuming that a particular permanent address is where a collection can be seen. Give a known object or remnant time to set the date and use of the site. A fragment visible at ground level tells a different story from a painted city view or a large later church. Think about which parts of the modern city still use older routes and which details require documents or excavations to interpret. An informed walk makes more of small pieces of evidence.",
+      "photo": {
+        "author": "Rolf Heinrich, Köln",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "file": "views-cologne.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:St._Kunibert_%28K%C3%B6ln%29_20130605.JPG",
+        "w": 960,
+        "h": 714,
+        "commonsCopy": true,
+        "caption": "St Kunibert · Cologne",
+        "alt": "St Kunibert · Cologne",
+        "context": false
+      }
     },
     {
       "id": "extended-5",

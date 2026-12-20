@@ -41,7 +41,20 @@
     {
       "id": "extended-1",
       "title": "Start in the valley and put both stations on the map",
-      "text": "Jena stretches along the Saale, with limestone slopes that make the city easier to read from an open viewpoint. Begin at a public place in the centre and locate the river and nearby stations before choosing a longer walk. Jena Paradies and Jena West serve different journeys. Use the station named on your ticket and allow time for the walk from it to the address on your booking. From the centre, look for a public approach toward the river that you can use again after a museum visit. Comparing that low route with a view toward the hills helps explain why a short distance on a map can mean quite a different walk depending on elevation."
+      "text": "Jena stretches along the Saale, with limestone slopes that make the city easier to read from an open viewpoint. Begin at a public place in the centre and locate the river and nearby stations before choosing a longer walk. Jena Paradies and Jena West serve different journeys. Use the station named on your ticket and allow time for the walk from it to the address on your booking. From the centre, look for a public approach toward the river that you can use again after a museum visit. Comparing that low route with a view toward the hills helps explain why a short distance on a map can mean quite a different walk depending on elevation.",
+      "photo": {
+        "author": "RealPixelStreet",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-jena.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Luftaufnahme_Stadtkirche_St._Michael_Jena.jpg",
+        "w": 960,
+        "h": 720,
+        "commonsCopy": true,
+        "caption": "Town church from above · Jena",
+        "alt": "Town church from above · Jena",
+        "context": false
+      }
     },
     {
       "id": "extended-2",

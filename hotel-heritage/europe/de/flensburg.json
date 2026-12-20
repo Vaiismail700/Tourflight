@@ -59,7 +59,20 @@
     {
       "id": "expanded-4",
       "title": "Documents, instruments and the merchant’s office",
-      "text": "An instrument used aboard a vessel records a practical need of the crew. The pages of a log give separate evidence of events and decisions over time. A merchant’s office turns attention to the contracts, stocks and prices that shaped decisions ashore. Look for examples of all three during the visit. Together they give you a way to discuss a trade route from the perspective of both a person at sea and someone with goods or money tied up in a voyage."
+      "text": "An instrument used aboard a vessel records a practical need of the crew. The pages of a log give separate evidence of events and decisions over time. A merchant’s office turns attention to the contracts, stocks and prices that shaped decisions ashore. Look for examples of all three during the visit. Together they give you a way to discuss a trade route from the perspective of both a person at sea and someone with goods or money tied up in a voyage.",
+      "photo": {
+        "author": "Wolfgang Pehlemann",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "views-flensburg.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Luftbild_Flensburg_Schleswig-Holstein_Zentrum_Stadthafen_Foto_2012_Wolfgang_Pehlemann_Steinberg-Ostsee_IMG_6187.jpg",
+        "w": 960,
+        "h": 720,
+        "commonsCopy": true,
+        "caption": "Harbour and city from above · Flensburg",
+        "alt": "Harbour and city from above · Flensburg",
+        "context": false
+      }
     },
     {
       "id": "feature-4",

@@ -102,6 +102,24 @@
         "caption": "The Rajbari compound in Dinajpur",
         "context": true
       }
+    },
+    {
+      "id": "visit-5",
+      "title": "A closer look at Kantanagar Temple",
+      "text": "Choose one terracotta panel low enough to study without touching it. A figure steering a boat or handling an animal can reveal something about the world familiar to the makers even within a sacred narrative. Count the joints across the scene. Deciding where to divide a picture into units that could be moulded, fired and fitted was itself a considerable design problem.",
+      "more": [
+        "The temple lies outside the central streets. For the journey, save the names Kantajew and Kantanagar alongside the location, since a driver and a museum label may use different forms. Plan the visit to Ramsagar separately from the temple approach."
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "What to expect outdoors in Dinajpur",
+      "text": "If an evening walk matters to you, compare October with January. At the latitude of Dinajpur, the two offer roughly 11.4 and 10.6 hours of light a day. Mean temperatures are 25.3°C and 16.1°C respectively. January has about 127 mm less precipitation over the month.",
+      "more": [
+        "At the warm end of the calendar, May (30.9°C, about 187 mm of precipitation) presents a different packing problem from January (16.1°C, about 7 mm of precipitation). On a hot day, leave the exposed part of the visit to Kantanagar Temple for early morning. A hotel within easy reach of a midday rest can make a second outing near Ramsagar much more comfortable. For a long day outdoors compare that with the 10.6 hours of light around the middle of January.",
+        "July averages about 361 mm near Dinajpur, against 3 mm in December. In the wetter period, keep a gap before any timed appointment near Kantanagar Temple. An unexpected shower matters more on a tight connection than it does on a walk you can shorten.",
+        "For Dinajpur the comparison uses NASA POWER data averaged over January 2001 to December 2025. The totals use the daily precipitation rate multiplied by days in a typical year’s month. The daylight estimate is for midmonth over an unobstructed horizon. Check a local forecast shortly before travelling."
+      ]
     }
   ],
   "editorialLinks": [
@@ -134,6 +152,16 @@
       "section": "walk",
       "label": "Explore the history of Rangpur",
       "url": "/hotels/asia/bd/Rangpur.html"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Map search for Kantanagar Temple",
+      "url": "https://www.google.com/maps/search/?api=1&query=Kantanagar%20Temple%2C%20Dinajpur"
+    },
+    {
+      "section": "chapter-6",
+      "label": "NASA POWER data for Dinajpur",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=88.637&latitude=25.629&format=JSON"
     }
   ],
   "sources": [

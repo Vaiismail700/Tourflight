@@ -103,6 +103,24 @@
         "caption": "Boro Station area in Chandpur",
         "context": true
       }
+    },
+    {
+      "id": "visit-5",
+      "title": "A closer look at Chandpur launch terminal",
+      "text": "The quickest way to appreciate the importance of the junction is to imagine unloading a steamer for an onward train. Which goods can wait on a platform and which need a buyer immediately? Hilsa has its own timetable of landing, sorting and preservation. Stand well away from handling areas and notice how many occupations are involved before a fish leaves the riverfront.",
+      "more": [
+        "In a river town the name of a landing may stay in use after the boarding point moves. Confirm the vessel and the exact pontoon locally. A photograph of yesterday’s approach can be particularly misleading when river levels are changing."
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "What to expect outdoors in Chandpur",
+      "text": "If an evening walk matters to you, compare March with December. At the latitude of Chandpur, the two offer roughly 11.9 and 10.6 hours of light a day. Mean temperatures are 26.8°C and 19.1°C respectively. December has about 28 mm less precipitation over the month.",
+      "more": [
+        "At the warm end of the calendar, May (29.4°C, about 283 mm of precipitation) presents a different packing problem from January (17.9°C, about 10 mm of precipitation). On a hot day, leave the exposed part of the visit to Chandpur launch terminal for early morning. A hotel within easy reach of a midday rest can make a second outing near Chandpur railway station much more comfortable. For a long day outdoors compare that with the 10.7 hours of light around the middle of January.",
+        "July averages about 530 mm near Chandpur, against 10 mm in January. In the wetter period, keep a gap before any timed appointment near Chandpur launch terminal. An unexpected shower matters more on a tight connection than it does on a walk you can shorten.",
+        "For Chandpur the comparison uses NASA POWER data averaged over January 2001 to December 2025. The totals use the daily precipitation rate multiplied by days in a typical year’s month. The daylight estimate is for midmonth over an unobstructed horizon. Check a local forecast shortly before travelling."
+      ]
     }
   ],
   "editorialLinks": [
@@ -135,6 +153,16 @@
       "section": "walk",
       "label": "Explore the history of Cumilla",
       "url": "/hotels/asia/bd/Cumilla.html"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Map search for Chandpur launch terminal",
+      "url": "https://www.google.com/maps/search/?api=1&query=Chandpur%20launch%20terminal%2C%20Chandpur"
+    },
+    {
+      "section": "chapter-6",
+      "label": "NASA POWER data for Chandpur",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=90.649&latitude=23.226&format=JSON"
     }
   ],
   "sources": [

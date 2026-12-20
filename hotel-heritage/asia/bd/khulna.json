@@ -96,6 +96,24 @@
         "alt": "The Sixty Dome Mosque in Bagerhat",
         "caption": "The Sixty Dome Mosque in Bagerhat"
       }
+    },
+    {
+      "id": "visit-5",
+      "title": "A closer look at Rupsha riverfront",
+      "text": "A bale of fibre is bulky before it becomes cloth or sacking. Look at the room a riverside landing needs for sorting, weighing and protecting a shipment. A mill depended on a reliable arrival of raw material and a convenient way to send finished goods away. A riverside location answered both problems even as it exposed the works to the hazards of a tidal landscape.",
+      "more": [
+        "The Rupsha and Bhairab are useful reference points when comparing district histories. Locate the river junction on a map and trace the channels towards the coast. Bagerhat’s historic mosques make a separate excursion east of Khulna. A visit to the forest follows a different set of waterways and requires arrangements with authorised operators. A waterfront walk in town is a good occasion to establish those distinctions before paying for onward travel."
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "What to expect outdoors in Khulna",
+      "text": "If an evening walk matters to you, compare March with December. At the latitude of Khulna, the two offer roughly 11.9 and 10.6 hours of light a day. Mean temperatures are 27.6°C and 18.4°C respectively. December has about 21 mm less precipitation over the month.",
+      "more": [
+        "At the warm end of the calendar, April (31°C, about 77 mm of precipitation) presents a different packing problem from January (17.7°C, about 9 mm of precipitation). On a hot day, leave the exposed part of the visit to Rupsha riverfront for early morning. A hotel within easy reach of a midday rest can make a second outing near Khulna Divisional Museum much more comfortable. For a long day outdoors compare that with the 10.8 hours of light around the middle of January.",
+        "July averages about 374 mm near Khulna, against 9 mm in January. In the wetter period, keep a gap before any timed appointment near Rupsha riverfront. An unexpected shower matters more on a tight connection than it does on a walk you can shorten.",
+        "For Khulna the comparison uses NASA POWER data averaged over January 2001 to December 2025. The totals use the daily precipitation rate multiplied by days in a typical year’s month. The daylight estimate is for midmonth over an unobstructed horizon. Check a local forecast shortly before travelling."
+      ]
     }
   ],
   "editorialLinks": [
@@ -128,6 +146,16 @@
       "section": "walk",
       "label": "Compare river-based urban histories in the Dhaka guide",
       "url": "/hotels/asia/bd/Dhaka.html"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Map search for Rupsha riverfront",
+      "url": "https://www.google.com/maps/search/?api=1&query=Rupsha%20riverfront%2C%20Khulna"
+    },
+    {
+      "section": "chapter-6",
+      "label": "NASA POWER data for Khulna",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=89.55&latitude=22.83&format=JSON"
     }
   ],
   "sources": [

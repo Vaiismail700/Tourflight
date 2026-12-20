@@ -65,6 +65,40 @@
         "caption": "The Metropolitan Cathedral beside the Zócalo in Mexico City",
         "context": true
       }
+    },
+    {
+      "id": "visit-3",
+      "title": "A closer look at Templo Mayor",
+      "text": "At the edge of the excavations look across to the level of the modern plaza. A difference in height can record successive construction and changes to the ground itself. Photographs of the discovery of the Coyolxauhqui stone during utility work in 1978 give a very practical introduction to archaeology in an inhabited capital.",
+      "more": [
+        "Look for the surviving circular stone relief in the museum rather than expecting to see it in its original position. The orientation of the stone near the foot of the temple stairs helps explain why its location mattered so much to archaeologists."
+      ]
+    },
+    {
+      "id": "visit-4",
+      "title": "How much can the ground tell us?",
+      "text": "The top of a low wall may have been capped recently to protect fragile material beneath it. Look for changes in the mortar and check the site key for a line distinguishing conservation work from an excavated surface. A plan also flattens time. Two walls drawn beside each other may never have stood to full height together. Where a drawing uses different colours for successive phases, hide all but one in turn and watch the apparent size of the site change.",
+      "more": [
+        "For Templo Mayor, a useful starting point is the edge of the surviving evidence. Look for a joint, a cut in the ground or an interruption in a line. Compare the needs of an excavator recording a layer with those of a visitor imagining a complete building. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-5",
+      "title": "What to expect outdoors in Mexico City",
+      "text": "For a trip built around Templo Mayor, two months worth comparing near Mexico City are April (16.4°C, about 22 mm of precipitation) and November (11.6°C, about 19 mm of precipitation). The longer day in April gives about 84 extra minutes of light. The monthly precipitation estimates are close enough that the short-range forecast would sway my choice.",
+      "more": [
+        "The warmest monthly mean in this part of Mexico City is 17.2°C in May. The coolest is 10.4°C in January. For a long day outdoors compare that with the 11 hours of light around the middle of January. The monthly mean includes cool nights. On a sunny afternoon at Templo Mayor, the temperature on exposed paving can feel quite different from a shaded street. Carry a layer that will work for the return from Zócalo Mexico City.",
+        "For a route including Zócalo Mexico City, the largest contrast in wet weather is between July and December. The estimates are 154 and 6 mm respectively. A monthly total gives no count of rainy days. It can include a few heavy storms or many short showers.",
+        "These figures use NASA POWER regional averages for 2001–2025 around Mexico City. Temperatures include nights. Monthly precipitation is estimated from the daily mean. Day length uses the latitude and a level horizon around the fifteenth of the month. Buildings and hills can cut the light short."
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "How much time to set aside",
+      "text": "For a first visit I would give Templo Mayor about 50 minutes of attention, allowing a separate 15 minutes to find a useful viewpoint and get oriented. Start with the edge of the surviving evidence. If someone else is leading the group, ask about a joint, a cut in the ground or an interruption in a line while the surroundings are still in view.",
+      "more": [
+        "A three-hour block can also accommodate a 40-minute look at Zócalo Mexico City if the journeys, any queues and a rest together fit within 75 minutes. That is the time left in this example, not a prediction of local transport. Check the public entrance before deciding to combine the two. A guided visit with a fixed duration takes priority over these estimates."
+      ]
     }
   ],
   "editorialLinks": [
@@ -97,6 +131,16 @@
       "section": "chapter-2",
       "label": "INAH · Chapultepec Castle and the National Museum of History",
       "url": "https://lugares.inah.gob.mx/es/fut-cultura/6523"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Map search for Templo Mayor",
+      "url": "https://www.google.com/maps/search/?api=1&query=Templo%20Mayor%2C%20Mexico%20City"
+    },
+    {
+      "section": "chapter-5",
+      "label": "NASA POWER data for Mexico City",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-99.133&latitude=19.433&format=JSON"
     }
   ],
   "sources": [

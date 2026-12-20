@@ -82,6 +82,38 @@
         "caption": "The modern Kejetia market hall",
         "alt": "The modern Kejetia market hall"
       }
+    },
+    {
+      "id": "visit-4",
+      "title": "A closer look at Manhyia Palace",
+      "text": "A trained eye can recognise an Asante gold weight as both a small sculpture and an instrument for doing business. Look for an example in a collection and ask what happens when buyer and seller use different sets. A kingdom that traded in gold dust needed a shared understanding of weight. In the market today notice how a particular good is measured, packed and handed over.",
+      "more": []
+    },
+    {
+      "id": "visit-5",
+      "title": "Who was allowed to approach?",
+      "text": "The most expensive room in a residence might be used for only a few hours in a year. Waiting, by contrast, occupied people every day. Rank could determine whether someone waited outside, under cover, in a room with other callers or close enough to see a ruler pass. Look for evidence of these intermediate spaces in a floor plan. Dividing a large hall with temporary hangings could also change the order of admission without leaving a new wall for a visitor to see.",
+      "more": [
+        "For Manhyia Palace, a useful starting point is the last turn before the principal entrance. Look for a change in level or a second door. Compare the needs of a caller waiting for an audience with those of an attendant carrying a message. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "What to expect outdoors in Kumasi",
+      "text": "For a trip built around Manhyia Palace, two months worth comparing near Kumasi are August (24.3°C, about 83 mm of precipitation) and December (25.6°C, about 21 mm of precipitation). The longer day in August gives about 36 extra minutes of light. December has about 62 mm less precipitation over the month.",
+      "more": [
+        "The warmest monthly mean in this part of Kumasi is 27.9°C in February. The coolest is 24.2°C in July. For a long day outdoors compare that with the 12.4 hours of light around the middle of July. On a hot day, leave the exposed part of the visit to Manhyia Palace for early morning. A hotel within easy reach of a midday rest can make a second outing near Kejetia Market much more comfortable.",
+        "For a route including Kejetia Market, the largest contrast in wet weather is between October and January. The estimates are 232 and 18 mm respectively. A monthly total gives no count of rainy days. It can include a few heavy storms or many short showers.",
+        "These figures use NASA POWER regional averages for 2001–2025 around Kumasi. Temperatures include nights. Monthly precipitation is estimated from the daily mean. Day length uses the latitude and a level horizon around the fifteenth of the month. Buildings and hills can cut the light short."
+      ]
+    },
+    {
+      "id": "visit-7",
+      "title": "How much time to set aside",
+      "text": "For a first visit I would give Manhyia Palace about 45 minutes of attention, allowing a separate 15 minutes to find a useful viewpoint and get oriented. Start with the last turn before the principal entrance. If someone else is leading the group, ask about a change in level or a second door while the surroundings are still in view.",
+      "more": [
+        "A three-hour block can also accommodate a 30-minute look at Kejetia Market if the journeys, any queues and a rest together fit within 90 minutes. That is the time left in this example, not a prediction of local transport. Check the public entrance before deciding to combine the two. A guided visit with a fixed duration takes priority over these estimates."
+      ]
     }
   ],
   "editorialLinks": [
@@ -114,6 +146,16 @@
       "section": "walk",
       "label": "Read the history of Ghana’s capital, Accra",
       "url": "/hotels/africa/gh/Accra.html"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Map search for Manhyia Palace",
+      "url": "https://www.google.com/maps/search/?api=1&query=Manhyia%20Palace%2C%20Kumasi"
+    },
+    {
+      "section": "chapter-6",
+      "label": "NASA POWER data for Kumasi",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-1.625&latitude=6.7&format=JSON"
     }
   ],
   "sources": [

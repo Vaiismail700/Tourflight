@@ -73,7 +73,20 @@
     {
       "id": "extended-2",
       "title": "Set aside a visit to the modern Bibliotheca Alexandrina",
-      "text": "The Bibliotheca Alexandrina is a modern library and cultural institution. Start with what you can actually see of its location and form beside the Mediterranean. Its name recalls Alexandria’s scholarly past, while the institution’s galleries and reading spaces have current functions and their own admission arrangements. Decide whether you want to see the architecture, visit a specific exhibition or use another part of the complex. Consult the institution for any reservations or opening information. By giving the library a separate goal, you can consider how the memory of scholarship has become part of a present-day city visit."
+      "text": "The Bibliotheca Alexandrina is a modern library and cultural institution. Start with what you can actually see of its location and form beside the Mediterranean. Its name recalls Alexandria’s scholarly past, while the institution’s galleries and reading spaces have current functions and their own admission arrangements. Decide whether you want to see the architecture, visit a specific exhibition or use another part of the complex. Consult the institution for any reservations or opening information. By giving the library a separate goal, you can consider how the memory of scholarship has become part of a present-day city visit.",
+      "photo": {
+        "author": "TheEgyptian",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "views-alexandria.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:San_Stefano_Grand_Plaza.JPG",
+        "w": 960,
+        "h": 449,
+        "commonsCopy": true,
+        "caption": "San Stefano waterfront · Alexandria",
+        "alt": "San Stefano waterfront · Alexandria",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

@@ -41,7 +41,20 @@
     {
       "id": "extended-1",
       "title": "Find a city with several centres",
-      "text": "Use Essen Hauptbahnhof as an arrival point and group visits by district. The cathedral and the streets in the city centre fit a walking route. Zollverein belongs to another part of the city, and the Villa Hügel and Baldeneysee take you south. Trying to cover those three districts in one short day can turn the points between them into a rushed trip. Decide where the day should end and check which public transport services take you back from there. For a first stay, one central visit, one district outing and an unhurried meal make a realistic use of the available time."
+      "text": "Use Essen Hauptbahnhof as an arrival point and group visits by district. The cathedral and the streets in the city centre fit a walking route. Zollverein belongs to another part of the city, and the Villa Hügel and Baldeneysee take you south. Trying to cover those three districts in one short day can turn the points between them into a rushed trip. Decide where the day should end and check which public transport services take you back from there. For a first stay, one central visit, one district outing and an unhurried meal make a realistic use of the available time.",
+      "photo": {
+        "author": "Zairon",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-essen.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Essen_Panorama.jpg",
+        "w": 960,
+        "h": 481,
+        "commonsCopy": true,
+        "caption": "City skyline · Essen",
+        "alt": "City skyline · Essen",
+        "context": false
+      }
     },
     {
       "id": "extended-2",

@@ -36,7 +36,20 @@
     {
       "id": "featured-4",
       "title": "Give HafenCity and the Elbphilharmonie a separate slot",
-      "text": "The Elbphilharmonie provides a later example of waterfront development. Its place above a former warehouse makes it a useful link between a working port history and the cultural use of Hamburg’s harbour. Check the current access arrangements for the plaza or a performance before making them the focus of the day. From public streets, compare the scale and approach of the concert hall with the narrower views encountered in the old warehouse district. Allow time for the waterfront path itself. A building designed to draw audiences has a different connection to public space than the storage buildings you have already seen."
+      "text": "The Elbphilharmonie provides a later example of waterfront development. Its place above a former warehouse makes it a useful link between a working port history and the cultural use of Hamburg’s harbour. Check the current access arrangements for the plaza or a performance before making them the focus of the day. From public streets, compare the scale and approach of the concert hall with the narrower views encountered in the old warehouse district. Allow time for the waterfront path itself. A building designed to draw audiences has a different connection to public space than the storage buildings you have already seen.",
+      "photo": {
+        "author": "Axel Tschentscher",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-hamburg.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Elbphilharmonie_Eastside_View_With_Sandtorkai_Quay_Magellan_Terraces_Sandtorpark_2022-06-04_16-32.jpg",
+        "w": 960,
+        "h": 640,
+        "commonsCopy": true,
+        "caption": "Elbphilharmonie · Hamburg",
+        "alt": "Elbphilharmonie · Hamburg",
+        "context": false
+      }
     },
     {
       "id": "featured-5",

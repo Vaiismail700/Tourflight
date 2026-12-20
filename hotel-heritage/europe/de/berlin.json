@@ -86,6 +86,32 @@
         "alt": "The Berlin Wall memorial at Bernauer Straße",
         "caption": "The Berlin Wall memorial at Bernauer Straße"
       }
+    },
+    {
+      "id": "visit-4",
+      "title": "A closer look at Bernauer Strasse",
+      "text": "On Bernauer Strasse a building entrance and the pavement outside could belong to different political jurisdictions. Use a historic photograph to locate a former door before following the memorial strip. At the former border processing building beside Friedrichstrasse station the experience of separation took place through paperwork, queues and controlled departures. Leave room for both kinds of testimony.",
+      "more": [
+        "Friedrichstrasse was a transfer point as well as a border crossing. Look at a divided-city railway diagram before entering the exhibition. A line running through a station did not necessarily give its passengers permission to leave there."
+      ]
+    },
+    {
+      "id": "visit-5",
+      "title": "What changed between two pictures?",
+      "text": "A photograph taken soon after a major event can show temporary works that later disappear from the public record. Look for barriers, scaffolding, handwritten signs or a path worn across open ground. These tell you how ordinary life continued while decisions were being made. Check who commissioned the picture and whether it was made to document damage, celebrate recovery or explain an official position. Each purpose gives the photographer a reason to include some details and leave others outside the frame.",
+      "more": [
+        "For Bernauer Strasse, a useful starting point is a surviving point that fixes an older view. Look for a roofline, a missing corner or a changed street edge. Compare the needs of someone who knew the place before it changed with those of a person seeing the later version for the first time. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "What to expect outdoors in Berlin",
+      "text": "For a trip built around Bernauer Strasse, two months worth comparing near Berlin are June (18.3°C, about 57 mm of precipitation) and September (15.3°C, about 49 mm of precipitation). The longer day in June gives about 258 extra minutes of light. September has about 8 mm less precipitation over the month.",
+      "more": [
+        "The warmest monthly mean in this part of Berlin is 20.5°C in July. The coolest is -0.7°C in January. With only about 8 hours of light around mid-January, take the outdoor views first and check the return path for ice after a freeze. The monthly mean includes cool nights. On a sunny afternoon at Bernauer Strasse, the temperature on exposed paving can feel quite different from a shaded street. Carry a layer that will work for the return from Tränenpalast.",
+        "For a route including Tränenpalast, the largest contrast in wet weather is between July and April. The estimates are 81 and 28 mm respectively. A monthly total gives no count of rainy days. It can include a few heavy storms or many short showers.",
+        "These figures use NASA POWER regional averages for 2001–2025 around Berlin. Temperatures include nights. Monthly precipitation is estimated from the daily mean. Day length uses the latitude and a level horizon around the fifteenth of the month. Buildings and hills can cut the light short."
+      ]
     }
   ],
   "editorialLinks": [
@@ -118,6 +144,16 @@
       "section": "chapter-1",
       "label": "UNESCO · Museum Island, Berlin",
       "url": "https://whc.unesco.org/en/list/896"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Map search for Bernauer Strasse",
+      "url": "https://www.google.com/maps/search/?api=1&query=Bernauer%20Strasse%2C%20Berlin"
+    },
+    {
+      "section": "chapter-6",
+      "label": "NASA POWER data for Berlin",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=13.405&latitude=52.52&format=JSON"
     }
   ],
   "sources": [

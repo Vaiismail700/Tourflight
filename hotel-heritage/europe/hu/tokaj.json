@@ -31,7 +31,20 @@
     {
       "id": "extended-2",
       "title": "Read UNESCO's cultural landscape across more than one view",
-      "text": "The Tokaj Wine Region Historic Cultural Landscape is recognized by UNESCO. The inscription describes the interaction of vineyards, settlements and cellars rather than a single building in Tokaj town. Choose one documented viewpoint or publicly accessible route that makes two of those features visible together. Check local access before walking into any road or ground used for production. Wine country is a working environment, and visits must fit private and operational boundaries.\n\nA site or museum can show why slopes, weather and human effort each matter to a product. A visitor does not need to attend a tasting to see the relationship among them. Use maps and interpretation to place a given vineyard or settlement rather than taking one view as evidence for a claim about the whole region. With longer time, one more village can put that difference in context."
+      "text": "The Tokaj Wine Region Historic Cultural Landscape is recognized by UNESCO. The inscription describes the interaction of vineyards, settlements and cellars rather than a single building in Tokaj town. Choose one documented viewpoint or publicly accessible route that makes two of those features visible together. Check local access before walking into any road or ground used for production. Wine country is a working environment, and visits must fit private and operational boundaries.\n\nA site or museum can show why slopes, weather and human effort each matter to a product. A visitor does not need to attend a tasting to see the relationship among them. Use maps and interpretation to place a given vineyard or settlement rather than taking one view as evidence for a claim about the whole region. With longer time, one more village can put that difference in context.",
+      "photo": {
+        "author": "Civertan",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "views-tokaj.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Tokajcivertanlegi1.jpg",
+        "w": 600,
+        "h": 400,
+        "commonsCopy": true,
+        "caption": "Rivers and vineyards · Tokaj",
+        "alt": "Rivers and vineyards · Tokaj",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

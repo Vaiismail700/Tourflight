@@ -31,7 +31,20 @@
     {
       "id": "extended-2",
       "title": "Give the cathedral precinct an independent visit",
-      "text": "The Cathedral of St Michael and nearby episcopal buildings provide a point of departure for the city's religious history. Veszprém is associated with Hungarian queens, and the diocesan interpretation can help place that association alongside the practical life of an ecclesiastical centre. Look at where the institutions present their public entrances and how they occupy the street in relation to smaller buildings. Check currently accessible portions of the precinct and how worship or restoration affects a visit.\n\nAt a documented collection, distinguish original fragments, later artwork and the presentation of a rebuilt interior. These can each bring a different period into view without all belonging to the same construction phase. Take time to return to a public part of the precinct after the visit. The comparison between rooms, exterior approaches and open ground gives the best chance to understand how the institutions fit within a relatively small area."
+      "text": "The Cathedral of St Michael and nearby episcopal buildings provide a point of departure for the city's religious history. Veszprém is associated with Hungarian queens, and the diocesan interpretation can help place that association alongside the practical life of an ecclesiastical centre. Look at where the institutions present their public entrances and how they occupy the street in relation to smaller buildings. Check currently accessible portions of the precinct and how worship or restoration affects a visit.\n\nAt a documented collection, distinguish original fragments, later artwork and the presentation of a rebuilt interior. These can each bring a different period into view without all belonging to the same construction phase. Take time to return to a public part of the precinct after the visit. The comparison between rooms, exterior approaches and open ground gives the best chance to understand how the institutions fit within a relatively small area.",
+      "photo": {
+        "author": "Daniel_Laszlo",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "views-veszprem.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:P%C3%BCsp%C3%B6ki_J%C3%B3sz%C3%A1gigazgat%C3%B3s%C3%A1g%2C_Veszpr%C3%A9m.JPG",
+        "w": 500,
+        "h": 668,
+        "commonsCopy": true,
+        "caption": "Historic hill district · Veszprem",
+        "alt": "Historic hill district · Veszprem",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

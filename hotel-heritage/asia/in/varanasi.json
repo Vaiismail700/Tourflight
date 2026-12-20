@@ -65,6 +65,40 @@
         "caption": "Dashashwamedh Ghat on the Ganges in Varanasi",
         "context": true
       }
+    },
+    {
+      "id": "visit-3",
+      "title": "A closer look at Assi Ghat",
+      "text": "A flight of steps leading into a river must accommodate changing water levels as well as people pausing at different heights. Watch from an unobtrusive position away from rituals. At Sarnath a circle around a monument offers an entirely different pattern of movement. The comparison is a way to notice physical space while respecting the distinct religious traditions and purposes of each place.",
+      "more": [
+        "The order of ghats along the Ganges offers a better reference than a guessed lane through the old city. Agree on a named meeting point above the waterline. Some stretches may become impassable when the river rises. Treat cremation areas as places of mourning and keep the camera away."
+      ]
+    },
+    {
+      "id": "visit-4",
+      "title": "Making space for devotion",
+      "text": "Begin by finding out which areas are intended for visitors. A quiet interior can be in active use even without a large congregation. From a permitted space, notice how a person arriving alone can pause without disturbing a gathering. Small arrangements for light, water, seating or the keeping of personal objects often reveal more about repeated visits than an ornate entrance. Save a group discussion for a public place outside and leave people at prayer or in mourning out of photographs.",
+      "more": [
+        "For Assi Ghat, a useful starting point is the transition from a public route to a place of devotion. Look for a threshold or a place where movement pauses. Compare the needs of a regular member of the community with those of a guest attending for the first time. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-5",
+      "title": "What to expect outdoors in Varanasi",
+      "text": "For a trip built around Assi Ghat, two months worth comparing near Varanasi are March (26.5°C, about 10 mm of precipitation) and December (16.9°C, about 5 mm of precipitation). The longer day in March gives about 84 extra minutes of light. December has about 5 mm less precipitation over the month.",
+      "more": [
+        "The warmest monthly mean in this part of Varanasi is 36°C in May. The coolest is 16.1°C in January. For a long day outdoors compare that with the 10.6 hours of light around the middle of January. On a hot day, leave the exposed part of the visit to Assi Ghat for early morning. A hotel within easy reach of a midday rest can make a second outing near Sarnath much more comfortable.",
+        "For a route including Sarnath, the largest contrast in wet weather is between July and November. The estimates are 249 and 2 mm respectively. A monthly total gives no count of rainy days. It can include a few heavy storms or many short showers.",
+        "These figures use NASA POWER regional averages for 2001–2025 around Varanasi. Temperatures include nights. Monthly precipitation is estimated from the daily mean. Day length uses the latitude and a level horizon around the fifteenth of the month. Buildings and hills can cut the light short."
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "How much time to set aside",
+      "text": "For a first visit I would give Assi Ghat about 30 minutes of attention, allowing a separate 25 minutes to find a useful viewpoint and get oriented. Start with the transition from a public route to a place of devotion. If someone else is leading the group, ask about a threshold or a place where movement pauses while the surroundings are still in view.",
+      "more": [
+        "A three-hour block can also accommodate a 30-minute look at Sarnath if the journeys, any queues and a rest together fit within 95 minutes. That is the time left in this example, not a prediction of local transport. Check the public entrance before deciding to combine the two. A guided visit with a fixed duration takes priority over these estimates."
+      ]
     }
   ],
   "editorialLinks": [
@@ -92,6 +126,16 @@
       "section": "chapter-0",
       "label": "Shri Kashi Vishwanath official portal · Temple history",
       "url": "https://shrikashivishwanath.org/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Map search for Assi Ghat",
+      "url": "https://www.google.com/maps/search/?api=1&query=Assi%20Ghat%2C%20Varanasi"
+    },
+    {
+      "section": "chapter-5",
+      "label": "NASA POWER data for Varanasi",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=83.013&latitude=25.319&format=JSON"
     }
   ],
   "sources": [

@@ -81,6 +81,32 @@
         "caption": "Avenue de la Liberté in the Neustadt",
         "alt": "Avenue de la Liberté in the Neustadt"
       }
+    },
+    {
+      "id": "visit-4",
+      "title": "A closer look at Grande Île Strasbourg",
+      "text": "Follow a short stretch of the older island before crossing towards the formal spaces of the Neustadt. Look at how much of the next junction can be seen in advance. A long planned avenue sets up a distant view while a bending lane reveals one doorway at a time. Both arrangements reward walking at different speeds.",
+      "more": [
+        "Look for both German and French forms of street and district names on historic postcards. The period of publication helps explain which language a publisher used and which audience was expected to recognise the address."
+      ]
+    },
+    {
+      "id": "visit-5",
+      "title": "The centre and its edges",
+      "text": "Open ground is often most revealing around its perimeter. Here a private building meets the rules governing a public pavement. A step can become a seat, an arcade can shelter a transaction and a corner can concentrate several streams of pedestrians. Look for the line of a former plot behind a modern shop window. Two adjoining shops may have become one business while the older buildings above them still make the original division perfectly clear.",
+      "more": [
+        "For Grande Île Strasbourg, a useful starting point is the route between two busy approaches. Look for a sheltered edge or a gap in the frontage. Compare the needs of a trader setting up for the morning with those of a resident crossing on a daily errand. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "What to expect outdoors in Strasbourg",
+      "text": "If an evening walk matters to you, compare May with August. At the latitude of Strasbourg, the two offer roughly 15.1 and 14.1 hours of light a day. Mean temperatures are 14.2°C and 19.6°C respectively. August has about 7 mm less precipitation over the month.",
+      "more": [
+        "At the warm end of the calendar, July (20.2°C, about 75 mm of precipitation) presents a different packing problem from January (0.7°C, about 57 mm of precipitation). The monthly mean includes cool nights. On a sunny afternoon at Grande Île Strasbourg, the temperature on exposed paving can feel quite different from a shaded street. Carry a layer that will work for the return from Place de la République Strasbourg. With only about 8.5 hours of light around mid-January, take the outdoor views first and check the return path for ice after a freeze.",
+        "May averages about 83 mm near Strasbourg, against 46 mm in February. In the wetter period, keep a gap before any timed appointment near Grande Île Strasbourg. An unexpected shower matters more on a tight connection than it does on a walk you can shorten.",
+        "For Strasbourg the comparison uses NASA POWER data averaged over January 2001 to December 2025. The totals use the daily precipitation rate multiplied by days in a typical year’s month. The daylight estimate is for midmonth over an unobstructed horizon. Check a local forecast shortly before travelling."
+      ]
     }
   ],
   "editorialLinks": [
@@ -108,6 +134,16 @@
       "section": "walk",
       "label": "Read about the trading quarters of Lyon",
       "url": "/hotels/europe/fr/Lyon.html"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Map search for Grande Île Strasbourg",
+      "url": "https://www.google.com/maps/search/?api=1&query=Grande%20%C3%8Ele%20Strasbourg%2C%20Strasbourg"
+    },
+    {
+      "section": "chapter-6",
+      "label": "NASA POWER data for Strasbourg",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=7.746&latitude=48.583&format=JSON"
     }
   ],
   "sources": [

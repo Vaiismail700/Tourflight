@@ -66,6 +66,51 @@
         "caption": "Bagh-e Babur, the terraced garden in Kabul",
         "context": true
       }
+    },
+    {
+      "id": "visit-3",
+      "title": "A closer look at Gardens of Babur",
+      "text": "In a photograph of Babur’s garden follow the water downhill while reading the terraces uphill. A small difference in level can keep water moving through several outdoor rooms. The city beyond the garden wall has grown through many periods of upheaval. Use historical images and museum catalogues for this comparison. A heritage description is no assurance that a journey or an entrance is safe.",
+      "more": [],
+      "photo": {
+        "author": "Weaveravel",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-kabul.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kabul%2C_Afghanistan_view.jpg",
+        "w": 959,
+        "h": 640,
+        "commonsCopy": true,
+        "caption": "City and mountains · Kabul",
+        "alt": "City and mountains · Kabul",
+        "context": false
+      }
+    },
+    {
+      "id": "visit-4",
+      "title": "A landscape made by work",
+      "text": "A view through trees depends on years of decisions about pruning, replacement and the height at which branches begin. Look for a stem much younger than its neighbours. Replacing a single tree keeps the avenue alive but changes the shade and the rhythm of the approach for decades. Near a slope the width of a path also determines whether equipment can reach a planting bed easily. A service entrance can explain an unexpected interruption in a formal design.",
+      "more": [
+        "For Gardens of Babur, a useful starting point is the first bend that changes a distant view. Look for a path edge, retaining wall or break in planting. Compare the needs of a gardener carrying tools with those of a visitor following the planned view. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-5",
+      "title": "What to expect outdoors in Kabul",
+      "text": "When reading a historical account set in Kabul, note the month as well as the year. In the modern regional climate series, the warmest month is July (23°C, about 34 mm of precipitation) and the coolest is January (-0.6°C, about 40 mm of precipitation). Neither figure should be treated as the weather recorded on a particular historical date.",
+      "more": [
+        "Compare the light available in May and September. Around the middle of each month, an unobstructed horizon would allow roughly 13.8 and 12.2 hours of daylight respectively. A settlement lying in the shadow of a ridge can lose direct sun much sooner. The light reaching a valley garden or a mountain track can be very different from the figure for the region.",
+        "In the regional data April receives about 79 mm of precipitation compared with 19 mm in December. Elevation matters when interpreting this difference. An observer in one settlement could describe rain while someone at a higher pass encountered snow. Contemporary testimony is essential for any claim about a particular journey or campaign.",
+        "These figures use NASA POWER regional averages for 2001–2025 around Kabul. Temperatures include nights. Monthly precipitation is estimated from the daily mean. Day length uses the latitude and a level horizon around the fifteenth of the month. Buildings and hills can cut the light short."
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "Following the places from home",
+      "text": "Use a topographic map of Kabul alongside an older photograph. Locate Gardens of Babur first. Find a continuous ridge or watercourse that you can follow from the picture into the map. The difference between a straight line and the actual route is particularly important on steep ground. A satellite view may show modern roads where people once used quite different paths.",
+      "more": [
+        "For a discussion of Kabul, give one reader the task of locating the first bend that changes a distant view and another the task of checking the dates in the account. Record the date of the photograph separately from the date of the historical event. This is a study of landscape and history. No part of this account establishes that travel to the region is safe or that any particular site is accessible."
+      ]
     }
   ],
   "editorialLinks": [
@@ -98,6 +143,11 @@
       "section": "chapter-2",
       "label": "Aga Khan Trust for Culture · Urban conservation in Kabul",
       "url": "https://static.the.akdn/53832/1641850794-2007_05-akhcp-afghanistan-urban_conservation_area_dvlpt-low_res.pdf#page=8"
+    },
+    {
+      "section": "chapter-5",
+      "label": "NASA POWER data for Kabul",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=69.178&latitude=34.525&format=JSON"
     }
   ],
   "sources": [

@@ -36,7 +36,20 @@
     {
       "id": "extended-4",
       "title": "Follow Innenhafen for storage and transfer",
-      "text": "The Inner Harbour gives the activity of trade a different space from the distances within a works. See where the buildings face water and how the public uses of the shore fit the earlier arrangement. Former warehouses can connect historical storage and present-day cultural use within the same building group. Look at which entrances serve the new users and what deliveries once required alongside the water. A walk on one side and a return using another public approach can make the size of the harbour easier to see. Stop where you can watch the area without blocking routes along the shore."
+      "text": "The Inner Harbour gives the activity of trade a different space from the distances within a works. See where the buildings face water and how the public uses of the shore fit the earlier arrangement. Former warehouses can connect historical storage and present-day cultural use within the same building group. Look at which entrances serve the new users and what deliveries once required alongside the water. A walk on one side and a return using another public approach can make the size of the harbour easier to see. Stop where you can watch the area without blocking routes along the shore.",
+      "photo": {
+        "author": "Tuxyso",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "views-duisburg.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Innenhafen_Duisburg_Blaue_Stunde_2014.jpg",
+        "w": 960,
+        "h": 571,
+        "commonsCopy": true,
+        "caption": "Inner harbour · Duisburg",
+        "alt": "Inner harbour · Duisburg",
+        "context": false
+      }
     },
     {
       "id": "extended-5",

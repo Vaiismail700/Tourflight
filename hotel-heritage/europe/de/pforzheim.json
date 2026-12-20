@@ -36,7 +36,20 @@
     {
       "id": "featured-4",
       "title": "Visit the Jewellery Museum for the objects people wore",
-      "text": "The Jewellery Museum in the Reuchlinhaus gives a distinct visit from the Technical Museum. Begin with the objects, then think about who might have used them and on what occasions. The collection provides a wider context than the history of manufacturing in one town. Pick a material or purpose that will help you compare several items without trying to read every label. You can also return to questions you brought from the technical collection. Consider which surface effects are likely to depend on a tool or manufacturing decision and which come from the artistic choices involved in making a particular piece."
+      "text": "The Jewellery Museum in the Reuchlinhaus gives a distinct visit from the Technical Museum. Begin with the objects, then think about who might have used them and on what occasions. The collection provides a wider context than the history of manufacturing in one town. Pick a material or purpose that will help you compare several items without trying to read every label. You can also return to questions you brought from the technical collection. Consider which surface effects are likely to depend on a tool or manufacturing decision and which come from the artistic choices involved in making a particular piece.",
+      "photo": {
+        "author": "Paralacre",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "file": "views-pforzheim.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Panorama_Nagold%2C_Stadtkirche_und_Enz_%281%29.jpg",
+        "w": 960,
+        "h": 478,
+        "commonsCopy": true,
+        "caption": "View over the Nagold and Enz rivers · Pforzheim",
+        "alt": "View over the Nagold and Enz rivers · Pforzheim",
+        "context": false
+      }
     },
     {
       "id": "featured-5",

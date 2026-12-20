@@ -65,6 +65,51 @@
         "caption": "The site and remaining stump of the Cotton Tree in central Freetown",
         "alt": "The site and remaining stump of the Cotton Tree in central Freetown"
       }
+    },
+    {
+      "id": "visit-3",
+      "title": "A closer look at Old Wharf Freetown",
+      "text": "The harbour brought together settlers who had travelled by very different routes. A family from Nova Scotia and a person liberated from an intercepted slave ship could both build a life in Freetown without sharing the same memories of arrival. Follow one biography in a local collection before looking across the estuary. It gives a human scale to a shoreline often introduced through statistics about ships.",
+      "more": [],
+      "photo": {
+        "author": "David Hond",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "file": "views-freetown.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Freetown-aerialview.jpg",
+        "w": 960,
+        "h": 720,
+        "commonsCopy": true,
+        "caption": "Aerial view of the coast · Freetown",
+        "alt": "Aerial view of the coast · Freetown",
+        "context": false
+      }
+    },
+    {
+      "id": "visit-4",
+      "title": "The cost of changing hands",
+      "text": "A boat can carry the equivalent of many cartloads, yet the advantage vanishes for a while at the point of unloading. A landing needs a level surface, somewhere to hold goods out of the weather and a way to settle who received them. Examine a historic image for small craft beside larger vessels. Shallow boats could complete the journey when depth, tides or a crowded bank kept a ship from drawing alongside. Their crews knew routes that changed with the water.",
+      "more": [
+        "For Old Wharf Freetown, a useful starting point is the point where water meets a working bank. Look for a ramp, a mooring or an opening for storage. Compare the needs of a carrier with a heavy load with those of a buyer checking a delivery. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-5",
+      "title": "What to expect outdoors in Freetown",
+      "text": "If an evening walk matters to you, compare March with December. At the latitude of Freetown, the two offer roughly 12 and 11.5 hours of light a day. Mean temperatures are 27.5°C and 26.1°C respectively. The monthly precipitation estimates are close enough that the short-range forecast would sway my choice.",
+      "more": [
+        "At the warm end of the calendar, April (27.9°C, about 25 mm of precipitation) presents a different packing problem from August (25.1°C, about 699 mm of precipitation). On a hot day, leave the exposed part of the visit to Old Wharf Freetown for early morning. A hotel within easy reach of a midday rest can make a second outing near Sierra Leone National Museum much more comfortable. For a long day outdoors compare that with the 12.3 hours of light around the middle of August.",
+        "August averages about 699 mm near Freetown, against 1 mm in January. In the wetter period, keep a gap before any timed appointment near Old Wharf Freetown. An unexpected shower matters more on a tight connection than it does on a walk you can shorten.",
+        "For Freetown the comparison uses NASA POWER data averaged over January 2001 to December 2025. The totals use the daily precipitation rate multiplied by days in a typical year’s month. The daylight estimate is for midmonth over an unobstructed horizon. Check a local forecast shortly before travelling."
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "How much time to set aside",
+      "text": "If you have a morning in Freetown, set aside 50 minutes for Old Wharf Freetown. Spend the first 20 finding a public viewpoint and identifying the point where water meets a working bank. The remaining 30 minutes are for the part you came to see. When admission involves a tour or a service is in progress, adapt the plan to the host’s arrangements.",
+      "more": [
+        "With three hours available, a further 40 minutes at Sierra Leone National Museum would leave 90 minutes for the entire journey between stops, a break and any waiting. Check those costs in time before booking a second entrance. If the margin disappears, keep Old Wharf Freetown and leave the comparison for a separate visit."
+      ]
     }
   ],
   "editorialLinks": [
@@ -92,6 +137,16 @@
       "section": "chapter-1",
       "label": "Sierra Leone heritage reporting · Preservation of Old Fourah Bay College",
       "url": "https://sierraloaded.sl/news/ministry-tourism-world-monuments-fund-sign-mou-preserve-fourah-bay-college-building/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Map search for Old Wharf Freetown",
+      "url": "https://www.google.com/maps/search/?api=1&query=Old%20Wharf%20Freetown%2C%20Freetown"
+    },
+    {
+      "section": "chapter-5",
+      "label": "NASA POWER data for Freetown",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-13.236&latitude=8.487&format=JSON"
     }
   ],
   "sources": [

@@ -40,7 +40,20 @@
     {
       "id": "extended-2",
       "title": "See how trade used a river edge and a street",
-      "text": "Merchant buildings have approaches that work in several directions, and the Trave offers views of how urban blocks relate to the water. Set aside a walk that begins on a central street and ends at a place where you can study the old town from near the bank. See which buildings signal storage or delivery, and consider how products went between a boat, a warehouse and a commercial building. A waterfront without vehicular traffic may still give hints about its former working scale. Choose a clearly public route and know where to get back into the centre. The street pattern makes the trading story more tangible than an outline of the Hanseatic League alone."
+      "text": "Merchant buildings have approaches that work in several directions, and the Trave offers views of how urban blocks relate to the water. Set aside a walk that begins on a central street and ends at a place where you can study the old town from near the bank. See which buildings signal storage or delivery, and consider how products went between a boat, a warehouse and a commercial building. A waterfront without vehicular traffic may still give hints about its former working scale. Choose a clearly public route and know where to get back into the centre. The street pattern makes the trading story more tangible than an outline of the Hanseatic League alone.",
+      "photo": {
+        "author": "Jorge Franganillo",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "file": "views-lubeck.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:L%C3%BCbeck_L%C3%BCbecker_Rathaus_%2850228526292%29.jpg",
+        "w": 960,
+        "h": 576,
+        "commonsCopy": true,
+        "caption": "Town hall · Lübeck",
+        "alt": "Town hall · Lübeck",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

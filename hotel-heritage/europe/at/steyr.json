@@ -31,7 +31,20 @@
     {
       "id": "extended-2",
       "title": "Read Stadtplatz as a place of exchange",
-      "text": "Steyr's Stadtplatz is a long civic and commercial space with several periods of architecture visible along it. Start at one end and look along the length before selecting a frontage to study. The Bummerlhaus offers a prominent example of Gothic domestic architecture in the town. Compare it with later public and commercial fronts rather than treating each building as a detached monument. A square used for business can preserve features from several kinds of household and institution at the same time.\n\nOn a short circuit, take one side path and return from a different approach. Watch how the width of the street opens or narrows near a junction. If a public building has an interior exhibition, verify its location and hours before making a fixed visit. An ordinary meal or stop in the square can give a more sustained sense of how the place is used than a fast pass among its most photographed houses."
+      "text": "Steyr's Stadtplatz is a long civic and commercial space with several periods of architecture visible along it. Start at one end and look along the length before selecting a frontage to study. The Bummerlhaus offers a prominent example of Gothic domestic architecture in the town. Compare it with later public and commercial fronts rather than treating each building as a detached monument. A square used for business can preserve features from several kinds of household and institution at the same time.\n\nOn a short circuit, take one side path and return from a different approach. Watch how the width of the street opens or narrows near a junction. If a public building has an interior exhibition, verify its location and hours before making a fixed visit. An ordinary meal or stop in the square can give a more sustained sense of how the place is used than a fast pass among its most photographed houses.",
+      "photo": {
+        "author": "Christoph Waghubinger (Lewenstein)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "views-steyr.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Blick_ueber_die_Steyrer_Altstadt.jpg",
+        "w": 960,
+        "h": 640,
+        "commonsCopy": true,
+        "caption": "Old town · Steyr",
+        "alt": "Old town · Steyr",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

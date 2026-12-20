@@ -73,7 +73,20 @@
     {
       "id": "extended-2",
       "title": "Compare the cathedral square and Plaza Vieja",
-      "text": "A walk to Plaza de la Catedral and Plaza Vieja takes you through a change in the way public space is framed. The cathedral gives its square a dominant frontage and a religious function. Plaza Vieja, through its houses and the modern uses around it, offers a chance to consider a public place whose role changed across time. Stand off the main line of foot traffic and follow the ground-floor openings with your eye. They help you see the way a square becomes part of everyday commerce. Make a pause between the squares if you have included several interiors and want enough time to see how the lanes connect them."
+      "text": "A walk to Plaza de la Catedral and Plaza Vieja takes you through a change in the way public space is framed. The cathedral gives its square a dominant frontage and a religious function. Plaza Vieja, through its houses and the modern uses around it, offers a chance to consider a public place whose role changed across time. Stand off the main line of foot traffic and follow the ground-floor openings with your eye. They help you see the way a square becomes part of everyday commerce. Make a pause between the squares if you have included several interiors and want enough time to see how the lanes connect them.",
+      "photo": {
+        "author": "RenaatPeeters",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-havana.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:DJI_0197_crp_wiki.jpg",
+        "w": 960,
+        "h": 540,
+        "commonsCopy": true,
+        "caption": "Waterfront panorama · Havana",
+        "alt": "Waterfront panorama · Havana",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

@@ -36,7 +36,20 @@
     {
       "id": "stay-option-2",
       "title": "What later builders made of the medieval site",
-      "text": "Ludwig Winter led a Neo-Romanesque reconstruction of the castle between 1887 and 1906. This adds a period of its own to any reading of the exterior. Try to imagine which forms the later builders selected to make the site recognisable as a medieval residence to people of their own time. The museum operator lists the castle as closed until further notice. Use the plan of the square and the public exterior, and consult the operator for any future change before counting on a castle interior visit."
+      "text": "Ludwig Winter led a Neo-Romanesque reconstruction of the castle between 1887 and 1906. This adds a period of its own to any reading of the exterior. Try to imagine which forms the later builders selected to make the site recognisable as a medieval residence to people of their own time. The museum operator lists the castle as closed until further notice. Use the plan of the square and the public exterior, and consult the operator for any future change before counting on a castle interior visit.",
+      "photo": {
+        "author": "PtrQs",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-braunschweig.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:20180102_Braunschweig_Burgplatz_Panorama_DSC07785_mid_equiRect_PtrQs.jpg",
+        "w": 960,
+        "h": 468,
+        "commonsCopy": true,
+        "caption": "Burgplatz · Braunschweig",
+        "alt": "Burgplatz · Braunschweig",
+        "context": false
+      }
     },
     {
       "id": "feature-3",

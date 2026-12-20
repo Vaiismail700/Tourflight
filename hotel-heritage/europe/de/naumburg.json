@@ -40,7 +40,20 @@
     {
       "id": "extended-2",
       "title": "Spend time with the two ends of the cathedral",
-      "text": "The cathedral is especially noted for the sculptural programme associated with the west choir and the Naumburg Master. Look at the setting of the figures as well as their faces and gestures. The arrangement of the choir, its light and its architectural divisions are part of how the sculpture works. A visitor can use this way of looking to compare the two ends of the church and notice how they lead the eye differently. Check current entry details and see whether a tour suits the time you have. Reserve enough time outside as well. A few minutes going around the precinct give some distance from the carefully focused attention demanded by its interior."
+      "text": "The cathedral is especially noted for the sculptural programme associated with the west choir and the Naumburg Master. Look at the setting of the figures as well as their faces and gestures. The arrangement of the choir, its light and its architectural divisions are part of how the sculpture works. A visitor can use this way of looking to compare the two ends of the church and notice how they lead the eye differently. Check current entry details and see whether a tour suits the time you have. Reserve enough time outside as well. A few minutes going around the precinct give some distance from the carefully focused attention demanded by its interior.",
+      "photo": {
+        "author": "Thomas Hummel",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-naumburg.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Marktplatz_%28Naumburg%29_03.jpg",
+        "w": 960,
+        "h": 752,
+        "commonsCopy": true,
+        "caption": "Market square · Naumburg",
+        "alt": "Market square · Naumburg",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

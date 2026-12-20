@@ -31,7 +31,20 @@
     {
       "id": "extended-2",
       "title": "What the railway shows about tourism underground",
-      "text": "The railway is a historical subject alongside the cave itself. Ask how underground visits changed when operators began carrying groups along part of the route, and how this affected what a visitor saw. Pay attention to the transition from train to walking. Which features are seen briefly in motion and which can be examined from a permitted stopping point? The difference brings the operation of a long visitor route into view.\n\nLook for the historical explanation from the operator rather than inferring dates from modern train equipment. Later cars and operational changes belong to the story too. Follow a guide's directions about where to stop and whether photography is permitted. A few remembered details about movement and the length of the visit supply context that an image of a formation by itself cannot give. An outdoor interval after the tour will help you separate the physical cave from the system that brings people through it."
+      "text": "The railway is a historical subject alongside the cave itself. Ask how underground visits changed when operators began carrying groups along part of the route, and how this affected what a visitor saw. Pay attention to the transition from train to walking. Which features are seen briefly in motion and which can be examined from a permitted stopping point? The difference brings the operation of a long visitor route into view.\n\nLook for the historical explanation from the operator rather than inferring dates from modern train equipment. Later cars and operational changes belong to the story too. Follow a guide's directions about where to stop and whether photography is permitted. A few remembered details about movement and the length of the visit supply context that an image of a formation by itself cannot give. An outdoor interval after the tour will help you separate the physical cave from the system that brings people through it.",
+      "photo": {
+        "author": "Tiia Monto",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "views-postojna.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Postojna_cave_mansion.JPG",
+        "w": 960,
+        "h": 720,
+        "commonsCopy": true,
+        "caption": "Building at the cave complex · Postojna",
+        "alt": "Building at the cave complex · Postojna",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

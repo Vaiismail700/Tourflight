@@ -51,7 +51,20 @@
     {
       "id": "extended-1",
       "title": "Locate the Roman fort in the modern town",
-      "text": "Start by finding the archaeological park and Aalen's market square on the same map. Their proximity makes it easy to combine the visits, but they represent different kinds of settlement. The Roman fort served a frontier organized around defence and movement. The later town developed around civic institutions and commerce. Walk from one to the other if the route suits your group and watch for the point at which the spacious museum grounds give way to an ordinary urban street. Look for the marked visitor entrance before planning an appointment. The way to an archaeological site can be as useful as its outline because it shows what is still visible in the modern town and what requires help from a museum plan."
+      "text": "Start by finding the archaeological park and Aalen's market square on the same map. Their proximity makes it easy to combine the visits, but they represent different kinds of settlement. The Roman fort served a frontier organized around defence and movement. The later town developed around civic institutions and commerce. Walk from one to the other if the route suits your group and watch for the point at which the spacious museum grounds give way to an ordinary urban street. Look for the marked visitor entrance before planning an appointment. The way to an archaeological site can be as useful as its outline because it shows what is still visible in the modern town and what requires help from a museum plan.",
+      "photo": {
+        "author": "Memorino",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "file": "views-aalen.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Aalen_Joseph.jpg",
+        "w": 500,
+        "h": 644,
+        "commonsCopy": true,
+        "caption": "Church architecture · Aalen",
+        "alt": "Church architecture · Aalen",
+        "context": false
+      }
     },
     {
       "id": "extended-2",

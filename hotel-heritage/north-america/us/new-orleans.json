@@ -66,6 +66,53 @@
         "caption": "Jackson Square in the French Quarter, New Orleans",
         "context": true
       }
+    },
+    {
+      "id": "visit-3",
+      "title": "A closer look at Congo Square",
+      "text": "The history of gatherings of enslaved and free people of African descent at Congo Square deserves its own time. Look for the terms of the restrictions under which people gathered as well as accounts of music and trading. A story told only through the later success of jazz can miss the struggle to sustain family and cultural connections.",
+      "more": [
+        "Congo Square lies within Louis Armstrong Park. Jackson Square faces the cathedral in the French Quarter and was formerly the Place d’Armes. The short walk between the two brings together quite different histories of public assembly. Military ceremony, religious processions and gatherings of enslaved people took place under different rules. A useful question for a walking guide is who had the power to decide when a crowd could meet and what music could be played. On reaching the river, look back towards the cathedral from the levee and notice how the rising ground changes your view of the square."
+      ],
+      "photo": {
+        "author": "George Bannister",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "file": "views-new-orleans-louisiana.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_%28cropped%29.jpg",
+        "w": 960,
+        "h": 727,
+        "commonsCopy": true,
+        "caption": "Aerial view · New Orleans, Louisiana",
+        "alt": "Aerial view · New Orleans, Louisiana",
+        "context": false
+      }
+    },
+    {
+      "id": "visit-4",
+      "title": "What reaches a listener?",
+      "text": "A sustained note and a spoken consonant need different things from a room. A lingering reflection can make a chord sound generous while blurring the next word. Listen to ordinary permitted activity rather than making a test noise. Notice what becomes clearer when a doorway closes or a crowd arrives. Clothing and bodies absorb some of the energy that would otherwise reach hard surfaces. A rehearsal in an empty space can therefore give a misleading impression of a full performance.",
+      "more": [
+        "For Congo Square, a useful starting point is the distance between a sound and its audience. Look for a hard surface, an opening or an absorbing material. Compare the needs of a performer trying to hear a colleague with those of a listener at the edge of a gathering. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-5",
+      "title": "What to expect outdoors in New Orleans",
+      "text": "If an evening walk matters to you, compare March with November. At the latitude of New Orleans, the two offer roughly 11.8 and 10.4 hours of light a day. Mean temperatures are 17.3°C and 17°C respectively. November has about 28 mm less precipitation over the month.",
+      "more": [
+        "At the warm end of the calendar, July (28.5°C, about 173 mm of precipitation) presents a different packing problem from January (12°C, about 98 mm of precipitation). On a hot day, leave the exposed part of the visit to Congo Square for early morning. A hotel within easy reach of a midday rest can make a second outing near French Quarter New Orleans much more comfortable. For a long day outdoors compare that with the 10.3 hours of light around the middle of January.",
+        "August averages about 190 mm near New Orleans, against 76 mm in November. In the wetter period, keep a gap before any timed appointment near Congo Square. An unexpected shower matters more on a tight connection than it does on a walk you can shorten.",
+        "For New Orleans the comparison uses NASA POWER data averaged over January 2001 to December 2025. The totals use the daily precipitation rate multiplied by days in a typical year’s month. The daylight estimate is for midmonth over an unobstructed horizon. Check a local forecast shortly before travelling."
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "How much time to set aside",
+      "text": "If you have a morning in New Orleans, set aside 55 minutes for Congo Square. Spend the first 20 finding a public viewpoint and identifying the distance between a sound and its audience. The remaining 35 minutes are for the part you came to see. When admission involves a tour or a service is in progress, adapt the plan to the host’s arrangements.",
+      "more": [
+        "With three hours available, a further 50 minutes at French Quarter New Orleans would leave 75 minutes for the entire journey between stops, a break and any waiting. Check those costs in time before booking a second entrance. If the margin disappears, keep Congo Square and leave the comparison for a separate visit."
+      ]
     }
   ],
   "editorialLinks": [
@@ -98,6 +145,16 @@
       "section": "chapter-1",
       "label": "U.S. National Park Service · Chalmette history and the 1815 battle",
       "url": "https://irma.nps.gov/DataStore/FileSource/Get/2285308?filename=J20210419-KOA_Malus_Beauregard_HSR_Final_2021.pdf#page=71"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Map search for Congo Square",
+      "url": "https://www.google.com/maps/search/?api=1&query=Congo%20Square%2C%20New%20Orleans"
+    },
+    {
+      "section": "chapter-5",
+      "label": "NASA POWER data for New Orleans",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-90.078&latitude=29.976&format=JSON"
     }
   ],
   "sources": [

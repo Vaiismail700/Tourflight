@@ -132,6 +132,24 @@
       "id": "stay-option-3",
       "title": "Paddington for a Heathrow arrival",
       "text": "The Elizabeth line connects Paddington with Heathrow and continues through central London. Use TfL to check your terminal and weekend service before treating the airport link as the deciding factor. Compare the airport transfer with your daily route to attractions so you can tell which location saves more journeys."
+    },
+    {
+      "id": "visit-5",
+      "title": "A closer look at Somerset House",
+      "text": "From the riverside terrace picture a time when boats could approach much closer to the house. The Embankment inserted a road and public walkway between buildings and the water. The change also altered how theatre audiences could move between the Strand and the river. Follow a stair down to appreciate the height of the earlier frontage.",
+      "more": [
+        "The Strand runs behind the riverside buildings. A theatre address on the Strand and an entrance facing the Embankment may be close on a map while separated by stairs and an indirect approach. This matters particularly when leaving after an evening performance."
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "What to expect outdoors in London",
+      "text": "For a trip built around Somerset House, two months worth comparing near London are July (17.6°C, about 60 mm of precipitation) and April (9°C, about 42 mm of precipitation). The longer day in July gives about 132 extra minutes of light. April has about 18 mm less precipitation over the month.",
+      "more": [
+        "The warmest monthly mean in this part of London is 17.6°C in July. The coolest is 4.1°C in January. With only about 8.1 hours of light around mid-January, take the outdoor views first and check the return path for ice after a freeze. The monthly mean includes cool nights. On a sunny afternoon at Somerset House, the temperature on exposed paving can feel quite different from a shaded street. Carry a layer that will work for the return from Waterloo Bridge.",
+        "For a route including Waterloo Bridge, the largest contrast in wet weather is between November and April. The estimates are 74 and 42 mm respectively. A monthly total gives no count of rainy days. It can include a few heavy storms or many short showers.",
+        "These figures use NASA POWER regional averages for 2001–2025 around London. Temperatures include nights. Monthly precipitation is estimated from the daily mean. Day length uses the latitude and a level horizon around the fifteenth of the month. Buildings and hills can cut the light short."
+      ]
     }
   ],
   "explore": [
@@ -174,6 +192,16 @@
       "section": "chapter-4",
       "label": "Transport for London · Elizabeth line and Heathrow",
       "url": "https://tfl.gov.uk/help-with-travel/ways-to-travel/getting-to-and-from-heathrow-on-the-elizabeth-line"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Map search for Somerset House",
+      "url": "https://www.google.com/maps/search/?api=1&query=Somerset%20House%2C%20London"
+    },
+    {
+      "section": "chapter-6",
+      "label": "NASA POWER data for London",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-0.128&latitude=51.507&format=JSON"
     }
   ]
 }

@@ -55,7 +55,20 @@
     {
       "id": "featured-4",
       "title": "Follow the craft of lute and violin making",
-      "text": "Among the museum’s highlights are historic instruments associated with Füssen’s lute and violin makers. Choose one instrument type and compare how more than one maker arranged its body and neck. Labels can help distinguish what was conventional from details that changed with the maker, the period or the purpose of the instrument. Then think about the steps taken before an instrument reached a player. Materials had to be chosen, shaped and joined, and the finished object had to find a buyer. This part of the museum gives a different perspective on the town’s past from the public buildings above and beside it."
+      "text": "Among the museum’s highlights are historic instruments associated with Füssen’s lute and violin makers. Choose one instrument type and compare how more than one maker arranged its body and neck. Labels can help distinguish what was conventional from details that changed with the maker, the period or the purpose of the instrument. Then think about the steps taken before an instrument reached a player. Materials had to be chosen, shaped and joined, and the finished object had to find a buyer. This part of the museum gives a different perspective on the town’s past from the public buildings above and beside it.",
+      "photo": {
+        "author": "Wolkenkratzer",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "views-fussen.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:F%C3%BCssen_-.JPG",
+        "w": 960,
+        "h": 720,
+        "commonsCopy": true,
+        "caption": "Colourful old town · Füssen",
+        "alt": "Colourful old town · Füssen",
+        "context": false
+      }
     },
     {
       "id": "featured-5",

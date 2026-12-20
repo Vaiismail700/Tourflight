@@ -31,7 +31,20 @@
     {
       "id": "extended-2",
       "title": "Use the Steiner Tor to enter the older commercial city",
-      "text": "The Steiner Tor gives a recognizable threshold into central Krems. Look back at the gate from the street after crossing. The shape of the entrance and the way busy streets cluster around it tell something about how an older trading centre received people. A smaller branch off the principal shopping route shows the difference between close residential or workshop plots and wider commercial movement. Use local interpretation for the history of specific buildings rather than reading every current facade as an original one.\n\nGive a square or café stop time between indoor visits. See which streets offer an alternative return to the gate and which move towards water or up a slope. A market or museum can have very different hours from ordinary business outside. Checking the exact opening lets the central walk remain flexible rather than forcing it around an appointment that may not be available."
+      "text": "The Steiner Tor gives a recognizable threshold into central Krems. Look back at the gate from the street after crossing. The shape of the entrance and the way busy streets cluster around it tell something about how an older trading centre received people. A smaller branch off the principal shopping route shows the difference between close residential or workshop plots and wider commercial movement. Use local interpretation for the history of specific buildings rather than reading every current facade as an original one.\n\nGive a square or café stop time between indoor visits. See which streets offer an alternative return to the gate and which move towards water or up a slope. A market or museum can have very different hours from ordinary business outside. Checking the exact opening lets the central walk remain flexible rather than forcing it around an appointment that may not be available.",
+      "photo": {
+        "author": "Haeferl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-krems-an-der-donau.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Krems_an_der_Donau_-_Ortsansicht.jpg",
+        "w": 960,
+        "h": 540,
+        "commonsCopy": true,
+        "caption": "Town and hills · Krems an der Donau",
+        "alt": "Town and hills · Krems an der Donau",
+        "context": false
+      }
     },
     {
       "id": "extended-3",

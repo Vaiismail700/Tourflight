@@ -82,6 +82,45 @@
         "caption": "A ship at Mongla Port",
         "context": true
       }
+    },
+    {
+      "id": "visit-4",
+      "title": "A closer look at Mongla waterfront",
+      "text": "A vessel riding high in the water can look quite different when loaded. Compare the distance from the waterline to the deck on two boats from a public viewpoint. A port in a tidal river has to coordinate depth, cargo and time. The flow of small support craft is often a better clue to what is happening than the largest ship on the horizon.",
+      "more": [
+        "The names Chalna and Mongla can occur together in port records from different periods. When a map shows the anchorage, trace its position along the Pasur before looking for a corresponding modern street. A ship’s location is a poor substitute for a passenger meeting point."
+      ],
+      "photo": {
+        "author": "Diego Tirira from Quito, Ecuador",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "file": "views-mongla.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:BD_Mongla_0906_%2812%29_%2816588366034%29.jpg",
+        "w": 800,
+        "h": 531,
+        "commonsCopy": true,
+        "caption": "Boats on the water · Mongla",
+        "alt": "Boats on the water · Mongla",
+        "context": false
+      }
+    },
+    {
+      "id": "visit-5",
+      "title": "The cost of changing hands",
+      "text": "A boat can carry the equivalent of many cartloads, yet the advantage vanishes for a while at the point of unloading. A landing needs a level surface, somewhere to hold goods out of the weather and a way to settle who received them. Examine a historic image for small craft beside larger vessels. Shallow boats could complete the journey when depth, tides or a crowded bank kept a ship from drawing alongside. Their crews knew routes that changed with the water.",
+      "more": [
+        "For Mongla waterfront, a useful starting point is the point where water meets a working bank. Look for a ramp, a mooring or an opening for storage. Compare the needs of a carrier with a heavy load with those of a buyer checking a delivery. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "What to expect outdoors in Mongla",
+      "text": "If an evening walk matters to you, compare March with December. At the latitude of Mongla, the two offer roughly 11.9 and 10.6 hours of light a day. Mean temperatures are 27.9°C and 18.9°C respectively. December has about 23 mm less precipitation over the month.",
+      "more": [
+        "At the warm end of the calendar, April (30.6°C, about 68 mm of precipitation) presents a different packing problem from January (18.4°C, about 11 mm of precipitation). On a hot day, leave the exposed part of the visit to Mongla waterfront for early morning. A hotel within easy reach of a midday rest can make a second outing near Pasur River much more comfortable. For a long day outdoors compare that with the 10.8 hours of light around the middle of January.",
+        "July averages about 429 mm near Mongla, against 11 mm in January. In the wetter period, keep a gap before any timed appointment near Mongla waterfront. An unexpected shower matters more on a tight connection than it does on a walk you can shorten.",
+        "For Mongla the comparison uses NASA POWER data averaged over January 2001 to December 2025. The totals use the daily precipitation rate multiplied by days in a typical year’s month. The daylight estimate is for midmonth over an unobstructed horizon. Check a local forecast shortly before travelling."
+      ]
     }
   ],
   "editorialLinks": [
@@ -109,6 +148,16 @@
       "section": "walk",
       "label": "Explore the history of Khulna",
       "url": "/hotels/asia/bd/Khulna.html"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Map search for Mongla waterfront",
+      "url": "https://www.google.com/maps/search/?api=1&query=Mongla%20waterfront%2C%20Mongla"
+    },
+    {
+      "section": "chapter-6",
+      "label": "NASA POWER data for Mongla",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=89.608&latitude=22.483&format=JSON"
     }
   ],
   "sources": [

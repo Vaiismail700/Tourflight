@@ -83,6 +83,53 @@
               "alt": "The InterContinental hotel building in Dhaka",
               "caption": "The InterContinental hotel building in Dhaka"
             }
+          },
+          {
+            "id": "visit-3",
+            "title": "A closer look at InterContinental Dhaka",
+            "text": "During the 1971 war, a hotel room could also be a journalist’s office. Think of the journey a report made from the street to a telephone or cable connection and finally to readers abroad. Accounts from guests need to be read alongside testimony from residents outside the hotel.",
+            "more": [
+              "For a wider account of 1971, the Liberation War Museum provides a different institutional perspective. Check its present address in Agargaon before setting out. The hotel and museum should be planned as separate stops, with time for the roads between them."
+            ],
+            "photo": {
+              "author": "Sifat777",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "file": "views-dhaka.jpg",
+              "source": "https://commons.wikimedia.org/wiki/File:Drone_view_from_Kamal_Atat%C3%BCrk_Avenue.jpg",
+              "w": 960,
+              "h": 550,
+              "commonsCopy": true,
+              "caption": "Kamal Atatürk Avenue from above · Dhaka",
+              "alt": "Kamal Atatürk Avenue from above · Dhaka",
+              "context": true
+            }
+          },
+          {
+            "id": "visit-4",
+            "title": "The invisible work of a household",
+            "text": "Follow a single ordinary object through an imaginary day. A clean tablecloth needs somewhere to be kept, a route to the table, a way back after use and a place to be washed and dried. Some of these tasks may have happened beyond the property. A room inventory, household account or early photograph can be more useful than a furnished display for locating the people who did them. Respect private areas even when an open door offers a tempting view.",
+            "more": [
+              "For InterContinental Dhaka, a useful starting point is the division between arrival and everyday work. Look for a side passage, a service opening or a sheltered threshold. Compare the needs of a guest approaching the main rooms with those of a worker bringing in fresh linen. Which of the two would have found the arrangement more convenient?"
+            ]
+          },
+          {
+            "id": "visit-5",
+            "title": "What to expect outdoors in Dhaka",
+            "text": "For a trip built around InterContinental Dhaka, two months worth comparing near Dhaka are October (26.1°C, about 176 mm of precipitation) and January (17.6°C, about 10 mm of precipitation). The longer day in October gives about 42 extra minutes of light. January has about 166 mm less precipitation over the month.",
+            "more": [
+              "The warmest monthly mean in this part of Dhaka is 29.6°C in April. The coolest is 17.6°C in January. For a long day outdoors compare that with the 10.7 hours of light around the middle of January. On a hot day, leave the exposed part of the visit to InterContinental Dhaka for early morning. A hotel within easy reach of a midday rest can make a second outing near Shahbagh much more comfortable.",
+              "For a route including Shahbagh, the largest contrast in wet weather is between July and January. The estimates are 404 and 10 mm respectively. A monthly total gives no count of rainy days. It can include a few heavy storms or many short showers.",
+              "These figures use NASA POWER regional averages for 2001–2025 around Dhaka. Temperatures include nights. Monthly precipitation is estimated from the daily mean. Day length uses the latitude and a level horizon around the fifteenth of the month. Buildings and hills can cut the light short."
+            ]
+          },
+          {
+            "id": "visit-6",
+            "title": "How much time to set aside",
+            "text": "For the hotel story, allow 35 minutes to study InterContinental Dhaka from public ground and look for a historical photograph taken from a similar angle. If you have an appointment, separate that time from the walk. The hotel remains a place of work and a home for guests during their stay. Ask before entering and keep reception desks and guests out of photographs.",
+            "more": [
+              "An overnight stay and a heritage visit answer different needs. For a room, ask which side of the property faces the busiest traffic, whether a named historic wing is actually included in the reservation and how to reach Shahbagh from the guest entrance. For a short visit, confirm any arrangements for non-residents directly with the hotel before setting out."
+            ]
           }
         ],
         "editorialLinks": [
@@ -105,6 +152,16 @@
             "section": "stay",
             "label": "Dhaka city history",
             "url": "/hotels/asia/bd/Dhaka.html"
+          },
+          {
+            "section": "chapter-3",
+            "label": "Map search for InterContinental Dhaka",
+            "url": "https://www.google.com/maps/search/?api=1&query=InterContinental%20Dhaka%2C%20Dhaka"
+          },
+          {
+            "section": "chapter-5",
+            "label": "NASA POWER data for Dhaka",
+            "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=90.389&latitude=23.764&format=JSON"
           }
         ],
         "sources": [
@@ -308,6 +365,53 @@
               "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
               "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_Palace_Hotel_photo.jpg"
             }
+          },
+          {
+            "id": "visit-3",
+            "title": "A closer look at Taj Mahal Palace Mumbai",
+            "text": "Compare the approach from the water with the experience of arriving through Colaba on foot. A ship passenger would recognise the dome from afar. A pedestrian encounters the details of entrances and shopfronts. The Gateway of India appeared after the hotel, changing the familiar composition of the waterfront.",
+            "more": [
+              "From a public viewpoint near the harbour, compare the older Palace building and the later Tower. Someone reserving a room by the hotel name alone can miss that distinction. A photograph of the historic dome tells you very little about the outlook from a particular room."
+            ],
+            "photo": {
+              "author": "Udaykumar PR",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+              "file": "more-mumbai-maharashtra.jpg",
+              "source": "https://commons.wikimedia.org/wiki/File:Great_Indian_Pennunsula_Railways_Exhibition_%40CST%2CMumbai_-_panoramio_%2889%29.jpg",
+              "w": 500,
+              "h": 750,
+              "commonsCopy": true,
+              "caption": "Railway exhibition at the station · Mumbai, Maharashtra",
+              "alt": "Railway exhibition at the station · Mumbai, Maharashtra",
+              "context": true
+            }
+          },
+          {
+            "id": "visit-4",
+            "title": "The cost of changing hands",
+            "text": "A boat can carry the equivalent of many cartloads, yet the advantage vanishes for a while at the point of unloading. A landing needs a level surface, somewhere to hold goods out of the weather and a way to settle who received them. Examine a historic image for small craft beside larger vessels. Shallow boats could complete the journey when depth, tides or a crowded bank kept a ship from drawing alongside. Their crews knew routes that changed with the water.",
+            "more": [
+              "For Taj Mahal Palace Mumbai, a useful starting point is the point where water meets a working bank. Look for a ramp, a mooring or an opening for storage. Compare the needs of a carrier with a heavy load with those of a buyer checking a delivery. Which of the two would have found the arrangement more convenient?"
+            ]
+          },
+          {
+            "id": "visit-5",
+            "title": "What to expect outdoors in Mumbai",
+            "text": "If an evening walk matters to you, compare March with December. At the latitude of Mumbai, the two offer roughly 11.9 and 10.9 hours of light a day. Mean temperatures are 28.7°C and 23.3°C respectively. The monthly precipitation estimates are close enough that the short-range forecast would sway my choice.",
+            "more": [
+              "At the warm end of the calendar, May (31.2°C, about 22 mm of precipitation) presents a different packing problem from January (23.2°C, about 0 mm of precipitation). On a hot day, leave the exposed part of the visit to Taj Mahal Palace Mumbai for early morning. A hotel within easy reach of a midday rest can make a second outing near the Gateway of India much more comfortable. For a long day outdoors compare that with the 11 hours of light around the middle of January.",
+              "July averages about 834 mm near Mumbai, against 0 mm in January. In the wetter period, keep a gap before any timed appointment near Taj Mahal Palace Mumbai. An unexpected shower matters more on a tight connection than it does on a walk you can shorten.",
+              "For Mumbai the comparison uses NASA POWER data averaged over January 2001 to December 2025. The totals use the daily precipitation rate multiplied by days in a typical year’s month. The daylight estimate is for midmonth over an unobstructed horizon. Check a local forecast shortly before travelling."
+            ]
+          },
+          {
+            "id": "visit-6",
+            "title": "How much time to set aside",
+            "text": "For the hotel story, allow 30 minutes to study Taj Mahal Palace Mumbai from public ground and look for a historical photograph taken from a similar angle. If you have an appointment, separate that time from the walk. The hotel remains a place of work and a home for guests during their stay. Ask before entering and keep reception desks and guests out of photographs.",
+            "more": [
+              "An overnight stay and a heritage visit answer different needs. For a room, ask which side of the property faces the busiest traffic, whether a named historic wing is actually included in the reservation and how to reach the Gateway of India from the guest entrance. For a short visit, confirm any arrangements for non-residents directly with the hotel before setting out."
+            ]
           }
         ],
         "editorialLinks": [
@@ -330,6 +434,16 @@
             "section": "stay",
             "label": "Mumbai city history",
             "url": "/hotels/asia/in/Mumbai%2C%20Maharashtra.html"
+          },
+          {
+            "section": "chapter-3",
+            "label": "Map search for Taj Mahal Palace Mumbai",
+            "url": "https://www.google.com/maps/search/?api=1&query=Taj%20Mahal%20Palace%20Mumbai%2C%20Mumbai"
+          },
+          {
+            "section": "chapter-5",
+            "label": "NASA POWER data for Mumbai",
+            "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=72.877&latitude=19.076&format=JSON"
           }
         ],
         "sources": [
@@ -537,6 +651,53 @@
               "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
               "source": "https://commons.wikimedia.org/wiki/File:Wikimania_Singapore_2023_118.jpg"
             }
+          },
+          {
+            "id": "visit-3",
+            "title": "A closer look at Raffles Hotel Singapore",
+            "text": "A deep veranda offered a place between an enclosed room and the open street. Look from a permitted public position at the angle of the shade and the line of the shutters. A hotel remembered through the names of famous guests also depended on the daily work of keeping rooms comfortable.",
+            "more": [
+              "An old map of Beach Road helps explain a name that can puzzle a visitor looking at the present streets. Reclamation moved the shoreline away from the hotel. A walk towards the modern bay crosses ground that would have changed considerably during the lifetimes of successive guests."
+            ],
+            "photo": {
+              "author": "Peter Forster from Centobuchi, Monteprandone, Italy.",
+              "license": "CC BY-SA 2.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+              "file": "more-singapore.jpg",
+              "source": "https://commons.wikimedia.org/wiki/File:SingaporeRiver-bumboats-196009.jpg",
+              "w": 960,
+              "h": 612,
+              "commonsCopy": true,
+              "caption": "Singapore River and bumboats · Singapore",
+              "alt": "Singapore River and bumboats · Singapore",
+              "context": true
+            }
+          },
+          {
+            "id": "visit-4",
+            "title": "The invisible work of a household",
+            "text": "Follow a single ordinary object through an imaginary day. A clean tablecloth needs somewhere to be kept, a route to the table, a way back after use and a place to be washed and dried. Some of these tasks may have happened beyond the property. A room inventory, household account or early photograph can be more useful than a furnished display for locating the people who did them. Respect private areas even when an open door offers a tempting view.",
+            "more": [
+              "For Raffles Hotel Singapore, a useful starting point is the division between arrival and everyday work. Look for a side passage, a service opening or a sheltered threshold. Compare the needs of a guest approaching the main rooms with those of a worker bringing in fresh linen. Which of the two would have found the arrangement more convenient?"
+            ]
+          },
+          {
+            "id": "visit-5",
+            "title": "What to expect outdoors in Singapore",
+            "text": "For a trip built around Raffles Hotel Singapore, two months worth comparing near Singapore are February (26.2°C, about 101 mm of precipitation) and September (27.1°C, about 167 mm of precipitation). The available daylight is about the same in both months. February has about 66 mm less precipitation over the month.",
+            "more": [
+              "The warmest monthly mean in this part of Singapore is 28.1°C in May. The coolest is 25.9°C in January. For a long day outdoors compare that with the 11.9 hours of light around the middle of January. On a hot day, leave the exposed part of the visit to Raffles Hotel Singapore for early morning. A hotel within easy reach of a midday rest can make a second outing near the Singapore River much more comfortable.",
+              "For a route including the Singapore River, the largest contrast in wet weather is between December and February. The estimates are 300 and 101 mm respectively. A monthly total gives no count of rainy days. It can include a few heavy storms or many short showers.",
+              "These figures use NASA POWER regional averages for 2001–2025 around Singapore. Temperatures include nights. Monthly precipitation is estimated from the daily mean. Day length uses the latitude and a level horizon around the fifteenth of the month. Buildings and hills can cut the light short."
+            ]
+          },
+          {
+            "id": "visit-6",
+            "title": "How much time to set aside",
+            "text": "For the hotel story, allow 35 minutes to study Raffles Hotel Singapore from public ground and look for a historical photograph taken from a similar angle. If you have an appointment, separate that time from the walk. The hotel remains a place of work and a home for guests during their stay. Ask before entering and keep reception desks and guests out of photographs.",
+            "more": [
+              "An overnight stay and a heritage visit answer different needs. For a room, ask which side of the property faces the busiest traffic, whether a named historic wing is actually included in the reservation and how to reach the Singapore River from the guest entrance. For a short visit, confirm any arrangements for non-residents directly with the hotel before setting out."
+            ]
           }
         ],
         "editorialLinks": [
@@ -559,6 +720,16 @@
             "section": "stay",
             "label": "Singapore city history",
             "url": "/hotels/asia/sg/Singapore.html"
+          },
+          {
+            "section": "chapter-3",
+            "label": "Map search for Raffles Hotel Singapore",
+            "url": "https://www.google.com/maps/search/?api=1&query=Raffles%20Hotel%20Singapore%2C%20Singapore"
+          },
+          {
+            "section": "chapter-5",
+            "label": "NASA POWER data for Singapore",
+            "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=103.833&latitude=1.283&format=JSON"
           }
         ],
         "sources": [
