@@ -784,7 +784,7 @@ Australia,AU,"Devenport, Tasmania",history_pending,/hotels/oceania/au/Devenport%
 Australia,AU,Devonport,history_pending,/hotels/oceania/au/Devonport.html
 Australia,AU,"Diamond Beach, New South Wales",history_pending,/hotels/oceania/au/Diamond%20Beach%2C%20New%20South%20Wales.html
 Australia,AU,"Dickson, Australian Capital Territory",history_pending,/hotels/oceania/au/Dickson%2C%20Australian%20Capital%20Territory.html
-Australia,AU,"Dingley Village, Victoria",history_pending,/hotels/oceania/au/Dingley%20Village%2C%20Victoria.html
+Australia,AU,"Dingley Village, Victoria",article_in_package,/hotels/oceania/au/Dingley%20Village%2C%20Victoria.html
 Australia,AU,Dinner Plain,history_pending,/hotels/oceania/au/Dinner%20Plain.html
 Australia,AU,"Docklands, Victoria",history_pending,/hotels/oceania/au/Docklands%2C%20Victoria.html
 Australia,AU,"Don Valley, Victoria",history_pending,/hotels/oceania/au/Don%20Valley%2C%20Victoria.html
@@ -4994,7 +4994,7 @@ Canada,CA,"Castlegar, British Columbia",history_pending,/hotels/north-america/ca
 Canada,CA,Causapscal,history_pending,/hotels/north-america/ca/Causapscal.html
 Canada,CA,"Cavendish, Prince Edward Island",history_pending,/hotels/north-america/ca/Cavendish%2C%20Prince%20Edward%20Island.html
 Canada,CA,Centennial Place,history_pending,/hotels/north-america/ca/Centennial%20Place.html
-Canada,CA,Central Business District,history_pending,/hotels/north-america/ca/Central%20Business%20District.html
+Canada,CA,Central Business District,article_in_package,/hotels/north-america/ca/Central%20Business%20District.html
 Canada,CA,"Chambord, Quebec",history_pending,/hotels/north-america/ca/Chambord%2C%20Quebec.html
 Canada,CA,"Chandler, Quebec",history_pending,/hotels/north-america/ca/Chandler%2C%20Quebec.html
 Canada,CA,Channel-Port aux Basques,history_pending,/hotels/north-america/ca/Channel-Port%20aux%20Basques.html
@@ -5792,7 +5792,7 @@ Canada,CA,"Strathmore, Alberta",history_pending,/hotels/north-america/ca/Strathm
 Canada,CA,"Strathroy, Ontario",history_pending,/hotels/north-america/ca/Strathroy%2C%20Ontario.html
 Canada,CA,"Sturgeon Falls, Ontario",history_pending,/hotels/north-america/ca/Sturgeon%20Falls%2C%20Ontario.html
 Canada,CA,"Sudbury, Ontario",history_pending,/hotels/north-america/ca/Sudbury%2C%20Ontario.html
-Canada,CA,"Summerland, British Columbia",history_pending,/hotels/north-america/ca/Summerland%2C%20British%20Columbia.html
+Canada,CA,"Summerland, British Columbia",article_in_package,/hotels/north-america/ca/Summerland%2C%20British%20Columbia.html
 Canada,CA,"Summerside, Prince Edward Island",history_pending,/hotels/north-america/ca/Summerside%2C%20Prince%20Edward%20Island.html
 Canada,CA,"Sun Peaks, British Columbia",history_pending,/hotels/north-america/ca/Sun%20Peaks%2C%20British%20Columbia.html
 Canada,CA,"Sundre, Alberta",history_pending,/hotels/north-america/ca/Sundre%2C%20Alberta.html
@@ -19748,8 +19748,8 @@ Greece,GR,Naousa,history_pending,/hotels/europe/gr/Naousa.html
 Greece,GR,Naoussa,history_pending,/hotels/europe/gr/Naoussa.html
 Greece,GR,Naoussa (Imathia),history_pending,/hotels/europe/gr/Naoussa%20(Imathia).html
 Greece,GR,Nauplia,history_pending,/hotels/europe/gr/Nauplia.html
-Greece,GR,Naxos,history_pending,/hotels/europe/gr/Naxos.html
-Greece,GR,Naxos City,history_pending,/hotels/europe/gr/Naxos%20City.html
+Greece,GR,Naxos,article_in_package,/hotels/europe/gr/Naxos.html
+Greece,GR,Naxos City,article_in_package,/hotels/europe/gr/Naxos%20City.html
 Greece,GR,Nea Anchialos,history_pending,/hotels/europe/gr/Nea%20Anchialos.html
 Greece,GR,Nea Apollonia,history_pending,/hotels/europe/gr/Nea%20Apollonia.html
 Greece,GR,Nea Fokea,history_pending,/hotels/europe/gr/Nea%20Fokea.html
@@ -39982,7 +39982,7 @@ United Kingdom,GB,Boars Hill,history_pending,/hotels/europe/gb/Boars%20Hill.html
 United Kingdom,GB,Boat of Garten,history_pending,/hotels/europe/gb/Boat%20of%20Garten.html
 United Kingdom,GB,Bobbing,history_pending,/hotels/europe/gb/Bobbing.html
 United Kingdom,GB,Boddam,history_pending,/hotels/europe/gb/Boddam.html
-United Kingdom,GB,Bodelwyddan,history_pending,/hotels/europe/gb/Bodelwyddan.html
+United Kingdom,GB,Bodelwyddan,article_in_package,/hotels/europe/gb/Bodelwyddan.html
 United Kingdom,GB,Bodmin,history_pending,/hotels/europe/gb/Bodmin.html
 United Kingdom,GB,Bognor Regis,history_pending,/hotels/europe/gb/Bognor%20Regis.html
 United Kingdom,GB,Bollington,history_pending,/hotels/europe/gb/Bollington.html

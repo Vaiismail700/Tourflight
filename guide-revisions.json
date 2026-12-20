@@ -160,7 +160,7 @@
  "/hotels/europe/cz/Litomysl.html": "9c2b75deaf1b8537553cc6faa86962d6042bf84d4a786df466fe6c1f30314507",
  "/hotels/europe/si/Ljubljana.html": "9f7df747289376f7f2a93252bd3fb84f78018199b75d2c05795e94b54b1eb0fa",
  "/hotels/europe/gb/Llandudno.html": "3494119c1dc1870b8f6919c8012c50f34ca84aa7104a8d84b0fdfc3f7c965826",
- "/hotels/europe/gb/London.html": "bbf07131e0df1c680e87ef959e73387e3bf507af461b2e9e89f026bd684eb2f0",
+ "/hotels/europe/gb/London.html": "dbf34a599aa40be64eb6f5754a9d386ae4392f3d42224791ad86c35665faad7f",
  "/hotels/north-america/ca/London%2C%20Ontario.html": "92e86e30f03afb5649eeeb521b8f74a8d44066d7413556bb635d4ea446cbdaab",
  "/hotels/europe/de/Lorsch.html": "e61404e9fa555c1446251c870c9b139567c55aafd5a26f0ade86d63714db687a",
  "/hotels/europe/de/L%C3%BCbeck.html": "1a446fce0e3dc73d14e3e77a23e10126aa6cb7cc11d97cf9f760ff0eb6ec5858",
@@ -543,5 +543,11 @@
  "/hotels/history/tirana-palace-of-culture-square/": "bd59c4b976ae193ce8615ae6665ceb0f32613f56976700e270971f8ccfdb49a9",
  "/hotels/properties/intercontinental-dhaka/": "b97acc67c16a07c1bcc4e511d02b90e47c1ca6f7e33063964772842ad8b51387",
  "/hotels/properties/taj-mahal-palace-mumbai/": "7dfbc1f9820ea15cce1ca6c433b640f2b8f90c8f5a116df1a0b17c0076c6580f",
- "/hotels/properties/raffles-singapore/": "72869e1709f300320bbf68b062b6def0dc134823d7b2bd19020613a732dd72f8"
+ "/hotels/properties/raffles-singapore/": "72869e1709f300320bbf68b062b6def0dc134823d7b2bd19020613a732dd72f8",
+ "/hotels/europe/gb/Bodelwyddan.html": "6a73616e73855607ab3101074ee0bcd781ace81b1b59e39d18ea7541045fe652",
+ "/hotels/europe/gr/Naxos%20City.html": "961b3568adf4e8a14e16287cdfd4fb12d3159dc2d09b9ad00a9e63d27e23e0a7",
+ "/hotels/oceania/au/Dingley%20Village%2C%20Victoria.html": "3aada7c5053d93eec7fc27692d924bbbbb54e428acf41ce45f5e412fd8d8768d",
+ "/hotels/europe/gr/Naxos.html": "56d83022b87823d16871c520478c79eee40c5e40ab846eafc3e21cbec243158b",
+ "/hotels/north-america/ca/Central%20Business%20District.html": "73eae355aa9aa75edbde953d210bd0b6155333f93f82b8c21f4731cce4382706",
+ "/hotels/north-america/ca/Summerland%2C%20British%20Columbia.html": "b993eec651a8f3cc4e1f28d18045679447e32e273ad2bf920096254a6a6f86d6"
 }

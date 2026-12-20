@@ -1,6 +1,6 @@
 {
   "city": "London",
-  "summary": "Choose a London hotel by neighbourhood and transport, then explore the existing heritage guide to The Savoy, Claridge’s and the Strand.",
+  "summary": "Compare London hotels near Covent Garden, Westminster and Paddington, and follow a short walk from The Savoy on the Strand to the Thames at Waterloo Bridge.",
   "historyTitle": "Where the river meets the theatre district",
   "history": [
     "Stand on Waterloo Bridge and the reason to stay near the Strand starts to make sense. On one side of the river is the South Bank. On the north side, Somerset House sits between the water and the road that leads toward Covent Garden. Government offices once occupied the neoclassical complex. A century later, theatre producer Richard D’Oyly Carte brought a new kind of hotel to the same stretch of the city when The Savoy opened in 1889. The neighbourhood gets its character from those overlapping histories.",
@@ -66,10 +66,14 @@
     [
       "Transport for London · Elizabeth line and Heathrow",
       "https://tfl.gov.uk/help-with-travel/ways-to-travel/getting-to-and-from-heathrow-on-the-elizabeth-line"
+    ],
+    [
+      "The Savoy · History and heritage",
+      "https://www.thesavoylondon.com/history-heritage"
     ]
   ],
   "focus": "Hotels by neighbourhood, The Savoy and Claridge’s",
-  "revised": "2026-12-06",
+  "revised": "2026-12-20",
   "photo": {
     "file": "london.jpg",
     "w": 640,
@@ -150,6 +154,25 @@
         "For a route including Waterloo Bridge, the largest contrast in wet weather is between November and April. The estimates are 74 and 42 mm respectively. A monthly total gives no count of rainy days. It can include a few heavy storms or many short showers.",
         "These figures use NASA POWER regional averages for 2001–2025 around London. Temperatures include nights. Monthly precipitation is estimated from the daily mean. Day length uses the latitude and a level horizon around the fifteenth of the month. Buildings and hills can cut the light short."
       ]
+    },
+    {
+      "title": "Finding The Savoy from the Strand",
+      "text": "A first visit to The Savoy can begin with a surprise. From the Thames, the building appears to spread out along the water. Arrive on the Strand and the approach narrows to Savoy Court. Look for the name above the entrance and the theatre beside it. Travellers meeting a driver should agree on the entrance by name. A pin set on the river side of a large building can leave two people on different streets and at different levels.",
+      "more": [
+        "If you are meeting friends before a show, pick a public landmark on the Strand and agree on a time to leave for the theatre. An afternoon tea reservation and a curtain time can look comfortably separated until a late arrival shortens the interval. Check which dining room you have booked and ask how long the service usually takes."
+      ]
+    },
+    {
+      "title": "Why Monet kept returning to the Thames",
+      "text": "Claude Monet painted views of London from The Savoy. To see what interested him, spend a few minutes watching the outline of Waterloo Bridge change against the sky. Look first for the edges of the arches, then for their reflections in the moving water. On a grey day the bridge can seem almost the same colour as the river. A short break in the cloud separates them again. The bridge itself has since been rebuilt, so a modern photograph and a painting will disagree even from a similar angle.",
+      "more": [
+        "A visitor can try a version of the experiment from a public riverside path. Choose one view and photograph it before and after a walk through Victoria Embankment Gardens. Compare the light on the stonework, the wake of passing boats and the visibility of the opposite bank. This is a good way to spend a spare half hour without depending on access to hotel rooms or private terraces."
+      ]
+    },
+    {
+      "title": "What a river view is worth for one night",
+      "text": "A couple arriving after a late performance and checking out before breakfast may have little daylight in the room. In that case, an easy walk back from the theatre may matter more than a premium view. For a special occasion built around a long breakfast, ask whether the exact category guarantees a direct Thames view and whether breakfast is included. A photograph of the most expensive suite tells you very little about the room selected on a comparison screen.",
+      "more": []
     }
   ],
   "explore": [
@@ -203,5 +226,6 @@
       "label": "NASA POWER data for London",
       "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-0.128&latitude=51.507&format=JSON"
     }
-  ]
+  ],
+  "seoTitle": "London Hotels by Area and a Walk Around The Savoy"
 }
