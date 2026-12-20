@@ -1,4 +1,57 @@
 'use strict';
+(function articleTheme(){
+  const bar = document.querySelector('.tf-article-header .tf-horizon');
+  if (!bar || bar.querySelector('.tf-mode')) return;
+  const root = document.documentElement;
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'tf-mode notranslate';
+  button.setAttribute('role','switch');
+  button.setAttribute('aria-label',({bn:'নাইট মোড',ar:'الوضع الليلي',hi:'नाइट मोड'})[root.lang] || 'Night mode');
+  button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.3A9 9 0 0 1 9.7 3.5a9 9 0 1 0 10.8 10.8Z"/></svg>';
+function setupLocalTheme() {
+  const root = document.documentElement;
+  const key = 'tf-theme-period';
+  let memory, timer, render, temporary = false;
+  function refresh(toggle) {
+    const now = new Date(), h = now.getHours();
+    const day = h >= 6 && h < 18;
+    const next = new Date(now);
+    next.setHours(h < 6 ? 6 : day ? 18 : 30, 0, 0, 0);
+    const period = String(next.getTime());
+    let value = memory;
+    if (!temporary) { try { value = localStorage.getItem(key); } catch (_) {} }
+    if (toggle === true) {
+      value = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      memory = period + ':' + value;
+      try { localStorage.setItem(key, memory); temporary = false; } catch (_) { temporary = true; }
+      value = memory;
+    }
+    const mode = value === period + ':dark' ? 'dark' :
+      value === period + ':light' ? 'light' : day ? 'light' : 'dark';
+    if (root.dataset.theme !== mode) root.dataset.theme = mode;
+    if (render) render(mode === 'dark');
+    clearTimeout(timer);
+    timer = setTimeout(refresh, Math.max(1, Math.min(60000, next - now)));
+  }
+  refresh();
+  window.addEventListener('storage', e=>{if (!e.key || e.key === key) refresh();});
+  document.addEventListener('visibilitychange', ()=>{if (!document.hidden) refresh();});
+  window.addEventListener('pageshow', refresh);
+  return function bind(button, paint){
+    render = paint;
+    button.addEventListener('click', ()=>refresh(true));
+    refresh();
+  };
+}
+  bar.append(button);
+  setupLocalTheme()(button, dark=>{
+    button.setAttribute('aria-checked', String(dark));
+    button.title = root.lang === 'bn' ? (dark?'লাইট মোড চালু করুন':'নাইট মোড চালু করুন') :
+      (dark?'Switch to light mode':'Switch to night mode');
+  });
+})();
+
 
 for (const panel of document.querySelectorAll('[data-article-url]')) {
   const { articleUrl, articleTitle, copied, copyFailed, metricsPath } = panel.dataset;

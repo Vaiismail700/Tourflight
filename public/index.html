@@ -13,11 +13,43 @@ window.TF_CONFIG = Object.assign({
   SITE_SRC: 'site1'
 }, window.TF_CONFIG || {});
 </script>
-<script>(function(){var h=new Date().getHours(),t=(h>=6&&h<18)?'light':'dark';try {
-  var preferred = localStorage.getItem('tf-theme');
-  if (preferred === 'light' || preferred === 'dark') t = preferred;
-} catch (e) {}
-document.documentElement.setAttribute('data-theme',t);try{var l=localStorage.getItem('tf-lang')||'en';if(['en','ar','es','hi'].indexOf(l)>=0){document.documentElement.lang=l;if(l==='ar')document.documentElement.dir='rtl'}}catch(e){}})()</script>
+<script>function setupLocalTheme() {
+  const root = document.documentElement;
+  const key = 'tf-theme-period';
+  let memory, timer, render, temporary = false;
+  function refresh(toggle) {
+    const now = new Date(), h = now.getHours();
+    const day = h >= 6 && h < 18;
+    const next = new Date(now);
+    next.setHours(h < 6 ? 6 : day ? 18 : 30, 0, 0, 0);
+    const period = String(next.getTime());
+    let value = memory;
+    if (!temporary) { try { value = localStorage.getItem(key); } catch (_) {} }
+    if (toggle === true) {
+      value = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      memory = period + ':' + value;
+      try { localStorage.setItem(key, memory); temporary = false; } catch (_) { temporary = true; }
+      value = memory;
+    }
+    const mode = value === period + ':dark' ? 'dark' :
+      value === period + ':light' ? 'light' : day ? 'light' : 'dark';
+    if (root.dataset.theme !== mode) root.dataset.theme = mode;
+    if (render) render(mode === 'dark');
+    clearTimeout(timer);
+    timer = setTimeout(refresh, Math.max(1, Math.min(60000, next - now)));
+  }
+  refresh();
+  window.addEventListener('storage', e=>{if (!e.key || e.key === key) refresh();});
+  document.addEventListener('visibilitychange', ()=>{if (!document.hidden) refresh();});
+  window.addEventListener('pageshow', refresh);
+  return function bind(button, paint){
+    render = paint;
+    button.addEventListener('click', ()=>refresh(true));
+    refresh();
+  };
+}
+window.tfBindTheme = setupLocalTheme();
+(function(){try{var l=localStorage.getItem('tf-lang')||'en';if(['en','ar','es','hi'].indexOf(l)>=0){document.documentElement.lang=l;if(l==='ar')document.documentElement.dir='rtl'}}catch(e){}})()</script>
 <link rel="stylesheet" href="/ads/banners.css">
 <style>
 :root{--ink:#0a2a5e;--blue:#1458c7;--link:#1458c7;--sun:#ff7a00;--line:#d9e1ea;--muted:#5d6f85;--bg:#f2f5f9;--card:#fff;--field:#f3f6fb;--fb:#bccadc;--hb:#8fa6c4;--hov:#eef4ff;--hov2:#dbe8ff;--rng:#e6efff;--dis:#c3ccd8;--grn:#12805c;--grnbg:#e8f6ef;--grnbg2:#f2fbf6;--lbl:#33507a;--line2:#eef2f6;--tip:#0a2a5e;--ft:#0a2a5e;--h1:#0a2a5e;--h2:#1458c7;color-scheme:light}
@@ -1655,34 +1687,12 @@ for(const [key,id] of [['from','f0'],['to','t0']]){
   var root = document.documentElement;
   var toggle = document.getElementById('tg');
   var label = toggle.querySelector('.tx');
-  var preference = null;
-  try {
-    var saved = localStorage.getItem('tf-theme');
-    if (saved === 'light' || saved === 'dark') preference = saved;
-  } catch (e) {}
-
-  function refresh() {
-    var hour = new Date().getHours();
-    var theme = preference || (hour >= 6 && hour < 18 ? 'light' : 'dark');
-    var dark = theme === 'dark';
-    root.setAttribute('data-theme', theme);
+  window.tfBindTheme(toggle, function(dark){
     label.textContent = dark ? 'Night' : 'Day';
     toggle.setAttribute('aria-checked', String(dark));
     toggle.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
     toggle.title = toggle.getAttribute('aria-label');
-  }
-
-  toggle.addEventListener('click', function () {
-    preference = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-    try { localStorage.setItem('tf-theme', preference); } catch (e) {}
-    refresh();
   });
-  refresh();
-  setInterval(refresh, 15000);
-  document.addEventListener('visibilitychange', function () {
-    if (!document.hidden) refresh();
-  });
-  window.addEventListener('pageshow', refresh);
 })();
 </script><script src="/cookies.js" defer></script>
 <script>

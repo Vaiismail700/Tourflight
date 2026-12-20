@@ -28,3 +28,44 @@ header.tf-article-header{
   .tf-article-header .tf-home img{width:76px}
   .tf-article-header .tf-horizon:before{background-size:calc(100% - 90px) 100%;background-image:url("/tourflight-horizon-small.svg")}
 }
+
+.tf-mode {
+  margin-left:auto;display:flex;align-items:center;justify-content:center;
+  background:#fffffff5;color:#4b6881;cursor:pointer;position:relative;
+  box-shadow:0 3px 10px #143a5421;border:1px solid #adcad9;border-radius:30px;
+  padding:4px;min-height:44px;gap:2px;touch-action:manipulation
+}
+.tf-mode svg{width:34px;height:34px;box-sizing:border-box;padding:7px;fill:none;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round;border-radius:100%}
+.tf-mode[aria-checked=false] svg:first-child{background:#ffe9ad;color:#804500}
+.tf-mode[aria-checked=true]{background:#101e34;color:#b5ccdf;border-color:#526985}
+.tf-mode[aria-checked=true] svg:last-child{color:#fff;background:#385caa}
+.tf-mode:focus-visible{outline:3px solid #ef952a;outline-offset:3px}
+.tf-mode:hover{box-shadow:0 2px 12px #203b5e55}
+@media print{.tf-mode{display:none}}
+@media screen{
+  html[data-theme=dark]{color-scheme:dark}
+  html[data-theme=dark] body,html[data-theme=dark] .article-engagement{
+    --paper:#0d1522;--ink:#e0e9f4;--muted:#b1c3d6;--line:#344962;
+    --teal:#84e1d4;--blue:#93c9ff;--white:#162334;--wash:#192f42;--brand:#29506b
+  }
+  html[data-theme=dark] body{background:var(--paper);color:var(--ink)}
+  html[data-theme=dark] .tf-article-header{background:linear-gradient(110deg,#102237,#1d395b 65%,#293f65);border-color:var(--line)}
+  html[data-theme=dark] .tf-horizon:before{opacity:.65;filter:brightness(.76) saturate(.83)}
+  html[data-theme=dark] .tf-home{mix-blend-mode:normal;background:#fff;border-radius:16%;overflow:hidden}
+  html[data-theme=dark] .tf-home:focus-visible{outline-color:#9be4f9}
+  html[data-theme=dark] :is(.lead,.lead .article-languages a,.quick-lang a,select,input,.eu-months,.tool #adjacent,.tf-pages div>*),
+  html[data-theme=dark] article>section:not(.article-engagement,.history-feature){background:var(--white);border-color:var(--line)}
+  html[data-theme=dark] :is(.article-languages,.lead .article-languages,.tool,.grid a:hover,.quick-lang a:hover,.lead .article-languages a:hover){background:var(--wash);border-color:var(--line)}
+  html[data-theme=dark] :is(.note,small,.pair time,.eu-months small,.route-picture figcaption){color:var(--muted)}
+  html[data-theme=dark] .tool .climate-title{color:var(--ink)}
+  html[data-theme=dark] .eu-months summary{color:var(--teal)}
+  html[data-theme=dark] .eu-months td:last-child{background:linear-gradient(90deg,#215054 var(--day),transparent var(--day))}
+  html[data-theme=dark] .eu-estimate{background:#1d4549;color:#aaf5e6}
+  html[data-theme=dark] :is(.actions a,.button,.guide-search button,.tf-pages [aria-current]){background:#176c68;color:white}
+  html[data-theme=dark] .travel-notice{background:#3a3021;border-color:#876438}
+  html[data-theme=dark] .article-share{background:linear-gradient(120deg,#183551,#154745)}
+  html[data-theme=dark] .share-options>*{background:#17293b;color:#e6f4ff;border-color:#506e80}
+  html[data-theme=dark] .reaction-options button:not([aria-pressed=true]){background:#193e38;color:#b5f1d4;border-color:#427564}
+  html[data-theme=dark] .reaction-options [data-reaction=dislike]:not([aria-pressed=true]){background:#472b37;color:#ffc9cb;border-color:#8c555d}
+  html[data-theme=dark] .reaction-options button[aria-pressed=true]{outline:2px solid currentColor;outline-offset:-3px}
+}
