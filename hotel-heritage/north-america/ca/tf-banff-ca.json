@@ -1,0 +1,265 @@
+{
+  "city": "Banff, Alberta",
+  "heading": "Banff",
+  "seoTitle": "Banff Travel Guide: Cave and Basin National Historic Site",
+  "summary": "Plan a trip to Banff with tips on Cave and Basin National Historic Site, where to stay near Banff Avenue, local food, four mapped stops and monthly weather.",
+  "historyTitle": "Hot springs and a national park",
+  "focus": "Hot springs and a national park",
+  "history": [
+    "The railway brought tourists to thermal waters already known to Indigenous peoples. The reserve created in 1885 grew into Canada’s first national park. Visitor displays at the springs explain the consequences of protection for traditional land users."
+  ],
+  "photo": {
+    "author": "Ethan Sahagun",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Town_of_Banff_viewed_from_Sulphur_Mountain.jpg",
+    "w": 960,
+    "h": 636,
+    "commonsCopy": true,
+    "file": "tf-banff-ca-1.jpg",
+    "caption": "Town in the Rockies · Banff",
+    "alt": "Town in the Rockies, Banff"
+  },
+  "walk": {
+    "title": "Four places to explore in Banff",
+    "text": "With limited time in Banff, put Cave and Basin National Historic Site first. Allow 3 hours and 50 minutes for the first two visits and 3 hours and 50 minutes for the other two. These are suggested amounts of time at the places themselves. Add journeys, ticket queues, meals and a margin for the return. Treat this as a shortlist for several outings. The list order is for comparing places, and some excursions need a day of their own."
+  },
+  "stay": {
+    "title": "Where to stay in Banff",
+    "text": "The choice between Banff Avenue and Tunnel Mountain depends on which journey you will make most often. Book an onward shuttle from Calgary. Trailhead transport and park admission are separate arrangements. Ask about an early breakfast and a dry place for walking shoes. Compare the round trip from each room to Cave and Basin National Historic Site and repeat the exercise for Lake Louise. If one address saves twenty minutes on a journey you make twice a day, three nights there could free up two hours. That is enough to change what you can see on a short break."
+  },
+  "fieldGuide": {
+    "stops": [
+      [
+        "Cave and Basin National Historic Site",
+        "Protect the fragile snail habitat.",
+        "https://www.google.com/maps/search/?api=1&query=Cave%20and%20Basin%20National%20Historic%20Site%2C%20Banff%2C%20Canada"
+      ],
+      [
+        "Sulphur Mountain",
+        "Check gondola visibility.",
+        "https://www.google.com/maps/search/?api=1&query=Sulphur%20Mountain%2C%20Banff%2C%20Canada"
+      ],
+      [
+        "Bow Falls",
+        "Stay on the signed lookout side.",
+        "https://www.google.com/maps/search/?api=1&query=Bow%20Falls%2C%20Banff%2C%20Canada"
+      ],
+      [
+        "Lake Louise",
+        "Confirm shuttle reservations.",
+        "https://www.google.com/maps/search/?api=1&query=Lake%20Louise%2C%20Banff%2C%20Canada"
+      ]
+    ],
+    "priority": 0,
+    "minutes": [
+      80,
+      150,
+      70,
+      160
+    ],
+    "climate": [
+      [
+        "January",
+        -12.9,
+        45,
+        8.1
+      ],
+      [
+        "February",
+        -13.0,
+        41,
+        9.7
+      ],
+      [
+        "March",
+        -8.9,
+        61,
+        11.5
+      ],
+      [
+        "April",
+        -4.3,
+        62,
+        13.6
+      ],
+      [
+        "May",
+        3.2,
+        83,
+        15.3
+      ],
+      [
+        "June",
+        7.8,
+        121,
+        16.3
+      ],
+      [
+        "July",
+        11.6,
+        70,
+        15.9
+      ],
+      [
+        "August",
+        10.6,
+        63,
+        14.4
+      ],
+      [
+        "September",
+        5.6,
+        69,
+        12.4
+      ],
+      [
+        "October",
+        -1.4,
+        61,
+        10.4
+      ],
+      [
+        "November",
+        -9.1,
+        60,
+        8.6
+      ],
+      [
+        "December",
+        -14.2,
+        48,
+        7.7
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "title": "Cave and Basin National Historic Site and Sulphur Mountain",
+      "text": "A first look at Cave and Basin National Historic Site might take 1 hour and 20 minutes. Start by locating an object made for ordinary use. Follow its label back to a workshop, household or place on the map. An everyday object can put a complicated sequence of dates into a human lifetime.",
+      "more": [
+        "At Sulphur Mountain, give yourself about 2 hours and 30 minutes. Choose the highest point only if the route and weather suit the entire party. Identify a lower alternative in advance. The most useful view is often the one that still lets you distinguish individual features below.",
+        "Save Cave and Basin National Historic Site and Sulphur Mountain separately before leaving the hotel. Check the transfer at the hour you intend to travel and leave the second stop flexible until you know the return options."
+      ],
+      "photo": {
+        "author": "Madereugeneandrew",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Banff%2C_Alberta%2C_Canada.jpg",
+        "w": 960,
+        "h": 217,
+        "commonsCopy": true,
+        "file": "tf-banff-ca-2.jpg",
+        "caption": "Mountain setting · Banff",
+        "alt": "Mountain setting, Banff"
+      }
+    },
+    {
+      "title": "Bow Falls and Lake Louise",
+      "text": "For Bow Falls, set aside 1 hour and 10 minutes on site. Check the route board for temporary restrictions before choosing a direction. Let the person who needs the most time set the pace, and allow for the return even if the outward section feels surprisingly easy.",
+      "more": [
+        "Give Lake Louise a block of about 2 hours and 40 minutes. Treat this as a destination in its own right. Start by locating the return pickup and work back from the last departure you would be comfortable taking. Keep a second departure in reserve where the timetable permits.",
+        "Use the visitor entrance at Bow Falls and the access point for Lake Louise as your two map pins. The link between them is the first part of this plan to check locally."
+      ]
+    },
+    {
+      "title": "A local food stop in Banff",
+      "text": "One local order worth trying is a bowl of bison chilli. Ask whether it combines several meats.",
+      "more": []
+    },
+    {
+      "title": "Choosing a month for Banff",
+      "text": "Packing for Banff in December and July calls for two different plans. The regional average changes from -14.2°C to 11.6°C, a swing of 25.8 degrees. Leave room for a much colder start or a hotter afternoon than those figures suggest. The reference point is near 51.18°, -115.57°. Elevation and exposure vary across this trip, so use a separate local forecast for each outing.",
+      "more": [
+        "Near Banff, the regional climate model gives February about 41 mm of precipitation and June about 121 mm. Those amounts include the water equivalent of any snow. They do not measure the number of rainy days. Midway through December there are roughly 7.7 hours of daylight here. Around the middle of June you gain about 8.6 hours.",
+        "Keep Sulphur Mountain for a clear interval and have Cave and Basin National Historic Site in mind for a change of weather, subject to admission and any outdoor sections of the visit. For a walking holiday my first dates to compare would be July and August. That comparison favours averages near 20°C, lower precipitation and at least eleven hours of light. It leaves out festivals, room prices and school breaks.",
+        "For a longer stay in Banff, the driest calendar quarter in this comparison is January through March. It averages about -11.6°C with 147 mm of precipitation across those three months. In April through June the corresponding figures are 2.2°C and 266 mm. The difference works out to about 40 mm per month.",
+        "If you hope to see Sulphur Mountain in daylight, compare June and September in Banff. The monthly means are fairly close at 7.8°C and 5.6°C respectively. The difference in available light is about 234 minutes per day around midmonth. Check the actual sunset for your date before putting a long outdoor section at the end of the afternoon."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Banff via YYC",
+      "text": "One gateway to consider for Banff is Calgary International Airport (YYC). On a map the airport and Cave and Basin National Historic Site are roughly 110 km apart in a direct line. Use that as a sense of scale. An actual transfer depends on the route, terminal and time of arrival.",
+      "more": [
+        "Compare a Calgary airport shuttle to Banff with car hire including parking. Ask whether the service continues to your lodge or ends in town.",
+        "For a group arriving in Banff, compare the total cost of getting to Tunnel Mountain. Include each person’s ticket, the final local ride and any baggage charge. For the trip home, check the first departure in the opposite direction before relying on the same service."
+      ]
+    },
+    {
+      "title": "A shorter plan around Cave and Basin National Historic Site",
+      "text": "If you would prefer to organise Banff by proximity, try pairing Cave and Basin National Historic Site with Bow Falls. The two map points are about 2.2 km apart in a straight line. Together they call for roughly 2 hr 30 min on site at the suggested pace. Look up the public route before treating this as a walk, particularly where hills or private grounds intervene.",
+      "more": [
+        "Give Lake Louise a day of its own when planning from Banff Avenue. The 160 minutes in the guide cover a first look once there. Check the full outing length with a local operator before putting anything else on that date. For a second day, Bow Falls and Cave and Basin National Historic Site together take about 2 hours and 30 minutes on site. Keep Sulphur Mountain for a longer stay if the connections leave little time to explore.",
+        "With only a morning available, find out when you can enter Bow Falls and work backwards. Keep at least 80 minutes for Cave and Basin National Historic Site plus the actual connection. If that pushes the start too early, reverse the order or choose one place. An extra hour to explore the surrounding streets can be more enjoyable than standing in a second queue."
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Banff · Geography and history",
+      "https://en.wikipedia.org/wiki/Banff,_Alberta"
+    ],
+    [
+      "Banff · Wikivoyage travel notes",
+      "https://en.wikivoyage.org/wiki/Banff"
+    ],
+    [
+      "Cave and Basin National Historic Site · Visitor information",
+      "https://parks.canada.ca/lhn-nhs/ab/caveandbasin"
+    ],
+    [
+      "Sulphur Mountain · Background",
+      "https://en.wikipedia.org/wiki/Sulphur_Mountain"
+    ],
+    [
+      "Bow Falls · Background",
+      "https://en.wikipedia.org/wiki/Bow_Falls"
+    ],
+    [
+      "Lake Louise · Background",
+      "https://en.wikipedia.org/wiki/Lake_Louise"
+    ],
+    [
+      "NASA POWER · Regional climate data",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-115.574&latitude=51.178&format=JSON"
+    ],
+    [
+      "Calgary International Airport (YYC) · Airport profile",
+      "https://ourairports.com/airports/CYYC/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "url": "https://parks.canada.ca/lhn-nhs/ab/caveandbasin",
+      "label": "Cave and Basin National Historic Site · Visitor information"
+    },
+    {
+      "section": "chapter-0",
+      "url": "https://en.wikipedia.org/wiki/Sulphur_Mountain",
+      "label": "Sulphur Mountain · Background"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://en.wikipedia.org/wiki/Bow_Falls",
+      "label": "Bow Falls · Background"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://en.wikipedia.org/wiki/Lake_Louise",
+      "label": "Lake Louise · Background"
+    },
+    {
+      "section": "chapter-3",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-115.574&latitude=51.178&format=JSON",
+      "label": "Check the climate data"
+    },
+    {
+      "section": "chapter-4",
+      "url": "https://ourairports.com/airports/CYYC/",
+      "label": "Calgary International Airport (YYC)"
+    }
+  ],
+  "revised": "2026-12-21"
+}
