@@ -288,7 +288,8 @@ function prepare(){
   write('.tf-live-guides.cjs',guides);
   write('.tf-live-server.cjs',app);
 }
-if(require.main===module){
+// Hostinger may load the entry point with require(). CommonJS caches exports before startup.
+function startTourflight(){
   try {
     prepare();
     if(id&&!enabled)console.warn('UMAMI_WEBSITE_ID is invalid. Tracking disabled.');
@@ -300,3 +301,4 @@ if(require.main===module){
   }
   require('./.tf-live-server.cjs');
 }
+startTourflight();
