@@ -763,6 +763,7 @@ function relatedGuides(featured, guide) {
     menu(related.map(other=>link(cityPath(other.region,other.code,other.city),other.heading || other.city)))+'</section>';
 }
 
+const countryArticles = require('./country-guides-dec22.json');
 const revisions = require('./guide-revisions.json');
 const createHash = require('node:crypto').createHash;
 let verifiedDates;
@@ -775,6 +776,7 @@ function revisionDates(featured,localized) {
   };
   for (const g of featured) verify(cityPath(g.region,g.code,g.city),g);
   for (const [url,item] of localized.topicsByPath) verify(url,item.guide);
+  for(const [url,g] of Object.entries(countryArticles)) verify(url,g);
   verifiedDates=dates;
   return dates;
 }
@@ -840,7 +842,7 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
     }
     if (route==='sitemap-guides.xml') {
       const urls = [root,dagestanPath,...Object.keys(regions).map(regionPath),
-        ...new Set(featured.map(g=>countryPath(g.region,g.code))),
+        ...new Set([...featured.map(g=>countryPath(g.region,g.code)),...Object.keys(countryArticles)]),
         ...featured.map(g=>cityPath(g.region,g.code,g.city)),
         ...[...localized.byLanguage.keys()].map(languagePath),...localized.byPath.keys(),
         historyPath,propertyPath,...localized.topicsByPath.keys()];
@@ -911,7 +913,7 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
       const region=regionByCountry.get(code);
       if (!region || !groups.has(code)) return missing();
       const matches=guidesIn(featured,g=>g.code===code);
-      const urls=matches.length?[countryPath(region,code),...matches.map(g=>cityPath(region,code,g.city))]:[];
+      const urls=(matches.length || countryArticles[countryPath(region,code)])?[countryPath(region,code),...matches.map(g=>cityPath(region,code,g.city))]:[];
       if (code==='RU') urls.push(dagestanPath);
       return send(200,sitemap(urls),'application/xml');
     }
@@ -1015,6 +1017,14 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
       content=(num===1 && code==='RU'?guideFeature():'')+
         (num===1 && countryGuides.length?guideCards(countryGuides):'')+'<section><h2>Destinations A–Z</h2>';
       index=Boolean(countryGuides.length) && num===1;
+      if (num===1 && Object.hasOwn(countryArticles,url)) {
+        articleGuide=countryArticles[url];
+        title=articleGuide.seoTitle;
+        summary=articleGuide.summary;
+        index=true;
+        intro='<p class="actions">'+link('#destinations-az','Browse '+country+' destinations')+'</p>';
+        content=heritage(articleGuide,url,[],'','en',localized)+content.replace('<section><h2>Destinations A–Z','<section id="destinations-az"><h2>Destinations A–Z');
+      }
     }
     const pages=Math.ceil(count/pageSize);
     if (num>pages) return missing();
@@ -1039,6 +1049,7 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
 };
 
 module.exports.hasMetricsPage = async function hasMetricsPage(route, dir, hotelNames) {
+  if (Object.hasOwn(countryArticles,route)) return true;
   const { groups, localized } = await load(dir);
   if (route === dagestanPath || localized.topicsByPath.get(route)?.original === route) return true;
   const match = /^\/hotels\/([a-z-]+)\/([a-z]{2})\/([^/]+)\.html$/.exec(route);

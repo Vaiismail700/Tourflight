@@ -20791,7 +20791,7 @@ India,IN,"Bilaspur, Chhattisgarh",history_pending,/hotels/asia/in/Bilaspur%2C%20
 India,IN,"Binsar, Uttarakhand",history_pending,/hotels/asia/in/Binsar%2C%20Uttarakhand.html
 India,IN,"Bishangarh, Rajasthan",history_pending,/hotels/asia/in/Bishangarh%2C%20Rajasthan.html
 India,IN,Bodh Gaya,history_pending,/hotels/asia/in/Bodh%20Gaya.html
-India,IN,"Bodhgaya, Bihar",history_pending,/hotels/asia/in/Bodhgaya%2C%20Bihar.html
+India,IN,"Bodhgaya, Bihar",article_in_package,/hotels/asia/in/Bodhgaya%2C%20Bihar.html
 India,IN,"Bokaro, Jharkhand",history_pending,/hotels/asia/in/Bokaro%2C%20Jharkhand.html
 India,IN,Bokkapuram,history_pending,/hotels/asia/in/Bokkapuram.html
 India,IN,Bomdila,history_pending,/hotels/asia/in/Bomdila.html
@@ -27531,7 +27531,7 @@ Japan,JP,Takasaki,history_pending,/hotels/asia/jp/Takasaki.html
 Japan,JP,Takashima-gun,history_pending,/hotels/asia/jp/Takashima-gun.html
 Japan,JP,Takatsuki,history_pending,/hotels/asia/jp/Takatsuki.html
 Japan,JP,Takayama,article_in_package,/hotels/asia/jp/Takayama.html
-Japan,JP,Takeo,history_pending,/hotels/asia/jp/Takeo.html
+Japan,JP,Takeo,article_in_package,/hotels/asia/jp/Takeo.html
 Japan,JP,Takikawa,history_pending,/hotels/asia/jp/Takikawa.html
 Japan,JP,Takinoue,history_pending,/hotels/asia/jp/Takinoue.html
 Japan,JP,Tama,history_pending,/hotels/asia/jp/Tama.html
@@ -40283,7 +40283,7 @@ United Kingdom,GB,Clovelly,history_pending,/hotels/europe/gb/Clovelly.html
 United Kingdom,GB,Clutton,history_pending,/hotels/europe/gb/Clutton.html
 United Kingdom,GB,Clydebank,history_pending,/hotels/europe/gb/Clydebank.html
 United Kingdom,GB,Coaltown of Wemyss,history_pending,/hotels/europe/gb/Coaltown%20of%20Wemyss.html
-United Kingdom,GB,Coalville,history_pending,/hotels/europe/gb/Coalville.html
+United Kingdom,GB,Coalville,article_in_package,/hotels/europe/gb/Coalville.html
 United Kingdom,GB,Coatbridge,history_pending,/hotels/europe/gb/Coatbridge.html
 United Kingdom,GB,Coatham Mundeville,history_pending,/hotels/europe/gb/Coatham%20Mundeville.html
 United Kingdom,GB,Cobham,history_pending,/hotels/europe/gb/Cobham.html
