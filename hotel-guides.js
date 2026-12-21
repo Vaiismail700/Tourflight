@@ -47,23 +47,29 @@ async function readGuides(groups) {
         throw error;
       });
       for (const file of files.filter(file=>file.endsWith('.json'))) {
-        const guide = JSON.parse(await fs.readFile(path.join(folder,file),'utf8'));
-        // Two older references pointed to a different photograph on disk.
-        for(const chapter of guide.chapters || []){
-          const photo=chapter.photo;
-          if(photo?.file==='history-dubai-2.jpg' && photo.source?.endsWith('/File:Bastakia_Windtower.JPG')){
-            const match=historyTopics['dubai-creek']?.editions?.en?.chapters?.find(c=>c.photo?.source===photo.source);
-            if(match) chapter.photo={...match.photo,caption:photo.caption,alt:photo.alt};
+        try {
+          const guide = JSON.parse(await fs.readFile(path.join(folder,file),'utf8'));
+          // Two older references pointed to a different photograph on disk.
+          for(const chapter of guide.chapters || []){
+            const photo=chapter.photo;
+            if(photo?.file==='history-dubai-2.jpg' && photo.source?.endsWith('/File:Bastakia_Windtower.JPG')){
+              const match=historyTopics['dubai-creek']?.editions?.en?.chapters?.find(c=>c.photo?.source===photo.source);
+              if(match) chapter.photo={...match.photo,caption:photo.caption,alt:photo.alt};
+            }
+            if(photo?.file==='history-dhaka-1.jpg' && photo.alt==='Lalbagh Fort'){
+              // The local file shows the river. Keep the fort as a credited reference.
+              chapter.referencePhoto=photo;
+              delete chapter.photo;
+            }
           }
-          if(photo?.file==='history-dhaka-1.jpg' && photo.alt==='Lalbagh Fort'){
-            // The local file shows the river. Keep the fort as a credited reference.
-            chapter.referencePhoto=photo;
-            delete chapter.photo;
-          }
+          if (!group.has(guide.city)) throw new Error('Unknown city in guide '+code+'/'+file);
+          if (guides.has(group.get(guide.city))) throw new Error('Duplicate guide for '+guide.city);
+          guides.set(group.get(guide.city), {...guide, code, region});
+        } catch (error) {
+          // Do not pin transient disk failures in the process cache.
+          if (error.code) throw error;
+          console.error('Skipped invalid hotel guide',path.join(folder,file),error.message);
         }
-        if (!group.has(guide.city)) throw new Error('Unknown city in guide '+code+'/'+file);
-        if (guides.has(group.get(guide.city))) throw new Error('Duplicate guide for '+guide.city);
-        guides.set(group.get(guide.city), {...guide, code, region});
       }
     }
   }
@@ -99,31 +105,37 @@ async function readLocalizations(featured) {
     });
     const articles=[];
     for (const file of files.filter(name=>/^[a-z0-9-]+\.json$/.test(name))) {
-      const {original, aliases=[], article} = JSON.parse(await fs.readFile(path.join(folder,file),'utf8'));
-      const base = originals.get(original);
-      if (!base || !article?.heading || !article?.seoTitle || !article?.summary ||
-          !Array.isArray(article.history) || !article.history.length ||
-          !Array.isArray(article.chapters) || article.chapters.length<2 ||
-          !article.walk?.text || !article.stay?.text || (base.notice && !article.notice) ||
-          (base.photo && !article.caption)) throw new Error('Incomplete localized guide: '+locale+'/'+file);
-      const hotelDetails = new Map((base.hotels || []).map(hotel=>[hotel.listing,hotel]));
-      const hotels = (article.hotels || []).map(hotel=>{
-        const originalHotel=hotelDetails.get(hotel.listing);
-        if (!originalHotel || !hotel.story || !hotel.nearby) throw new Error('Invalid localized hotel: '+locale+'/'+file);
-        return {...hotel,sources:originalHotel.sources};
-      });
-      if (hotels.length!==hotelDetails.size) throw new Error('Missing localized hotels: '+locale+'/'+file);
-      const guide = {...article,city:base.city,code:base.code,region:base.region || 'europe',
-        sources:article.sources || base.sources,hotels,
-        photo:localizePhoto(base.photo,article.caption),
-        chapters:localizeChapters(article.chapters,base.chapters || [],base.photo,article.caption)};
-      const item={locale,original,aliases,guide,url:languagePath(locale)+file.slice(0,-5)+'/'};
-      const variants=byOriginal.get(original) || new Map([['en',original]]);
-      if (variants.has(locale)) throw new Error('Duplicate localized guide: '+locale+'/'+original);
-      variants.set(locale,item.url);
-      byOriginal.set(original,variants);
-      byPath.set(item.url,item);
-      articles.push(item);
+      try {
+        const {original, aliases=[], article} = JSON.parse(await fs.readFile(path.join(folder,file),'utf8'));
+        const base = originals.get(original);
+        if (!base || !article?.heading || !article?.seoTitle || !article?.summary ||
+            !Array.isArray(article.history) || !article.history.length ||
+            !Array.isArray(article.chapters) || article.chapters.length<2 ||
+            !article.walk?.text || !article.stay?.text || (base.notice && !article.notice) ||
+            (base.photo && !article.caption)) throw new Error('Incomplete localized guide: '+locale+'/'+file);
+        const hotelDetails = new Map((base.hotels || []).map(hotel=>[hotel.listing,hotel]));
+        const hotels = (article.hotels || []).map(hotel=>{
+          const originalHotel=hotelDetails.get(hotel.listing);
+          if (!originalHotel || !hotel.story || !hotel.nearby) throw new Error('Invalid localized hotel: '+locale+'/'+file);
+          return {...hotel,sources:originalHotel.sources};
+        });
+        if (hotels.length!==hotelDetails.size) throw new Error('Missing localized hotels: '+locale+'/'+file);
+        const guide = {...article,city:base.city,code:base.code,region:base.region || 'europe',
+          sources:article.sources || base.sources,hotels,
+          photo:localizePhoto(base.photo,article.caption),
+          chapters:localizeChapters(article.chapters,base.chapters || [],base.photo,article.caption)};
+        const item={locale,original,aliases,guide,url:languagePath(locale)+file.slice(0,-5)+'/'};
+        const variants=byOriginal.get(original) || new Map([['en',original]]);
+        if (variants.has(locale)) throw new Error('Duplicate localized guide: '+locale+'/'+original);
+        variants.set(locale,item.url);
+        byOriginal.set(original,variants);
+        byPath.set(item.url,item);
+        articles.push(item);
+      } catch (error) {
+        // Do not pin transient disk failures in the process cache.
+        if (error.code) throw error;
+        console.error('Skipped invalid hotel guide',path.join(folder,file),error.message);
+      }
     }
     if (articles.length) byLanguage.set(locale,articles);
   }
@@ -131,7 +143,11 @@ async function readLocalizations(featured) {
   const hotelsByCity = new Map();
   for (const [slug,topic] of [...Object.entries(historyTopics),...Object.entries(propertyTopics)]) {
     const parent=originals.get(topic.parent);
-    if (!parent || !topic.editions.en || !/^[a-z0-9-]+$/.test(slug)) {
+    if (!parent) {
+      console.error('Skipped topic with missing parent',slug);
+      continue;
+    }
+    if (!topic.editions.en || !/^[a-z0-9-]+$/.test(slug)) {
       throw new Error('Invalid history topic: '+slug);
     }
     const original=(topic.listing?propertyPath:historyPath)+slug+'/';
@@ -168,9 +184,10 @@ async function readLocalizations(featured) {
   return {byPath,byOriginal,byLanguage,topicsByPath,hotelsByCity};
 }
 
-let directory;
-function load(dir) {
-  if (!directory) directory = fs.readFile(path.join(dir,'cities.json.gz')).then(unzip).then(async bytes=>{
+// Old links only need the city catalogue. Avoid loading every article on a redirect.
+let catalogue, directory;
+function loadCatalogue(dir) {
+  if (!catalogue) catalogue = fs.readFile(path.join(dir,'cities.json.gz')).then(unzip).then(async bytes=>{
     const {countries,cities} = JSON.parse(bytes);
     const groups = new Map();
     cities.forEach(([name,code],id)=>{
@@ -178,6 +195,12 @@ function load(dir) {
       if (!groups.has(code)) groups.set(code, new Map());
       groups.get(code).set(name,id);
     });
+    return {countries,groups};
+  }).catch(error=>{catalogue=null;throw error});
+  return catalogue;
+}
+function load(dir) {
+  if (!directory) directory = loadCatalogue(dir).then(async ({countries,groups})=>{
     const byCountryName = (a,b) => compare(countries[a],countries[b]);
     // Sort once so the A–Z pages and neighbour links use the same order.
     const alphabetical = new Map();
@@ -759,6 +782,15 @@ function sitemap(urls,dates) {
     urls.map(url=>'<url><loc>'+escape(home+url)+'</loc>'+(dates?.has(url)?'<lastmod>'+dates.get(url)+'</lastmod>':'')+'</url>').join('')+'</urlset>';
 }
 
+function resolveCity(raw,group) {
+  let city;
+  try { city=decodeURIComponent(raw); } catch { return null; }
+  if (!group.has(city) && /[\r\n]/.test(city))
+    city=city.replace(/[\r\n]+/g,'').replace(/ {2,}/g,' ').trim();
+  return group.has(city) ? city : null;
+}
+
+const regionMaps=new Map();
 module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds) {
   const send=(status,body,type='text/html')=>{
     res.writeHead(status,{'Content-Type':type+'; charset=utf-8'});
@@ -767,13 +799,32 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
   const redirect=location=>{res.writeHead(301,{Location:location});res.end();};
   const missing=()=>send(404,'Destination not found','text/plain');
   try {
-    const {countries,groups,byCountryName,guides,featured,localized,alphabetical}=await load(dir);
     const route=u.pathname.slice(root.length);
+    const old=/^([a-z]{2})\/(?:(.+)\.html)?$/.exec(route);
+    if (old) {
+      const code=old[1].toUpperCase();
+      const region=regionByCountry.get(code);
+      const group=(await loadCatalogue(dir)).groups.get(code);
+      if (!region || !group) return missing();
+      const num=Number(u.searchParams.get('page') || 1);
+      if (!Number.isSafeInteger(num) || num<1) return missing();
+      let target=countryPath(region,code);
+      if (old[2]) {
+        const city=resolveCity(old[2],group);
+        if (!city) return missing();
+        target=cityPath(region,code,city);
+      }
+      u.searchParams.delete('page');
+      if (num>1) u.searchParams.set('page',String(num));
+      return redirect(target+u.search);
+    }
+    const {countries,groups,byCountryName,guides,featured,localized,alphabetical}=await load(dir);
     const crumb=[['/','Home'],[root,'Hotel destinations']];
     const destinationSitemap = /^sitemap-destinations-([a-z-]+)\.xml$/.exec(route);
     if (destinationSitemap) {
       const region = destinationSitemap[1];
       if (!Object.hasOwn(regions,region)) return missing();
+      if (regionMaps.has(region)) return send(200,regionMaps.get(region),'application/xml');
       const ids = await hotelListingIds();
       const urls = [];
       for (const code of regions[region].countries.split(' ')) {
@@ -781,7 +832,9 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
           if (ids.has(id) && !guides.has(id)) urls.push(cityPath(region,code,city));
         }
       }
-      return send(200,sitemap(urls),'application/xml');
+      const xml=Buffer.from(sitemap(urls));
+      regionMaps.set(region,xml);
+      return send(200,xml,'application/xml');
     }
     if (route==='sitemap-guides.xml') {
       const urls = [root,dagestanPath,...Object.keys(regions).map(regionPath),
@@ -871,10 +924,9 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
     }
     // Some legacy city names contain literal slashes. Only accept a city
     // present in the country directory, then encode its full name as one segment.
-    const legacy=/^([a-z]{2})\/(?:(.+)\.html)?$/.exec(route);
     const match=/^([a-z-]+)\/(?:([a-z]{2})\/(?:(.+)\.html)?)?$/.exec(route);
-    const code=(legacy?.[1] || match?.[2])?.toUpperCase();
-    const region=legacy?regionByCountry.get(code):match?.[1];
+    const code=(match?.[2])?.toUpperCase();
+    const region=match?.[1];
     if (!region || !Object.hasOwn(regions,region) || (code && regionByCountry.get(code)!==region)) return missing();
     const regionName=regions[region].name;
     if (!code) {
@@ -884,7 +936,7 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
       return send(200,page({title:regionName+' hotel destinations',summary:'Browse '+regionName+' by country or territory, explore local history and find places to stay. Start with '+codes.slice(0,3).map(c=>countries[c]).join(', ')+'.',url:regionPath(region),
         crumbs:crumb,region,content:(regional.length?guideCards(regional):'')+'<section><h2>Countries and territories</h2>'+regionMenu+'</section>'}));
     }
-    const rawCity=legacy?.[2] || match?.[3];
+    const rawCity=match?.[3];
     const num=Number(u.searchParams.get('page') || 1);
     const group=groups.get(code);
     if (!group || !Number.isSafeInteger(num) || num<1) return missing();
@@ -902,17 +954,10 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
     let title,summary,url,items,count,intro='',content='',afterDirectory='',index,articleGuide=null;
     let directoryEnd='</section>';
     if (rawCity) {
-      let city;
-      try {city=decodeURIComponent(rawCity)} catch {return missing();}
-      // Exported and legacy links sometimes contain encoded wrapping line breaks.
-      // Only normalize if the exact cleaned name exists in this country's catalogue.
-      if (!group.has(city) && /[\r\n]/.test(city)) {
-        const cleaned = city.replace(/[\r\n]+/g,'').replace(/ {2,}/g,' ').trim();
-        if (group.has(cleaned)) city=cleaned;
-      }
-      if (!group.has(city)) return missing();
+      const city=resolveCity(rawCity,group);
+      if (!city) return missing();
       url=cityPath(region,code,city);
-      if (legacy || u.pathname !== url) return redirectToGuide(url);
+      if (u.pathname !== url) return redirectToGuide(url);
       const id=group.get(city);
       const names=await hotelNames(id);
       const guide=guides.get(id);
@@ -954,7 +999,7 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
       index=count>0 && num===1;
     } else {
       url=countryUrl;
-      if (legacy || u.pathname !== url) return redirectToGuide(url);
+      if (u.pathname !== url) return redirectToGuide(url);
       title='Hotel destinations in '+country;
       count=group.size;
       const countryGuides=guidesIn(featured,g=>g.code===code);
