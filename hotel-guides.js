@@ -431,7 +431,7 @@ function page({title,summary,url,crumbs,content,region='',intro='',index=true,gu
   const alternatives = variants ? [...variants,['x-default',variants.get('en')]].map(([code,target])=>
     '<link rel="alternate" hreflang="'+escape(code)+'" href="'+escape(home+target)+'">').join('') : '';
   const switcher = (guide || engagementPath) ? articleLanguageMenu(guide || {code},url,locale,variants) : '';
-  return '<!doctype html><html lang="'+escape(locale)+'" dir="'+escape(labels.dir || 'ltr')+'"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+
+  return '<!doctype html><html lang="'+escape(locale)+'" dir="'+escape(labels.dir || 'ltr')+'"><head><meta charset="utf-8"><link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 64x64"><link rel="icon" type="image/png" sizes="96x96" href="/tf-icon-96.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><meta name="viewport" content="width=device-width,initial-scale=1">'+
     '<title>'+escape(pageTitle)+'</title><meta name="description" content="'+escape(description)+'">'+
     (!index?'<meta name="robots" content="noindex,follow">':guide?.photo?'<meta name="robots" content="max-image-preview:large">':'')+
     '<link rel="canonical" href="'+escape(home+url)+'"><link rel="stylesheet" href="'+root+'directory.css">'+
