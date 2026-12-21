@@ -61,7 +61,7 @@
     "climate": [
       [
         "January",
-        -1.0,
+        -1,
         74,
         9.5
       ],
@@ -81,11 +81,11 @@
         "April",
         5.9,
         44,
-        13.0
+        13
       ],
       [
         "May",
-        11.0,
+        11,
         31,
         14.2
       ],
@@ -246,7 +246,7 @@
     {
       "section": "stay",
       "label": "Santa Rosa, California · Peanuts in orchard country",
-      "url": "/hotels/north-america/us/Santa%20Rosa%2C%20Florida.html"
+      "url": "/hotels/north-america/us/Santa%20Rosa%2C%20California.html"
     }
   ],
   "revised": "2026-12-21"

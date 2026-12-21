@@ -1,5 +1,5 @@
 {
-  "city": "Santa Rosa, Florida",
+  "city": "Santa Rosa, California",
   "heading": "Santa Rosa, California",
   "seoTitle": "Santa Rosa, California Hotels and Travel Guide",
   "summary": "Plan your stay in Santa Rosa, California. Explore Charles M. Schulz Museum, compare hotel areas and plan around local food and weather.",
@@ -79,9 +79,9 @@
       ],
       [
         "April",
-        12.0,
+        12,
         46,
-        13.0
+        13
       ],
       [
         "May",
@@ -109,7 +109,7 @@
       ],
       [
         "September",
-        21.0,
+        21,
         3,
         12.2
       ],
@@ -117,7 +117,7 @@
         "October",
         16.8,
         34,
-        11.0
+        11
       ],
       [
         "November",

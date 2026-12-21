@@ -64,7 +64,28 @@ function readHotelShard(shard) {
   return pending;
 }
 
+// Preserve the numeric IDs used by hotel shards, even when two city labels coincide.
+let nzDirectory;
+function directoryData() {
+  if (!nzDirectory) nzDirectory=(async()=>{
+    const bytes=await fs.promises.readFile(path.join(hotelDataDir,'cities.json.gz'));
+    const data=JSON.parse(await unzipData(bytes));
+    const ids=data.cities.flatMap(([name,code],i)=>code==='NZ' &&
+      ['Hamilton, Illinois','Hamilton, Waikato Region'].includes(name)?[i]:[]);
+    if(ids.length!==2 || new Set(ids.map(i=>data.cities[i][0])).size!==2) return {bytes,ids:[]};
+    for(const i of ids) data.cities[i][0]='Hamilton, Waikato Region';
+    const packed=await require('util').promisify(require('zlib').gzip)(JSON.stringify(data));
+    return {bytes:packed,ids};
+  })().catch(err=>{nzDirectory=null;throw err});
+  return nzDirectory;
+}
 async function hotelNames(id) {
+  const {ids}=await directoryData();
+  if (!ids.includes(Number(id))) return rawNames(id);
+  const names=(await Promise.all(ids.map(rawNames))).flat();
+  return [...new Set(names)].sort((a,b)=>a.localeCompare(b,'en'));
+}
+async function rawNames(id) {
   const shard = Number(id) % hotelShardCount;
   const names = (await readHotelShard(shard))[id] ?? [];
   if (!Array.isArray(names)) throw new Error('Invalid hotel listing for city '+id);
@@ -191,7 +212,7 @@ function clientIp(req) {
   return raw.replace(/^::ffff:/, '');
 }
 
-const RELEASE = 'tourflight-popup-search-2026-11-25';
+const RELEASE = 'tourflight-guides-2026-12-21';
 const MARKET = (process.env.TP_MARKET || '').trim().toLowerCase();
 const PRICE_ENDPOINT = 'https://api.travelpayouts.com/aviasales/v3/prices_for_dates';
 
@@ -558,6 +579,7 @@ async function handleRequest(req, res) {
       tokenSet: !!TOKEN,
       markerSet: Boolean(MARKER),
       liveOffers: flightOffers.enabled,
+      hotelRatesConfigured: Boolean((process.env.SERPAPI_HOTEL_KEY || '').trim()),
       mode: flightOffers.enabled ? 'serpapi_exact_dates' : 'data',
       release: RELEASE
     });
@@ -623,7 +645,7 @@ async function handleRequest(req, res) {
     try {
       const id = u.searchParams.get('id');
       if (id === null) {
-        const bytes = await fs.promises.readFile(path.join(hotelDataDir,'cities.json.gz'));
+        const {bytes} = await directoryData();
         res.writeHead(200,{'Content-Type':'application/json; charset=utf-8','Content-Encoding':'gzip','Cache-Control':'no-cache'});
         return res.end(bytes);
       }
@@ -633,8 +655,8 @@ async function handleRequest(req, res) {
     } catch { return json(res,503,{error:'Directory temporarily unavailable'}); }
   }
   if (u.pathname === '/api/hotels') {
-    const key = process.env.SERPAPI_HOTEL_KEY;
-    if (!key) return json(res, 200, {results:[]});
+    const key = (process.env.SERPAPI_HOTEL_KEY || '').trim();
+    if (!key) return json(res, 200, {results:[],rateStatus:'directory_only'});
     const q=u.searchParams, city=q.get('city')||'', hotel=q.get('hotel')||'';
     const start=q.get('in')||'', end=q.get('out')||'', currency=q.get('currency')||'';
     if (!city.trim() || city.length>100 || hotel.length>160 || !validDate(start) || !validDate(end) ||
@@ -642,19 +664,31 @@ async function handleRequest(req, res) {
         !/^[1-9][0-9]?$/.test(q.get('adults')||'') || !/^[0-9]{1,2}$/.test(q.get('kids')||''))
       return json(res,400,{results:[]});
     if(limited(ip+'|hotels')) return json(res,429,{results:[]});
-    const params=new URLSearchParams({engine:'google_hotels',api_key:key,q:[hotel||'hotels',city].join(' '),
+    const params=new URLSearchParams({engine:'google_hotels',api_key:key,q:[hotel||'hotels',city.replace(/\s*·\s*/g,', ')].join(' '),
       check_in_date:start,check_out_date:end,adults:q.get('adults'),children:q.get('kids'),currency,hl:'en'});
     try {
       const reply=await fetch('https://serpapi.com/search.json?'+params,{signal:AbortSignal.timeout(10000)});
-      if(!reply.ok) return json(res,502,{results:[]});
+      if(!reply.ok) {
+        console.warn('Hotel rate provider HTTP',reply.status);
+        return json(res,502,{results:[],rateStatus:'unavailable'});
+      }
       const body=await reply.json();
+      if(body.error || body.search_metadata?.status==='Error') return json(res,502,{results:[],rateStatus:'unavailable'});
+      function nightly(row) {
+        const r=row?.rate_per_night;
+        for (const price of [r?.lowest,r?.display_price]) {
+          if (typeof price==='string' && /[1-9]/.test(price)) return price;
+        }
+        const n=r?.extracted_lowest ?? r?.extracted_display_price;
+        return Number.isFinite(n) && n>0 ? currency+' '+n : '';
+      }
       const rows=Array.isArray(body.properties)?body.properties:[body];
-      const results=rows.filter(row=>row.name && (!hotel || row.name.trim().toLowerCase()===hotel.trim().toLowerCase()) &&
-        row.rate_per_night?.lowest).slice(0,20).map(row=>({
-          name:row.name,price:row.rate_per_night.lowest,link:/^https:\/\//i.test(row.link||'')?row.link:''
+      const results=rows.filter(row=>typeof row?.name==="string" && row.name.trim() && (!hotel || row.name.trim().toLowerCase()===hotel.trim().toLowerCase()) &&
+        nightly(row)).slice(0,20).map(row=>({
+          name:row.name,price:nightly(row),link:/^https:\/\//i.test(row.link||'')?row.link:''
         }));
-      return json(res,200,{results});
-    } catch {return json(res,503,{results:[]});}
+      return json(res,200,{results,rateStatus:results.length?'priced':'no_quotes'});
+    } catch {return json(res,503,{results:[],rateStatus:'unavailable'});}
   }
   if (u.pathname === '/api/market') {
     // The country is a display hint supplied by the hosting proxy.

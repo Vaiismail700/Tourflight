@@ -193,6 +193,7 @@ function loadCatalogue(dir) {
     cities.forEach(([name,code],id)=>{
       if (!regionByCountry.has(code)) throw new Error('Missing hotel region for '+code);
       if (!groups.has(code)) groups.set(code, new Map());
+      if (code==='NZ' && name==='Hamilton, Illinois' && cities.some(([n,c])=>c==='NZ' && n==='Hamilton, Waikato Region')) return;
       groups.get(code).set(name,id);
     });
     return {countries,groups};
@@ -782,9 +783,10 @@ function sitemap(urls,dates) {
     urls.map(url=>'<url><loc>'+escape(home+url)+'</loc>'+(dates?.has(url)?'<lastmod>'+dates.get(url)+'</lastmod>':'')+'</url>').join('')+'</urlset>';
 }
 
-function resolveCity(raw,group) {
+function resolveCity(raw,group,code) {
   let city;
   try { city=decodeURIComponent(raw); } catch { return null; }
+  if (code==='NZ' && city==='Hamilton, Illinois' && group.has('Hamilton, Waikato Region')) return 'Hamilton, Waikato Region';
   if (!group.has(city) && /[\r\n]/.test(city))
     city=city.replace(/[\r\n]+/g,'').replace(/ {2,}/g,' ').trim();
   return group.has(city) ? city : null;
@@ -810,7 +812,7 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
       if (!Number.isSafeInteger(num) || num<1) return missing();
       let target=countryPath(region,code);
       if (old[2]) {
-        const city=resolveCity(old[2],group);
+        const city=resolveCity(old[2],group,code);
         if (!city) return missing();
         target=cityPath(region,code,city);
       }
@@ -954,7 +956,7 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
     let title,summary,url,items,count,intro='',content='',afterDirectory='',index,articleGuide=null;
     let directoryEnd='</section>';
     if (rawCity) {
-      const city=resolveCity(rawCity,group);
+      const city=resolveCity(rawCity,group,code);
       if (!city) return missing();
       url=cityPath(region,code,city);
       if (u.pathname !== url) return redirectToGuide(url);
@@ -991,6 +993,8 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
           (articleGuide.editorialLinks?.some(item=>item.url.startsWith(root))?'':relatedGuides(featured,articleGuide));
       } else {
         intro='<p class="actions">'+searchLink+'</p>';
+        if (code==='US' && city==='Santa Rosa, Florida' && num===1)
+          intro+='<p>Looking for Santa Rosa in Sonoma County? '+link(cityPath(region,code,'Santa Rosa, California'),'Read the Santa Rosa, California guide')+'</p>';
         if (guide) intro+='<p class="back-to-guide">'+link(url,'Read the '+heading+' heritage guide')+'</p>';
         content='<section id="places-to-stay"><h2>Tourflight hotel directory</h2>';
       }
