@@ -1,0 +1,261 @@
+{
+  "city": "Bodmin",
+  "heading": "Bodmin",
+  "seoTitle": "Bodmin Hotels and Travel Guide: Bodmin Town Museum",
+  "summary": "Plan a trip to Bodmin with tips on Bodmin Town Museum, where to stay near Fore Street, local food, four mapped stops and monthly weather.",
+  "historyTitle": "County justice on the moor",
+  "focus": "County justice on the moor",
+  "history": [
+    "The imposing jail recalls Bodmin’s former administrative role in Cornwall. Railways followed the valleys out towards the coast while open granite country begins inland."
+  ],
+  "photo": {
+    "author": "Michael Pierce",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Bodmin_Public_Rooms_-_geograph.org.uk_-_1064189.jpg",
+    "w": 640,
+    "h": 480,
+    "commonsCopy": true,
+    "file": "tf-bodmin-gb-1.jpg",
+    "caption": "Public Rooms · Bodmin",
+    "alt": "Public Rooms, Bodmin"
+  },
+  "walk": {
+    "title": "Four places to explore in Bodmin",
+    "text": "With limited time in Bodmin, put Bodmin Town Museum first. Allow 3 hours for the first two visits and 3 hours and 25 minutes for the other two. These are suggested amounts of time at the places themselves. Add journeys, ticket queues, meals and a margin for the return. Treat this as a shortlist for several outings. The list order is for comparing places, and some excursions need a day of their own."
+  },
+  "stay": {
+    "title": "Where to stay in Bodmin",
+    "text": "Put two areas on your hotel shortlist in Bodmin. Start with Fore Street, then check the same dates in Bodmin Parkway. For Bodmin Moor, find the actual departure or pickup point before paying a premium for a central room. A hotel near that connection can save a second taxi on an early start. Ask about a quiet room and a flexible evening. Compare the round trip from each room to Bodmin Town Museum and repeat the exercise for Bodmin Moor. If one address saves twenty minutes on a journey you make twice a day, three nights there could free up two hours. That is enough to change what you can see on a short break."
+  },
+  "fieldGuide": {
+    "stops": [
+      [
+        "Bodmin Town Museum",
+        "Pick one exhibit linked to the local story.",
+        "https://www.google.com/maps/search/?api=1&query=Bodmin%20Town%20Museum%2C%20Bodmin%2C%20United%20Kingdom"
+      ],
+      [
+        "Bodmin Jail",
+        "Leave time to read a first-person account.",
+        "https://www.google.com/maps/search/?api=1&query=Bodmin%20Jail%2C%20Bodmin%2C%20United%20Kingdom"
+      ],
+      [
+        "Bodmin General railway station",
+        "Distinguish the heritage features from active services.",
+        "https://www.google.com/maps/search/?api=1&query=Bodmin%20General%20railway%20station%2C%20Bodmin%2C%20United%20Kingdom"
+      ],
+      [
+        "Bodmin Moor",
+        "Set aside a separate outing and check the return.",
+        "https://www.google.com/maps/search/?api=1&query=Bodmin%20Moor%2C%20Bodmin%2C%20United%20Kingdom"
+      ]
+    ],
+    "priority": 0,
+    "minutes": [
+      80,
+      100,
+      45,
+      160
+    ],
+    "climate": [
+      [
+        "January",
+        8.0,
+        118,
+        8.2
+      ],
+      [
+        "February",
+        7.4,
+        92,
+        9.8
+      ],
+      [
+        "March",
+        8.1,
+        83,
+        11.5
+      ],
+      [
+        "April",
+        9.7,
+        66,
+        13.5
+      ],
+      [
+        "May",
+        12.1,
+        67,
+        15.2
+      ],
+      [
+        "June",
+        14.7,
+        74,
+        16.2
+      ],
+      [
+        "July",
+        16.5,
+        88,
+        15.8
+      ],
+      [
+        "August",
+        16.6,
+        90,
+        14.3
+      ],
+      [
+        "September",
+        15.4,
+        68,
+        12.4
+      ],
+      [
+        "October",
+        13.3,
+        117,
+        10.4
+      ],
+      [
+        "November",
+        10.8,
+        128,
+        8.7
+      ],
+      [
+        "December",
+        8.9,
+        124,
+        7.8
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "title": "What to see at Bodmin Town Museum and Bodmin Jail",
+      "text": "A first look at Bodmin Town Museum might take 1 hour and 20 minutes. Ask which part of the permanent display has the strongest local connection. Temporary exhibitions sometimes occupy a separate room or use another ticket. Establish which one you want before joining a second queue.",
+      "more": [
+        "Set aside 1 hour and 40 minutes for a first look at Bodmin Jail. Give the testimony of an individual room to unfold before moving on to the wider chronology. For a group, agree in advance that anyone can take a break without having to explain why.",
+        "Save Bodmin Town Museum and Bodmin Jail separately before leaving the hotel. Check the transfer at the hour you intend to travel and leave the second stop flexible until you know the return options."
+      ],
+      "photo": {
+        "author": "Tony Atkin",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Ancient_Stone_Cross_on_Old_Callywith_Road_-_geograph.org.uk_-_757140.jpg",
+        "w": 427,
+        "h": 640,
+        "commonsCopy": true,
+        "file": "tf-bodmin-gb-2.jpg",
+        "caption": "Ancient cross · Bodmin",
+        "alt": "Ancient cross, Bodmin"
+      }
+    },
+    {
+      "title": "Bodmin General railway station and Bodmin Moor",
+      "text": "Set aside 45 minutes for a first look at Bodmin General railway station. Consider the view from the passenger’s side. A curve in the line or a change in elevation can tell you why a stop was placed here. Keep photographs to safe public positions well clear of vehicles.",
+      "more": [
+        "For Bodmin Moor, set aside 2 hours and 40 minutes on site. For a longer stay, compare visiting twice with spending a night here. The early morning before other arrivals can feel quite different, and an overnight bag is often easier to manage than the whole party’s luggage.",
+        "Between Bodmin General railway station and Bodmin Moor the direct separation is roughly 13 km. They work better as separate outings from a base than as two ends of a casual stroll. Check the actual road or water connection before promising both in one afternoon."
+      ]
+    },
+    {
+      "title": "A local food stop in Bodmin",
+      "text": "In Bodmin, look for a Cornish saffron cake. Look for the golden crumb flecked with dried fruit.",
+      "more": []
+    },
+    {
+      "title": "Rain, temperature and daylight in Bodmin",
+      "text": "For Bodmin, compare the February mean of 7.4°C with 16.6°C in August. These are averages across the full day. The temperature during a midday visit can be several degrees higher.",
+      "more": [
+        "Near Bodmin, the regional climate model gives April about 66 mm of precipitation and November about 128 mm. Those amounts include the water equivalent of any snow. They do not measure the number of rainy days. The June daylight window is about 16.2 hours. By comparison the midpoint of December offers roughly 7.8.",
+        "Keep Bodmin Moor for a clear interval and have Bodmin Town Museum in mind for a change of weather, subject to admission and any outdoor sections of the visit. For a walking holiday my first dates to compare would be July and August. That comparison favours averages near 20°C, lower precipitation and at least eleven hours of light. It leaves out festivals, room prices and school breaks.",
+        "For a longer stay in Bodmin, the driest calendar quarter in this comparison is April through June. It averages about 12.2°C with 207 mm of precipitation across those three months. In October through December the corresponding figures are 11.0°C and 369 mm. The difference works out to about 54 mm per month.",
+        "If your dates in Bodmin can move by a month, compare September with October for a visit to Bodmin Moor. The respective means of 15.4°C and 13.3°C look similar on a packing list. Yet the regional precipitation estimate climbs from 68 to 117 mm, a difference of 49 mm. I would check the September dates first for an outdoor itinerary, then confirm local opening dates."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Bodmin via NQY",
+      "text": "For the journey to Bodmin, start your flight comparison with Cornwall Airport Newquay, airport code NQY. On a map the airport and Bodmin Jail are roughly 19 km apart in a direct line. Use that as a sense of scale. An actual transfer depends on the route, terminal and time of arrival.",
+      "more": [
+        "Bodmin Parkway is outside town and separate from Bodmin General.",
+        "If you plan to visit Bodmin Town Museum on arrival in Bodmin, check whether your hotel can take your bags early. Allow time to go back for them before moving on. A sightseeing stop with full luggage can be difficult when a venue limits bag sizes."
+      ]
+    },
+    {
+      "title": "A short visit built around Bodmin Town Museum",
+      "text": "For a window of 3 hours, the suggested 80 minutes at Bodmin Town Museum leave 100 minutes for the round trip and any wait. Split that time between the outward and return journeys before considering another visit. Check the real route from Fore Street. If the transfer alone consumes most of the balance, reserve a longer outing.",
+      "more": [
+        "Give Bodmin Moor a day of its own when planning from Fore Street. The 160 minutes in the guide cover a first look once there. Check the full outing length with a local operator before putting anything else on that date. For a second day, Bodmin General railway station and Bodmin Town Museum together take about 2 hours and 5 minutes on site. Keep Bodmin Jail for a longer stay if the connections leave little time to explore.",
+        "For a second outing, compare the time needed at Bodmin General railway station and Bodmin Moor. The two stops together account for about 3 hr 25 min before travel. Put the one with the least flexible access on the calendar first and keep the other as a separate option if the connection is awkward."
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Bodmin · Geography and history",
+      "https://en.wikipedia.org/wiki/Bodmin"
+    ],
+    [
+      "Bodmin · Wikivoyage travel notes",
+      "https://en.wikivoyage.org/wiki/Bodmin"
+    ],
+    [
+      "Bodmin Jail · Background",
+      "https://en.wikipedia.org/wiki/Bodmin_Jail"
+    ],
+    [
+      "Bodmin General railway station · Background",
+      "https://en.wikipedia.org/wiki/Bodmin_General_railway_station"
+    ],
+    [
+      "Bodmin Moor · Background",
+      "https://en.wikipedia.org/wiki/Bodmin_Moor"
+    ],
+    [
+      "NASA POWER · Regional climate data",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-4.718&latitude=50.466&format=JSON"
+    ],
+    [
+      "Cornwall Airport Newquay (NQY) · Airport profile",
+      "https://ourairports.com/airports/EGHQ/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "url": "https://en.wikipedia.org/wiki/Bodmin_Jail",
+      "label": "Bodmin Jail · Background"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://en.wikipedia.org/wiki/Bodmin_General_railway_station",
+      "label": "Bodmin General railway station · Background"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://en.wikipedia.org/wiki/Bodmin_Moor",
+      "label": "Bodmin Moor · Background"
+    },
+    {
+      "section": "chapter-3",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-4.718&latitude=50.466&format=JSON",
+      "label": "Check the climate data"
+    },
+    {
+      "section": "chapter-4",
+      "url": "https://ourairports.com/airports/EGHQ/",
+      "label": "Cornwall Airport Newquay (NQY)"
+    },
+    {
+      "section": "stay",
+      "label": "Bude · Sand carried uphill",
+      "url": "/hotels/europe/gb/Bude.html"
+    }
+  ],
+  "revised": "2026-12-21"
+}

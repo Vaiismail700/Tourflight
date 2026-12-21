@@ -1,0 +1,252 @@
+{
+  "city": "Warrnambool, Victoria",
+  "heading": "Warrnambool",
+  "seoTitle": "Warrnambool Travel Guide: Flagstaff Hill Maritime Village",
+  "summary": "Plan a trip to Warrnambool with tips on Flagstaff Hill Maritime Village, where to stay near Liebig Street, local food, four mapped stops and monthly weather.",
+  "historyTitle": "A coast of shipwrecks",
+  "focus": "A coast of shipwrecks",
+  "history": [
+    "Ships approaching Bass Strait after long passages faced a hazardous final landfall. Artefacts recovered from wrecks make the dangers of the limestone coast unusually tangible."
+  ],
+  "photo": {
+    "author": "Crikey3454",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:View_from_Pickering_Point%2C_Warrnambool.JPG",
+    "w": 960,
+    "h": 717,
+    "commonsCopy": true,
+    "file": "tf-warrnambool-au-1.jpg",
+    "caption": "View from the coast · Warrnambool",
+    "alt": "View from the coast, Warrnambool"
+  },
+  "walk": {
+    "title": "Four places to explore in Warrnambool",
+    "text": "With limited time in Warrnambool, put Flagstaff Hill Maritime Village first. Allow 2 hours and 50 minutes for the first two visits and 4 hours and 40 minutes for the other two. These are suggested amounts of time at the places themselves. Add journeys, ticket queues, meals and a margin for the return. Treat this as a shortlist for several outings. The list order is for comparing places, and some excursions need a day of their own."
+  },
+  "stay": {
+    "title": "Where to stay in Warrnambool",
+    "text": "Put two areas on your hotel shortlist in Warrnambool. Start with Liebig Street, then check the same dates in Lady Bay. For Tower Hill Wildlife Reserve, find the actual departure or pickup point before paying a premium for a central room. A hotel near that connection can save a second taxi on an early start. Ask about a place to dry towels and store bags after checkout. Compare the round trip from each room to Flagstaff Hill Maritime Village and repeat the exercise for Tower Hill Wildlife Reserve. If one address saves twenty minutes on a journey you make twice a day, three nights there could free up two hours. That is enough to change what you can see on a short break."
+  },
+  "fieldGuide": {
+    "stops": [
+      [
+        "Flagstaff Hill Maritime Village",
+        "Pick one exhibit linked to the local story.",
+        "https://www.google.com/maps/search/?api=1&query=Flagstaff%20Hill%20Maritime%20Village%2C%20Warrnambool%2C%20Australia"
+      ],
+      [
+        "Lady Bay Warrnambool",
+        "Identify the public approach and check local water conditions.",
+        "https://www.google.com/maps/search/?api=1&query=Lady%20Bay%20Warrnambool%2C%20Warrnambool%2C%20Australia"
+      ],
+      [
+        "Logans Beach Whale Viewing Platform",
+        "Find the permitted viewing areas.",
+        "https://www.google.com/maps/search/?api=1&query=Logans%20Beach%20Whale%20Viewing%20Platform%2C%20Warrnambool%2C%20Australia"
+      ],
+      [
+        "Tower Hill Wildlife Reserve",
+        "Set aside a separate outing and check the return.",
+        "https://www.google.com/maps/search/?api=1&query=Tower%20Hill%20Wildlife%20Reserve%2C%20Warrnambool%2C%20Australia"
+      ]
+    ],
+    "priority": 0,
+    "minutes": [
+      80,
+      90,
+      120,
+      160
+    ],
+    "climate": [
+      [
+        "January",
+        17.7,
+        39,
+        14.4
+      ],
+      [
+        "February",
+        17.9,
+        35,
+        13.4
+      ],
+      [
+        "March",
+        17.3,
+        45,
+        12.3
+      ],
+      [
+        "April",
+        15.5,
+        54,
+        11.0
+      ],
+      [
+        "May",
+        13.7,
+        69,
+        9.9
+      ],
+      [
+        "June",
+        12.1,
+        82,
+        9.3
+      ],
+      [
+        "July",
+        11.4,
+        90,
+        9.6
+      ],
+      [
+        "August",
+        11.5,
+        93,
+        10.5
+      ],
+      [
+        "September",
+        12.3,
+        74,
+        11.8
+      ],
+      [
+        "October",
+        13.4,
+        60,
+        13.0
+      ],
+      [
+        "November",
+        14.9,
+        58,
+        14.1
+      ],
+      [
+        "December",
+        16.2,
+        54,
+        14.7
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "title": "Two visits to compare · Flagstaff Hill Maritime Village and Lady Bay Warrnambool",
+      "text": "Set aside 1 hour and 20 minutes for a first look at Flagstaff Hill Maritime Village. Start by locating an object made for ordinary use. Follow its label back to a workshop, household or place on the map. An everyday object can put a complicated sequence of dates into a human lifetime.",
+      "more": [
+        "A first look at Lady Bay Warrnambool might take 1 hour and 30 minutes. Leave swimming decisions until you have checked the flags, local warnings and actual conditions. Even neighbouring stretches of coast can differ in exposure. A walk within sight of an open exit is a useful alternative.",
+        "Use the visitor entrance at Flagstaff Hill Maritime Village and the access point for Lady Bay Warrnambool as your two map pins. The link between them is the first part of this plan to check locally."
+      ],
+      "photo": {
+        "author": "Luke Steenhuis",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Warrnambool%2C_Victoria_2004_17.jpg",
+        "w": 960,
+        "h": 720,
+        "commonsCopy": true,
+        "file": "tf-warrnambool-au-2.jpg",
+        "caption": "Seafront · Warrnambool",
+        "alt": "Seafront, Warrnambool"
+      }
+    },
+    {
+      "title": "Logans Beach Whale Viewing Platform and Tower Hill Wildlife Reserve",
+      "text": "Set aside 2 hours for a first look at Logans Beach Whale Viewing Platform. Ask staff what visitors can do to reduce disturbance on the day. Changes in nesting, water levels or path conditions can alter the available route. Leave the most sensitive areas to the people responsible for them.",
+      "more": [
+        "At Tower Hill Wildlife Reserve, give yourself about 2 hours and 40 minutes. Treat this as a destination in its own right. Start by locating the return pickup and work back from the last departure you would be comfortable taking. Keep a second departure in reserve where the timetable permits.",
+        "Use the visitor entrance at Logans Beach Whale Viewing Platform and the access point for Tower Hill Wildlife Reserve as your two map pins. The link between them is the first part of this plan to check locally."
+      ]
+    },
+    {
+      "title": "A local food stop in Warrnambool",
+      "text": "In Warrnambool, look for a local dairy cheese platter. Try a mature cheddar from the western district.",
+      "more": []
+    },
+    {
+      "title": "When to visit Warrnambool",
+      "text": "For Warrnambool, compare the July mean of 11.4°C with 17.9°C in February. These are averages across the full day. The temperature during a midday visit can be several degrees higher.",
+      "more": [
+        "Near Warrnambool, the wettest monthly estimate is 93 mm in August, compared with about 35 mm in February. A monthly total cannot tell you whether the rain falls in brief downpours or across several days. The December daylight window is about 14.7 hours. By comparison the midpoint of June offers roughly 9.3.",
+        "Keep Lady Bay Warrnambool for a clear interval and have Flagstaff Hill Maritime Village in mind for a change of weather, subject to admission and any outdoor sections of the visit. For a walking holiday my first dates to compare would be January and February. That comparison favours averages near 20°C, lower precipitation and at least eleven hours of light. It leaves out festivals, room prices and school breaks.",
+        "For a longer stay in Warrnambool, the driest calendar quarter in this comparison is January through March. It averages about 17.6°C with 119 mm of precipitation across those three months. In July through September the corresponding figures are 11.7°C and 257 mm. That is roughly 2.2 times as much precipitation, a reason to keep some dates flexible.",
+        "If you hope to see Lady Bay Warrnambool in daylight, compare November and June in Warrnambool. The monthly means are fairly close at 14.9°C and 12.1°C respectively. The difference in available light is about 288 minutes per day around midmonth. Check the actual sunset for your date before putting a long outdoor section at the end of the afternoon."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Warrnambool via AVV",
+      "text": "If you are flying to Warrnambool, look up Melbourne Avalon International Airport under the code AVV. To put the scale in perspective, Flagstaff Hill Maritime Village is about 177 km from the airport as the crow flies. Roads, rail connections and water crossings can add considerably to that figure.",
+      "more": [
+        "The railway via Geelong takes you much farther west than the airport name suggests. Even the straight line from AVV to the Warrnambool area is around 178 km. I would keep the arrival evening free and put Flagstaff Hill Maritime Village on the next full day.",
+        "If you plan to visit Flagstaff Hill Maritime Village on arrival in Warrnambool, check whether your hotel can take your bags early. Allow time to go back for them before moving on. A sightseeing stop with full luggage can be difficult when a venue limits bag sizes."
+      ]
+    },
+    {
+      "title": "A short visit built around Flagstaff Hill Maritime Village",
+      "text": "For a window of 3 hours, the suggested 80 minutes at Flagstaff Hill Maritime Village leave 100 minutes for the round trip and any wait. Split that time between the outward and return journeys before considering another visit. Check the real route from Liebig Street. If the transfer alone consumes most of the balance, reserve a longer outing.",
+      "more": [
+        "Give Tower Hill Wildlife Reserve a day of its own when planning from Liebig Street. The 160 minutes in the guide cover a first look once there. Check the full outing length with a local operator before putting anything else on that date. For a second day, Flagstaff Hill Maritime Village and Lady Bay Warrnambool together take about 2 hours and 50 minutes on site. Keep Logans Beach Whale Viewing Platform for a longer stay if the connections leave little time to explore.",
+        "For a second outing, compare the time needed at Logans Beach Whale Viewing Platform and Tower Hill Wildlife Reserve. The two stops together account for about 4 hr 40 min before travel. Put the one with the least flexible access on the calendar first and keep the other as a separate option if the connection is awkward."
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Warrnambool · Geography and history",
+      "https://en.wikipedia.org/wiki/Warrnambool,_Victoria"
+    ],
+    [
+      "Warrnambool · Wikivoyage travel notes",
+      "https://en.wikivoyage.org/wiki/Warrnambool"
+    ],
+    [
+      "Flagstaff Hill Maritime Village · Background",
+      "https://en.wikipedia.org/wiki/Flagstaff_Hill_Maritime_Village"
+    ],
+    [
+      "Tower Hill Wildlife Reserve · Background",
+      "https://en.wikipedia.org/wiki/Tower_Hill_Wildlife_Reserve"
+    ],
+    [
+      "NASA POWER · Regional climate data",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=142.481&latitude=-38.383&format=JSON"
+    ],
+    [
+      "Melbourne Avalon International Airport (AVV) · Airport profile",
+      "https://ourairports.com/airports/YMAV/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "url": "https://en.wikipedia.org/wiki/Flagstaff_Hill_Maritime_Village",
+      "label": "Flagstaff Hill Maritime Village · Background"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://en.wikipedia.org/wiki/Tower_Hill_Wildlife_Reserve",
+      "label": "Tower Hill Wildlife Reserve · Background"
+    },
+    {
+      "section": "chapter-3",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=142.481&latitude=-38.383&format=JSON",
+      "label": "Check the climate data"
+    },
+    {
+      "section": "chapter-4",
+      "url": "https://ourairports.com/airports/YMAV/",
+      "label": "Melbourne Avalon International Airport (AVV)"
+    },
+    {
+      "section": "stay",
+      "label": "Ballarat · Gold and the right to vote",
+      "url": "/hotels/oceania/au/Ballarat%2C%20Victoria.html"
+    }
+  ],
+  "revised": "2026-12-21"
+}

@@ -1,0 +1,270 @@
+{
+  "city": "Nagasaki",
+  "heading": "Nagasaki",
+  "seoTitle": "Nagasaki Hotels and Travel Guide: Dejima",
+  "summary": "Plan a trip to Nagasaki with tips on Dejima, where to stay near Dejima, local food, four mapped stops and monthly weather.",
+  "historyTitle": "Trade through a small island",
+  "focus": "Trade through a small island",
+  "history": [
+    "Dutch merchants lived under close supervision on the artificial island of Dejima. Reclamation has surrounded it with streets, making a historical map particularly helpful here."
+  ],
+  "photo": {
+    "author": "Masoud Akbari",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Okeyamachi%2C_Nagasaki%2C_Nagasaki_Prefecture_850-0027%2C_Japan_-_panoramio_%281%29.jpg",
+    "w": 500,
+    "h": 667,
+    "commonsCopy": true,
+    "file": "tf-nagasaki-jp-1.jpg",
+    "caption": "Okeyamachi · Nagasaki",
+    "alt": "Okeyamachi, Nagasaki"
+  },
+  "walk": {
+    "title": "Four places to explore in Nagasaki",
+    "text": "Begin with Dejima if you have only part of a day in Nagasaki. Allow 2 hours and 45 minutes for the first two visits and 4 hours and 5 minutes for the other two. These are suggested amounts of time at the places themselves. Add journeys, ticket queues, meals and a margin for the return. Treat this as a shortlist for several outings. The list order is for comparing places, and some excursions need a day of their own."
+  },
+  "stay": {
+    "title": "Where to stay in Nagasaki",
+    "text": "Put two areas on your hotel shortlist in Nagasaki. Start with Dejima, then check the same dates in Chinatown. For Mount Inasa, find the actual departure or pickup point before paying a premium for a central room. A hotel near that connection can save a second taxi on an early start. For this itinerary I would give extra weight to a quiet room and a flexible evening. Price the same room conditions in both areas, including breakfast, compulsory charges and the cancellation deadline. Then add the transport you expect to use for Dejima. For two people compare the price of two return tickets with one shared ride, using the local fare for the time you actually plan to leave."
+  },
+  "fieldGuide": {
+    "stops": [
+      [
+        "Dejima",
+        "Compare the surviving remains with the site plan.",
+        "https://www.google.com/maps/search/?api=1&query=Dejima%2C%20Nagasaki%2C%20Japan"
+      ],
+      [
+        "Nagasaki Atomic Bomb Museum",
+        "Leave time to read a first-person account.",
+        "https://www.google.com/maps/search/?api=1&query=Nagasaki%20Atomic%20Bomb%20Museum%2C%20Nagasaki%2C%20Japan"
+      ],
+      [
+        "Glover Garden",
+        "Check seasonal highlights before choosing a loop.",
+        "https://www.google.com/maps/search/?api=1&query=Glover%20Garden%2C%20Nagasaki%2C%20Japan"
+      ],
+      [
+        "Mount Inasa",
+        "Set aside a separate outing and check the return.",
+        "https://www.google.com/maps/search/?api=1&query=Mount%20Inasa%2C%20Nagasaki%2C%20Japan"
+      ]
+    ],
+    "priority": 0,
+    "minutes": [
+      65,
+      100,
+      85,
+      160
+    ],
+    "climate": [
+      [
+        "January",
+        8.9,
+        73,
+        10.1
+      ],
+      [
+        "February",
+        9.8,
+        104,
+        10.8
+      ],
+      [
+        "March",
+        12.0,
+        135,
+        11.8
+      ],
+      [
+        "April",
+        15.7,
+        165,
+        12.8
+      ],
+      [
+        "May",
+        19.5,
+        200,
+        13.7
+      ],
+      [
+        "June",
+        22.8,
+        384,
+        14.1
+      ],
+      [
+        "July",
+        26.4,
+        346,
+        14.0
+      ],
+      [
+        "August",
+        27.7,
+        212,
+        13.2
+      ],
+      [
+        "September",
+        25.1,
+        211,
+        12.2
+      ],
+      [
+        "October",
+        20.7,
+        117,
+        11.2
+      ],
+      [
+        "November",
+        16.0,
+        111,
+        10.3
+      ],
+      [
+        "December",
+        11.1,
+        97,
+        9.9
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "title": "Two visits to compare · Dejima and Nagasaki Atomic Bomb Museum",
+      "text": "A first look at Dejima might take 1 hour and 5 minutes. Find the plan of the site and locate one surviving threshold or foundation on it. Imagine entering when the walls were complete. The outline on the ground becomes much easier to read once you know which way people moved.",
+      "more": [
+        "A first look at Nagasaki Atomic Bomb Museum might take 1 hour and 40 minutes. Read the site’s guidance on photography and conversation. Some spaces call for silence, and a visitor may have a personal connection to the events described. A discussion over lunch later can be more thoughtful than one at the entrance.",
+        "The map puts Dejima and Nagasaki Atomic Bomb Museum about 3.3 km apart in a straight line. That figure excludes bends, crossings and the search for an entrance. Compare the actual walking route with a short ride, especially in the middle of the day."
+      ],
+      "photo": {
+        "author": "Houjyou-Minori",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Urakami_Catholic_Church_2017.jpg",
+        "w": 960,
+        "h": 960,
+        "commonsCopy": true,
+        "file": "tf-nagasaki-jp-2.jpg",
+        "caption": "Urakami Cathedral · Nagasaki",
+        "alt": "Urakami Cathedral, Nagasaki"
+      }
+    },
+    {
+      "title": "What to see at Glover Garden and Mount Inasa",
+      "text": "For Glover Garden, set aside 1 hour and 25 minutes on site. Look for the gardeners’ hand in apparently natural scenery. A framed view through trees or a gradual reveal around a corner can take years of careful planting. Stay on the visitor paths, especially near exposed roots.",
+      "more": [
+        "For Mount Inasa, set aside 2 hours and 40 minutes on site. Treat this as a destination in its own right. Start by locating the return pickup and work back from the last departure you would be comfortable taking. Keep a second departure in reserve where the timetable permits.",
+        "The map puts Glover Garden and Mount Inasa about 2.8 km apart in a straight line. It is worth pricing a one-way ride and taking the slower route back if you still have daylight. The distance by street can be considerably longer."
+      ]
+    },
+    {
+      "title": "What to order in Nagasaki",
+      "text": "One local order worth trying is a bowl of champon. The broth combines vegetables with seafood and noodles.",
+      "more": []
+    },
+    {
+      "title": "When to visit Nagasaki",
+      "text": "A typical August near Nagasaki averages 27.7°C across day and night, compared with 8.9°C in January. The difference is large enough to change how long you might enjoy stopping outside.",
+      "more": [
+        "Near Nagasaki, the regional climate model gives January about 73 mm of precipitation and June about 384 mm. Those amounts include the water equivalent of any snow. They do not measure the number of rainy days. Midway through December there are roughly 9.9 hours of daylight here. Around the middle of June you gain about 4.2 hours.",
+        "Keep Glover Garden for a clear interval. Before leaving Dejima, check conditions for the return journey as well as the outward leg. For visitors who prefer mild days and less rain, May and October are the two months I would price first. That comparison favours averages near 20°C, lower precipitation and at least eleven hours of light. It leaves out festivals, room prices and school breaks.",
+        "For a longer stay in Nagasaki, the driest calendar quarter in this comparison is January through March. It averages about 10.2°C with 312 mm of precipitation across those three months. In July through September the corresponding figures are 26.4°C and 769 mm. That is roughly 2.5 times as much precipitation, a reason to keep some dates flexible.",
+        "If your dates in Nagasaki can move by a month, compare August with July for a visit to Glover Garden. The respective means of 27.7°C and 26.4°C look similar on a packing list. Yet the regional precipitation estimate climbs from 212 to 346 mm, a difference of 134 mm. I would check the August dates first for an outdoor itinerary, then confirm local opening dates."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Nagasaki via NGS",
+      "text": "If you are flying to Nagasaki, look up Nagasaki Airport under the code NGS. On a map the airport and Dejima are roughly 20 km apart in a direct line. That measurement describes geography only. For a realistic door-to-door time, route the trip to your accommodation at the hour you land.",
+      "more": [
+        "Compare airport buses serving the station with stops nearer Shinchi.",
+        "With a late arrival, send the hotel your local landing time and the flight code. Check how to enter after the main desk closes. In Nagasaki, as elsewhere, a room needed immediately after a very early landing may require an arrangement for the previous night."
+      ]
+    },
+    {
+      "title": "A shorter plan around Dejima",
+      "text": "If you would prefer to organise Nagasaki by proximity, try pairing Dejima with Glover Garden. The two map points are about 1.2 km apart in a straight line. Together they call for roughly 2 hr 30 min on site at the suggested pace. Look up the public route before treating this as a walk, particularly where hills or private grounds intervene.",
+      "more": [
+        "Give Mount Inasa a day of its own when planning from Dejima. The 160 minutes in the guide cover a first look once there. Check the full outing length with a local operator before putting anything else on that date. For a second day, Dejima and Glover Garden together take about 2 hours and 30 minutes on site. Keep Nagasaki Atomic Bomb Museum for a longer stay if the connections leave little time to explore.",
+        "With only a morning available, find out when you can enter Glover Garden and work backwards. Keep at least 65 minutes for Dejima plus the actual connection. If that pushes the start too early, reverse the order or choose one place. An extra hour to explore the surrounding streets can be more enjoyable than standing in a second queue."
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Nagasaki · Geography and history",
+      "https://en.wikipedia.org/wiki/Nagasaki"
+    ],
+    [
+      "Nagasaki · Wikivoyage travel notes",
+      "https://en.wikivoyage.org/wiki/Nagasaki"
+    ],
+    [
+      "Dejima · Background",
+      "https://en.wikipedia.org/wiki/Dejima"
+    ],
+    [
+      "Nagasaki Atomic Bomb Museum · Visitor information",
+      "https://nagasakipeace.jp/"
+    ],
+    [
+      "Glover Garden · Background",
+      "https://en.wikipedia.org/wiki/Glover_Garden"
+    ],
+    [
+      "Mount Inasa · Background",
+      "https://en.wikipedia.org/wiki/Mount_Inasa"
+    ],
+    [
+      "NASA POWER · Regional climate data",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=129.874&latitude=32.745&format=JSON"
+    ],
+    [
+      "Nagasaki Airport (NGS) · Airport profile",
+      "https://ourairports.com/airports/RJFU/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "url": "https://en.wikipedia.org/wiki/Dejima",
+      "label": "Dejima · Background"
+    },
+    {
+      "section": "chapter-0",
+      "url": "https://nagasakipeace.jp/",
+      "label": "Nagasaki Atomic Bomb Museum · Visitor information"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://en.wikipedia.org/wiki/Glover_Garden",
+      "label": "Glover Garden · Background"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://en.wikipedia.org/wiki/Mount_Inasa",
+      "label": "Mount Inasa · Background"
+    },
+    {
+      "section": "chapter-3",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=129.874&latitude=32.745&format=JSON",
+      "label": "Check the climate data"
+    },
+    {
+      "section": "chapter-4",
+      "url": "https://ourairports.com/airports/RJFU/",
+      "label": "Nagasaki Airport (NGS)"
+    },
+    {
+      "section": "stay",
+      "label": "Kumamoto · Rebuilding the stone walls",
+      "url": "/hotels/asia/jp/Kumamoto.html"
+    }
+  ],
+  "revised": "2026-12-21"
+}

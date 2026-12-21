@@ -1,0 +1,252 @@
+{
+  "city": "Santa Rosa, Florida",
+  "heading": "Santa Rosa, California",
+  "seoTitle": "Santa Rosa, California Hotels and Travel Guide",
+  "summary": "Plan your stay in Santa Rosa, California. Explore Charles M. Schulz Museum, compare hotel areas and plan around local food and weather.",
+  "historyTitle": "Peanuts in orchard country",
+  "focus": "Peanuts in orchard country",
+  "history": [
+    "Charles Schulz worked in Santa Rosa for decades. His drawings offer a personal counterpoint to the horticultural experiments of Luther Burbank in the older centre."
+  ],
+  "photo": {
+    "author": "Wulfnoth of English Wikipedia",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Old_Santa_Rosa_Post_Office%2C_Downtown_Santa_Rosa%2C2.jpg",
+    "w": 900,
+    "h": 479,
+    "commonsCopy": true,
+    "file": "tf-santa-rosa-us-1.jpg",
+    "caption": "Historic post office · Santa Rosa, California",
+    "alt": "Historic post office, Santa Rosa, California"
+  },
+  "walk": {
+    "title": "Four places to explore in Santa Rosa, California",
+    "text": "Begin with Charles M. Schulz Museum if you have only part of a day in Santa Rosa, California. Allow 2 hours and 35 minutes for the first two visits and 2 hours and 20 minutes for the other two. These are suggested amounts of time at the places themselves. Add journeys, ticket queues, meals and a margin for the return. Treat this as a shortlist for several outings. The list order is for comparing places, and some excursions need a day of their own."
+  },
+  "stay": {
+    "title": "Where to stay in Santa Rosa, California",
+    "text": "For a first stay in Santa Rosa, California, compare addresses in Railroad Square and Courthouse Square. Check the door-to-door route to Charles M. Schulz Museum in the morning and back from Railroad Square Santa Rosa in the evening. The better base may depend on the hour of your return. For this itinerary I would give extra weight to bedroom windows away from deliveries and evening music. Before paying more to stay near Charles M. Schulz Museum, calculate how many times you expect to go there. For a single outing the premium on every night may exceed the return fare. A saving on the trip back after dinner, repeated throughout the stay, can be worth considerably more."
+  },
+  "fieldGuide": {
+    "stops": [
+      [
+        "Charles M. Schulz Museum",
+        "Choose a work to revisit at the end.",
+        "https://www.google.com/maps/search/?api=1&query=Charles%20M.%20Schulz%20Museum%2C%20Santa%20Rosa%2C%20California%2C%20United%20States"
+      ],
+      [
+        "Railroad Square Santa Rosa",
+        "Compare the main street with a smaller side lane.",
+        "https://www.google.com/maps/search/?api=1&query=Railroad%20Square%20Santa%20Rosa%2C%20Santa%20Rosa%2C%20California%2C%20United%20States"
+      ],
+      [
+        "Luther Burbank Home and Gardens",
+        "Check seasonal highlights before choosing a loop.",
+        "https://www.google.com/maps/search/?api=1&query=Luther%20Burbank%20Home%20and%20Gardens%2C%20Santa%20Rosa%2C%20California%2C%20United%20States"
+      ],
+      [
+        "Howarth Park",
+        "Identify a shaded route and a meeting place.",
+        "https://www.google.com/maps/search/?api=1&query=Howarth%20Park%2C%20Santa%20Rosa%2C%20California%2C%20United%20States"
+      ]
+    ],
+    "priority": 0,
+    "minutes": [
+      90,
+      65,
+      85,
+      55
+    ],
+    "climate": [
+      [
+        "January",
+        7.5,
+        120,
+        9.6
+      ],
+      [
+        "February",
+        8.6,
+        122,
+        10.6
+      ],
+      [
+        "March",
+        10.3,
+        97,
+        11.7
+      ],
+      [
+        "April",
+        12.0,
+        46,
+        13.0
+      ],
+      [
+        "May",
+        15.6,
+        22,
+        14.1
+      ],
+      [
+        "June",
+        19.9,
+        6,
+        14.7
+      ],
+      [
+        "July",
+        22.4,
+        1,
+        14.4
+      ],
+      [
+        "August",
+        22.1,
+        1,
+        13.5
+      ],
+      [
+        "September",
+        21.0,
+        3,
+        12.2
+      ],
+      [
+        "October",
+        16.8,
+        34,
+        11.0
+      ],
+      [
+        "November",
+        11.1,
+        72,
+        9.9
+      ],
+      [
+        "December",
+        7.5,
+        163,
+        9.3
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "title": "Charles M. Schulz Museum and Railroad Square Santa Rosa",
+      "text": "Set aside 1 hour and 30 minutes for a first look at Charles M. Schulz Museum. Choose a single work that holds your attention. Study it from across the room and again from as close as the visitor rules allow. A surface that looks smooth from a distance may resolve into quite distinct marks.",
+      "more": [
+        "At Railroad Square Santa Rosa, give yourself about 1 hour and 5 minutes. Read the street from the upper storeys down. A modern sign often conceals an older doorway, and the spacing of windows gives away the original width of properties that now share a ground floor.",
+        "Use the visitor entrance at Charles M. Schulz Museum and the access point for Railroad Square Santa Rosa as your two map pins. The link between them is the first part of this plan to check locally."
+      ],
+      "photo": {
+        "author": "BrokenSphere",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Charles_M._Schulz_Museum_and_Research_Center.JPG",
+        "w": 960,
+        "h": 720,
+        "commonsCopy": true,
+        "file": "tf-santa-rosa-us-2.jpg",
+        "caption": "Charles M. Schulz Museum · Santa Rosa, California",
+        "alt": "Charles M. Schulz Museum, Santa Rosa, California"
+      }
+    },
+    {
+      "title": "Two visits to compare · Luther Burbank Home and Gardens and Howarth Park",
+      "text": "Set aside 1 hour and 25 minutes for a first look at Luther Burbank Home and Gardens. Look for the gardeners’ hand in apparently natural scenery. A framed view through trees or a gradual reveal around a corner can take years of careful planting. Stay on the visitor paths, especially near exposed roots.",
+      "more": [
+        "Set aside 55 minutes for a first look at Howarth Park. Choose a path with a clear turnaround and room to sit down. For a party moving at different speeds, a short loop that finishes at a recognisable entrance can be more useful than a crossing to the far side.",
+        "Save Luther Burbank Home and Gardens and Howarth Park separately before leaving the hotel. Check the transfer at the hour you intend to travel and leave the second stop flexible until you know the return options."
+      ]
+    },
+    {
+      "title": "What to order in Santa Rosa, California",
+      "text": "Try a Gravenstein apple tart during your stay in Santa Rosa, California. Gravensteins are associated with nearby Sebastopol.",
+      "more": []
+    },
+    {
+      "title": "When to visit Santa Rosa, California",
+      "text": "For Santa Rosa, California, compare the January mean of 7.5°C with 22.4°C in July. These are averages across the full day. The temperature during a midday visit can be several degrees higher.",
+      "more": [
+        "Near Santa Rosa, California, the wettest monthly estimate is 163 mm in December, compared with about 1 mm in July. A monthly total cannot tell you whether the rain falls in brief downpours or across several days. The June daylight window is about 14.7 hours. By comparison the midpoint of December offers roughly 9.3.",
+        "Keep Luther Burbank Home and Gardens for a clear interval and have Charles M. Schulz Museum in mind for a change of weather, subject to admission and any outdoor sections of the visit. For a walking holiday my first dates to compare would be June and September. That comparison favours averages near 20°C, lower precipitation and at least eleven hours of light. It leaves out festivals, room prices and school breaks.",
+        "For a longer stay in Santa Rosa, California, the driest calendar quarter in this comparison is July through September. It averages about 21.8°C with 5 mm of precipitation across those three months. In January through March the corresponding figures are 8.8°C and 339 mm. That is roughly 67.8 times as much precipitation, a reason to keep some dates flexible.",
+        "If your dates in Santa Rosa, California can move by a month, compare April with March for a visit to Luther Burbank Home and Gardens. The respective means of 12.0°C and 10.3°C look similar on a packing list. Yet the regional precipitation estimate climbs from 46 to 97 mm, a difference of 51 mm. I would check the April dates first for an outdoor itinerary, then confirm local opening dates."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Arrival planning for Santa Rosa, California · STS",
+      "text": "One gateway to consider for Santa Rosa, California is Charles M. Schulz Sonoma County Airport (STS). To put the scale in perspective, Charles M. Schulz Museum is about 8.7 km from the airport as the crow flies. That measurement describes geography only. For a realistic door-to-door time, route the trip to your accommodation at the hour you land.",
+      "more": [
+        "The local airport is north of downtown near the road to Windsor.",
+        "With a late arrival, send the hotel your local landing time and the flight code. Check how to enter after the main desk closes. In Santa Rosa, California, as elsewhere, a room needed immediately after a very early landing may require an arrangement for the previous night."
+      ]
+    },
+    {
+      "title": "A shorter plan around Charles M. Schulz Museum",
+      "text": "If you would prefer to organise Santa Rosa, California by proximity, try pairing Charles M. Schulz Museum with Luther Burbank Home and Gardens. The two map points are about 3.3 km apart in a straight line. Together they call for roughly 2 hr 55 min on site at the suggested pace. Look up the public route before treating this as a walk, particularly where hills or private grounds intervene.",
+      "more": [
+        "For two days in Santa Rosa, California, try this time budget. Give Charles M. Schulz Museum its own morning and keep Howarth Park optional later that day. On a six-hour sightseeing day you would have 3 hours and 35 minutes left for lunch, queues and all journeys. Pairing Railroad Square Santa Rosa with Luther Burbank Home and Gardens on the other day leaves 3 hours and 30 minutes for the same extras. Test the longer journeys from Railroad Square before booking either pair. If one outing fills a day, drop the optional stop.",
+        "With only a morning available, find out when you can enter Luther Burbank Home and Gardens and work backwards. Keep at least 90 minutes for Charles M. Schulz Museum plus the actual connection. If that pushes the start too early, reverse the order or choose one place. An extra hour to explore the surrounding streets can be more enjoyable than standing in a second queue."
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Santa Rosa, California · Geography and history",
+      "https://en.wikipedia.org/wiki/Santa_Rosa,_California"
+    ],
+    [
+      "Santa Rosa, California · Wikivoyage travel notes",
+      "https://en.wikivoyage.org/wiki/Santa_Rosa"
+    ],
+    [
+      "Charles M. Schulz Museum · Visitor information",
+      "https://schulzmuseum.org"
+    ],
+    [
+      "Luther Burbank Home and Gardens · Background",
+      "https://en.wikipedia.org/wiki/Luther_Burbank_Home_and_Gardens"
+    ],
+    [
+      "NASA POWER · Regional climate data",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-122.705&latitude=38.449&format=JSON"
+    ],
+    [
+      "Charles M. Schulz Sonoma County Airport (STS) · Airport profile",
+      "https://ourairports.com/airports/KSTS/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "url": "https://schulzmuseum.org",
+      "label": "Charles M. Schulz Museum · Visitor information"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://en.wikipedia.org/wiki/Luther_Burbank_Home_and_Gardens",
+      "label": "Luther Burbank Home and Gardens · Background"
+    },
+    {
+      "section": "chapter-3",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-122.705&latitude=38.449&format=JSON",
+      "label": "Check the climate data"
+    },
+    {
+      "section": "chapter-4",
+      "url": "https://ourairports.com/airports/KSTS/",
+      "label": "Charles M. Schulz Sonoma County Airport (STS)"
+    },
+    {
+      "section": "stay",
+      "label": "Truckee · Crossing the Sierra",
+      "url": "/hotels/north-america/us/Truckee%2C%20California.html"
+    }
+  ],
+  "revised": "2026-12-21"
+}
