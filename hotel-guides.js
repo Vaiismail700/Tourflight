@@ -7,6 +7,145 @@ const articleLanguages = require('./hotel-heritage/article-language-options.json
 const dagestan = require('./hotel-heritage/features/dagestan.json');
 const historyTopics = require('./hotel-heritage/features/history-topics.json');
 const propertyTopics = require('./hotel-heritage/features/property-histories.json');
+// Wikimedia Commons file pages document reuse terms. The final flag requires a
+// rights-holder declaration, independent of whether the creator is credited.
+const imageCredits = new Map(Object.entries({
+  "tf-houston-us-1.jpg": [
+    "https://commons.wikimedia.org/wiki/File:Buildings-city-houston-skyline-1870617.jpg",
+    "Jason Villanueva",
+    "https://creativecommons.org/licenses/by-sa/4.0",
+    false
+  ],
+  "tf-houston-us-2.jpg": [
+    "https://commons.wikimedia.org/wiki/File:Texas_medical_center.jpg",
+    "Katie Haugland Brown",
+    "https://creativecommons.org/licenses/by/2.0",
+    false
+  ],
+  "tf-hamilton-nz-1.jpg": [
+    "https://commons.wikimedia.org/wiki/File:Sewer_bridge_at_Tauhara_Gully%2C_Hamilton.jpg",
+    "Johnragla",
+    "https://creativecommons.org/licenses/by-sa/4.0",
+    true
+  ],
+  "tf-hamilton-nz-2.jpg": [
+    "https://commons.wikimedia.org/wiki/File:HamiltonCBDfromRototuna.JPG",
+    "Nzwj",
+    "https://creativecommons.org/licenses/by/3.0",
+    true
+  ],
+  "history-freetown-1.jpg": [
+    "https://commons.wikimedia.org/wiki/File:Cotton_Tree_with_stump_and_Sierra_Leonean_flag.jpg",
+    "Smoking Tyre",
+    "https://creativecommons.org/licenses/by-sa/4.0",
+    true
+  ],
+  "history-kabul-1.jpg": [
+    "https://commons.wikimedia.org/wiki/File:Bagh-e_Babur_garden_in_Kabul_01.jpg",
+    "Ninaras",
+    "https://creativecommons.org/licenses/by/4.0",
+    true
+  ],
+  "tokyo.jpg": [
+    "https://commons.wikimedia.org/wiki/File:Hibiya_Park_summer.jpg",
+    "Kakidai",
+    "https://creativecommons.org/licenses/by-sa/4.0",
+    true
+  ],
+  "history-dushanbe-1.jpg": [
+    "https://commons.wikimedia.org/wiki/File:National_Museum_of_Tajikistan_and_a_statue.jpg",
+    "Adam Harangozó",
+    "https://creativecommons.org/licenses/by-sa/4.0",
+    true
+  ],
+  "cover-tirana.jpg": [
+    "https://commons.wikimedia.org/wiki/File:Tirana_Skanderbeg_Square.jpg",
+    "a.dombrowski",
+    "https://creativecommons.org/licenses/by-sa/2.0",
+    false
+  ],
+  "cover-herceg-novi.jpg": [
+    "https://commons.wikimedia.org/wiki/File:Herceg_Novi_Sunset.JPG",
+    "Zlatko at English Wikipedia",
+    "https://creativecommons.org/licenses/by-sa/3.0",
+    true
+  ],
+  "history-skopje-1.jpg": [
+    "https://commons.wikimedia.org/wiki/File:Stone_bridge,_Skopje.jpg",
+    "Explorer1940",
+    "https://creativecommons.org/licenses/by-sa/4.0",
+    true
+  ],
+  "history-georgetown-1.jpg": [
+    "https://commons.wikimedia.org/wiki/File:Stabroek_Market_Georgetown_Guyana.jpg",
+    "John Cray",
+    "https://creativecommons.org/licenses/by-sa/4.0",
+    true
+  ],
+  "views-freetown.jpg": [
+    "https://commons.wikimedia.org/wiki/File:Freetown-aerialview.jpg",
+    "David Hond",
+    "https://creativecommons.org/licenses/by/2.0",
+    false
+  ],
+  "views-kabul.jpg": [
+    "https://commons.wikimedia.org/wiki/File:Kabul%2C_Afghanistan_view.jpg",
+    "Weaveravel",
+    "https://creativecommons.org/licenses/by-sa/4.0",
+    true
+  ],
+  "views-dushanbe.jpg": [
+    "https://commons.wikimedia.org/wiki/File:Panorama_with_buildings%2C_Dushanbe.jpg",
+    "Adam Harangozó",
+    "https://creativecommons.org/licenses/by-sa/4.0",
+    true
+  ],
+  "views-skopje.jpg": [
+    "https://commons.wikimedia.org/wiki/File:Skopje_view_from_Kale_3.jpg",
+    "kallerna",
+    "https://creativecommons.org/licenses/by-sa/4.0",
+    true
+  ],
+  "more-herceg-novi.jpg": [
+    "https://commons.wikimedia.org/wiki/File:Twierdza_Forte_Mare_w_Herceg_Novi.jpg",
+    "Marcin Konsek",
+    "https://creativecommons.org/licenses/by-sa/4.0",
+    true
+  ],
+  "more-tirana.jpg": [
+    "https://commons.wikimedia.org/wiki/File:Pyramid_of_Tirana_1.jpg",
+    "BBB2021",
+    "https://creativecommons.org/licenses/by-sa/4.0",
+    true
+  ]
+}));
+// Use the credited photographer from the original post for these three works.
+// A notice for the original photograph does not claim rights over later edits.
+function sourceCredit(photo) {
+  const rec=imageCredits.get(photo.file);
+  if(!rec || rec[0]!==photo.source || rec[2]!==String(photo.licenseUrl).replace(/\/$/,'') ||
+      (rec[1]!==photo.author && !(photo.file==='tf-houston-us-2.jpg' && photo.author==='Katie Haugland Bowen'))) return null;
+  if (photo.file==='tf-houston-us-1.jpg') return {
+    author:'Jason Villanueva', source:'https://www.pexels.com/photo/buildings-city-houston-skyline-1870617/',
+    license:'Pexels License', licenseUrl:'https://www.pexels.com/license/', cropped:true, original:true
+  };
+  if (photo.file==='tf-houston-us-2.jpg') return {
+    author:'Katie Haugland Bowen',source:'https://www.flickr.com/photos/76771463@N02/8048613796/',
+    license:photo.license, licenseUrl:photo.licenseUrl, original:true
+  };
+  return {...photo,original:photo.file==='cover-tirana.jpg',holder:rec[3]};
+}
+function verifiedImageFields(photo) {
+  const record=sourceCredit(photo);
+  if (!record) return {};
+  const name=record.author;
+  return {
+    acquireLicensePage:record.source, license:record.licenseUrl, creditText:name,
+    creator:{'@type':'Person',name},
+    ...(record.original ? {copyrightNotice:'Original photograph © '+name} :
+      record.holder ? {copyrightNotice:'© '+name} : {})
+  };
+}
 const home = 'https://tourflight.fly';
 const root = '/hotels/';
 const languagePath = locale => root+'lang/'+locale+'/';
@@ -416,7 +555,7 @@ function page({title,summary,url,crumbs,content,region='',intro='',index=true,gu
     });
     graph.push(...photos.map(photo=>({
       '@type':'ImageObject',contentUrl:home+media+photo.file,caption:photo.caption,
-      creditText:photo.author,license:photo.licenseUrl
+      creditText:photo.author,license:photo.licenseUrl,...verifiedImageFields(photo)
     })));
     social = meta('og:type','article')+meta('og:title',pageTitle)+meta('og:description',description)+
       meta('og:url',home+url)+meta('og:site_name','Tourflight')+
@@ -458,12 +597,14 @@ function guideCards(guides) {
 
 function photograph(photo,labels,lazy=false,context=false) {
   if (!photo) return '';
+  const credit=sourceCredit(photo)||photo;
   return '<figure class="heritage-photo'+(photo.w<photo.h?' portrait':'')+(context?' context-photo':'')+
     '"><img src="'+escape(media+photo.file)+'" alt="'+escape(photo.alt)+
     '" width="'+escape(photo.w)+'" height="'+escape(photo.h)+'" decoding="async"'+(lazy?' loading="lazy"':'')+'>'+
     '<figcaption>'+(context?'<strong>'+escape(labels.contextPhoto)+'</strong> · ':'')+
-    escape(photo.caption)+' · '+escape(labels.credit)+' '+escape(photo.author)+' · '+
-    link(photo.source,labels.original)+' · '+link(photo.licenseUrl,photo.license)+
+    escape(photo.caption)+' · '+escape(labels.credit)+' '+escape(credit.author)+' · '+
+    link(credit.source,labels.original)+' · '+link(credit.licenseUrl,credit.license)+
+    (credit.source!==photo.source?' · '+link(photo.source,credit.cropped?'Wikimedia Commons (crop)':'Wikimedia Commons'):'')+
     (photo.commonsCopy?'':' · '+escape(labels.converted))+'</figcaption></figure>';
 }
 
@@ -763,7 +904,7 @@ function relatedGuides(featured, guide) {
     menu(related.map(other=>link(cityPath(other.region,other.code,other.city),other.heading || other.city)))+'</section>';
 }
 
-const countryArticles = require('./country-guides-dec22.json');
+const countryArticles = require('node:fs').existsSync(path.join(__dirname,'country-guides-dec22.json')) ? require('./country-guides-dec22.json') : {};
 const revisions = require('./guide-revisions.json');
 const createHash = require('node:crypto').createHash;
 let verifiedDates;
