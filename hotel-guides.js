@@ -174,7 +174,14 @@ const headline = 'Heritage hotel guides and places to stay';
 const regionByCountry = new Map(Object.entries(regions).flatMap(([region, {countries}]) =>
   countries.split(' ').map(code=>[code,region])));
 
+// Article edits apply only to matching source revisions. A later editorial change takes precedence.
+const editedArticles = new WeakSet();
+function loadArticleChanges(){
+  try {return JSON.parse(require('node:fs').readFileSync(path.join(__dirname,'tourflight-edits-v1.json'),'utf8'))}
+  catch(error){console.warn('Guide edits unavailable. Serving original articles.',error.code || error.message);return {}}
+}
 async function readGuides(groups) {
+  const changes=loadArticleChanges();
   const guides = new Map();
   for (const [region, entry] of Object.entries(regions)) {
     for (const code of entry.countries.split(' ')) {
@@ -188,6 +195,9 @@ async function readGuides(groups) {
       for (const file of files.filter(file=>file.endsWith('.json'))) {
         try {
           const guide = JSON.parse(await fs.readFile(path.join(folder,file),'utf8'));
+          const patch=changes[region+'/'+code.toLowerCase()+'/'+file];
+          const edited=Array.isArray(patch) && Array.isArray(patch[0]) && patch[0].includes(createHash('sha256').update(JSON.stringify(guide)).digest('hex'));
+          if (edited) Object.assign(guide,patch[1]);
           // Two older references pointed to a different photograph on disk.
           for(const chapter of guide.chapters || []){
             const photo=chapter.photo;
@@ -203,7 +213,9 @@ async function readGuides(groups) {
           }
           if (!group.has(guide.city)) throw new Error('Unknown city in guide '+code+'/'+file);
           if (guides.has(group.get(guide.city))) throw new Error('Duplicate guide for '+guide.city);
-          guides.set(group.get(guide.city), {...guide, code, region});
+          const item={...guide, code, region};
+          if(edited) editedArticles.add(item);
+          guides.set(group.get(guide.city),item);
         } catch (error) {
           // Do not pin transient disk failures in the process cache.
           if (error.code) throw error;
@@ -538,7 +550,7 @@ function page({title,summary,url,crumbs,content,region='',intro='',index=true,gu
     trail.map(([route,name],i)=>({'@type':'ListItem',position:i+1,name,item:home+route}))};
   const graph = [breadcrumb];
   const pageTitle = topicTitles.get(url) || compactTitle(title,guide,locale);
-  const description=topicDescriptions.get(url)||snippet(summary,guide,locale);
+  const description=topicDescriptions.get(url)||(editedArticles.has(guide) && summary.length<=160 ? summary : snippet(summary,guide,locale));
   const visibleTitle = guide ? (guide.heading || guide.city)+' — '+guide.historyTitle : title;
   const imageUrl = guide?.photo ? home+media+guide.photo.file : '';
   const meta = (property,value) => '<meta property="'+property+'" content="'+escape(value)+'">';
@@ -741,9 +753,21 @@ function tripCalendar(rows) {
     '</tbody></table><small>NASA POWER, 2001–2025. These are regional means including nights, with precipitation estimated for a whole month. Light is the approximate time the sun’s centre is above a level horizon on the 15th, excluding twilight, refraction and local hills. Check the forecast for your dates.</small></details>';
 }
 
+function outingChoices(chapter,guide) {
+  if(!chapter.budget || !guide.fieldGuide)return '';
+  const stops=guide.fieldGuide.stops;
+  const placeQuery=name=>new URL(stops.find(x=>x[0]===name)[2]).searchParams.get('query')||name;
+  const options=chapter.budget.map(([name,minutes])=>{
+    const params=new URLSearchParams({api:'1',origin:placeQuery(chapter.anchor),destination:placeQuery(name)});
+    const duration=(minutes>=60?Math.floor(minutes/60)+' hr ':'')+(minutes%60?minutes%60+' min':'');
+    return '<li style="padding:.6rem 0">'+link('https://www.google.com/maps/dir/?'+params,name)+' — '+escape(duration.trim())+'</li>';
+  });
+  return '<details class="eu-months"><summary>Compare three routes from '+escape(chapter.anchor)+'</summary>'+
+    '<small>Both visits combined. Travel and queues excluded. Links open Google Maps.</small><ul>'+options.join('')+'</ul></details>';
+}
 function tripStops(field) {
   return '<ol class="eu-stops">'+field.stops.map(([place,note,url],index)=>
-    '<li><h3>'+escape(place)+'</h3><small class="eu-estimate">'+Number(field.minutes[index])+' min'+(index===field.priority?' · First choice for a short visit':'')+'</small><p>'+escape(note)+'</p><a class="eu-map" href="'+escape(url)+'" aria-label="Find '+escape(place)+' on Google Maps">Find on Google Maps ↗</a></li>').join('')+'</ol>';
+    '<li><h3>'+escape(place)+'</h3><small class="eu-estimate">'+Number(field.minutes[index])+' min'+(index===field.priority?' · First choice for a short visit':'')+'</small>'+(note?'<p>'+escape(note)+'</p>':'')+'<a class="eu-map" href="'+escape(url)+'" aria-label="Find '+escape(place)+' on Google Maps">Find on Google Maps ↗</a></li>').join('')+'</ol>';
 }
 
 function heritage(guide, url, names, searchLink, locale='en', localized=null, metricsPath=url) {
@@ -774,7 +798,7 @@ function heritage(guide, url, names, searchLink, locale='en', localized=null, me
   const walkTitle = stockWalk ? labels.planVisit+' · '+cityLabel : guide.walk?.title || labels.see;
   const cited=new Set();
   const contextual = section=>readingLinks(guide,section,locale,localized,cited);
-  let walkText = stockWalk ? '<ul class="place-list">'+[...sources].slice(0,3).map(([href,label])=>'<li>'+link(href,label)+'</li>').join('')+'</ul>'+contextual('walk') : guide.walk ? '<p>'+escape(guide.walk.text)+contextual('walk')+'</p>' :
+  let walkText = stockWalk ? '<ul class="place-list">'+[...sources].slice(0,3).map(([href,label])=>'<li>'+link(href,label)+'</li>').join('')+'</ul>'+contextual('walk') : guide.walk && !guide.walk.text ? contextual('walk') : guide.walk ? '<p>'+escape(guide.walk.text)+contextual('walk')+'</p>' :
     (guide.places || []).map(([name,text])=>'<h3>'+escape(name)+'</h3><p>'+escape(text)+'</p>').join('');
   if(guide.walk?.text?.startsWith('Confirm access with the hotel before entering.')){
     walkText='<p>'+escape('Before entering '+cityLabel+', ask the hotel which areas are open to visitors. You can view the entrance from the public street.')+contextual('walk')+'</p>';
@@ -815,10 +839,10 @@ function heritage(guide, url, names, searchLink, locale='en', localized=null, me
   }
   const openingPhoto=storyChapters.some(ch=>ch.photo?.file && ch.photo.file===guide.photo?.file)
     ? '' : uniquePhoto(guide.photo);
-  const bodyText=new Set([guide.summary.trim().replace(/\s+/g,' ')]);
+  const bodyText=new Set([guide.summary.trim().replace(/\s+/g,' ').replace(/[.!?]+$/,'').toLowerCase()]);
   function prose(parts) {
     return parts.filter(Boolean).map(text=>{
-      const key=text.trim().replace(/\s+/g,' ');
+      const key=text.trim().replace(/\s+/g,' ').replace(/[.!?]+$/,'').toLowerCase();
       if(!key || bodyText.has(key)) return '';
       bodyText.add(key);
       return '<p>'+escape(text)+'</p>';
@@ -832,7 +856,7 @@ function heritage(guide, url, names, searchLink, locale='en', localized=null, me
     const paragraphs=[chapter.text,...(Array.isArray(chapter.more) ? chapter.more : [chapter.more])].filter(Boolean);
     return '<section class="history-feature" id="'+escape(id)+'" aria-labelledby="'+escape(id+'-title')+'">'+
       '<h2 id="'+escape(id+'-title')+'">'+escape(chapter.title)+'</h2>'+
-      prose(paragraphs)+(chapter.calendar && guide.fieldGuide?tripCalendar(guide.fieldGuide.climate):'')+uniquePhoto(chapter.photo,Boolean(chapter.photo?.context))+
+      prose(paragraphs)+outingChoices(chapter,guide)+(chapter.calendar && guide.fieldGuide?tripCalendar(guide.fieldGuide.climate):'')+uniquePhoto(chapter.photo,Boolean(chapter.photo?.context))+
       (chapter.referencePhoto?'<p class="context-link">'+link(chapter.referencePhoto.source,chapter.referencePhoto.caption)+
         ' · '+escape(labels.credit)+' '+escape(chapter.referencePhoto.author)+' · '+
         link(chapter.referencePhoto.licenseUrl,chapter.referencePhoto.license)+'</p>':'')+
@@ -912,6 +936,7 @@ function revisionDates(featured,localized) {
   if (verifiedDates) return verifiedDates;
   const dates=new Map();
   const verify=(url,guide)=>{
+    if(editedArticles.has(guide)){dates.set(url,guide.revised);return;}
     if (revisions[url] && createHash('sha256').update(JSON.stringify(guide)).digest('hex')===revisions[url])
       dates.set(url,/^\d{4}-\d{2}-\d{2}$/.test(guide.revised) ? guide.revised : '2026-12-20');
   };
