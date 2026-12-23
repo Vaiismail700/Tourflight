@@ -1,0 +1,234 @@
+{
+  "city": "Charlottetown, Prince Edward Island",
+  "heading": "Charlottetown",
+  "seoTitle": "Charlottetown Hotels and Travel Guide",
+  "summary": "Plan your stay in Charlottetown. Explore Province House Prince Edward Island, compare hotel areas and plan around local food and weather.",
+  "historyTitle": "The conference on the waterfront",
+  "focus": "The conference on the waterfront",
+  "history": [
+    "Delegates gathered in Charlottetown in 1864 to discuss political union. Trace the short distance from the harbour to Province House to put their arrival in context."
+  ],
+  "photo": {
+    "author": "Quintin Soloviev",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Charlottetown%2C_PEI_skyline.jpg",
+    "w": 960,
+    "h": 576,
+    "commonsCopy": true,
+    "file": "tf-charlottetown-ca-1.jpg",
+    "caption": "Harbour skyline · Charlottetown",
+    "alt": "Harbour skyline, Charlottetown"
+  },
+  "walk": {
+    "title": "Four places to explore in Charlottetown",
+    "text": "The first stop I would protect in a short Charlottetown itinerary is Province House Prince Edward Island. Allow 1 hour and 50 minutes for the first two visits and 1 hour and 50 minutes for the other two. These are suggested amounts of time at the places themselves. Add journeys, ticket queues, meals and a margin for the return. Treat this as a shortlist for several outings. The list order is for comparing places, and some excursions need a day of their own."
+  },
+  "stay": {
+    "title": "Where to stay in Charlottetown",
+    "text": "The choice between Victoria Row and the harbour depends on which journey you will make most often. For evenings near Peakes Quay, trace the way back after dinner. A waterfront view from an upper floor tells you very little about access at street level. For this itinerary I would give extra weight to bedroom windows away from deliveries and evening music. Compare the round trip from each room to Province House Prince Edward Island and repeat the exercise for Victoria Row Charlottetown. If one address saves twenty minutes on a journey you make twice a day, three nights there could free up two hours. That is enough to change what you can see on a short break."
+  },
+  "fieldGuide": {
+    "stops": [
+      [
+        "Province House Prince Edward Island",
+        "Inspect the shape of the roof and entrances.",
+        "https://www.google.com/maps/search/?api=1&query=Province%20House%20Prince%20Edward%20Island%2C%20Charlottetown%2C%20Canada"
+      ],
+      [
+        "Peakes Quay",
+        "Follow the public waterside path.",
+        "https://www.google.com/maps/search/?api=1&query=Peakes%20Quay%2C%20Charlottetown%2C%20Canada"
+      ],
+      [
+        "St Dunstan's Basilica",
+        "Compare the outer stonework with the interior.",
+        "https://www.google.com/maps/search/?api=1&query=St%20Dunstan%27s%20Basilica%2C%20Charlottetown%2C%20Canada"
+      ],
+      [
+        "Victoria Row Charlottetown",
+        "Compare the main street with a smaller side lane.",
+        "https://www.google.com/maps/search/?api=1&query=Victoria%20Row%20Charlottetown%2C%20Charlottetown%2C%20Canada"
+      ]
+    ],
+    "priority": 0,
+    "minutes": [
+      60,
+      50,
+      45,
+      65
+    ],
+    "climate": [
+      [
+        "January",
+        -5.5,
+        74,
+        8.8
+      ],
+      [
+        "February",
+        -6.0,
+        75,
+        10.1
+      ],
+      [
+        "March",
+        -2.6,
+        70,
+        11.6
+      ],
+      [
+        "April",
+        2.7,
+        79,
+        13.3
+      ],
+      [
+        "May",
+        8.1,
+        77,
+        14.8
+      ],
+      [
+        "June",
+        13.7,
+        95,
+        15.6
+      ],
+      [
+        "July",
+        18.9,
+        76,
+        15.2
+      ],
+      [
+        "August",
+        19.4,
+        88,
+        14.0
+      ],
+      [
+        "September",
+        16.0,
+        94,
+        12.3
+      ],
+      [
+        "October",
+        10.5,
+        112,
+        10.6
+      ],
+      [
+        "November",
+        4.0,
+        105,
+        9.2
+      ],
+      [
+        "December",
+        -1.6,
+        105,
+        8.4
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "title": "What to see at Province House Prince Edward Island and Peakes Quay",
+      "text": "At Province House Prince Edward Island, give yourself about 1 hour. Try to see the work from a distance and at ground level. Moving from the full outline to a material you can identify gives the visit a natural order, especially when interior access is restricted.",
+      "more": [
+        "At Peakes Quay, give yourself about 50 minutes. Look for the working edge among the places set aside for leisure. A landing, a retaining wall or a gap in the buildings often explains why the street behind you runs at an unexpected angle.",
+        "Save Province House Prince Edward Island and Peakes Quay separately before leaving the hotel. Check the transfer at the hour you intend to travel and leave the second stop flexible until you know the return options."
+      ],
+      "photo": {
+        "author": "Quintin Soloviev",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Government_House_of_Prince_Edward_Island_%28Fanningbank%29.jpg",
+        "w": 960,
+        "h": 669,
+        "commonsCopy": true,
+        "file": "tf-charlottetown-ca-2.jpg",
+        "caption": "Government House · Charlottetown",
+        "alt": "Government House, Charlottetown"
+      }
+    },
+    {
+      "title": "What to see at St Dunstan's Basilica and Victoria Row Charlottetown",
+      "text": "A first look at St Dunstan's Basilica might take 45 minutes. Start outside with the part of the building that faces the town. Move a little sideways to find the roofline behind the façade. The two can belong to very different stages in the building’s life.",
+      "more": [
+        "Give Victoria Row Charlottetown a block of about 1 hour and 5 minutes. Read the street from the upper storeys down. A modern sign often conceals an older doorway, and the spacing of windows gives away the original width of properties that now share a ground floor.",
+        "Use the visitor entrance at St Dunstan's Basilica and the access point for Victoria Row Charlottetown as your two map pins. The link between them is the first part of this plan to check locally."
+      ]
+    },
+    {
+      "title": "A taste of Charlottetown",
+      "text": "In Charlottetown, look for a lobster roll. Ask how much dressing accompanies the chilled meat.",
+      "more": []
+    },
+    {
+      "title": "Choosing a month for Charlottetown",
+      "text": "Packing for Charlottetown in February and August calls for two different plans. The regional average changes from -6.0°C to 19.4°C, a swing of 25.4 degrees. Leave room for a much colder start or a hotter afternoon than those figures suggest.",
+      "more": [
+        "Near Charlottetown, the wettest monthly estimate is 112 mm in October, compared with about 70 mm in March. A monthly total cannot tell you whether the rain falls in brief downpours or across several days. Midway through December there are roughly 8.4 hours of daylight here. Around the middle of June you gain about 7.2 hours.",
+        "Keep Peakes Quay for a clear interval. Before leaving Victoria Row, check conditions for the return journey as well as the outward leg. For a walking holiday my first dates to compare would be July and August. That comparison favours averages near 20°C, lower precipitation and at least eleven hours of light. It leaves out festivals, room prices and school breaks.",
+        "For a longer stay in Charlottetown, the driest calendar quarter in this comparison is January through March. It averages about -4.7°C with 219 mm of precipitation across those three months. In October through December the corresponding figures are 4.3°C and 322 mm. The difference works out to about 34 mm per month.",
+        "If you hope to see Peakes Quay in daylight, compare June and October in Charlottetown. The monthly means are fairly close at 13.7°C and 10.5°C respectively. The difference in available light is about 300 minutes per day around midmonth. Check the actual sunset for your date before putting a long outdoor section at the end of the afternoon."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Charlottetown via YYG",
+      "text": "If you are flying to Charlottetown, look up Charlottetown Airport under the code YYG. Use the code when comparing departures and write the terminal and local arrival date beside the flight number. A journey over midnight can change which night to reserve.",
+      "more": [
+        "Allow for the final transfer towards the harbour from the airport north of town.",
+        "For a group arriving in Charlottetown, compare the total cost of getting to the harbour. Include each person’s ticket, the final local ride and any baggage charge. For the trip home, check the first departure in the opposite direction before relying on the same service."
+      ]
+    },
+    {
+      "title": "A short visit built around Province House Prince Edward Island",
+      "text": "For a window of 3 hours, the suggested 60 minutes at Province House Prince Edward Island leave 120 minutes for the round trip and any wait. Split that time between the outward and return journeys before considering another visit. Check the real route from Victoria Row. If the transfer alone consumes most of the balance, reserve a longer outing.",
+      "more": [
+        "For two days in Charlottetown, try this time budget. Give Victoria Row Charlottetown its own morning and keep St Dunstan's Basilica optional later that day. On a six-hour sightseeing day you would have 4 hours and 10 minutes left for lunch, queues and all journeys. Pairing Province House Prince Edward Island with Peakes Quay on the other day leaves 4 hours and 10 minutes for the same extras. Test the longer journeys from Victoria Row before booking either pair. If one outing fills a day, drop the optional stop.",
+        "For a second outing, compare the time needed at St Dunstan's Basilica and Victoria Row Charlottetown. The two stops together account for about 1 hr 50 min before travel. Put the one with the least flexible access on the calendar first and keep the other as a separate option if the connection is awkward."
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Charlottetown · Geography and history",
+      "https://en.wikipedia.org/wiki/Charlottetown,_Prince_Edward_Island"
+    ],
+    [
+      "Charlottetown · Wikivoyage travel notes",
+      "https://en.wikivoyage.org/wiki/Charlottetown"
+    ],
+    [
+      "NASA POWER · Regional climate data",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-63.127&latitude=46.235&format=JSON"
+    ],
+    [
+      "Charlottetown Airport (YYG) · Airport profile",
+      "https://ourairports.com/airports/CYYG/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-3",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-63.127&latitude=46.235&format=JSON",
+      "label": "Check the climate data"
+    },
+    {
+      "section": "chapter-4",
+      "url": "https://ourairports.com/airports/CYYG/",
+      "label": "Charlottetown Airport (YYG)"
+    },
+    {
+      "section": "stay",
+      "label": "Moncton · When the tide travels upriver",
+      "url": "/hotels/north-america/ca/Moncton%2C%20New%20Brunswick.html"
+    }
+  ],
+  "revised": "2026-12-21"
+}

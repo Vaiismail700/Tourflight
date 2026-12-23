@@ -1,0 +1,270 @@
+{
+  "city": "Hiroshima",
+  "heading": "Hiroshima",
+  "seoTitle": "Hiroshima Travel Guide: Hiroshima Peace Memorial Museum",
+  "summary": "Plan a trip to Hiroshima with tips on Hiroshima Peace Memorial Museum, where to stay near Hondori, local food, four mapped stops and monthly weather.",
+  "historyTitle": "A city rebuilt around remembrance",
+  "focus": "A city rebuilt around remembrance",
+  "history": [
+    "The atomic bombing of 6 August 1945 destroyed much of the centre. The park preserves a line of sight between memorials and the surviving dome across the river."
+  ],
+  "photo": {
+    "author": "DXR",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Atomic_Bomb_Dome_and_Motoyaso_River%2C_Hiroshima%2C_Northwest_view_20190417_1.jpg",
+    "w": 960,
+    "h": 617,
+    "commonsCopy": true,
+    "file": "tf-hiroshima-jp-1.jpg",
+    "caption": "Atomic Bomb Dome · Hiroshima",
+    "alt": "Atomic Bomb Dome, Hiroshima"
+  },
+  "walk": {
+    "title": "Four places to explore in Hiroshima",
+    "text": "With limited time in Hiroshima, put Hiroshima Peace Memorial Museum first. Allow 2 hours and 35 minutes for the first two visits and 3 hours and 20 minutes for the other two. These are suggested amounts of time at the places themselves. Add journeys, ticket queues, meals and a margin for the return. Treat this as a shortlist for several outings. The list order is for comparing places, and some excursions need a day of their own."
+  },
+  "stay": {
+    "title": "Where to stay in Hiroshima",
+    "text": "The choice between Hondori and the station depends on which journey you will make most often. For Miyajima, find the actual departure or pickup point before paying a premium for a central room. A hotel near that connection can save a second taxi on an early start. For this itinerary I would give extra weight to a quiet room and a flexible evening. Before paying more to stay near Hiroshima Peace Memorial Museum, calculate how many times you expect to go there. For a single outing the premium on every night may exceed the return fare. A saving on the trip back after dinner, repeated throughout the stay, can be worth considerably more."
+  },
+  "fieldGuide": {
+    "stops": [
+      [
+        "Hiroshima Peace Memorial Museum",
+        "Leave time to read a first-person account.",
+        "https://www.google.com/maps/search/?api=1&query=Hiroshima%20Peace%20Memorial%20Museum%2C%20Hiroshima%2C%20Japan"
+      ],
+      [
+        "Hiroshima Peace Memorial Park",
+        "Identify a shaded route and a meeting place.",
+        "https://www.google.com/maps/search/?api=1&query=Hiroshima%20Peace%20Memorial%20Park%2C%20Hiroshima%2C%20Japan"
+      ],
+      [
+        "Atomic Bomb Dome",
+        "Find a detail that reveals the original use.",
+        "https://www.google.com/maps/search/?api=1&query=Atomic%20Bomb%20Dome%2C%20Hiroshima%2C%20Japan"
+      ],
+      [
+        "Miyajima",
+        "Set aside a separate outing and check the return.",
+        "https://www.google.com/maps/search/?api=1&query=Miyajima%2C%20Hiroshima%2C%20Japan"
+      ]
+    ],
+    "priority": 0,
+    "minutes": [
+      100,
+      55,
+      40,
+      160
+    ],
+    "climate": [
+      [
+        "January",
+        1.8,
+        63,
+        9.9
+      ],
+      [
+        "February",
+        3.0,
+        74,
+        10.8
+      ],
+      [
+        "March",
+        6.2,
+        109,
+        11.7
+      ],
+      [
+        "April",
+        11.4,
+        125,
+        12.9
+      ],
+      [
+        "May",
+        16.5,
+        146,
+        13.8
+      ],
+      [
+        "June",
+        20.7,
+        211,
+        14.3
+      ],
+      [
+        "July",
+        24.5,
+        260,
+        14.1
+      ],
+      [
+        "August",
+        25.4,
+        122,
+        13.3
+      ],
+      [
+        "September",
+        21.5,
+        170,
+        12.2
+      ],
+      [
+        "October",
+        15.5,
+        113,
+        11.1
+      ],
+      [
+        "November",
+        9.6,
+        79,
+        10.2
+      ],
+      [
+        "December",
+        4.0,
+        84,
+        9.7
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "title": "Two visits to compare · Hiroshima Peace Memorial Museum and Hiroshima Peace Memorial Park",
+      "text": "A first look at Hiroshima Peace Memorial Museum might take 1 hour and 40 minutes. Ask whose words are preserved in the display and whose experiences are harder to recover. Leave the period immediately afterwards unscheduled. A walk or time alone may be more welcome than the next timed admission.",
+      "more": [
+        "Give Hiroshima Peace Memorial Park a block of about 55 minutes. Choose a path with a clear turnaround and room to sit down. For a party moving at different speeds, a short loop that finishes at a recognisable entrance can be more useful than a crossing to the far side.",
+        "The map puts Hiroshima Peace Memorial Museum and Hiroshima Peace Memorial Park about 125 metres apart in a straight line. Treat this as a pairing to investigate on foot. Look for the public exit from the first stop and the actual way in at the second before counting on a quick connection."
+      ],
+      "photo": {
+        "author": "そらみみ",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Takueichi_Pond_and_Kokokyo_Bridge_in_Shukkei_Garden_1.jpg",
+        "w": 960,
+        "h": 720,
+        "commonsCopy": true,
+        "file": "tf-hiroshima-jp-2.jpg",
+        "caption": "Garden pond · Hiroshima",
+        "alt": "Garden pond, Hiroshima"
+      }
+    },
+    {
+      "title": "Atomic Bomb Dome and Miyajima",
+      "text": "Give Atomic Bomb Dome a block of about 40 minutes. Compare the face normally shown in photographs with a second public view from one side. Look for changes in material and height, then decide which part seems to have been designed to catch the eye first.",
+      "more": [
+        "A first look at Miyajima might take 2 hours and 40 minutes. For a longer stay, compare visiting twice with spending a night here. The early morning before other arrivals can feel quite different, and an overnight bag is often easier to manage than the whole party’s luggage.",
+        "Allow for a gap of at least roughly 19 km between the mapped points for Atomic Bomb Dome and Miyajima. They work better as separate outings from a base than as two ends of a casual stroll. Check the actual road or water connection before promising both in one afternoon."
+      ]
+    },
+    {
+      "title": "A local food stop in Hiroshima",
+      "text": "Try Hiroshima okonomiyaki during your stay in Hiroshima. Watch the cook build layers of cabbage and noodles on the griddle.",
+      "more": []
+    },
+    {
+      "title": "Choosing a month for Hiroshima",
+      "text": "Packing for Hiroshima in January and August calls for two different plans. The regional average changes from 1.8°C to 25.4°C, a swing of 23.6 degrees. Leave room for a much colder start or a hotter afternoon than those figures suggest.",
+      "more": [
+        "Near Hiroshima, the regional climate model gives January about 63 mm of precipitation and July about 260 mm. Those amounts include the water equivalent of any snow. They do not measure the number of rainy days. The June daylight window is about 14.3 hours. By comparison the midpoint of December offers roughly 9.7.",
+        "Keep Hiroshima Peace Memorial Park for a clear interval. Before leaving Hondori, check conditions for the return journey as well as the outward leg. For visitors who prefer mild days and less rain, September and October are the two months I would price first. That comparison favours averages near 20°C, lower precipitation and at least eleven hours of light. It leaves out festivals, room prices and school breaks.",
+        "For a longer stay in Hiroshima, the driest calendar quarter in this comparison is January through March. It averages about 3.7°C with 246 mm of precipitation across those three months. In July through September the corresponding figures are 23.8°C and 552 mm. That is roughly 2.2 times as much precipitation, a reason to keep some dates flexible.",
+        "If your dates in Hiroshima can move by a month, compare August with July for a visit to Hiroshima Peace Memorial Park. The respective means of 25.4°C and 24.5°C look similar on a packing list. Yet the regional precipitation estimate climbs from 122 to 260 mm, a difference of 138 mm. I would check the August dates first for an outdoor itinerary, then confirm local opening dates."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Arrival planning for Hiroshima · HIJ",
+      "text": "One gateway to consider for Hiroshima is Hiroshima Airport (HIJ). On a map the airport and Hiroshima Peace Memorial Museum are roughly 43 km apart in a direct line. Roads, rail connections and water crossings can add considerably to that figure.",
+      "more": [
+        "The airport is well east of Hiroshima so compare buses to the station and the bus centre.",
+        "If you plan to visit Hiroshima Peace Memorial Museum on arrival in Hiroshima, check whether your hotel can take your bags early. Allow time to go back for them before moving on. A sightseeing stop with full luggage can be difficult when a venue limits bag sizes."
+      ]
+    },
+    {
+      "title": "A shorter plan around Hiroshima Peace Memorial Park",
+      "text": "If you would prefer to organise Hiroshima by proximity, try pairing Hiroshima Peace Memorial Park with Atomic Bomb Dome. The two map points are about 337 metres apart in a straight line. Together they call for roughly 1 hr 35 min on site at the suggested pace. Look up the public route before treating this as a walk, particularly where hills or private grounds intervene.",
+      "more": [
+        "Give Miyajima a day of its own when planning from Hondori. The 160 minutes in the guide cover a first look once there. Check the full outing length with a local operator before putting anything else on that date. For a second day, Atomic Bomb Dome and Hiroshima Peace Memorial Park together take about 1 hour and 35 minutes on site. Keep Hiroshima Peace Memorial Museum for a longer stay if the connections leave little time to explore.",
+        "With only a morning available, find out when you can enter Atomic Bomb Dome and work backwards. Keep at least 55 minutes for Hiroshima Peace Memorial Park plus the actual connection. If that pushes the start too early, reverse the order or choose one place. An extra hour to explore the surrounding streets can be more enjoyable than standing in a second queue."
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Hiroshima · Geography and history",
+      "https://en.wikipedia.org/wiki/Hiroshima"
+    ],
+    [
+      "Hiroshima · Wikivoyage travel notes",
+      "https://en.wikivoyage.org/wiki/Hiroshima"
+    ],
+    [
+      "Hiroshima Peace Memorial Museum · Visitor information",
+      "https://hpmmuseum.jp/?lang=eng"
+    ],
+    [
+      "Hiroshima Peace Memorial Park · Background",
+      "https://en.wikipedia.org/wiki/Hiroshima_Peace_Memorial_Park"
+    ],
+    [
+      "Atomic Bomb Dome · Visitor information",
+      "https://hpmmuseum.jp/?lang=eng"
+    ],
+    [
+      "Miyajima · Background",
+      "https://en.wikipedia.org/wiki/Miyajima"
+    ],
+    [
+      "NASA POWER · Regional climate data",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=132.452&latitude=34.391&format=JSON"
+    ],
+    [
+      "Hiroshima Airport (HIJ) · Airport profile",
+      "https://ourairports.com/airports/RJOA/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "url": "https://hpmmuseum.jp/?lang=eng",
+      "label": "Hiroshima Peace Memorial Museum · Visitor information"
+    },
+    {
+      "section": "chapter-0",
+      "url": "https://en.wikipedia.org/wiki/Hiroshima_Peace_Memorial_Park",
+      "label": "Hiroshima Peace Memorial Park · Background"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://hpmmuseum.jp/?lang=eng",
+      "label": "Atomic Bomb Dome · Visitor information"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://en.wikipedia.org/wiki/Miyajima",
+      "label": "Miyajima · Background"
+    },
+    {
+      "section": "chapter-3",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=132.452&latitude=34.391&format=JSON",
+      "label": "Check the climate data"
+    },
+    {
+      "section": "chapter-4",
+      "url": "https://ourairports.com/airports/RJOA/",
+      "label": "Hiroshima Airport (HIJ)"
+    },
+    {
+      "section": "stay",
+      "label": "Beppu · Steam above the rooftops",
+      "url": "/hotels/asia/jp/Beppu.html"
+    }
+  ],
+  "revised": "2026-12-21"
+}

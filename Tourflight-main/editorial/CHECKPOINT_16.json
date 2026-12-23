@@ -1,0 +1,17 @@
+{
+  "base": "Tourflight_Checkpoint_15.zip",
+  "total_city_guides": 200,
+  "new_city_guides": 2,
+  "new_features": 4,
+  "city_guides_completed_since_checkpoint_07": 20,
+  "city_guides_remaining": 980,
+  "verified_routes": [
+    "/hotels/europe/cz/Lednice%20na%20Morave.html",
+    "/hotels/europe/cz/Litomysl.html",
+    "/hotels/history/lednice-and-valtice-estate/",
+    "/hotels/history/lednice-chateau-and-grounds/",
+    "/hotels/history/litomysl-courtyard-arcades/",
+    "/hotels/history/litomysl-residence-precinct/"
+  ],
+  "legacy_rights_review": "Pending"
+}

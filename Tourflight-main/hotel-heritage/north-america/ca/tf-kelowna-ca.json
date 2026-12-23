@@ -1,0 +1,238 @@
+{
+  "city": "Kelowna, British Columbia",
+  "heading": "Kelowna",
+  "seoTitle": "Kelowna Hotels and Travel Guide: Waterfront Park",
+  "summary": "Plan a trip to Kelowna with tips on Waterfront Park, where to stay near the cultural district, local food, four mapped stops and monthly weather.",
+  "historyTitle": "Packing houses beside a lake",
+  "focus": "Packing houses beside a lake",
+  "history": [
+    "Orchards spread along irrigated benches above Okanagan Lake. Fruit packing and transport left a district of warehouses that now house galleries and performance venues. The surrounding hills remain vulnerable to seasonal fires."
+  ],
+  "photo": {
+    "author": "Gladgan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kelowna_city_view_from_Knox_Mountain.jpg",
+    "w": 960,
+    "h": 720,
+    "commonsCopy": true,
+    "file": "tf-kelowna-ca-1.jpg",
+    "caption": "View from Knox Mountain · Kelowna",
+    "alt": "View from Knox Mountain, Kelowna"
+  },
+  "walk": {
+    "title": "Four places to explore in Kelowna",
+    "text": "Begin with Waterfront Park if you have only part of a day in Kelowna. Allow 2 hours and 10 minutes for the first two visits and 4 hours and 40 minutes for the other two. These are suggested amounts of time at the places themselves. Add journeys, ticket queues, meals and a margin for the return. Treat this as a shortlist for several outings. The list order is for comparing places, and some excursions need a day of their own."
+  },
+  "stay": {
+    "title": "Where to stay in Kelowna",
+    "text": "The choice between the cultural district and Pandosy depends on which journey you will make most often. Pandosy favours southern beaches. Check regional road and trail conditions before a mountain drive. For this itinerary I would give extra weight to secure luggage storage and a convenient pickup point. Before paying more to stay near Waterfront Park, calculate how many times you expect to go there. For a single outing the premium on every night may exceed the return fare. A saving on the trip back after dinner, repeated throughout the stay, can be worth considerably more."
+  },
+  "fieldGuide": {
+    "stops": [
+      [
+        "Waterfront Park",
+        "Walk the lagoon boardwalk.",
+        "https://www.google.com/maps/search/?api=1&query=Waterfront%20Park%2C%20Kelowna%2C%20Canada"
+      ],
+      [
+        "Okanagan Heritage Museum",
+        "Look for syilx perspectives.",
+        "https://www.google.com/maps/search/?api=1&query=Okanagan%20Heritage%20Museum%2C%20Kelowna%2C%20Canada"
+      ],
+      [
+        "Myra Canyon",
+        "Check access to railway trestles.",
+        "https://www.google.com/maps/search/?api=1&query=Myra%20Canyon%2C%20Kelowna%2C%20Canada"
+      ],
+      [
+        "Knox Mountain Park",
+        "Confirm heat restrictions.",
+        "https://www.google.com/maps/search/?api=1&query=Knox%20Mountain%20Park%2C%20Kelowna%2C%20Canada"
+      ]
+    ],
+    "priority": 0,
+    "minutes": [
+      50,
+      80,
+      160,
+      120
+    ],
+    "climate": [
+      [
+        "January",
+        -6.9,
+        37,
+        8.3
+      ],
+      [
+        "February",
+        -5.3,
+        27,
+        9.8
+      ],
+      [
+        "March",
+        -0.9,
+        36,
+        11.6
+      ],
+      [
+        "April",
+        3.8,
+        34,
+        13.5
+      ],
+      [
+        "May",
+        9.8,
+        48,
+        15.2
+      ],
+      [
+        "June",
+        13.5,
+        60,
+        16.1
+      ],
+      [
+        "July",
+        17.8,
+        29,
+        15.7
+      ],
+      [
+        "August",
+        17.3,
+        22,
+        14.3
+      ],
+      [
+        "September",
+        11.8,
+        33,
+        12.4
+      ],
+      [
+        "October",
+        4.5,
+        41,
+        10.5
+      ],
+      [
+        "November",
+        -2.1,
+        43,
+        8.8
+      ],
+      [
+        "December",
+        -7.2,
+        42,
+        7.9
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "title": "Waterfront Park and Okanagan Heritage Museum",
+      "text": "At Waterfront Park, give yourself about 50 minutes. Walk out in one direction while there is still plenty of shade. Returning on the same path offers a second view of the skyline and a surprisingly different impression of how the neighbourhood reaches the shore.",
+      "more": [
+        "A first look at Okanagan Heritage Museum might take 1 hour and 20 minutes. Ask which part of the permanent display has the strongest local connection. Temporary exhibitions sometimes occupy a separate room or use another ticket. Establish which one you want before joining a second queue.",
+        "Save Waterfront Park and Okanagan Heritage Museum separately before leaving the hotel. Check the transfer at the hour you intend to travel and leave the second stop flexible until you know the return options."
+      ],
+      "photo": {
+        "author": "Darren Kirby",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:William_R._Bennett_Bridge.jpg",
+        "w": 960,
+        "h": 638,
+        "commonsCopy": true,
+        "file": "tf-kelowna-ca-2.jpg",
+        "caption": "William R. Bennett Bridge · Kelowna",
+        "alt": "William R. Bennett Bridge, Kelowna"
+      }
+    },
+    {
+      "title": "What to see at Myra Canyon and Knox Mountain Park",
+      "text": "Set aside 2 hours and 40 minutes for a first look at Myra Canyon. Treat this as a destination in its own right. Start by locating the return pickup and work back from the last departure you would be comfortable taking. Keep a second departure in reserve where the timetable permits.",
+      "more": [
+        "At Knox Mountain Park, give yourself about 2 hours. Allow enough quiet time to observe a single habitat. A change of vegetation or a shadow beside the water may explain where animals find food and shelter. Use binoculars rather than moving closer for a photograph.",
+        "Save Myra Canyon and Knox Mountain Park separately before leaving the hotel. Check the transfer at the hour you intend to travel and leave the second stop flexible until you know the return options."
+      ]
+    },
+    {
+      "title": "A local food stop in Kelowna",
+      "text": "In Kelowna, look for an Okanagan cherry pastry. Ask which variety is in season.",
+      "more": []
+    },
+    {
+      "title": "When to visit Kelowna",
+      "text": "Packing for Kelowna in December and July calls for two different plans. The regional average changes from -7.2°C to 17.8°C, a swing of 25.0 degrees. Leave room for a much colder start or a hotter afternoon than those figures suggest.",
+      "more": [
+        "Near Kelowna, the wettest monthly estimate is 60 mm in June, compared with about 22 mm in August. A monthly total cannot tell you whether the rain falls in brief downpours or across several days. Midway through December there are roughly 7.9 hours of daylight here. Around the middle of June you gain about 8.2 hours.",
+        "Keep Waterfront Park for a clear interval and have Okanagan Heritage Museum in mind for a change of weather, subject to admission and any outdoor sections of the visit. For a walking holiday my first dates to compare would be July and August. That comparison favours averages near 20°C, lower precipitation and at least eleven hours of light. It leaves out festivals, room prices and school breaks.",
+        "For a longer stay in Kelowna, the driest calendar quarter in this comparison is July through September. It averages about 15.6°C with 84 mm of precipitation across those three months. In April through June the corresponding figures are 9.0°C and 142 mm. The difference works out to about 19 mm per month.",
+        "If you hope to see Waterfront Park in daylight, compare June and September in Kelowna. The monthly means are fairly close at 13.5°C and 11.8°C respectively. The difference in available light is about 222 minutes per day around midmonth. Check the actual sunset for your date before putting a long outdoor section at the end of the afternoon."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Arrival planning for Kelowna · YLW",
+      "text": "One gateway to consider for Kelowna is Kelowna International Airport (YLW). To put the scale in perspective, Knox Mountain Park is about 9.0 km from the airport as the crow flies. That measurement describes geography only. For a realistic door-to-door time, route the trip to your accommodation at the hour you land.",
+      "more": [
+        "Kelowna airport lies north of the centre near the university. Check which side of Okanagan Lake your accommodation is on before arranging pickup.",
+        "With a late arrival, send the hotel your local landing time and the flight code. Check how to enter after the main desk closes. In Kelowna, as elsewhere, a room needed immediately after a very early landing may require an arrangement for the previous night."
+      ]
+    },
+    {
+      "title": "A short visit built around Waterfront Park",
+      "text": "For a window of 3 hours, the suggested 50 minutes at Waterfront Park leave 130 minutes for the round trip and any wait. Split that time between the outward and return journeys before considering another visit. Check the real route from the cultural district. If the transfer alone consumes most of the balance, reserve a longer outing.",
+      "more": [
+        "Give Myra Canyon a day of its own when planning from the cultural district. The 160 minutes in the guide cover a first look once there. Check the full outing length with a local operator before putting anything else on that date. For a second day, Waterfront Park and Okanagan Heritage Museum together take about 2 hours and 10 minutes on site. Keep Knox Mountain Park for a longer stay if the connections leave little time to explore.",
+        "For a second outing, compare the time needed at Myra Canyon and Knox Mountain Park. The two stops together account for about 4 hr 40 min before travel. Put the one with the least flexible access on the calendar first and keep the other as a separate option if the connection is awkward."
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Kelowna · Geography and history",
+      "https://en.wikipedia.org/wiki/Kelowna"
+    ],
+    [
+      "Kelowna · Wikivoyage travel notes",
+      "https://en.wikivoyage.org/wiki/Kelowna"
+    ],
+    [
+      "Knox Mountain Park · Visitor information",
+      "https://knoxmountainpark.ca/"
+    ],
+    [
+      "NASA POWER · Regional climate data",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-119.496&latitude=49.888&format=JSON"
+    ],
+    [
+      "Kelowna International Airport (YLW) · Airport profile",
+      "https://ourairports.com/airports/CYLW/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-1",
+      "url": "https://knoxmountainpark.ca/",
+      "label": "Knox Mountain Park · Visitor information"
+    },
+    {
+      "section": "chapter-3",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-119.496&latitude=49.888&format=JSON",
+      "label": "Check the climate data"
+    },
+    {
+      "section": "chapter-4",
+      "url": "https://ourairports.com/airports/CYLW/",
+      "label": "Kelowna International Airport (YLW)"
+    }
+  ],
+  "revised": "2026-12-21"
+}

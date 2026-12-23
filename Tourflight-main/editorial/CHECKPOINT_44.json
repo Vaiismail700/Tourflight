@@ -1,0 +1,21 @@
+{
+  "base": "Tourflight_Checkpoint_43.zip",
+  "new_destination_guides": 10,
+  "revised_existing_guides": 0,
+  "validated_local_routes": [
+    "/hotels/europe/de/Bielefeld.html",
+    "/hotels/europe/de/Bochum.html",
+    "/hotels/europe/de/Bottrop.html",
+    "/hotels/europe/de/Duisburg.html",
+    "/hotels/europe/de/G%C3%B6ttingen.html",
+    "/hotels/europe/de/Karlsruhe.html",
+    "/hotels/europe/de/Koblenz.html",
+    "/hotels/europe/de/Paderborn.html",
+    "/hotels/europe/de/Pforzheim.html",
+    "/hotels/europe/de/Rostock.html"
+  ],
+  "live_deployment": false,
+  "notes": [
+    "Catalogue fixture used for local validation."
+  ]
+}

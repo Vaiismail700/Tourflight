@@ -1,0 +1,28 @@
+{
+  "base": "Tourflight_Checkpoint_46.zip",
+  "expanded_guides": 10,
+  "chapter_word_counts": {
+    "Aalen": 330,
+    "Hanau": 306,
+    "Krefeld": 308,
+    "Mannheim": 301,
+    "Marburg": 297,
+    "Neuss": 290,
+    "Offenbach": 291,
+    "Wetzlar": 295,
+    "Heilbronn": 287,
+    "Reutlingen": 301
+  },
+  "verified_local_pages": [
+    "/hotels/europe/de/Aalen.html",
+    "/hotels/europe/de/Hanau.html",
+    "/hotels/europe/de/Heilbronn.html",
+    "/hotels/europe/de/Krefeld.html",
+    "/hotels/europe/de/Mannheim.html",
+    "/hotels/europe/de/Marburg.html",
+    "/hotels/europe/de/Neuss.html",
+    "/hotels/europe/de/Offenbach.html",
+    "/hotels/europe/de/Reutlingen.html",
+    "/hotels/europe/de/Wetzlar.html"
+  ]
+}

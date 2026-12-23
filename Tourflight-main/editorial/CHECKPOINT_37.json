@@ -1,0 +1,21 @@
+{
+  "base": "Tourflight_Checkpoint_36.zip",
+  "total_city_guides": 254,
+  "new_city_guides": 3,
+  "new_features": 7,
+  "city_guides_completed_since_checkpoint_07": 74,
+  "city_guides_remaining": 926,
+  "verified_routes": [
+    "/hotels/europe/hr/Krk.html",
+    "/hotels/europe/hr/Osijek.html",
+    "/hotels/europe/hr/Vara%C5%BEdin.html",
+    "/hotels/history/krk-kamplin-abbey-columns/",
+    "/hotels/history/krk-kamplin-castle-and-cathedral/",
+    "/hotels/history/krk-kamplin-changing-uses/",
+    "/hotels/history/osijek-trinity-monument-1728/",
+    "/hotels/history/osijek-tvrda-square-view/",
+    "/hotels/history/varazdin-museum-1925/",
+    "/hotels/history/varazdin-museum-buildings/"
+  ],
+  "legacy_rights_review": "Pending"
+}

@@ -1,0 +1,31 @@
+{
+  "base": "Tourflight_Checkpoint_08.zip",
+  "total_city_guides": 185,
+  "new_city_guides": 3,
+  "new_features": 6,
+  "city_guides_completed_since_checkpoint_07": 5,
+  "city_guides_remaining": 995,
+  "verified_routes": [
+    "/hotels/europe/de/H%C3%B6xter.html",
+    "/hotels/europe/de/Maulbronn.html",
+    "/hotels/europe/de/W%C3%BCrzburg.html",
+    "/hotels/history/hoxter-civitas-corvey/",
+    "/hotels/history/hoxter-corvey-westwork/",
+    "/hotels/history/maulbronn-cloister/",
+    "/hotels/history/maulbronn-water-landscape/",
+    "/hotels/history/wurzburg-residence-fire/",
+    "/hotels/history/wurzburg-staircase/"
+  ],
+  "matching_eight_word_sequences": {
+    "/hotels/europe/de/W%C3%BCrzburg.html": 0,
+    "/hotels/history/wurzburg-staircase/": 0,
+    "/hotels/history/wurzburg-residence-fire/": 0,
+    "/hotels/europe/de/Maulbronn.html": 0,
+    "/hotels/history/maulbronn-cloister/": 0,
+    "/hotels/history/maulbronn-water-landscape/": 0,
+    "/hotels/europe/de/H%C3%B6xter.html": 0,
+    "/hotels/history/hoxter-corvey-westwork/": 0,
+    "/hotels/history/hoxter-civitas-corvey/": 0
+  },
+  "legacy_rights_review": "Pending"
+}

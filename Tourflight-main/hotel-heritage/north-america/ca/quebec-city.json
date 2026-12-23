@@ -1,0 +1,189 @@
+{
+  "city": "Quebec, Quebec",
+  "heading": "Québec City",
+  "summary": "Discover Old Québec's upper and lower towns, fortifications and river setting, with route ideas for steep streets and seasonal visits.",
+  "historyTitle": "A fortified upper city over a working harbour",
+  "history": [
+    "Old Québec tells two histories at different heights. The Upper Town looks over the river from Cap Diamant, protected by ramparts and defensive works. Lower Town grew around the harbour and Place Royale. Château Frontenac eventually gave the upper skyline its hotel silhouette, making the difference between the two districts visible from across the river.",
+    "Upper Town’s ramparts and citadel reflect its military position on Cap Diamant. Lower Town developed around the harbour and Place Royale, where the commercial side of the settlement is easier to read. Walking both areas makes the relation between defence and trade apparent. Consider the steep ground between them if you will be moving luggage on foot."
+  ],
+  "hotels": [
+    {
+      "listing": "Fairmont Le Chateau Frontenac",
+      "name": "Fairmont Le Château Frontenac",
+      "story": "The hotel opened in 1893 as part of Canada's railway-hotel era. It later hosted wartime conferences in 1943 and 1944.",
+      "sources": [
+        [
+          "Fairmont Le Château Frontenac",
+          "https://www.fairmont.com/en/hotels/quebec-city/fairmont-le-chateau-frontenac/story.html"
+        ]
+      ],
+      "nearby": "The Upper Town setting puts the terrace, ramparts and river outlook close at hand. Plan the descent toward Place Royale separately if the slope matters to members of your group.",
+      "stops": [
+        "Château Frontenac terrace and ramparts",
+        "Place Royale via the descent"
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Historic District of Old Québec - UNESCO World Heritage Centre",
+      "https://whc.unesco.org/en/list/300"
+    ],
+    [
+      "Fairmont Le Château Frontenac",
+      "https://www.fairmont.com/en/hotels/quebec-city/fairmont-le-chateau-frontenac/story.html"
+    ],
+    [
+      "Destination Québec cité · Old Québec",
+      "https://tourismquebeccity.ca/old-quebec"
+    ]
+  ],
+  "focus": "Old Québec, Place Royale & Château Frontenac",
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "quebec-city.jpg",
+    "w": 1200,
+    "h": 781,
+    "caption": "Château Frontenac and Old Québec seen from Lévis",
+    "alt": "Château Frontenac and Old Québec seen from Lévis",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Frontenac_02.jpg",
+    "coverOnly": true
+  },
+  "walk": {
+    "title": "From the château down to Place Royale",
+    "text": "Begin above the old city near the château and take in the river from the terrace. Then descend toward Place Royale to see the older commercial streets. Return by a route suited to your group and check the change in elevation when deciding which hotel entrance works best for luggage."
+  },
+  "stay": {
+    "title": "Upper Town or Lower Town?",
+    "text": "Choose Upper Town to stay beside the ramparts and the château. Lower Town suits a visit built around Place Royale and the old harbour streets. Base the choice on the slope and the trips you expect to make each day."
+  },
+  "chapters": [
+    {
+      "title": "A French colony turned British stronghold",
+      "text": "Québec was founded by Samuel de Champlain in 1608. Its elevated position over the St Lawrence helped protect access inland. The city later passed to British rule, and the defensive works remained important in the new colony. The buildings around the upper and lower streets preserve those overlapping European periods and make the fortifications more meaningful than a wall walked in isolation.",
+      "photo": {
+        "file": "history-quebec-city-1.jpg",
+        "w": 960,
+        "h": 638,
+        "author": "Musée Royal 22e Régiment",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:La_Citadelle_de_Qu%C3%A9bec,_vue_du_ciel.JPG",
+        "caption": "Citadelle of Quebec",
+        "alt": "Citadelle of Quebec"
+      }
+    },
+    {
+      "title": "How the château fits the later city",
+      "text": "Château Frontenac opened in the railway-hotel era rather than the age that first built the city’s defences. Its position gives it a view over both the harbour and the streets around the ramparts. From the lower town, look back up at the skyline and distinguish the older military landscape from the hotel that later became its most visible building.",
+      "photo": {
+        "file": "quebec-city.jpg",
+        "w": 1200,
+        "h": 781,
+        "caption": "Château Frontenac and Old Québec seen from Lévis",
+        "alt": "Château Frontenac and Old Québec seen from Lévis",
+        "author": "Bernard Gagnon",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Frontenac_02.jpg"
+      }
+    },
+    {
+      "id": "extended-1",
+      "title": "Read Upper Town from the line of the fortifications",
+      "text": "Start with a public approach to one of the gates and follow a short, accessible stretch near the walls. Old Québec’s upper ground gives the line of the enclosure an especially legible position. Compare the view when approaching the gate with what you see after passing through it. The walls and their access points put elements of military history into a city that is still used for travel, work and public events. Look up the Parks Canada itinerary if you want a particular section or interpretation. A shorter outing can be made by using the walls as a way to get between two planned stops."
+    },
+    {
+      "id": "extended-2",
+      "title": "Make time around Terrasse Dufferin",
+      "text": "Use the terrace and open public viewpoints near the Château Frontenac to orient the river and Lower Town. The hotel gives a familiar skyline marker, but it works best in the setting of the cliff and public boardwalk. Before taking a route down, find the position of the area you want to reach and check how you will return. This is useful for spotting what cannot be seen from Upper Town’s smaller streets. The place can also act as a pause between a history-focused fortifications outing and a visit to a collection or smaller neighbourhood."
+    },
+    {
+      "id": "extended-3",
+      "title": "See Place Royale and Petit-Champlain on the river level",
+      "text": "Lower Town puts the history of early French settlement alongside streets in which people continue to shop, eat and travel. Begin at Place Royale and choose a short route towards Petit-Champlain. Give the edges of the square time to register rather than turning directly into another crowded route. At street level you can compare the height of buildings and closeness of entrances with the distance seen from the terrace. Plan the steps or current funicular options before deciding how to combine the two levels. A meal break offers another chance to observe the setting from a position that leaves the main pedestrian routes free."
+    },
+    {
+      "id": "extended-4",
+      "title": "Choose a collection at the Musée de la civilisation",
+      "text": "A distinct visit to the Musée de la civilisation adds material or oral histories to the street route. Identify an exhibition with enough time for both the objects and the information about who produced or used them. A history of Québec involves communities and periods beyond the architecture most visible near the old riverfront. Check the display programme if you want to see a particular subject, especially when visiting around a temporary installation. A museum appointment in Lower Town can be combined well with the streets around it so long as other parts of the city have their own time."
+    },
+    {
+      "id": "extended-5",
+      "title": "Walk a section of the Plains of Abraham",
+      "text": "The Plains of Abraham offer an open public landscape associated with the 1759 battle. Read a map or the historic interpretation to relate the modern grounds to the terrain in which events took place. The visit merits its own time rather than a rapid circuit between the fortifications and a timed museum. Choose a short part that gives you space to compare the high ground and its approaches. On a longer stay, beyond the old town there is also an opportunity to learn at a venue in Wendake with a specific focus on the Huron-Wendat Nation. Check each place’s distinct route and current visitor arrangements."
+    },
+    {
+      "id": "extended-6",
+      "title": "Choose accommodation around the slope and your next departure",
+      "text": "An Upper Town address can be useful for repeated visits around the walls and terrace. A Lower Town room can suit the museum and river level while making the ascent to certain restaurants or attractions a separate consideration. Check the actual pavement and access points with luggage, especially if the weather can affect the journey. With two days, give the fortifications and river views one substantial circuit, then allow a collection or Plains of Abraham a longer block. A plan based on specific approaches helps you spend more time at each place and makes it easier to change plans when conditions call for a shorter walk."
+    },
+    {
+      "id": "extended-7",
+      "title": "See the citadel in relation to the river",
+      "text": "Make time for the surroundings of the Citadelle after seeing the lower streets. The bluff and the sweep of the river turn the geography of defence from a description into something you can see. Look for a public viewpoint first and check whether a scheduled on-site visit fits the same part of the day. The route is particularly revealing if you have already seen the old port from below. Give the remaining afternoon enough flexibility to descend at a comfortable pace. For a winter visit or anyone managing steep slopes, look up the most practical return route before making the climb."
+    }
+  ],
+  "explore": [
+    [
+      "Upper Town",
+      "Château Frontenac and ramparts"
+    ],
+    [
+      "Lower Town",
+      "Place Royale and harbour"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Explore the historic district of Old Québec with UNESCO",
+      "url": "https://whc.unesco.org/en/list/300"
+    },
+    {
+      "section": "stay",
+      "label": "See another Canadian railway hotel in the Toronto guide",
+      "url": "/hotels/north-america/ca/Toronto%2C%20Ontario.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Destination Québec cité · Old Québec",
+      "url": "https://tourismquebeccity.ca/old-quebec"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Destination Québec cité · Old Québec",
+      "url": "https://tourismquebeccity.ca/old-quebec"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Destination Québec cité · Old Québec",
+      "url": "https://tourismquebeccity.ca/old-quebec"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Destination Québec cité · Old Québec",
+      "url": "https://tourismquebeccity.ca/old-quebec"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Destination Québec cité · Old Québec",
+      "url": "https://tourismquebeccity.ca/old-quebec"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Destination Québec cité · Old Québec",
+      "url": "https://tourismquebeccity.ca/old-quebec"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Destination Québec cité · Old Québec",
+      "url": "https://tourismquebeccity.ca/old-quebec"
+    }
+  ],
+  "seoTitle": "Québec City Travel Guide: Old Québec, Forts and River"
+}

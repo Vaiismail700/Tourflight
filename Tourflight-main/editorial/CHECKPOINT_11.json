@@ -1,0 +1,25 @@
+{
+  "base": "Tourflight_Checkpoint_10.zip",
+  "total_city_guides": 190,
+  "new_city_guides": 2,
+  "new_features": 4,
+  "city_guides_completed_since_checkpoint_07": 10,
+  "city_guides_remaining": 990,
+  "verified_routes": [
+    "/hotels/europe/be/Spa.html",
+    "/hotels/europe/fr/Vichy.html",
+    "/hotels/history/spa-pouhon-pierre-le-grand/",
+    "/hotels/history/spa-woodland-springs/",
+    "/hotels/history/vichy-hall-des-sources/",
+    "/hotels/history/vichy-parks-and-promenades/"
+  ],
+  "matching_eight_word_sequences": {
+    "/hotels/europe/fr/Vichy.html": 0,
+    "/hotels/history/vichy-hall-des-sources/": 0,
+    "/hotels/history/vichy-parks-and-promenades/": 0,
+    "/hotels/europe/be/Spa.html": 0,
+    "/hotels/history/spa-pouhon-pierre-le-grand/": 0,
+    "/hotels/history/spa-woodland-springs/": 0
+  },
+  "legacy_rights_review": "Pending"
+}

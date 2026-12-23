@@ -1,0 +1,21 @@
+{
+  "base": "Tourflight_Checkpoint_39.zip",
+  "total_city_guides": 263,
+  "new_city_guides": 3,
+  "new_features": 7,
+  "city_guides_completed_since_checkpoint_07": 83,
+  "city_guides_remaining": 917,
+  "verified_routes": [
+    "/hotels/europe/al/Tirana.html",
+    "/hotels/europe/me/Budva.html",
+    "/hotels/europe/me/Herceg%20Novi.html",
+    "/hotels/history/budva-earthquakes-and-walls/",
+    "/hotels/history/budva-old-town-peninsula/",
+    "/hotels/history/herceg-novi-fortress-later-layers/",
+    "/hotels/history/herceg-novi-kanli-kula-ottoman-period/",
+    "/hotels/history/tirana-mosque-clock-and-square/",
+    "/hotels/history/tirana-palace-of-culture-square/",
+    "/hotels/history/tirana-skanderbeg-statue-1968/"
+  ],
+  "legacy_rights_review": "Pending"
+}

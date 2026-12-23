@@ -1,0 +1,678 @@
+﻿kind,record,title,language,body_words,status
+localized_guide,hotel-heritage/localized/ar/doha.json,الدوحة,ar,220,priority_review
+localized_guide,hotel-heritage/localized/ar/dubai.json,دبي,ar,273,priority_review
+localized_guide,hotel-heritage/localized/bn/paris.json,প্যারিস,bn,516,audited
+localized_guide,hotel-heritage/localized/bn/tarragona.json,তারাগোনা,bn,538,audited
+localized_guide,hotel-heritage/localized/bn/guimaraes.json,গিমারাইশ,bn,543,audited
+localized_guide,hotel-heritage/localized/bn/bamberg.json,বামবার্গ,bn,547,audited
+localized_guide,hotel-heritage/localized/bn/braga.json,ব্রাগা,bn,554,audited
+localized_guide,hotel-heritage/localized/bn/caceres.json,কাসেরেস,bn,559,audited
+feature,hotel-heritage/features/history-topics.json#savoy-strand,দ্য স্যাভয় ও স্ট্র্যান্ড,bn,564,audited
+feature,hotel-heritage/features/history-topics.json#dubai-creek,দুবাই ক্রিক,bn,565,audited
+localized_guide,hotel-heritage/localized/bn/makhachkala.json,মাখাচকালা,bn,565,audited
+localized_guide,hotel-heritage/localized/bn/cuenca-es.json,কুয়েঙ্কা,bn,572,audited
+localized_guide,hotel-heritage/localized/bn/merida-es.json,মেরিদা,bn,572,audited
+localized_guide,hotel-heritage/localized/bn/tomar.json,তোমার,bn,572,audited
+localized_guide,hotel-heritage/localized/bn/dijon.json,দিজোঁ,bn,573,audited
+localized_guide,hotel-heritage/localized/bn/regensburg.json,রেগেন্সবুর্গ,bn,580,audited
+localized_guide,hotel-heritage/localized/bn/coimbra.json,কোইম্ব্রা,bn,589,audited
+localized_guide,hotel-heritage/localized/bn/mantua.json,মান্তুয়া,bn,590,audited
+localized_guide,hotel-heritage/localized/bn/salamanca.json,সালামাঙ্কা,bn,597,audited
+localized_guide,hotel-heritage/localized/bn/avignon.json,আভিনিয়োঁ,bn,600,audited
+localized_guide,hotel-heritage/localized/bn/istanbul.json,ইস্তাম্বুল,bn,600,audited
+localized_guide,hotel-heritage/localized/bn/chartres.json,শার্ত্র,bn,602,audited
+localized_guide,hotel-heritage/localized/bn/santiago-compostela.json,সান্তিয়াগো দে কম্পোস্তেলা,bn,602,audited
+feature,hotel-heritage/features/history-topics.json#ahsan-manzil,আহসান মঞ্জিল,bn,605,audited
+localized_guide,hotel-heritage/localized/bn/bordeaux.json,বোর্দো,bn,607,audited
+localized_guide,hotel-heritage/localized/bn/vicenza.json,ভিচেন্ৎসা,bn,608,audited
+localized_guide,hotel-heritage/localized/bn/genoa.json,জেনোয়া,bn,611,audited
+localized_guide,hotel-heritage/localized/bn/innsbruck.json,ইনসব্রুক,bn,615,audited
+localized_guide,hotel-heritage/localized/bn/rouen.json,রুয়াঁ,bn,620,audited
+localized_guide,hotel-heritage/localized/bn/ferrara.json,ফেরারা,bn,622,audited
+localized_guide,hotel-heritage/localized/bn/tours.json,তুর,bn,623,audited
+localized_guide,hotel-heritage/localized/bn/sintra.json,সিন্ত্রা,bn,624,audited
+feature,hotel-heritage/features/history-topics.json#chandgazi-mosque,চাঁদগাজী ভূঁইয়া মসজিদ,bn,626,audited
+localized_guide,hotel-heritage/localized/bn/lucca.json,লুক্কা,bn,626,audited
+localized_guide,hotel-heritage/localized/bn/havana.json,হাভানা,bn,629,audited
+localized_guide,hotel-heritage/localized/bn/urbino.json,উরবিনো,bn,633,audited
+localized_guide,hotel-heritage/localized/bn/carcassonne.json,কারকাসোন,bn,637,audited
+localized_guide,hotel-heritage/localized/bn/london.json,লন্ডন,bn,661,audited
+localized_guide,hotel-heritage/localized/bn/verona.json,ভেরোনা,bn,663,audited
+localized_guide,hotel-heritage/localized/bn/arles.json,আরল,bn,665,audited
+localized_guide,hotel-heritage/localized/bn/segovia.json,সেগোভিয়া,bn,665,audited
+localized_guide,hotel-heritage/localized/bn/alexandria.json,আলেকজান্দ্রিয়া,bn,667,audited
+localized_guide,hotel-heritage/localized/bn/padua.json,পাদুয়া,bn,670,audited
+localized_guide,hotel-heritage/localized/bn/assisi.json,আসিসি,bn,683,audited
+localized_guide,hotel-heritage/localized/bn/ghent.json,ঘেন্ট,bn,683,audited
+localized_guide,hotel-heritage/localized/bn/york.json,ইয়র্ক,bn,683,audited
+localized_guide,hotel-heritage/localized/bn/nancy.json,নঁসি,bn,684,audited
+feature,hotel-heritage/features/property-histories.json#taj-mahal-palace-mumbai,"তাজ মহল প্যালেস, মুম্বাই",bn,687,audited
+feature,hotel-heritage/features/history-topics.json#imam-shamil,ইমাম শামিল,bn,688,audited
+localized_guide,hotel-heritage/localized/bn/toledo.json,তোলেদো,bn,697,audited
+localized_guide,hotel-heritage/localized/bn/avila.json,আভিলা,bn,699,audited
+localized_guide,hotel-heritage/localized/bn/salzburg.json,জালৎসবুর্গ,bn,702,audited
+localized_guide,hotel-heritage/localized/bn/seville.json,সেভিয়া,bn,704,audited
+localized_guide,hotel-heritage/localized/bn/oxford.json,অক্সফোর্ড,bn,706,audited
+localized_guide,hotel-heritage/localized/bn/benapole.json,বেনাপোল স্থলবন্দর,bn,709,audited
+localized_guide,hotel-heritage/localized/bn/liverpool.json,লিভারপুল,bn,710,audited
+localized_guide,hotel-heritage/localized/bn/reims.json,রেঁস,bn,710,audited
+localized_guide,hotel-heritage/localized/bn/ravenna.json,রাভেন্না,bn,713,audited
+localized_guide,hotel-heritage/localized/bn/siena.json,সিয়েনা,bn,713,audited
+localized_guide,hotel-heritage/localized/bn/bath.json,বাথ,bn,717,audited
+localized_guide,hotel-heritage/localized/bn/granada.json,গ্রানাদা,bn,718,audited
+localized_guide,hotel-heritage/localized/bn/bologna.json,বোলোনিয়া,bn,719,audited
+localized_guide,hotel-heritage/localized/bn/pisa.json,পিসা,bn,720,audited
+localized_guide,hotel-heritage/localized/bn/heidelberg.json,হাইডেলবার্গ,bn,725,audited
+feature,hotel-heritage/features/property-histories.json#raffles-singapore,র‍্যাফেলস সিঙ্গাপুর,bn,727,audited
+localized_guide,hotel-heritage/localized/bn/cusco.json,কুসকো,bn,728,audited
+localized_guide,hotel-heritage/localized/bn/samarkand.json,সমরকন্দ,bn,739,audited
+localized_guide,hotel-heritage/localized/bn/torshavn.json,টোর্শহাভন,bn,745,audited
+localized_guide,hotel-heritage/localized/bn/accra.json,আক্রা,bn,753,audited
+localized_guide,hotel-heritage/localized/bn/trieste.json,ত্রিয়েস্তে,bn,753,audited
+localized_guide,hotel-heritage/localized/bn/varanasi.json,বারাণসী,bn,756,audited
+localized_guide,hotel-heritage/localized/bn/vienna.json,ভিয়েনা,bn,763,audited
+localized_guide,hotel-heritage/localized/bn/yerevan.json,ইয়েরেভান,bn,771,audited
+localized_guide,hotel-heritage/localized/bn/paro.json,পারো,bn,774,audited
+localized_guide,hotel-heritage/localized/bn/tashkent.json,তাশখন্দ,bn,779,audited
+localized_guide,hotel-heritage/localized/bn/new-orleans.json,নিউ অরলিন্স,bn,787,audited
+localized_guide,hotel-heritage/localized/bn/ilulissat.json,ইলুলিসাত,bn,788,audited
+feature,hotel-heritage/features/property-histories.json#intercontinental-dhaka,ইন্টারকন্টিনেন্টাল ঢাকা,bn,794,audited
+localized_guide,hotel-heritage/localized/bn/auckland.json,অক্‌ল্যান্ড,bn,800,audited
+localized_guide,hotel-heritage/localized/bn/bandarban.json,বান্দরবান,bn,804,audited
+localized_guide,hotel-heritage/localized/bn/mexico-city.json,মেক্সিকো সিটি,bn,804,audited
+localized_guide,hotel-heritage/localized/bn/skopje.json,স্কোপিয়ে,bn,811,audited
+localized_guide,hotel-heritage/localized/bn/dushanbe.json,দুশানবে,bn,823,audited
+localized_guide,hotel-heritage/localized/bn/almaty.json,আলমাটি,bn,826,audited
+localized_guide,hotel-heritage/localized/bn/georgetown.json,জর্জটাউন,bn,831,audited
+localized_guide,hotel-heritage/localized/bn/karachi.json,করাচি,bn,832,audited
+localized_guide,hotel-heritage/localized/bn/kabul.json,কাবুল,bn,848,audited
+localized_guide,hotel-heritage/localized/bn/freetown.json,ফ্রিটাউন,bn,853,audited
+localized_guide,hotel-heritage/localized/bn/kuakata.json,কুয়াকাটা,bn,867,audited
+localized_guide,hotel-heritage/localized/bn/sona-masjid-shibganj.json,"ছোট সোনা মসজিদ, শিবগঞ্জ",bn,880,audited
+localized_guide,hotel-heritage/localized/bn/mongla.json,মোংলা,bn,885,audited
+localized_guide,hotel-heritage/localized/bn/lyon.json,লিয়ঁ,bn,889,audited
+localized_guide,hotel-heritage/localized/bn/sreemangal.json,শ্রীমঙ্গল,bn,893,audited
+localized_guide,hotel-heritage/localized/bn/jashore.json,যশোর,bn,900,audited
+localized_guide,hotel-heritage/localized/bn/marseille.json,মার্সেই,bn,906,audited
+localized_guide,hotel-heritage/localized/bn/rangamati.json,রাঙামাটি,bn,915,audited
+localized_guide,hotel-heritage/localized/bn/berlin.json,বার্লিন,bn,948,audited
+localized_guide,hotel-heritage/localized/bn/dinajpur.json,দিনাজপুর,bn,1072,audited
+localized_guide,hotel-heritage/localized/bn/florence.json,ফ্লোরেন্স,bn,1073,audited
+localized_guide,hotel-heritage/localized/bn/bruges.json,ব্রুজ,bn,1084,audited
+localized_guide,hotel-heritage/localized/bn/krakow.json,ক্রাকোভ,bn,1087,audited
+localized_guide,hotel-heritage/localized/bn/budapest.json,বুদাপেস্ট,bn,1089,audited
+localized_guide,hotel-heritage/localized/bn/porto.json,পোর্তো,bn,1091,audited
+localized_guide,hotel-heritage/localized/bn/prague.json,প্রাগ,bn,1105,audited
+localized_guide,hotel-heritage/localized/bn/osaka.json,ওসাকা,bn,1117,audited
+localized_guide,hotel-heritage/localized/bn/chandpur.json,চাঁদপুর,bn,1120,audited
+localized_guide,hotel-heritage/localized/bn/valparaiso.json,ভালপারাইসো,bn,1120,audited
+localized_guide,hotel-heritage/localized/bn/cordoba.json,কর্দোবা,bn,1122,audited
+localized_guide,hotel-heritage/localized/bn/kumasi.json,কুমাসি,bn,1132,audited
+localized_guide,hotel-heritage/localized/bn/strasbourg.json,স্ত্রাসবুর,bn,1146,audited
+localized_guide,hotel-heritage/localized/bn/rangpur.json,রংপুর,bn,1154,audited
+localized_guide,hotel-heritage/localized/bn/noakhali-maijdee.json,নোয়াখালী ও মাইজদী,bn,1227,audited
+localized_guide,hotel-heritage/localized/bn/khulna.json,খুলনা,bn,1349,audited
+localized_guide,hotel-heritage/localized/bn/dagestan.json,দাগেস্তান,bn,1532,audited
+localized_guide,hotel-heritage/localized/bn/cumilla.json,কুমিল্লা,bn,1540,audited
+localized_guide,hotel-heritage/localized/bn/bogura.json,বগুড়া,bn,1632,audited
+localized_guide,hotel-heritage/localized/bn/feni.json,ফেনী,bn,1973,audited
+localized_guide,hotel-heritage/localized/bn/rajshahi.json,রাজশাহী,bn,1985,audited
+localized_guide,hotel-heritage/localized/bn/dhaka.json,ঢাকা,bn,2158,audited
+localized_guide,hotel-heritage/localized/bn/dubai.json,দুবাই,bn,2233,audited
+feature,hotel-heritage/features/history-topics.json#konjic-old-bridge-1682-1683,Konjic,en,104,priority_review
+feature,hotel-heritage/features/history-topics.json#tirana-mosque-clock-and-square,Tirana,en,104,priority_review
+feature,hotel-heritage/features/history-topics.json#budva-earthquakes-and-walls,Budva,en,106,priority_review
+feature,hotel-heritage/features/history-topics.json#osijek-tvrda-square-view,Osijek,en,106,priority_review
+feature,hotel-heritage/features/history-topics.json#koper-palace-civic-rooms,Koper,en,110,priority_review
+feature,hotel-heritage/features/history-topics.json#krk-kamplin-castle-and-cathedral,Krk,en,110,priority_review
+feature,hotel-heritage/features/history-topics.json#mostar-two-banks-walk,Mostar,en,110,priority_review
+feature,hotel-heritage/features/history-topics.json#herceg-novi-fortress-later-layers,Herceg Novi,en,111,priority_review
+feature,hotel-heritage/features/history-topics.json#travnik-andric-birthplace,Travnik,en,112,priority_review
+feature,hotel-heritage/features/history-topics.json#dubrovnik-after-1667,Dubrovnik,en,113,priority_review
+feature,hotel-heritage/features/history-topics.json#godollo-grassalkovich-to-royalty,Gödöllő,en,113,priority_review
+feature,hotel-heritage/features/history-topics.json#gyor-kaptalan-hill,Győr,en,113,priority_review
+feature,hotel-heritage/features/history-topics.json#hvar-arsenal-restoration,Hvar,en,113,priority_review
+feature,hotel-heritage/features/history-topics.json#ljubljana-trnovo-bridge,Ljubljana,en,114,priority_review
+feature,hotel-heritage/features/history-topics.json#porec-atrium-and-baptistery,Poreč,en,114,priority_review
+feature,hotel-heritage/features/history-topics.json#szekesfehervar-aba-novak-memorial,Székesfehérvár,en,114,priority_review
+feature,hotel-heritage/features/history-topics.json#trogir-hellenistic-grid,Trogir,en,114,priority_review
+feature,hotel-heritage/features/history-topics.json#banja-luka-ferhadija-reconstruction,Banja Luka,en,115,priority_review
+feature,hotel-heritage/features/history-topics.json#bled-castle-courtyards,Bled,en,115,priority_review
+feature,hotel-heritage/features/history-topics.json#esztergom-bakocz-material,Esztergom,en,115,priority_review
+feature,hotel-heritage/features/history-topics.json#keszthely-festetics-prints-and-periodicals,Keszthely,en,115,priority_review
+feature,hotel-heritage/features/history-topics.json#blagaj-tekke-turbe-guest-house,Blagaj,en,116,priority_review
+feature,hotel-heritage/features/history-topics.json#celje-counts-and-castle,Celje,en,116,priority_review
+feature,hotel-heritage/features/history-topics.json#konjic-bridge-after-1945,Konjic,en,116,priority_review
+feature,hotel-heritage/features/history-topics.json#postojna-show-cave-1819,Postojna,en,116,priority_review
+feature,hotel-heritage/features/history-topics.json#rijeka-city-tower-portal-and-clock,Rijeka,en,116,priority_review
+feature,hotel-heritage/features/history-topics.json#sarajevo-bascarsija-endowments,Sarajevo,en,116,priority_review
+feature,hotel-heritage/features/history-topics.json#tirana-skanderbeg-statue-1968,Tirana,en,116,priority_review
+feature,hotel-heritage/features/history-topics.json#zagreb-stone-gate-chapel,Zagreb,en,116,priority_review
+feature,hotel-heritage/features/history-topics.json#bled-castle-1004-1011,Bled,en,117,priority_review
+feature,hotel-heritage/features/history-topics.json#debrecen-kossuth-1849,Debrecen,en,117,priority_review
+feature,hotel-heritage/features/history-topics.json#godollo-elisabeth-interiors,Gödöllő,en,117,priority_review
+feature,hotel-heritage/features/history-topics.json#hvar-theatre-1612,Hvar,en,117,priority_review
+feature,hotel-heritage/features/history-topics.json#koper-palace-facade,Koper,en,117,priority_review
+feature,hotel-heritage/features/history-topics.json#porec-euphrasian-mosaics,Poreč,en,117,priority_review
+feature,hotel-heritage/features/history-topics.json#szentendre-preobrazienska-facade,Szentendre,en,117,priority_review
+feature,hotel-heritage/features/history-topics.json#eger-minaret-and-town,Eger,en,118,priority_review
+feature,hotel-heritage/features/history-topics.json#mostar-stari-most-arch,Mostar,en,118,priority_review
+feature,hotel-heritage/features/history-topics.json#szekesfehervar-coronations-and-burials,Székesfehérvár,en,118,priority_review
+feature,hotel-heritage/features/history-topics.json#travnik-fortress-uncertain-founder,Travnik,en,118,priority_review
+feature,hotel-heritage/features/history-topics.json#varazdin-museum-buildings,Varaždin,en,118,priority_review
+feature,hotel-heritage/features/history-topics.json#herceg-novi-kanli-kula-ottoman-period,Herceg Novi,en,119,priority_review
+feature,hotel-heritage/features/history-topics.json#mostar-bridge-reconstruction,Mostar,en,119,priority_review
+feature,hotel-heritage/features/history-topics.json#osijek-trinity-monument-1728,Osijek,en,119,priority_review
+feature,hotel-heritage/features/history-topics.json#szekesfehervar-ruin-garden,Székesfehérvár,en,119,priority_review
+feature,hotel-heritage/features/history-topics.json#blagaj-buna-source,Blagaj,en,120,priority_review
+feature,hotel-heritage/features/history-topics.json#debrecen-reformed-college-library,Debrecen,en,120,priority_review
+feature,hotel-heritage/features/history-topics.json#hvar-fontik-communal-store,Hvar,en,120,priority_review
+feature,hotel-heritage/features/history-topics.json#postojna-underground-railway-1872,Postojna,en,120,priority_review
+feature,hotel-heritage/features/history-topics.json#tirana-palace-of-culture-square,Tirana,en,120,priority_review
+feature,hotel-heritage/features/history-topics.json#veszprem-heroes-gate,Veszprém,en,120,priority_review
+feature,hotel-heritage/features/history-topics.json#dubrovnik-restoration-1990s,Dubrovnik,en,121,priority_review
+feature,hotel-heritage/features/history-topics.json#keszthely-festetics-book-room,Keszthely,en,121,priority_review
+feature,hotel-heritage/features/history-topics.json#ljubljana-plecnik-embankments,Ljubljana,en,121,priority_review
+feature,hotel-heritage/features/history-topics.json#piran-tartini-statue-and-benecanka,Piran,en,121,priority_review
+feature,hotel-heritage/features/history-topics.json#split-cathedral-and-mausoleum,Split,en,121,priority_review
+feature,hotel-heritage/features/history-topics.json#trencin-laugaricio-inscription,Trenčín,en,121,priority_review
+feature,hotel-heritage/features/history-topics.json#trogir-romanesque-and-venetian,Trogir,en,121,priority_review
+feature,hotel-heritage/features/history-topics.json#budva-old-town-peninsula,Budva,en,122,priority_review
+feature,hotel-heritage/features/history-topics.json#dubrovnik-maritime-city-walk,Dubrovnik,en,122,priority_review
+feature,hotel-heritage/features/history-topics.json#esztergom-basilica-plan,Esztergom,en,122,priority_review
+feature,hotel-heritage/features/history-topics.json#esztergom-relocated-chapel,Esztergom,en,122,priority_review
+feature,hotel-heritage/features/history-topics.json#kecskemet-cifra-palace-majolica,Kecskemét,en,122,priority_review
+feature,hotel-heritage/features/history-topics.json#maribor-water-tower-lift,Maribor,en,122,priority_review
+feature,hotel-heritage/features/history-topics.json#pecs-sopianae-painted-tombs,Pécs,en,122,priority_review
+feature,hotel-heritage/features/history-topics.json#tokaj-cellar-landscape,Tokaj,en,122,priority_review
+feature,hotel-heritage/features/history-topics.json#zagreb-gradec-charter-and-square,Zagreb,en,122,priority_review
+feature,hotel-heritage/features/history-topics.json#piran-tartini-square-harbour,Piran,en,123,priority_review
+feature,hotel-heritage/features/history-topics.json#rovinj-balbi-arch-grisia,Rovinj,en,123,priority_review
+feature,hotel-heritage/features/history-topics.json#szeged-dom-square-viewing,Szeged,en,123,priority_review
+feature,hotel-heritage/features/history-topics.json#visegrad-matthias-court,Visegrád,en,123,priority_review
+feature,hotel-heritage/features/history-topics.json#bardejov-jewish-quarter,Bardejov,en,124,priority_review
+feature,hotel-heritage/features/history-topics.json#brno-spilberk-fortress,Brno,en,124,priority_review
+feature,hotel-heritage/features/history-topics.json#kecskemet-two-art-nouveau-facades,Kecskemét,en,124,priority_review
+feature,hotel-heritage/features/history-topics.json#konjic-neretva-bridge-walk,Konjic,en,124,priority_review
+feature,hotel-heritage/features/history-topics.json#postojna-two-railways,Postojna,en,124,priority_review
+feature,hotel-heritage/features/history-topics.json#ptuj-povoden-open-air-museum,Ptuj,en,124,priority_review
+feature,hotel-heritage/features/history-topics.json#tata-castle-archaeology,Tata,en,124,priority_review
+feature,hotel-heritage/features/history-topics.json#tata-castle-sigismund-matthias,Tata,en,124,priority_review
+feature,hotel-heritage/features/history-topics.json#banja-luka-kastel-vrbas,Banja Luka,en,125,priority_review
+feature,hotel-heritage/features/history-topics.json#godollo-restoration-after-1996,Gödöllő,en,125,priority_review
+feature,hotel-heritage/features/history-topics.json#porec-episcopal-palace-and-chapel,Poreč,en,125,priority_review
+feature,hotel-heritage/features/history-topics.json#pula-museum-slope-and-fortress,Pula,en,125,priority_review
+feature,hotel-heritage/features/history-topics.json#skofja-loka-capuchin-bridge-walk,Škofja Loka,en,125,priority_review
+feature,hotel-heritage/features/history-topics.json#tihany-charter-and-museum,Tihany,en,125,priority_review
+feature,hotel-heritage/features/history-topics.json#varazdin-museum-1925,Varaždin,en,125,priority_review
+feature,hotel-heritage/features/history-topics.json#krk-kamplin-changing-uses,Krk,en,126,priority_review
+feature,hotel-heritage/features/history-topics.json#ljubljana-vegova-promenade,Ljubljana,en,126,priority_review
+feature,hotel-heritage/features/history-topics.json#maribor-lent-river-defences,Maribor,en,126,priority_review
+feature,hotel-heritage/features/history-topics.json#pecs-painted-surface-and-glaze,Pécs,en,126,priority_review
+feature,hotel-heritage/features/history-topics.json#sopron-storno-house,Sopron,en,126,priority_review
+feature,hotel-heritage/features/history-topics.json#tihany-royal-crypt,Tihany,en,126,priority_review
+feature,hotel-heritage/features/history-topics.json#trencin-castle-upper-courtyard,Trenčín,en,126,priority_review
+feature,hotel-heritage/features/history-topics.json#celje-old-castle-approach,Celje,en,127,priority_review
+feature,hotel-heritage/features/history-topics.json#kecskemet-town-hall-design,Kecskemét,en,127,priority_review
+feature,hotel-heritage/features/history-topics.json#split-palace-to-medieval-streets,Split,en,127,priority_review
+feature,hotel-heritage/features/history-topics.json#veszprem-fire-tower,Veszprém,en,127,priority_review
+feature,hotel-heritage/features/history-topics.json#nitra-castle-defensive-walk,Nitra,en,128,priority_review
+feature,hotel-heritage/features/history-topics.json#rijeka-trsat-lookout,Rijeka,en,128,priority_review
+feature,hotel-heritage/features/history-topics.json#rovinj-filling-the-channel,Rovinj,en,128,priority_review
+feature,hotel-heritage/features/history-topics.json#skofja-loka-freising-museum,Škofja Loka,en,128,priority_review
+feature,hotel-heritage/features/history-topics.json#bardejov-market-houses,Bardejov,en,129,priority_review
+feature,hotel-heritage/features/history-topics.json#eger-castle-two-sieges,Eger,en,129,priority_review
+feature,hotel-heritage/features/history-topics.json#hallstatt-salt-and-lake,Hallstatt,en,129,priority_review
+feature,hotel-heritage/features/history-topics.json#hildesheim-market-reconstruction,Hildesheim,en,129,priority_review
+feature,hotel-heritage/features/history-topics.json#pecs-zsolnay-eosin,Pécs,en,129,priority_review
+feature,hotel-heritage/features/history-topics.json#ptuj-orpheus-monument,Ptuj,en,129,priority_review
+feature,hotel-heritage/features/history-topics.json#melk-abbey-1089-1702,Melk,en,130,priority_review
+feature,hotel-heritage/features/history-topics.json#olomouc-render-two-squares,Olomouc,en,130,priority_review
+feature,hotel-heritage/features/history-topics.json#sarajevo-sebilj-and-market,Sarajevo,en,130,priority_review
+feature,hotel-heritage/features/history-topics.json#speyer-judenhof,Speyer,en,130,priority_review
+feature,hotel-heritage/features/history-topics.json#tokaj-bodrog-tisza,Tokaj,en,130,priority_review
+feature,hotel-heritage/features/history-topics.json#visegrad-1335-royal-meeting,Visegrád,en,130,priority_review
+feature,hotel-heritage/features/history-topics.json#bad-ems-kesselbrunnen,Bad Ems,en,131,priority_review
+feature,hotel-heritage/features/history-topics.json#gyor-old-town-street-details,Győr,en,131,priority_review
+feature,hotel-heritage/features/history-topics.json#hildesheim-bernward-bronzes,Hildesheim,en,131,priority_review
+feature,hotel-heritage/features/history-topics.json#plzen-brewery-1842,Plzeň,en,131,priority_review
+feature,hotel-heritage/features/history-topics.json#trnava-university-quarter,Trnava,en,131,priority_review
+feature,hotel-heritage/features/history-topics.json#baden-baden-conversation-house,Baden-Baden,en,132,priority_review
+feature,hotel-heritage/features/history-topics.json#banska-stiavnica-tajchy,Banská Štiavnica,en,132,priority_review
+feature,hotel-heritage/features/history-topics.json#hallstatt-iron-age-cemetery,Hallstatt,en,132,priority_review
+feature,hotel-heritage/features/history-topics.json#linz-ars-electronica-1996-2009,Linz,en,132,priority_review
+feature,hotel-heritage/features/history-topics.json#plzen-st-bartholomews,Plzeň,en,132,priority_review
+feature,hotel-heritage/features/history-topics.json#schwerin-alter-garten,Schwerin,en,132,priority_review
+feature,hotel-heritage/features/history-topics.json#szeged-votive-church-1879-1913,Szeged,en,132,priority_review
+feature,hotel-heritage/features/history-topics.json#trebic-quarter-and-cemetery,Třebíč,en,132,priority_review
+feature,hotel-heritage/features/history-topics.json#linz-hauptplatz-trinity-column,Linz,en,133,priority_review
+feature,hotel-heritage/features/history-topics.json#maribor-old-vine-and-wall,Maribor,en,133,priority_review
+feature,hotel-heritage/features/history-topics.json#olomouc-column-chapel,Olomouc,en,133,priority_review
+feature,hotel-heritage/features/history-topics.json#szentendre-tanners-winegrowers,Szentendre,en,133,priority_review
+feature,hotel-heritage/features/history-topics.json#banska-stiavnica-old-new-castle,Banská Štiavnica,en,134,priority_review
+feature,hotel-heritage/features/history-topics.json#krk-kamplin-abbey-columns,Krk,en,134,priority_review
+feature,hotel-heritage/features/history-topics.json#wittenberg-melanchthon-house,Wittenberg,en,134,priority_review
+feature,hotel-heritage/features/history-topics.json#bad-kissingen-wandelhalle,Bad Kissingen,en,135,priority_review
+feature,hotel-heritage/features/history-topics.json#bratislava-coronation-streets,Bratislava,en,135,priority_review
+feature,hotel-heritage/features/history-topics.json#graz-centre-and-eggenberg,Graz,en,135,priority_review
+feature,hotel-heritage/features/history-topics.json#krems-stein-and-art-mile,Krems an der Donau,en,135,priority_review
+feature,hotel-heritage/features/history-topics.json#pula-arena-outside-the-walls,Pula,en,135,priority_review
+feature,hotel-heritage/features/history-topics.json#trebic-st-procopius,Třebíč,en,135,priority_review
+feature,hotel-heritage/features/history-topics.json#baden-bei-wien-museum-route,Baden bei Wien,en,136,priority_review
+feature,hotel-heritage/features/history-topics.json#litomysl-residence-precinct,Litomyšl,en,136,priority_review
+feature,hotel-heritage/features/history-topics.json#sopron-fire-tower-layers,Sopron,en,136,priority_review
+feature,hotel-heritage/features/history-topics.json#frantiskovy-lazne-spa-parks,Františkovy Lázně,en,137,priority_review
+feature,hotel-heritage/features/history-topics.json#karlovy-vary-mill-and-market,Karlovy Vary,en,137,priority_review
+feature,hotel-heritage/features/history-topics.json#lednice-chateau-and-grounds,Lednice,en,137,priority_review
+feature,hotel-heritage/features/history-topics.json#melk-abbey-and-wachau,Melk,en,137,priority_review
+feature,hotel-heritage/features/history-topics.json#steyr-stadtplatz-bummerlhaus,Steyr,en,137,priority_review
+feature,hotel-heritage/features/history-topics.json#baden-bei-wien-kurpark,Baden bei Wien,en,138,priority_review
+feature,hotel-heritage/features/history-topics.json#bratislava-castle-rebuilding,Bratislava,en,138,priority_review
+feature,hotel-heritage/features/history-topics.json#graz-eggenberg-planetary-room,Graz,en,138,priority_review
+feature,hotel-heritage/features/history-topics.json#hoxter-civitas-corvey,Höxter,en,138,priority_review
+feature,hotel-heritage/features/history-topics.json#kosice-lower-gate-archaeology,Košice,en,138,priority_review
+feature,hotel-heritage/features/history-topics.json#levoca-walls-and-spis,Levoča,en,138,priority_review
+feature,hotel-heritage/features/history-topics.json#nitra-upper-town-library-and-pribina,Nitra,en,138,priority_review
+feature,hotel-heritage/features/history-topics.json#trnava-town-tower,Trnava,en,138,priority_review
+feature,hotel-heritage/features/history-topics.json#bad-kissingen-regentenbau,Bad Kissingen,en,139,priority_review
+feature,hotel-heritage/features/history-topics.json#kosice-urban-tower-bell,Košice,en,139,priority_review
+feature,hotel-heritage/features/history-topics.json#krems-wachau-vineyards,Krems an der Donau,en,139,priority_review
+feature,hotel-heritage/features/history-topics.json#wismar-wasserkunst-market,Wismar,en,139,priority_review
+feature,hotel-heritage/features/history-topics.json#bad-ems-imperial-wing,Bad Ems,en,140,priority_review
+feature,hotel-heritage/features/history-topics.json#frantiskovy-lazne-narodni-avenue,Františkovy Lázně,en,140,priority_review
+feature,hotel-heritage/features/history-topics.json#hoxter-corvey-westwork,Höxter,en,140,priority_review
+feature,hotel-heritage/features/history-topics.json#levoca-master-paul-altarpiece,Levoča,en,140,priority_review
+feature,hotel-heritage/features/history-topics.json#litomysl-courtyard-arcades,Litomyšl,en,140,priority_review
+feature,hotel-heritage/features/history-topics.json#wurzburg-residence-fire,Würzburg,en,141,priority_review
+feature,hotel-heritage/features/history-topics.json#marianske-lazne-cross-spring,Mariánské Lázně,en,142,priority_review
+city_guide,hotel-heritage/europe/de/flensburg.json,Flensburg,en,143,priority_review
+feature,hotel-heritage/features/history-topics.json#brno-tugendhat-villa,Brno,en,143,priority_review
+feature,hotel-heritage/features/history-topics.json#lednice-and-valtice-estate,Lednice,en,143,priority_review
+feature,hotel-heritage/features/history-topics.json#marianske-lazne-new-spa,Mariánské Lázně,en,143,priority_review
+feature,hotel-heritage/features/history-topics.json#maulbronn-water-landscape,Maulbronn,en,143,priority_review
+feature,hotel-heritage/features/history-topics.json#bremen-boettcherstrasse,Bremen,en,144,priority_review
+feature,hotel-heritage/features/history-topics.json#montecatini-tettuccio,Montecatini Terme,en,144,priority_review
+feature,hotel-heritage/features/history-topics.json#spa-woodland-springs,Spa,en,144,priority_review
+feature,hotel-heritage/features/history-topics.json#steyr-wehrgraben-workshops,Steyr,en,144,priority_review
+feature,hotel-heritage/features/history-topics.json#worms-cathedral-city,Worms,en,144,priority_review
+feature,hotel-heritage/features/history-topics.json#worms-synagogue-and-cemetery,Worms,en,144,priority_review
+feature,hotel-heritage/features/history-topics.json#augsburg-fuggerei,Augsburg,en,145,priority_review
+feature,hotel-heritage/features/history-topics.json#potsdam-cecilienhof,Potsdam,en,145,priority_review
+feature,hotel-heritage/features/history-topics.json#baden-baden-trinkhalle,Baden-Baden,en,146,priority_review
+feature,hotel-heritage/features/history-topics.json#karlovy-vary-park-colonnade,Karlovy Vary,en,146,priority_review
+feature,hotel-heritage/features/history-topics.json#leipzig-bach-two-churches,Leipzig,en,146,priority_review
+feature,hotel-heritage/features/history-topics.json#schwerin-pfaffenteich-and-palace,Schwerin,en,146,priority_review
+feature,hotel-heritage/features/history-topics.json#vichy-parks-and-promenades,Vichy,en,146,priority_review
+city_guide,hotel-heritage/europe/de/darmstadt.json,Darmstadt,en,147,priority_review
+feature,hotel-heritage/features/history-topics.json#dessau-bauhaus-school-and-masters-houses,Dessau,en,147,priority_review
+feature,hotel-heritage/features/history-topics.json#kutna-hora-st-barbaras,Kutná Hora,en,147,priority_review
+feature,hotel-heritage/features/history-topics.json#stralsund-island-and-harbour,Stralsund,en,147,priority_review
+feature,hotel-heritage/features/history-topics.json#wittenberg-castle-and-town-churches,Wittenberg,en,147,priority_review
+city_guide,hotel-heritage/europe/de/chemnitz.json,Chemnitz,en,148,priority_review
+city_guide,hotel-heritage/europe/de/dortmund.json,Dortmund,en,148,priority_review
+feature,hotel-heritage/features/history-topics.json#trier-cathedral-and-liebfrauen,Trier,en,148,priority_review
+feature,hotel-heritage/features/history-topics.json#bremen-roland-and-town-hall,Bremen,en,149,priority_review
+feature,hotel-heritage/features/history-topics.json#lorsch-kings-hall,Lorsch,en,149,priority_review
+feature,hotel-heritage/features/history-topics.json#maulbronn-cloister,Maulbronn,en,149,priority_review
+city_guide,hotel-heritage/europe/de/bremerhaven.json,Bremerhaven,en,150,priority_review
+feature,hotel-heritage/features/history-topics.json#dessau-toerten-housing,Dessau,en,150,priority_review
+feature,hotel-heritage/features/history-topics.json#eisenach-bachhaus-birthplace-tradition,Eisenach,en,150,priority_review
+city_guide,hotel-heritage/europe/de/duesseldorf.json,Düsseldorf,en,151,priority_review
+feature,hotel-heritage/features/history-topics.json#spa-pouhon-pierre-le-grand,Spa,en,151,priority_review
+feature,hotel-heritage/features/history-topics.json#wismar-furstenhof-swedish-tribunal,Wismar,en,151,priority_review
+city_guide,hotel-heritage/europe/de/braunschweig.json,Braunschweig,en,152,priority_review
+city_guide,hotel-heritage/europe/de/hannover.json,Hannover,en,152,priority_review
+city_guide,hotel-heritage/europe/de/rostock.json,Rostock,en,152,priority_review
+feature,hotel-heritage/features/history-topics.json#eisenach-wartburg-layers,Eisenach,en,152,priority_review
+feature,hotel-heritage/features/history-topics.json#kutna-hora-sedlec-cathedral,Kutná Hora,en,152,priority_review
+feature,hotel-heritage/features/history-topics.json#lorsch-altenmunster,Lorsch,en,152,priority_review
+feature,hotel-heritage/features/history-topics.json#naumburg-market-and-town-gate,Naumburg,en,152,priority_review
+city_guide,hotel-heritage/europe/de/zwickau.json,Zwickau,en,153,priority_review
+feature,hotel-heritage/features/history-topics.json#stralsund-old-market-brickwork,Stralsund,en,153,priority_review
+city_guide,hotel-heritage/europe/de/bonn.json,Bonn,en,154,priority_review
+city_guide,hotel-heritage/europe/de/luneburg.json,Lüneburg,en,154,priority_review
+city_guide,hotel-heritage/europe/de/ulm.json,Ulm,en,154,priority_review
+feature,hotel-heritage/features/history-topics.json#montecatini-alto-funicular,Montecatini Terme,en,154,priority_review
+city_guide,hotel-heritage/europe/de/mainz.json,Mainz,en,155,priority_review
+feature,hotel-heritage/features/history-topics.json#augsburg-water-towers,Augsburg,en,155,priority_review
+feature,hotel-heritage/features/history-topics.json#bayreuth-hermitage-walk,Bayreuth,en,155,priority_review
+feature,hotel-heritage/features/history-topics.json#weimar-haus-am-horn,Weimar,en,155,priority_review
+city_guide,hotel-heritage/europe/de/fussen.json,Füssen,en,156,priority_review
+city_guide,hotel-heritage/europe/de/nuremberg.json,Nuremberg,en,156,priority_review
+feature,hotel-heritage/features/history-topics.json#leipzig-nikolaikirche-1989,Leipzig,en,156,priority_review
+city_guide,hotel-heritage/europe/de/konstanz.json,Konstanz,en,157,priority_review
+city_guide,hotel-heritage/europe/de/munster.json,Münster,en,157,priority_review
+feature,hotel-heritage/features/history-topics.json#dresden-frauenkirche-reconstruction,Dresden,en,157,priority_review
+city_guide,hotel-heritage/europe/de/bochum.json,Bochum,en,158,priority_review
+city_guide,hotel-heritage/europe/de/kassel.json,Kassel,en,158,priority_review
+city_guide,hotel-heritage/europe/de/freiburg.json,Freiburg,en,159,priority_review
+city_guide,hotel-heritage/europe/de/goettingen.json,Göttingen,en,159,priority_review
+feature,hotel-heritage/features/history-topics.json#bayreuth-opera-auditorium,Bayreuth,en,159,priority_review
+feature,hotel-heritage/features/history-topics.json#speyer-cathedral-vaults,Speyer,en,159,priority_review
+feature,hotel-heritage/features/history-topics.json#naumburg-west-choir,Naumburg,en,160,priority_review
+feature,hotel-heritage/features/history-topics.json#weimar-library-and-writers,Weimar,en,160,priority_review
+city_guide,hotel-heritage/europe/de/bottrop.json,Bottrop,en,161,priority_review
+city_guide,hotel-heritage/europe/de/hamburg.json,Hamburg,en,161,priority_review
+city_guide,hotel-heritage/europe/de/paderborn.json,Paderborn,en,161,priority_review
+city_guide,hotel-heritage/europe/de/pforzheim.json,Pforzheim,en,161,priority_review
+city_guide,hotel-heritage/europe/de/celle.json,Celle,en,162,priority_review
+city_guide,hotel-heritage/europe/de/cologne.json,Cologne,en,162,priority_review
+city_guide,hotel-heritage/europe/de/duisburg.json,Duisburg,en,162,priority_review
+feature,hotel-heritage/features/history-topics.json#trier-porta-nigra,Trier,en,162,priority_review
+city_guide,hotel-heritage/europe/de/karlsruhe.json,Karlsruhe,en,164,priority_review
+city_guide,hotel-heritage/europe/de/frankfurt.json,Frankfurt,en,165,priority_review
+city_guide,hotel-heritage/europe/de/passau.json,Passau,en,165,priority_review
+feature,hotel-heritage/features/history-topics.json#vichy-hall-des-sources,Vichy,en,165,priority_review
+feature,hotel-heritage/features/history-topics.json#dresden-zwinger-collections,Dresden,en,168,priority_review
+feature,hotel-heritage/features/history-topics.json#potsdam-sanssouci-and-new-palace,Potsdam,en,168,priority_review
+feature,hotel-heritage/features/history-topics.json#wurzburg-staircase,Würzburg,en,169,priority_review
+city_guide,hotel-heritage/europe/de/koblenz.json,Koblenz,en,170,priority_review
+feature,hotel-heritage/features/history-topics.json#goslar-ore-and-town,Goslar,en,171,priority_review
+feature,hotel-heritage/features/history-topics.json#goslar-mining-water,Goslar,en,172,priority_review
+city_guide,hotel-heritage/europe/hu/tata.json,Tata,en,175,priority_review
+city_guide,hotel-heritage/europe/de/bielefeld.json,Bielefeld,en,178,priority_review
+city_guide,hotel-heritage/europe/hu/godollo.json,Gödöllö,en,179,priority_review
+feature,hotel-heritage/features/history-topics.json#lubeck-gate-and-warehouses,Lübeck,en,181,priority_review
+city_guide,hotel-heritage/europe/hu/veszprem.json,Veszprem,en,182,priority_review
+city_guide,hotel-heritage/europe/hr/trogir.json,Trogir,en,183,priority_review
+city_guide,hotel-heritage/europe/hu/szentendre.json,Szentendre,en,184,priority_review
+feature,hotel-heritage/features/history-topics.json#lubeck-market-and-st-marys,Lübeck,en,184,priority_review
+city_guide,hotel-heritage/europe/hr/dubrovnik.json,Dubrovnik,en,185,priority_review
+city_guide,hotel-heritage/europe/hu/szekesfehervar.json,Székesfehérvár,en,185,priority_review
+city_guide,hotel-heritage/europe/si/koper.json,Koper,en,185,priority_review
+city_guide,hotel-heritage/europe/hr/krk.json,Krk,en,187,priority_review
+city_guide,hotel-heritage/europe/al/tirana.json,Tirana,en,188,priority_review
+city_guide,hotel-heritage/europe/hu/visegrad.json,Visegrad,en,188,priority_review
+city_guide,hotel-heritage/europe/ba/konjic.json,Konjic,en,189,priority_review
+city_guide,hotel-heritage/europe/me/budva.json,Budva,en,189,priority_review
+city_guide,hotel-heritage/europe/at/steyr.json,Steyr,en,190,priority_review
+city_guide,hotel-heritage/europe/ba/banja-luka.json,Banja Luka,en,190,priority_review
+city_guide,hotel-heritage/europe/ba/travnik.json,Travnik,en,190,priority_review
+feature,hotel-heritage/features/history-topics.json#quedlinburg-castle-hill,Quedlinburg,en,191,priority_review
+city_guide,hotel-heritage/europe/hr/osijek.json,Osijek,en,192,priority_review
+feature,hotel-heritage/features/history-topics.json#aachen-palace,Aachen,en,192,priority_review
+city_guide,hotel-heritage/europe/ba/sarajevo.json,Sarajevo,en,193,priority_review
+city_guide,hotel-heritage/europe/hr/hvar.json,Hvar,en,193,priority_review
+city_guide,hotel-heritage/europe/hu/tihany.json,Tihany,en,193,priority_review
+city_guide,hotel-heritage/europe/si/bled.json,Bled,en,194,priority_review
+city_guide,hotel-heritage/europe/si/celje.json,Celje,en,194,priority_review
+city_guide,hotel-heritage/europe/si/piran.json,Piran,en,194,priority_review
+city_guide,hotel-heritage/europe/si/ptuj.json,Ptuj,en,194,priority_review
+city_guide,hotel-heritage/europe/hu/keszthely.json,Keszthely,en,195,priority_review
+city_guide,hotel-heritage/europe/ba/blagaj.json,Blagaj,en,196,priority_review
+city_guide,hotel-heritage/europe/hr/porec.json,Poreč,en,196,priority_review
+city_guide,hotel-heritage/europe/si/skofja-loka.json,Skofja Loka,en,196,priority_review
+feature,hotel-heritage/features/history-topics.json#aachen-treasury,Aachen,en,196,priority_review
+city_guide,hotel-heritage/europe/hr/rijeka.json,Rijeka,en,197,priority_review
+city_guide,hotel-heritage/europe/hr/split.json,Split,en,197,priority_review
+city_guide,hotel-heritage/europe/hu/esztergom.json,Esztergom,en,197,priority_review
+city_guide,hotel-heritage/europe/ba/mostar.json,Mostar,en,198,priority_review
+city_guide,hotel-heritage/europe/hu/debrecen.json,Debrecen,en,198,priority_review
+city_guide,hotel-heritage/europe/gb/llandudno.json,Llandudno,en,199,priority_review
+city_guide,hotel-heritage/europe/hr/rovinj.json,Rovinj,en,199,priority_review
+city_guide,hotel-heritage/europe/hu/pecs.json,Pecs,en,199,priority_review
+city_guide,hotel-heritage/europe/hu/gyor.json,Györ,en,200,priority_review
+city_guide,hotel-heritage/europe/hr/zagreb.json,Zagreb,en,201,priority_review
+city_guide,hotel-heritage/europe/si/postojna.json,Postojna,en,202,priority_review
+city_guide,hotel-heritage/europe/si/ljubljana.json,Ljubljana,en,203,priority_review
+city_guide,hotel-heritage/europe/hu/kecskemet.json,Kecskemét,en,204,priority_review
+city_guide,hotel-heritage/europe/hr/pula.json,Pula,en,205,priority_review
+city_guide,hotel-heritage/europe/hr/varazdin.json,Varaždin,en,205,priority_review
+city_guide,hotel-heritage/europe/me/herceg-novi.json,Herceg Novi,en,205,priority_review
+feature,hotel-heritage/features/history-topics.json#quedlinburg-timber-framed-streets,Quedlinburg,en,205,priority_review
+city_guide,hotel-heritage/north-america/ca/calgary.json,"Calgary, Alberta",en,206,priority_review
+city_guide,hotel-heritage/europe/se/jarvso.json,Järvsö,en,207,priority_review
+city_guide,hotel-heritage/europe/si/maribor.json,Maribor,en,207,priority_review
+city_guide,hotel-heritage/europe/at/krems.json,Krems an der Donau,en,209,priority_review
+city_guide,hotel-heritage/europe/es/fuengirola.json,Fuengirola,en,210,priority_review
+city_guide,hotel-heritage/oceania/au/cape-schanck.json,"Cape Schanck, Victoria",en,210,priority_review
+city_guide,hotel-heritage/europe/hu/sopron.json,Sopron,en,211,priority_review
+city_guide,hotel-heritage/europe/hu/tokaj.json,Tokaj,en,211,priority_review
+city_guide,hotel-heritage/europe/sk/bardejov.json,Bardejov,en,211,priority_review
+city_guide,hotel-heritage/europe/cz/trebic.json,Trebic,en,212,priority_review
+city_guide,hotel-heritage/europe/de/neu-ulm.json,Neu-Ulm,en,213,priority_review
+city_guide,hotel-heritage/europe/hu/szeged.json,Szeged,en,213,priority_review
+city_guide,hotel-heritage/europe/sk/kosice.json,Kosice,en,213,priority_review
+city_guide,hotel-heritage/europe/sk/trnava.json,Trnava,en,215,priority_review
+city_guide,hotel-heritage/europe/at/linz.json,Linz,en,217,priority_review
+city_guide,hotel-heritage/europe/cz/olomouc.json,Olomouc,en,217,priority_review
+city_guide,hotel-heritage/europe/hu/eger.json,Eger,en,221,priority_review
+city_guide,hotel-heritage/europe/at/graz.json,Graz,en,223,priority_review
+city_guide,hotel-heritage/europe/sk/nitra.json,Nitra,en,223,priority_review
+city_guide,hotel-heritage/europe/cz/litomysl.json,Litomysl,en,224,priority_review
+city_guide,hotel-heritage/europe/cz/plzen.json,Plzen,en,226,priority_review
+city_guide,hotel-heritage/europe/sk/trencin.json,Trencin,en,226,priority_review
+city_guide,hotel-heritage/europe/cz/brno.json,Brno,en,227,priority_review
+city_guide,hotel-heritage/europe/cz/frantiskovy-lazne.json,Frantiskovy Lazne,en,227,priority_review
+city_guide,hotel-heritage/europe/sk/levoca.json,Levoča,en,228,priority_review
+city_guide,hotel-heritage/europe/cz/lednice.json,Lednice na Morave,en,229,priority_review
+city_guide,hotel-heritage/europe/sk/banska-stiavnica.json,Banska Stiavnica (Schemnitz),en,229,priority_review
+city_guide,hotel-heritage/asia/id/medan.json,Medan,en,230,priority_review
+city_guide,hotel-heritage/europe/cz/marianske-lazne.json,Marianske Lazne,en,231,priority_review
+city_guide,hotel-heritage/europe/sk/bratislava.json,Bratislava,en,231,priority_review
+city_guide,hotel-heritage/europe/at/hallstatt.json,Hallstatt,en,232,priority_review
+city_guide,hotel-heritage/europe/at/melk.json,Melk,en,236,priority_review
+city_guide,hotel-heritage/europe/it/montecatini-terme.json,Montecatini Terme,en,241,priority_review
+city_guide,hotel-heritage/europe/de/bad-kissingen.json,Bad Kissingen,en,243,priority_review
+city_guide,hotel-heritage/europe/cz/karlovy-vary.json,Karlovy Vary,en,246,priority_review
+city_guide,hotel-heritage/europe/de/bad-ems.json,Bad Ems,en,252,priority_review
+city_guide,hotel-heritage/europe/be/spa.json,Spa,en,253,priority_review
+city_guide,hotel-heritage/europe/de/baden-baden.json,Baden-Baden,en,253,priority_review
+city_guide,hotel-heritage/europe/at/baden-bei-wien.json,Baden,en,273,priority_review
+city_guide,hotel-heritage/europe/de/naumburg.json,Naumburg,en,274,priority_review
+city_guide,hotel-heritage/europe/cz/kutna-hora.json,Kutna Hora,en,275,priority_review
+city_guide,hotel-heritage/europe/de/hoxter.json,Höxter,en,275,priority_review
+city_guide,hotel-heritage/europe/de/speyer.json,Speyer,en,278,priority_review
+city_guide,hotel-heritage/europe/de/maulbronn.json,Maulbronn,en,279,priority_review
+city_guide,hotel-heritage/europe/de/lorsch.json,Lorsch,en,283,priority_review
+city_guide,hotel-heritage/europe/de/schwerin.json,Schwerin,en,286,priority_review
+city_guide,hotel-heritage/europe/de/eisenach.json,Eisenach,en,291,priority_review
+city_guide,hotel-heritage/europe/de/augsburg.json,Augsburg,en,293,priority_review
+city_guide,hotel-heritage/europe/de/hildesheim.json,Hildesheim,en,295,priority_review
+city_guide,hotel-heritage/europe/de/wismar.json,Wismar,en,295,priority_review
+city_guide,hotel-heritage/europe/es/merida-es.json,Merida,en,297,priority_review
+city_guide,hotel-heritage/europe/de/dessau.json,Dessau,en,298,priority_review
+city_guide,hotel-heritage/europe/de/bayreuth.json,Bayreuth,en,299,priority_review
+city_guide,hotel-heritage/europe/es/caceres.json,Caceres,en,299,priority_review
+city_guide,hotel-heritage/europe/de/wittenberg.json,Wittenberg,en,300,priority_review
+city_guide,hotel-heritage/europe/de/worms.json,Worms,en,302,priority_review
+city_guide,hotel-heritage/europe/de/dresden.json,Dresden,en,303,priority_review
+city_guide,hotel-heritage/europe/fr/vichy.json,Vichy,en,305,priority_review
+city_guide,hotel-heritage/europe/it/lucca.json,Lucca,en,305,priority_review
+city_guide,hotel-heritage/europe/pt/braga.json,Braga,en,305,priority_review
+city_guide,hotel-heritage/europe/de/potsdam.json,Potsdam,en,306,priority_review
+city_guide,hotel-heritage/europe/de/wurzburg.json,Würzburg,en,308,priority_review
+city_guide,hotel-heritage/europe/es/tarragona.json,Tarragona,en,308,priority_review
+city_guide,hotel-heritage/europe/pt/coimbra.json,Coimbra,en,308,priority_review
+city_guide,hotel-heritage/europe/de/stralsund.json,Stralsund,en,312,priority_review
+city_guide,hotel-heritage/europe/de/trier.json,Trier,en,312,priority_review
+city_guide,hotel-heritage/europe/de/weimar.json,Weimar,en,313,priority_review
+city_guide,hotel-heritage/europe/pt/guimaraes.json,Guimaraes,en,314,priority_review
+city_guide,hotel-heritage/europe/de/leipzig.json,Leipzig,en,315,priority_review
+city_guide,hotel-heritage/europe/de/quedlinburg.json,Quedlinburg,en,315,priority_review
+city_guide,hotel-heritage/europe/es/santiago-compostela.json,Santiago de Compostela,en,316,priority_review
+city_guide,hotel-heritage/europe/it/genoa.json,Genoa,en,317,priority_review
+city_guide,hotel-heritage/europe/at/innsbruck.json,Innsbruck,en,318,priority_review
+city_guide,hotel-heritage/europe/es/salamanca.json,Salamanca,en,318,priority_review
+city_guide,hotel-heritage/europe/es/cuenca-es.json,Cuenca,en,319,priority_review
+city_guide,hotel-heritage/europe/it/vicenza.json,Vicenza,en,319,priority_review
+city_guide,hotel-heritage/europe/pt/tomar.json,Tomar,en,319,priority_review
+city_guide,hotel-heritage/europe/de/bamberg.json,Bamberg,en,321,priority_review
+city_guide,hotel-heritage/europe/de/bremen.json,Bremen,en,321,priority_review
+city_guide,hotel-heritage/europe/de/regensburg.json,Regensburg,en,321,priority_review
+city_guide,hotel-heritage/europe/it/mantua.json,Mantua,en,321,priority_review
+city_guide,hotel-heritage/europe/de/goslar.json,Goslar,en,323,priority_review
+city_guide,hotel-heritage/europe/fr/rouen.json,Rouen,en,324,priority_review
+city_guide,hotel-heritage/europe/fr/dijon.json,Dijon,en,326,priority_review
+city_guide,hotel-heritage/europe/it/urbino.json,Urbino,en,326,priority_review
+city_guide,hotel-heritage/europe/de/heilbronn.json,Heilbronn,en,328,priority_review
+city_guide,hotel-heritage/europe/fr/chartres.json,Chartres,en,328,priority_review
+city_guide,hotel-heritage/europe/de/neuss.json,Neuss,en,330,priority_review
+city_guide,hotel-heritage/europe/fr/tours.json,Tours,en,330,priority_review
+city_guide,hotel-heritage/europe/pt/sintra.json,Sintra,en,330,priority_review
+city_guide,hotel-heritage/europe/de/offenbach.json,Offenbach,en,332,priority_review
+city_guide,hotel-heritage/europe/de/wetzlar.json,Wetzlar,en,336,priority_review
+city_guide,hotel-heritage/europe/de/marburg.json,Marburg,en,337,priority_review
+city_guide,hotel-heritage/europe/de/mannheim.json,Mannheim,en,341,priority_review
+city_guide,hotel-heritage/europe/de/reutlingen.json,Reutlingen,en,343,priority_review
+city_guide,hotel-heritage/europe/de/lubeck.json,Lübeck,en,344,priority_review
+feature,hotel-heritage/features/history-topics.json#dubai-creek,Dubai Creek,en,344,priority_review
+city_guide,hotel-heritage/europe/de/hanau.json,Hanau,en,345,priority_review
+city_guide,hotel-heritage/europe/it/assisi.json,Assisi,en,345,priority_review
+feature,hotel-heritage/features/history-topics.json#savoy-strand,The Savoy and the Strand,en,345,priority_review
+city_guide,hotel-heritage/europe/gb/liverpool.json,Liverpool,en,346,priority_review
+city_guide,hotel-heritage/europe/de/krefeld.json,Krefeld,en,347,priority_review
+city_guide,hotel-heritage/europe/fr/carcassonne.json,Carcassonne,en,349,priority_review
+city_guide,hotel-heritage/europe/fr/arles.json,Arles,en,351,priority_review
+city_guide,hotel-heritage/europe/gb/york.json,York,en,353,priority_review
+city_guide,hotel-heritage/europe/es/segovia.json,Segovia,en,355,priority_review
+city_guide,hotel-heritage/europe/gb/oxford.json,Oxford,en,355,priority_review
+city_guide,hotel-heritage/europe/it/venice.json,Venice,en,355,priority_review
+city_guide,hotel-heritage/europe/fr/nancy.json,Nancy,en,356,priority_review
+city_guide,hotel-heritage/europe/it/padua.json,Padua,en,356,priority_review
+city_guide,hotel-heritage/europe/es/avila.json,Avila,en,357,priority_review
+city_guide,hotel-heritage/europe/it/ravenna.json,Ravenna,en,357,priority_review
+city_guide,hotel-heritage/europe/it/ferrara.json,Ferrara,en,358,priority_review
+city_guide,hotel-heritage/europe/it/verona.json,Verona,en,358,priority_review
+city_guide,hotel-heritage/europe/de/aachen.json,Aachen,en,360,priority_review
+city_guide,hotel-heritage/europe/es/seville.json,Seville,en,360,priority_review
+city_guide,hotel-heritage/europe/it/bologna.json,Bologna,en,360,priority_review
+city_guide,hotel-heritage/europe/nl/amsterdam.json,Amsterdam,en,360,priority_review
+city_guide,hotel-heritage/europe/ru/makhachkala.json,Makhachkala,en,360,priority_review
+city_guide,hotel-heritage/europe/es/toledo.json,Toledo,en,361,priority_review
+city_guide,hotel-heritage/europe/fr/reims.json,Reims,en,361,priority_review
+city_guide,hotel-heritage/middle-east/bh/muharraq.json,Al Muharraq,en,361,priority_review
+city_guide,hotel-heritage/africa/eg/luxor.json,Luxor,en,362,priority_review
+city_guide,hotel-heritage/europe/es/granada.json,Granada,en,363,priority_review
+city_guide,hotel-heritage/europe/fr/avignon.json,Avignon,en,363,priority_review
+city_guide,hotel-heritage/north-america/ca/toronto.json,"Toronto, Ontario",en,363,priority_review
+city_guide,hotel-heritage/asia/vn/ho-chi-minh-city.json,Ho Chi Minh City,en,365,priority_review
+city_guide,hotel-heritage/asia/in/jaipur.json,"Jaipur, Rajasthan",en,366,priority_review
+city_guide,hotel-heritage/europe/it/pisa.json,Pisa,en,367,priority_review
+city_guide,hotel-heritage/europe/be/ghent.json,Ghent,en,368,priority_review
+city_guide,hotel-heritage/europe/gb/edinburgh.json,Edinburgh,en,368,priority_review
+feature,hotel-heritage/features/history-topics.json#chandgazi-mosque,Chandgazi Bhuiyan Mosque,en,368,priority_review
+city_guide,hotel-heritage/asia/in/agra.json,"Agra, Uttar Pradesh",en,369,priority_review
+feature,hotel-heritage/features/history-topics.json#ahsan-manzil,Ahsan Manzil,en,369,priority_review
+city_guide,hotel-heritage/europe/pt/lisbon.json,Lisbon,en,370,priority_review
+city_guide,hotel-heritage/europe/de/heidelberg.json,Heidelberg,en,371,priority_review
+city_guide,hotel-heritage/europe/it/siena.json,Siena,en,371,priority_review
+feature,hotel-heritage/features/history-topics.json#imam-shamil,Imam Shamil,en,371,priority_review
+city_guide,hotel-heritage/europe/de/aalen.json,Aalen,en,372,priority_review
+city_guide,hotel-heritage/europe/gb/bath.json,Bath,en,372,priority_review
+city_guide,hotel-heritage/north-america/ca/quebec-city.json,"Quebec, Quebec",en,373,priority_review
+city_guide,hotel-heritage/asia/vn/hoi-an.json,Hoi An,en,374,priority_review
+city_guide,hotel-heritage/europe/ie/dublin.json,Dublin,en,374,priority_review
+city_guide,hotel-heritage/middle-east/bh/manama.json,Manama,en,375,priority_review
+city_guide,hotel-heritage/africa/ke/nairobi.json,Nairobi,en,376,priority_review
+city_guide,hotel-heritage/europe/at/salzburg.json,Salzburg,en,378,priority_review
+city_guide,hotel-heritage/europe/it/trieste.json,Trieste,en,381,priority_review
+city_guide,hotel-heritage/middle-east/jo/amman.json,Amman,en,382,priority_review
+city_guide,hotel-heritage/asia/jp/kyoto.json,Kyoto,en,383,priority_review
+city_guide,hotel-heritage/middle-east/lb/beirut.json,Beirut,en,383,priority_review
+city_guide,hotel-heritage/asia/ph/manila.json,Manila,en,389,priority_review
+city_guide,hotel-heritage/asia/in/kolkata.json,Kolkata,en,392,priority_review
+city_guide,hotel-heritage/north-america/us/new-york-city.json,New York City,en,392,priority_review
+city_guide,hotel-heritage/asia/np/kathmandu.json,Kathmandu,en,394,priority_review
+city_guide,hotel-heritage/asia/id/jakarta.json,Jakarta,en,395,priority_review
+city_guide,hotel-heritage/south-america/ar/buenos-aires.json,Buenos Aires,en,396,priority_review
+city_guide,hotel-heritage/middle-east/sa/riyadh.json,Riyadh,en,398,priority_review
+city_guide,hotel-heritage/asia/bd/sylhet.json,Sylhet,en,399,priority_review
+city_guide,hotel-heritage/asia/my/kuala-lumpur.json,Kuala Lumpur,en,399,priority_review
+city_guide,hotel-heritage/asia/jp/tokyo.json,Tokyo,en,400,priority_review
+city_guide,hotel-heritage/asia/lk/colombo.json,Colombo,en,400,priority_review
+city_guide,hotel-heritage/asia/pk/lahore.json,Lahore,en,403,priority_review
+city_guide,hotel-heritage/oceania/au/sydney.json,"Sydney, New South Wales",en,404,priority_review
+city_guide,hotel-heritage/middle-east/sa/madinah.json,Madinah,en,405,priority_review
+city_guide,hotel-heritage/africa/eg/cairo.json,Cairo,en,407,priority_review
+city_guide,hotel-heritage/asia/in/delhi.json,Delhi,en,408,priority_review
+city_guide,hotel-heritage/asia/bd/cox-s-bazar.json,Cox's Bazar,en,410,priority_review
+city_guide,hotel-heritage/asia/sg/singapore.json,Singapore,en,410,priority_review
+city_guide,hotel-heritage/africa/ma/marrakech.json,Marrakech,en,411,priority_review
+city_guide,hotel-heritage/africa/za/cape-town.json,Cape Town,en,411,priority_review
+city_guide,hotel-heritage/asia/hk/hong-kong.json,Hong Kong,en,413,priority_review
+city_guide,hotel-heritage/africa/eg/alexandria.json,Alexandria,en,414,priority_review
+city_guide,hotel-heritage/middle-east/sa/jeddah.json,Jeddah,en,414,priority_review
+city_guide,hotel-heritage/europe/it/rome.json,Rome,en,415,priority_review
+city_guide,hotel-heritage/north-america/cu/havana.json,Havana,en,415,priority_review
+city_guide,hotel-heritage/asia/vn/hanoi.json,Hanoi,en,417,priority_review
+city_guide,hotel-heritage/middle-east/sa/makkah.json,Makkah,en,421,priority_review
+city_guide,hotel-heritage/asia/bd/chattogram.json,Chattogram,en,424,priority_review
+city_guide,hotel-heritage/asia/th/bangkok.json,Bangkok,en,425,priority_review
+city_guide,hotel-heritage/middle-east/ae/abu-dhabi.json,Abu Dhabi,en,430,priority_review
+city_guide,hotel-heritage/middle-east/om/muscat.json,Muscat,en,430,priority_review
+city_guide,hotel-heritage/europe/fr/bordeaux.json,Bordeaux,en,435,priority_review
+city_guide,hotel-heritage/asia/in/mumbai.json,"Mumbai, Maharashtra",en,437,priority_review
+city_guide,hotel-heritage/middle-east/ae/sharjah.json,Sharjah,en,437,priority_review
+city_guide,hotel-heritage/asia/kz/almaty.json,Almaty,en,441,priority_review
+city_guide,hotel-heritage/middle-east/qa/doha.json,Doha,en,441,priority_review
+city_guide,hotel-heritage/europe/fr/paris.json,Paris,en,446,priority_review
+city_guide,hotel-heritage/europe/de/jena.json,Jena,en,455,expanded_in_checkpoint_48
+city_guide,hotel-heritage/asia/bd/benapole.json,Benapole,en,460,priority_review
+city_guide,hotel-heritage/north-america/gl/ilulissat.json,Ilulissat,en,473,priority_review
+city_guide,hotel-heritage/europe/de/erfurt.json,Erfurt,en,478,expanded_in_checkpoint_48
+city_guide,hotel-heritage/middle-east/tr/istanbul.json,Istanbul,en,482,priority_review
+city_guide,hotel-heritage/africa/gh/accra.json,Accra,en,486,priority_review
+city_guide,hotel-heritage/europe/de/essen.json,Essen,en,488,expanded_in_checkpoint_48
+feature,hotel-heritage/features/property-histories.json#raffles-singapore,Raffles Singapore,en,488,priority_review
+city_guide,hotel-heritage/asia/tj/dushanbe.json,Dushanbe,en,492,priority_review
+city_guide,hotel-heritage/europe/fo/torshavn.json,Tórshavn,en,492,priority_review
+city_guide,hotel-heritage/south-america/gy/georgetown.json,Georgetown,en,500,audited
+city_guide,hotel-heritage/asia/bt/paro.json,Paro,en,501,audited
+city_guide,hotel-heritage/europe/de/munich.json,Munich,en,501,expanded_this_batch
+city_guide,hotel-heritage/asia/in/varanasi.json,"Varanasi, Uttar Pradesh",en,502,audited
+city_guide,hotel-heritage/europe/at/vienna.json,Vienna,en,502,audited
+city_guide,hotel-heritage/north-america/mx/mexico-city.json,Mexico City,en,505,audited
+city_guide,hotel-heritage/north-america/us/new-orleans.json,"New Orleans, Louisiana",en,506,audited
+feature,hotel-heritage/features/property-histories.json#taj-mahal-palace-mumbai,"The Taj Mahal Palace, Mumbai",en,511,audited
+city_guide,hotel-heritage/asia/pk/karachi.json,Karachi,en,512,audited
+city_guide,hotel-heritage/south-america/pe/cusco.json,Cusco,en,513,audited
+city_guide,hotel-heritage/oceania/nz/auckland.json,Auckland,en,516,audited
+city_guide,hotel-heritage/asia/am/yerevan.json,Yerevan,en,520,audited
+city_guide,hotel-heritage/europe/mk/skopje.json,Skopje,en,524,audited
+city_guide,hotel-heritage/asia/uz/tashkent.json,Tashkent,en,525,audited
+feature,hotel-heritage/features/property-histories.json#intercontinental-dhaka,InterContinental Dhaka,en,527,audited
+city_guide,hotel-heritage/europe/de/wuppertal.json,Wuppertal,en,528,expanded_this_batch
+city_guide,hotel-heritage/africa/sl/freetown.json,Freetown,en,529,audited
+city_guide,hotel-heritage/asia/uz/samarkand.json,Samarkand,en,529,audited
+city_guide,hotel-heritage/europe/de/stuttgart.json,Stuttgart,en,532,expanded_this_batch
+city_guide,hotel-heritage/asia/af/kabul.json,Kabul,en,536,audited
+city_guide,hotel-heritage/europe/be/bruges.json,Bruges,en,536,audited
+city_guide,hotel-heritage/europe/pl/krakow.json,Krakow,en,541,audited
+city_guide,hotel-heritage/europe/es/cordoba.json,Cordoba,en,552,audited
+city_guide,hotel-heritage/europe/hu/budapest.json,Budapest,en,554,audited
+city_guide,hotel-heritage/africa/gh/kumasi.json,Kumasi,en,555,audited
+city_guide,hotel-heritage/europe/it/florence.json,Florence,en,555,audited
+city_guide,hotel-heritage/europe/pt/porto.json,Porto,en,566,audited
+city_guide,hotel-heritage/asia/jp/osaka.json,Osaka,en,568,audited
+city_guide,hotel-heritage/asia/bd/sreemangal.json,Sreemangal,en,570,audited
+city_guide,hotel-heritage/europe/fr/marseille.json,Marseille,en,574,audited
+city_guide,hotel-heritage/europe/cz/prague.json,Prague,en,575,audited
+city_guide,hotel-heritage/europe/fr/lyon.json,Lyon,en,577,audited
+city_guide,hotel-heritage/asia/bd/sona-masjid.json,Sona Masjid (Shibganj),en,582,audited
+city_guide,hotel-heritage/europe/fr/strasbourg.json,Strasbourg,en,586,audited
+city_guide,hotel-heritage/south-america/cl/valparaiso.json,Valparaiso,en,588,audited
+city_guide,hotel-heritage/asia/bd/kuakata.json,Kuakata,en,590,audited
+city_guide,hotel-heritage/asia/bd/bandarban.json,Bandarban,en,593,audited
+city_guide,hotel-heritage/asia/bd/rangamati.json,Rangamati,en,606,audited
+city_guide,hotel-heritage/europe/de/berlin.json,Berlin,en,606,audited
+city_guide,hotel-heritage/asia/bd/mongla.json,Mongla,en,607,audited
+city_guide,hotel-heritage/asia/bd/jashore.json,Jashore,en,637,audited
+city_guide,hotel-heritage/asia/bd/dinajpur.json,Dinajpur,en,723,audited
+city_guide,hotel-heritage/asia/bd/rangpur.json,Rangpur,en,737,audited
+city_guide,hotel-heritage/europe/gb/london.json,London,en,737,audited
+city_guide,hotel-heritage/asia/bd/chandpur.json,Chandpur,en,768,audited
+city_guide,hotel-heritage/asia/bd/noakhali.json,Noakhali (Maijdee),en,783,audited
+city_guide,hotel-heritage/asia/bd/khulna.json,Khulna,en,920,audited
+feature,hotel-heritage/features/dagestan.json,Dagestan,en,1011,audited
+city_guide,hotel-heritage/asia/bd/cumilla.json,Cumilla,en,1036,audited
+city_guide,hotel-heritage/asia/bd/bogura.json,Bogura,en,1068,audited
+city_guide,hotel-heritage/asia/bd/rajshahi.json,Rajshahi,en,1158,audited
+city_guide,hotel-heritage/asia/bd/dhaka.json,Dhaka,en,1264,audited
+city_guide,hotel-heritage/asia/bd/feni.json,Feni,en,1287,audited
+city_guide,hotel-heritage/middle-east/ae/dubai.json,Dubai,en,1444,audited
+localized_guide,hotel-heritage/localized/es/buenos-aires.json,Buenos Aires,es,294,priority_review
+localized_guide,hotel-heritage/localized/fr/paris.json,Paris,fr,308,priority_review
+localized_guide,hotel-heritage/localized/ja/tokyo.json,東京,ja,30,priority_review
+localized_guide,hotel-heritage/localized/ru/makhachkala.json,Махачкала,ru,207,priority_review
+localized_guide,hotel-heritage/localized/ru/dagestan.json,Дагестан,ru,580,audited

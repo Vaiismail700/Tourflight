@@ -1,0 +1,50 @@
+{
+  "base": "Tourflight_Checkpoint_04.zip",
+  "completed_new_city_guides": 3,
+  "pending_toward_1000_new_city_guides": 997,
+  "completed_new_feature_articles": 6,
+  "total_new_english_articles": 9,
+  "city_guides_before": 171,
+  "city_guides_after": 174,
+  "catalogue_destinations": 50359,
+  "catalogue_destinations_pending": 50185,
+  "existing_feature_articles_preserved": 33,
+  "new_urls": [
+    "/hotels/europe/de/Dessau.html",
+    "/hotels/europe/de/Eisenach.html",
+    "/hotels/europe/de/Potsdam.html",
+    "/hotels/history/dessau-bauhaus-school-and-masters-houses/",
+    "/hotels/history/dessau-toerten-housing/",
+    "/hotels/history/eisenach-bachhaus-birthplace-tradition/",
+    "/hotels/history/eisenach-wartburg-layers/",
+    "/hotels/history/potsdam-cecilienhof/",
+    "/hotels/history/potsdam-sanssouci-and-new-palace/"
+  ],
+  "checks": {
+    "renderer_canonical_sitemap_article_schema_and_links": "pass (catalogue fixture)",
+    "max_eight_word_sequence_overlap_against_other_english_articles_by_url": {
+      "/hotels/europe/de/Potsdam.html": 0.0,
+      "/hotels/europe/de/Dessau.html": 0.0,
+      "/hotels/europe/de/Eisenach.html": 0.0,
+      "/hotels/history/dessau-toerten-housing/": 0.0,
+      "/hotels/history/potsdam-cecilienhof/": 0.0,
+      "/hotels/history/eisenach-bachhaus-birthplace-tradition/": 0.0,
+      "/hotels/history/potsdam-sanssouci-and-new-palace/": 0.0,
+      "/hotels/history/eisenach-wartburg-layers/": 0.0,
+      "/hotels/history/dessau-bauhaus-school-and-masters-houses/": 0.0
+    },
+    "existing_files_with_modified_bytes": [
+      "HISTORY_COVERAGE.csv",
+      "hotel-heritage/features/history-topics.json"
+    ],
+    "existing_history_topics_preserved_as_identical_records": true,
+    "existing_jpeg_files": 399,
+    "distinct_jpegs_referenced_in_heritage_photo_metadata": 399,
+    "incomplete_credit_metadata": []
+  },
+  "limitations": [
+    "No exhaustive external plagiarism or rights review of legacy text and images.",
+    "New English articles use sources matched to the topics. No third-party images added.",
+    "The renderer was exercised locally with a catalogue fixture. Production deployment and AdSense approval were not tested."
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "city": "Kingston",
+  "heading": "Kingston",
+  "seoTitle": "Kingston Hotels and Travel Guide: Bob Marley Museum",
+  "summary": "Plan a trip to Kingston with tips on Bob Marley Museum, where to stay near New Kingston, local food, four mapped stops and monthly weather.",
+  "historyTitle": "Songs carried from a capital",
+  "focus": "Songs carried from a capital",
+  "history": [
+    "Kingston grew after the 1692 earthquake devastated Port Royal. Its harbour connected people and goods across the Caribbean. Centuries later recording studios and sound systems put neighbourhoods of the city on a worldwide musical map. Listen for the link between producers, musicians and audiences."
+  ],
+  "photo": {
+    "author": "Anatoly Terentiev",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Downtown_Kingston_waterfront.jpg",
+    "w": 500,
+    "h": 375,
+    "commonsCopy": true,
+    "file": "tf-kingston-jm-1.jpg",
+    "caption": "Downtown waterfront · Kingston",
+    "alt": "Downtown waterfront, Kingston"
+  },
+  "walk": {
+    "title": "Four places to explore in Kingston",
+    "text": "Begin with Bob Marley Museum if you have only part of a day in Kingston. Allow 2 hours and 50 minutes for the first two visits and 4 hours and 5 minutes for the other two. These are suggested amounts of time at the places themselves. Add journeys, ticket queues, meals and a margin for the return. Treat this as a shortlist for several outings. The list order is for comparing places, and some excursions need a day of their own."
+  },
+  "stay": {
+    "title": "Where to stay in Kingston",
+    "text": "For a first stay in Kingston, compare addresses in New Kingston and the waterfront. New Kingston works for organised rides to music venues. A waterfront room suits early gallery visits. Ask the hotel to arrange trusted transport after dark and check local advice for each route. Ask about secure luggage storage and a convenient pickup point. Before paying more to stay near Bob Marley Museum, calculate how many times you expect to go there. For a single outing the premium on every night may exceed the return fare. A saving on the trip back after dinner, repeated throughout the stay, can be worth considerably more."
+  },
+  "fieldGuide": {
+    "stops": [
+      [
+        "Bob Marley Museum",
+        "Reserve a tour at the former Hope Road home.",
+        "https://www.google.com/maps/search/?api=1&query=Bob%20Marley%20Museum%2C%20Kingston%2C%20Jamaica"
+      ],
+      [
+        "National Gallery of Jamaica",
+        "Find work responding to independence and urban life.",
+        "https://www.google.com/maps/search/?api=1&query=National%20Gallery%20of%20Jamaica%2C%20Kingston%2C%20Jamaica"
+      ],
+      [
+        "Devon House",
+        "Look for the story of George Stiebel and his household.",
+        "https://www.google.com/maps/search/?api=1&query=Devon%20House%2C%20Kingston%2C%20Jamaica"
+      ],
+      [
+        "Port Royal",
+        "Check access to the fort and earthquake exhibits.",
+        "https://www.google.com/maps/search/?api=1&query=Port%20Royal%2C%20Kingston%2C%20Jamaica"
+      ]
+    ],
+    "priority": 0,
+    "minutes": [
+      80,
+      90,
+      85,
+      160
+    ],
+    "climate": [
+      [
+        "January",
+        25.5,
+        33,
+        11.0
+      ],
+      [
+        "February",
+        25.6,
+        19,
+        11.4
+      ],
+      [
+        "March",
+        26.1,
+        29,
+        11.9
+      ],
+      [
+        "April",
+        27.0,
+        41,
+        12.4
+      ],
+      [
+        "May",
+        27.4,
+        111,
+        12.8
+      ],
+      [
+        "June",
+        27.5,
+        89,
+        13.1
+      ],
+      [
+        "July",
+        27.8,
+        69,
+        13.0
+      ],
+      [
+        "August",
+        28.1,
+        104,
+        12.6
+      ],
+      [
+        "September",
+        28.0,
+        127,
+        12.1
+      ],
+      [
+        "October",
+        27.5,
+        170,
+        11.6
+      ],
+      [
+        "November",
+        26.8,
+        87,
+        11.1
+      ],
+      [
+        "December",
+        26.1,
+        49,
+        10.9
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "title": "Two visits to compare · Bob Marley Museum and National Gallery of Jamaica",
+      "text": "With 1 hour and 20 minutes at Bob Marley Museum, choose one clear focus. Start by locating an object made for ordinary use. Follow its label back to a workshop, household or place on the map. An everyday object can put a complicated sequence of dates into a human lifetime.",
+      "more": [
+        "Give National Gallery of Jamaica a block of about 1 hour and 30 minutes. Ask which works are on view today before setting off through the galleries. Loans and changing installations can alter a familiar collection. Pick one room to explore slowly and leave space for an unexpected discovery.",
+        "Save Bob Marley Museum and National Gallery of Jamaica separately before leaving the hotel. Check the transfer at the hour you intend to travel and leave the second stop flexible until you know the return options."
+      ],
+      "photo": {
+        "author": "Wolmadrian",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Kingston_%281907%29.jpg",
+        "w": 752,
+        "h": 564,
+        "commonsCopy": true,
+        "file": "tf-kingston-jm-2.jpg",
+        "caption": "A historical view from 1907 · Kingston",
+        "alt": "A historical view from 1907, Kingston"
+      }
+    },
+    {
+      "title": "Devon House and Port Royal",
+      "text": "My allowance for Devon House is 1 hour and 25 minutes. Choose one architectural detail to follow through the visit. The same device may appear in a public reception area and a much quieter space, with a change of material or scale reflecting the status of its users.",
+      "more": [
+        "At Port Royal, give yourself about 2 hours and 40 minutes. Treat this as a destination in its own right. Start by locating the return pickup and work back from the last departure you would be comfortable taking. Keep a second departure in reserve where the timetable permits.",
+        "Between Devon House and Port Royal the direct separation is roughly 10 km. Keep a transfer between them in the plan. Check a real route at the intended hour before taking a second booking, since the road journey can be longer."
+      ]
+    },
+    {
+      "title": "A taste of Kingston",
+      "text": "In Kingston, look for ackee and saltfish. Order the traditional breakfast from an established kitchen with dumplings or green banana. Ask for pepper on the side to appreciate the delicate texture of cooked ackee.",
+      "more": []
+    },
+    {
+      "title": "When to visit Kingston",
+      "text": "Temperature changes relatively little around Kingston. The monthly means range from 25.5°C in January to 28.1°C in August. For a day with long outdoor sections, rainfall is the more revealing comparison.",
+      "more": [
+        "Near Kingston, the regional climate model gives February about 19 mm of precipitation and October about 170 mm. These are regional estimates and conditions on the ground vary. They do not measure the number of rainy days. The June daylight window is about 13.1 hours. By comparison the midpoint of December offers roughly 10.9.",
+        "Keep Port Royal for a clear interval and have Bob Marley Museum in mind for a change of weather, subject to admission and any outdoor sections of the visit. For visitors who prefer mild days and less rain, January and February are the two months I would price first. That comparison favours averages near 20°C, lower precipitation and at least eleven hours of light. It leaves out festivals, room prices and school breaks.",
+        "For a longer stay in Kingston, the driest calendar quarter in this comparison is January through March. It averages about 25.7°C with 81 mm of precipitation across those three months. In October through December the corresponding figures are 26.8°C and 306 mm. That is roughly 3.8 times as much precipitation, a reason to keep some dates flexible."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Arrival planning for Kingston · KIN",
+      "text": "If you are flying to Kingston, look up Norman Manley International Airport under the code KIN. To put the scale in perspective, Bob Marley Museum is about 9.4 km from the airport as the crow flies. Use that as a sense of scale. An actual transfer depends on the route, terminal and time of arrival.",
+      "more": [
+        "Norman Manley airport sits on the Palisadoes. Montego Bay is a different gateway across the island. Confirm an airport pickup by flight number and allow for the long road around the harbour.",
+        "With a late arrival, send the hotel your local landing time and the flight code. Check how to enter after the main desk closes. In Kingston, as elsewhere, a room needed immediately after a very early landing may require an arrangement for the previous night."
+      ]
+    },
+    {
+      "title": "A shorter plan around Bob Marley Museum",
+      "text": "If you would prefer to organise Kingston by proximity, try pairing Bob Marley Museum with Devon House. The two map points are about 1.2 km apart in a straight line. Together they call for roughly 2 hr 45 min on site at the suggested pace. Look up the public route before treating this as a walk, particularly where hills or private grounds intervene.",
+      "more": [
+        "Group Devon House with the Hope Road visit. For a port history day compare the waterfront galleries with a drive around the bay towards the former harbour settlement.",
+        "With only a morning available, find out when you can enter Devon House and work backwards. Keep at least 80 minutes for Bob Marley Museum plus the actual connection. If that pushes the start too early, reverse the order or choose one place. An extra hour to explore the surrounding streets can be more enjoyable than standing in a second queue."
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Kingston · Geography and history",
+      "https://en.wikipedia.org/wiki/Kingston,_Jamaica"
+    ],
+    [
+      "Kingston · Wikivoyage travel notes",
+      "https://en.wikivoyage.org/wiki/Kingston_(Jamaica)"
+    ],
+    [
+      "Bob Marley Museum · Visitor information",
+      "https://www.bobmarleymuseum.com/"
+    ],
+    [
+      "National Gallery of Jamaica · Background",
+      "https://en.wikipedia.org/wiki/National_Gallery_of_Jamaica"
+    ],
+    [
+      "Devon House · Background",
+      "https://en.wikipedia.org/wiki/Devon_House"
+    ],
+    [
+      "Port Royal · Background",
+      "https://en.wikipedia.org/wiki/Port_Royal"
+    ],
+    [
+      "NASA POWER · Regional climate data",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-76.793&latitude=17.971&format=JSON"
+    ],
+    [
+      "Norman Manley International Airport (KIN) · Airport profile",
+      "https://ourairports.com/airports/MKJP/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "url": "https://www.bobmarleymuseum.com/",
+      "label": "Bob Marley Museum · Visitor information"
+    },
+    {
+      "section": "chapter-0",
+      "url": "https://en.wikipedia.org/wiki/National_Gallery_of_Jamaica",
+      "label": "National Gallery of Jamaica · Background"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://en.wikipedia.org/wiki/Devon_House",
+      "label": "Devon House · Background"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://en.wikipedia.org/wiki/Port_Royal",
+      "label": "Port Royal · Background"
+    },
+    {
+      "section": "chapter-3",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-76.793&latitude=17.971&format=JSON",
+      "label": "Check the climate data"
+    },
+    {
+      "section": "chapter-4",
+      "url": "https://ourairports.com/airports/MKJP/",
+      "label": "Norman Manley International Airport (KIN)"
+    }
+  ],
+  "revised": "2026-12-21"
+}

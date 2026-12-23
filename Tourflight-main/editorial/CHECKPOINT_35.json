@@ -1,0 +1,21 @@
+{
+  "base": "Tourflight_Checkpoint_34.zip",
+  "total_city_guides": 248,
+  "new_city_guides": 3,
+  "new_features": 7,
+  "city_guides_completed_since_checkpoint_07": 68,
+  "city_guides_remaining": 932,
+  "verified_routes": [
+    "/hotels/europe/hr/Dubrovnik.html",
+    "/hotels/europe/hr/Pula.html",
+    "/hotels/europe/hr/Rovinj.html",
+    "/hotels/history/dubrovnik-after-1667/",
+    "/hotels/history/dubrovnik-maritime-city-walk/",
+    "/hotels/history/dubrovnik-restoration-1990s/",
+    "/hotels/history/pula-arena-outside-the-walls/",
+    "/hotels/history/pula-museum-slope-and-fortress/",
+    "/hotels/history/rovinj-balbi-arch-grisia/",
+    "/hotels/history/rovinj-filling-the-channel/"
+  ],
+  "legacy_rights_review": "Pending"
+}

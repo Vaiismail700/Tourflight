@@ -1,0 +1,7 @@
+# Paste each sponsor URL into its matching row. Leave blank to hide that ad.
+top-1 = https://uuwgc.com/g/nivuprjwkc0b4fad06461242f7bae3/
+top-2 = https://bywiola.com/g/rcev6m907e0b4fad06467337dbd47f/
+left-1 = https://zmgig.com/g/hphyrzofyp0b4fad06467801e98dae/
+left-2 = https://ntzgd.com/g/vdi4nbdn0t0b4fad064615fcaa1c5f/
+right-1 = https://rcpsj.com/g/i2t75blbqe0b4fad0646da5f34c616/
+right-2 = https://dorinebeaumont.com/g/84e1j7pvh10b4fad0646f271888eea/

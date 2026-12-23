@@ -1,0 +1,17 @@
+{
+  "base": "Tourflight_Checkpoint_20.zip",
+  "total_city_guides": 210,
+  "new_city_guides": 2,
+  "new_features": 4,
+  "city_guides_completed_since_checkpoint_07": 30,
+  "city_guides_remaining": 970,
+  "verified_routes": [
+    "/hotels/europe/sk/Bratislava.html",
+    "/hotels/europe/sk/Kosice.html",
+    "/hotels/history/bratislava-castle-rebuilding/",
+    "/hotels/history/bratislava-coronation-streets/",
+    "/hotels/history/kosice-lower-gate-archaeology/",
+    "/hotels/history/kosice-urban-tower-bell/"
+  ],
+  "legacy_rights_review": "Pending"
+}

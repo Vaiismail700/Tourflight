@@ -1,0 +1,256 @@
+{
+  "city": "Halifax, Nova Scotia",
+  "heading": "Halifax",
+  "seoTitle": "Halifax Travel Guide: Halifax Waterfront Boardwalk",
+  "summary": "Plan a trip to Halifax with tips on Halifax Waterfront Boardwalk, where to stay near the waterfront, local food, four mapped stops and monthly weather.",
+  "historyTitle": "The harbour and the explosion",
+  "focus": "The harbour and the explosion",
+  "history": [
+    "A collision in the Narrows in 1917 devastated communities on both sides of Halifax Harbour. Museum accounts and the rebuilt streets north of downtown bring the event into focus. The harbour remains a busy Atlantic gateway."
+  ],
+  "photo": {
+    "author": "Hayden Soloviev",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Halifax_Public_Gardens_entrance.jpg",
+    "w": 960,
+    "h": 720,
+    "commonsCopy": true,
+    "file": "tf-halifax-ca-1.jpg",
+    "caption": "Public Gardens entrance · Halifax",
+    "alt": "Public Gardens entrance, Halifax"
+  },
+  "walk": {
+    "title": "Four places to explore in Halifax",
+    "text": "With limited time in Halifax, put Halifax Waterfront Boardwalk first. Allow 2 hours and 10 minutes for the first two visits and 2 hours and 15 minutes for the other two. These are suggested amounts of time at the places themselves. Add journeys, ticket queues, meals and a margin for the return. Treat this as a shortlist for several outings. The list order is for comparing places, and some excursions need a day of their own."
+  },
+  "stay": {
+    "title": "Where to stay in Halifax",
+    "text": "Put two areas on your hotel shortlist in Halifax. Start with the waterfront, then check the same dates in North End. Downtown slopes steeply away from the boardwalk. A cheaper inland address may involve several long stairways. Ask about bedroom windows away from deliveries and evening music. Compare the round trip from each room to Halifax Waterfront Boardwalk and repeat the exercise for Hydrostone. If one address saves twenty minutes on a journey you make twice a day, three nights there could free up two hours. That is enough to change what you can see on a short break."
+  },
+  "fieldGuide": {
+    "stops": [
+      [
+        "Halifax Waterfront Boardwalk",
+        "Locate the Dartmouth ferry.",
+        "https://www.google.com/maps/search/?api=1&query=Halifax%20Waterfront%20Boardwalk%2C%20Halifax%2C%20Canada"
+      ],
+      [
+        "Maritime Museum of the Atlantic",
+        "Compare maps before and after the explosion.",
+        "https://www.google.com/maps/search/?api=1&query=Maritime%20Museum%20of%20the%20Atlantic%2C%20Halifax%2C%20Canada"
+      ],
+      [
+        "Halifax Citadel",
+        "Check the harbour sightlines.",
+        "https://www.google.com/maps/search/?api=1&query=Halifax%20Citadel%2C%20Halifax%2C%20Canada"
+      ],
+      [
+        "Hydrostone",
+        "Study the reconstruction blocks.",
+        "https://www.google.com/maps/search/?api=1&query=Hydrostone%2C%20Halifax%2C%20Canada"
+      ]
+    ],
+    "priority": 0,
+    "minutes": [
+      50,
+      80,
+      70,
+      65
+    ],
+    "climate": [
+      [
+        "January",
+        -2.9,
+        107,
+        9.0
+      ],
+      [
+        "February",
+        -2.9,
+        103,
+        10.2
+      ],
+      [
+        "March",
+        -0.3,
+        101,
+        11.6
+      ],
+      [
+        "April",
+        3.8,
+        105,
+        13.3
+      ],
+      [
+        "May",
+        8.4,
+        100,
+        14.6
+      ],
+      [
+        "June",
+        13.2,
+        109,
+        15.4
+      ],
+      [
+        "July",
+        17.6,
+        85,
+        15.1
+      ],
+      [
+        "August",
+        18.4,
+        90,
+        13.9
+      ],
+      [
+        "September",
+        15.8,
+        97,
+        12.3
+      ],
+      [
+        "October",
+        11.0,
+        135,
+        10.7
+      ],
+      [
+        "November",
+        5.7,
+        126,
+        9.3
+      ],
+      [
+        "December",
+        0.8,
+        141,
+        8.6
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "title": "Halifax Waterfront Boardwalk and Maritime Museum of the Atlantic",
+      "text": "A first look at Halifax Waterfront Boardwalk might take 50 minutes. Look for the working edge among the places set aside for leisure. A landing, a retaining wall or a gap in the buildings often explains why the street behind you runs at an unexpected angle.",
+      "more": [
+        "Give Maritime Museum of the Atlantic a block of about 1 hour and 20 minutes. Start by locating an object made for ordinary use. Follow its label back to a workshop, household or place on the map. An everyday object can put a complicated sequence of dates into a human lifetime.",
+        "Save Halifax Waterfront Boardwalk and Maritime Museum of the Atlantic separately before leaving the hotel. Check the transfer at the hour you intend to travel and leave the second stop flexible until you know the return options."
+      ],
+      "photo": {
+        "author": "Tim Bryson",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Welsford-Parker_Monument_at_the_entrance_to_the_Old_Burying_Ground_in_Halifax%2C_Nova_Scotia%2C_Canada_%28cropped%29.jpg",
+        "w": 960,
+        "h": 720,
+        "commonsCopy": true,
+        "file": "tf-halifax-ca-2.jpg",
+        "caption": "Welsford-Parker Monument · Halifax",
+        "alt": "Welsford-Parker Monument, Halifax"
+      }
+    },
+    {
+      "title": "Halifax Citadel and Hydrostone",
+      "text": "For Halifax Citadel, set aside 1 hour and 10 minutes on site. From an authorised viewpoint, find the road, waterway or settlement that gave this position its value. A view towards the place being protected can make more sense of the walls than a photograph of the tallest section.",
+      "more": [
+        "Give Hydrostone a block of about 1 hour and 5 minutes. Keep a group small enough to stand clear of shop entrances. If something catches your eye in a working business, ask a question when the counter is quiet and seek permission before making a photograph.",
+        "The map puts Halifax Citadel and Hydrostone about 2.6 km apart in a straight line. It is worth pricing a one-way ride and taking the slower route back if you still have daylight. The distance by street can be considerably longer."
+      ]
+    },
+    {
+      "title": "A local food stop in Halifax",
+      "text": "One local order worth trying is a Halifax donair. Try the distinctive sweet garlic sauce separately.",
+      "more": []
+    },
+    {
+      "title": "When to visit Halifax",
+      "text": "Packing for Halifax in January and August calls for two different plans. The regional average changes from -2.9°C to 18.4°C, a swing of 21.3 degrees. Leave room for a much colder start or a hotter afternoon than those figures suggest.",
+      "more": [
+        "Near Halifax, the regional climate model gives July about 85 mm of precipitation and December about 141 mm. Those amounts include the water equivalent of any snow. They do not measure the number of rainy days. The June daylight window is about 15.4 hours. By comparison the midpoint of December offers roughly 8.6.",
+        "Keep Halifax Waterfront Boardwalk for a clear interval and have Maritime Museum of the Atlantic in mind for a change of weather, subject to admission and any outdoor sections of the visit. For visitors who prefer mild days and less rain, July and August are the two months I would price first. That comparison favours averages near 20°C, lower precipitation and at least eleven hours of light. It leaves out festivals, room prices and school breaks.",
+        "For a longer stay in Halifax, the driest calendar quarter in this comparison is July through September. It averages about 17.3°C with 272 mm of precipitation across those three months. In October through December the corresponding figures are 5.8°C and 402 mm. The difference works out to about 43 mm per month.",
+        "If you hope to see Halifax Waterfront Boardwalk in daylight, compare May and November in Halifax. The monthly means are fairly close at 8.4°C and 5.7°C respectively. The difference in available light is about 318 minutes per day around midmonth. Check the actual sunset for your date before putting a long outdoor section at the end of the afternoon."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Arrival planning for Halifax · YHZ",
+      "text": "For the journey to Halifax, start your flight comparison with Halifax / Stanfield International Airport, airport code YHZ. On a map the airport and Maritime Museum of the Atlantic are roughly 26 km apart in a direct line. That measurement describes geography only. For a realistic door-to-door time, route the trip to your accommodation at the hour you land.",
+      "more": [
+        "Stanfield is well outside the peninsula. Compare an express bus into Halifax with a Dartmouth drop if your room is across the harbour.",
+        "With a late arrival, send the hotel your local landing time and the flight code. Check how to enter after the main desk closes. In Halifax, as elsewhere, a room needed immediately after a very early landing may require an arrangement for the previous night."
+      ]
+    },
+    {
+      "title": "A shorter plan around Maritime Museum of the Atlantic",
+      "text": "If you would prefer to organise Halifax by proximity, try pairing Maritime Museum of the Atlantic with Halifax Citadel. The two map points are about 730 metres apart in a straight line. Together they call for roughly 2 hr 30 min on site at the suggested pace. Look up the public route before treating this as a walk, particularly where hills or private grounds intervene.",
+      "more": [
+        "For two days in Halifax, try this time budget. Give Maritime Museum of the Atlantic its own morning and keep Halifax Waterfront Boardwalk optional later that day. On a six-hour sightseeing day you would have 3 hours and 50 minutes left for lunch, queues and all journeys. Pairing Halifax Citadel with Hydrostone on the other day leaves 3 hours and 45 minutes for the same extras. Test the longer journeys from the waterfront before booking either pair. If one outing fills a day, drop the optional stop.",
+        "With only a morning available, find out when you can enter Halifax Citadel and work backwards. Keep at least 80 minutes for Maritime Museum of the Atlantic plus the actual connection. If that pushes the start too early, reverse the order or choose one place. An extra hour to explore the surrounding streets can be more enjoyable than standing in a second queue."
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Halifax · Geography and history",
+      "https://en.wikipedia.org/wiki/Halifax,_Nova_Scotia"
+    ],
+    [
+      "Halifax · Wikivoyage travel notes",
+      "https://en.wikivoyage.org/wiki/Halifax"
+    ],
+    [
+      "Maritime Museum of the Atlantic · Background",
+      "https://en.wikipedia.org/wiki/Maritime_Museum_of_the_Atlantic"
+    ],
+    [
+      "Halifax Citadel · Visitor information",
+      "https://www.pc.gc.ca/en/lhn-nhs/ns/halifax"
+    ],
+    [
+      "Hydrostone · Background",
+      "https://en.wikipedia.org/wiki/Hydrostone"
+    ],
+    [
+      "NASA POWER · Regional climate data",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-63.591&latitude=44.648&format=JSON"
+    ],
+    [
+      "Halifax / Stanfield International Airport (YHZ) · Airport profile",
+      "https://ourairports.com/airports/CYHZ/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "url": "https://en.wikipedia.org/wiki/Maritime_Museum_of_the_Atlantic",
+      "label": "Maritime Museum of the Atlantic · Background"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://www.pc.gc.ca/en/lhn-nhs/ns/halifax",
+      "label": "Halifax Citadel · Visitor information"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://en.wikipedia.org/wiki/Hydrostone",
+      "label": "Hydrostone · Background"
+    },
+    {
+      "section": "chapter-3",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-63.591&latitude=44.648&format=JSON",
+      "label": "Check the climate data"
+    },
+    {
+      "section": "chapter-4",
+      "url": "https://ourairports.com/airports/CYHZ/",
+      "label": "Halifax / Stanfield International Airport (YHZ)"
+    }
+  ],
+  "revised": "2026-12-21"
+}

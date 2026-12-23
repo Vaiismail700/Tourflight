@@ -1,0 +1,208 @@
+{
+  "heading": "Lyon",
+  "historyTitle": "From Roman Lugdunum to workers’ Lyon",
+  "summary": "Walk through Roman Fourvière, Renaissance Vieux Lyon, the silk workshops of Croix-Rousse and Lyon’s Resistance history.",
+  "history": [
+    "Walk through Roman Fourvière, Renaissance Vieux Lyon, the silk workshops of Croix-Rousse and Lyon’s Resistance history."
+  ],
+  "chapters": [
+    {
+      "id": "lugdunum",
+      "title": "Fourvière and the Roman city of Lugdunum",
+      "text": "Lyon grew where routes along the Rhône and Saône met. Roman Lugdunum was founded in the first century BCE on the hill now called Fourvière. It became a centre of government in Roman Gaul, with buildings that served public life as well as administration. The ancient theatres on the hill show the scale at which public events could be organised. Their location is also a clue to how different the old city was from the later quarters down by the rivers.",
+      "more": [
+        "A useful first visit follows the change in height from Fourvière to the Saône. It connects two kinds of evidence: excavated structures on the hill and the much later occupied streets in Vieux Lyon. They belong in one city history, but each must be read on its own terms. Foundations of a Roman theatre provide another kind of detail than a later house with an inhabited courtyard."
+      ],
+      "photo": {
+        "file": "history-lyon-2.jpg",
+        "w": 960,
+        "h": 640,
+        "author": "Jacmin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:LYON_La_Croix_Rousse_vue_de_Fourvi%C3%A8re.jpg",
+        "caption": "La Croix-Rousse seen from Fourvière, Lyon",
+        "alt": "La Croix-Rousse seen from Fourvière, Lyon",
+        "context": true
+      }
+    },
+    {
+      "id": "renaissance",
+      "title": "Merchants, printing and the occupied streets of Vieux Lyon",
+      "text": "The city on the Saône became a commercial centre in the late medieval and Renaissance periods. Trade fairs drew merchants with connections well beyond the region. Printing and book commerce were also part of a city able to gather capital, customers and skilled workers. The substantial Renaissance houses in Vieux Lyon are reminders of those networks, and details such as courtyards and passages show how a narrow street frontage could give access to a much larger property.",
+      "more": [
+        "Rather than treating every passage as a shortcut open to the public, check access and consider its former function. Some connected courtyards and surrounding streets within the constraints of a crowded district. A house that faced a commercial lane could contain work and domestic space behind it. That relation between trade and everyday life is a clearer way to read the quarter than a catalogue of handsome facades."
+      ],
+      "photo": {
+        "file": "history-lyon-2.jpg",
+        "w": 960,
+        "h": 640,
+        "author": "Jacmin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:LYON_La_Croix_Rousse_vue_de_Fourvi%C3%A8re.jpg",
+        "caption": "La Croix-Rousse seen from Fourvière, Lyon",
+        "alt": "La Croix-Rousse seen from Fourvière, Lyon",
+        "context": true
+      }
+    },
+    {
+      "id": "silk",
+      "title": "La Croix-Rousse, the silk workshops and the canuts",
+      "text": "La Croix-Rousse preserves a different part of Lyon's trade. The district became strongly associated with silk weaving. Workshops with tall windows and high ceilings could accommodate large looms and let in light for detailed work. To understand the silk business, distinguish the merchant commissioning cloth from the people who owned or worked in particular workshops. Their interests did not always coincide.",
+      "more": [
+        "The revolts of the canuts in 1831 and 1834 show the tensions behind this industry. The fourth arrondissement commemorates them on its town hall. Reading those events while looking at the scale of workshop buildings gives the district a social history alongside its architectural one. The city’s wealth from woven goods depended on people bargaining, working and living on the same hill."
+      ],
+      "photo": {
+        "file": "history-lyon-2.jpg",
+        "w": 960,
+        "h": 640,
+        "author": "Jacmin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:LYON_La_Croix_Rousse_vue_de_Fourvi%C3%A8re.jpg",
+        "caption": "La Croix-Rousse seen from Fourvière, Lyon",
+        "alt": "La Croix-Rousse seen from Fourvière, Lyon"
+      }
+    },
+    {
+      "id": "resistance",
+      "title": "Occupation, resistance and another kind of museum",
+      "text": "In the twentieth century Lyon became a centre of the French Resistance. The city's Resistance museum records that Jean Moulin established himself in Lyon in early 1942 to help bring disparate groups together. The city’s communications and networks made it important for this work. The public commemoration of occupation and resistance belongs to a different kind of history than imperial building or profitable trade. It records activities and people whose work was often deliberately hidden at the time.",
+      "more": [
+        "Give this history a separate visit alongside the Roman sites, Renaissance streets and nineteenth-century workshops. The sequence keeps distinct periods visible and explains why Lyon’s city history extends well beyond the rivers and buildings that first attract a visitor."
+      ],
+      "photo": {
+        "file": "history-lyon-2.jpg",
+        "w": 960,
+        "h": 640,
+        "author": "Jacmin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:LYON_La_Croix_Rousse_vue_de_Fourvi%C3%A8re.jpg",
+        "caption": "La Croix-Rousse seen from Fourvière, Lyon",
+        "alt": "La Croix-Rousse seen from Fourvière, Lyon",
+        "context": true
+      }
+    },
+    {
+      "id": "visit-4",
+      "title": "A closer look at Croix-Rousse Lyon",
+      "text": "A loom needs height, a reliable source of light and room to work around the frame. On the slopes look for groups of tall windows that might have served a workshop. Then imagine carrying valuable cloth downhill through rain. Covered passages take on a practical meaning once the walk becomes a journey with a load that must arrive dry.",
+      "more": [],
+      "photo": {
+        "author": "Aldg692VX",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-lyon.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Lyon-part-dieu-2023.jpg",
+        "w": 960,
+        "h": 642,
+        "commonsCopy": true,
+        "caption": "Part-Dieu skyline · Lyon",
+        "alt": "Part-Dieu skyline · Lyon",
+        "context": false
+      }
+    },
+    {
+      "id": "visit-5",
+      "title": "Follow the bottleneck",
+      "text": "Try working backwards from a finished product or a completed journey. Identify the last task that had to be finished before delivery. What happened if the person or machine responsible was unavailable for an hour? A store of partly completed work can sometimes keep a line moving through an interruption. In other circumstances the whole operation stops. The room allowed for waiting and the distance between successive operations help explain why a seemingly simple change in equipment could alter an entire workplace.",
+      "more": [
+        "For Croix-Rousse Lyon, a useful starting point is the narrowest point in the production sequence. Look for a space where goods or people could wait. Compare the needs of a worker handling raw material with those of the person responsible for dispatch. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "What to expect outdoors in Lyon",
+      "text": "If an evening walk matters to you, compare June with September. At the latitude of Lyon, the two offer roughly 15.5 and 12.2 hours of light a day. Mean temperatures are 19.2°C and 16.8°C respectively. September has about 11 mm less precipitation over the month.",
+      "more": [
+        "At the warm end of the calendar, July (21.7°C, about 69 mm of precipitation) presents a different packing problem from January (1.9°C, about 62 mm of precipitation). The monthly mean includes cool nights. On a sunny afternoon at Croix-Rousse Lyon, the temperature on exposed paving can feel quite different from a shaded street. Carry a layer that will work for the return from Musée des Tissus district. With only about 8.9 hours of light around mid-January, take the outdoor views first and check the return path for ice after a freeze.",
+        "November averages about 87 mm near Lyon, against 50 mm in February. In the wetter period, keep a gap before any timed appointment near Croix-Rousse Lyon. An unexpected shower matters more on a tight connection than it does on a walk you can shorten.",
+        "For Lyon the comparison uses NASA POWER data averaged over January 2001 to December 2025. The totals use the daily precipitation rate multiplied by days in a typical year’s month. The daylight estimate is for midmonth over an unobstructed horizon. Check a local forecast shortly before travelling."
+      ]
+    },
+    {
+      "id": "visit-7",
+      "title": "How much time to set aside",
+      "text": "If you have a morning in Lyon, set aside 80 minutes for Croix-Rousse Lyon. Spend the first 30 finding a public viewpoint and identifying the narrowest point in the production sequence. The remaining 50 minutes are for the part you came to see. When admission involves a tour or a service is in progress, adapt the plan to the host’s arrangements.",
+      "more": [
+        "With three hours available, a further 40 minutes at Musée des Tissus district would leave 60 minutes for the entire journey between stops, a break and any waiting. Check those costs in time before booking a second entrance. If the margin disappears, keep Croix-Rousse Lyon and leave the comparison for a separate visit."
+      ]
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Historic Site of Lyon",
+      "url": "https://whc.unesco.org/en/list/872"
+    },
+    {
+      "section": "chapter-1",
+      "label": "UNESCO · Historic Site of Lyon",
+      "url": "https://whc.unesco.org/en/list/872"
+    },
+    {
+      "section": "chapter-2",
+      "label": "City of Lyon · La Croix-Rousse and the canuts’ revolts",
+      "url": "https://mairie4.lyon.fr/decouvrir-le-4e/infos-sur-votre-arrondissement/presentation-du-4e-arrondissement"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Centre d’Histoire de la Résistance et de la Déportation · Lyon and the Resistance",
+      "url": "https://www.chrd.lyon.fr/chrd/objet-phare-musee/pourquoi-dit-que-lyon-est-la-capitale-de-la-resistance"
+    },
+    {
+      "section": "walk",
+      "label": "Read Marseille’s city history",
+      "url": "/hotels/europe/fr/Marseille.html"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Map search for Croix-Rousse Lyon",
+      "url": "https://www.google.com/maps/search/?api=1&query=Croix-Rousse%20Lyon%2C%20Lyon"
+    },
+    {
+      "section": "chapter-6",
+      "label": "NASA POWER data for Lyon",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=4.835&latitude=45.767&format=JSON"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Historic Site of Lyon",
+      "https://whc.unesco.org/en/list/872"
+    ],
+    [
+      "City of Lyon · La Croix-Rousse and the canuts’ revolts",
+      "https://mairie4.lyon.fr/decouvrir-le-4e/infos-sur-votre-arrondissement/presentation-du-4e-arrondissement"
+    ],
+    [
+      "Centre d’Histoire de la Résistance et de la Déportation · Lyon and the Resistance",
+      "https://www.chrd.lyon.fr/chrd/objet-phare-musee/pourquoi-dit-que-lyon-est-la-capitale-de-la-resistance"
+    ]
+  ],
+  "revised": "2026-12-06",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Give early archaeological sites and later working districts separate time. Check the admission schedule for each museum."
+  },
+  "stay": {
+    "title": "Choosing a base",
+    "text": "Choose accommodation around the first neighbourhood and museum visits you plan."
+  },
+  "city": "Lyon",
+  "focus": "From Roman Lugdunum to workers’ Lyon",
+  "photo": {
+    "file": "history-lyon-2.jpg",
+    "w": 960,
+    "h": 640,
+    "author": "Jacmin",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:LYON_La_Croix_Rousse_vue_de_Fourvi%C3%A8re.jpg",
+    "caption": "La Croix-Rousse seen from Fourvière, Lyon",
+    "alt": "La Croix-Rousse seen from Fourvière, Lyon"
+  }
+}

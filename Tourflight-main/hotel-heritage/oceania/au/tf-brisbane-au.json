@@ -1,0 +1,255 @@
+{
+  "city": "Brisbane, Queensland",
+  "heading": "Brisbane",
+  "seoTitle": "Brisbane Hotels and Travel Guide: Brisbane City Hall",
+  "summary": "Plan a trip to Brisbane with tips on Brisbane City Hall, where to stay near the CBD, local food, four mapped stops and monthly weather.",
+  "historyTitle": "How Expo changed a riverbank",
+  "focus": "How Expo changed a riverbank",
+  "history": [
+    "The southern bank of the Brisbane River changed dramatically when it hosted World Expo 88. Former industrial land now draws families to gardens and public swimming areas. Cross from the city centre and watch how the bend in the river keeps bringing the skyline back into view.",
+    "The free pool area at South Bank and the natural river beside it serve different purposes. Follow current signs for supervised swimming and opening arrangements. The riverside paths themselves are a good way to compare the bridges without making a crossing."
+  ],
+  "photo": {
+    "author": "Chris Olszewski",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Brisbane_CBD_seen_from_Kangaroo_Point%2C_2024%2C_01_%282%29.jpg",
+    "w": 960,
+    "h": 466,
+    "commonsCopy": true,
+    "file": "tf-brisbane-au-1.jpg",
+    "caption": "Brisbane across the river · Brisbane",
+    "alt": "Brisbane across the river, Brisbane"
+  },
+  "walk": {
+    "title": "Four places to explore in Brisbane",
+    "text": "With limited time in Brisbane, put Brisbane City Hall first. Allow 1 hour and 45 minutes for the first two visits and 2 hours and 50 minutes for the other two. These are suggested amounts of time at the places themselves. Add journeys, ticket queues, meals and a margin for the return."
+  },
+  "stay": {
+    "title": "Where to stay in Brisbane",
+    "text": "For a first stay in Brisbane, compare addresses in the CBD and South Bank. A CBD hotel suits a short visit on foot. On the southern bank check proximity to the cultural precinct and evening dining. A boat excursion to the sanctuary needs a separate check of sailing dates and admission arrangements. For this itinerary I would give extra weight to bedroom windows away from deliveries and evening music. Price the same room conditions in both areas, including breakfast, compulsory charges and the cancellation deadline. Then add the transport you expect to use for Brisbane City Hall. For two people compare the price of two return tickets with one shared ride, using the local fare for the time you actually plan to leave."
+  },
+  "fieldGuide": {
+    "stops": [
+      [
+        "Brisbane City Hall",
+        "Compare the civic square with the clock tower above it.",
+        "https://www.google.com/maps/search/?api=1&query=Brisbane%20City%20Hall%2C%20Brisbane%2C%20Australia"
+      ],
+      [
+        "Queen Street Mall",
+        "Follow the pedestrian spine past the entrances to historic arcades.",
+        "https://www.google.com/maps/search/?api=1&query=Queen%20Street%20Mall%2C%20Brisbane%2C%20Australia"
+      ],
+      [
+        "South Bank Parklands",
+        "Walk beneath the flowering arbour towards the riverside lawns.",
+        "https://www.google.com/maps/search/?api=1&query=South%20Bank%20Parklands%2C%20Brisbane%2C%20Australia"
+      ],
+      [
+        "Lone Pine Koala Sanctuary",
+        "Check transport back from the sanctuary before choosing an afternoon session.",
+        "https://www.google.com/maps/search/?api=1&query=Lone%20Pine%20Koala%20Sanctuary%2C%20Brisbane%2C%20Australia"
+      ]
+    ],
+    "priority": 0,
+    "minutes": [
+      40,
+      65,
+      50,
+      120
+    ],
+    "climate": [
+      [
+        "January",
+        25.4,
+        140,
+        13.6
+      ],
+      [
+        "February",
+        25.1,
+        155,
+        12.9
+      ],
+      [
+        "March",
+        24.0,
+        136,
+        12.2
+      ],
+      [
+        "April",
+        21.9,
+        83,
+        11.3
+      ],
+      [
+        "May",
+        19.0,
+        73,
+        10.6
+      ],
+      [
+        "June",
+        16.9,
+        88,
+        10.3
+      ],
+      [
+        "July",
+        16.0,
+        38,
+        10.4
+      ],
+      [
+        "August",
+        16.8,
+        45,
+        11.0
+      ],
+      [
+        "September",
+        19.3,
+        38,
+        11.8
+      ],
+      [
+        "October",
+        21.3,
+        81,
+        12.7
+      ],
+      [
+        "November",
+        23.1,
+        92,
+        13.4
+      ],
+      [
+        "December",
+        24.5,
+        130,
+        13.7
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "title": "What to see at Brisbane City Hall and Queen Street Mall",
+      "text": "For Brisbane City Hall, set aside 40 minutes on site. Start far enough back to see the surrounding street pattern. Move closer for a detail that would disappear in a wide photograph. The two views together explain both the scale of the place and the work involved.",
+      "more": [
+        "At Queen Street Mall, give yourself about 1 hour and 5 minutes. Read the street from the upper storeys down. A modern sign often conceals an older doorway, and the spacing of windows gives away the original width of properties that now share a ground floor.",
+        "Use the visitor entrance at Brisbane City Hall and the access point for Queen Street Mall as your two map pins. The link between them is the first part of this plan to check locally."
+      ],
+      "photo": {
+        "author": "Chris Olszewski",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Streets_Beach_at_South_Bank_Parklands%2C_Brisbane_03.jpg",
+        "w": 960,
+        "h": 720,
+        "commonsCopy": true,
+        "file": "tf-brisbane-au-2.jpg",
+        "caption": "Streets Beach on South Bank · Brisbane",
+        "alt": "Streets Beach on South Bank, Brisbane"
+      }
+    },
+    {
+      "title": "What to see at South Bank Parklands and Lone Pine Koala Sanctuary",
+      "text": "Give South Bank Parklands a block of about 50 minutes. Look for the working edge among the places set aside for leisure. A landing, a retaining wall or a gap in the buildings often explains why the street behind you runs at an unexpected angle.",
+      "more": [
+        "At Lone Pine Koala Sanctuary, give yourself about 2 hours. Find out which parts are open on your date and what protection rules are in force. A restricted area can be important even when there is little visible activity. Keep to approved visitor routes and never offer food to wildlife.",
+        "Between South Bank Parklands and Lone Pine Koala Sanctuary the direct separation is roughly 8.0 km. Keep a transfer between them in the plan. Check a real route at the intended hour before taking a second booking, since the road journey can be longer."
+      ]
+    },
+    {
+      "title": "A taste of Brisbane",
+      "text": "Try a Queensland mango in season during your stay in Brisbane. When the fruit is in season, ask a greengrocer which variety is ready to eat immediately. A ripe mango travels poorly in a crowded day bag.",
+      "more": []
+    },
+    {
+      "title": "Rain, temperature and daylight in Brisbane",
+      "text": "For Brisbane, compare the July mean of 16.0°C with 25.4°C in January. These are averages across the full day. The temperature during a midday visit can be several degrees higher.",
+      "more": [
+        "Near Brisbane, the wettest monthly estimate is 155 mm in February, compared with about 38 mm in July. A monthly total cannot tell you whether the rain falls in brief downpours or across several days. The December daylight window is about 13.7 hours. By comparison the midpoint of June offers roughly 10.3.",
+        "Keep South Bank Parklands for a clear interval. Before leaving the CBD, check conditions for the return journey as well as the outward leg. For a walking holiday my first dates to compare would be May and September. That comparison favours averages near 20°C, lower precipitation and at least eleven hours of light. It leaves out festivals, room prices and school breaks.",
+        "For a longer stay in Brisbane, the driest calendar quarter in this comparison is July through September. It averages about 17.4°C with 121 mm of precipitation across those three months. In January through March the corresponding figures are 24.8°C and 431 mm. That is roughly 3.6 times as much precipitation, a reason to keep some dates flexible."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Arrival planning for Brisbane · BNE",
+      "text": "If you are flying to Brisbane, look up Brisbane Airport under the code BNE. On a map the airport and Queen Street Mall are roughly 13 km apart in a direct line. Roads, rail connections and water crossings can add considerably to that figure.",
+      "more": [
+        "Compare train times to Central and South Brisbane against a direct car. The stations have similar names to nearby stops, so identify the side of the river before deciding where to get off.",
+        "If your first appointment is near Brisbane City Hall, check whether reception in the CBD can take your bags early. Allow time to go back for them before moving on. A sightseeing stop with full luggage can be difficult when a venue limits bag sizes."
+      ]
+    },
+    {
+      "title": "A shorter plan around Queen Street Mall",
+      "text": "If you would prefer to organise Brisbane by proximity, try pairing Queen Street Mall with South Bank Parklands. The two map points are about 1.0 km apart in a straight line. Together they call for roughly 1 hr 55 min on site at the suggested pace. Look up the public route before treating this as a walk, particularly where hills or private grounds intervene.",
+      "more": [
+        "With only a morning available, find out when you can enter South Bank Parklands and work backwards. Keep at least 65 minutes for Queen Street Mall plus the actual connection. If that pushes the start too early, reverse the order or choose one place. An extra hour to explore the surrounding streets can be more enjoyable than standing in a second queue."
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Brisbane · Geography and history",
+      "https://en.wikipedia.org/wiki/Brisbane"
+    ],
+    [
+      "Brisbane · Wikivoyage travel notes",
+      "https://en.wikivoyage.org/wiki/Brisbane"
+    ],
+    [
+      "Queen Street Mall · Visitor information",
+      "https://visit.brisbane.qld.au/things-to-do/inner-city/arts-and-culture/queen-street-mall-9369"
+    ],
+    [
+      "South Bank Parklands · Visitor information",
+      "https://www.visitsouthbank.com.au/"
+    ],
+    [
+      "Lone Pine Koala Sanctuary · Visitor information",
+      "https://lonepinekoalasanctuary.com/"
+    ],
+    [
+      "NASA POWER · Regional climate data",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=153.028&latitude=-27.468&format=JSON"
+    ],
+    [
+      "Brisbane Airport (BNE) · Airport profile",
+      "https://en.wikipedia.org/wiki/Brisbane_Airport"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "url": "https://visit.brisbane.qld.au/things-to-do/inner-city/arts-and-culture/queen-street-mall-9369",
+      "label": "Queen Street Mall · Visitor information"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://www.visitsouthbank.com.au/",
+      "label": "South Bank Parklands · Visitor information"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://lonepinekoalasanctuary.com/",
+      "label": "Lone Pine Koala Sanctuary · Visitor information"
+    },
+    {
+      "section": "chapter-3",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=153.028&latitude=-27.468&format=JSON",
+      "label": "Check the climate data"
+    },
+    {
+      "section": "chapter-4",
+      "url": "https://en.wikipedia.org/wiki/Brisbane_Airport",
+      "label": "Brisbane Airport (BNE)"
+    }
+  ],
+  "revised": "2026-12-20"
+}

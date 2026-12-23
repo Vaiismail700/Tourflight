@@ -1,0 +1,21 @@
+{
+  "base": "Tourflight_Checkpoint_40.zip",
+  "new_destination_guides": 7,
+  "revised_existing_guides": 1,
+  "validated_local_routes": [
+    "/hotels/asia/id/Medan.html",
+    "/hotels/europe/de/Neu-Ulm.html",
+    "/hotels/europe/es/Fuengirola.html",
+    "/hotels/europe/gb/Llandudno.html",
+    "/hotels/europe/gb/London.html",
+    "/hotels/europe/se/J%C3%A4rvs%C3%B6.html",
+    "/hotels/north-america/ca/Calgary%2C%20Alberta.html",
+    "/hotels/oceania/au/Cape%20Schanck%2C%20Victoria.html"
+  ],
+  "live_deployment": false,
+  "notes": [
+    "Catalogue fixture used for local validation.",
+    "London English guide updated in place. Existing London chapters and translated files retained.",
+    "Hotel affiliations and availability described with appropriate qualifications."
+  ]
+}

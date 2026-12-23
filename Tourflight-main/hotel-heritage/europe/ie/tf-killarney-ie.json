@@ -1,0 +1,270 @@
+{
+  "city": "Killarney",
+  "heading": "Killarney",
+  "seoTitle": "Killarney Hotels and Travel Guide: Ross Castle",
+  "summary": "Plan a trip to Killarney with tips on Ross Castle, where to stay near High Street, local food, four mapped stops and monthly weather.",
+  "historyTitle": "A railway to the lakes",
+  "focus": "A railway to the lakes",
+  "history": [
+    "Nineteenth-century rail travel opened the lake estates to more visitors. The contrast between the tower house at Ross and the Victorian rooms at Muckross tells a much longer story about control of these shores."
+  ],
+  "photo": {
+    "author": "Marathon",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Mary%27s_Cathedral%2C_Killarney_-_geograph.org.uk_-_7872794.jpg",
+    "w": 960,
+    "h": 733,
+    "commonsCopy": true,
+    "file": "tf-killarney-ie-1.jpg",
+    "caption": "St Mary’s Cathedral · Killarney",
+    "alt": "St Mary’s Cathedral, Killarney"
+  },
+  "walk": {
+    "title": "Four places to explore in Killarney",
+    "text": "With limited time in Killarney, put Ross Castle first. Allow 3 hours and 10 minutes for the first two visits and 2 hours and 35 minutes for the other two. These are suggested amounts of time at the places themselves. Add journeys, ticket queues, meals and a margin for the return. Treat this as a shortlist for several outings. The list order is for comparing places, and some excursions need a day of their own."
+  },
+  "stay": {
+    "title": "Where to stay in Killarney",
+    "text": "Put two areas on your hotel shortlist in Killarney. Start with High Street, then check the same dates in Muckross Road. Town suits train arrivals. Muckross Road reduces cycling distance to the park but stretches well beyond the shops. For this itinerary I would give extra weight to secure luggage storage and a convenient pickup point. Compare the round trip from each room to Ross Castle and repeat the exercise for Torc Waterfall. If one address saves twenty minutes on a journey you make twice a day, three nights there could free up two hours. That is enough to change what you can see on a short break."
+  },
+  "fieldGuide": {
+    "stops": [
+      [
+        "Ross Castle",
+        "Study its lakeside supply route.",
+        "https://www.google.com/maps/search/?api=1&query=Ross%20Castle%2C%20Killarney%2C%20Ireland%28Republic%20of%29"
+      ],
+      [
+        "Killarney National Park",
+        "Keep clear of grazing deer.",
+        "https://www.google.com/maps/search/?api=1&query=Killarney%20National%20Park%2C%20Killarney%2C%20Ireland%28Republic%20of%29"
+      ],
+      [
+        "Muckross House",
+        "Compare service rooms and formal spaces.",
+        "https://www.google.com/maps/search/?api=1&query=Muckross%20House%2C%20Killarney%2C%20Ireland%28Republic%20of%29"
+      ],
+      [
+        "Torc Waterfall",
+        "Check wet stone steps.",
+        "https://www.google.com/maps/search/?api=1&query=Torc%20Waterfall%2C%20Killarney%2C%20Ireland%28Republic%20of%29"
+      ]
+    ],
+    "priority": 0,
+    "minutes": [
+      70,
+      120,
+      85,
+      70
+    ],
+    "climate": [
+      [
+        "January",
+        5.9,
+        138,
+        8.0
+      ],
+      [
+        "February",
+        5.6,
+        103,
+        9.6
+      ],
+      [
+        "March",
+        6.4,
+        95,
+        11.5
+      ],
+      [
+        "April",
+        8.3,
+        84,
+        13.6
+      ],
+      [
+        "May",
+        10.8,
+        91,
+        15.4
+      ],
+      [
+        "June",
+        13.4,
+        94,
+        16.5
+      ],
+      [
+        "July",
+        14.7,
+        105,
+        16.0
+      ],
+      [
+        "August",
+        14.5,
+        110,
+        14.4
+      ],
+      [
+        "September",
+        13.1,
+        101,
+        12.4
+      ],
+      [
+        "October",
+        10.6,
+        128,
+        10.3
+      ],
+      [
+        "November",
+        7.9,
+        142,
+        8.5
+      ],
+      [
+        "December",
+        6.4,
+        143,
+        7.5
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "title": "What to see at Ross Castle and Killarney National Park",
+      "text": "For Ross Castle, set aside 1 hour and 10 minutes on site. Look for seams where a wall was extended or repaired. Ask which parts belong to the oldest construction and which were rebuilt for a different use. Keep to the marked route even when the most tempting photograph lies beyond it.",
+      "more": [
+        "At Killarney National Park, give yourself about 2 hours. Find out which parts are open on your date and what protection rules are in force. A restricted area can be important even when there is little visible activity. Keep to approved visitor routes and never offer food to wildlife.",
+        "Allow for a gap of at least roughly 2.8 km between the mapped points for Ross Castle and Killarney National Park. It is worth pricing a one-way ride and taking the slower route back if you still have daylight. The distance by street can be considerably longer."
+      ],
+      "photo": {
+        "author": "瑞丽江的河水",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:High_Street%2C_Killarney%2C_2021-06-21%2C_02.jpg",
+        "w": 960,
+        "h": 720,
+        "commonsCopy": true,
+        "file": "tf-killarney-ie-2.jpg",
+        "caption": "High Street · Killarney",
+        "alt": "High Street, Killarney"
+      }
+    },
+    {
+      "title": "What to see at Muckross House and Torc Waterfall",
+      "text": "For Muckross House, set aside 1 hour and 25 minutes on site. Look for the practical work behind the formal rooms. Water, cooling, storage and the movement of staff mattered to the people who lived here. Ask which traces of those arrangements can still be seen.",
+      "more": [
+        "A first look at Torc Waterfall might take 1 hour and 10 minutes. Check the route board for temporary restrictions before choosing a direction. Let the person who needs the most time set the pace, and allow for the return even if the outward section feels surprisingly easy.",
+        "The map puts Muckross House and Torc Waterfall about 1.5 km apart in a straight line. It is worth pricing a one-way ride and taking the slower route back if you still have daylight. The distance by street can be considerably longer."
+      ]
+    },
+    {
+      "title": "A taste of Killarney",
+      "text": "One local order worth trying is an Irish boxty. Ask for the potato cake browned on both sides.",
+      "more": []
+    },
+    {
+      "title": "Rain, temperature and daylight in Killarney",
+      "text": "For Killarney, compare the February mean of 5.6°C with 14.7°C in July. These are averages across the full day. The temperature during a midday visit can be several degrees higher.",
+      "more": [
+        "Near Killarney, the wettest monthly estimate is 143 mm in December, compared with about 84 mm in April. A monthly total cannot tell you whether the rain falls in brief downpours or across several days. The June daylight window is about 16.5 hours. By comparison the midpoint of December offers roughly 7.5.",
+        "Keep Killarney National Park for a clear interval. Before leaving High Street, check conditions for the return journey as well as the outward leg. For a walking holiday my first dates to compare would be July and August. That comparison favours averages near 20°C, lower precipitation and at least eleven hours of light. It leaves out festivals, room prices and school breaks.",
+        "For a longer stay in Killarney, the driest calendar quarter in this comparison is April through June. It averages about 10.8°C with 269 mm of precipitation across those three months. In October through December the corresponding figures are 8.3°C and 413 mm. The difference works out to about 48 mm per month.",
+        "If your dates in Killarney can move by a month, compare February with January for a visit to Killarney National Park. The respective means of 5.6°C and 5.9°C look similar on a packing list. Yet the regional precipitation estimate climbs from 103 to 138 mm, a difference of 35 mm. I would check the February dates first for an outdoor itinerary, then confirm local opening dates."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Arrival planning for Killarney · KIR",
+      "text": "One gateway to consider for Killarney is Kerry Airport (KIR). On a map the airport and Ross Castle are roughly 16 km apart in a direct line. Use that as a sense of scale. An actual transfer depends on the route, terminal and time of arrival.",
+      "more": [
+        "Farranfore has a station separate from the airport terminal. Compare the complete transfer to the station with a road journey directly to Killarney.",
+        "If you plan to visit Ross Castle on arrival in Killarney, check whether your hotel can take your bags early. Allow time to go back for them before moving on. A sightseeing stop with full luggage can be difficult when a venue limits bag sizes."
+      ]
+    },
+    {
+      "title": "A shorter plan around Ross Castle",
+      "text": "If you would prefer to organise Killarney by proximity, try pairing Ross Castle with Muckross House. The two map points are about 3.3 km apart in a straight line. Together they call for roughly 2 hr 35 min on site at the suggested pace. Look up the public route before treating this as a walk, particularly where hills or private grounds intervene.",
+      "more": [
+        "For two days in Killarney, try this time budget. Give Killarney National Park its own morning and keep Ross Castle optional later that day. On a six-hour sightseeing day you would have 2 hours and 50 minutes left for lunch, queues and all journeys. Pairing Muckross House with Torc Waterfall on the other day leaves 3 hours and 25 minutes for the same extras. Test the longer journeys from High Street before booking either pair. If one outing fills a day, drop the optional stop.",
+        "With only a morning available, find out when you can enter Muckross House and work backwards. Keep at least 70 minutes for Ross Castle plus the actual connection. If that pushes the start too early, reverse the order or choose one place. An extra hour to explore the surrounding streets can be more enjoyable than standing in a second queue."
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Killarney · Geography and history",
+      "https://en.wikipedia.org/wiki/Killarney"
+    ],
+    [
+      "Killarney · Wikivoyage travel notes",
+      "https://en.wikivoyage.org/wiki/Killarney"
+    ],
+    [
+      "Ross Castle · Background",
+      "https://en.wikipedia.org/wiki/Ross_Castle"
+    ],
+    [
+      "Killarney National Park · Visitor information",
+      "https://www.nationalparks.ie/killarney/"
+    ],
+    [
+      "Muckross House · Background",
+      "https://en.wikipedia.org/wiki/Muckross_House"
+    ],
+    [
+      "Torc Waterfall · Background",
+      "https://en.wikipedia.org/wiki/Torc_Waterfall"
+    ],
+    [
+      "NASA POWER · Regional climate data",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-9.507&latitude=52.059&format=JSON"
+    ],
+    [
+      "Kerry Airport (KIR) · Airport profile",
+      "https://ourairports.com/airports/EIKY/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "url": "https://en.wikipedia.org/wiki/Ross_Castle",
+      "label": "Ross Castle · Background"
+    },
+    {
+      "section": "chapter-0",
+      "url": "https://www.nationalparks.ie/killarney/",
+      "label": "Killarney National Park · Visitor information"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://en.wikipedia.org/wiki/Muckross_House",
+      "label": "Muckross House · Background"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://en.wikipedia.org/wiki/Torc_Waterfall",
+      "label": "Torc Waterfall · Background"
+    },
+    {
+      "section": "chapter-3",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-9.507&latitude=52.059&format=JSON",
+      "label": "Check the climate data"
+    },
+    {
+      "section": "chapter-4",
+      "url": "https://ourairports.com/airports/EIKY/",
+      "label": "Kerry Airport (KIR)"
+    },
+    {
+      "section": "stay",
+      "label": "Limerick · Two cities on one river",
+      "url": "/hotels/europe/ie/Limerick.html"
+    }
+  ],
+  "revised": "2026-12-21"
+}

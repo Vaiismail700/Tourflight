@@ -1,0 +1,29 @@
+Directory source: Hotels Dataset (TBO hotels dataset), raj713335, version 1 (2024).
+https://www.kaggle.com/datasets/raj713335/tbo-hotels-dataset
+Names grouped and deduplicated by destination; merged with Tourflight's existing list.
+Source lists MIT License.
+Copyright (c) 2024 raj713335 and contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Dhaka supplements: FICCI Bangladesh (ficci.org.bd), Bangladesh Monitor SATA participant list, and Bangladesh Journal of MIS, volume 12(1), appendix 1.
+
+Bangladesh directory additions (city and property names): Bangladesh Parjatan Corporation (https://hotels.gov.bd/), Chattogram Division accommodation list (chittagongdiv.gov.bd), Noakhali Sadar and Chandpur district accommodation directories, WHO Bangladesh accommodation directory, and hotel websites including hotelgoldenpalacefeni.com, wellparkbd.com, hotelsaintmartin.com.bd, peninsulactg.com and hotelcityplazabd.com. Supplementary local listings: Ochena Bangla Feni guide, Hotel.social Chattogram, OBO Travel Cumilla and Outerview Chandpur. Directory entries do not establish current room availability.
+
+GeoNames (https://www.geonames.org/) provided the additional hotel features (HTL), populated places and administrative names. Used under Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. Sources: allCountries.zip, cities500.zip and admin1CodesASCII.txt from https://download.geonames.org/export/dump/, December 2026 snapshot. Tourflight grouped facilities with nearby settlements, compared available administrative codes, normalized names and merged the records into its existing directory. A nearby location is not proof of municipal boundaries or current operation. Duplicate properties under different names may remain.

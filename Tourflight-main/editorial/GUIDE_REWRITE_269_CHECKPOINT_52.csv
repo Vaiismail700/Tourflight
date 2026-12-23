@@ -1,0 +1,270 @@
+﻿kind,record,title,language,body_words,status,rewrite_status
+city_guide,hotel-heritage/europe/de/flensburg.json,Flensburg,en,349,priority_review,expanded_checkpoint_52_below_target
+city_guide,hotel-heritage/europe/de/darmstadt.json,Darmstadt,en,1004,priority_review,completed_checkpoint_51
+city_guide,hotel-heritage/europe/de/chemnitz.json,Chemnitz,en,343,priority_review,expanded_checkpoint_52_below_target
+city_guide,hotel-heritage/europe/de/dortmund.json,Dortmund,en,325,priority_review,expanded_checkpoint_52_below_target
+city_guide,hotel-heritage/europe/de/bremerhaven.json,Bremerhaven,en,336,priority_review,expanded_checkpoint_52_below_target
+city_guide,hotel-heritage/europe/de/duesseldorf.json,Düsseldorf,en,327,priority_review,expanded_checkpoint_52_below_target
+city_guide,hotel-heritage/europe/de/braunschweig.json,Braunschweig,en,318,priority_review,expanded_checkpoint_52_below_target
+city_guide,hotel-heritage/europe/de/hannover.json,Hannover,en,336,priority_review,expanded_checkpoint_52_below_target
+city_guide,hotel-heritage/europe/de/rostock.json,Rostock,en,320,priority_review,expanded_checkpoint_52_below_target
+city_guide,hotel-heritage/europe/de/zwickau.json,Zwickau,en,338,priority_review,expanded_checkpoint_52_below_target
+city_guide,hotel-heritage/europe/de/bonn.json,Bonn,en,324,priority_review,expanded_checkpoint_52_below_target
+city_guide,hotel-heritage/europe/de/luneburg.json,Lüneburg,en,154,priority_review,pending
+city_guide,hotel-heritage/europe/de/ulm.json,Ulm,en,154,priority_review,pending
+city_guide,hotel-heritage/europe/de/mainz.json,Mainz,en,155,priority_review,pending
+city_guide,hotel-heritage/europe/de/fussen.json,Füssen,en,156,priority_review,pending
+city_guide,hotel-heritage/europe/de/nuremberg.json,Nuremberg,en,156,priority_review,pending
+city_guide,hotel-heritage/europe/de/konstanz.json,Konstanz,en,157,priority_review,pending
+city_guide,hotel-heritage/europe/de/munster.json,Münster,en,157,priority_review,pending
+city_guide,hotel-heritage/europe/de/bochum.json,Bochum,en,158,priority_review,pending
+city_guide,hotel-heritage/europe/de/kassel.json,Kassel,en,158,priority_review,pending
+city_guide,hotel-heritage/europe/de/freiburg.json,Freiburg,en,159,priority_review,pending
+city_guide,hotel-heritage/europe/de/goettingen.json,Göttingen,en,159,priority_review,pending
+city_guide,hotel-heritage/europe/de/bottrop.json,Bottrop,en,161,priority_review,pending
+city_guide,hotel-heritage/europe/de/hamburg.json,Hamburg,en,161,priority_review,pending
+city_guide,hotel-heritage/europe/de/paderborn.json,Paderborn,en,161,priority_review,pending
+city_guide,hotel-heritage/europe/de/pforzheim.json,Pforzheim,en,161,priority_review,pending
+city_guide,hotel-heritage/europe/de/celle.json,Celle,en,162,priority_review,pending
+city_guide,hotel-heritage/europe/de/cologne.json,Cologne,en,162,priority_review,pending
+city_guide,hotel-heritage/europe/de/duisburg.json,Duisburg,en,162,priority_review,pending
+city_guide,hotel-heritage/europe/de/karlsruhe.json,Karlsruhe,en,164,priority_review,pending
+city_guide,hotel-heritage/europe/de/frankfurt.json,Frankfurt,en,165,priority_review,pending
+city_guide,hotel-heritage/europe/de/passau.json,Passau,en,165,priority_review,pending
+city_guide,hotel-heritage/europe/de/koblenz.json,Koblenz,en,170,priority_review,pending
+city_guide,hotel-heritage/europe/hu/tata.json,Tata,en,175,priority_review,pending
+city_guide,hotel-heritage/europe/de/bielefeld.json,Bielefeld,en,178,priority_review,pending
+city_guide,hotel-heritage/europe/hu/godollo.json,Gödöllö,en,179,priority_review,pending
+city_guide,hotel-heritage/europe/hu/veszprem.json,Veszprem,en,182,priority_review,pending
+city_guide,hotel-heritage/europe/hr/trogir.json,Trogir,en,183,priority_review,pending
+city_guide,hotel-heritage/europe/hu/szentendre.json,Szentendre,en,184,priority_review,pending
+city_guide,hotel-heritage/europe/hr/dubrovnik.json,Dubrovnik,en,185,priority_review,pending
+city_guide,hotel-heritage/europe/hu/szekesfehervar.json,Székesfehérvár,en,185,priority_review,pending
+city_guide,hotel-heritage/europe/si/koper.json,Koper,en,185,priority_review,pending
+city_guide,hotel-heritage/europe/hr/krk.json,Krk,en,187,priority_review,pending
+city_guide,hotel-heritage/europe/al/tirana.json,Tirana,en,188,priority_review,pending
+city_guide,hotel-heritage/europe/hu/visegrad.json,Visegrad,en,188,priority_review,pending
+city_guide,hotel-heritage/europe/ba/konjic.json,Konjic,en,189,priority_review,pending
+city_guide,hotel-heritage/europe/me/budva.json,Budva,en,189,priority_review,pending
+city_guide,hotel-heritage/europe/at/steyr.json,Steyr,en,190,priority_review,pending
+city_guide,hotel-heritage/europe/ba/banja-luka.json,Banja Luka,en,190,priority_review,pending
+city_guide,hotel-heritage/europe/ba/travnik.json,Travnik,en,190,priority_review,pending
+city_guide,hotel-heritage/europe/hr/osijek.json,Osijek,en,192,priority_review,pending
+city_guide,hotel-heritage/europe/ba/sarajevo.json,Sarajevo,en,193,priority_review,pending
+city_guide,hotel-heritage/europe/hr/hvar.json,Hvar,en,193,priority_review,pending
+city_guide,hotel-heritage/europe/hu/tihany.json,Tihany,en,193,priority_review,pending
+city_guide,hotel-heritage/europe/si/bled.json,Bled,en,194,priority_review,pending
+city_guide,hotel-heritage/europe/si/celje.json,Celje,en,194,priority_review,pending
+city_guide,hotel-heritage/europe/si/piran.json,Piran,en,194,priority_review,pending
+city_guide,hotel-heritage/europe/si/ptuj.json,Ptuj,en,194,priority_review,pending
+city_guide,hotel-heritage/europe/hu/keszthely.json,Keszthely,en,195,priority_review,pending
+city_guide,hotel-heritage/europe/ba/blagaj.json,Blagaj,en,196,priority_review,pending
+city_guide,hotel-heritage/europe/hr/porec.json,Poreč,en,1060,priority_review,completed_checkpoint_50
+city_guide,hotel-heritage/europe/si/skofja-loka.json,Skofja Loka,en,196,priority_review,pending
+city_guide,hotel-heritage/europe/hr/rijeka.json,Rijeka,en,197,priority_review,pending
+city_guide,hotel-heritage/europe/hr/split.json,Split,en,197,priority_review,pending
+city_guide,hotel-heritage/europe/hu/esztergom.json,Esztergom,en,197,priority_review,pending
+city_guide,hotel-heritage/europe/ba/mostar.json,Mostar,en,198,priority_review,pending
+city_guide,hotel-heritage/europe/hu/debrecen.json,Debrecen,en,198,priority_review,pending
+city_guide,hotel-heritage/europe/gb/llandudno.json,Llandudno,en,199,priority_review,pending
+city_guide,hotel-heritage/europe/hr/rovinj.json,Rovinj,en,199,priority_review,pending
+city_guide,hotel-heritage/europe/hu/pecs.json,Pecs,en,199,priority_review,pending
+city_guide,hotel-heritage/europe/hu/gyor.json,Györ,en,200,priority_review,pending
+city_guide,hotel-heritage/europe/hr/zagreb.json,Zagreb,en,201,priority_review,pending
+city_guide,hotel-heritage/europe/si/postojna.json,Postojna,en,202,priority_review,pending
+city_guide,hotel-heritage/europe/si/ljubljana.json,Ljubljana,en,203,priority_review,pending
+city_guide,hotel-heritage/europe/hu/kecskemet.json,Kecskemét,en,204,priority_review,pending
+city_guide,hotel-heritage/europe/hr/pula.json,Pula,en,205,priority_review,pending
+city_guide,hotel-heritage/europe/hr/varazdin.json,Varaždin,en,205,priority_review,pending
+city_guide,hotel-heritage/europe/me/herceg-novi.json,Herceg Novi,en,205,priority_review,pending
+city_guide,hotel-heritage/north-america/ca/calgary.json,"Calgary, Alberta",en,206,priority_review,pending
+city_guide,hotel-heritage/europe/se/jarvso.json,Järvsö,en,207,priority_review,pending
+city_guide,hotel-heritage/europe/si/maribor.json,Maribor,en,207,priority_review,pending
+city_guide,hotel-heritage/europe/at/krems.json,Krems an der Donau,en,209,priority_review,pending
+city_guide,hotel-heritage/europe/es/fuengirola.json,Fuengirola,en,210,priority_review,pending
+city_guide,hotel-heritage/oceania/au/cape-schanck.json,"Cape Schanck, Victoria",en,210,priority_review,pending
+city_guide,hotel-heritage/europe/hu/sopron.json,Sopron,en,211,priority_review,pending
+city_guide,hotel-heritage/europe/hu/tokaj.json,Tokaj,en,211,priority_review,pending
+city_guide,hotel-heritage/europe/sk/bardejov.json,Bardejov,en,211,priority_review,pending
+city_guide,hotel-heritage/europe/cz/trebic.json,Trebic,en,212,priority_review,pending
+city_guide,hotel-heritage/europe/de/neu-ulm.json,Neu-Ulm,en,213,priority_review,pending
+city_guide,hotel-heritage/europe/hu/szeged.json,Szeged,en,213,priority_review,pending
+city_guide,hotel-heritage/europe/sk/kosice.json,Kosice,en,213,priority_review,pending
+city_guide,hotel-heritage/europe/sk/trnava.json,Trnava,en,215,priority_review,pending
+city_guide,hotel-heritage/europe/at/linz.json,Linz,en,217,priority_review,pending
+city_guide,hotel-heritage/europe/cz/olomouc.json,Olomouc,en,217,priority_review,pending
+city_guide,hotel-heritage/europe/hu/eger.json,Eger,en,221,priority_review,pending
+city_guide,hotel-heritage/europe/at/graz.json,Graz,en,223,priority_review,pending
+city_guide,hotel-heritage/europe/sk/nitra.json,Nitra,en,223,priority_review,pending
+city_guide,hotel-heritage/europe/cz/litomysl.json,Litomysl,en,224,priority_review,pending
+city_guide,hotel-heritage/europe/cz/plzen.json,Plzen,en,226,priority_review,pending
+city_guide,hotel-heritage/europe/sk/trencin.json,Trencin,en,226,priority_review,pending
+city_guide,hotel-heritage/europe/cz/brno.json,Brno,en,227,priority_review,pending
+city_guide,hotel-heritage/europe/cz/frantiskovy-lazne.json,Frantiskovy Lazne,en,227,priority_review,pending
+city_guide,hotel-heritage/europe/sk/levoca.json,Levoča,en,228,priority_review,pending
+city_guide,hotel-heritage/europe/cz/lednice.json,Lednice na Morave,en,229,priority_review,pending
+city_guide,hotel-heritage/europe/sk/banska-stiavnica.json,Banska Stiavnica (Schemnitz),en,229,priority_review,pending
+city_guide,hotel-heritage/asia/id/medan.json,Medan,en,230,priority_review,pending
+city_guide,hotel-heritage/europe/cz/marianske-lazne.json,Marianske Lazne,en,231,priority_review,pending
+city_guide,hotel-heritage/europe/sk/bratislava.json,Bratislava,en,231,priority_review,pending
+city_guide,hotel-heritage/europe/at/hallstatt.json,Hallstatt,en,232,priority_review,pending
+city_guide,hotel-heritage/europe/at/melk.json,Melk,en,236,priority_review,pending
+city_guide,hotel-heritage/europe/it/montecatini-terme.json,Montecatini Terme,en,241,priority_review,pending
+city_guide,hotel-heritage/europe/de/bad-kissingen.json,Bad Kissingen,en,243,priority_review,pending
+city_guide,hotel-heritage/europe/cz/karlovy-vary.json,Karlovy Vary,en,246,priority_review,pending
+city_guide,hotel-heritage/europe/de/bad-ems.json,Bad Ems,en,252,priority_review,pending
+city_guide,hotel-heritage/europe/be/spa.json,Spa,en,253,priority_review,pending
+city_guide,hotel-heritage/europe/de/baden-baden.json,Baden-Baden,en,253,priority_review,pending
+city_guide,hotel-heritage/europe/at/baden-bei-wien.json,Baden,en,273,priority_review,pending
+city_guide,hotel-heritage/europe/de/naumburg.json,Naumburg,en,274,priority_review,pending
+city_guide,hotel-heritage/europe/cz/kutna-hora.json,Kutna Hora,en,275,priority_review,pending
+city_guide,hotel-heritage/europe/de/hoxter.json,Höxter,en,275,priority_review,pending
+city_guide,hotel-heritage/europe/de/speyer.json,Speyer,en,278,priority_review,pending
+city_guide,hotel-heritage/europe/de/maulbronn.json,Maulbronn,en,279,priority_review,pending
+city_guide,hotel-heritage/europe/de/lorsch.json,Lorsch,en,283,priority_review,pending
+city_guide,hotel-heritage/europe/de/schwerin.json,Schwerin,en,286,priority_review,pending
+city_guide,hotel-heritage/europe/de/eisenach.json,Eisenach,en,291,priority_review,pending
+city_guide,hotel-heritage/europe/de/augsburg.json,Augsburg,en,293,priority_review,pending
+city_guide,hotel-heritage/europe/de/hildesheim.json,Hildesheim,en,295,priority_review,pending
+city_guide,hotel-heritage/europe/de/wismar.json,Wismar,en,295,priority_review,pending
+city_guide,hotel-heritage/europe/es/merida-es.json,Merida,en,297,priority_review,pending
+city_guide,hotel-heritage/europe/de/dessau.json,Dessau,en,298,priority_review,pending
+city_guide,hotel-heritage/europe/de/bayreuth.json,Bayreuth,en,299,priority_review,pending
+city_guide,hotel-heritage/europe/es/caceres.json,Caceres,en,299,priority_review,pending
+city_guide,hotel-heritage/europe/de/wittenberg.json,Wittenberg,en,300,priority_review,pending
+city_guide,hotel-heritage/europe/de/worms.json,Worms,en,302,priority_review,pending
+city_guide,hotel-heritage/europe/de/dresden.json,Dresden,en,303,priority_review,pending
+city_guide,hotel-heritage/europe/fr/vichy.json,Vichy,en,305,priority_review,pending
+city_guide,hotel-heritage/europe/it/lucca.json,Lucca,en,305,priority_review,pending
+city_guide,hotel-heritage/europe/pt/braga.json,Braga,en,305,priority_review,pending
+city_guide,hotel-heritage/europe/de/potsdam.json,Potsdam,en,306,priority_review,pending
+city_guide,hotel-heritage/europe/de/wurzburg.json,Würzburg,en,308,priority_review,pending
+city_guide,hotel-heritage/europe/es/tarragona.json,Tarragona,en,308,priority_review,pending
+city_guide,hotel-heritage/europe/pt/coimbra.json,Coimbra,en,308,priority_review,pending
+city_guide,hotel-heritage/europe/de/stralsund.json,Stralsund,en,312,priority_review,pending
+city_guide,hotel-heritage/europe/de/trier.json,Trier,en,312,priority_review,pending
+city_guide,hotel-heritage/europe/de/weimar.json,Weimar,en,313,priority_review,pending
+city_guide,hotel-heritage/europe/pt/guimaraes.json,Guimaraes,en,314,priority_review,pending
+city_guide,hotel-heritage/europe/de/leipzig.json,Leipzig,en,315,priority_review,pending
+city_guide,hotel-heritage/europe/de/quedlinburg.json,Quedlinburg,en,315,priority_review,pending
+city_guide,hotel-heritage/europe/es/santiago-compostela.json,Santiago de Compostela,en,316,priority_review,pending
+city_guide,hotel-heritage/europe/it/genoa.json,Genoa,en,317,priority_review,pending
+city_guide,hotel-heritage/europe/at/innsbruck.json,Innsbruck,en,318,priority_review,pending
+city_guide,hotel-heritage/europe/es/salamanca.json,Salamanca,en,318,priority_review,pending
+city_guide,hotel-heritage/europe/es/cuenca-es.json,Cuenca,en,319,priority_review,pending
+city_guide,hotel-heritage/europe/it/vicenza.json,Vicenza,en,319,priority_review,pending
+city_guide,hotel-heritage/europe/pt/tomar.json,Tomar,en,319,priority_review,pending
+city_guide,hotel-heritage/europe/de/bamberg.json,Bamberg,en,321,priority_review,pending
+city_guide,hotel-heritage/europe/de/bremen.json,Bremen,en,321,priority_review,pending
+city_guide,hotel-heritage/europe/de/regensburg.json,Regensburg,en,321,priority_review,pending
+city_guide,hotel-heritage/europe/it/mantua.json,Mantua,en,321,priority_review,pending
+city_guide,hotel-heritage/europe/de/goslar.json,Goslar,en,323,priority_review,pending
+city_guide,hotel-heritage/europe/fr/rouen.json,Rouen,en,324,priority_review,pending
+city_guide,hotel-heritage/europe/fr/dijon.json,Dijon,en,326,priority_review,pending
+city_guide,hotel-heritage/europe/it/urbino.json,Urbino,en,326,priority_review,pending
+city_guide,hotel-heritage/europe/de/heilbronn.json,Heilbronn,en,328,priority_review,pending
+city_guide,hotel-heritage/europe/fr/chartres.json,Chartres,en,328,priority_review,pending
+city_guide,hotel-heritage/europe/de/neuss.json,Neuss,en,330,priority_review,pending
+city_guide,hotel-heritage/europe/fr/tours.json,Tours,en,330,priority_review,pending
+city_guide,hotel-heritage/europe/pt/sintra.json,Sintra,en,330,priority_review,pending
+city_guide,hotel-heritage/europe/de/offenbach.json,Offenbach,en,332,priority_review,pending
+city_guide,hotel-heritage/europe/de/wetzlar.json,Wetzlar,en,336,priority_review,pending
+city_guide,hotel-heritage/europe/de/marburg.json,Marburg,en,337,priority_review,pending
+city_guide,hotel-heritage/europe/de/mannheim.json,Mannheim,en,341,priority_review,pending
+city_guide,hotel-heritage/europe/de/reutlingen.json,Reutlingen,en,343,priority_review,pending
+city_guide,hotel-heritage/europe/de/lubeck.json,Lübeck,en,344,priority_review,pending
+city_guide,hotel-heritage/europe/de/hanau.json,Hanau,en,345,priority_review,pending
+city_guide,hotel-heritage/europe/it/assisi.json,Assisi,en,345,priority_review,pending
+city_guide,hotel-heritage/europe/gb/liverpool.json,Liverpool,en,346,priority_review,pending
+city_guide,hotel-heritage/europe/de/krefeld.json,Krefeld,en,347,priority_review,pending
+city_guide,hotel-heritage/europe/fr/carcassonne.json,Carcassonne,en,349,priority_review,pending
+city_guide,hotel-heritage/europe/fr/arles.json,Arles,en,351,priority_review,pending
+city_guide,hotel-heritage/europe/gb/york.json,York,en,353,priority_review,pending
+city_guide,hotel-heritage/europe/es/segovia.json,Segovia,en,355,priority_review,pending
+city_guide,hotel-heritage/europe/gb/oxford.json,Oxford,en,355,priority_review,pending
+city_guide,hotel-heritage/europe/it/venice.json,Venice,en,355,priority_review,pending
+city_guide,hotel-heritage/europe/fr/nancy.json,Nancy,en,356,priority_review,pending
+city_guide,hotel-heritage/europe/it/padua.json,Padua,en,356,priority_review,pending
+city_guide,hotel-heritage/europe/es/avila.json,Avila,en,357,priority_review,pending
+city_guide,hotel-heritage/europe/it/ravenna.json,Ravenna,en,357,priority_review,pending
+city_guide,hotel-heritage/europe/it/ferrara.json,Ferrara,en,358,priority_review,pending
+city_guide,hotel-heritage/europe/it/verona.json,Verona,en,358,priority_review,pending
+city_guide,hotel-heritage/europe/de/aachen.json,Aachen,en,360,priority_review,pending
+city_guide,hotel-heritage/europe/es/seville.json,Seville,en,360,priority_review,pending
+city_guide,hotel-heritage/europe/it/bologna.json,Bologna,en,360,priority_review,pending
+city_guide,hotel-heritage/europe/nl/amsterdam.json,Amsterdam,en,360,priority_review,pending
+city_guide,hotel-heritage/europe/ru/makhachkala.json,Makhachkala,en,360,priority_review,pending
+city_guide,hotel-heritage/europe/es/toledo.json,Toledo,en,361,priority_review,pending
+city_guide,hotel-heritage/europe/fr/reims.json,Reims,en,361,priority_review,pending
+city_guide,hotel-heritage/middle-east/bh/muharraq.json,Al Muharraq,en,361,priority_review,pending
+city_guide,hotel-heritage/africa/eg/luxor.json,Luxor,en,362,priority_review,pending
+city_guide,hotel-heritage/europe/es/granada.json,Granada,en,363,priority_review,pending
+city_guide,hotel-heritage/europe/fr/avignon.json,Avignon,en,363,priority_review,pending
+city_guide,hotel-heritage/north-america/ca/toronto.json,"Toronto, Ontario",en,363,priority_review,pending
+city_guide,hotel-heritage/asia/vn/ho-chi-minh-city.json,Ho Chi Minh City,en,365,priority_review,pending
+city_guide,hotel-heritage/asia/in/jaipur.json,"Jaipur, Rajasthan",en,366,priority_review,pending
+city_guide,hotel-heritage/europe/it/pisa.json,Pisa,en,367,priority_review,pending
+city_guide,hotel-heritage/europe/be/ghent.json,Ghent,en,368,priority_review,pending
+city_guide,hotel-heritage/europe/gb/edinburgh.json,Edinburgh,en,368,priority_review,pending
+city_guide,hotel-heritage/asia/in/agra.json,"Agra, Uttar Pradesh",en,369,priority_review,pending
+city_guide,hotel-heritage/europe/pt/lisbon.json,Lisbon,en,370,priority_review,pending
+city_guide,hotel-heritage/europe/de/heidelberg.json,Heidelberg,en,371,priority_review,pending
+city_guide,hotel-heritage/europe/it/siena.json,Siena,en,371,priority_review,pending
+city_guide,hotel-heritage/europe/de/aalen.json,Aalen,en,372,priority_review,pending
+city_guide,hotel-heritage/europe/gb/bath.json,Bath,en,372,priority_review,pending
+city_guide,hotel-heritage/north-america/ca/quebec-city.json,"Quebec, Quebec",en,373,priority_review,pending
+city_guide,hotel-heritage/asia/vn/hoi-an.json,Hoi An,en,374,priority_review,pending
+city_guide,hotel-heritage/europe/ie/dublin.json,Dublin,en,374,priority_review,pending
+city_guide,hotel-heritage/middle-east/bh/manama.json,Manama,en,375,priority_review,pending
+city_guide,hotel-heritage/africa/ke/nairobi.json,Nairobi,en,376,priority_review,pending
+city_guide,hotel-heritage/europe/at/salzburg.json,Salzburg,en,378,priority_review,pending
+city_guide,hotel-heritage/europe/it/trieste.json,Trieste,en,381,priority_review,pending
+city_guide,hotel-heritage/middle-east/jo/amman.json,Amman,en,382,priority_review,pending
+city_guide,hotel-heritage/asia/jp/kyoto.json,Kyoto,en,383,priority_review,pending
+city_guide,hotel-heritage/middle-east/lb/beirut.json,Beirut,en,383,priority_review,pending
+city_guide,hotel-heritage/asia/ph/manila.json,Manila,en,389,priority_review,pending
+city_guide,hotel-heritage/asia/in/kolkata.json,Kolkata,en,392,priority_review,pending
+city_guide,hotel-heritage/north-america/us/new-york-city.json,New York City,en,392,priority_review,pending
+city_guide,hotel-heritage/asia/np/kathmandu.json,Kathmandu,en,394,priority_review,pending
+city_guide,hotel-heritage/asia/id/jakarta.json,Jakarta,en,395,priority_review,pending
+city_guide,hotel-heritage/south-america/ar/buenos-aires.json,Buenos Aires,en,396,priority_review,pending
+city_guide,hotel-heritage/middle-east/sa/riyadh.json,Riyadh,en,398,priority_review,pending
+city_guide,hotel-heritage/asia/bd/sylhet.json,Sylhet,en,399,priority_review,pending
+city_guide,hotel-heritage/asia/my/kuala-lumpur.json,Kuala Lumpur,en,399,priority_review,pending
+city_guide,hotel-heritage/asia/jp/tokyo.json,Tokyo,en,400,priority_review,pending
+city_guide,hotel-heritage/asia/lk/colombo.json,Colombo,en,400,priority_review,pending
+city_guide,hotel-heritage/asia/pk/lahore.json,Lahore,en,403,priority_review,pending
+city_guide,hotel-heritage/oceania/au/sydney.json,"Sydney, New South Wales",en,404,priority_review,pending
+city_guide,hotel-heritage/middle-east/sa/madinah.json,Madinah,en,405,priority_review,pending
+city_guide,hotel-heritage/africa/eg/cairo.json,Cairo,en,407,priority_review,pending
+city_guide,hotel-heritage/asia/in/delhi.json,Delhi,en,408,priority_review,pending
+city_guide,hotel-heritage/asia/bd/cox-s-bazar.json,Cox's Bazar,en,410,priority_review,pending
+city_guide,hotel-heritage/asia/sg/singapore.json,Singapore,en,410,priority_review,pending
+city_guide,hotel-heritage/africa/ma/marrakech.json,Marrakech,en,411,priority_review,pending
+city_guide,hotel-heritage/africa/za/cape-town.json,Cape Town,en,411,priority_review,pending
+city_guide,hotel-heritage/asia/hk/hong-kong.json,Hong Kong,en,413,priority_review,pending
+city_guide,hotel-heritage/africa/eg/alexandria.json,Alexandria,en,414,priority_review,pending
+city_guide,hotel-heritage/middle-east/sa/jeddah.json,Jeddah,en,414,priority_review,pending
+city_guide,hotel-heritage/europe/it/rome.json,Rome,en,415,priority_review,pending
+city_guide,hotel-heritage/north-america/cu/havana.json,Havana,en,415,priority_review,pending
+city_guide,hotel-heritage/asia/vn/hanoi.json,Hanoi,en,417,priority_review,pending
+city_guide,hotel-heritage/middle-east/sa/makkah.json,Makkah,en,421,priority_review,pending
+city_guide,hotel-heritage/asia/bd/chattogram.json,Chattogram,en,424,priority_review,pending
+city_guide,hotel-heritage/asia/th/bangkok.json,Bangkok,en,425,priority_review,pending
+city_guide,hotel-heritage/middle-east/ae/abu-dhabi.json,Abu Dhabi,en,430,priority_review,pending
+city_guide,hotel-heritage/middle-east/om/muscat.json,Muscat,en,430,priority_review,pending
+city_guide,hotel-heritage/europe/fr/bordeaux.json,Bordeaux,en,435,priority_review,pending
+city_guide,hotel-heritage/asia/in/mumbai.json,"Mumbai, Maharashtra",en,437,priority_review,pending
+city_guide,hotel-heritage/middle-east/ae/sharjah.json,Sharjah,en,437,priority_review,pending
+city_guide,hotel-heritage/asia/kz/almaty.json,Almaty,en,441,priority_review,pending
+city_guide,hotel-heritage/middle-east/qa/doha.json,Doha,en,441,priority_review,pending
+city_guide,hotel-heritage/europe/fr/paris.json,Paris,en,446,priority_review,pending
+city_guide,hotel-heritage/europe/de/jena.json,Jena,en,455,expanded_in_checkpoint_48,pending
+city_guide,hotel-heritage/asia/bd/benapole.json,Benapole,en,460,priority_review,pending
+city_guide,hotel-heritage/north-america/gl/ilulissat.json,Ilulissat,en,473,priority_review,pending
+city_guide,hotel-heritage/europe/de/erfurt.json,Erfurt,en,478,expanded_in_checkpoint_48,pending
+city_guide,hotel-heritage/middle-east/tr/istanbul.json,Istanbul,en,482,priority_review,pending
+city_guide,hotel-heritage/africa/gh/accra.json,Accra,en,486,priority_review,pending
+city_guide,hotel-heritage/europe/de/essen.json,Essen,en,488,expanded_in_checkpoint_48,pending
+city_guide,hotel-heritage/asia/tj/dushanbe.json,Dushanbe,en,492,priority_review,pending
+city_guide,hotel-heritage/europe/fo/torshavn.json,Tórshavn,en,492,priority_review,pending

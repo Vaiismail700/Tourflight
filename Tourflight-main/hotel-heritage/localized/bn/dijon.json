@@ -1,0 +1,100 @@
+{
+  "original": "/hotels/europe/fr/Dijon.html",
+  "aliases": [
+    "Dijon",
+    "দিজোঁ"
+  ],
+  "article": {
+    "heading": "দিজোঁ",
+    "historyTitle": "বুর্গুন্দির দরবার, বণিকের রাস্তা ও আঙুরের ভূখণ্ড",
+    "summary": "ডিউকদের প্রাসাদ, তার পাশের পুরোনো রাস্তা আর বুর্গুন্দির আঙুরবাগানের সঙ্গে দিজোঁর যোগ পড়ুন।",
+    "history": [
+      "ডিউকদের প্রাসাদ, তার পাশের পুরোনো রাস্তা আর বুর্গুন্দির আঙুরবাগানের সঙ্গে দিজোঁর যোগ পড়ুন।"
+    ],
+    "chapters": [
+      {
+        "id": "dukes",
+        "title": "প্রাসাদ ও বুর্গুন্দির ডিউকদের ক্ষমতা",
+        "text": "দিজোঁ ছিল বুর্গুন্দি ডাচির রাজধানী। ভালোয়া ডিউকেরা একে শাসন ও শিল্পের পৃষ্ঠপোষকতার কেন্দ্র করেন। শহরের মাঝের প্রাসাদে পুনর্নির্মাণ ও নাগরিক ব্যবহারের ভিন্ন যুগের অংশ আছে। শিল্প জাদুঘরে সাহসী ফিলিপ ও নির্ভীক জঁর সমাধি রাখা হয়েছে। শার্ত্রুজ দ্য শঁপমল মঠ বন্ধের পর সেগুলো সেখানে আনা হয়। আদি ও বর্তমান স্থান মিলিয়ে দেখলে বোঝা যায় বিপ্লব ও পরের সংগ্রহনীতি রাজবংশের স্মৃতি দেখার পরিবেশ কীভাবে পাল্টেছে।",
+        "more": [],
+        "caption": "প্লাস দ্য লা লিবেরাসিওঁ থেকে ডিউকদের প্রাসাদ"
+      },
+      {
+        "id": "merchants",
+        "title": "শহুরে প্রাসাদবাড়ি ও কেন্দ্রের সম্পদ",
+        "text": "দিজোঁর সামাজিক ভূগোল ডিউকের আবাসের বাইরেও ছড়িয়েছিল। রু দে ফোর্জের মতো রাস্তায় বণিক, কর্মকর্তা ও সচ্ছল পরিবারের বাড়ি ও উঠান টিকে আছে। সরু সম্মুখভাগ দেখে ভেতরে কত বড় উঠান বা সিঁড়ি রয়েছে তা সব সময় বোঝা যায় না। শুধু চত্বর দেখে শহরটিকে পড়া যায় না, তার একটি কারণ এটি। জোড়া রাস্তাগুলো ধরে হাঁটলে নগরভবন ও উপাসনাস্থলের পাশেই বাণিজ্য এবং শাসনে অংশ নেওয়া পরিবারগুলোর ঠিকানা দেখা যায়।",
+        "more": [],
+        "caption": "রু দে ফোর্জে ওতেল ওব্রিওর সম্মুখভাগের অংশ"
+      },
+      {
+        "id": "climats",
+        "title": "দিজোঁ ও দক্ষিণের নামধারী আঙুরবাগান",
+        "text": "বুর্গুন্দির ক্লিমা বিশ্ব ঐতিহ্যে নির্দিষ্ট সীমানার আঙুরবাগান ও উৎপাদনের সঙ্গে যুক্ত বসতি আছে। দিজোঁও তার অংশ, কারণ অঞ্চলটির শাসন ও বাণিজ্য সংগঠনে শহরের ভূমিকা ছিল। নগর ঘুরে পরে ক্লো দ্য ভুজোর দিকে গেলে একই ব্যবস্থার দুই দিক ধরা পড়ে। দিজোঁর প্রতিষ্ঠান আঞ্চলিক পণ্য কীভাবে তুলে ধরা ও বেচাকেনা হতো তাতে প্রভাব রাখত। বাগানে সীমানা, ঢাল আর আশপাশের পরিবেশের সঙ্গে জমির সম্পর্ক দেখলে নামধারী খণ্ডগুলো বুর্গুন্দির পরিচয়ে এত গুরুত্ব পেল কেন, বোঝা যায়।",
+        "more": [],
+        "caption": "বুর্গুন্দির ক্লো দ্য ভুজো আঙুরবাগান"
+      }
+    ],
+    "editorialLinks": [
+      {
+        "section": "chapter-0",
+        "label": "Musées Bourgogne–Franche-Comté · Dijon’s Museum of Fine Arts",
+        "url": "https://musees-bfc.fr/en/musee-des-beaux-arts-39"
+      },
+      {
+        "section": "chapter-0",
+        "label": "French Ministry of Culture · Tombs of the Dukes of Burgundy",
+        "url": "https://www.culture.gouv.fr/thematiques/musees/Les-musees-en-France/les-collections-des-musees-de-france/decouvrir-les-collections/les-tombeaux-des-ducs-de-bourgogne"
+      },
+      {
+        "section": "chapter-1",
+        "label": "City of Dijon · Dijon in the Middle Ages",
+        "url": "https://patrimoine.dijon.fr/wp-content/uploads/sites/20/2025/05/Dijon_dossier_moyen-age_2025.pdf"
+      },
+      {
+        "section": "chapter-2",
+        "label": "UNESCO · The Burgundy Climats",
+        "url": "https://whc.unesco.org/en/list/1425/"
+      },
+      {
+        "section": "chapter-2",
+        "label": "মান্তুয়া শহরের ইতিহাস পড়ুন",
+        "url": "/hotels/europe/it/Mantua.html"
+      },
+      {
+        "section": "walk",
+        "label": "ওয়াইন বাণিজ্যের সঙ্গে বোর্দোর সম্পর্ক পড়ুন",
+        "url": "/hotels/europe/fr/Bordeaux.html"
+      }
+    ],
+    "sources": [
+      [
+        "Musées Bourgogne–Franche-Comté · Dijon’s Museum of Fine Arts",
+        "https://musees-bfc.fr/en/musee-des-beaux-arts-39"
+      ],
+      [
+        "French Ministry of Culture · Tombs of the Dukes of Burgundy",
+        "https://www.culture.gouv.fr/thematiques/musees/Les-musees-en-France/les-collections-des-musees-de-france/decouvrir-les-collections/les-tombeaux-des-ducs-de-bourgogne"
+      ],
+      [
+        "City of Dijon · Dijon in the Middle Ages",
+        "https://patrimoine.dijon.fr/wp-content/uploads/sites/20/2025/05/Dijon_dossier_moyen-age_2025.pdf"
+      ],
+      [
+        "UNESCO · The Burgundy Climats",
+        "https://whc.unesco.org/en/list/1425/"
+      ]
+    ],
+    "revised": "2026-12-07",
+    "hotels": [],
+    "walk": {
+      "title": "ঘুরে দেখার পথ",
+      "text": "আঙুরবাগানে আলাদা সফরের আগে প্রাসাদ ও আশপাশের গলি হাঁটুন।"
+    },
+    "stay": {
+      "title": "কোথায় থাকবেন",
+      "text": "পুরোনো নগর দেখতে কেন্দ্রে থাকুন এবং কোত দ্য নুইতে গেলে পরের যান দেখে নিন।"
+    },
+    "seoTitle": "দিজোঁ শহরের ইতিহাস ও ভ্রমণ গাইড",
+    "caption": "প্লাস দ্য লা লিবেরাসিওঁ থেকে ডিউকদের প্রাসাদ"
+  }
+}

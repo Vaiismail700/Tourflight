@@ -1,0 +1,17 @@
+{
+  "base": "Tourflight_Checkpoint_18.zip",
+  "total_city_guides": 206,
+  "new_city_guides": 2,
+  "new_features": 4,
+  "city_guides_completed_since_checkpoint_07": 26,
+  "city_guides_remaining": 974,
+  "verified_routes": [
+    "/hotels/europe/at/Hallstatt.html",
+    "/hotels/europe/at/Steyr.html",
+    "/hotels/history/hallstatt-iron-age-cemetery/",
+    "/hotels/history/hallstatt-salt-and-lake/",
+    "/hotels/history/steyr-stadtplatz-bummerlhaus/",
+    "/hotels/history/steyr-wehrgraben-workshops/"
+  ],
+  "legacy_rights_review": "Pending"
+}

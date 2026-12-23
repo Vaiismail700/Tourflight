@@ -1,0 +1,50 @@
+{
+  "base": "Tourflight_Checkpoint_05.zip",
+  "completed_new_city_guides": 3,
+  "pending_toward_1000_new_city_guides": 997,
+  "completed_new_feature_articles": 6,
+  "total_new_english_articles": 9,
+  "city_guides_before": 174,
+  "city_guides_after": 177,
+  "catalogue_destinations": 50359,
+  "catalogue_destinations_pending": 50182,
+  "existing_feature_articles_preserved": 39,
+  "new_urls": [
+    "/hotels/europe/de/Bremen.html",
+    "/hotels/europe/de/Hildesheim.html",
+    "/hotels/europe/de/Schwerin.html",
+    "/hotels/history/bremen-boettcherstrasse/",
+    "/hotels/history/bremen-roland-and-town-hall/",
+    "/hotels/history/hildesheim-bernward-bronzes/",
+    "/hotels/history/hildesheim-market-reconstruction/",
+    "/hotels/history/schwerin-alter-garten/",
+    "/hotels/history/schwerin-pfaffenteich-and-palace/"
+  ],
+  "checks": {
+    "renderer_canonical_sitemap_article_schema_and_links": "pass (catalogue fixture)",
+    "max_eight_word_sequence_overlap_against_other_english_articles_by_url": {
+      "/hotels/europe/de/Bremen.html": 0.0,
+      "/hotels/europe/de/Hildesheim.html": 0.0,
+      "/hotels/europe/de/Schwerin.html": 0.0,
+      "/hotels/history/bremen-boettcherstrasse/": 0.0,
+      "/hotels/history/bremen-roland-and-town-hall/": 0.0,
+      "/hotels/history/hildesheim-market-reconstruction/": 0.0,
+      "/hotels/history/schwerin-alter-garten/": 0.0,
+      "/hotels/history/hildesheim-bernward-bronzes/": 0.0,
+      "/hotels/history/schwerin-pfaffenteich-and-palace/": 0.0
+    },
+    "existing_files_with_modified_bytes": [
+      "HISTORY_COVERAGE.csv",
+      "hotel-heritage/features/history-topics.json"
+    ],
+    "existing_history_topics_preserved_as_identical_records": true,
+    "existing_jpeg_files": 399,
+    "distinct_jpegs_referenced_in_heritage_photo_metadata": 399,
+    "incomplete_credit_metadata": []
+  },
+  "limitations": [
+    "No exhaustive external plagiarism or rights review of legacy text and images.",
+    "New English articles use sources matched to the topics. No third-party images added.",
+    "The renderer was exercised locally with a catalogue fixture. Production deployment and AdSense approval were not tested."
+  ]
+}

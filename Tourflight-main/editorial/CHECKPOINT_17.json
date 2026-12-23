@@ -1,0 +1,17 @@
+{
+  "base": "Tourflight_Checkpoint_16.zip",
+  "total_city_guides": 202,
+  "new_city_guides": 2,
+  "new_features": 4,
+  "city_guides_completed_since_checkpoint_07": 22,
+  "city_guides_remaining": 978,
+  "verified_routes": [
+    "/hotels/europe/cz/Brno.html",
+    "/hotels/europe/cz/Plzen.html",
+    "/hotels/history/brno-spilberk-fortress/",
+    "/hotels/history/brno-tugendhat-villa/",
+    "/hotels/history/plzen-brewery-1842/",
+    "/hotels/history/plzen-st-bartholomews/"
+  ],
+  "legacy_rights_review": "Pending"
+}

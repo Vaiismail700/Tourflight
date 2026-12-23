@@ -1,0 +1,206 @@
+{
+  "heading": "Budapest",
+  "historyTitle": "The Danube, Buda Castle and the making of a capital",
+  "summary": "Explore Budapest’s Roman remains, Castle Hill, the unification of Buda and Pest, and the railway beneath Andrássy Avenue.",
+  "history": [
+    "Explore Budapest’s Roman remains, Castle Hill, the unification of Buda and Pest, and the railway beneath Andrássy Avenue."
+  ],
+  "chapters": [
+    {
+      "id": "roman",
+      "title": "Aquincum and the Roman frontier",
+      "text": "North of Buda Castle, the remains of Aquincum put Budapest in a much older geography. The Roman settlement was part of the Danube frontier and grew around the needs of soldiers, administrators and civilians. The river carried supplies and people while marking a political boundary. The surviving excavations belong to Óbuda, an area whose later history can be missed if the trip stays between Castle Hill and the inner city of Pest.",
+      "more": [
+        "At the archaeological park, look at the arrangement of public buildings and streets. Individual stones are easier to understand when seen as parts of a town with distinct places for work, business and public life. Then follow the Danube south and notice how the same river continues to organise later districts."
+      ],
+      "photo": {
+        "w": 1200,
+        "h": 797,
+        "author": "KKriszti",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Aquincum_3_-_KKriszti.jpg",
+        "file": "history-budapest-0.jpg",
+        "caption": "Roman ruins at Aquincum",
+        "alt": "Roman ruins at Aquincum"
+      }
+    },
+    {
+      "id": "castle",
+      "title": "Castle Hill through royal, Ottoman and Habsburg rule",
+      "text": "The hill on the west bank offered both a defensible position and a view of traffic on the Danube. The medieval royal precinct grew above river approaches and alongside the churches and houses of a walled town. Buda fell to the Ottomans in 1541 and remained under their rule until 1686. The retaking of the city brought heavy destruction, followed by rebuilding under Habsburg rule. Castle Hill contains evidence of these periods in buildings altered more than once.",
+      "more": [
+        "Walk the upper streets between the palace grounds and Matthias Church. The palace precinct, the residential lanes and the church square each had different uses. Looking across to Pest from the hill makes the contrast visible between government on high ground and commerce on the flatter bank."
+      ],
+      "photo": {
+        "w": 1200,
+        "h": 810,
+        "author": "Varius",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Budav%C3%A1ri_Palota,_ABCDEF_%C3%A9p%C3%BClet.jpg",
+        "file": "history-budapest-1.jpg",
+        "caption": "The palace complex at Buda Castle",
+        "alt": "The palace complex at Buda Castle"
+      }
+    },
+    {
+      "id": "union",
+      "title": "The Chain Bridge and the united capital",
+      "text": "A permanent link across the Danube changed ordinary travel between Buda and Pest. The Chain Bridge opened in 1849, before the formal merger of Buda, Pest and Óbuda in 1873. Unification came after the Austro-Hungarian Compromise of 1867 and was followed by extensive city building. On the Pest bank, the Parliament and the embankments gave the new capital a public face along a river that had long been used for transport and trade.",
+      "more": [
+        "Cross the bridge and then walk a stretch of the Pest bank. From the bridge, it is possible to see how close the two urban cores had always been. On the embankment the scale of the late nineteenth-century works makes it easier to see what unification changed in the public realm."
+      ],
+      "photo": {
+        "w": 1200,
+        "h": 670,
+        "author": "Wilfredo Rodríguez (Wilfredor)",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Sz%C3%A9chenyi_Chain_Bridge_in_Budapest_at_night.jpg",
+        "file": "history-budapest-2.jpg",
+        "caption": "The Chain Bridge over the Danube at night",
+        "alt": "The Chain Bridge over the Danube at night"
+      }
+    },
+    {
+      "id": "avenue",
+      "title": "Andrássy Avenue and the railway beneath it",
+      "text": "Andrássy Avenue took shape in the rapidly growing capital as a broad route with apartment buildings, villas and cultural institutions. Its line toward City Park connected the old centre to places of recreation and national display. The electric Millennium Underground opened in 1896, the year of Hungary's millennium celebrations, and linked the centre with the park along this corridor. The railway is a record of the practical transport problems behind the ceremonial avenue.",
+      "more": [
+        "Walk part of the avenue before taking the M1. The Opera area, villa-lined stretches and the approach to Heroes' Square offer different views of its design. The transport museum near Deák Ferenc tér shows how early trains and platforms fitted into the city."
+      ],
+      "photo": {
+        "w": 1200,
+        "h": 675,
+        "author": "Bybbisch94",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:20231224.Andrassy_Stra%C3%9Fe.-01.jpg",
+        "file": "history-budapest-3.jpg",
+        "caption": "Andrássy Avenue seen from Heroes’ Square",
+        "alt": "Andrássy Avenue seen from Heroes’ Square"
+      }
+    },
+    {
+      "id": "visit-4",
+      "title": "A closer look at Chain Bridge Budapest",
+      "text": "A permanent crossing altered how easily a resident could make a return journey between the two banks in a single day. Choose a building on the Pest side before ascending the hill in Buda. Looking back, trace the flat approach on one bank and the climb required on the other. Equal distances on the map conceal very different walks.",
+      "more": []
+    },
+    {
+      "id": "visit-5",
+      "title": "A crossing in three parts",
+      "text": "Divide a crossing into the two approaches and the span between them. Engineering drawings often emphasise the middle, while a traveller with a heavy load may remember the steepest approach. A bank protected from erosion can move the start of the climb away from the water. Compare a view taken along the deck with one from a lawful riverside path. The side view reveals the supports and the space left for high water, which can be difficult to judge from above.",
+      "more": [
+        "For Chain Bridge Budapest, a useful starting point is the point where the approach becomes a crossing. Look for a change in paving, gradient or width. Compare the needs of a pedestrian approaching from the lower bank with those of someone carrying goods across the span. Which of the two would have found the arrangement more convenient?"
+      ]
+    },
+    {
+      "id": "visit-6",
+      "title": "What to expect outdoors in Budapest",
+      "text": "If an evening walk matters to you, compare May with September. At the latitude of Budapest, the two offer roughly 14.9 and 12.3 hours of light a day. Mean temperatures are 16.2°C and 16.8°C respectively. September has about 8 mm less precipitation over the month.",
+      "more": [
+        "At the warm end of the calendar, July (22.8°C, about 66 mm of precipitation) presents a different packing problem from January (-1.6°C, about 39 mm of precipitation). The monthly mean includes cool nights. On a sunny afternoon at Chain Bridge Budapest, the temperature on exposed paving can feel quite different from a shaded street. Carry a layer that will work for the return from Castle Hill Budapest. With only about 8.7 hours of light around mid-January, take the outdoor views first and check the return path for ice after a freeze.",
+        "June averages about 70 mm near Budapest, against 35 mm in April. In the wetter period, keep a gap before any timed appointment near Chain Bridge Budapest. An unexpected shower matters more on a tight connection than it does on a walk you can shorten.",
+        "For Budapest the comparison uses NASA POWER data averaged over January 2001 to December 2025. The totals use the daily precipitation rate multiplied by days in a typical year’s month. The daylight estimate is for midmonth over an unobstructed horizon. Check a local forecast shortly before travelling."
+      ]
+    },
+    {
+      "id": "visit-7",
+      "title": "How much time to set aside",
+      "text": "If you have a morning in Budapest, set aside 55 minutes for Chain Bridge Budapest. Spend the first 30 finding a public viewpoint and identifying the point where the approach becomes a crossing. The remaining 25 minutes are for the part you came to see. When admission involves a tour or a service is in progress, adapt the plan to the host’s arrangements.",
+      "more": [
+        "With three hours available, a further 50 minutes at Castle Hill Budapest would leave 75 minutes for the entire journey between stops, a break and any waiting. Check those costs in time before booking a second entrance. If the margin disappears, keep Chain Bridge Budapest and leave the comparison for a separate visit."
+      ]
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "UNESCO · Budapest, the Danube, Castle Quarter and Andrássy Avenue",
+      "url": "https://whc.unesco.org/en/list/400/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Hungarian National Gallery · History of Buda Castle",
+      "url": "https://en.mng.hu/about-the-museum/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "PestBuda · The city before the 1873 unification",
+      "url": "https://pestbuda.hu/en/cikk/20220502_before_the_big_changes_budapest_at_the_time_of_the_compromise"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Budapest Tourism · The Chain Bridge",
+      "url": "https://www.budapestinfo.hu/en/bridges-of-budapest-iconic-crossings-in-the-heart-of-the-city"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Budapest Transport · Millennium Underground Museum",
+      "url": "https://www.bkv.hu/en/content/millennium_underground_museum"
+    },
+    {
+      "section": "walk",
+      "label": "Read about Vienna’s imperial history",
+      "url": "/hotels/europe/at/Vienna.html"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Map search for Chain Bridge Budapest",
+      "url": "https://www.google.com/maps/search/?api=1&query=Chain%20Bridge%20Budapest%2C%20Budapest"
+    },
+    {
+      "section": "chapter-6",
+      "label": "NASA POWER data for Budapest",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=19.051&latitude=47.492&format=JSON"
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Budapest, the Danube, Castle Quarter and Andrássy Avenue",
+      "https://whc.unesco.org/en/list/400/"
+    ],
+    [
+      "Hungarian National Gallery · History of Buda Castle",
+      "https://en.mng.hu/about-the-museum/"
+    ],
+    [
+      "PestBuda · The city before the 1873 unification",
+      "https://pestbuda.hu/en/cikk/20220502_before_the_big_changes_budapest_at_the_time_of_the_compromise"
+    ],
+    [
+      "Budapest Tourism · The Chain Bridge",
+      "https://www.budapestinfo.hu/en/bridges-of-budapest-iconic-crossings-in-the-heart-of-the-city"
+    ],
+    [
+      "Budapest Transport · Millennium Underground Museum",
+      "https://www.bkv.hu/en/content/millennium_underground_museum"
+    ]
+  ],
+  "revised": "2026-12-07",
+  "hotels": [],
+  "walk": {
+    "title": "Planning a historical visit",
+    "text": "Set aside a separate visit for Óbuda. Combine Castle Hill with a river crossing, and use a second walk to explore Andrássy Avenue."
+  },
+  "stay": {
+    "title": "Choosing where to stay",
+    "text": "The Pest bank offers flatter routes to many museums. For rooms on Castle Hill, check the walk from transit and the distance to the bridge."
+  },
+  "seoTitle": "Budapest history and travel guide",
+  "city": "Budapest",
+  "focus": "The Danube, Buda Castle and the making of a capital",
+  "photo": {
+    "w": 1200,
+    "h": 670,
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Sz%C3%A9chenyi_Chain_Bridge_in_Budapest_at_night.jpg",
+    "file": "history-budapest-2.jpg",
+    "caption": "The Chain Bridge over the Danube at night",
+    "alt": "The Chain Bridge over the Danube at night"
+  }
+}

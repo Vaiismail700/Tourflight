@@ -1,0 +1,25 @@
+{
+  "base": "Tourflight_Checkpoint_11.zip",
+  "total_city_guides": 192,
+  "new_city_guides": 2,
+  "new_features": 4,
+  "city_guides_completed_since_checkpoint_07": 12,
+  "city_guides_remaining": 988,
+  "verified_routes": [
+    "/hotels/europe/cz/Karlovy%20Vary.html",
+    "/hotels/europe/it/Montecatini%20Terme.html",
+    "/hotels/history/karlovy-vary-mill-and-market/",
+    "/hotels/history/karlovy-vary-park-colonnade/",
+    "/hotels/history/montecatini-alto-funicular/",
+    "/hotels/history/montecatini-tettuccio/"
+  ],
+  "matching_eight_word_sequences": {
+    "/hotels/europe/it/Montecatini%20Terme.html": 0,
+    "/hotels/history/montecatini-tettuccio/": 0,
+    "/hotels/history/montecatini-alto-funicular/": 1,
+    "/hotels/europe/cz/Karlovy%20Vary.html": 0,
+    "/hotels/history/karlovy-vary-mill-and-market/": 0,
+    "/hotels/history/karlovy-vary-park-colonnade/": 0
+  },
+  "legacy_rights_review": "Pending"
+}

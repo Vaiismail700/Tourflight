@@ -1,0 +1,256 @@
+{
+  "city": "Wellington",
+  "heading": "Wellington",
+  "seoTitle": "Wellington Hotels and Travel Guide",
+  "summary": "Plan a trip to Wellington with tips on Museum of New Zealand Te Papa Tongarewa, where to stay near Te Aro, local food, four mapped stops and monthly weather.",
+  "historyTitle": "A shore moved by earthquakes",
+  "focus": "A shore moved by earthquakes",
+  "history": [
+    "The earthquake of 1855 lifted land around the harbour. Later reclamation shifted the waterfront farther from the older commercial streets. Look for historic shoreline markers before comparing the wharves with Lambton Quay."
+  ],
+  "photo": {
+    "author": "Ulrich Lange, Bochum, Germany",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Wellington_Panorama_View.jpg",
+    "w": 960,
+    "h": 384,
+    "commonsCopy": true,
+    "file": "tf-wellington-nz-1.jpg",
+    "caption": "Harbour panorama · Wellington",
+    "alt": "Harbour panorama, Wellington"
+  },
+  "walk": {
+    "title": "Four places to explore in Wellington",
+    "text": "With limited time in Wellington, put Museum of New Zealand Te Papa Tongarewa first. Allow 2 hours and 5 minutes for the first two visits and 3 hours and 5 minutes for the other two. These are suggested amounts of time at the places themselves. Add journeys, ticket queues, meals and a margin for the return. Treat this as a shortlist for several outings. The list order is for comparing places, and some excursions need a day of their own."
+  },
+  "stay": {
+    "title": "Where to stay in Wellington",
+    "text": "Put two areas on your hotel shortlist in Wellington. Start with Te Aro, then check the same dates in Thorndon. Te Aro favours evening food. Thorndon sits near the station. Confirm the ferry terminal for your specific operator. For this itinerary I would give extra weight to bedroom windows away from deliveries and evening music. Before paying more to stay near Museum of New Zealand Te Papa Tongarewa, calculate how many times you expect to go there. For a single outing the premium on every night may exceed the return fare. A saving on the trip back after dinner, repeated throughout the stay, can be worth considerably more."
+  },
+  "fieldGuide": {
+    "stops": [
+      [
+        "Museum of New Zealand Te Papa Tongarewa",
+        "Explore the earthquake displays.",
+        "https://www.google.com/maps/search/?api=1&query=Museum%20of%20New%20Zealand%20Te%20Papa%20Tongarewa%2C%20Wellington%2C%20New%20Zealand"
+      ],
+      [
+        "Wellington Cable Car",
+        "Connect to the upper gardens.",
+        "https://www.google.com/maps/search/?api=1&query=Wellington%20Cable%20Car%2C%20Wellington%2C%20New%20Zealand"
+      ],
+      [
+        "Cuba Street",
+        "Look for reused theatres.",
+        "https://www.google.com/maps/search/?api=1&query=Cuba%20Street%2C%20Wellington%2C%20New%20Zealand"
+      ],
+      [
+        "Zealandia Te Māra a Tāne",
+        "Check shuttle and evening tour bookings.",
+        "https://www.google.com/maps/search/?api=1&query=Zealandia%20Te%20M%C4%81ra%20a%20T%C4%81ne%2C%20Wellington%2C%20New%20Zealand"
+      ]
+    ],
+    "priority": 0,
+    "minutes": [
+      80,
+      45,
+      65,
+      120
+    ],
+    "climate": [
+      [
+        "January",
+        16.7,
+        51,
+        14.7
+      ],
+      [
+        "February",
+        16.9,
+        57,
+        13.6
+      ],
+      [
+        "March",
+        15.9,
+        58,
+        12.3
+      ],
+      [
+        "April",
+        14.0,
+        70,
+        10.9
+      ],
+      [
+        "May",
+        12.5,
+        80,
+        9.7
+      ],
+      [
+        "June",
+        10.7,
+        92,
+        9.0
+      ],
+      [
+        "July",
+        9.8,
+        86,
+        9.3
+      ],
+      [
+        "August",
+        10.1,
+        82,
+        10.3
+      ],
+      [
+        "September",
+        10.9,
+        70,
+        11.7
+      ],
+      [
+        "October",
+        11.9,
+        77,
+        13.1
+      ],
+      [
+        "November",
+        13.3,
+        64,
+        14.4
+      ],
+      [
+        "December",
+        15.3,
+        69,
+        15.0
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "title": "What to see at Museum of New Zealand Te Papa Tongarewa and Wellington Cable Car",
+      "text": "Set aside 1 hour and 20 minutes for a first look at Museum of New Zealand Te Papa Tongarewa. Choose one question to carry through the rooms. Where did the materials come from, who paid for the work and how did it end up here? Allow a few minutes at the end to revisit the object that changed your mind.",
+      "more": [
+        "For Wellington Cable Car, set aside 45 minutes on site. Look at the connection between the line and the town beyond. The main flow of people often reveals the most useful entrance. Check the current service separately before depending on it for the return.",
+        "The map puts Museum of New Zealand Te Papa Tongarewa and Wellington Cable Car about 1.3 km apart in a straight line. It is worth pricing a one-way ride and taking the slower route back if you still have daylight. The distance by street can be considerably longer."
+      ],
+      "photo": {
+        "author": "russellstreet",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Seddon_Statue_in_Parliament_Grounds.jpg",
+        "w": 960,
+        "h": 745,
+        "commonsCopy": true,
+        "file": "tf-wellington-nz-2.jpg",
+        "caption": "Seddon statue at Parliament · Wellington",
+        "alt": "Seddon statue at Parliament, Wellington"
+      }
+    },
+    {
+      "title": "What to see at Cuba Street and Zealandia Te Māra a Tāne",
+      "text": "At Cuba Street, give yourself about 1 hour and 5 minutes. Choose one public street for the outward walk and a parallel one for the return. The contrast between a commercial frontage and its service lanes can be greater than the difference between two districts.",
+      "more": [
+        "For Zealandia Te Māra a Tāne, set aside 2 hours on site. Allow enough quiet time to observe a single habitat. A change of vegetation or a shadow beside the water may explain where animals find food and shelter. Use binoculars rather than moving closer for a photograph.",
+        "Save Cuba Street and Zealandia Te Māra a Tāne separately before leaving the hotel. Check the transfer at the hour you intend to travel and leave the second stop flexible until you know the return options."
+      ]
+    },
+    {
+      "title": "A taste of Wellington",
+      "text": "Try a flat white with a cheese scone during your stay in Wellington. Ask for the scone warmed and buttered.",
+      "more": []
+    },
+    {
+      "title": "Choosing a month for Wellington",
+      "text": "A typical February near Wellington averages 16.9°C across day and night, compared with 9.8°C in July. The difference is large enough to change how long you might enjoy stopping outside.",
+      "more": [
+        "Near Wellington, the regional climate model gives January about 51 mm of precipitation and June about 92 mm. Those amounts include the water equivalent of any snow. They do not measure the number of rainy days. The December daylight window is about 15.0 hours. By comparison the midpoint of June offers roughly 9.0.",
+        "Keep Zealandia Te Māra a Tāne for a clear interval and have Museum of New Zealand Te Papa Tongarewa in mind for a change of weather, subject to admission and any outdoor sections of the visit. For visitors who prefer mild days and less rain, January and February are the two months I would price first. That comparison favours averages near 20°C, lower precipitation and at least eleven hours of light. It leaves out festivals, room prices and school breaks.",
+        "For a longer stay in Wellington, the driest calendar quarter in this comparison is January through March. It averages about 16.5°C with 166 mm of precipitation across those three months. In April through June the corresponding figures are 12.4°C and 242 mm. The difference works out to about 25 mm per month.",
+        "If you hope to see Zealandia Te Māra a Tāne in daylight, compare November and June in Wellington. The monthly means are fairly close at 13.3°C and 10.7°C respectively. The difference in available light is about 324 minutes per day around midmonth. Check the actual sunset for your date before putting a long outdoor section at the end of the afternoon."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Wellington via WLG",
+      "text": "One gateway to consider for Wellington is Wellington International Airport (WLG). To put the scale in perspective, Museum of New Zealand Te Papa Tongarewa is about 4.5 km from the airport as the crow flies. Use that as a sense of scale. An actual transfer depends on the route, terminal and time of arrival.",
+      "more": [
+        "The airport sits across the hills from downtown. Check the airport bus stops along the central corridor before booking a steep final walk in Wellington.",
+        "For a group arriving in Wellington, compare the total cost of getting to Thorndon. Include each person’s ticket, the final local ride and any baggage charge. For the trip home, check the first departure in the opposite direction before relying on the same service."
+      ]
+    },
+    {
+      "title": "A shorter plan around Museum of New Zealand Te Papa Tongarewa",
+      "text": "If you would prefer to organise Wellington by proximity, try pairing Museum of New Zealand Te Papa Tongarewa with Cuba Street. The two map points are about 617 metres apart in a straight line. Together they call for roughly 2 hr 25 min on site at the suggested pace. Look up the public route before treating this as a walk, particularly where hills or private grounds intervene.",
+      "more": [
+        "For two days in Wellington, try this time budget. Give Zealandia Te Māra a Tāne its own morning and keep Wellington Cable Car optional later that day. On a six-hour sightseeing day you would have 3 hours and 15 minutes left for lunch, queues and all journeys. Pairing Museum of New Zealand Te Papa Tongarewa with Cuba Street on the other day leaves 3 hours and 35 minutes for the same extras. Test the longer journeys from Te Aro before booking either pair. If one outing fills a day, drop the optional stop.",
+        "With only a morning available, find out when you can enter Cuba Street and work backwards. Keep at least 80 minutes for Museum of New Zealand Te Papa Tongarewa plus the actual connection. If that pushes the start too early, reverse the order or choose one place. An extra hour to explore the surrounding streets can be more enjoyable than standing in a second queue."
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Wellington · Geography and history",
+      "https://en.wikipedia.org/wiki/Wellington"
+    ],
+    [
+      "Wellington · Wikivoyage travel notes",
+      "https://en.wikivoyage.org/wiki/Wellington"
+    ],
+    [
+      "Museum of New Zealand Te Papa Tongarewa · Visitor information",
+      "https://www.tepapa.govt.nz"
+    ],
+    [
+      "Wellington Cable Car · Background",
+      "https://en.wikipedia.org/wiki/Wellington_Cable_Car"
+    ],
+    [
+      "Cuba Street · Background",
+      "https://en.wikipedia.org/wiki/Cuba_Street,_Wellington"
+    ],
+    [
+      "NASA POWER · Regional climate data",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=174.777&latitude=-41.289&format=JSON"
+    ],
+    [
+      "Wellington International Airport (WLG) · Airport profile",
+      "https://ourairports.com/airports/NZWN/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "url": "https://www.tepapa.govt.nz",
+      "label": "Museum of New Zealand Te Papa Tongarewa · Visitor information"
+    },
+    {
+      "section": "chapter-0",
+      "url": "https://en.wikipedia.org/wiki/Wellington_Cable_Car",
+      "label": "Wellington Cable Car · Background"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://en.wikipedia.org/wiki/Cuba_Street,_Wellington",
+      "label": "Cuba Street · Background"
+    },
+    {
+      "section": "chapter-3",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=174.777&latitude=-41.289&format=JSON",
+      "label": "Check the climate data"
+    },
+    {
+      "section": "chapter-4",
+      "url": "https://ourairports.com/airports/NZWN/",
+      "label": "Wellington International Airport (WLG)"
+    }
+  ],
+  "revised": "2026-12-21"
+}

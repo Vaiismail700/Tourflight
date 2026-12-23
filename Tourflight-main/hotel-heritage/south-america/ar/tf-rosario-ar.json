@@ -1,0 +1,238 @@
+{
+  "city": "Rosario",
+  "heading": "Rosario",
+  "seoTitle": "Rosario Hotels and Travel Guide: National Flag Memorial",
+  "summary": "Plan a trip to Rosario with tips on National Flag Memorial, where to stay near Centro, local food, four mapped stops and monthly weather.",
+  "historyTitle": "A flag beside the Paraná",
+  "focus": "A flag beside the Paraná",
+  "history": [
+    "Manuel Belgrano raised a new flag here in 1812. The monumental complex beside the river commemorates the event. Grain elevators and repurposed warehouses farther along the shore tell another story about agricultural exports."
+  ],
+  "photo": {
+    "author": "Norberto Kolus",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Puente_Rosario_-_Victoria_tomada_desde_un_Villa_Cari%C3%B1o_de_Baigorrina..jpg",
+    "w": 960,
+    "h": 636,
+    "commonsCopy": true,
+    "file": "tf-rosario-ar-1.jpg",
+    "caption": "Rosario–Victoria Bridge · Rosario",
+    "alt": "Rosario–Victoria Bridge, Rosario"
+  },
+  "walk": {
+    "title": "Four places to explore in Rosario",
+    "text": "The first stop I would protect in a short Rosario itinerary is National Flag Memorial. Allow 1 hour and 30 minutes for the first two visits and 2 hours and 25 minutes for the other two. These are suggested amounts of time at the places themselves. Add journeys, ticket queues, meals and a margin for the return. Treat this as a shortlist for several outings. The list order is for comparing places, and some excursions need a day of their own."
+  },
+  "stay": {
+    "title": "Where to stay in Rosario",
+    "text": "Put two areas on your hotel shortlist in Rosario. Start with Centro, then check the same dates in Pichincha. The centre gives direct monument access. Pichincha works for evening restaurants. Check public access around port installations. Ask about secure luggage storage and a convenient pickup point. Price the same room conditions in both areas, including breakfast, compulsory charges and the cancellation deadline. Then add the transport you expect to use for National Flag Memorial. For two people compare the price of two return tickets with one shared ride, using the local fare for the time you actually plan to leave."
+  },
+  "fieldGuide": {
+    "stops": [
+      [
+        "National Flag Memorial",
+        "Follow the axis towards the water.",
+        "https://www.google.com/maps/search/?api=1&query=National%20Flag%20Memorial%2C%20Rosario%2C%20Argentina"
+      ],
+      [
+        "Paraná River",
+        "Choose the central public promenade.",
+        "https://www.google.com/maps/search/?api=1&query=Paran%C3%A1%20River%2C%20Rosario%2C%20Argentina"
+      ],
+      [
+        "Museum of Contemporary Art of Rosario",
+        "Look for former grain silos.",
+        "https://www.google.com/maps/search/?api=1&query=Museum%20of%20Contemporary%20Art%20of%20Rosario%2C%20Rosario%2C%20Argentina"
+      ],
+      [
+        "Parque de la Independencia",
+        "Walk around the lake.",
+        "https://www.google.com/maps/search/?api=1&query=Parque%20de%20la%20Independencia%2C%20Rosario%2C%20Argentina"
+      ]
+    ],
+    "priority": 0,
+    "minutes": [
+      40,
+      50,
+      90,
+      55
+    ],
+    "climate": [
+      [
+        "January",
+        26.0,
+        123,
+        13.9
+      ],
+      [
+        "February",
+        24.4,
+        138,
+        13.2
+      ],
+      [
+        "March",
+        21.8,
+        148,
+        12.2
+      ],
+      [
+        "April",
+        17.8,
+        111,
+        11.2
+      ],
+      [
+        "May",
+        13.8,
+        52,
+        10.3
+      ],
+      [
+        "June",
+        10.8,
+        22,
+        9.8
+      ],
+      [
+        "July",
+        10.1,
+        26,
+        10.0
+      ],
+      [
+        "August",
+        12.1,
+        38,
+        10.8
+      ],
+      [
+        "September",
+        14.9,
+        58,
+        11.8
+      ],
+      [
+        "October",
+        18.4,
+        122,
+        12.8
+      ],
+      [
+        "November",
+        21.9,
+        109,
+        13.7
+      ],
+      [
+        "December",
+        24.3,
+        142,
+        14.2
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "title": "National Flag Memorial and Paraná River",
+      "text": "For National Flag Memorial, set aside 40 minutes on site. Look for a plaque or a local interpretation panel before trying to date the building. The name of a founder, the year of a reconstruction and the date of a later dedication can easily be mistaken for one another.",
+      "more": [
+        "At Paraná River, give yourself about 50 minutes. Begin on the public side of the water and look for a place where the path actually meets a street. That junction is a better meeting point than a generic pin in the middle of the water.",
+        "Use the visitor entrance at National Flag Memorial and the access point for Paraná River as your two map pins. The link between them is the first part of this plan to check locally."
+      ],
+      "photo": {
+        "author": "Pablorosario2013",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Bolsa_de_Comercio_Rosario.jpg",
+        "w": 960,
+        "h": 790,
+        "commonsCopy": true,
+        "file": "tf-rosario-ar-2.jpg",
+        "caption": "Board of Trade · Rosario",
+        "alt": "Board of Trade, Rosario"
+      }
+    },
+    {
+      "title": "Two visits to compare · Museum of Contemporary Art of Rosario and Parque de la Independencia",
+      "text": "Give Museum of Contemporary Art of Rosario a block of about 1 hour and 30 minutes. Ask which works are on view today before setting off through the galleries. Loans and changing installations can alter a familiar collection. Pick one room to explore slowly and leave space for an unexpected discovery.",
+      "more": [
+        "Give Parque de la Independencia a block of about 55 minutes. Check the distance between entrances before setting out. Paths can curve a long way around planted areas. Take a short section in comfort and keep the rest as an option if the weather holds.",
+        "Use the visitor entrance at Museum of Contemporary Art of Rosario and the access point for Parque de la Independencia as your two map pins. The link between them is the first part of this plan to check locally."
+      ]
+    },
+    {
+      "title": "A taste of Rosario",
+      "text": "One local order worth trying is a river fish lunch. Ask which legally sourced species is available.",
+      "more": []
+    },
+    {
+      "title": "Choosing a month for Rosario",
+      "text": "For Rosario, compare the July mean of 10.1°C with 26.0°C in January. These are averages across the full day. The temperature during a midday visit can be several degrees higher.",
+      "more": [
+        "Near Rosario, the wettest monthly estimate is 148 mm in March, compared with about 22 mm in June. A monthly total cannot tell you whether the rain falls in brief downpours or across several days. The December daylight window is about 14.2 hours. By comparison the midpoint of June offers roughly 9.8.",
+        "Keep Paraná River for a clear interval and have Museum of Contemporary Art of Rosario in mind for a change of weather, subject to admission and any outdoor sections of the visit. For a walking holiday my first dates to compare would be October and November. That comparison favours averages near 20°C, lower precipitation and at least eleven hours of light. It leaves out festivals, room prices and school breaks.",
+        "For a longer stay in Rosario, the driest calendar quarter in this comparison is July through September. It averages about 12.4°C with 122 mm of precipitation across those three months. In January through March the corresponding figures are 24.1°C and 409 mm. That is roughly 3.4 times as much precipitation, a reason to keep some dates flexible.",
+        "If your dates in Rosario can move by a month, compare November with December for a visit to Paraná River. The respective means of 21.9°C and 24.3°C look similar on a packing list. Yet the regional precipitation estimate climbs from 109 to 142 mm, a difference of 33 mm. I would check the November dates first for an outdoor itinerary, then confirm local opening dates."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Arrival planning for Rosario · ROS",
+      "text": "If you are flying to Rosario, look up Rosario Islas Malvinas International Airport under the code ROS. To put the scale in perspective, Museum of Contemporary Art of Rosario is about 13 km from the airport as the crow flies. That measurement describes geography only. For a realistic door-to-door time, route the trip to your accommodation at the hour you land.",
+      "more": [
+        "The airport is west at Fisherton. A riverfront address lies across town, so allow for the urban journey before scheduling a boat outing.",
+        "With a late arrival, send the hotel your local landing time and the flight code. Check how to enter after the main desk closes. In Rosario, as elsewhere, a room needed immediately after a very early landing may require an arrangement for the previous night."
+      ]
+    },
+    {
+      "title": "A short visit built around National Flag Memorial",
+      "text": "For a window of 3 hours, the suggested 40 minutes at National Flag Memorial leave 140 minutes for the round trip and any wait. Split that time between the outward and return journeys before considering another visit. Check the real route from Centro. If the transfer alone consumes most of the balance, reserve a longer outing.",
+      "more": [
+        "For two days in Rosario, try this time budget. Give Museum of Contemporary Art of Rosario its own morning and keep National Flag Memorial optional later that day. On a six-hour sightseeing day you would have 3 hours and 50 minutes left for lunch, queues and all journeys. Pairing Paraná River with Parque de la Independencia on the other day leaves 4 hours and 15 minutes for the same extras. Test the longer journeys from Centro before booking either pair. If one outing fills a day, drop the optional stop.",
+        "For a second outing, compare the time needed at Museum of Contemporary Art of Rosario and Parque de la Independencia. The two stops together account for about 2 hr 25 min before travel. Put the one with the least flexible access on the calendar first and keep the other as a separate option if the connection is awkward."
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Rosario · Geography and history",
+      "https://en.wikipedia.org/wiki/Rosario,_Santa_Fe"
+    ],
+    [
+      "Rosario · Wikivoyage travel notes",
+      "https://en.wikivoyage.org/wiki/Rosario"
+    ],
+    [
+      "Museum of Contemporary Art of Rosario · Background",
+      "https://en.wikipedia.org/wiki/Museum_of_Contemporary_Art_of_Rosario"
+    ],
+    [
+      "NASA POWER · Regional climate data",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-60.639&latitude=-32.958&format=JSON"
+    ],
+    [
+      "Rosario Islas Malvinas International Airport (ROS) · Airport profile",
+      "https://ourairports.com/airports/SAAR/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-1",
+      "url": "https://en.wikipedia.org/wiki/Museum_of_Contemporary_Art_of_Rosario",
+      "label": "Museum of Contemporary Art of Rosario · Background"
+    },
+    {
+      "section": "chapter-3",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-60.639&latitude=-32.958&format=JSON",
+      "label": "Check the climate data"
+    },
+    {
+      "section": "chapter-4",
+      "url": "https://ourairports.com/airports/SAAR/",
+      "label": "Rosario Islas Malvinas International Airport (ROS)"
+    }
+  ],
+  "revised": "2026-12-21"
+}

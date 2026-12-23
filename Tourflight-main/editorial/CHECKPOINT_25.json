@@ -1,0 +1,21 @@
+{
+  "base": "Tourflight_Checkpoint_24.zip",
+  "total_city_guides": 219,
+  "new_city_guides": 3,
+  "new_features": 7,
+  "city_guides_completed_since_checkpoint_07": 39,
+  "city_guides_remaining": 961,
+  "verified_routes": [
+    "/hotels/europe/hu/Eger.html",
+    "/hotels/europe/hu/Pecs.html",
+    "/hotels/europe/hu/Sopron.html",
+    "/hotels/history/eger-castle-two-sieges/",
+    "/hotels/history/eger-minaret-and-town/",
+    "/hotels/history/pecs-painted-surface-and-glaze/",
+    "/hotels/history/pecs-sopianae-painted-tombs/",
+    "/hotels/history/pecs-zsolnay-eosin/",
+    "/hotels/history/sopron-fire-tower-layers/",
+    "/hotels/history/sopron-storno-house/"
+  ],
+  "legacy_rights_review": "Pending"
+}

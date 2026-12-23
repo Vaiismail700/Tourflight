@@ -1,0 +1,192 @@
+{
+  "city": "Bangkok",
+  "summary": "See how Bangkok's riverside temples, food streets and rail districts fit together, and choose a base that suits the visits you have planned.",
+  "historyTitle": "The river that ties the old city together",
+  "history": [
+    "Viewed from the Chao Phraya, the old centre has a clear shape. The Grand Palace and Wat Pho sit on one bank; the towers of Wat Arun rise on the other. Rama I’s restoration of the older monastery at Wat Pho belongs to the establishment of the Bangkok capital. Seeing the river between the sites helps explain both where they stand and how to visit them.",
+    "Wat Pho began as an older monastery that Rama I restored near the Grand Palace. Its history connects the temple to the establishment of the early Bangkok capital. The walls and courtyards tell that story at a different scale from the open river beside it. Start on the old city bank and give Wat Arun its own stop across the water."
+  ],
+  "hotels": [
+    {
+      "listing": "SALA Rattanakosin Bangkok",
+      "name": "sala rattanakosin Bangkok",
+      "story": "This is a small riverfront hotel in the temple district. Its appeal comes from its position opposite Wat Arun and near Wat Pho, an example of how choosing a location can put the history of both riverbanks into the same stay.",
+      "nearby": "Explore Wat Pho and the palace district on this bank, then cross the river to see Wat Arun at ground level. Check the booked room’s outlook with the hotel.",
+      "sources": [
+        [
+          "sala Hospitality · rattanakosin property fact sheet",
+          "https://www.salahospitality.com/rattanakosin-bangkok/wp-content/uploads/sites/4/2025/02/2024-10-08-srk-Factsheet.pdf#page=2"
+        ]
+      ],
+      "stops": [
+        "Wat Pho",
+        "Wat Arun by river crossing"
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Tourism Authority of Thailand · Old Bangkok landmarks",
+      "https://www.tourismthailand.org/Restaurant/salarattanakosin-eatery-and-bar"
+    ],
+    [
+      "วัดโพธิ์ Wat Pho",
+      "https://www.watpho.com/en/history"
+    ],
+    [
+      "Wat Pho · The inscription archive",
+      "https://watpho.com/en/inscription"
+    ],
+    [
+      "Tourism Authority of Thailand · Bangkok",
+      "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219"
+    ]
+  ],
+  "focus": "Wat Pho, the Grand Palace & Riverside Stays",
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "bangkok.jpg",
+    "w": 1200,
+    "h": 801,
+    "caption": "The main prang of Wat Arun, Bangkok",
+    "alt": "The main prang of Wat Arun, Bangkok",
+    "author": "Mastertongapollo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg",
+    "coverOnly": true
+  },
+  "walk": {
+    "title": "A visit on each bank",
+    "text": "Begin around Wat Pho and the Grand Palace, giving each site the time it merits. Then use a river crossing for Wat Arun. Return to the riverfront near Tha Tien for a different view of the temple across the water. Check the local crossing schedule for the day of your visit."
+  },
+  "stay": {
+    "title": "Old city or riverside?",
+    "text": "Stay in Tha Tien if you want the temple district nearby and a riverside perspective. Choose a hotel elsewhere near useful transport if your itinerary also covers modern Bangkok. Confirm the room view if seeing Wat Arun from the property is part of the reason for booking."
+  },
+  "chapters": [
+    {
+      "title": "A monastery became a store of knowledge",
+      "text": "Wat Pho stood on the site of an older monastery when Rama I restored it in the early period of Bangkok as a capital. A later programme under Rama III had scholars record knowledge in stone inscriptions during the 1830s and early 1840s. The subjects include medicine and other fields as well as religious material. The temple was therefore a place where learning was meant to be visible to visitors.",
+      "photo": {
+        "file": "history-bangkok-1.jpg",
+        "w": 547,
+        "h": 820,
+        "author": "Mastertongapollo",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%84%E0%B8%AA%E0%B8%A2%E0%B8%B2%E0%B8%AA%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99.jpg",
+        "caption": "The Reclining Buddha at Wat Pho, Bangkok",
+        "alt": "The Reclining Buddha at Wat Pho, Bangkok"
+      }
+    },
+    {
+      "title": "A river crossing completes the picture",
+      "text": "Across the Chao Phraya, Wat Arun’s main tower gives the river a landmark of its own. The crossing brings the two temples into the same landscape but gives each a different approach. Spend time in Wat Pho’s courtyards before going to the opposite side; from the river, look back to see how the palace and temple district occupy the bank.",
+      "photo": {
+        "file": "bangkok.jpg",
+        "w": 1200,
+        "h": 801,
+        "caption": "The main prang of Wat Arun, Bangkok",
+        "alt": "The main prang of Wat Arun, Bangkok",
+        "author": "Mastertongapollo",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg"
+      }
+    },
+    {
+      "id": "extended-1",
+      "title": "Start at the Chao Phraya with a named landing point",
+      "text": "Use the public river routes to place the historic core in relation to the water. Pick a pier near the area you plan to visit and check current boat services before planning a crossing. A view from the opposite bank can show temples and public buildings within their neighbourhood surroundings. From a landing point, observe the different ways people arrive and move through the surrounding streets. A short public waterfront stop can give a worthwhile view even when you are not taking a boat. Plan how far the next temple or museum is from the actual landing place before committing to another appointment."
+    },
+    {
+      "id": "extended-2",
+      "title": "Give the Grand Palace an independent appointment",
+      "text": "Plan the Grand Palace and the Temple of the Emerald Buddha with current access, entry and dress guidance in mind. Give yourself time to see the public parts of the grounds before concentrating on individual decorative surfaces. The arrangement of thresholds, courts and roofs gives a way to consider distinct institutional and religious uses. Follow the official route and allow people space around active or crowded areas. A visit focused on a particular building group can be more useful than trying to cover all adjacent attractions immediately afterwards. A short interval outdoors lets you take in the scale of the precinct before continuing elsewhere."
+    },
+    {
+      "id": "extended-3",
+      "title": "See Wat Pho and Wat Arun in their own settings",
+      "text": "At Wat Pho, use the visitor information to understand the setting around the Reclining Buddha and the separate spaces available around it. Some details can be seen best once the scale of the figure in its room is clear. Wat Arun across the river offers a different skyline and relationship to the water. Check the public crossing and current access separately. Make both visits with room to follow the site’s requirements for worship and visitor conduct. A look from the opposite shore is useful if the crossing or steps do not suit your group. Decide whether to see both interiors or spend more time at one site."
+    },
+    {
+      "id": "extended-4",
+      "title": "Add an independent visit to the National Museum",
+      "text": "The National Museum Bangkok can give objects and historical material a wider context than the group of temples visible on a short old-town route. Select a particular collection and give time to see what roles the objects originally served. Read from which place and period they came. This is a way to see how regional evidence relates to architecture and institutions visible on the trip without making the collection answer questions it was never meant to address. Check the specific building and hours and use the museum to anchor a half-day with a clear place for a route back or meal afterwards."
+    },
+    {
+      "id": "extended-5",
+      "title": "Give Yaowarat an outing with space for food and streets",
+      "text": "Find a manageable stretch of Yaowarat rather than trying to cross several different districts on foot in the same evening. Look at how businesses and food stalls meet public routes and choose a clear point to rejoin your group. A meal can be one of the subjects of the day. This allows time to see what is served and how people use busy streets after the earlier part of the trip has been focused on official religious or cultural structures. Check conditions and the route back if your accommodation is in another part of Bangkok."
+    },
+    {
+      "id": "extended-6",
+      "title": "Arrange a hotel around transit you can actually use",
+      "text": "An address around the older centre can be convenient for temple visits when the approach to the sites is practical. A hotel nearer useful rail routes helps for other districts or evening plans. Verify the precise walk to a station or pier and check which airport you will need. With two days, give the Palace, Wat Pho and riverside setting one major block. Reserve the other for a museum, an independent market visit or an area such as Yaowarat. Keep transfers, dress requirements and venue opening information distinct so the time you have to explore is spent at the places you came to see."
+    },
+    {
+      "id": "extended-7",
+      "title": "Make a quiet entry and exit at a temple",
+      "text": "Before visiting a temple around the old city, identify the public entrance and leave enough time to understand where the active worship areas are. Use designated waiting and shoe areas and allow people coming for worship to pass. Look up dress information from the site you intend to visit and check whether photography rules differ inside. Once outside, look back at the position of the gates and boundary walls in relation to the street. This is a practical way to move between a religious setting and the busy public realm around it."
+    }
+  ],
+  "explore": [
+    [
+      "Old city bank",
+      "Wat Pho and the Grand Palace"
+    ],
+    [
+      "Across the river",
+      "Wat Arun"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read Wat Pho’s account of its inscription archive",
+      "url": "https://watpho.com/en/inscription"
+    },
+    {
+      "section": "walk",
+      "label": "Explore another river-centred visit in Hoi An",
+      "url": "/hotels/asia/vn/Hoi%20An.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Tourism Authority of Thailand · Bangkok",
+      "url": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Tourism Authority of Thailand · Bangkok",
+      "url": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Tourism Authority of Thailand · Bangkok",
+      "url": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Tourism Authority of Thailand · Bangkok",
+      "url": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Tourism Authority of Thailand · Bangkok",
+      "url": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Tourism Authority of Thailand · Bangkok",
+      "url": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Tourism Authority of Thailand · Bangkok",
+      "url": "https://www.tourismthailand.org/Destinations/Provinces/bangkok/219"
+    }
+  ],
+  "seoTitle": "Bangkok Travel Guide: Temples, River and Where to Stay"
+}

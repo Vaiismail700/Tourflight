@@ -1,0 +1,187 @@
+{
+  "city": "Edinburgh",
+  "summary": "Walk Edinburgh’s Royal Mile from the Castle to Holyrood, then explore its museums, New Town and city viewpoints.",
+  "focus": "The Royal Mile, New Town & The Balmoral",
+  "historyTitle": "A medieval ridge beside a Georgian plan",
+  "history": [
+    "From Princes Street, the Old Town appears in profile across a lower landscape. Its buildings cluster along a ridge running down from the castle. Turn north and the New Town’s streets and squares follow a much more regular plan. The short distance between those forms is one of the reasons Edinburgh’s city history is so easy to explore on foot."
+  ],
+  "chapters": [
+    {
+      "title": "The fortified ridge",
+      "text": "Edinburgh has been Scotland’s capital since the fifteenth century. The castle’s elevated position made it a place from which the smaller town could be protected and controlled. The Royal Mile follows the spine of the ridge, with short lanes and closes dropping away from it. Look at one or two of those passages to see how tightly homes and workplaces could fit beside an important route.",
+      "photo": {
+        "file": "edinburgh.jpg",
+        "w": 1184,
+        "h": 850,
+        "caption": "Edinburgh Castle seen from the Esplanade",
+        "alt": "Edinburgh Castle seen from the Esplanade",
+        "author": "Daniel Kraft",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_Esplanade_20211019.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "title": "The later city beyond the ridge",
+      "text": "The New Town grew from eighteenth-century plans associated with James Craig. The wider streets, squares and regular groups of houses expressed a different idea of how the city should accommodate its inhabitants. Where the Old Town uses steep land to concentrate activity, the New Town creates room around routes and buildings. The railway hotel at Princes Street later placed travellers between these two forms of Edinburgh.",
+      "photo": {
+        "file": "history-edinburgh-2.jpg",
+        "w": 640,
+        "h": 480,
+        "author": "kim traynor",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Behind_Charlotte_Square_-_geograph.org.uk_-_3150899.jpg",
+        "caption": "A lane behind Charlotte Square in Edinburgh’s New Town",
+        "alt": "A lane behind Charlotte Square in Edinburgh’s New Town"
+      }
+    },
+    {
+      "id": "extended-1",
+      "title": "Read the Old Town as a ridge",
+      "text": "Begin by locating Edinburgh Castle at the high end of the Royal Mile and Holyrood at the low end. A walk between them helps make sense of the smaller streets known as closes and of the views that appear when you look downhill. Before using a stepped close as a route, check where it leads and what you will need on the return. This is a good place to compare the larger thoroughfare with the shorter passages that allowed people to move to the sides of the ridge. A public viewpoint gives context to the historic city even when the biggest interiors are already booked."
+    },
+    {
+      "id": "extended-2",
+      "title": "Give Edinburgh Castle a visit planned around the rock",
+      "text": "The Castle Rock’s height and shape are part of the explanation for why the castle was established there. Take in one of the approaches from the city before going through the visitor entrance. Inside the available parts of the site, look across the city as well as at buildings and collections. Check booking arrangements, opening and the actual parts of the site you wish to see. The views help place several periods of the city in relation to the castle. A shorter circuit can still cover a historic building and a viewpoint without trying to include every exhibition on the same short admission."
+    },
+    {
+      "id": "extended-3",
+      "title": "Walk between St Giles’ and the closes",
+      "text": "Near St Giles’ Cathedral, spend time looking towards the public square and down one of the nearby lanes. Check worship and visiting guidance if you plan to enter the church. Consider what the position of a building for public worship means within a busy street used to cross the town. The different routes are themselves part of the historical record. Some take you more directly towards lower streets and some stay close to the ridge. Make one short loop rather than going down every flight of stairs on the way to a fixed booking at the other end of the Royal Mile."
+    },
+    {
+      "id": "extended-4",
+      "title": "Reserve the Holyrood end for its own visit",
+      "text": "The Palace of Holyroodhouse and the nearby end of the Royal Mile give you a different perspective from the defended high ground of the castle. Consult the palace’s access and timetable if you want to see a particular room or the abbey area. From a public position outside the site, notice where the open land surrounding Holyrood Park changes the type of view available. A separate walk into the park, where access and conditions permit, has different practical requirements from a palace visit. Choose an approach that allows time to return and check which hills or paths suit the capabilities of your group."
+    },
+    {
+      "id": "extended-5",
+      "title": "Follow the National Museum of Scotland through one subject",
+      "text": "The National Museum of Scotland in Chambers Street gives a useful alternative when the weather reduces the time you want to spend outdoors. Decide on a subject such as Scottish history, design or technology and see a few galleries carefully. The collections cover wider places and periods than the streets around Edinburgh Castle. Reading the origin of an object helps connect it to where it was made or used, rather than assuming it describes the city where it is displayed. Allow a separate interval to see the building and return to the street before a later walk towards the New Town or a meal."
+    },
+    {
+      "id": "extended-6",
+      "title": "Cross to the New Town for a planned cityscape",
+      "text": "Take a route that lets you compare the Georgian New Town with the older ridge. In the New Town, look at lines of streets and repeated fronts and how they meet squares. Think about the experience of a public walk where views continue farther than they can in the places built more tightly around the Castle. Princes Street Gardens offers a view back up to the Old Town from a lower level. If you plan to go to Calton Hill, consider it a separate viewpoint with its own approach. Both help you read the relationship between different parts of Edinburgh’s built and natural setting."
+    },
+    {
+      "id": "extended-7",
+      "title": "Base your stay on the steepest route you will use",
+      "text": "An Old Town room can be useful for early Castle entry and evenings near the Royal Mile. A hotel nearer Waverley or in the New Town can work well for railway travel, galleries or walking over to different districts. Check how you will reach the actual entrance, because slopes and short flights of stairs can change the easiest route with bags. With two days, let the ridge, Castle and one indoor visit fill a large part of the first. Use the second for the New Town, Holyrood or a museum. Time available between major stops is what makes it possible to see how these areas fit together."
+    }
+  ],
+  "walk": {
+    "title": "Two walks make a better day",
+    "text": "Visit the castle end of the Royal Mile first and walk down the ridge while stopping at the closes that interest you. Give the New Town a separate walk, moving from Princes Street into its wider streets and squares. Use the lower ground and views back to the castle to orient yourself between the two."
+  },
+  "stay": {
+    "title": "The Old Town or Princes Street?",
+    "text": "An Old Town base suits early visits to the castle and Royal Mile. Princes Street works for travellers coming by railway and gives useful access to both districts. Compare slopes and stairways if you are bringing luggage or walking with children."
+  },
+  "hotels": [
+    {
+      "listing": "The Balmoral Hotel",
+      "name": "The Balmoral",
+      "story": "Opened in 1902 as the North British Station Hotel, the Balmoral was built for railway travellers. Its scale and prominent clock tower make sense on an avenue used by people arriving in the city, and the address is a useful hinge between the old ridge and the planned New Town.",
+      "nearby": "Take one walk into the New Town and another across toward the Old Town. Allow time for the climb if you set off from the station area toward the castle.",
+      "sources": [
+        [
+          "Rocco Forte Hotels · The Balmoral history",
+          "https://www.roccofortehotels.com/blog-repository/articles/the-balmoral-120-years-and-counting/"
+        ]
+      ],
+      "stops": [
+        "Princes Street",
+        "Royal Mile"
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Old and New Towns of Edinburgh",
+      "https://whc.unesco.org/en/list/728/"
+    ],
+    [
+      "Edinburgh World Heritage · New Town plan",
+      "https://ewh.org.uk/plan/assets/Management-Plan-2018.pdf#page=60"
+    ],
+    [
+      "Forever Edinburgh · Royal Mile attractions",
+      "https://edinburgh.org/neighbourhoods/the-royal-mile/attractions/"
+    ]
+  ],
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "edinburgh.jpg",
+    "w": 1184,
+    "h": 850,
+    "caption": "Edinburgh Castle seen from the Esplanade",
+    "alt": "Edinburgh Castle seen from the Esplanade",
+    "author": "Daniel Kraft",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_Esplanade_20211019.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "coverOnly": true
+  },
+  "explore": [
+    [
+      "Old Town",
+      "Edinburgh Castle and Royal Mile"
+    ],
+    [
+      "New Town",
+      "Princes Street and Georgian squares"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-1",
+      "label": "Read the Edinburgh World Heritage plan for the New Town",
+      "url": "https://ewh.org.uk/plan/assets/Management-Plan-2018.pdf#page=60"
+    },
+    {
+      "section": "stay",
+      "label": "Plan another historic railway-hotel visit in central London",
+      "url": "/hotels/europe/gb/London.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Forever Edinburgh · Royal Mile attractions",
+      "url": "https://edinburgh.org/neighbourhoods/the-royal-mile/attractions/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Forever Edinburgh · Royal Mile attractions",
+      "url": "https://edinburgh.org/neighbourhoods/the-royal-mile/attractions/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Forever Edinburgh · Royal Mile attractions",
+      "url": "https://edinburgh.org/neighbourhoods/the-royal-mile/attractions/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Forever Edinburgh · Royal Mile attractions",
+      "url": "https://edinburgh.org/neighbourhoods/the-royal-mile/attractions/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Forever Edinburgh · Royal Mile attractions",
+      "url": "https://edinburgh.org/neighbourhoods/the-royal-mile/attractions/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Forever Edinburgh · Royal Mile attractions",
+      "url": "https://edinburgh.org/neighbourhoods/the-royal-mile/attractions/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Forever Edinburgh · Royal Mile attractions",
+      "url": "https://edinburgh.org/neighbourhoods/the-royal-mile/attractions/"
+    }
+  ],
+  "seoTitle": "Edinburgh Travel Guide: Royal Mile, Castle and Georgian New Town"
+}

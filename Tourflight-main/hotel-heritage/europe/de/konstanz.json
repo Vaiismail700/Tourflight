@@ -1,0 +1,177 @@
+{
+  "city": "Konstanz",
+  "heading": "Konstanz",
+  "focus": "A harbour warehouse and the election of Martin V",
+  "historyTitle": "A harbour warehouse and the election of Martin V",
+  "seoTitle": "Konstanz Old Town, Council Building and Lake Constance",
+  "summary": "Explore Konstanz’s harbour, the Council Building and Niederburg, then plan a separate outing to Mainau on Lake Constance.",
+  "history": [
+    "Explore Konstanz’s harbour, the Council Building and Niederburg, then plan a separate outing to Mainau on Lake Constance."
+  ],
+  "sources": [
+    [
+      "Konzil Konstanz · History of the building",
+      "https://www.konzil-konstanz.de/en/history-of-the-house/"
+    ],
+    [
+      "Konstanz Tourism · City sights",
+      "https://www.konstanz-info.com/erleben-entdecken/sehenswuerdigkeiten"
+    ],
+    [
+      "City of Konstanz · Old Town and Imperia sculpture",
+      "https://www.konstanz.de/start/kultur%20_%20freizeit/altstadt.html"
+    ],
+    [
+      "Mainau Island · Visitor information",
+      "https://www.mainau.de/en/opening-hours?mdrv=www.mainau.de"
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "history",
+      "title": "The site and its history",
+      "text": "Konstanz built the harbour warehouse between 1388 and 1391 as a centre for handling goods and trade with Italy. Start on the waterfront to see why a substantial building at this address made sense. Consider how goods could move between the water and the streets before turning to the later history of the upper hall."
+    },
+    {
+      "id": "visit",
+      "title": "From the landmark to your itinerary",
+      "text": "During the Council of Constance, Otto von Colonna was elected Pope Martin V in that hall on 11 November 1417. The election brought an international ecclesiastical event into a building made for trade. After seeing the exterior, compare a hotel near the harbour with one suited to the other routes in your trip and verify any access to the historic rooms."
+    },
+    {
+      "id": "featured-1",
+      "title": "Start between the lake and the old centre",
+      "text": "Konstanz stands where Lake Constance meets the Rhine, and its harbour brings the history of overland and waterborne travel into the same outing. Start by the water before deciding which part of town to visit. A view of the harbour building and the paths towards the station gives you an easy orientation. Then notice how quickly the route into the older streets changes from an open shoreline to smaller spaces between buildings. This works as a first walk even if you have arrived late, when museum hours may no longer allow a longer visit. Save a separate block for any journey by boat."
+    },
+    {
+      "id": "featured-2",
+      "title": "What really happened at the Council Building",
+      "text": "The Council of Constance, held from 1414 to 1418, was a major gathering in the history of the Western Church. The harbour building associated with it had commercial uses as a warehouse. Its most specific connection with the council was the election of Martin V in 1417. Make that distinction when you visit. The name of the building can easily make it sound as though all the council business happened in one place. From the outside, look at how a building that could hold goods close to the harbour was large enough to serve a different purpose for an event of exceptional importance."
+    },
+    {
+      "id": "featured-3",
+      "title": "Compare Imperia with the historic setting",
+      "text": "Imperia, the figure at the harbour entrance, gives you a modern interpretation of the era of the council. Take in its position facing the water before trying to understand the figures it carries. Then read the city’s account of the artwork to distinguish what refers to earlier events and what belongs to the artist’s later interpretation. Together with the old council building it presents an interesting contrast. One object survives from a historic place and another makes a modern argument about how that period can be read. A walk between the two makes both easier to consider in their own right."
+    },
+    {
+      "id": "featured-4",
+      "title": "Spend time in the Niederburg",
+      "text": "The Niederburg is the oldest district identified in the city’s visitor guide. Start at its edge and spend a stretch walking without an ambitious list of buildings. Look at the building fronts, widths of streets and places where two routes meet. A narrower street brings entrances closer together and makes the heights of houses more prominent. Walk back towards the cathedral area to see how buildings for worship and civic life sit within the older fabric. Keep to public routes, particularly near residential doors. The district is valuable for the relationship between its parts even if you only have time to see a few lanes.",
+      "photo": {
+        "author": "JoachimKohler-HB",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "views-konstanz.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Rheintorturm_in_Konstanz.jpg",
+        "w": 960,
+        "h": 640,
+        "commonsCopy": true,
+        "caption": "Rhine gate tower · Konstanz",
+        "alt": "Rhine gate tower · Konstanz",
+        "context": false
+      }
+    },
+    {
+      "id": "featured-5",
+      "title": "Make the Rosgartenmuseum a deliberate indoor break",
+      "text": "Give the Rosgartenmuseum a place in the itinerary if you are interested in following the history of Konstanz beyond the council. Look at the collection information when choosing a day and arrive with one question about the town you have already seen. How did people live near the water? How would a local trade have used these streets? A museum can preserve things that a walk cannot show, and the same streets will be there when you leave. If the weather is changing, do one part of the old-town route first, then return to the museum for a longer spell indoors."
+    },
+    {
+      "id": "featured-6",
+      "title": "Compare the waterfront with an outing to Mainau",
+      "text": "Mainau is a separate outing for visitors interested in a garden and lake setting. Plan the journey and entrance independently of the harbour walk around central Konstanz. Decide how much of your day can go to travel and to looking at whatever is in season. You can have a satisfying lake experience with a walk along the town waterfront if a longer outing is impractical. With a full second day, choose an island or boat trip that gives you time to appreciate the wider landscape. Avoid counting on a connection based only on the map, especially if you need to reach a fixed train departure afterwards."
+    },
+    {
+      "id": "featured-7",
+      "title": "Use the border to orient travel without losing a day",
+      "text": "Konstanz adjoins Switzerland at Kreuzlingen, which matters when selecting an address or arranging trips around the lake. Check which side of the border a particular hotel, rail stop or attraction occupies. Let the town centre and harbour determine the first day if that is why you came, then make cross-border travel an independent decision. Maps of the lake can make points look close while requiring more planning to reach than the straight-line distance suggests. Check which route you will use, whether you need a different ticket and what time the outward and return connections actually allow on the day you have chosen."
+    },
+    {
+      "id": "featured-8",
+      "title": "See where the harbour monument moves",
+      "text": "The city describes Imperia as a rotating concrete sculpture installed in 1993. Give the figure enough time for its movement to become visible as you stand near the harbour, especially if your first view is only from a distance. The rotation changes which details face the public and makes it possible to see the work from more than one angle without following it around. The figure stands on the former harbour tower’s base, another reminder that the waterfront has served several distinct purposes over time. The council building and the modern sculpture make a coherent pairing because the artwork creates a question about who and what are remembered from the council era."
+    },
+    {
+      "id": "featured-9",
+      "title": "Choose a hotel for the hours you will spend by the lake",
+      "text": "A room near the station and harbour works well for arrivals by rail and for outings anchored by a boat departure. An old-town address offers a shorter return from a walk in the Niederburg or an evening meal. Work out which parts of the city you will visit more than once and compare the approach to your room with those routes. With one day, visit the harbour and the old town and give one museum enough time. With two days, put a longer lake or island outing on the second day and leave time to return calmly before your onward plans."
+    }
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Konzil Konstanz · History of the building",
+      "url": "https://www.konzil-konstanz.de/en/history-of-the-house/"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Konzil Konstanz · History of the building",
+      "url": "https://www.konzil-konstanz.de/en/history-of-the-house/"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Konstanz Tourism · City sights",
+      "url": "https://www.konstanz-info.com/erleben-entdecken/sehenswuerdigkeiten"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Konzil Konstanz · History of the building",
+      "url": "https://www.konzil-konstanz.de/en/history-of-the-house/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "City of Konstanz · Old Town and Imperia sculpture",
+      "url": "https://www.konstanz.de/start/kultur%20_%20freizeit/altstadt.html"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Konstanz Tourism · City sights",
+      "url": "https://www.konstanz-info.com/erleben-entdecken/sehenswuerdigkeiten"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Konstanz Tourism · City sights",
+      "url": "https://www.konstanz-info.com/erleben-entdecken/sehenswuerdigkeiten"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Mainau Island · Visitor information",
+      "url": "https://www.mainau.de/en/opening-hours?mdrv=www.mainau.de"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Konstanz Tourism · City sights",
+      "url": "https://www.konstanz-info.com/erleben-entdecken/sehenswuerdigkeiten"
+    },
+    {
+      "section": "chapter-9",
+      "label": "City of Konstanz · Old Town and Imperia sculpture",
+      "url": "https://www.konstanz.de/start/kultur%20_%20freizeit/altstadt.html"
+    },
+    {
+      "section": "chapter-10",
+      "label": "Konstanz Tourism · City sights",
+      "url": "https://www.konstanz-info.com/erleben-entdecken/sehenswuerdigkeiten"
+    }
+  ],
+  "walk": {
+    "title": "Plan the visit",
+    "text": "Check venue access and transport before setting out in Konstanz."
+  },
+  "stay": {
+    "title": "Compare accommodation",
+    "text": "Check the exact address, check-in time and cancellation terms before booking."
+  },
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "de-konstanz-heritage.jpg",
+    "w": 1440,
+    "h": 796,
+    "caption": "The Council Building in Konstanz",
+    "alt": "The Council Building in Konstanz",
+    "author": "Varus111",
+    "source": "https://commons.wikimedia.org/wiki/File%3ADas_Konzil_in_Konstanz.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "coverOnly": true
+  }
+}

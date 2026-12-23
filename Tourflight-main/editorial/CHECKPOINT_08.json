@@ -1,0 +1,24 @@
+{
+  "base": "Tourflight_Checkpoint_07.zip",
+  "new_city_guides": 2,
+  "remaining_from_1000": 998,
+  "new_featured_articles": 4,
+  "total_city_guides": 182,
+  "verified_routes": [
+    "/hotels/europe/de/Augsburg.html",
+    "/hotels/europe/de/Bayreuth.html",
+    "/hotels/history/augsburg-fuggerei/",
+    "/hotels/history/augsburg-water-towers/",
+    "/hotels/history/bayreuth-hermitage-walk/",
+    "/hotels/history/bayreuth-opera-auditorium/"
+  ],
+  "matching_eight_word_sequences": {
+    "/hotels/europe/de/Augsburg.html": 0,
+    "/hotels/history/augsburg-water-towers/": 0,
+    "/hotels/history/augsburg-fuggerei/": 0,
+    "/hotels/europe/de/Bayreuth.html": 0,
+    "/hotels/history/bayreuth-opera-auditorium/": 0,
+    "/hotels/history/bayreuth-hermitage-walk/": 0
+  },
+  "legacy_rights_status": "Full review pending"
+}

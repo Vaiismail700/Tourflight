@@ -1,0 +1,91 @@
+{
+  "original": "/hotels/europe/it/Ferrara.html",
+  "aliases": [
+    "Ferrara",
+    "ফেরারা"
+  ],
+  "article": {
+    "heading": "ফেরারা",
+    "historyTitle": "এস্তে দুর্গ, রেনেসাঁর বিস্তার ও বদ্বীপের ভূগোল",
+    "summary": "সুরক্ষিত এস্তে প্রাসাদ থেকে পরিকল্পিত উত্তর পাড়া এবং পো নদীর বদ্বীপ পর্যন্ত ফেরারার ইতিহাস।",
+    "history": [
+      "সুরক্ষিত এস্তে প্রাসাদ থেকে পরিকল্পিত উত্তর পাড়া এবং পো নদীর বদ্বীপ পর্যন্ত ফেরারার ইতিহাস।"
+    ],
+    "chapters": [
+      {
+        "id": "castle",
+        "title": "রাস্তা ও বাজারের শহরে এস্তে দুর্গ",
+        "text": "এস্তে পরিবার কয়েক শতক ফেরারা শাসন করে। ১৩৮৫ সালে দ্বিতীয় নিকোলো বার্তোলিনো দা নোভারার নকশায় নতুন দুর্গের অনুমোদন দেন। দূরের ঘাঁটির বদলে সচল শহরের কাছেই পরিখা ও জোড়া টাওয়ার শাসক পরিবারকে সুরক্ষা দেয়। পরে দুর্গে দরবারও বসে। ভেতরের কক্ষ আবাস ও পদমর্যাদা তুলে ধরার কাজে লাগে। দুর্গ থেকে ক্যাথেড্রাল ও বাজারের দিকে হাঁটুন। দূরত্ব অল্প হওয়ায় বোঝা যায় সুরক্ষিত আবাস শাসকদের কাছে কেন দরকার ছিল এবং শহরের মানুষ যে শাসনের ওপর নির্ভর করতেন, তার কত কাছ দিয়ে চলতেন।",
+        "more": [],
+        "caption": "এস্তে দুর্গের পরিখা ও সম্মুখভাগ"
+      },
+      {
+        "id": "extension",
+        "title": "রোসেত্তি, উত্তরের বিস্তার ও রাস্তার নতুন মাপ",
+        "text": "১৪৯২ সাল থেকে প্রথম এরকোলের উদ্যোগে ফেরারা উত্তরে বাড়ে। বিয়াজো রোসেত্তি রাস্তা ও চওড়া মোড় এমনভাবে সাজান যে মধ্যযুগের পাড়ার তুলনায় চলাচলের পরিসর পাল্টায়। পালাজ্জো দেই দিয়ামান্তি এমন মোড়ে দাঁড়ানো, যেখানে পাথরের কাজ কাছে থেকে দেখা যায়, আবার দূর থেকে দুই পথের মুখেও ভবনটি চোখে পড়ে। পুরোনো ছোট গলি থেকে করসো এরকোলে প্রথম দেস্তে ধরে উঠুন। এক ধরনের বিস্তার শতকের পর শতক জমেছে, অন্যটি নির্মাণ ও জমির ব্যবহার নির্ধারণ করতে পারা দরবার পরিকল্পনা করে দিয়েছে।",
+        "more": [],
+        "caption": "কোয়াদ্রিভিও দেলি আঞ্জেলির মোড়ে পালাজ্জো দেই দিয়ামান্তি"
+      },
+      {
+        "id": "delta",
+        "title": "প্রাচীর, জমিদারি ও শহরের বাইরের পো নদীর ভূগোল",
+        "text": "ফেরারার বিশ্ব ঐতিহ্যের মধ্যে শহরের পাশাপাশি পো নদীর বদ্বীপের ভূখণ্ডও আছে। পুরোনো প্রাচীরের বাইরের জমিদারি ও আবাস এস্তে দরবার নিয়ন্ত্রণ করত। জমি ও পানি নিয়ে কাজ গ্রামের জায়গাগুলোকে দরবারের অর্থনীতি ও পরিকল্পনার সঙ্গে জোড়ে। নগরের প্রতিরক্ষা আর ভূখণ্ড পরিচালনা এক কাজ ছিল না। প্রাচীর থেকে এই দিকটি দেখা শুরু করুন, সময় থাকলে বদ্বীপে আলাদা সফর করুন। দুটো দেখলে বোঝা যায় রেনেসাঁ রাজধানীর ইতিহাসে শহরের প্রাসাদের পাশাপাশি কৃষি, পানি ও সম্পদের চলাচল কেন আছে।",
+        "more": [],
+        "caption": "ফেরারার নগরপ্রাচীরের একটি প্রতিরক্ষা অংশ"
+      }
+    ],
+    "editorialLinks": [
+      {
+        "section": "chapter-0",
+        "label": "Castello Estense · History of the fortress",
+        "url": "https://www.castelloestense.it/en/the-castle/the-monument/the-fortress"
+      },
+      {
+        "section": "chapter-1",
+        "label": "Ferrara and Po Delta World Heritage · The urban extensions",
+        "url": "https://ferraradeltapo-patrimoniomondiale.it/en/world-heritage-ferrara-renaissance-city-and-its-po-delta/historic-urban-centre-of-ferrara/the-addizioni/"
+      },
+      {
+        "section": "chapter-2",
+        "label": "UNESCO · Ferrara, City of the Renaissance, and its Po Delta",
+        "url": "https://whc.unesco.org/en/list/733/"
+      },
+      {
+        "section": "chapter-2",
+        "label": "পাদুয়া শহরের ইতিহাস পড়ুন",
+        "url": "/hotels/europe/it/Padua.html"
+      },
+      {
+        "section": "walk",
+        "label": "মেদিচি ফ্লোরেন্সের দরবারি স্থাপনা দেখুন",
+        "url": "/hotels/europe/it/Florence.html"
+      }
+    ],
+    "sources": [
+      [
+        "Castello Estense · History of the fortress",
+        "https://www.castelloestense.it/en/the-castle/the-monument/the-fortress"
+      ],
+      [
+        "Ferrara and Po Delta World Heritage · The urban extensions",
+        "https://ferraradeltapo-patrimoniomondiale.it/en/world-heritage-ferrara-renaissance-city-and-its-po-delta/historic-urban-centre-of-ferrara/the-addizioni/"
+      ],
+      [
+        "UNESCO · Ferrara, City of the Renaissance, and its Po Delta",
+        "https://whc.unesco.org/en/list/733/"
+      ]
+    ],
+    "revised": "2026-12-07",
+    "hotels": [],
+    "walk": {
+      "title": "ঘুরে দেখার পথ",
+      "text": "দুর্গ থেকে করসো এরকোলে প্রথম দেস্তে ধরে উঠে প্রাচীরের কিছুটা হাঁটুন।"
+    },
+    "stay": {
+      "title": "কোথায় থাকবেন",
+      "text": "দুই যুগের রাস্তা দেখতে কেন্দ্রে থাকুন, আর বদ্বীপে আলাদা সফরের জন্য যাতায়াত দেখে নিন।"
+    },
+    "seoTitle": "ফেরারা শহরের ইতিহাস ও ভ্রমণ গাইড",
+    "caption": "এস্তে দুর্গের পরিখা ও সম্মুখভাগ"
+  }
+}

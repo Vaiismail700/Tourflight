@@ -1,0 +1,254 @@
+{
+  "city": "Chamonix",
+  "heading": "Chamonix",
+  "seoTitle": "Chamonix Hotels and Travel Guide: Aiguille du Midi",
+  "summary": "Plan a trip to Chamonix with tips on Aiguille du Midi, where to stay near Chamonix Centre, local food, four mapped stops and monthly weather.",
+  "historyTitle": "A valley keeping track of the ice",
+  "focus": "A valley keeping track of the ice",
+  "history": [
+    "The ascent of Mont Blanc by Jacques Balmat and Michel-Gabriel Paccard in 1786 helped draw visitors to the valley. At Montenvers, historical images and glacier level markers tell a story on a different scale. Compare the old ice surface with the valley floor visible today."
+  ],
+  "photo": {
+    "author": "Ximonic, Simo Räsänen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Chamonix_valley_from_la_Fl%C3%A9g%C3%A8re%2C2010_07.JPG",
+    "w": 960,
+    "h": 640,
+    "commonsCopy": true,
+    "file": "tf-chamonix-fr-1.jpg",
+    "caption": "The valley seen from La Flégère · Chamonix",
+    "alt": "The valley seen from La Flégère, Chamonix"
+  },
+  "walk": {
+    "title": "Four places to explore in Chamonix",
+    "text": "With limited time in Chamonix, put Aiguille du Midi first. Allow 1 hour and 40 minutes for the first two visits and 2 hours and 30 minutes for the other two. These are suggested amounts of time at the places themselves. Add journeys, ticket queues, meals and a margin for the return. Treat this as a shortlist for several outings. The list order is for comparing places, and some excursions need a day of their own."
+  },
+  "stay": {
+    "title": "Where to stay in Chamonix",
+    "text": "For a first stay in Chamonix, compare addresses in Chamonix Centre and Les Praz. The high cable car rises very quickly. Check altitude advice and weather restrictions before booking. Keep a valley alternative and verify museum reopening arrangements. The train and glacier viewpoint belong on the same outing even though described separately here. For this itinerary I would give extra weight to an early breakfast and a dry place for walking shoes. Compare the round trip from each room to Aiguille du Midi and repeat the exercise for Alpine Museum. If one address saves twenty minutes on a journey you make twice a day, three nights there could free up two hours. That is enough to change what you can see on a short break."
+  },
+  "fieldGuide": {
+    "stops": [
+      [
+        "Aiguille du Midi",
+        "Check both upper lift conditions and altitude advice before choosing a departure.",
+        "https://www.google.com/maps/search/?api=1&query=Aiguille%20du%20Midi%2C%20Chamonix%2C%20France"
+      ],
+      [
+        "Montenvers Railway",
+        "Look for the gradient change on the climb from the valley station.",
+        "https://www.google.com/maps/search/?api=1&query=Montenvers%20Railway%2C%20Chamonix%2C%20France"
+      ],
+      [
+        "Mer de Glace",
+        "Compare historical ice levels with the present glacier from a permitted platform.",
+        "https://www.google.com/maps/search/?api=1&query=Mer%20de%20Glace%2C%20Chamonix%2C%20France"
+      ],
+      [
+        "Alpine Museum",
+        "Check where the collection can be seen during work on the historic building.",
+        "https://www.google.com/maps/search/?api=1&query=Alpine%20Museum%2C%20Chamonix%2C%20France"
+      ]
+    ],
+    "priority": 0,
+    "minutes": [
+      55,
+      45,
+      70,
+      80
+    ],
+    "climate": [
+      [
+        "January",
+        -6.7,
+        107,
+        8.8
+      ],
+      [
+        "February",
+        -6.4,
+        76,
+        10.1
+      ],
+      [
+        "March",
+        -2.8,
+        94,
+        11.6
+      ],
+      [
+        "April",
+        2.6,
+        74,
+        13.3
+      ],
+      [
+        "May",
+        7.0,
+        117,
+        14.7
+      ],
+      [
+        "June",
+        11.4,
+        105,
+        15.5
+      ],
+      [
+        "July",
+        13.1,
+        103,
+        15.2
+      ],
+      [
+        "August",
+        12.7,
+        105,
+        14.0
+      ],
+      [
+        "September",
+        9.1,
+        76,
+        12.3
+      ],
+      [
+        "October",
+        5.2,
+        86,
+        10.7
+      ],
+      [
+        "November",
+        -0.7,
+        94,
+        9.2
+      ],
+      [
+        "December",
+        -5.0,
+        110,
+        8.5
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "title": "What to see at Aiguille du Midi and Montenvers Railway",
+      "text": "At Aiguille du Midi, give yourself about 55 minutes. Locate the place where the day began before reaching for a camera. Follow a road, ridge or line of trees from there and see how the landscape shapes the choices available at ground level.",
+      "more": [
+        "At Montenvers Railway, give yourself about 45 minutes. Look at the connection between the line and the town beyond. The main flow of people often reveals the most useful entrance. Check the current service separately before depending on it for the return.",
+        "Between Aiguille du Midi and Montenvers Railway the direct separation is roughly 6.4 km. They work better as separate outings from a base than as two ends of a casual stroll. Check the actual road or water connection before promising both in one afternoon."
+      ],
+      "photo": {
+        "author": "Wikibphil",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Mont_Blanc_%C3%A9t%C3%A9_2026.jpg",
+        "w": 960,
+        "h": 467,
+        "commonsCopy": true,
+        "file": "tf-chamonix-fr-2.jpg",
+        "caption": "Light on Mont Blanc · Chamonix",
+        "alt": "Light on Mont Blanc, Chamonix"
+      }
+    },
+    {
+      "title": "Mer de Glace and Alpine Museum",
+      "text": "At Mer de Glace, give yourself about 1 hour and 10 minutes. Start with the signed public route and find out where conditions change. A flat beginning can conceal an exposed or uneven section. Set a turning point that lets everyone get back in comfort.",
+      "more": [
+        "For Alpine Museum, set aside 1 hour and 20 minutes on site. Choose one question to carry through the rooms. Where did the materials come from, who paid for the work and how did it end up here? Allow a few minutes at the end to revisit the object that changed your mind.",
+        "Use the visitor entrance at Mer de Glace and the access point for Alpine Museum as your two map pins. The link between them is the first part of this plan to check locally."
+      ]
+    },
+    {
+      "title": "A taste of Chamonix",
+      "text": "One local order worth trying is a Savoyard tartiflette. Potatoes, Reblochon, onions and bacon make tartiflette a substantial mountain supper. Ask about wine in the preparation and compare the portion size with your appetite before adding a starter.",
+      "more": []
+    },
+    {
+      "title": "Choosing a month for Chamonix",
+      "text": "Packing for Chamonix in January and July calls for two different plans. The regional average changes from -6.7°C to 13.1°C, a swing of 19.8 degrees. Leave room for a much colder start or a hotter afternoon than those figures suggest. The reference point is near 45.92°, 6.87°. Elevation and exposure vary across this trip, so use a separate local forecast for each outing.",
+      "more": [
+        "Near Chamonix, the wettest monthly estimate is 117 mm in May, compared with about 74 mm in April. A monthly total cannot tell you whether the rain falls in brief downpours or across several days. The June daylight window is about 15.5 hours. By comparison the midpoint of December offers roughly 8.5.",
+        "Keep Aiguille du Midi for a clear interval and have Alpine Museum in mind for a change of weather, subject to admission and any outdoor sections of the visit. For visitors who prefer mild days and less rain, July and August are the two months I would price first. That comparison favours averages near 20°C, lower precipitation and at least eleven hours of light. It leaves out festivals, room prices and school breaks.",
+        "For a longer stay in Chamonix, the driest calendar quarter in this comparison is January through March. It averages about -5.3°C with 277 mm of precipitation across those three months. In April through June the corresponding figures are 7.0°C and 296 mm. The difference works out to about 6 mm per month."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Getting to Chamonix via GVA",
+      "text": "If you are flying to Chamonix, look up Geneva International Airport under the code GVA. To put the scale in perspective, Aiguille du Midi is about 72 km from the airport as the crow flies. That measurement describes geography only. For a realistic door-to-door time, route the trip to your accommodation at the hour you land.",
+      "more": [
+        "Geneva airport is in Switzerland and the valley is in France. Confirm the meeting sector for your cross-border shuttle and whether it stops at the south bus station or continues to your accommodation in Les Praz.",
+        "With a late arrival, send the hotel your local landing time and the flight code. Check how to enter after the main desk closes. In Chamonix, as elsewhere, a room needed immediately after a very early landing may require an arrangement for the previous night."
+      ]
+    },
+    {
+      "title": "A shorter plan around Montenvers Railway",
+      "text": "If you would prefer to organise Chamonix by proximity, try pairing Montenvers Railway with Mer de Glace. The two map points are about 2.3 km apart in a straight line. Together they call for roughly 1 hr 55 min on site at the suggested pace. Look up the public route before treating this as a walk, particularly where hills or private grounds intervene.",
+      "more": [
+        "With only a morning available, find out when you can enter Mer de Glace and work backwards. Keep at least 45 minutes for Montenvers Railway plus the actual connection. If that pushes the start too early, reverse the order or choose one place. An extra hour to explore the surrounding streets can be more enjoyable than standing in a second queue."
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Chamonix · Geography and history",
+      "https://en.wikipedia.org/wiki/Chamonix"
+    ],
+    [
+      "Chamonix · Wikivoyage travel notes",
+      "https://en.wikivoyage.org/wiki/Chamonix"
+    ],
+    [
+      "Aiguille du Midi · Background",
+      "https://en.wikipedia.org/wiki/Aiguille_du_Midi"
+    ],
+    [
+      "Montenvers Railway · Background",
+      "https://en.wikipedia.org/wiki/Montenvers_Railway"
+    ],
+    [
+      "Mer de Glace · Background",
+      "https://en.wikipedia.org/wiki/Mer_de_Glace"
+    ],
+    [
+      "NASA POWER · Regional climate data",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=6.87&latitude=45.923&format=JSON"
+    ],
+    [
+      "Geneva International Airport (GVA) · Airport profile",
+      "https://ourairports.com/airports/LSGG/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "url": "https://en.wikipedia.org/wiki/Aiguille_du_Midi",
+      "label": "Aiguille du Midi · Background"
+    },
+    {
+      "section": "chapter-0",
+      "url": "https://en.wikipedia.org/wiki/Montenvers_Railway",
+      "label": "Montenvers Railway · Background"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://en.wikipedia.org/wiki/Mer_de_Glace",
+      "label": "Mer de Glace · Background"
+    },
+    {
+      "section": "chapter-3",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=6.87&latitude=45.923&format=JSON",
+      "label": "Check the climate data"
+    },
+    {
+      "section": "chapter-4",
+      "url": "https://ourairports.com/airports/LSGG/",
+      "label": "Geneva International Airport (GVA)"
+    }
+  ],
+  "revised": "2026-12-20"
+}

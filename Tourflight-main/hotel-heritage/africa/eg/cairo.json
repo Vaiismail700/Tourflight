@@ -1,0 +1,193 @@
+{
+  "city": "Cairo",
+  "summary": "Build a Cairo itinerary around Historic Cairo, museum collections, the Nile and the Giza plateau, with transport and accommodation planning tips.",
+  "historyTitle": "Two sites separated by the Nile",
+  "history": [
+    "At the Mosque of Ibn Tulun, the arcades around a large courtyard tell one story of Cairo’s early Islamic architecture. Farther north, gates and other monuments record the Fatimid city that developed later. Across the Nile, the Giza plateau belongs to a much earlier civilisation. The hotel beside the pyramids is most useful to a visitor who knows which of those histories they want at the doorstep.",
+    "The ninth-century Mosque of Ibn Tulun is a useful starting point for the city’s Islamic architectural history. Cairo’s later Fatimid foundations left a different set of landmarks, including gates and major mosques. These layers belong to streets far from the pyramid plateau. Make the older city and Giza two separate outings so neither is reduced to a brief stop between hotel and airport."
+  ],
+  "hotels": [
+    {
+      "listing": "Marriott Mena House Cairo",
+      "name": "Marriott Mena House, Cairo",
+      "story": "Marriott traces the property to a former royal hunting lodge. Its location at the foot of the Giza plateau connects the hotel's own history with a much older landscape.",
+      "sources": [
+        [
+          "Travel Like a Celebrity: 12 Marriott Bonvoy Hotels with A-List Amenities - Marriott Bonvoy Traveler",
+          "https://traveler.marriott.com/hotel-experiences/travel-like-a-celebrity-marriott-bonvoy/"
+        ],
+        [
+          "Marriott Mena House, Cairo",
+          "https://www.marriott.com/hotels/travel/caimn-marriott-mena-house-cairo/"
+        ]
+      ],
+      "nearby": "Stay here for time on the Giza plateau and early outings around the pyramids. Save Ibn Tulun and the old city streets for a separate journey across the metropolitan area.",
+      "stops": [
+        "Giza pyramid plateau",
+        "Historic Cairo as a separate outing"
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "UNESCO · Historic Cairo",
+      "https://whc.unesco.org/en/list/89"
+    ],
+    [
+      "UNESCO · Historic Cairo heritage assessment",
+      "https://whc.unesco.org/document/120215#page=32"
+    ],
+    [
+      "National Museum of Egyptian Civilization",
+      "https://nmec.gov.eg/"
+    ]
+  ],
+  "focus": "Historic Cairo, Giza & Marriott Mena House",
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "cairo.jpg",
+    "w": 1200,
+    "h": 655,
+    "caption": "The courtyard and arcades of the Mosque of Ibn Tulun, Cairo",
+    "alt": "The courtyard and arcades of the Mosque of Ibn Tulun, Cairo",
+    "author": "Berthold Werner",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kairo_Ibn_Tulun_Moschee_BW_4.jpg",
+    "coverOnly": true
+  },
+  "walk": {
+    "title": "Spend separate days in Cairo and Giza",
+    "text": "Begin the old city outing with a single district and leave time to walk between the sites you choose. Give the pyramid plateau its own visit. The two areas are connected by a metropolitan journey, so booking a room by one does not put the other within the same morning walk."
+  },
+  "stay": {
+    "title": "Old city access or a pyramid-side stay?",
+    "text": "Choose a central base if you will spend several days around Cairo’s Islamic monuments. A Giza property works well for early pyramid visits when that is the main event. Compare how much travel you are happy to do on the days centred on the other side."
+  },
+  "chapters": [
+    {
+      "title": "The city that took shape around new dynasties",
+      "text": "The Mosque of Ibn Tulun predates the Fatimid foundation of Cairo in the tenth century. Al-Azhar and the old gates tell later parts of the story, as rulers added religious and civic institutions to a dense trading city. By the fourteenth century, Cairo was a major centre of the Islamic world. Walk a single district carefully and look at the relationship between the markets, monuments and narrow connecting streets.",
+      "photo": {
+        "file": "cairo.jpg",
+        "w": 1200,
+        "h": 655,
+        "caption": "The courtyard and arcades of the Mosque of Ibn Tulun, Cairo",
+        "alt": "The courtyard and arcades of the Mosque of Ibn Tulun, Cairo",
+        "author": "Berthold Werner",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kairo_Ibn_Tulun_Moschee_BW_4.jpg",
+        "context": true
+      }
+    },
+    {
+      "title": "Giza belongs to a much older chronology",
+      "text": "The pyramids sit on the plateau across the Nile with a different relationship to the landscape. Seeing Cairo’s older neighbourhoods and the pyramid complex on separate days keeps those timelines distinct. Mena House is useful for a Giza-centred itinerary; choose a different daily route if the Islamic city is why you came.",
+      "photo": {
+        "file": "history-cairo-2.jpg",
+        "w": 960,
+        "h": 400,
+        "author": "KennyOMG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg",
+        "caption": "Giza pyramid complex",
+        "alt": "Giza pyramid complex"
+      }
+    },
+    {
+      "id": "extended-1",
+      "title": "Put the museum’s name and address into the day’s plan",
+      "text": "Cairo and Giza have several museums carrying related parts of Egypt’s archaeological story. Choose the exact institution and check where a specific exhibition or collection is on view before deciding what part of town to stay in. The Egyptian Museum on Tahrir Square, the National Museum of Egyptian Civilization and the Grand Egyptian Museum have separate locations and access. Plan the route to the address listed by the relevant institution and allow for traffic and entry. In a large collection, pick a few objects available on your date, then see how they relate to an archaeological or historical setting you are also visiting."
+    },
+    {
+      "id": "extended-2",
+      "title": "Give the Citadel a separate visit",
+      "text": "The Citadel stands above major parts of Cairo, making it possible to see routes and built areas that feel close together at street level. Begin with the public approach and then choose the sections whose histories you want to see. The Mosque of Muhammad Ali occupies one period in a site whose defensive, governmental and religious uses reach beyond a single reign. Check what access is open and what is appropriate for a religious building. A view over the city adds historical context rather than simply ending the visit. Make room to see what different districts look like from above before returning to streets arranged at a much closer scale."
+    },
+    {
+      "id": "extended-3",
+      "title": "Choose a part of Historic Cairo for a walk with a subject",
+      "text": "A route along a selected part of al-Muizz Street gives an approach to a number of historic institutions within a small area. Check the precise locations when there is a mosque, house or complex you want to see. The fronts and passages can offer evidence about public uses and everyday movement even when interiors are closed. Look out for where a street of shops and trades reaches a space for worship or study. Read the available interpretation for dates rather than calling every older building part of a single period. Allow time to pause and return by a path you can navigate comfortably."
+    },
+    {
+      "id": "extended-4",
+      "title": "Make Khan el-Khalili a visit rather than a transfer",
+      "text": "Give the market time for a short route around a place to meet or to eat. Look at the division of trades and the difference between stalls close to a principal path and activities deeper in a lane. Choose a specific reason to pause, whether food, a craft or the setting. The market is part of the inhabited city rather than a museum route. Choose a less crowded place to ask about something and check where your return transport can meet you if required. A half-day that includes one historic interior and the market works well when there is a little space between them."
+    },
+    {
+      "id": "extended-5",
+      "title": "Give Old Cairo and its churches an independent outing",
+      "text": "In the area associated with Coptic Cairo, select a museum, church or public street and verify the access rules for the specific places you want to see. A smaller religious building gives a different perspective on Cairo’s history from the Citadel’s elevated position and late Ottoman architecture. The Coptic Museum can help give dates and original settings to objects from wider Christian communities. A public walk within the area should respect current arrangements for worship and the narrow approaches to some sites. Leave enough time for the connection back instead of assuming it will be a quick detour from another district."
+    },
+    {
+      "id": "extended-6",
+      "title": "Use the Nile and the real transfer to choose a base",
+      "text": "A central room might suit Tahrir and shorter river walks, while an address in Giza can be useful for a plan centred on the plateau and its museum. Both involve checking the actual travel time and hotel approach for other appointments. Plan two days around neighbourhoods or specific exhibition sites, with a separate slot for the larger Giza outing if it is in scope. The river supplies a unifying geographical view even though it takes time to go between the districts on either bank. A workable route leaves enough time for the displays, streets and necessary journeys."
+    },
+    {
+      "id": "extended-7",
+      "title": "Match the museum to the part of the city",
+      "text": "A visit to the National Museum of Egyptian Civilization and a visit to a museum at Giza start in very different areas. Map the exact institution and its entrance before trying to combine a collection with other sights. Choose a part of the collection to begin with and keep some flexibility for time in transit. A guide to an archaeological site can focus on how a location was laid out, while the museum can place particular objects and materials in a longer chronology. Thinking about those purposes helps you decide where to use the better part of a day."
+    }
+  ],
+  "explore": [
+    [
+      "Historic Cairo",
+      "Mosque of Ibn Tulun and the Fatimid gates"
+    ],
+    [
+      "Giza",
+      "Pyramid plateau"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "label": "Read UNESCO’s history of Islamic Cairo",
+      "url": "https://whc.unesco.org/en/list/89"
+    },
+    {
+      "section": "chapter-1",
+      "label": "Continue south with the guide to ancient Thebes and Luxor",
+      "url": "/hotels/africa/eg/Luxor.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "UNESCO · Historic Cairo",
+      "url": "https://whc.unesco.org/en/list/89"
+    },
+    {
+      "section": "chapter-3",
+      "label": "UNESCO · Historic Cairo",
+      "url": "https://whc.unesco.org/en/list/89"
+    },
+    {
+      "section": "chapter-4",
+      "label": "UNESCO · Historic Cairo",
+      "url": "https://whc.unesco.org/en/list/89"
+    },
+    {
+      "section": "chapter-5",
+      "label": "UNESCO · Historic Cairo",
+      "url": "https://whc.unesco.org/en/list/89"
+    },
+    {
+      "section": "chapter-6",
+      "label": "UNESCO · Historic Cairo",
+      "url": "https://whc.unesco.org/en/list/89"
+    },
+    {
+      "section": "chapter-7",
+      "label": "UNESCO · Historic Cairo",
+      "url": "https://whc.unesco.org/en/list/89"
+    },
+    {
+      "section": "chapter-8",
+      "label": "UNESCO · Historic Cairo",
+      "url": "https://whc.unesco.org/en/list/89"
+    }
+  ],
+  "seoTitle": "Cairo Travel Guide: Historic Districts, Museums and Giza"
+}

@@ -1,0 +1,268 @@
+{
+  "city": "Fes",
+  "heading": "Fez",
+  "seoTitle": "Fez Hotels and Travel Guide: Fes el Bali",
+  "summary": "Plan a trip to Fez with tips on Fes el Bali, where to stay near Bab Bou Jeloud, local food, four mapped stops and monthly weather.",
+  "historyTitle": "Behind the doors of the medina",
+  "focus": "Behind the doors of the medina",
+  "history": [
+    "The Marinids endowed teaching institutions around an older centre of scholarship. At Al-Attarine, notice the transition from cut tile to carved plaster and cedar. A little farther on, the tanneries reveal how the river supported trades that required large quantities of water."
+  ],
+  "photo": {
+    "author": "Holger Uwe Schmitt",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Der_%C3%A4lteste_ummauerte_Teil_von_Fes%22._04.jpg",
+    "w": 960,
+    "h": 378,
+    "commonsCopy": true,
+    "file": "tf-fez-ma-1.jpg",
+    "caption": "Looking across the medina · Fez",
+    "alt": "Looking across the medina, Fez"
+  },
+  "walk": {
+    "title": "Four places to explore in Fez",
+    "text": "Begin with Fes el Bali if you have only part of a day in Fez. Allow 2 hours and 5 minutes for the first two visits and 3 hours and 20 minutes for the other two. These are suggested amounts of time at the places themselves. Add journeys, ticket queues, meals and a margin for the return. Treat this as a shortlist for several outings. The list order is for comparing places, and some excursions need a day of their own."
+  },
+  "stay": {
+    "title": "Where to stay in Fez",
+    "text": "For a first stay in Fez, compare addresses in Bab Bou Jeloud and Ville Nouvelle. Ask a riad to mark its nearest vehicle gate and send walking directions from there. Agree on any terrace fee before entering a leather shop for a view. A Ville Nouvelle base helps with early trains and heavy bags. For this itinerary I would give extra weight to bedroom windows away from deliveries and evening music. Before paying more to stay near Fes el Bali, calculate how many times you expect to go there. For a single outing the premium on every night may exceed the return fare. A saving on the trip back after dinner, repeated throughout the stay, can be worth considerably more."
+  },
+  "fieldGuide": {
+    "stops": [
+      [
+        "Fes el Bali",
+        "Follow one of the main descending shopping streets from the Blue Gate.",
+        "https://www.google.com/maps/search/?api=1&query=Fes%20el%20Bali%2C%20Fez%2C%20Morocco"
+      ],
+      [
+        "Al-Attarine Madrasa",
+        "Compare the cedar work above the carved plaster with the tiles below.",
+        "https://www.google.com/maps/search/?api=1&query=Al-Attarine%20Madrasa%2C%20Fez%2C%20Morocco"
+      ],
+      [
+        "Chouara Tannery",
+        "Ask permission before viewing the dye pits from a private terrace.",
+        "https://www.google.com/maps/search/?api=1&query=Chouara%20Tannery%2C%20Fez%2C%20Morocco"
+      ],
+      [
+        "Jnan Sbil Gardens",
+        "Look for the channels carrying water between the planted sections.",
+        "https://www.google.com/maps/search/?api=1&query=Jnan%20Sbil%20Gardens%2C%20Fez%2C%20Morocco"
+      ]
+    ],
+    "priority": 0,
+    "minutes": [
+      65,
+      60,
+      115,
+      85
+    ],
+    "climate": [
+      [
+        "January",
+        9.9,
+        95,
+        10.0
+      ],
+      [
+        "February",
+        10.9,
+        86,
+        10.8
+      ],
+      [
+        "March",
+        13.6,
+        94,
+        11.7
+      ],
+      [
+        "April",
+        16.1,
+        72,
+        12.9
+      ],
+      [
+        "May",
+        19.8,
+        38,
+        13.8
+      ],
+      [
+        "June",
+        24.5,
+        9,
+        14.3
+      ],
+      [
+        "July",
+        28.6,
+        3,
+        14.1
+      ],
+      [
+        "August",
+        29.3,
+        9,
+        13.3
+      ],
+      [
+        "September",
+        24.8,
+        24,
+        12.2
+      ],
+      [
+        "October",
+        20.5,
+        74,
+        11.1
+      ],
+      [
+        "November",
+        14.2,
+        116,
+        10.2
+      ],
+      [
+        "December",
+        11.2,
+        94,
+        9.7
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "title": "Fes el Bali and Al-Attarine Madrasa",
+      "text": "With 1 hour and 5 minutes at Fes el Bali, choose one clear focus. Keep a group small enough to stand clear of shop entrances. If something catches your eye in a working business, ask a question when the counter is quiet and seek permission before making a photograph.",
+      "more": [
+        "At Al-Attarine Madrasa, give yourself about 1 hour. Follow a single repeated shape along the frontage. Look at how it changes at a corner, around a doorway or where a roof projects beyond the wall. The adjustment often tells you something about the craft involved.",
+        "The map puts Fes el Bali and Al-Attarine Madrasa about 300 metres apart in a straight line. Treat this as a pairing to investigate on foot. Look for the public exit from the first stop and the actual way in at the second before counting on a quick connection."
+      ],
+      "photo": {
+        "author": "Reda.bnhd",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Al-Qarawiyyin_university_mosque_courtyard.jpg",
+        "w": 500,
+        "h": 625,
+        "commonsCopy": true,
+        "file": "tf-fez-ma-2.jpg",
+        "caption": "Al-Qarawiyyin courtyard architecture · Fez",
+        "alt": "Al-Qarawiyyin courtyard architecture, Fez"
+      }
+    },
+    {
+      "title": "What to see at Chouara Tannery and Jnan Sbil Gardens",
+      "text": "With 1 hour and 55 minutes at Chouara Tannery, choose one clear focus. Pick something whose scale is hard to imagine on a screen. Compare it with a familiar object or a person standing nearby. Then ask what had to happen behind the scenes to make the public display possible.",
+      "more": [
+        "My allowance for Jnan Sbil Gardens is 1 hour and 25 minutes. Look for the gardeners’ hand in apparently natural scenery. A framed view through trees or a gradual reveal around a corner can take years of careful planting. Stay on the visitor paths, especially near exposed roots.",
+        "Allow for a gap of at least roughly 1.8 km between the mapped points for Chouara Tannery and Jnan Sbil Gardens. It is worth pricing a one-way ride and taking the slower route back if you still have daylight. The distance by street can be considerably longer."
+      ]
+    },
+    {
+      "title": "A taste of Fez",
+      "text": "One local order worth trying is a bowl of harira with dates. Ask when the soup is served, especially around Ramadan when many kitchens prepare it for sunset. A date between spoonfuls balances the tomato and pulses. Check whether the stock contains meat.",
+      "more": []
+    },
+    {
+      "title": "Rain, temperature and daylight in Fez",
+      "text": "Packing for Fez in January and August calls for two different plans. The regional average changes from 9.9°C to 29.3°C, a swing of 19.4 degrees. Leave room for a much colder start or a hotter afternoon than those figures suggest.",
+      "more": [
+        "Near Fez, the regional climate model gives July about 3 mm of precipitation and November about 116 mm. Those amounts include the water equivalent of any snow. They do not measure the number of rainy days. Midway through December there are roughly 9.7 hours of daylight here. Around the middle of June you gain about 4.6 hours.",
+        "Keep Jnan Sbil Gardens for a clear interval and have Chouara Tannery in mind for a change of weather, subject to admission and any outdoor sections of the visit. For visitors who prefer mild days and less rain, May and October are the two months I would price first. That comparison favours averages near 20°C, lower precipitation and at least eleven hours of light. It leaves out festivals, room prices and school breaks.",
+        "For a longer stay in Fez, the driest calendar quarter in this comparison is July through September. It averages about 27.6°C with 36 mm of precipitation across those three months. In October through December the corresponding figures are 15.3°C and 284 mm. That is roughly 7.9 times as much precipitation, a reason to keep some dates flexible."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Arrival planning for Fez · FEZ",
+      "text": "One gateway to consider for Fez is Fes Saïss International Airport (FEZ). To put the scale in perspective, Fes el Bali is about 15 km from the airport as the crow flies. That measurement describes geography only. For a realistic door-to-door time, route the trip to your accommodation at the hour you land.",
+      "more": [
+        "Saïss airport lies south of the modern city. A transfer ending at the railway station leaves another journey to the medina. Agree on a gate and time for meeting your host before departing the terminal.",
+        "Compare the total cost for everyone travelling to Ville Nouvelle. Include each person’s ticket, the final local ride and any baggage charge. For the trip home, check the first departure in the opposite direction before relying on the same service."
+      ]
+    },
+    {
+      "title": "A shorter plan around Al-Attarine Madrasa",
+      "text": "If you would prefer to organise Fez by proximity, try pairing Al-Attarine Madrasa with Chouara Tannery. The two map points are about 274 metres apart in a straight line. Together they call for roughly 2 hr 55 min on site at the suggested pace. Look up the public route before treating this as a walk, particularly where hills or private grounds intervene.",
+      "more": [
+        "With only a morning available, find out when you can enter Chouara Tannery and work backwards. Keep at least 60 minutes for Al-Attarine Madrasa plus the actual connection. If that pushes the start too early, reverse the order or choose one place. An extra hour to explore the surrounding streets can be more enjoyable than standing in a second queue."
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Fez · Geography and history",
+      "https://en.wikipedia.org/wiki/Fez,_Morocco"
+    ],
+    [
+      "Fez · Wikivoyage travel notes",
+      "https://en.wikivoyage.org/wiki/Fez"
+    ],
+    [
+      "Fes el Bali · Background",
+      "https://en.wikipedia.org/wiki/Fes_el_Bali"
+    ],
+    [
+      "Al-Attarine Madrasa · Background",
+      "https://en.wikipedia.org/wiki/Al-Attarine_Madrasa"
+    ],
+    [
+      "Chouara Tannery · Background",
+      "https://en.wikipedia.org/wiki/Chouara_Tannery"
+    ],
+    [
+      "Jnan Sbil Gardens · Background",
+      "https://en.wikipedia.org/wiki/Jnan_Sbil_Gardens"
+    ],
+    [
+      "NASA POWER · Regional climate data",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-5.003&latitude=34.043&format=JSON"
+    ],
+    [
+      "Fes Saïss International Airport (FEZ) · Airport profile",
+      "https://ourairports.com/airports/GMFF/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "url": "https://en.wikipedia.org/wiki/Fes_el_Bali",
+      "label": "Fes el Bali · Background"
+    },
+    {
+      "section": "chapter-0",
+      "url": "https://en.wikipedia.org/wiki/Al-Attarine_Madrasa",
+      "label": "Al-Attarine Madrasa · Background"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://en.wikipedia.org/wiki/Chouara_Tannery",
+      "label": "Chouara Tannery · Background"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://en.wikipedia.org/wiki/Jnan_Sbil_Gardens",
+      "label": "Jnan Sbil Gardens · Background"
+    },
+    {
+      "section": "chapter-3",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-5.003&latitude=34.043&format=JSON",
+      "label": "Check the climate data"
+    },
+    {
+      "section": "chapter-4",
+      "url": "https://ourairports.com/airports/GMFF/",
+      "label": "Fes Saïss International Airport (FEZ)"
+    },
+    {
+      "section": "stay",
+      "label": "Tangier · Looking across the strait",
+      "url": "/hotels/africa/ma/Tanger.html"
+    }
+  ],
+  "revised": "2026-12-20"
+}

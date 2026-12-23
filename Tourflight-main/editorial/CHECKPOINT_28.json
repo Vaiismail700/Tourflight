@@ -1,0 +1,21 @@
+{
+  "base": "Tourflight_Checkpoint_27.zip",
+  "total_city_guides": 227,
+  "new_city_guides": 3,
+  "new_features": 7,
+  "city_guides_completed_since_checkpoint_07": 47,
+  "city_guides_remaining": 953,
+  "verified_routes": [
+    "/hotels/europe/hu/Esztergom.html",
+    "/hotels/europe/hu/Gy%C3%B6r.html",
+    "/hotels/europe/hu/Szentendre.html",
+    "/hotels/history/esztergom-bakocz-material/",
+    "/hotels/history/esztergom-basilica-plan/",
+    "/hotels/history/esztergom-relocated-chapel/",
+    "/hotels/history/gyor-kaptalan-hill/",
+    "/hotels/history/gyor-old-town-street-details/",
+    "/hotels/history/szentendre-preobrazienska-facade/",
+    "/hotels/history/szentendre-tanners-winegrowers/"
+  ],
+  "legacy_rights_review": "Pending"
+}

@@ -1,0 +1,62 @@
+{
+  "base": "Tourflight_Checkpoint_02.zip",
+  "completed_new_city_guides": 5,
+  "pending_toward_1000_new_city_guides": 995,
+  "completed_new_feature_articles": 10,
+  "total_new_english_articles": 15,
+  "city_guides_before": 162,
+  "city_guides_after": 167,
+  "catalogue_destinations": 50359,
+  "catalogue_destinations_pending": 50192,
+  "existing_feature_articles_preserved": 15,
+  "new_urls": [
+    "/hotels/europe/de/Goslar.html",
+    "/hotels/europe/de/Stralsund.html",
+    "/hotels/europe/de/Trier.html",
+    "/hotels/europe/de/Weimar.html",
+    "/hotels/europe/de/Wismar.html",
+    "/hotels/history/goslar-mining-water/",
+    "/hotels/history/goslar-ore-and-town/",
+    "/hotels/history/stralsund-island-and-harbour/",
+    "/hotels/history/stralsund-old-market-brickwork/",
+    "/hotels/history/trier-cathedral-and-liebfrauen/",
+    "/hotels/history/trier-porta-nigra/",
+    "/hotels/history/weimar-haus-am-horn/",
+    "/hotels/history/weimar-library-and-writers/",
+    "/hotels/history/wismar-furstenhof-swedish-tribunal/",
+    "/hotels/history/wismar-wasserkunst-market/"
+  ],
+  "checks": {
+    "renderer_canonical_sitemap_article_schema_and_links": "pass (catalogue fixture)",
+    "max_eight_word_sequence_overlap_against_other_english_articles_by_url": {
+      "/hotels/europe/de/Goslar.html": 0.0,
+      "/hotels/europe/de/Weimar.html": 0.0,
+      "/hotels/europe/de/Trier.html": 0.0,
+      "/hotels/europe/de/Stralsund.html": 0.0,
+      "/hotels/europe/de/Wismar.html": 0.0,
+      "/hotels/history/goslar-mining-water/": 0.0,
+      "/hotels/history/weimar-library-and-writers/": 0.0,
+      "/hotels/history/weimar-haus-am-horn/": 0.0,
+      "/hotels/history/trier-porta-nigra/": 0.0,
+      "/hotels/history/stralsund-old-market-brickwork/": 0.0,
+      "/hotels/history/wismar-wasserkunst-market/": 0.0,
+      "/hotels/history/wismar-furstenhof-swedish-tribunal/": 0.0,
+      "/hotels/history/trier-cathedral-and-liebfrauen/": 0.0,
+      "/hotels/history/stralsund-island-and-harbour/": 0.0,
+      "/hotels/history/goslar-ore-and-town/": 0.0
+    },
+    "existing_files_with_modified_bytes": [
+      "HISTORY_COVERAGE.csv",
+      "hotel-heritage/features/history-topics.json"
+    ],
+    "existing_history_topics_preserved_as_identical_records": true,
+    "existing_jpeg_files": 399,
+    "distinct_jpegs_referenced_in_heritage_photo_metadata": 399,
+    "incomplete_credit_metadata": []
+  },
+  "limitations": [
+    "No exhaustive external plagiarism or rights review of legacy text and images.",
+    "New English articles use sources matched to the topics. No third-party images added.",
+    "The renderer was exercised locally with a catalogue fixture. Production deployment and AdSense approval were not tested."
+  ]
+}

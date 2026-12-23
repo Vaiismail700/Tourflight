@@ -1,0 +1,100 @@
+{
+  "original": "/hotels/europe/pt/Sintra.html",
+  "aliases": [
+    "Sintra",
+    "সিন্ত্রা"
+  ],
+  "article": {
+    "heading": "সিন্ত্রা",
+    "historyTitle": "প্রতিরক্ষিত পাহাড়, রাজনগর ও রোমান্টিক ভূদৃশ্য",
+    "summary": "সিন্ত্রার পাহাড়ের দুর্গ, নিচের জাতীয় প্রাসাদ আর উনিশ শতকের পেনা ভূদৃশ্য দেখুন।",
+    "history": [
+      "সিন্ত্রার পাহাড়ের দুর্গ, নিচের জাতীয় প্রাসাদ আর উনিশ শতকের পেনা ভূদৃশ্য দেখুন।"
+    ],
+    "chapters": [
+      {
+        "id": "castle",
+        "title": "সিন্ত্রার ওপরের পাহাড় ও মুরদের দুর্গ",
+        "text": "মুরদের দুর্গ এমন উঁচু জমিতে ছিল, যেখান থেকে অঞ্চলের প্রবেশপথ নজরে রাখা যেত। শুরুর মধ্যযুগের নির্মাতারা চূড়ায় জ্যামিতিক প্রাচীর চাপিয়ে দেওয়ার বদলে পাথরের আঁকাবাঁকা রেখা ধরেছেন। দ্বাদশ শতকে খ্রিষ্টীয় বিজয়ের পর দুর্গের নিয়ন্ত্রণ বদলায়। পরে দ্বিতীয় ফের্দিনান্দের সঙ্গে যুক্ত কাজসহ আরও হস্তক্ষেপে আজকের রূপ পাল্টেছে। ওঠা যায় এমন প্রাচীরের অংশে হাঁটলে কোথায় দূর দেখা যায় বা কত দ্রুত উচ্চতা বদলায়, বোঝা যায়। দৃশ্যমান পাথরের মতোই চারপাশের ভূখণ্ড দুর্গের ঐতিহাসিক কাজে জরুরি ছিল।",
+        "more": [],
+        "caption": "সিন্ত্রার ওপর পাহাড়ে মুরদের দুর্গ"
+      },
+      {
+        "id": "national",
+        "title": "শহরের মধ্যে মিশে থাকা রাজপ্রাসাদ",
+        "text": "পুরোনো কেন্দ্রের জাতীয় প্রাসাদ একাধিক শাসকের আমলে বেড়েছে। সভাঘর ও উঠান বারবার বদলেছে। রান্নাঘরের উঁচু শঙ্কু চিমনি দূর থেকেই সেবাকাজকে দৃশ্যমান করে। আনুষ্ঠানিক ঘরে সাজের মতোই রাজপরিবারের দৈনন্দিন কাজের জন্য মানুষ, রসদ ও পথ দরকার ছিল। চত্বর থেকে ভবন দেখে কম আনুষ্ঠানিক কক্ষগুলোর জন্য সময় দিন। পেনা ওপরের পাহাড়ে আরেক ধরনের দরবারি চিহ্ন বসানোর আগে সচল শহরের মধ্যে রাজপরিবার কীভাবে থাকত ও তার ওপর ভর করত, এই প্রাসাদ তা ধরে রেখেছে।",
+        "more": [],
+        "caption": "পুরোনো কেন্দ্রে সিন্ত্রার জাতীয় প্রাসাদ"
+      },
+      {
+        "id": "pena",
+        "title": "পেনা প্রাসাদ ও চারপাশের ভূদৃশ্য",
+        "text": "উনিশ শতকে দ্বিতীয় ফের্দিনান্দ সাবেক মঠের জায়গায় পেনা প্রাসাদ ও বড় উদ্যান গড়েন। প্রাসাদে একাধিক ঐতিহাসিক রীতির কথা মনে করানো হয়েছে। খাড়া পথ, গাছপালা ও দর্শনস্থল দিয়ে উদ্যান ভবনটিকে নানা ভাবে দেখায়। একসঙ্গে দেখলে কেন পুরো এলাকাটি বিশ্ব ঐতিহ্যের সাংস্কৃতিক ভূদৃশ্য, বোঝা যায়। সুযোগ থাকলে উদ্যানের দূরের দর্শনস্থল দেখে প্রাসাদের দিকে যান। পথে ভবনটির চেহারা বদলানোর পরিকল্পনা টের পাওয়া যায়। শুধু দরজায় এলে রোমান্টিক নকশার সে অংশ চোখ এড়ায়।",
+        "more": [],
+        "caption": "সিন্ত্রার পাহাড়ে পেনা প্রাসাদ"
+      }
+    ],
+    "editorialLinks": [
+      {
+        "section": "chapter-0",
+        "label": "Parques de Sintra · The Moorish Castle",
+        "url": "https://www.parquesdesintra.pt/en/parks-monuments/the-moorish-castle/"
+      },
+      {
+        "section": "chapter-1",
+        "label": "Parques de Sintra · History of the National Palace",
+        "url": "https://www.parquesdesintra.pt/en/parks-monuments/national-palace-of-sintra/history/"
+      },
+      {
+        "section": "chapter-2",
+        "label": "Parques de Sintra · Park and Palace of Pena",
+        "url": "https://www.parquesdesintra.pt/en/parks-monuments/park-and-national-palace-of-pena/"
+      },
+      {
+        "section": "chapter-2",
+        "label": "UNESCO · Cultural Landscape of Sintra",
+        "url": "https://whc.unesco.org/en/list/723/"
+      },
+      {
+        "section": "chapter-2",
+        "label": "তোমার শহরের ইতিহাস পড়ুন",
+        "url": "/hotels/europe/pt/Tomar.html"
+      },
+      {
+        "section": "walk",
+        "label": "রাজকীয় ও নাগরিক লিসবনের গড়ে ওঠা পড়ুন",
+        "url": "/hotels/europe/pt/Lisbon.html"
+      }
+    ],
+    "sources": [
+      [
+        "Parques de Sintra · The Moorish Castle",
+        "https://www.parquesdesintra.pt/en/parks-monuments/the-moorish-castle/"
+      ],
+      [
+        "Parques de Sintra · History of the National Palace",
+        "https://www.parquesdesintra.pt/en/parks-monuments/national-palace-of-sintra/history/"
+      ],
+      [
+        "Parques de Sintra · Park and Palace of Pena",
+        "https://www.parquesdesintra.pt/en/parks-monuments/park-and-national-palace-of-pena/"
+      ],
+      [
+        "UNESCO · Cultural Landscape of Sintra",
+        "https://whc.unesco.org/en/list/723/"
+      ]
+    ],
+    "revised": "2026-12-07",
+    "hotels": [],
+    "walk": {
+      "title": "ঘুরে দেখার পথ",
+      "text": "নগরের প্রাসাদ দেখে দুর্গ আর পেনার জন্য আলাদা চড়াইয়ের পথ রাখুন।"
+    },
+    "stay": {
+      "title": "কোথায় থাকবেন",
+      "text": "পুরোনো শহরের আবাসন থেকে পাহাড়চূড়া কাছে ধরে না নিয়ে যানবাহনের পথ দেখে নিন।"
+    },
+    "seoTitle": "সিন্ত্রা শহরের ইতিহাস ও ভ্রমণ গাইড",
+    "caption": "সিন্ত্রার ওপর পাহাড়ে মুরদের দুর্গ"
+  }
+}

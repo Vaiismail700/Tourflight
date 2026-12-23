@@ -1,0 +1,21 @@
+{
+  "base": "Tourflight_Checkpoint_32.zip",
+  "total_city_guides": 242,
+  "new_city_guides": 3,
+  "new_features": 7,
+  "city_guides_completed_since_checkpoint_07": 62,
+  "city_guides_remaining": 938,
+  "verified_routes": [
+    "/hotels/europe/si/Celje.html",
+    "/hotels/europe/si/Postojna.html",
+    "/hotels/europe/si/Skofja%20Loka.html",
+    "/hotels/history/celje-counts-and-castle/",
+    "/hotels/history/celje-old-castle-approach/",
+    "/hotels/history/postojna-show-cave-1819/",
+    "/hotels/history/postojna-two-railways/",
+    "/hotels/history/postojna-underground-railway-1872/",
+    "/hotels/history/skofja-loka-capuchin-bridge-walk/",
+    "/hotels/history/skofja-loka-freising-museum/"
+  ],
+  "legacy_rights_review": "Pending"
+}

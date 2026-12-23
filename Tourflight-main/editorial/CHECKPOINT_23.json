@@ -1,0 +1,17 @@
+{
+  "base": "Tourflight_Checkpoint_22.zip",
+  "total_city_guides": 214,
+  "new_city_guides": 2,
+  "new_features": 4,
+  "city_guides_completed_since_checkpoint_07": 34,
+  "city_guides_remaining": 966,
+  "verified_routes": [
+    "/hotels/europe/sk/Nitra.html",
+    "/hotels/europe/sk/Trnava.html",
+    "/hotels/history/nitra-castle-defensive-walk/",
+    "/hotels/history/nitra-upper-town-library-and-pribina/",
+    "/hotels/history/trnava-town-tower/",
+    "/hotels/history/trnava-university-quarter/"
+  ],
+  "legacy_rights_review": "Pending"
+}

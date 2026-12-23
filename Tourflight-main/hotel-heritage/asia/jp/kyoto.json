@@ -1,0 +1,184 @@
+{
+  "city": "Kyoto",
+  "summary": "Plan visits to Kyoto's temples and gardens by district, and discover how markets, residential streets and seasonal traditions fit the route.",
+  "historyTitle": "An imperial city told through its landscapes",
+  "history": [
+    "Kyoto grew as an imperial capital, and its monuments show what different periods valued in the space around a building. At Kiyomizu-dera the hillside is part of the experience. At Ryōan-ji, the landscape is designed to be read slowly from a more contained viewpoint. Travel between the districts to see how much of Kyoto’s heritage lies in those differences.",
+    "UNESCO groups 17 monuments across Kyoto, Uji and Otsu. Their variety is one reason Kyoto rewards a selective itinerary. Kiyomizu-dera offers an experience shaped by its hillside setting. The garden at Ryōan-ji invites a slower visit focused on what can be seen from a fixed vantage point. Plan travel between these areas so you have time to appreciate those different relationships to landscape."
+  ],
+  "hotels": [
+    {
+      "listing": "Kyoto Hotel Okura",
+      "name": "Hotel Okura Kyoto",
+      "story": "The operator dates the business to 1888. That history belongs to the institution rather than the period of the present building. Its central setting suits travellers who want to explore different temple districts from one base.",
+      "nearby": "Give Kiyomizu-dera and the northwestern gardens separate outings from the hotel. Use the central address to compare transport for both.",
+      "sources": [
+        [
+          "Hotel Okura Kyoto · Name and history",
+          "https://www.hotel.kyoto/okura/wp-content/uploads/sites/2/2021/05/2021_11Rename-information.pdf#page=1"
+        ]
+      ],
+      "stops": [
+        "Kiyomizu-dera as an eastern outing",
+        "Ryōan-ji as a separate outing"
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Historic Monuments of Ancient Kyoto (Kyoto, Uji and Otsu Cities) - UNESCO World Heritage Centre",
+      "https://whc.unesco.org/en/list/688"
+    ],
+    [
+      "Japan National Tourism Organization · Gion and Higashiyama",
+      "https://www.japan.travel/en/destinations/kansai/kyoto/gion-and-higashiyama/"
+    ]
+  ],
+  "focus": "Kiyomizu-dera, Temple Gardens & Where to Stay",
+  "revised": "2026-12-14",
+  "photo": {
+    "file": "kyoto.jpg",
+    "w": 1200,
+    "h": 801,
+    "caption": "Kiyomizu-dera on the wooded hillside in Kyoto",
+    "alt": "Kiyomizu-dera on the wooded hillside in Kyoto",
+    "author": "Jordy Meow",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kiyomizu.jpg",
+    "coverOnly": true
+  },
+  "walk": {
+    "title": "Give eastern and northwestern Kyoto their own time",
+    "text": "Start in the east with Kiyomizu-dera and nearby streets. Save the northwestern temple gardens, including Ryōan-ji, for another outing. Use the route between districts to plan transport, as the main sights grouped under Kyoto’s heritage listing are spread beyond a single walk."
+  },
+  "stay": {
+    "title": "Where to base your stay",
+    "text": "Choose eastern Kyoto if the temple slopes and adjacent streets are the priority. A central stay can work better for several separate outings, including travel toward the northwest. Pick a hotel for the journeys you plan to repeat rather than the attraction that looks closest on the map."
+  },
+  "chapters": [
+    {
+      "title": "A long imperial capital, built over centuries",
+      "text": "Kyoto’s founding in 794 gave the area a capital laid out with reference to models from China. The buildings seen today come from different periods in a city that remained the imperial seat into the nineteenth century. The surviving monuments therefore show changes in temple building and garden design over centuries instead of reflecting one moment of construction.",
+      "photo": {
+        "file": "history-kyoto-1.jpg",
+        "w": 615,
+        "h": 820,
+        "author": "加茂川の民",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:%E7%BE%8E%E3%81%97%E3%81%8D%E4%BA%AC%E9%83%BD%E5%BE%A1%E6%89%80.jpg",
+        "caption": "Kyoto Imperial Palace",
+        "alt": "Kyoto Imperial Palace"
+      }
+    },
+    {
+      "title": "Why there is no single Kyoto heritage district",
+      "text": "The listed monuments are spread across Kyoto, Uji and Otsu. Kiyomizu-dera’s hillside approach is a different use of the land from the enclosed gardens around Ryōan-ji. Plan fewer sites and spend more time looking at their layout. Choose eastern Kyoto for one outing and make a separate journey if your interests take you towards the northwestern gardens.",
+      "photo": {
+        "file": "kyoto.jpg",
+        "w": 1200,
+        "h": 801,
+        "caption": "Kiyomizu-dera on the wooded hillside in Kyoto",
+        "alt": "Kiyomizu-dera on the wooded hillside in Kyoto",
+        "author": "Jordy Meow",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kiyomizu.jpg"
+      }
+    },
+    {
+      "id": "extended-1",
+      "title": "Read Higashiyama as a slope rather than a single street",
+      "text": "Give the eastern hills a route whose starting and finishing points you know. The approach to Kiyomizu-dera runs through streets that change level and width, and the temple buildings occupy a site whose terraces are important to the view. See how the wooden stage and the routes around the temple relate to the slope. Time your visit around actual admission and allow enough room for a return past shops or other historic streets. Choose a shorter part if the ground or crowds make a longer circuit impractical. The route is more rewarding when you can pause instead of trying to go from one booking to another."
+    },
+    {
+      "id": "extended-2",
+      "title": "Give Gion space for a respectful street walk",
+      "text": "Use established public streets and follow local notices about photographs and access. The district includes people going about work and daily life, so give doorways and more enclosed lanes adequate room. Take in the width of the streets and the size of the frontage at a comfortable distance. If you want to learn about a particular art or performance tradition, check a venue with clear public arrangements rather than trying to obtain that experience by searching the streets for people at work. A well chosen public route links temples, shops or a meal in a way that lets you see why the district deserves careful attention."
+    },
+    {
+      "id": "extended-3",
+      "title": "Look at the interiors of Nijō Castle on their own terms",
+      "text": "Plan the castle visit with time to learn how the precinct and rooms were used. Read the admission details for the particular interior or garden you want to see. Consider how thresholds, public rooms and protected spaces show the position of the shogunate in Kyoto. This provides an approach to the city’s history distinct from a temple or market walk. Outside, use the grounds to give the whole complex a scale and to see where the public entrances are situated. A visit at a deliberate pace offers a way to relate the courtyards and rooms without expecting to include every interior in a short session."
+    },
+    {
+      "id": "extended-4",
+      "title": "Put Nishiki Market between two public routes",
+      "text": "If you include Nishiki Market, choose a time when the establishments that interest you are active and plan where you will enter and exit. A short walk offers a chance to see how foods are prepared or offered. Give yourself time to identify a particular ingredient or eat at a suitable place instead of blocking a narrow passage. The market provides an independent view of food culture in a city often described in terms of its temples and gardens. If it is especially crowded, choose a shorter stretch and allow time on the adjoining streets rather than spending your whole visit moving through the busiest part."
+    },
+    {
+      "id": "extended-5",
+      "title": "Give Fushimi Inari enough time for an independent route",
+      "text": "Fushimi Inari is an active shrine and a place with an extended hillside route. Choose a length of walk that suits your group and see what current guidance says about access and respectful conduct. The sequence of torii can be experienced over a shorter or longer section. Pay attention to where the ground rises and which parts of the visit involve sustained walking. Plan a turning point before deciding to follow the route farther. A visit with time to understand the relationship between shrines and pathways gives more context than treating the entire ascent as necessary on a short itinerary."
+    },
+    {
+      "id": "extended-6",
+      "title": "Choose between an eastern or western day",
+      "text": "Arashiyama is a separate part of Kyoto from the eastern hills and merits time for travel and a planned route once you arrive. Choose a specific destination or public walk there rather than assuming the whole district makes a short detour. A hotel near Kyoto Station may help if you take onward trains, while an address near the particular streets you want to revisit can work better for meals and evening walks. Give the eastern district its own day and place a castle, market or western outing in another block. Keep time buffers between transfers so that each historic place can be understood within its setting."
+    },
+    {
+      "id": "extended-7",
+      "title": "Schedule time for a residential approach",
+      "text": "Leave a few minutes on the approach to a major Higashiyama site to watch how activity moves from a residential edge into a formal entrance. Vary your route back so the whole visit is not spent on a single brilliant but crowded approach. Pay attention to which lanes are marked private and keep group conversations clear of doorways. A pedestrian route with a practical station or bus stop at both ends makes this easier. If you are buying refreshments, stop where a business provides its own space for customers."
+    }
+  ],
+  "explore": [
+    [
+      "Eastern Kyoto",
+      "Kiyomizu-dera"
+    ],
+    [
+      "Northwestern Kyoto",
+      "Kinkaku-ji and Ryōan-ji"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-1",
+      "label": "See the full list of ancient Kyoto’s UNESCO monuments",
+      "url": "https://whc.unesco.org/en/list/688"
+    },
+    {
+      "section": "walk",
+      "label": "Plan a separate Tokyo visit around Hibiya and the Imperial Hotel",
+      "url": "/hotels/asia/jp/Tokyo.html"
+    },
+    {
+      "section": "chapter-2",
+      "label": "Japan National Tourism Organization · Gion and Higashiyama",
+      "url": "https://www.japan.travel/en/destinations/kansai/kyoto/gion-and-higashiyama/"
+    },
+    {
+      "section": "chapter-3",
+      "label": "Japan National Tourism Organization · Gion and Higashiyama",
+      "url": "https://www.japan.travel/en/destinations/kansai/kyoto/gion-and-higashiyama/"
+    },
+    {
+      "section": "chapter-4",
+      "label": "Japan National Tourism Organization · Gion and Higashiyama",
+      "url": "https://www.japan.travel/en/destinations/kansai/kyoto/gion-and-higashiyama/"
+    },
+    {
+      "section": "chapter-5",
+      "label": "Japan National Tourism Organization · Gion and Higashiyama",
+      "url": "https://www.japan.travel/en/destinations/kansai/kyoto/gion-and-higashiyama/"
+    },
+    {
+      "section": "chapter-6",
+      "label": "Japan National Tourism Organization · Gion and Higashiyama",
+      "url": "https://www.japan.travel/en/destinations/kansai/kyoto/gion-and-higashiyama/"
+    },
+    {
+      "section": "chapter-7",
+      "label": "Japan National Tourism Organization · Gion and Higashiyama",
+      "url": "https://www.japan.travel/en/destinations/kansai/kyoto/gion-and-higashiyama/"
+    },
+    {
+      "section": "chapter-8",
+      "label": "Japan National Tourism Organization · Gion and Higashiyama",
+      "url": "https://www.japan.travel/en/destinations/kansai/kyoto/gion-and-higashiyama/"
+    }
+  ],
+  "seoTitle": "Kyoto Travel Guide: Temples, Gardens and Historic Streets"
+}

@@ -1,0 +1,17 @@
+{
+  "base": "Tourflight_Checkpoint_25.zip",
+  "total_city_guides": 221,
+  "new_city_guides": 2,
+  "new_features": 4,
+  "city_guides_completed_since_checkpoint_07": 41,
+  "city_guides_remaining": 959,
+  "verified_routes": [
+    "/hotels/europe/hu/Szeged.html",
+    "/hotels/europe/hu/Tokaj.html",
+    "/hotels/history/szeged-dom-square-viewing/",
+    "/hotels/history/szeged-votive-church-1879-1913/",
+    "/hotels/history/tokaj-bodrog-tisza/",
+    "/hotels/history/tokaj-cellar-landscape/"
+  ],
+  "legacy_rights_review": "Pending"
+}

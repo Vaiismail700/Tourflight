@@ -1,0 +1,234 @@
+{
+  "city": "Cervia",
+  "heading": "Cervia",
+  "seoTitle": "Cervia Hotels and Travel Guide: MUSA Museo del Sale",
+  "summary": "Plan a trip to Cervia with tips on MUSA Museo del Sale, where to stay near the canal, local food, four mapped stops and monthly weather.",
+  "historyTitle": "A town rebuilt for salt",
+  "focus": "A town rebuilt for salt",
+  "history": [
+    "Workers once lived much closer to the salt pans. Their planned settlement by the sea put brick storehouses on the canal that carried the harvest to waiting boats."
+  ],
+  "photo": {
+    "author": "Marco Rimoldi - Kaosrimo",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:CerviaPorto.JPG",
+    "w": 960,
+    "h": 641,
+    "commonsCopy": true,
+    "file": "tf-cervia-it-1.jpg",
+    "caption": "Canal harbour · Cervia",
+    "alt": "Canal harbour, Cervia"
+  },
+  "walk": {
+    "title": "Four places to explore in Cervia",
+    "text": "The first stop I would protect in a short Cervia itinerary is MUSA Museo del Sale. Allow 3 hours and 20 minutes for the first two visits and 2 hours and 20 minutes for the other two. These are suggested amounts of time at the places themselves. Add journeys, ticket queues, meals and a margin for the return. Treat this as a shortlist for several outings. The list order is for comparing places, and some excursions need a day of their own."
+  },
+  "stay": {
+    "title": "Where to stay in Cervia",
+    "text": "For a first stay in Cervia, compare addresses in the canal and Milano Marittima. For beach time at Cervia Beach, look up the public approach and check where you can rinse off or leave wet gear before check-in. Ask about a place to dry towels and store bags after checkout. Compare the round trip from each room to MUSA Museo del Sale and repeat the exercise for Cervia Beach. If one address saves twenty minutes on a journey you make twice a day, three nights there could free up two hours. That is enough to change what you can see on a short break."
+  },
+  "fieldGuide": {
+    "stops": [
+      [
+        "MUSA Museo del Sale",
+        "Pick one exhibit linked to the local story.",
+        "https://www.google.com/maps/search/?api=1&query=MUSA%20Museo%20del%20Sale%2C%20Cervia%2C%20Italy"
+      ],
+      [
+        "Salina di Cervia",
+        "Find the permitted viewing areas.",
+        "https://www.google.com/maps/search/?api=1&query=Salina%20di%20Cervia%2C%20Cervia%2C%20Italy"
+      ],
+      [
+        "Porto Canale Cervia",
+        "Follow the public waterside path.",
+        "https://www.google.com/maps/search/?api=1&query=Porto%20Canale%20Cervia%2C%20Cervia%2C%20Italy"
+      ],
+      [
+        "Cervia Beach",
+        "Identify the public approach and check local water conditions.",
+        "https://www.google.com/maps/search/?api=1&query=Cervia%20Beach%2C%20Cervia%2C%20Italy"
+      ]
+    ],
+    "priority": 0,
+    "minutes": [
+      80,
+      120,
+      50,
+      90
+    ],
+    "climate": [
+      [
+        "January",
+        7.3,
+        48,
+        9.0
+      ],
+      [
+        "February",
+        7.6,
+        67,
+        10.2
+      ],
+      [
+        "March",
+        10.2,
+        63,
+        11.6
+      ],
+      [
+        "April",
+        13.8,
+        57,
+        13.2
+      ],
+      [
+        "May",
+        18.4,
+        68,
+        14.6
+      ],
+      [
+        "June",
+        23.0,
+        45,
+        15.3
+      ],
+      [
+        "July",
+        25.7,
+        39,
+        15.0
+      ],
+      [
+        "August",
+        25.7,
+        49,
+        13.8
+      ],
+      [
+        "September",
+        21.8,
+        77,
+        12.3
+      ],
+      [
+        "October",
+        17.5,
+        77,
+        10.7
+      ],
+      [
+        "November",
+        12.9,
+        82,
+        9.4
+      ],
+      [
+        "December",
+        8.9,
+        62,
+        8.7
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "title": "What to see at MUSA Museo del Sale and Salina di Cervia",
+      "text": "Set aside 1 hour and 20 minutes for a first look at MUSA Museo del Sale. Ask which part of the permanent display has the strongest local connection. Temporary exhibitions sometimes occupy a separate room or use another ticket. Establish which one you want before joining a second queue.",
+      "more": [
+        "Set aside 2 hours for a first look at Salina di Cervia. Find out which parts are open on your date and what protection rules are in force. A restricted area can be important even when there is little visible activity. Keep to approved visitor routes and never offer food to wildlife.",
+        "Use the visitor entrance at MUSA Museo del Sale and the access point for Salina di Cervia as your two map pins. The link between them is the first part of this plan to check locally."
+      ]
+    },
+    {
+      "title": "What to see at Porto Canale Cervia and Cervia Beach",
+      "text": "Set aside 50 minutes for a first look at Porto Canale Cervia. Walk out in one direction while there is still plenty of shade. Returning on the same path offers a second view of the skyline and a surprisingly different impression of how the neighbourhood reaches the shore.",
+      "more": [
+        "A first look at Cervia Beach might take 1 hour and 30 minutes. Choose a meeting point above the waterline that everyone can recognise from the beach. For a mixed group, the most useful place is often beside a signed entrance with a seat and a way to reach the road.",
+        "Use the visitor entrance at Porto Canale Cervia and the access point for Cervia Beach as your two map pins. The link between them is the first part of this plan to check locally."
+      ]
+    },
+    {
+      "title": "A taste of Cervia",
+      "text": "In Cervia, look for a piadina with squacquerone. Ask for soft cheese and peppery rocket inside the warm flatbread.",
+      "more": []
+    },
+    {
+      "title": "Choosing a month for Cervia",
+      "text": "For Cervia, compare the January mean of 7.3°C with 25.7°C in July. These are averages across the full day. The temperature during a midday visit can be several degrees higher.",
+      "more": [
+        "Near Cervia, the regional climate model gives July about 39 mm of precipitation and November about 82 mm. Those amounts include the water equivalent of any snow. They do not measure the number of rainy days. Midway through December there are roughly 8.7 hours of daylight here. Around the middle of June you gain about 6.6 hours.",
+        "Keep Salina di Cervia for a clear interval and have MUSA Museo del Sale in mind for a change of weather, subject to admission and any outdoor sections of the visit. For visitors who prefer mild days and less rain, May and June are the two months I would price first. That comparison favours averages near 20°C, lower precipitation and at least eleven hours of light. It leaves out festivals, room prices and school breaks.",
+        "For a longer stay in Cervia, the driest calendar quarter in this comparison is July through September. It averages about 24.4°C with 165 mm of precipitation across those three months. In October through December the corresponding figures are 13.1°C and 221 mm. The difference works out to about 19 mm per month.",
+        "If you hope to see Salina di Cervia in daylight, compare May and October in Cervia. The monthly means are fairly close at 18.4°C and 17.5°C respectively. The difference in available light is about 234 minutes per day around midmonth. Check the actual sunset for your date before putting a long outdoor section at the end of the afternoon."
+      ],
+      "calendar": true,
+      "photo": {
+        "w": 1320,
+        "h": 780,
+        "author": "Tourflight",
+        "license": "NASA POWER data",
+        "licenseUrl": "https://power.larc.nasa.gov/",
+        "source": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=12.356&latitude=44.259&format=JSON",
+        "commonsCopy": true,
+        "file": "tf-cervia-it-2.jpg",
+        "caption": "Monthly temperature and precipitation · Cervia",
+        "alt": "Monthly temperature and precipitation, Cervia"
+      }
+    },
+    {
+      "title": "Getting to Cervia via BLQ",
+      "text": "One gateway to consider for Cervia is Bologna Guglielmo Marconi Airport (BLQ). Use the code when comparing departures and write the terminal and local arrival date beside the flight number. A journey over midnight can change which night to reserve.",
+      "more": [
+        "Check trains from Bologna via Ravenna and the last walk from Cervia station. Even the straight line from BLQ to the Cervia area is around 90 km. I would keep the arrival evening free and put MUSA Museo del Sale on the next full day.",
+        "If you plan to visit MUSA Museo del Sale on arrival in Cervia, check whether your hotel can take your bags early. Allow time to go back for them before moving on. A sightseeing stop with full luggage can be difficult when a venue limits bag sizes."
+      ]
+    },
+    {
+      "title": "A short visit built around MUSA Museo del Sale",
+      "text": "For a window of 3 hours, the suggested 80 minutes at MUSA Museo del Sale leave 100 minutes for the round trip and any wait. Split that time between the outward and return journeys before considering another visit. Check the real route from the canal. If the transfer alone consumes most of the balance, reserve a longer outing.",
+      "more": [
+        "For two days in Cervia, try this time budget. Give Salina di Cervia its own morning and keep Porto Canale Cervia optional later that day. On a six-hour sightseeing day you would have 3 hours and 10 minutes left for lunch, queues and all journeys. Pairing MUSA Museo del Sale with Cervia Beach on the other day leaves 3 hours and 10 minutes for the same extras. Test the longer journeys from the canal before booking either pair. If one outing fills a day, drop the optional stop.",
+        "For a second outing, compare the time needed at Porto Canale Cervia and Cervia Beach. The two stops together account for about 2 hr 20 min before travel. Put the one with the least flexible access on the calendar first and keep the other as a separate option if the connection is awkward."
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Cervia · Geography and history",
+      "https://en.wikipedia.org/wiki/Cervia"
+    ],
+    [
+      "Cervia · Wikivoyage travel notes",
+      "https://en.wikivoyage.org/wiki/Cervia"
+    ],
+    [
+      "NASA POWER · Regional climate data",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=12.356&latitude=44.259&format=JSON"
+    ],
+    [
+      "Bologna Guglielmo Marconi Airport (BLQ) · Airport profile",
+      "https://ourairports.com/airports/LIPE/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-3",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=12.356&latitude=44.259&format=JSON",
+      "label": "Check the climate data"
+    },
+    {
+      "section": "chapter-4",
+      "url": "https://ourairports.com/airports/LIPE/",
+      "label": "Bologna Guglielmo Marconi Airport (BLQ)"
+    },
+    {
+      "section": "stay",
+      "label": "Riccione · Holiday villas behind the beach",
+      "url": "/hotels/europe/it/Riccione.html"
+    }
+  ],
+  "revised": "2026-12-21"
+}

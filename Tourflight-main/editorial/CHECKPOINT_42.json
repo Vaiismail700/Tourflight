@@ -1,0 +1,21 @@
+{
+  "base": "Tourflight_Checkpoint_41.zip",
+  "new_destination_guides": 10,
+  "revised_existing_guides": 0,
+  "validated_local_routes": [
+    "/hotels/europe/de/Bonn.html",
+    "/hotels/europe/de/Cologne.html",
+    "/hotels/europe/de/Essen.html",
+    "/hotels/europe/de/Frankfurt.html",
+    "/hotels/europe/de/Hamburg.html",
+    "/hotels/europe/de/M%C3%BCnster.html",
+    "/hotels/europe/de/Mainz.html",
+    "/hotels/europe/de/Munich.html",
+    "/hotels/europe/de/Nuremberg.html",
+    "/hotels/europe/de/Wuppertal.html"
+  ],
+  "live_deployment": false,
+  "notes": [
+    "Catalogue fixture used for local validation."
+  ]
+}

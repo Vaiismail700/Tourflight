@@ -1,0 +1,261 @@
+{
+  "city": "Nagoya",
+  "heading": "Nagoya",
+  "seoTitle": "Nagoya Hotels and Travel Guide: Nagoya Castle",
+  "summary": "Plan a trip to Nagoya with tips on Nagoya Castle, where to stay near Sakae, local food, four mapped stops and monthly weather.",
+  "historyTitle": "A castle town learns to manufacture",
+  "focus": "A castle town learns to manufacture",
+  "history": [
+    "Owari rulers organised a town around their castle. Textile machinery later supplied skills and capital that helped turn the region into a centre of motor manufacturing."
+  ],
+  "photo": {
+    "author": "ウィキ太郎(WikiTaro)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Nagoya_Station_-_View_from_the_Main_Building_in_Nagoya_Campus_of_Aichi_University_2022-6-29.jpg",
+    "w": 960,
+    "h": 720,
+    "commonsCopy": true,
+    "file": "tf-nagoya-jp-1.jpg",
+    "caption": "Station skyline · Nagoya",
+    "alt": "Station skyline, Nagoya"
+  },
+  "walk": {
+    "title": "Four places to explore in Nagoya",
+    "text": "The first stop I would protect in a short Nagoya itinerary is Nagoya Castle. Allow 2 hours and 30 minutes for the first two visits and 1 hour and 55 minutes for the other two. These are suggested amounts of time at the places themselves. Add journeys, ticket queues, meals and a margin for the return. Treat this as a shortlist for several outings. The list order is for comparing places, and some excursions need a day of their own."
+  },
+  "stay": {
+    "title": "Where to stay in Nagoya",
+    "text": "The choice between Sakae and Meieki depends on which journey you will make most often. Check the door-to-door route to Nagoya Castle in the morning and back from Toyota Commemorative Museum of Industry and Technology in the evening. The better base may depend on the hour of your return. Ask about bedroom windows away from deliveries and evening music. Before paying more to stay near Nagoya Castle, calculate how many times you expect to go there. For a single outing the premium on every night may exceed the return fare. A saving on the trip back after dinner, repeated throughout the stay, can be worth considerably more."
+  },
+  "fieldGuide": {
+    "stops": [
+      [
+        "Nagoya Castle",
+        "Trace the line of the defences from public ground.",
+        "https://www.google.com/maps/search/?api=1&query=Nagoya%20Castle%2C%20Nagoya%2C%20Japan"
+      ],
+      [
+        "Toyota Commemorative Museum of Industry and Technology",
+        "Pick one exhibit linked to the local story.",
+        "https://www.google.com/maps/search/?api=1&query=Toyota%20Commemorative%20Museum%20of%20Industry%20and%20Technology%2C%20Nagoya%2C%20Japan"
+      ],
+      [
+        "Atsuta Shrine",
+        "Check worship hours and visitor access.",
+        "https://www.google.com/maps/search/?api=1&query=Atsuta%20Shrine%2C%20Nagoya%2C%20Japan"
+      ],
+      [
+        "Osu Shopping District",
+        "Compare the main street with a smaller side lane.",
+        "https://www.google.com/maps/search/?api=1&query=Osu%20Shopping%20District%2C%20Nagoya%2C%20Japan"
+      ]
+    ],
+    "priority": 0,
+    "minutes": [
+      70,
+      80,
+      50,
+      65
+    ],
+    "climate": [
+      [
+        "January",
+        4.2,
+        73,
+        9.9
+      ],
+      [
+        "February",
+        5.2,
+        79,
+        10.7
+      ],
+      [
+        "March",
+        8.3,
+        118,
+        11.7
+      ],
+      [
+        "April",
+        13.3,
+        146,
+        12.9
+      ],
+      [
+        "May",
+        18.1,
+        164,
+        13.8
+      ],
+      [
+        "June",
+        22.1,
+        198,
+        14.4
+      ],
+      [
+        "July",
+        26.0,
+        225,
+        14.2
+      ],
+      [
+        "August",
+        27.0,
+        161,
+        13.3
+      ],
+      [
+        "September",
+        23.8,
+        215,
+        12.2
+      ],
+      [
+        "October",
+        18.1,
+        189,
+        11.1
+      ],
+      [
+        "November",
+        12.4,
+        90,
+        10.1
+      ],
+      [
+        "December",
+        6.7,
+        81,
+        9.6
+      ]
+    ]
+  },
+  "chapters": [
+    {
+      "title": "Nagoya Castle and Toyota Commemorative Museum of Industry and Technology",
+      "text": "At Nagoya Castle, give yourself about 1 hour and 10 minutes. Study the approach before going through the gate. Try to locate the point where someone entering would have to change direction or slow down. Then look back from inside to see what a defender could see.",
+      "more": [
+        "At Toyota Commemorative Museum of Industry and Technology, give yourself about 1 hour and 20 minutes. Choose one question to carry through the rooms. Where did the materials come from, who paid for the work and how did it end up here? Allow a few minutes at the end to revisit the object that changed your mind.",
+        "Allow for a gap of at least roughly 2.1 km between the mapped points for Nagoya Castle and Toyota Commemorative Museum of Industry and Technology. It is worth pricing a one-way ride and taking the slower route back if you still have daylight. The distance by street can be considerably longer."
+      ],
+      "photo": {
+        "author": "Bariston",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Nagoya_Castle_7.jpg",
+        "w": 960,
+        "h": 639,
+        "commonsCopy": true,
+        "file": "tf-nagoya-jp-2.jpg",
+        "caption": "Castle keep · Nagoya",
+        "alt": "Castle keep, Nagoya"
+      }
+    },
+    {
+      "title": "What to see at Atsuta Shrine and Osu Shopping District",
+      "text": "Give Atsuta Shrine a block of about 50 minutes. Give people making a private visit room to approach and leave. If access changes for a ceremony, use the exterior to study the relationship between the sacred precinct and the streets around it.",
+      "more": [
+        "Give Osu Shopping District a block of about 1 hour and 5 minutes. Choose one public street for the outward walk and a parallel one for the return. The contrast between a commercial frontage and its service lanes can be greater than the difference between two districts.",
+        "Use the visitor entrance at Atsuta Shrine and the access point for Osu Shopping District as your two map pins. The link between them is the first part of this plan to check locally."
+      ]
+    },
+    {
+      "title": "What to order in Nagoya",
+      "text": "In Nagoya, look for a miso cutlet. The deep red sauce is made with fermented soybean paste.",
+      "more": []
+    },
+    {
+      "title": "Choosing a month for Nagoya",
+      "text": "Packing for Nagoya in January and August calls for two different plans. The regional average changes from 4.2°C to 27.0°C, a swing of 22.8 degrees. Leave room for a much colder start or a hotter afternoon than those figures suggest.",
+      "more": [
+        "Near Nagoya, the regional climate model gives January about 73 mm of precipitation and July about 225 mm. Those amounts include the water equivalent of any snow. They do not measure the number of rainy days. Midway through December there are roughly 9.6 hours of daylight here. Around the middle of June you gain about 4.8 hours.",
+        "Keep Nagoya Castle for a clear interval and have Toyota Commemorative Museum of Industry and Technology in mind for a change of weather, subject to admission and any outdoor sections of the visit. For a walking holiday my first dates to compare would be May and October. That comparison favours averages near 20°C, lower precipitation and at least eleven hours of light. It leaves out festivals, room prices and school breaks.",
+        "For a longer stay in Nagoya, the driest calendar quarter in this comparison is January through March. It averages about 5.9°C with 270 mm of precipitation across those three months. In July through September the corresponding figures are 25.6°C and 601 mm. That is roughly 2.2 times as much precipitation, a reason to keep some dates flexible.",
+        "If your dates in Nagoya can move by a month, compare August with July for a visit to Nagoya Castle. The respective means of 27.0°C and 26.0°C look similar on a packing list. Yet the regional precipitation estimate climbs from 161 to 225 mm, a difference of 64 mm. I would check the August dates first for an outdoor itinerary, then confirm local opening dates."
+      ],
+      "calendar": true
+    },
+    {
+      "title": "Arrival planning for Nagoya · NGO",
+      "text": "One gateway to consider for Nagoya is Chubu Centrair International Airport (NGO). To put the scale in perspective, Nagoya Castle is about 37 km from the airport as the crow flies. Use that as a sense of scale. An actual transfer depends on the route, terminal and time of arrival.",
+      "more": [
+        "Compare Meitetsu arrivals at Nagoya and Kanayama for connections into town.",
+        "If you plan to visit Nagoya Castle on arrival in Nagoya, check whether your hotel can take your bags early. Allow time to go back for them before moving on. A sightseeing stop with full luggage can be difficult when a venue limits bag sizes."
+      ]
+    },
+    {
+      "title": "A short visit built around Nagoya Castle",
+      "text": "For a window of 3 hours, the suggested 70 minutes at Nagoya Castle leave 110 minutes for the round trip and any wait. Split that time between the outward and return journeys before considering another visit. Check the real route from Sakae. If the transfer alone consumes most of the balance, reserve a longer outing.",
+      "more": [
+        "For two days in Nagoya, try this time budget. Give Toyota Commemorative Museum of Industry and Technology its own morning and keep Atsuta Shrine optional later that day. On a six-hour sightseeing day you would have 3 hours and 50 minutes left for lunch, queues and all journeys. Pairing Nagoya Castle with Osu Shopping District on the other day leaves 3 hours and 45 minutes for the same extras. Test the longer journeys from Sakae before booking either pair. If one outing fills a day, drop the optional stop.",
+        "For a second outing, compare the time needed at Atsuta Shrine and Osu Shopping District. The two stops together account for about 1 hr 55 min before travel. Put the one with the least flexible access on the calendar first and keep the other as a separate option if the connection is awkward."
+      ]
+    }
+  ],
+  "sources": [
+    [
+      "Nagoya · Geography and history",
+      "https://en.wikipedia.org/wiki/Nagoya"
+    ],
+    [
+      "Nagoya · Wikivoyage travel notes",
+      "https://en.wikivoyage.org/wiki/Nagoya"
+    ],
+    [
+      "Nagoya Castle · Visitor information",
+      "https://www.nagoyajo.city.nagoya.jp/13_english/index.html"
+    ],
+    [
+      "Toyota Commemorative Museum of Industry and Technology · Background",
+      "https://en.wikipedia.org/wiki/Toyota_Commemorative_Museum_of_Industry_and_Technology"
+    ],
+    [
+      "Atsuta Shrine · Background",
+      "https://en.wikipedia.org/wiki/Atsuta_Shrine"
+    ],
+    [
+      "NASA POWER · Regional climate data",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=136.9&latitude=35.183&format=JSON"
+    ],
+    [
+      "Chubu Centrair International Airport (NGO) · Airport profile",
+      "https://ourairports.com/airports/RJGG/"
+    ]
+  ],
+  "editorialLinks": [
+    {
+      "section": "chapter-0",
+      "url": "https://www.nagoyajo.city.nagoya.jp/13_english/index.html",
+      "label": "Nagoya Castle · Visitor information"
+    },
+    {
+      "section": "chapter-0",
+      "url": "https://en.wikipedia.org/wiki/Toyota_Commemorative_Museum_of_Industry_and_Technology",
+      "label": "Toyota Commemorative Museum of Industry and Technology · Background"
+    },
+    {
+      "section": "chapter-1",
+      "url": "https://en.wikipedia.org/wiki/Atsuta_Shrine",
+      "label": "Atsuta Shrine · Background"
+    },
+    {
+      "section": "chapter-3",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=136.9&latitude=35.183&format=JSON",
+      "label": "Check the climate data"
+    },
+    {
+      "section": "chapter-4",
+      "url": "https://ourairports.com/airports/RJGG/",
+      "label": "Chubu Centrair International Airport (NGO)"
+    },
+    {
+      "section": "stay",
+      "label": "Gifu · A castle and the cormorant boats",
+      "url": "/hotels/asia/jp/Gifu.html"
+    }
+  ],
+  "revised": "2026-12-21"
+}

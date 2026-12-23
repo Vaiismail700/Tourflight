@@ -1,0 +1,21 @@
+{
+  "base": "Tourflight_Checkpoint_38.zip",
+  "total_city_guides": 260,
+  "new_city_guides": 3,
+  "new_features": 7,
+  "city_guides_completed_since_checkpoint_07": 80,
+  "city_guides_remaining": 920,
+  "verified_routes": [
+    "/hotels/europe/ba/Blagaj.html",
+    "/hotels/europe/ba/Konjic.html",
+    "/hotels/europe/ba/Travnik.html",
+    "/hotels/history/blagaj-buna-source/",
+    "/hotels/history/blagaj-tekke-turbe-guest-house/",
+    "/hotels/history/konjic-bridge-after-1945/",
+    "/hotels/history/konjic-neretva-bridge-walk/",
+    "/hotels/history/konjic-old-bridge-1682-1683/",
+    "/hotels/history/travnik-andric-birthplace/",
+    "/hotels/history/travnik-fortress-uncertain-founder/"
+  ],
+  "legacy_rights_review": "Pending"
+}
