@@ -2,7 +2,7 @@
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
 const sponsors=require('./sponsors');
 const secret=process.env.TOURFLIGHT_REVIEW_KEY||'';
-const dir=process.env.TOURFLIGHT_EDITS_DIR;
+let dir=(process.env.TOURFLIGHT_EDITS_DIR||'').trim();
 const hash=s=>crypto.createHash('sha256').update(s).digest('hex');
 const sign=(...parts)=>crypto.createHmac('sha256',secret).update(JSON.stringify(parts)).digest('hex');
 const eq=(a,b)=>crypto.timingSafeEqual(Buffer.from(hash(a)),Buffer.from(hash(b)));
@@ -13,24 +13,62 @@ function decode(s){
   return ({amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:' ',rsquo:'’',lsquo:'‘',ndash:'–',mdash:'—'})[k]||m;
  });
 }
-let db;
+let db,opening,stage='KEY';
 function setup(){
- if(secret.length<24||!dir||!path.isAbsolute(dir))return;
+ if(secret.length<24)throw Error();
+ stage='SQLITE_MODULE';
+ const {DatabaseSync}=require('node:sqlite');
+ if(typeof DatabaseSync!=='function')throw Error();
+ stage='DIRECTORY';
  const pub=fs.realpathSync(path.join(__dirname,'public'));
+ let expected;
+ if(dir==='HOSTINGER_AUTO'){
+  stage='HOSTINGER_LAYOUT';
+  const app=fs.realpathSync(__dirname);
+  const match=app.match(/^(.*\/domains\/tourflight\.fly)\/nodejs(?:\/|$)/);
+  if(!match)throw Error();
+  expected=path.join(match[1],'tourflight-private');
+  dir=expected;
+ }
+ if(!dir||!path.isAbsolute(dir))throw Error();
+ const unsafe=p=>p===pub||p.startsWith(pub+path.sep)||p.split(path.sep).includes('public_html');
+ stage='PRIVATE_PATH';
+ if(unsafe(path.resolve(dir)))throw Error();
+ stage='CREATE_DIR';
  fs.mkdirSync(dir,{recursive:true,mode:0o700});
  const root=fs.realpathSync(dir);
- if(root===pub||root.startsWith(pub+path.sep))throw Error('Private directory required');
- const {DatabaseSync}=require('node:sqlite');
- const store=new DatabaseSync(path.join(root,'reviews.sqlite'));
- store.exec(`PRAGMA busy_timeout=4000; PRAGMA journal_mode=WAL;
+ stage='PRIVATE_PATH';
+ if(unsafe(root)||(expected&&root!==expected))throw Error();
+ const file=path.join(root,'reviews.sqlite');
+ if(fs.existsSync(file)&&fs.lstatSync(file).isSymbolicLink())throw Error();
+ stage='OPEN_DB';
+ const store=opening=new DatabaseSync(file);
+ stage='JOURNAL';
+ store.exec('PRAGMA busy_timeout=4000');
+ let mode=store.prepare('PRAGMA journal_mode').get().journal_mode;
+ if(mode!=='wal'){
+  try{store.exec('PRAGMA journal_mode=WAL')}catch(err){
+   if(![1,10,14].includes(err.errcode))throw err;
+   store.exec('PRAGMA journal_mode=DELETE');
+  }
+ }
+ stage='SCHEMA';
+ store.exec(`
  CREATE TABLE IF NOT EXISTS edits(id INTEGER PRIMARY KEY,page TEXT,block TEXT,base INTEGER,original TEXT,proposed TEXT,note TEXT,status TEXT,created INTEGER,decided INTEGER);
  CREATE INDEX IF NOT EXISTS queue ON edits(status,id);
  CREATE INDEX IF NOT EXISTS lookup ON edits(page,block,status);
  CREATE TABLE IF NOT EXISTS live(page TEXT,block TEXT,id INTEGER,PRIMARY KEY(page,block));`);
+ stage="SPONSORS";
  sponsors.init(store);
  db=store;
 }
-try{setup()}catch{console.error('Tourflight moderation disabled. Check Node SQLite support and private storage.');}
+try{
+ setup();
+ console.log('TF_REVIEW READY',process.version);
+}catch(err){
+ try{opening?.close()}catch{}
+ console.error('TF_REVIEW DISABLED stage='+stage+' code='+(err.code||'CHECK_CONFIG')+' sqlite='+(err.errcode??'-')+' node='+process.version);
+}
 const read=(sql,...args)=>db.prepare(sql).get(...args);
 const run=(sql,...args)=>db.prepare(sql).run(...args);
 const fail=(status,message)=>{throw Object.assign(new Error(message),{status})};
