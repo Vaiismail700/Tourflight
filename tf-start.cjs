@@ -283,8 +283,8 @@ function prepare(){
   app=once(app,"require('./hotel-guides')","require('./.tf-live-guides.cjs')");
   app=once(app,"require('./article-metrics')","require('./tf-start.cjs').metrics");
   app=once(app,"  setCors(req, res);","  if(require('./tf-start.cjs').serve(req,res,u)) return;\n  setCors(req, res);");
-  app=once(app,'res.end(body);',"res.end(require('./tf-start.cjs').staticBody(body,f));");
-  guides=once(guides,'res.end(body);',"res.end(type==='text/html' ? require('./tf-start.cjs').html(body) : body);");
+  app=once(app,",body);\n}\nhttp.createServer",",require('./tf-start.cjs').staticBody(body,f));\n}\nhttp.createServer");
+  guides=once(guides,'if (res.sendPublic)',"if(type==='text/html') body=require('./tf-start.cjs').html(body);\n    if (res.sendPublic)");
   write('.tf-live-guides.cjs',guides);
   write('.tf-live-server.cjs',app);
 }

@@ -1,25 +1,9 @@
 (function () {
   'use strict';
 
-  const folder = new URL('./', document.currentScript.src);
-  const slotNames = ['top-1', 'top-2', 'left-1', 'left-2', 'right-1', 'right-2'];
+  let delay=2000;
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const apiBase = (window.TF_CONFIG?.API_BASE_URL || '').replace(/\/+$/, '');
-
-  function parseLinks(text) {
-    const links = new Map();
-    for (const line of text.split(/\r?\n/)) {
-      const match = line.match(/^\s*(top-[12]|left-[12]|right-[12])\s*=\s*(.*?)\s*$/);
-      if (!match) continue;
-      try {
-        const url = new URL(match[2]);
-        if (url.protocol === 'https:' && !url.username && !url.password) {
-          links.set(match[1], url.href);
-        }
-      } catch {}
-    }
-    return links;
-  }
 
   function mount(element, ads) {
     if (!element || !ads.length) return;
@@ -65,8 +49,9 @@
       current = index;
       const ad = ads[index];
       link.href = ad.url;
-      link.setAttribute('aria-label', 'Open sponsor website (' + ad.slot + ')');
-      image.src = new URL(ad.slot + '.jpg', folder).href;
+      link.setAttribute('aria-label', ad.name);
+      image.alt = ad.name;
+      image.src = ad.image;
       buttons.forEach((button, position) => {
         if (button) button.setAttribute('aria-pressed', String(position === index));
       });
@@ -75,7 +60,7 @@
     function updateRotation() {
       clearInterval(timer);
       if (controls && !reduceMotion && !hovering && !element.contains(document.activeElement)) {
-        timer = setInterval(() => show((current + 1) % ads.length), 2000);
+        timer = setInterval(() => show((current + 1) % ads.length), delay);
       }
     }
 
@@ -85,20 +70,19 @@
     element.addEventListener('focusout', () => setTimeout(updateRotation, 0));
     link.addEventListener('click', () => {
       if (!window.tfConsent?.get().ads) return;
-      navigator.sendBeacon?.(apiBase + '/adclick?id=' + encodeURIComponent(ads[current].slot));
+      navigator.sendBeacon?.(apiBase + '/adclick?id=' + encodeURIComponent(ads[current].id));
     });
     show(0);
     updateRotation();
   }
 
-  fetch(new URL('links.txt', folder), {cache: 'no-cache'})
-    .then(response => response.ok ? response.text() : '')
-    .then(text => {
-      const links = parseLinks(text);
-      const ads = slotNames.filter(slot => links.has(slot)).map(slot => ({slot, url: links.get(slot)}));
-      mount(document.getElementById('ad'), ads.filter(ad => ad.slot.startsWith('top-')));
-      for (const side of ['left', 'right']) {
-        mount(document.getElementById('ad-' + side + '-1'), ads.filter(ad => ad.slot.startsWith(side + '-')));
+  fetch('/api/sponsor-banners',{cache:'no-store'})
+    .then(r=>{if(!r.ok)throw Error();return r.json()})
+    .then(({ads,seconds})=>{
+      delay=seconds*1000;
+      for(const group of ['top','left','right']){
+        const target=document.getElementById(group==='top'?'ad':'ad-'+group+'-1');
+        mount(target,ads.filter(a=>a.group===group));
       }
-    }).catch(() => {});
+    }).catch(()=>{});
 })();

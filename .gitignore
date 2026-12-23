@@ -1,0 +1,12 @@
+.idea/
+node_modules/
+.env
+.env.*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.db
+*.db-*
+.tf-live-*.cjs
+article-metrics-data/
+.DS_Store

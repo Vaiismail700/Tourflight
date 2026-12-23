@@ -213,3 +213,13 @@ html[lang="bn"] .article-contents, html[lang="ar"] .article-contents { font-fami
 .tf-pages [aria-current]{background:var(--teal);color:white}
 .tf-neighbours{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;margin-block:20px}
 .tf-neighbours a{display:inline-block;padding:8px 0}.tf-neighbours a:first-child{font-weight:700}
+
+.tf-stay-picker button{background:transparent;color:inherit;font:inherit;text-align:start;padding:.45rem .15rem;min-height:44px;max-width:100%;overflow-wrap:anywhere;cursor:pointer;border:0;text-decoration:underline;text-underline-offset:.2em}
+.tf-stay-picker button:focus-visible{outline:3px solid currentColor;outline-offset:2px}
+.tf-stay-picker button:hover{text-decoration-thickness:2px}
+
+.tf-trip-note{border-inline-start:4px solid var(--teal);padding:1rem clamp(.85rem,3vw,1.6rem);background:var(--white);margin-block:1.5rem;overflow-wrap:anywhere}
+.tf-trip-note h2{margin-top:0}
+.tf-trip-note p{max-width:72ch}
+.tf-trip-note a{text-underline-offset:.18em}
+@media(max-width:600px){.directory-list{columns:1;padding-inline:.75rem}.tf-stay-picker button{width:100%}.hero h1,.content h2,.content h3{overflow-wrap:anywhere}}

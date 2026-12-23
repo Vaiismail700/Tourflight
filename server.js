@@ -1,5 +1,6 @@
 // Tourflight server: no dependencies, Node 18+
 const hotelGuides = require('./hotel-guides');
+const visitorEdits = require('./visitor-edits');
 const flightOffers = require('./flight-offers');
 const articleMetrics = require('./article-metrics');
 const http = require('http');
@@ -110,6 +111,7 @@ const MIME = {
   '.html': 'text/html; charset=utf-8',
   '.xml': 'application/xml; charset=utf-8',
   '.txt': 'text/plain; charset=utf-8',
+  '.webp':'image/webp', '.avif':'image/avif', '.woff2':'font/woff2',
   '.png': 'image/png',
   '.jpg': 'image/jpeg',
   '.jpeg': 'image/jpeg',
@@ -499,7 +501,41 @@ function bookingRedirect(req, res, url) {
   return res.end();
 }
 
+
+// Only public documents and assets use this path. Booking, API and metrics responses stay separate.
+function deliverPublic(req,res,status,type,body) {
+  if (status!==200 || !['GET','HEAD'].includes(req.method)) {
+    res.writeHead(status,{'Content-Type':type}); return res.end(body);
+  }
+  const bytes=Buffer.isBuffer(body)?body:Buffer.from(body);
+  const compress=bytes.length>=1200 && /^(text\/|application\/(xml|json)|image\/svg)/i.test(type);
+  if(compress)res.setHeader('Vary',[res.getHeader('Vary'),'Accept-Encoding'].filter(Boolean).join(', '));
+  const gzip=compress && (req.headers['accept-encoding']||'').split(',').some(token=>{
+    const [name,...params]=token.trim().toLowerCase().split(/\s*;\s*/);
+    const q=params.find(v=>v.startsWith('q='));
+    return name==='gzip' && (!q || Number(q.slice(2))>0);
+  });
+  const tag='W/"'+require('crypto').createHash('sha256').update(bytes).digest('base64url')+'"';
+  res.setHeader('ETag',tag);
+  if(!res.hasHeader('Cache-Control'))res.setHeader('Cache-Control',
+    /^(image|font)\//.test(type)?'public, max-age=86400':
+    /^text\/(javascript|css)/.test(type)?'public, max-age=900':'no-cache');
+  if ((req.headers['if-none-match']||'').split(/\s*,\s*/).some(t=>t===tag||t==='*')) {
+    res.writeHead(304);return res.end();
+  }
+  res.setHeader('Content-Type',type);
+  if(gzip)res.setHeader('Content-Encoding','gzip');
+  if(req.method==='HEAD')return res.end();
+  if(!gzip)return res.end(bytes);
+  require('zlib').gzip(bytes,{level:4},(err,data)=>{
+    if(res.destroyed)return;
+    if(err)res.removeHeader('Content-Encoding');
+    res.end(err?bytes:data);
+  });
+}
 async function handleRequest(req, res) {
+
+
   res.setHeader('X-Content-Type-Options', 'nosniff');
   res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
 
@@ -512,6 +548,17 @@ async function handleRequest(req, res) {
     return res.end('Bad request');
   }
 
+  if (['/api/sponsor-banners','/affiliate-links.js','/api/sponsor-image'].includes(u.pathname))
+    return visitorEdits.serveAds(req,res,u);
+  if (['/review-edits','/api/suggest-edit','/api/review-edits'].includes(u.pathname))
+    return visitorEdits.handle(req,res,u);
+  res.sendPublic=(status,type,data)=>{
+    if(status===200 && type.startsWith('text/html')){
+      data=visitorEdits.render(req,res,u,data);
+      if(data===null)return;
+    }
+    return deliverPublic(req,res,status,type,data);
+  };
   if (u.pathname === '/mcp' || u.pathname === '/.well-known/mcp/server-card.json')
     return guideMcp(req,res,u.pathname);
   setCors(req, res);
@@ -751,8 +798,7 @@ async function handleRequest(req, res) {
     throw e;
   }
   const body = flightArticle.test(u.pathname) ? hotelGuides.flightExtras(d.toString('utf8'),u.pathname) : d;
-  res.writeHead(200, {'Content-Type': MIME[path.extname(f)] || 'application/octet-stream'});
-  res.end(body);
+  res.sendPublic(200,MIME[path.extname(f)] || 'application/octet-stream',body);
 }
 http.createServer((req,res) => {
   handleRequest(req,res).catch(error => {

@@ -384,7 +384,562 @@ function pagination(url, number, total, ordered) {
     '<details class="tf-pages"><summary>'+(ordered?'Find a destination by name':'Go to a page')+'</summary><div>'+ranges.join('')+'</div></details></nav>';
 }
 
+const tripNotes=new Map(Object.entries({
+  "/hotels/europe/de/Neu-Ulm.html": [
+    "Hotels in Neu-Ulm or Ulm? Compare Both Riverbanks",
+    "Which side of the Danube suits your stay?",
+    "For mornings around Petrusplatz or Glacis Park, start with Neu-Ulm. If your first stop is Ulm Minster, compare the walking route from the hotel entrance to the nearest crossing. A river view tells you little about the length of that walk. For a late arrival by car, check the garage entrance and parking charge separately from the room rate.",
+    "/hotels/europe/de/Ulm.html",
+    "Compare the Ulm side and the Fishermen’s Quarter"
+  ],
+  "/hotels/europe/gb/Llandudno.html": [
+    "Llandudno Hotels: North Shore or West Shore?",
+    "Which shore should you choose?",
+    "For the pier and a promenade walk after dinner, check North Shore addresses first. West Shore suits a quieter stay with mountain views. If you plan an evening on the other shore, map the walk back from the pier to your hotel before paying extra for a sea view.",
+    "https://www.visitconwy.org.uk/listing/llandudno-west-shore-beach/29702101/",
+    "Visit Conwy’s West Shore guide"
+  ],
+  "/hotels/europe/gb/Telford.html": [
+    "Hotels in Telford: Town Park, Southwater and Ironbridge",
+    "A town-centre stay or a base for Ironbridge?",
+    "Telford Town Park sits close to the shops and Southwater. A stay here works well if your group wants the option to split up for shopping and a walk before meeting for dinner. If the gorge is your main destination, check the journey to the exact museum you plan to visit. The Silkin Way links the park with Ironbridge for walkers and cyclists.",
+    "https://www.visittelford.co.uk/listing/telford-town-park/142538101/",
+    "Visit Telford’s Town Park guide"
+  ],
+  "/hotels/europe/it/Ostuni.html": [
+    "Ostuni Hotels: Old Town, Station or Adriatic Coast?",
+    "How much of the hill will you walk with luggage?",
+    "An old-town address puts evening walks near the cathedral within easy reach. On arrival by rail, check the transfer from the station and ask where a car can drop you off. If the beach is your main reason for visiting, compare the return journey from the coast with the trip into town for dinner.",
+    "#places-to-stay",
+    "Browse the Ostuni directory"
+  ],
+  "/hotels/oceania/au/Cape%20Schanck%2C%20Victoria.html": [
+    "Cape Schanck Hotels, Lighthouse and Bushrangers Bay",
+    "How much time do you have on the coast?",
+    "For a short stop, start with the lighthouse precinct and boardwalk. If Bushrangers Bay is the main reason for your visit, choose your trail access point before comparing accommodation. Check the return route as well as the outward distance, particularly if someone in your group is dropping you off.",
+    "https://www.visitvictoria.com/regions/Mornington-Peninsula/See-and-do/Outdoor-and-adventure/Walking-and-hiking/VV-Bushrangers-Bay-Trail",
+    "Visit Victoria’s Bushrangers Bay trail guide"
+  ],
+  "/hotels/europe/fr/Arc%202000.html": [
+    "Arc 2000 Hotels and Apartments | Les Arcs",
+    "Can you reach the apartment after your train arrives?",
+    "Les Arcs connects its villages by shuttle. Check the timetable for your arrival date and the last service to Arc 2000. For a rental, confirm whether key collection takes place in the same building. Carrying skis and bags between two addresses can change which stop is most convenient.",
+    "https://www.lesarcs.com/en/practical-guide-les-arcs/getting-around-and-parking",
+    "Les Arcs shuttle and funicular information"
+  ],
+  "/hotels/oceania/au/Palm%20Cove%2C%20Queensland.html": [
+    "Palm Cove Hotels and Apartments Near the Esplanade",
+    "Choose a base for beach days or Cairns excursions",
+    "Palm Cove centres on its beachfront esplanade. For a stay without a car, compare the walk to restaurants with the distance to your tour pickup point. Ask whether the operator collects guests in Palm Cove or expects you to meet in Cairns. An early transfer can change the value of a lower room rate.",
+    "https://tropicalnorthqueensland.org.au/where-to-go/palm-cove/",
+    "Tropical North Queensland’s Palm Cove guide"
+  ],
+  "/hotels/middle-east/ae/Jebel%20Ali.html": [
+    "Jebel Ali Hotels and Beach Resorts in Dubai",
+    "Is your priority the coast or a work address?",
+    "For a beach stay, check which resort facilities your room rate includes and whether the room is in the main building or a villa. For a business trip, map the drive to the entrance named on your appointment. A property described as being in southern Dubai may still leave you with a long commute.",
+    "https://www.visitdubai.com/en/explore-dubai/dubai-neighbourhoods/jebel-ali-and-dubai-south",
+    "Visit Dubai’s Jebel Ali neighbourhood guide"
+  ],
+  "/hotels/oceania/au/Barossa%20Valley%2C%20South%20Australia.html": [
+    "Barossa Valley Accommodation: Compare Towns and Stays",
+    "Start with the address of your evening plans",
+    "Compare the actual town and street of each property with the restaurant or event you have booked. For example, a listing in Angaston may be convenient for that town but require a separate ride to dinner elsewhere in the valley. Arrange the return journey before committing to a non-refundable rate.",
+    "https://www.barossa.com/visit/accommodation/angaston-vineyards-motel/",
+    "An example of an Angaston listing from Barossa tourism"
+  ],
+  "/hotels/north-america/ca/London%2C%20Ontario.html": [
+    "London, Ontario Hotels: Downtown, Western or the Airport?",
+    "Will the hotel dining hours fit your trip?",
+    "If you have an early campus appointment, check when breakfast starts and whether it is included. For a late arrival downtown, compare the kitchen closing time with your expected check-in. A hotel with a restaurant may still leave you looking for another option after a delayed flight.",
+    "#places-to-stay",
+    "Browse places to stay in London, Ontario"
+  ]
+}));
+const inboundRoutes=new Map(Object.entries({
+  "/hotels/asia/bd/Dhaka.html": [
+    [
+      "/flights/abu-dhabi-to-dhaka-flights.html",
+      "Abu Dhabi to Dhaka flights"
+    ],
+    [
+      "/flights/dubai-to-dhaka-flights.html",
+      "Dubai to Dhaka flights"
+    ],
+    [
+      "/flights/sharjah-to-dhaka-flights.html",
+      "Sharjah to Dhaka flights"
+    ]
+  ],
+  "/hotels/middle-east/ae/Dubai.html": [
+    [
+      "/flights/addis-ababa-to-dubai-flights.html",
+      "Addis Ababa to Dubai flights"
+    ],
+    [
+      "/flights/amman-to-dubai-flights.html",
+      "Amman to Dubai flights"
+    ],
+    [
+      "/flights/amsterdam-to-dubai-flights.html",
+      "Amsterdam to Dubai flights"
+    ],
+    [
+      "/flights/bahrain-to-dubai-flights.html",
+      "Bahrain to Dubai flights"
+    ],
+    [
+      "/flights/cairo-to-dubai-flights.html",
+      "Cairo to Dubai flights"
+    ],
+    [
+      "/flights/casablanca-to-dubai-flights.html",
+      "Casablanca to Dubai flights"
+    ],
+    [
+      "/flights/colombo-to-dubai-flights.html",
+      "Colombo to Dubai flights"
+    ],
+    [
+      "/flights/delhi-to-dubai-flights.html",
+      "Delhi to Dubai flights"
+    ],
+    [
+      "/flights/doha-to-dubai-flights.html",
+      "Doha to Dubai flights"
+    ],
+    [
+      "/flights/frankfurt-to-dubai-flights.html",
+      "Frankfurt to Dubai flights"
+    ],
+    [
+      "/flights/islamabad-to-dubai-flights.html",
+      "Islamabad to Dubai flights"
+    ],
+    [
+      "/flights/jakarta-to-dubai-flights.html",
+      "Jakarta to Dubai flights"
+    ],
+    [
+      "/flights/jeddah-to-dubai-flights.html",
+      "Jeddah to Dubai flights"
+    ],
+    [
+      "/flights/johannesburg-to-dubai-flights.html",
+      "Johannesburg to Dubai flights"
+    ],
+    [
+      "/flights/karachi-to-dubai-flights.html",
+      "Karachi to Dubai flights"
+    ],
+    [
+      "/flights/kathmandu-to-dubai-flights.html",
+      "Kathmandu to Dubai flights"
+    ],
+    [
+      "/flights/kochi-to-dubai-flights.html",
+      "Kochi to Dubai flights"
+    ],
+    [
+      "/flights/kolkata-to-dubai-flights.html",
+      "Kolkata to Dubai flights"
+    ],
+    [
+      "/flights/kuala-lumpur-to-dubai-flights.html",
+      "Kuala Lumpur to Dubai flights"
+    ],
+    [
+      "/flights/kuwait-city-to-dubai-flights.html",
+      "Kuwait City to Dubai flights"
+    ],
+    [
+      "/flights/lagos-to-dubai-flights.html",
+      "Lagos to Dubai flights"
+    ],
+    [
+      "/flights/lahore-to-dubai-flights.html",
+      "Lahore to Dubai flights"
+    ],
+    [
+      "/flights/london-to-dubai-flights.html",
+      "London to Dubai flights"
+    ],
+    [
+      "/flights/madrid-to-dubai-flights.html",
+      "Madrid to Dubai flights"
+    ],
+    [
+      "/flights/manila-to-dubai-flights.html",
+      "Manila to Dubai flights"
+    ],
+    [
+      "/flights/melbourne-to-dubai-flights.html",
+      "Melbourne to Dubai flights"
+    ],
+    [
+      "/flights/mumbai-to-dubai-flights.html",
+      "Mumbai to Dubai flights"
+    ],
+    [
+      "/flights/muscat-to-dubai-flights.html",
+      "Muscat to Dubai flights"
+    ],
+    [
+      "/flights/nairobi-to-dubai-flights.html",
+      "Nairobi to Dubai flights"
+    ],
+    [
+      "/flights/new-york-to-dubai-flights.html",
+      "New York to Dubai flights"
+    ],
+    [
+      "/flights/paris-to-dubai-flights.html",
+      "Paris to Dubai flights"
+    ],
+    [
+      "/flights/riyadh-to-dubai-flights.html",
+      "Riyadh to Dubai flights"
+    ],
+    [
+      "/flights/rome-to-dubai-flights.html",
+      "Rome to Dubai flights"
+    ],
+    [
+      "/flights/sao-paulo-to-dubai-flights.html",
+      "São Paulo to Dubai flights"
+    ],
+    [
+      "/flights/singapore-to-dubai-flights.html",
+      "Singapore to Dubai flights"
+    ],
+    [
+      "/flights/sydney-to-dubai-flights.html",
+      "Sydney to Dubai flights"
+    ],
+    [
+      "/flights/toronto-to-dubai-flights.html",
+      "Toronto to Dubai flights"
+    ]
+  ],
+  "/hotels/europe/fr/Paris.html": [
+    [
+      "/flights/cairo-to-paris-flights.html",
+      "Cairo to Paris flights"
+    ],
+    [
+      "/flights/dubai-to-paris-flights.html",
+      "Dubai to Paris flights"
+    ]
+  ],
+  "/hotels/europe/gb/London.html": [
+    [
+      "/flights/delhi-to-london-flights.html",
+      "Delhi to London flights"
+    ],
+    [
+      "/flights/dubai-to-london-flights.html",
+      "Dubai to London flights"
+    ],
+    [
+      "/flights/johannesburg-to-london-flights.html",
+      "Johannesburg to London flights"
+    ],
+    [
+      "/flights/new-york-to-london-flights.html",
+      "New York to London flights"
+    ]
+  ],
+  "/hotels/north-america/ca/Toronto%2C%20Ontario.html": [
+    [
+      "/flights/delhi-to-toronto-flights.html",
+      "Delhi to Toronto flights"
+    ],
+    [
+      "/flights/dubai-to-toronto-flights.html",
+      "Dubai to Toronto flights"
+    ]
+  ],
+  "/hotels/middle-east/sa/Madinah.html": [
+    [
+      "/flights/dhaka-to-madinah-flights.html",
+      "Dhaka to Madinah flights"
+    ]
+  ],
+  "/hotels/middle-east/sa/Jeddah.html": [
+    [
+      "/flights/doha-to-jeddah-flights.html",
+      "Doha to Jeddah flights"
+    ],
+    [
+      "/flights/dubai-to-jeddah-flights.html",
+      "Dubai to Jeddah flights"
+    ]
+  ],
+  "/hotels/africa/ke/Nairobi.html": [
+    [
+      "/flights/doha-to-nairobi-flights.html",
+      "Doha to Nairobi flights"
+    ],
+    [
+      "/flights/dubai-to-nairobi-flights.html",
+      "Dubai to Nairobi flights"
+    ]
+  ],
+  "/hotels/africa/et/Addis%20Ababa.html": [
+    [
+      "/flights/dubai-to-addis-ababa-flights.html",
+      "Dubai to Addis Ababa flights"
+    ]
+  ],
+  "/hotels/middle-east/jo/Amman.html": [
+    [
+      "/flights/dubai-to-amman-flights.html",
+      "Dubai to Amman flights"
+    ]
+  ],
+  "/hotels/europe/nl/Amsterdam.html": [
+    [
+      "/flights/dubai-to-amsterdam-flights.html",
+      "Dubai to Amsterdam flights"
+    ]
+  ],
+  "/hotels/middle-east/bh/Bahrain.html": [
+    [
+      "/flights/dubai-to-bahrain-flights.html",
+      "Dubai to Bahrain flights"
+    ]
+  ],
+  "/hotels/asia/th/Bangkok.html": [
+    [
+      "/flights/dubai-to-bangkok-flights.html",
+      "Dubai to Bangkok flights"
+    ]
+  ],
+  "/hotels/africa/eg/Cairo.html": [
+    [
+      "/flights/dubai-to-cairo-flights.html",
+      "Dubai to Cairo flights"
+    ],
+    [
+      "/flights/paris-to-cairo-flights.html",
+      "Paris to Cairo flights"
+    ]
+  ],
+  "/hotels/africa/ma/Casablanca.html": [
+    [
+      "/flights/dubai-to-casablanca-flights.html",
+      "Dubai to Casablanca flights"
+    ]
+  ],
+  "/hotels/asia/bd/Chattogram.html": [
+    [
+      "/flights/dubai-to-chattogram-flights.html",
+      "Dubai to Chattogram flights"
+    ]
+  ],
+  "/hotels/asia/lk/Colombo.html": [
+    [
+      "/flights/dubai-to-colombo-flights.html",
+      "Dubai to Colombo flights"
+    ]
+  ],
+  "/hotels/asia/in/Delhi.html": [
+    [
+      "/flights/dubai-to-delhi-flights.html",
+      "Dubai to Delhi flights"
+    ],
+    [
+      "/flights/london-to-delhi-flights.html",
+      "London to Delhi flights"
+    ],
+    [
+      "/flights/toronto-to-delhi-flights.html",
+      "Toronto to Delhi flights"
+    ]
+  ],
+  "/hotels/middle-east/qa/Doha.html": [
+    [
+      "/flights/dubai-to-doha-flights.html",
+      "Dubai to Doha flights"
+    ],
+    [
+      "/flights/jeddah-to-doha-flights.html",
+      "Jeddah to Doha flights"
+    ],
+    [
+      "/flights/nairobi-to-doha-flights.html",
+      "Nairobi to Doha flights"
+    ]
+  ],
+  "/hotels/europe/de/Frankfurt.html": [
+    [
+      "/flights/dubai-to-frankfurt-flights.html",
+      "Dubai to Frankfurt flights"
+    ]
+  ],
+  "/hotels/asia/pk/Islamabad.html": [
+    [
+      "/flights/dubai-to-islamabad-flights.html",
+      "Dubai to Islamabad flights"
+    ]
+  ],
+  "/hotels/middle-east/tr/Istanbul.html": [
+    [
+      "/flights/dubai-to-istanbul-flights.html",
+      "Dubai to Istanbul flights"
+    ]
+  ],
+  "/hotels/asia/id/Jakarta.html": [
+    [
+      "/flights/dubai-to-jakarta-flights.html",
+      "Dubai to Jakarta flights"
+    ]
+  ],
+  "/hotels/africa/za/Johannesburg.html": [
+    [
+      "/flights/dubai-to-johannesburg-flights.html",
+      "Dubai to Johannesburg flights"
+    ],
+    [
+      "/flights/london-to-johannesburg-flights.html",
+      "London to Johannesburg flights"
+    ]
+  ],
+  "/hotels/asia/pk/Karachi.html": [
+    [
+      "/flights/dubai-to-karachi-flights.html",
+      "Dubai to Karachi flights"
+    ]
+  ],
+  "/hotels/asia/np/Kathmandu.html": [
+    [
+      "/flights/dubai-to-kathmandu-flights.html",
+      "Dubai to Kathmandu flights"
+    ]
+  ],
+  "/hotels/asia/in/Kochi.html": [
+    [
+      "/flights/dubai-to-kochi-flights.html",
+      "Dubai to Kochi flights"
+    ]
+  ],
+  "/hotels/asia/in/Kolkata.html": [
+    [
+      "/flights/dubai-to-kolkata-flights.html",
+      "Dubai to Kolkata flights"
+    ]
+  ],
+  "/hotels/asia/my/Kuala%20Lumpur.html": [
+    [
+      "/flights/dubai-to-kuala-lumpur-flights.html",
+      "Dubai to Kuala Lumpur flights"
+    ]
+  ],
+  "/hotels/middle-east/kw/Kuwait%20City.html": [
+    [
+      "/flights/dubai-to-kuwait-city-flights.html",
+      "Dubai to Kuwait City flights"
+    ]
+  ],
+  "/hotels/africa/ng/Lagos.html": [
+    [
+      "/flights/dubai-to-lagos-flights.html",
+      "Dubai to Lagos flights"
+    ]
+  ],
+  "/hotels/asia/pk/Lahore.html": [
+    [
+      "/flights/dubai-to-lahore-flights.html",
+      "Dubai to Lahore flights"
+    ]
+  ],
+  "/hotels/europe/es/Madrid.html": [
+    [
+      "/flights/dubai-to-madrid-flights.html",
+      "Dubai to Madrid flights"
+    ]
+  ],
+  "/hotels/asia/ph/Manila.html": [
+    [
+      "/flights/dubai-to-manila-flights.html",
+      "Dubai to Manila flights"
+    ]
+  ],
+  "/hotels/oceania/au/Melbourne%2C%20Victoria.html": [
+    [
+      "/flights/dubai-to-melbourne-flights.html",
+      "Dubai to Melbourne flights"
+    ]
+  ],
+  "/hotels/asia/in/Mumbai.html": [
+    [
+      "/flights/dubai-to-mumbai-flights.html",
+      "Dubai to Mumbai flights"
+    ]
+  ],
+  "/hotels/middle-east/om/Muscat.html": [
+    [
+      "/flights/dubai-to-muscat-flights.html",
+      "Dubai to Muscat flights"
+    ]
+  ],
+  "/hotels/north-america/us/New%20York%20City.html": [
+    [
+      "/flights/dubai-to-new-york-flights.html",
+      "Dubai to New York flights"
+    ],
+    [
+      "/flights/london-to-new-york-flights.html",
+      "London to New York flights"
+    ]
+  ],
+  "/hotels/middle-east/sa/Riyadh.html": [
+    [
+      "/flights/dubai-to-riyadh-flights.html",
+      "Dubai to Riyadh flights"
+    ]
+  ],
+  "/hotels/europe/it/Rome.html": [
+    [
+      "/flights/dubai-to-rome-flights.html",
+      "Dubai to Rome flights"
+    ]
+  ],
+  "/hotels/south-america/br/S%C3%A3o%20Paulo.html": [
+    [
+      "/flights/dubai-to-sao-paulo-flights.html",
+      "Dubai to São Paulo flights"
+    ]
+  ],
+  "/hotels/asia/sg/Singapore.html": [
+    [
+      "/flights/dubai-to-singapore-flights.html",
+      "Dubai to Singapore flights"
+    ],
+    [
+      "/flights/sydney-to-singapore-flights.html",
+      "Sydney to Singapore flights"
+    ]
+  ],
+  "/hotels/oceania/au/Sydney%2C%20New%20South%20Wales.html": [
+    [
+      "/flights/dubai-to-sydney-flights.html",
+      "Dubai to Sydney flights"
+    ],
+    [
+      "/flights/singapore-to-sydney-flights.html",
+      "Singapore to Sydney flights"
+    ]
+  ],
+  "/hotels/asia/bd/Sylhet.html": [
+    [
+      "/flights/dubai-to-sylhet-flights.html",
+      "Dubai to Sylhet flights"
+    ]
+  ]
+}));
 const topicTitles=new Map(Object.entries({
+"/hotels/middle-east/ae/Dubai.html": "Hotels in Dubai and a Guide to Dubai Creek | Tourflight", "/hotels/lang/bn/savoy-strand/": "লন্ডনের দ্য স্যাভয় হোটেল ও স্ট্র্যান্ডের ইতিহাস | Tourflight",
   "/hotels/lang/bn/london/": "লন্ডন ভ্রমণ · স্যাভয়, ক্ল্যারিজেস ও মেফেয়ার",
   "/hotels/lang/ru/makhachkala/": "Махачкала · Музей Дагестана, побережье и отели",
   "/hotels/lang/fr/paris/": "Paris · Seine, Notre-Dame, Quartier latin et hôtels",
@@ -473,6 +1028,7 @@ const topicTitles=new Map(Object.entries({
   "/hotels/history/mahasthangarh-ancient-city/": "Mahasthangarh · Ancient Fortifications near Bogura"
 }));
 const topicDescriptions=new Map(Object.entries({
+"/hotels/middle-east/ae/Dubai.html": "Browse hotels in Dubai, check offers for your dates and explore the history of Dubai Creek, the pearl trade and the formation of the UAE.",
   "/hotels/dagestan/": "Follow Imam Shamil’s story from Gimry to Gunib, then explore Derbent and Makhachkala with historical photographs and practical travel advice.",
   "/hotels/history/bagerhat-mosque-city/": "Explore Bagerhat’s historic mosques, the legacy of Khan Jahan Ali and the Sixty Dome Mosque, with advice for visiting this World Heritage site.",
   "/hotels/history/mahasthangarh-ancient-city/": "Visit Mahasthangarh near Bogura to explore ancient ramparts, the Karatoya River, the Brahmi inscription and the ruins at Gokul Medh."
@@ -549,7 +1105,7 @@ function page({title,summary,url,crumbs,content,region='',intro='',index=true,gu
   const breadcrumb = {'@type':'BreadcrumbList',itemListElement:
     trail.map(([route,name],i)=>({'@type':'ListItem',position:i+1,name,item:home+route}))};
   const graph = [breadcrumb];
-  const pageTitle = topicTitles.get(url) || compactTitle(title,guide,locale);
+  const pageTitle = tripNotes.get(url)?.[0] || topicTitles.get(url) || compactTitle(title,guide,locale);
   const description=topicDescriptions.get(url)||(editedArticles.has(guide) && summary.length<=160 ? summary : snippet(summary,guide,locale));
   const visibleTitle = guide ? (guide.heading || guide.city)+' — '+guide.historyTitle : title;
   const imageUrl = guide?.photo ? home+media+guide.photo.file : '';
@@ -574,6 +1130,9 @@ function page({title,summary,url,crumbs,content,region='',intro='',index=true,gu
       (imageUrl?meta('og:image',imageUrl)+meta('og:image:alt',guide.photo.alt)+
         meta('og:image:width',guide.photo.w)+meta('og:image:height',guide.photo.h):'');
   }
+  if (!guide) social=meta('og:type','website')+meta('og:title',pageTitle)+
+    meta('og:description',description)+meta('og:url',home+url)+meta('og:site_name','Tourflight');
+  if (!imageUrl) social+=meta('og:image',home+'/logo.png')+meta('og:image:alt','Tourflight');
   const card=(name,value)=>'<meta name="twitter:'+name+'" content="'+escape(value)+'">';
   social+=card('card',imageUrl?'summary_large_image':'summary')+card('title',pageTitle)+card('description',description)+
     card('image',imageUrl||home+'/logo.png')+card('image:alt',guide?.photo?.alt||'Tourflight');
@@ -581,6 +1140,10 @@ function page({title,summary,url,crumbs,content,region='',intro='',index=true,gu
   const structured = JSON.stringify(schema).replace(/</g,'\\u003c');
   const alternatives = variants ? [...variants,['x-default',variants.get('en')]].map(([code,target])=>
     '<link rel="alternate" hreflang="'+escape(code)+'" href="'+escape(home+target)+'">').join('') : '';
+  if (url==='/hotels/north-america/ca/London%2C%20Ontario.html')
+    intro+='<p>Travelling to the UK? '+link('/hotels/europe/gb/London.html','See hotels in London, England')+'</p>';
+  if (url==='/hotels/europe/gb/London.html')
+    intro+='<p>Travelling to Canada? '+link('/hotels/north-america/ca/London%2C%20Ontario.html','See hotels in London, Ontario')+'</p>';
   const switcher = (guide || engagementPath) ? articleLanguageMenu(guide || {code},url,locale,variants) : '';
   return '<!doctype html><html lang="'+escape(locale)+'" dir="'+escape(labels.dir || 'ltr')+'"><head><meta charset="utf-8"><link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 64x64"><link rel="icon" type="image/png" sizes="96x96" href="/tf-icon-96.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><meta name="viewport" content="width=device-width,initial-scale=1">'+
     '<title>'+escape(pageTitle)+'</title><meta name="description" content="'+escape(description)+'">'+
@@ -963,6 +1526,7 @@ function resolveCity(raw,group,code) {
 const regionMaps=new Map();
 module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds) {
   const send=(status,body,type='text/html')=>{
+    if (res.sendPublic) return res.sendPublic(status,type+'; charset=utf-8',body);
     res.writeHead(status,{'Content-Type':type+'; charset=utf-8'});
     res.end(body);
   };
@@ -1122,7 +1686,7 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
     const countryUrl=countryPath(region,code);
     crumb.push([regionPath(region),regionName]);
     let title,summary,url,items,count,intro='',content='',afterDirectory='',index,articleGuide=null;
-    let directoryEnd='</section>';
+    let directoryEnd='</section>', directoryStart='';
     if (rawCity) {
       const city=resolveCity(rawCity,group,code);
       if (!city) return missing();
@@ -1143,13 +1707,20 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
       const full=introText+example+'. Check your travel dates in the hotel search to compare available offers.';
       const concise=introText+'. Search by date to compare hotel offers and check availability for your trip.';
       summary=articleGuide ? guide.summary : (full.length<=160 ? full : concise.length<=160 ? concise : introText+'. Check dates and offers in the hotel search.');
+      if (!articleGuide && count===1 && names[0].trim()) {
+        const single=names[0]+' is the only property listed in our '+place+' directory. Select it to check offers for your dates.';
+        if (single.length<=165) summary=single;
+      }
       const pos=positions.get(city);
       const neighbours=[ordered[pos-1],ordered[pos+1]].filter(Boolean);
       const back=paged(countryUrl,1+Math.floor(pos/pageSize));
       const az='<nav class="tf-neighbours" aria-label="Destination directory">'+link(back,country+' A–Z')+
         neighbours.map(n=>link(cityPath(region,code,n),n)).join('')+'</nav>';
       crumb.push([countryUrl,country]);
-      items=names.slice((num-1)*pageSize,num*pageSize).map(escape);
+      // Use a form so individual selections do not generate crawlable search URLs.
+      directoryStart='<form class="tf-stay-picker" method="get" action="/#hotels">'+
+        '<input type="hidden" name="stay" value="'+escape(city+' · '+country)+'">';
+      items=range.map(name=>'<button type="submit" name="property" value="'+escape(name)+'">'+escape(name)+'</button>');
       const search=new URLSearchParams({stay:city+' · '+country});
       const searchLink=link('/?'+search+'#hotels','Search hotels in '+heading);
       if (articleGuide) {
@@ -1166,8 +1737,26 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
         if (guide) intro+='<p class="back-to-guide">'+link(url,'Read the '+heading+' heritage guide')+'</p>';
         content='<section id="places-to-stay"><h2>Tourflight hotel directory</h2>';
       }
+      directoryEnd='</form>'+directoryEnd;
+      if (num===1) {
+        const note=tripNotes.get(url);
+        if (note) {
+          const [,question,answer,source,label]=note;
+          content='<section class="tf-trip-note"><h2>'+escape(question)+'</h2><p>'+escape(answer)+'</p><p>'+link(source,label)+'</p></section>'+content;
+          if (!articleGuide) {
+            title=note[0];
+            summary='Compare '+formatNumber(count)+' listings in '+city+'. '+question+' Select a property to check offers for your dates.';
+          }
+        }
+        const arrivals=inboundRoutes.get(url);
+        if (arrivals?.length) {
+          const options=menu(arrivals.map(([path,label])=>link(path,label)));
+          afterDirectory+='<section><h2>Flight guides for '+escape(heading)+'</h2>'+
+            (arrivals.length>6?'<details><summary>Browse '+arrivals.length+' routes</summary>'+options+'</details>':options)+'</section>';
+        }
+      }
       afterDirectory+=az;
-      content+='<p class="directory-note">Select dates in hotel search to check offers for these properties.</p>';
+      content+='<p class="directory-note">Select a property to open hotel search, then enter your dates to check availability.</p>';
       index=count>0 && num===1;
     } else {
       url=countryUrl;
@@ -1200,7 +1789,7 @@ module.exports = async function hotelGuides(u,res,dir,hotelNames,hotelListingIds
     if (num>1) title+=' · Page '+num;
     return send(200,page({title,summary,url:canonical,crumbs:crumb,region,intro,index,guide:articleGuide,code,engagementPath:rawCity?url:null,
       variants:articleGuide?localized.byOriginal.get(url):null,
-      content:content+menu(items)+pagination(url,num,pages,rawCity?null:ordered)+directoryEnd+afterDirectory+
+      content:content+directoryStart+menu(items)+pagination(url,num,pages,rawCity?null:ordered)+directoryEnd+afterDirectory+
         (rawCity && !articleGuide ? articleEngagement(null,canonical,language.en,url,title) : '')}));
   } catch (error) {
     console.error('Hotel directory page failed',JSON.stringify({path:u.pathname,code:error.code || '',message:error.message}));
