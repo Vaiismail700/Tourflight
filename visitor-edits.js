@@ -23,11 +23,19 @@ function setup(){
  const pub=fs.realpathSync(path.join(__dirname,'public'));
  let expected;
  if(dir==='HOSTINGER_AUTO'){
-  stage='HOSTINGER_LAYOUT';
+  stage='PRIVATE_HOME';
   const app=fs.realpathSync(__dirname);
-  const match=app.match(/^(.*\/domains\/tourflight\.fly)\/(?:hbuilds\/[^/]+\/)?nodejs(?:\/|$)/);
-  if(!match)throw Error();
-  expected=path.join(match[1],'tourflight-private');
+  const inside=(p,r)=>p===r||p.startsWith(r+path.sep);
+  const marker='/domains/tourflight.fly';
+  const at=(app+'/').indexOf(marker+'/');
+  if(at>=0){
+   expected=path.join(app.slice(0,at+marker.length),'tourflight-private');
+  }else{
+   const home=fs.realpathSync(require('node:os').homedir());
+   if(home==='/'||inside(home,app)||inside(home,pub)||home==='/tmp'||home.split('/').some(x=>['public_html','www','htdocs','hbuilds','public'].includes(x)))throw Error();
+   expected=path.join(home,'.tourflight.fly-private');
+  }
+  if(inside(expected,app)||inside(app,expected))throw Error();
   dir=expected;
  }
  if(!dir||!path.isAbsolute(dir))throw Error();
@@ -39,6 +47,11 @@ function setup(){
  const root=fs.realpathSync(dir);
  stage='PRIVATE_PATH';
  if(unsafe(root)||(expected&&root!==expected))throw Error();
+ if(expected){
+  stage='PRIVATE_ACCESS';
+  const st=fs.statSync(root);
+  if((st.mode&0o077)!==0||st.uid!==process.getuid())throw Error();
+ }
  const file=path.join(root,'reviews.sqlite');
  if(fs.existsSync(file)&&fs.lstatSync(file).isSymbolicLink())throw Error();
  stage='OPEN_DB';
@@ -64,10 +77,10 @@ function setup(){
 }
 try{
  setup();
- console.log('TF_REVIEW READY v94',process.version);
+ console.log('TF_REVIEW READY v95',process.version);
 }catch(err){
  try{opening?.close()}catch{}
- console.error('TF_REVIEW DISABLED v94 stage='+stage+' code='+(err.code||'CHECK_CONFIG')+' sqlite='+(err.errcode??'-')+' node='+process.version);
+ console.error('TF_REVIEW DISABLED v95 stage='+stage+' code='+(err.code||'CHECK_CONFIG')+' sqlite='+(err.errcode??'-')+' node='+process.version);
 }
 const read=(sql,...args)=>db.prepare(sql).get(...args);
 const run=(sql,...args)=>db.prepare(sql).run(...args);
@@ -160,7 +173,7 @@ async function handle(req,res,u){
  try{
   res.setHeader('Cache-Control','private, no-store');res.setHeader('X-Robots-Tag','noindex, nofollow');
   res.setHeader('Content-Security-Policy',"default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'");
-  if(!db)fail(503,'Tourflight v94: Please check TF_REVIEW in Hostinger Runtime Logs.');
+  if(!db)fail(503,'Tourflight v95: Please check TF_REVIEW in Hostinger Runtime Logs.');
   if(u.pathname==='/review-edits'&&req.method==='GET'){
    res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});
    return res.end('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tourflight | Review edits</title></head><body style="margin:0;background:#f4f7f7"><main id="tf-review"></main><script src="/tf-feedback.js"></script></body></html>');
