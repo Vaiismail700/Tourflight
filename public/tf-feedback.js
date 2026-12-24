@@ -42,12 +42,52 @@ async function request(url,obj){
  return data;
 }
 const close=()=>button(t('Close','বন্ধ করুন'),()=>frame.close());
+function fullGuide(data){
+ const doc=data.document;
+ if(!doc)throw Error('Full guide not available.');
+ header('পুরো গাইড সম্পাদনা',admin?null:close());
+ const sheet=el('div'),note=el('textarea'),bar=el('div','','row'),preview=el('div');
+ const source=JSON.parse(doc.text);
+ const link=el('a','মূল পেজ ↗');link.href=data.page;link.target='_blank';link.rel='noopener';
+ css.textContent+=' .paper{border-bottom:1px solid #deebe8;padding:12px 0}.paper textarea{border:1px solid transparent;background:#f6faf9;line-height:1.55;overflow:hidden}.paper select{width:auto;margin:0}.paper .row{margin:0;gap:5px}.paper button,.paper select{font-size:13px;padding:5px 9px;min-height:35px}';
+ if(!admin)frame.style.width='min(900px,96vw)';
+ function add(idx,tag,text,after){
+  const box=el('div','','paper'),kind=el('select'),area=el('textarea'),tools=el('div','','row');
+  box.dataset.anchor=String(idx);
+  for(const k of tag==='h1'?['h1']:['p','h2','h3','h4'])kind.append(new Option(k==='p'?'Paragraph':k.toUpperCase(),k));
+  kind.value=tag;area.value=text;area.rows=1;
+  const size=()=>{area.style.fontSize=({h1:28,h2:23,h3:20,h4:18,p:16})[kind.value]+'px';area.style.fontWeight=kind.value==='p'?400:700;area.style.height='auto';area.style.height=area.scrollHeight+6+'px'};
+  area.oninput=size;kind.onchange=size;
+  tools.append(kind,button('+ Paragraph',()=>add(idx,'p','',box)),button('+ Heading',()=>add(idx,'h2','',box)));
+  if(tag!=='h1')tools.append(button('Remove',()=>{if(!area.value||confirm('Remove this block?'))box.remove()}));
+  box.append(tools,area);if(after){after.after(box);area.focus()}else sheet.append(box);
+  requestAnimationFrame(size)
+ }
+ const readRows=()=>Array.from(sheet.children,b=>[Number(b.dataset.anchor),b.querySelector('select').value,b.querySelector('textarea').value.trim()]);
+ const toggle=button('Preview',()=>{
+  sheet.hidden=!sheet.hidden;preview.hidden=!sheet.hidden;toggle.textContent=sheet.hidden?'Edit':'Preview';
+  preview.replaceChildren(...readRows().map(([,t,v])=>el(t,v)));
+ });
+ const send=button('Submit for review · জমা দিন',async()=>{
+  const rows=readRows();
+  if(rows.some(r=>!r[2]))throw Error('খালি অংশ পূরণ করুন অথবা Remove চাপুন।');
+  const proposal={page:data.page,...doc,proposed:JSON.stringify({fingerprint:source.fingerprint,rows}),note:note.value};
+  if(admin)await review({...proposal,action:'guide'});else await request('/api/suggest-edit',proposal);
+  header('অনুমোদনের জন্য জমা হয়েছে',admin?null:close());view.append(el('p','অনুমোদন হলে পরিবর্তনগুলো একসঙ্গে প্রকাশিত হবে।'));
+  frame.scrollTop=0;window.scrollTo(0,0)
+ },'primary');
+ bar.append(toggle,link);
+ view.append(el('p','একসঙ্গে পুরো লেখা সম্পাদনা করুন। ছবি, টেবিল ও লিংক তাদের জায়গায় থাকবে।'),bar,sheet,preview,label('Note · ঐচ্ছিক',note),send);
+ note.maxLength=700;
+ for(const r of source.rows)add(...r);
+}
 async function suggest(){
  header(t('Suggest an edit','সংশোধনের প্রস্তাব দিন'),close());
  if(!frame.open)frame.showModal();
  status.textContent=t('Loading…','অপেক্ষা করুন…');
  const data=await request(location.pathname+location.search);
  status.textContent='';
+ if(data.document)return fullGuide(data);
  if(!data.blocks.length){status.textContent=t('No editable text here. Please contact info@tourflight.fly.','এখানে সম্পাদনাযোগ্য লেখা নেই। info@tourflight.fly-এ জানান।');return;}
  const choice=el('select'),before=el('div','','box'),after=el('textarea'),note=el('textarea'),draft=new Map();
  after.rows=6;note.rows=2;note.maxLength=700;

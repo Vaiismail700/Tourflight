@@ -550,7 +550,11 @@ async function handleRequest(req, res) {
 
   if (['/api/sponsor-banners','/affiliate-links.js','/api/sponsor-image'].includes(u.pathname))
     return visitorEdits.serveAds(req,res,u);
-  if (['/review-edits','/api/suggest-edit','/api/review-edits'].includes(u.pathname))
+  if (['/admin/','/review-edits','/articles'].includes(u.pathname)){
+    res.writeHead(302,{Location:u.pathname==='/articles'?'/articles/':'/admin','Cache-Control':'no-store'});return res.end();
+  }
+  if(u.pathname.startsWith('/articles/'))return visitorEdits.journal(req,res,u);
+  if (['/admin','/api/suggest-edit','/api/review-edits'].includes(u.pathname))
     return visitorEdits.handle(req,res,u);
   res.sendPublic=(status,type,data)=>{
     if(status===200 && type.startsWith('text/html')){
