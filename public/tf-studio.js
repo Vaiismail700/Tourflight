@@ -7,6 +7,16 @@ try{bn=localStorage.getItem('tfAdminLanguage')==='bn'}catch{}
 const lex=new Map(),bound=new WeakMap();
 function pair(k,en,bd){lex.set(k,[en,bd])}
 for(const line of `
+My password|আমার পাসওয়ার্ড
+Current password|বর্তমান পাসওয়ার্ড
+New admin password|নতুন অ্যাডমিন পাসওয়ার্ড
+Confirm new password|আবার নতুন পাসওয়ার্ড লিখুন
+Change password|পাসওয়ার্ড পরিবর্তন করুন
+Use at least 4 characters without leading or trailing spaces.|অন্তত ৪টি অক্ষর বা সংখ্যা দিন। শুরুতে বা শেষে স্পেস দেবেন না।
+Numbers or letters alone are allowed. Longer passwords are safer. You will be signed out on all devices.|শুধু সংখ্যা বা শুধু অক্ষরও চলবে। বড় পাসওয়ার্ড বেশি নিরাপদ। পরিবর্তনের পর সব ডিভাইস থেকে লগআউট হবে।
+Passwords do not match.|নতুন পাসওয়ার্ড দুটি মেলেনি।
+Password changed. Sign in again.|পাসওয়ার্ড পরিবর্তন হয়েছে। আবার লগইন করুন।
+Too many attempts. Please wait 30 minutes.|অনেকবার ভুল হয়েছে। ৩০ মিনিট পর আবার চেষ্টা করুন।
 Dashboard|ড্যাশবোর্ড
 Sign out|লগআউট
 User ID|ইউজার আইডি
@@ -560,6 +570,22 @@ const can=k=>me?.rights.includes(k);
 const ownerMode=()=>me?.role==='owner';
 const row=(...items)=>{const r=el('div','','row');r.append(...items);return r};
 css.textContent+='section{min-height:100vh}header{border-bottom:1px solid #cee2df;padding-bottom:14px;flex-wrap:wrap}.dash{background:#083e42;color:white;padding:22px;border-radius:16px;margin:12px 0 22px}.dash small{color:#bcf2ed}article{border-top:1px solid #dbe6ea;padding:15px 0}textarea{line-height:1.6}label{margin:12px 0}';
+function myPassword(){
+ if(!ownerMode())return;
+ header('My password');
+ const current=input('','password'),next=input('','password'),again=input('','password');
+ current.autocomplete='current-password';
+ next.autocomplete=again.autocomplete='new-password';
+ const save=button('Change password',async()=>{
+  if(next.value!==again.value)throw Error('Passwords do not match.');
+  if(Array.from(next.value).length<4||next.value.trim()!==next.value)throw Error('Use at least 4 characters without leading or trailing spaces.');
+  await review({action:'changeOwnerPassword',current:current.value,password:next.value});
+  current.value=next.value=again.value='';
+  login();status.textContent=translate('Password changed. Sign in again.');
+ },'primary');
+ again.onkeydown=e=>{if(e.key==='Enter')save.click()};
+ view.append(el('p','Numbers or letters alone are allowed. Longer passwords are safer. You will be signed out on all devices.'),label('Current password',current),label('New admin password',next),label('Confirm new password',again),save);
+}
 function login(){
  me=null;key='';sequence++;tab='pending';header('সাইন ইন · Tourflight');
  const user=input(),pw=input('','password');user.autocomplete='username';pw.autocomplete='current-password';
@@ -581,6 +607,7 @@ async function home(){
  const data=await review({action:'home'});sequence++;header('কন্ট্রোল প্যানেল');
  const hero=el('div','','dash');hero.append(el('small',me.name+'  /  '+me.role.toUpperCase()),el('h2',!can('write')&&!can('publish')?'Visitor edits':data.posts.length+' articles · '+data.posts.filter(p=>p.online).length+' published'));
  const tools=row();
+ if(ownerMode())tools.append(button('My password',myPassword));
  if(can('write')||can('guides'))tools.append(button('+ নতুন আর্টিকেল',startStory,'primary'));
  if(can('review')||can('approve'))tools.append(button('Review · '+data.pending,()=>{tab='pending';return load()}));
  if(can('guides'))tools.append(button('গাইড সম্পাদনা',guides));

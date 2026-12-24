@@ -74,6 +74,16 @@ function setup(){
  stage="SPONSORS";
  sponsors.init(store);initStudio(store);
  db=store;
+ // Invalidate sessions from PIN-based versions once, including on an upgrade.
+ store.exec('BEGIN IMMEDIATE');
+ try{
+  const account=sign('owner-login-v108',owner);
+  if(store.prepare('INSERT OR IGNORE INTO owner_login(account) VALUES(?)').run(account).changes){
+   store.prepare('DELETE FROM sessions WHERE name=?').run(owner);
+   store.exec('DROP TABLE IF EXISTS owner_pin');
+  }
+  store.exec('COMMIT');
+ }catch(err){store.exec('ROLLBACK');db=null;throw err;}
 }
 const owner=(process.env.TOURFLIGHT_ADMIN_USER||'admin').trim().toLowerCase();
 const roles=['editor','moderator'];
@@ -113,6 +123,7 @@ function initStudio(store){
  store.exec(`
  CREATE TABLE IF NOT EXISTS story_images(id TEXT PRIMARY KEY,bytes BLOB,added INTEGER);
  CREATE TABLE IF NOT EXISTS reset_requests(id INTEGER PRIMARY KEY AUTOINCREMENT,name TEXT UNIQUE NOT NULL,created INTEGER NOT NULL);
+ CREATE TABLE IF NOT EXISTS owner_login(account TEXT PRIMARY KEY,salt TEXT,digest TEXT,tries INTEGER DEFAULT 0,blocked INTEGER DEFAULT 0);
  CREATE TABLE IF NOT EXISTS staff(name TEXT PRIMARY KEY,role TEXT,salt TEXT,digest TEXT,enabled INTEGER);
  CREATE TABLE IF NOT EXISTS mail_tokens(id TEXT PRIMARY KEY,name TEXT,email TEXT,expires INTEGER);
  CREATE TABLE IF NOT EXISTS resend_wait(address TEXT PRIMARY KEY,until_ms INTEGER NOT NULL);
@@ -149,6 +160,43 @@ function issueSession(name){
 function validatePassword(p){
  if(typeof p!=='string'||p.trim()!==p||p.length<8||p.length>128||p.includes('\0')||!/[a-zA-Z]/.test(p)||!/[0-9]/.test(p)||!/[!-/:-@[-`{-~]/.test(p))fail(400,'Use 8+ characters including a letter, digit and symbol.');
 }
+async function ownerLogin(password,change=null){
+ const account=sign('owner-login-v108',owner);
+ const load=()=>read('SELECT * FROM owner_login WHERE account=?',account);
+ const before=load();
+ const wait=()=>fail(429,'Too many attempts. Please wait 30 minutes.');
+ if(before.blocked>Date.now())wait();
+ if(busy>=4)fail(429,'Please retry shortly.');
+ busy++;
+ try{
+  const proof=(value,salt)=>derive(sign('owner-password-v108',owner,value),salt);
+  const digest=await proof(password,before.salt||account);
+  const valid=before.digest?eq(digest,before.digest):eq(secret,password);
+  const salt=valid&&change?random():null;
+  const next=salt?await proof(change.password,salt):null;
+  const result=transaction(()=>{
+   const current=load();
+   if(current.blocked>Date.now())wait();
+   if(current.salt!==before.salt)fail(409,'Please sign in again.');
+   if(!valid){
+    const tries=current.tries+1;
+    run('UPDATE owner_login SET tries=?,blocked=? WHERE account=?',tries>=5?0:tries,tries>=5?Date.now()+1800000:0,account);
+    return {failed:true,locked:tries>=5};
+   }
+   if(change){
+    if(!read('SELECT 1 FROM sessions WHERE id=? AND name=? AND expires>?',change.sid,owner,Date.now()))fail(401,'Please sign in again.');
+    run('UPDATE owner_login SET salt=?,digest=? WHERE account=?',salt,next,account);
+    run('DELETE FROM sessions WHERE name=?',owner);
+    audit(owner,'changed own password');
+   }
+   run('UPDATE owner_login SET tries=0,blocked=0 WHERE account=?',account);
+   return change?{ok:true}:issueSession(owner);
+  });
+  if(result.locked)wait();
+  if(result.failed)fail(401,'Incorrect username or password.');
+  return result;
+ }finally{busy--}
+}
 async function studio(req,res,o){
  const action=o.action, now=Date.now();
  const send=x=>json(res,200,x);
@@ -160,14 +208,16 @@ async function studio(req,res,o){
  }
  if(action==='login'){
   limit(req,'login',30);
-  const name=field(o.name,48).toLowerCase(),pw=field(o.password,256);
+  const name=field(o.name,48).toLowerCase();
+  if(name===owner)return send(await ownerLogin(field(o.password,3000000)));
+  const pw=field(o.password,256);
   const staff=read('SELECT * FROM staff WHERE name=?',name);
   if(busy>=4)fail(429,'Please retry shortly.');
   busy++;
   let ok;
   try{
    const digest=await derive(pw,staff?.salt||hash(secret));
-   ok=name===owner?eq(secret,pw):staff?.enabled&&eq(digest,staff.digest)&&read('SELECT 1 FROM staff WHERE name=? AND enabled=1 AND digest=?',name,digest);
+   ok=staff?.enabled&&eq(digest,staff.digest)&&read('SELECT 1 FROM staff WHERE name=? AND enabled=1 AND digest=?',name,digest);
   }finally{busy--}
   if(!ok)fail(401,'Incorrect username or password.');
   return send(issueSession(name));
@@ -179,6 +229,15 @@ async function studio(req,res,o){
  const allow=b=>{if(!b)fail(403,'Permission denied.')};
  allow(role);
  const grants=rights(name),can=k=>grants.includes(k);
+ if(action==='changeOwnerPassword'){
+  allow(isOwner);
+  limit(req,'changeOwnerPassword',15);
+  const password=field(o.password,3000000);
+  if(password!==o.password||Array.from(password).length<4||/[\r\n]/.test(password))fail(400,'Use at least 4 characters without leading or trailing spaces.');
+  const result=await ownerLogin(field(o.current,3000000),{sid,password});
+  res.setHeader('Set-Cookie','__Host-tfDevice=; Path=/; Secure; HttpOnly; SameSite=Strict; Max-Age=0');
+  return send(result);
+ }
  if(action==='logout'){run('DELETE FROM sessions WHERE id=?',sid);return send({ok:true})}
  if(action==='home'){
   return send({resetCount:isOwner?read('SELECT count(*) n FROM reset_requests').n:0,posts:!can('write')&&!can('publish')?[]:all('SELECT id,title,slug,author,rev,updated,published IS NOT NULL AS online, json_extract(published,\'$.rev\') AS liveRev FROM posts WHERE author=? OR ? ORDER BY updated DESC',name,+(can('allPosts')||can('publish'))),
@@ -413,10 +472,10 @@ function journal(req,res,u){
 
 try{
  setup();
- console.log('TF_REVIEW READY v106',process.version);
+ console.log('TF_REVIEW READY v108',process.version);
 }catch(err){
  try{opening?.close()}catch{}
- console.error('TF_REVIEW DISABLED v106 stage='+stage+' code='+(err.code||'CHECK_CONFIG')+' sqlite='+(err.errcode??'-')+' node='+process.version);
+ console.error('TF_REVIEW DISABLED v108 stage='+stage+' code='+(err.code||'CHECK_CONFIG')+' sqlite='+(err.errcode??'-')+' node='+process.version);
 }
 const read=(sql,...args)=>db.prepare(sql).get(...args);
 const run=(sql,...args)=>db.prepare(sql).run(...args);
@@ -589,10 +648,10 @@ async function handle(req,res,u){
  try{
   res.setHeader('Cache-Control','private, no-store');res.setHeader('X-Robots-Tag','noindex, nofollow');
   res.setHeader('Content-Security-Policy',"default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'");
-  if(!db)fail(503,'Tourflight v106: Please check TF_REVIEW in Hostinger Runtime Logs.');
+  if(!db)fail(503,'Tourflight v108: Please check TF_REVIEW in Hostinger Runtime Logs.');
   if(u.pathname==='/admin'&&req.method==='GET'){
    res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});
-   return res.end('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tourflight | Admin</title></head><body style="margin:0;background:#f4f7f7"><main id="tf-review"></main><script src="/tf-studio.js?v=106"></script></body></html>');
+   return res.end('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tourflight | Admin</title></head><body style="margin:0;background:#f4f7f7"><main id="tf-review"></main><script src="/tf-studio.js?v=108"></script></body></html>');
   }
   if(req.method!=='POST')fail(405,'POST required.');
   if(req.headers['sec-fetch-site']&&req.headers['sec-fetch-site']!=='same-origin')fail(403,'Same origin required.');
