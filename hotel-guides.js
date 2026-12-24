@@ -1328,6 +1328,33 @@ function outingChoices(chapter,guide) {
   return '<details class="eu-months"><summary>Compare three routes from '+escape(chapter.anchor)+'</summary>'+
     '<small>Both visits combined. Travel and queues excluded. Links open Google Maps.</small><ul>'+options.join('')+'</ul></details>';
 }
+function visitPlanner(field){
+  if(!field.stops?.length || field.stops.length!==field.minutes?.length)return '';
+  const rows=field.stops.map(([place],i)=>
+    '<label style="display:flex;align-items:center;justify-content:space-between;gap:1em;padding:.5em 0">'+
+    '<span>'+escape(place)+'</span><input type="number" min="0" max="1440" step="1" value="'+Number(field.minutes[i])+'" style="width:6em;padding:.45em;font:inherit"></label>').join('');
+  return '<details class="eu-months" id="visit-planner" hidden><summary>Plan your day in minutes</summary>'+
+    '<p>Change the suggested visit lengths below. Enter 0 to skip a stop. Check opening hours and transfers separately.</p>'+
+    rows+'<label>Travel, queues and breaks (minutes) <input type="number" min="0" max="1440" value="0" style="width:6em;padding:.45em;font:inherit"></label>'+
+    '<p><strong><output aria-live="polite"></output></strong></p></details>'+
+    '<script>('+function(){
+      const panel=document.currentScript.previousElementSibling;
+      const inputs=Array.from(panel.querySelectorAll('input'));
+      const result=panel.querySelector('output');
+      function update(){
+        if(inputs.some(item=>!item.value || !item.validity.valid)){
+          result.textContent='Enter whole minutes from 0 to 1,440 in each box.';
+          return;
+        }
+        const total=inputs.reduce((n,item)=>n+Number(item.value),0);
+        result.textContent='Total time: '+Math.floor(total/60)+' hr '+total%60+' min'+(total>1440?' — longer than a day.':'');
+      }
+      panel.addEventListener('input',update);
+      update();
+      panel.hidden=false;
+    }.toString()+')()</script>';
+}
+
 function tripStops(field) {
   return '<ol class="eu-stops">'+field.stops.map(([place,note,url],index)=>
     '<li><h3>'+escape(place)+'</h3><small class="eu-estimate">'+Number(field.minutes[index])+' min'+(index===field.priority?' · First choice for a short visit':'')+'</small>'+(note?'<p>'+escape(note)+'</p>':'')+'<a class="eu-map" href="'+escape(url)+'" aria-label="Find '+escape(place)+' on Google Maps">Find on Google Maps ↗</a></li>').join('')+'</ol>';
@@ -1429,7 +1456,7 @@ function heritage(guide, url, names, searchLink, locale='en', localized=null, me
   const notice = guide.notice ? '<aside class="travel-notice"><h2>'+escape(guide.notice.title)+'</h2><p>'+
     escape(guide.notice.text)+'</p><ul class="sources">'+guide.notice.links.map(([label,url])=>'<li>'+
     link(url,label)+'</li>').join('')+'</ul></aside>' : '';
-  const walkBlock='<section id="what-to-see"><h2>'+escape(walkTitle)+'</h2>'+walkText+(guide.fieldGuide?tripStops(guide.fieldGuide):'')+
+  const walkBlock='<section id="what-to-see"><h2>'+escape(walkTitle)+'</h2>'+walkText+(guide.fieldGuide?tripStops(guide.fieldGuide)+visitPlanner(guide.fieldGuide):'')+
     (guide.explore?.length?'<h3>'+escape(labels.places)+'</h3><dl class="places-by-area">'+
       guide.explore.map(([area,places])=>'<div><dt>'+escape(area)+'</dt><dd>'+escape(places)+'</dd></div>').join('')+'</dl>':'')+'</section>';
   return '<article class="heritage">'+
