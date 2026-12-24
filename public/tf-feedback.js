@@ -42,44 +42,213 @@ async function request(url,obj){
  return data;
 }
 const close=()=>button(t('Close','বন্ধ করুন'),()=>frame.close());
-function fullGuide(data){
+function webURL(s){
+ try{const u=new URL(s);return /^https?:$/.test(u.protocol)&&!u.username&&!u.password&&!/[\s"'<>\\()]/.test(s)&&u.href}catch{return null}
+}
+function photoData(v){
+ try{if(v.startsWith('!photo:')){const a=JSON.parse(decodeURIComponent(v.slice(7)));if(/^[a-f0-9]{64}$/.test(a[0]))return a}}catch{}
+}
+function picture(a){
+ const [id,align,width,alt,caption]=a,fig=el('figure'),img=el('img');
+ fig.style.width=width+'%';fig.style.margin=align==='left'?'0 auto 0 0':align==='right'?'0 0 0 auto':'auto';
+ img.style.width='100%';img.style.borderRadius='10px';img.src='/story-photo/'+id;img.alt=alt;
+ fig.append(img,el('figcaption',caption));return fig
+}
+function choosePhoto(done){
+ const f=el('input');f.type='file';f.accept='image/png,image/jpeg,image/webp';
+ f.onchange=async()=>{
+  try{
+   const file=f.files[0];if(!file)return;
+   if(file.size>12000000||!['image/png','image/jpeg','image/webp'].includes(file.type))throw Error('Select JPG, PNG or WebP up to 12 MB.');
+   status.textContent='ছবি প্রস্তুত হচ্ছে…';
+   const bitmap=await createImageBitmap(file),c=el('canvas'),scale=Math.min(1,1500/Math.max(bitmap.width,bitmap.height));
+   c.width=Math.max(1,Math.round(bitmap.width*scale));c.height=Math.max(1,Math.round(bitmap.height*scale));
+   const ctx=c.getContext('2d');ctx.fillStyle='white';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(bitmap,0,0,c.width,c.height);bitmap.close();
+   let data=c.toDataURL('image/jpeg',.82);if(data.length>1050000)data=c.toDataURL('image/jpeg',.54);
+   const result=await request('/api/suggest-edit',{photo:data.split(',')[1]});
+   status.textContent='';done('!photo:'+encodeURIComponent(JSON.stringify([result.id,'center',100,'',''])));
+  }catch(e){status.textContent=e.message;status.scrollIntoView()}
+ };f.click()
+}
+function attachBox(){
+ const wrap=el('div','','box'),url=el('input'),out=el('p');url.type='url';url.placeholder='https://tourflight.fly/hotels/…';
+ let serial=0;
+ async function open(){
+  const n=++serial;if(!url.value.trim())return;
+  try{
+   const u=new URL(url.value.trim(),location.origin);
+   if(![location.origin,'https://tourflight.fly','https://www.tourflight.fly'].includes(u.origin)||!/^\/(hotels|articles|flights)\//.test(u.pathname)||u.searchParams.has('page'))throw Error('একটি Tourflight আর্টিকেল বা শহরের পেজের লিংক দিন।');
+   out.textContent='পেজ খোলা হচ্ছে…';
+   const result=await request(u.pathname);
+   if(n!==serial)return;
+   if(!result.document)throw Error('এই পেজে লেখা সংযুক্ত করা যায়নি।');
+   fullGuide(result);
+  }catch(e){out.textContent=e.message}
+ }
+ url.oninput=()=>{serial++;if(url.value.trim().endsWith('.html'))open()};
+ url.onkeydown=e=>{if(e.key==='Enter')open()};
+ wrap.append(label('বিদ্যমান পেজের লিংক পেস্ট করুন',url),button('লিংক খুলুন',open),out);return wrap;
+}
+function startStory(){
+ if(!admin&&!frame.open)frame.showModal();
+ header('আর্টিকেল লিখুন',admin?null:close());
+ if(!admin||can('guides'))view.append(attachBox());
+ if(admin&&can('guides'))view.append(button('শহর খুঁজে নিন',guides));
+ if(!admin||can('write'))view.append(button('+ একদম নতুন পেজ',blankArticle,'primary'));
+ if(admin&&can('write'))view.append(button('TXT / MD ফাইল থেকে লিখুন',()=>writePost({})));
+}
+function formatted(v){
+ const d=document.createDocumentFragment();let pos=0;
+ for(const m of v.matchAll(/\*\*([^*\n]+)\*\*|__([^_\n]+)__/g)){
+  d.append(v.slice(pos,m.index),el(m[1]?'strong':'em',m[1]||m[2]));pos=m.index+m[0].length
+ }
+ d.append(v.slice(pos));return d
+}
+function reading(rows){
+ const paper=el('div');paper.style.cssText='max-width:720px;margin:auto;line-height:1.8;padding:16px 0';
+ for(const [,tag,value] of rows){
+  if(photoData(value)){paper.append(picture(photoData(value)));continue}
+  const node=el(['p','h1','h2','h3','h4','h5','h6'].includes(tag)?tag:'p');let pos=0;
+  for(const m of value.matchAll(/\[([^\[\]\n]{1,200})\]\(([^()\n]{1,2000})\)/g)){
+   const url=webURL(m[2]);if(!url)continue;
+   const a=el('a',m[1]);a.href=url;a.target='_blank';a.rel='noopener noreferrer nofollow ugc';a.title=url;
+   node.append(formatted(value.slice(pos,m.index)),a);pos=m.index+m[0].length
+  }
+  node.append(formatted(value.slice(pos)));paper.append(node)
+ }
+ return paper
+}
+function proposalInfo(b){
+ const pane=el('div');
+ if(b.summary)pane.append(el('p',b.summary));
+ for(const [,tag,v] of b.rows)for(const m of v.matchAll(/\[([^\[\]\n]{1,200})\]\(([^()\n]{1,2000})\)/g))pane.append(el('p','↗ '+m[1]+' → '+m[2]));
+ for(const l of b.backlinks||[])pane.append(el('p','Backlink request · '+l.anchor+' · '+l.from+' → '+l.to));
+ return pane;
+}
+function blankArticle(){
+ if(!admin&&!frame.open)frame.showModal();
+ fullGuide({page:location.pathname,document:{block:'new',base:0,text:JSON.stringify({fingerprint:'new',rows:[[0,'h1',''],[1,'p','']]})}})
+}
+function fullGuide(data,pending){
  const doc=data.document;
  if(!doc)throw Error('Full guide not available.');
- header('পুরো গাইড সম্পাদনা',admin?null:close());
+ header(doc.block==='new'?'নতুন আর্টিকেল':'পুরো গাইড সম্পাদনা',admin?null:close());
  const sheet=el('div'),note=el('textarea'),bar=el('div','','row'),preview=el('div');
- const source=JSON.parse(doc.text);
+ const source=JSON.parse(pending?pending.proposed:doc.text);
+ if(data.slot&&!pending){source.rows[0][2]='';source.rows[1][2]='';source.rows[2][2]=''}
+ if(!data.hotel&&pending&&data.page.startsWith('/hotels/'))data.hotel=true;
+ if(doc.block!=='new')view.append(el('p','সংযুক্ত পেজ · '+decodeURI(data.page)));
+ const isNew=doc.block==='new';
+ const slug=el('input'),summary=el('textarea'),backs=el('div');
+ slug.value=source.slug||'';slug.disabled=!!pending;summary.value=source.summary||'';summary.maxLength=350;
+ slug.placeholder='example-travel-guide';
+ if(isNew)view.append(label('SEO description · সারাংশ',summary),label('নতুন URL · ইংরেজি শিরোনাম থেকে তৈরি হবে',slug));
+ const addBack=(v={})=>{
+  const box=el('div','','box');
+  for(const [key,name] of [['from','Source URL · কোন সাইটের কোন পেজ থেকে'],['to','Target URL · Tourflight-এর কোন পেজে'],['anchor','Link text']]){
+   const f=el('input');f.dataset.key=key;f.value=v[key]||(key==='to'?'https://tourflight.fly'+(isNew?'/articles/'+slug.value:data.page):'');
+   box.append(label(name,f))
+  }
+  box.append(button('Remove request',()=>box.remove()));backs.append(box)
+ };
+ for(const l of source.backlinks||[])addBack(l);
+ const backlinkRows=()=>Array.from(backs.children,b=>Object.fromEntries(Array.from(b.querySelectorAll('input'),f=>[f.dataset.key,f.value.trim()])));
  const link=el('a','মূল পেজ ↗');link.href=data.page;link.target='_blank';link.rel='noopener';
  css.textContent+=' .paper{border-bottom:1px solid #deebe8;padding:12px 0}.paper textarea{border:1px solid transparent;background:#f6faf9;line-height:1.55;overflow:hidden}.paper select{width:auto;margin:0}.paper .row{margin:0;gap:5px}.paper button,.paper select{font-size:13px;padding:5px 9px;min-height:35px}';
  if(!admin)frame.style.width='min(900px,96vw)';
- function add(idx,tag,text,after){
+ function add(idx,tag,text,after,before=false){
   const box=el('div','','paper'),kind=el('select'),area=el('textarea'),tools=el('div','','row');
   box.dataset.anchor=String(idx);
-  for(const k of tag==='h1'?['h1']:['p','h2','h3','h4'])kind.append(new Option(k==='p'?'Paragraph':k.toUpperCase(),k));
+  for(const k of tag==='h1'?['h1']:['p','h2','h3','h4','h5','h6'])kind.append(new Option(k==='p'?'Paragraph':k.toUpperCase(),k));
   kind.value=tag;area.value=text;area.rows=1;
-  const size=()=>{area.style.fontSize=({h1:28,h2:23,h3:20,h4:18,p:16})[kind.value]+'px';area.style.fontWeight=kind.value==='p'?400:700;area.style.height='auto';area.style.height=area.scrollHeight+6+'px'};
+  if(data.slot&&idx===2)area.placeholder='এখানে আর্টিকেল লিখুন';
+  const size=()=>{area.style.fontSize=({h1:28,h2:23,h3:20,h4:18,h5:17,h6:16,p:16})[kind.value]+'px';area.style.fontWeight=kind.value==='p'?400:700;area.style.height='auto';area.style.height=area.scrollHeight+6+'px'};
+  if(tag==='h1'&&isNew&&!pending){
+   slug.oninput=()=>slug.dataset.manual='yes';
+   area.addEventListener('input',()=>{if(!slug.dataset.manual)slug.value=area.value.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,80).replace(/-$/,'')});
+  }
   area.oninput=size;kind.onchange=size;
-  tools.append(kind,button('+ Paragraph',()=>add(idx,'p','',box)),button('+ Heading',()=>add(idx,'h2','',box)));
-  if(tag!=='h1')tools.append(button('Remove',()=>{if(!area.value||confirm('Remove this block?'))box.remove()}));
-  box.append(tools,area);if(after){after.after(box);area.focus()}else sheet.append(box);
+  const placement=el('select'),type=el('select');
+  for(const k of ['p','h2','h3','h4','h5','h6','link'])type.append(new Option(({p:'+ Paragraph',link:'+ Link'})[k]||'+ Heading '+k.toUpperCase(),k));
+  placement.append(new Option('After · পরে','after'));
+  if(tag!=='h1'&&!(data.hotel&&idx===1))placement.append(new Option('Before · আগে','before'));
+  const panel=el('div'),caption=el('input'),href=el('input');panel.hidden=true;
+  href.placeholder='https://…';let left=0,right=0;
+  const openLink=()=>{if(photoData(area.value))return;left=area.selectionStart;right=area.selectionEnd;caption.value=area.value.slice(left,right);panel.hidden=false;caption.focus()};
+  panel.append(label('Link text',caption),label('Destination URL',href),button('Insert link',()=>{
+   const url=webURL(href.value.trim()),txt=caption.value.trim();
+   if(!url||!txt||txt.length>200||/[\[\]\n]/.test(txt))throw Error('Enter link text and an HTTP or HTTPS address.');
+   area.setRangeText('['+txt+']('+url+')',left,right,'end');panel.hidden=true;area.focus();size()
+  }),button('Cancel',()=>panel.hidden=true));
+  tools.append(kind,type,placement,button('Add',()=>{
+   if(type.value==='link')return openLink();
+   add(idx,type.value,'',box,placement.value==='before')
+  }),button('🔗 Link',openLink));
+  const photo=photoData(text),seo=data.hotel&&idx===1&&tag==='p'&&!photo&&!sheet.querySelector('[data-seo]')&&!after;
+  if(seo){box.dataset.seo='1';tools.prepend(el('b','SEO description'));kind.disabled=true}
+  if(tag==='h1')tools.prepend(el('b','Title'));
+  const move=direction=>{
+   const peer=direction<0?box.previousElementSibling:box.nextElementSibling;
+   if(!peer||peer===sheet.firstElementChild||peer.dataset.seo)return;
+   const a=box.dataset.anchor;box.dataset.anchor=peer.dataset.anchor;peer.dataset.anchor=a;
+   if(direction<0)peer.before(box);else peer.after(box);
+  };
+  if(tag!=='h1'&&!seo)tools.append(button('↑',()=>move(-1)),button('↓',()=>move(1)));
+  if(!photo&&tag!=='h1'&&!seo){
+   for(const [name,mark] of [['Bold','**'],['Italic','__']])tools.append(button(name,()=>{
+    const v=area.value.slice(area.selectionStart,area.selectionEnd);
+    if(!v)throw Error('আগে লেখাটি সিলেক্ট করুন।');
+    area.setRangeText(mark+v+mark,area.selectionStart,area.selectionEnd,'end');area.focus();size()
+   }))
+  }
+  if(photo){
+   area.hidden=true;kind.disabled=true;tools.lastElementChild;
+   const align=el('select'),width=el('select'),alt=el('input'),cap=el('input'),show=el('div');
+   for(const a of ['left','center','right'])align.append(new Option(a,a));
+   for(const w of [35,50,75,100])width.append(new Option(w+'%',w));
+   align.value=photo[1];width.value=photo[2];alt.value=photo[3];cap.value=photo[4];alt.maxLength=250;cap.maxLength=500;
+   const sync=()=>{const a=[photo[0],align.value,Number(width.value),alt.value,cap.value];area.value='!photo:'+encodeURIComponent(JSON.stringify(a));show.replaceChildren(picture(a))};
+   for(const n of [align,width,alt,cap])n.oninput=sync;
+   sync();box.append(show,align,width,label('Alt text',alt),label('Caption / credit',cap),button('Replace image',()=>choosePhoto(v=>{photo[0]=photoData(v)[0];sync()})));
+  }
+  tools.append(button('+ ছবি',()=>choosePhoto(v=>add(idx,'p',v,box,placement.value==='before'))));
+  if(tag!=='h1'&&!seo)tools.append(button('Remove',()=>{if(!area.value||confirm('Remove this block?'))box.remove()}));
+  box.prepend(tools,area,panel);if(after){if(before)after.before(box);else after.after(box);area.focus()}else sheet.append(box);
   requestAnimationFrame(size)
  }
  const readRows=()=>Array.from(sheet.children,b=>[Number(b.dataset.anchor),b.querySelector('select').value,b.querySelector('textarea').value.trim()]);
  const toggle=button('Preview',()=>{
   sheet.hidden=!sheet.hidden;preview.hidden=!sheet.hidden;toggle.textContent=sheet.hidden?'Edit':'Preview';
-  preview.replaceChildren(...readRows().map(([,t,v])=>el(t,v)));
+  preview.replaceChildren(reading(readRows()),proposalInfo({rows:readRows(),backlinks:backlinkRows(),summary:summary.value}));
  });
- const send=button('Submit for review · জমা দিন',async()=>{
-  const rows=readRows();
+ const send=button(pending?'সংশোধন সংরক্ষণ করুন':isNew&&admin?'Save draft':'Submit for review · জমা দিন',async()=>{
+  const rows=isNew?readRows().flatMap(([i,t,v])=>t==='p'&&v?v.split(/\r?\n/).map(x=>x.trim()).filter(Boolean).map(x=>[i,t,x]):[[i,t,v]]):readRows();
+  if(isNew&&!slug.value)slug.value='story-'+Date.now();
   if(rows.some(r=>!r[2]))throw Error('খালি অংশ পূরণ করুন অথবা Remove চাপুন।');
-  const proposal={page:data.page,...doc,proposed:JSON.stringify({fingerprint:source.fingerprint,rows}),note:note.value};
-  if(admin)await review({...proposal,action:'guide'});else await request('/api/suggest-edit',proposal);
+  const proposal={page:data.page,...doc,proposed:JSON.stringify({fingerprint:source.fingerprint,rows,backlinks:backlinkRows(),...(isNew?{slug:slug.value.trim(),summary:summary.value.trim()}:{})}),note:note.value};
+  if(pending)return saveRevision(pending,doc,proposal.proposed);
+  if(isNew&&admin){
+   const content=rows.slice(1).map(([,t,v])=>t==='p'?v:'#'.repeat(Number(t[1]))+' '+v).join('\n');
+   await review({action:'save',title:rows[0][2],summary:summary.value,slug:slug.value,body:content});return home()
+  }
+  if(isNew)await request('/api/suggest-edit',{...proposal,newStory:true});else if(admin)await review({...proposal,action:'guide'});else await request('/api/suggest-edit',proposal);
   header('অনুমোদনের জন্য জমা হয়েছে',admin?null:close());view.append(el('p','অনুমোদন হলে পরিবর্তনগুলো একসঙ্গে প্রকাশিত হবে।'));
   frame.scrollTop=0;window.scrollTo(0,0)
  },'primary');
- bar.append(toggle,link);
- view.append(el('p','একসঙ্গে পুরো লেখা সম্পাদনা করুন। ছবি, টেবিল ও লিংক তাদের জায়গায় থাকবে।'),bar,sheet,preview,label('Note · ঐচ্ছিক',note),send);
+ bar.append(toggle,button('+ কভার ছবি',()=>choosePhoto(v=>{
+  const anchor=sheet.querySelector('[data-seo]')||sheet.firstElementChild;
+  add(Number(anchor.dataset.anchor),'p',v,anchor)
+ })));if(!isNew)bar.append(link);
+ view.append(el('p','একসঙ্গে পুরো লেখা সম্পাদনা করুন। ছবি, টেবিল ও লিংক তাদের জায়গায় থাকবে।'),bar,sheet,preview,button('+ Backlink request',()=>addBack()),el('small','শুধু রিভিউয়ের জন্য। অন্য সাইটে স্বয়ংক্রিয়ভাবে লিংক বসবে না।'),backs,label('Note · ঐচ্ছিক',note),send);
+ if(pending){note.parentElement.remove();bar.append(button('Cancel',()=>load()));window.scrollTo(0,0)}
  note.maxLength=700;
  for(const r of source.rows)add(...r);
+ const titleBox=sheet.firstElementChild;
+ if(isNew){
+  const fields=el('div');fields.append(summary.parentElement,slug.parentElement);titleBox.append(fields)
+ }
+ if(admin&&isNew&&!pending){note.parentElement.remove();backs.previousElementSibling.previousElementSibling.remove();backs.previousElementSibling.remove();backs.remove()}
+ 
 }
 async function suggest(){
  header(t('Suggest an edit','সংশোধনের প্রস্তাব দিন'),close());
@@ -122,127 +291,8 @@ async function suggest(){
 }
 if(!admin){
  trigger.textContent='✎ '+t('Suggest an edit','সংশোধনের প্রস্তাব দিন');
+ const fresh=document.getElementById('tf-new-story');if(fresh)fresh.onclick=startStory;
  trigger.onclick=()=>suggest().catch(e=>status.textContent=e.message);
  frame.addEventListener('close',()=>view.replaceChildren());return;
 }
-const review=o=>request('/api/review-edits',o);
-const slots={top:'Top banner · উপরে',left:'Left banner · বামে',right:'Right banner · ডানে',offer:'Flight offers · অফার'};
-function checks(text,on){
- const input=el('input');input.type='checkbox';input.checked=on;
- const row=el('label','', 'switch');row.append(input,document.createTextNode(' '+text));return {row,input};
-}
-async function showAds(){
- const seq=++sequence;
- const cfg=await review({action:'ads'});
- if(seq===sequence)adsPanel(cfg);
-}
-function adsPanel(cfg,saved=''){
- const seq=++sequence;
- header('Ads · বিজ্ঞাপন',button('Sign out',login));
- const nav=el('div','','row');
- nav.append(button('← Edit requests',()=>load()),button('+ Add ad · নতুন বিজ্ঞাপন',()=>editor({name:'',url:'',group:'top',enabled:true}),'primary'));
- view.append(nav);
- if(saved)view.append(el('p',saved,'new'));
- async function save(op,params={}){
-  const next=await review({action:'ads',op,revision:cfg.revision,...params});
-  if(seq===sequence)adsPanel(next,'Saved · পরিবর্তন সংরক্ষিত হয়েছে।');
- }
- const global=el('div','','box'),enabled=checks('Show ads · সব বিজ্ঞাপন চালু',cfg.enabled),google=checks('Existing AdSense on guides',cfg.google);
- const seconds=el('input');seconds.type='number';seconds.min=2;seconds.max=60;seconds.value=cfg.seconds;
- global.append(enabled.row,google.row,el('small',cfg.googleConfigured?'Publisher ID configured':'No publisher ID configured. This switch does not add AdSense.'),label('Banner rotation · সেকেন্ড (2–60)',seconds),button('Save settings',()=>save('settings',{enabled:enabled.input.checked,google:google.input.checked,seconds:Number(seconds.value)}),'primary'));
- view.append(global);
- if(!cfg.enabled)view.append(el('p','All ads paused · সব বিজ্ঞাপন বন্ধ আছে।','box'));
- const grid=el('div','','adgrid');view.append(grid);
- for(const [group,title] of Object.entries(slots)){
-  const ads=cfg.ads.filter(a=>a.group===group);
-  grid.append(el('h2',title+' ('+ads.length+')','group'));
-  for(const ad of ads){
-   const card=el('div','','adcard');
-   if(ad.image){const img=el('img');img.src=ad.image;img.alt=ad.name;card.append(img)}
-   const name=el('h2',ad.name),state=el('b',!cfg.enabled?'Paused globally':ad.enabled?'● Active':'Paused');
-   card.append(state,name,el('small',new URL(ad.url).hostname));
-   const row=el('div','','row');
-   row.append(button('Edit · পরিবর্তন',()=>editor(ad),'primary'),button(ad.enabled?'Pause':'Enable',()=>save('save',{...ad,enabled:!ad.enabled})));
-   card.append(row);grid.append(card);
-  }
- }
- function editor(ad){
-  header(ad.id?'Edit ad · পরিবর্তন':'New ad · নতুন বিজ্ঞাপন',button('Cancel',()=>adsPanel(cfg)));
-  const name=el('input'),url=el('input'),group=el('select'),file=el('input'),preview=el('img'),hint=el('small'),on=checks('Enabled · চালু',ad.enabled);
-  name.value=ad.name;name.maxLength=150;url.value=ad.url;url.type='url';url.placeholder='https://';url.maxLength=2048;
-  for(const [id,text] of Object.entries(slots))group.add(new Option(text,id));
-  group.value=ad.group;
-  file.type='file';file.accept='image/jpeg,image/png,image/webp';
-  const media=el('div','','adcard');
-  if(ad.image)preview.src=ad.image;else preview.hidden=true;
-  preview.alt='Banner preview';
-  const layout=()=>{media.hidden=group.value==='offer';hint.textContent=(group.value==='top'?'1200 × 150':'300 × 1200')+' px recommended · JPG, PNG, WebP · max 2 MB'};
-  group.onchange=layout;layout();
-  let upload='';
-  const submit=button('Save ad · সংরক্ষণ',async()=>{
-   if(group.value==='offer'&&ad.image&&!confirm('Switch to a text link and remove this banner image?'))return;
-   await save('save',{id:ad.id,name:name.value,url:url.value,enabled:on.input.checked,group:group.value,upload:group.value==='offer'?'':upload});
-  },'primary');
-  file.onchange=async()=>{
-   const f=file.files[0];if(!f)return;
-   submit.disabled=true;status.textContent='';upload='';
-   try{
-    if(f.size>2097152||!['image/jpeg','image/png','image/webp'].includes(f.type))throw Error();
-    const src=await new Promise((resolve,reject)=>{let reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=reject;reader.readAsDataURL(f)});
-    preview.src=src;await preview.decode();preview.hidden=false;upload=src;
-   }catch{status.textContent='Choose a valid JPG, PNG or WebP up to 2 MB.';file.value='';preview.hidden=!ad.image;if(ad.image)preview.src=ad.image;}
-   finally{submit.disabled=false}
-  };
-  media.append(preview,hint,label('Replace image · ছবি পরিবর্তন',file));
-  const row=el('div','','row');row.append(submit);
-  if(ad.id){
-   if(/^(top|left|right|offer)-\d+$/.test(ad.id))row.append(button('Restore original',()=>confirm('Restore original image, position and link?')&&save('restore',{id:ad.id})));
-   row.append(button('Delete',()=>confirm('Permanently remove this ad? Use Pause to keep it for later.')&&save('delete',{id:ad.id}),'danger'));
-  }
-  view.append(label('Position · অবস্থান',group),label('Ad name · নাম',name),label('Destination · HTTPS লিংক',url),on.row,media,row);
-  window.scrollTo(0,0);
- }
- window.scrollTo(0,0);
-}
-
-function login(){
- key='';sequence++;tab='pending';header('Owner panel · কন্ট্রোল প্যানেল');
- const field=el('input');field.type='password';field.autocomplete='current-password';
- const enter=button('Open control panel',async()=>{key=field.value.trim();field.value='';await load();},'primary');
- field.onkeydown=e=>{if(e.key==='Enter')enter.click()};
- view.append(label('Private review key',field),enter);
-}
-async function load(before){
- const version=++sequence,data=await review({action:'list',tab,before});if(version!==sequence)return;
- header('Edit requests · '+data.pending+' pending',button('Sign out',login));
- const menu=el('div','','row');
- for(const [value,name] of [['pending','Pending'],['active','Published'],['history','History']])menu.append(button(name,async()=>{tab=value;await load()},tab===value?'primary':''));
- menu.append(button('Ads · বিজ্ঞাপন',showAds));view.append(menu);
- if(!data.items.length)view.append(el('p','No requests in this view.'));
- for(const item of data.items){
-  let display=item.page;try{display=decodeURI(display)}catch{}
-  const card=el('article'),link=el('a',display);link.href=item.page;link.target='_blank';link.rel='noopener noreferrer';
-  card.append(el('small','#'+item.id+' · '+item.status+' · '+new Date(item.created).toLocaleString()),el('h2'));card.lastChild.append(link);
-  const pair=el('div','','pair');
-  for(const [title,text,cls] of [['Original · আগের লেখা',item.original,'box'],['Suggested · প্রস্তাব',item.proposed,'new']]){
-   const box=el('div','',cls);box.append(el('h2',title),document.createTextNode(text));pair.append(box);
-  }
-  card.append(pair);if(item.note)card.append(el('p','Private note · '+item.note));
-  const actions=el('div','','row');
-  const decide=async action=>{
-   if(action==='approve'){
-    const now=await request(item.page);
-    if(!now.blocks.some(b=>b.block===item.block&&b.base===item.base&&b.text===item.original))throw Error('The original has changed. Reject this suggestion and review the page.');
-   }
-   if(!confirm(({approve:'Publish this revision?',reject:'Reject this suggestion?',undo:'Restore the previous text?'})[action]))return;
-   await review({action,id:item.id});await load();
-  };
-  if(tab==='pending')actions.append(button('Approve · অনুমোদন',()=>decide('approve'),'primary'),button('Reject · বাতিল',()=>decide('reject'),'danger'));
-  if(tab==='active')actions.append(button('Undo · ফিরিয়ে নিন',()=>decide('undo'),'danger'));
-  card.append(actions);view.append(card);
- }
- if(data.more)view.append(button('Older requests',()=>load(data.items.at(-1).id)));
- window.scrollTo(0,0);
-}
-login();
 })();

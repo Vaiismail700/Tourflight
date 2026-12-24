@@ -550,6 +550,7 @@ async function handleRequest(req, res) {
 
   if (['/api/sponsor-banners','/affiliate-links.js','/api/sponsor-image'].includes(u.pathname))
     return visitorEdits.serveAds(req,res,u);
+  if(u.pathname.startsWith('/story-photo/'))return visitorEdits.media(req,res,u);
   if (['/admin/','/review-edits','/articles'].includes(u.pathname)){
     res.writeHead(302,{Location:u.pathname==='/articles'?'/articles/':'/admin','Cache-Control':'no-store'});return res.end();
   }

@@ -99,10 +99,19 @@ function directory(){
    }
   }
  }
+ const region=new Map(Object.entries(require('./hotel-heritage/regions.json')).flatMap(([k,v])=>v.countries.split(' ').map(c=>[c,k])));
+ const existing=new Set(items.map(x=>x[1].replaceAll("'",'%27')));
+ const {cities}=JSON.parse(require('node:zlib').gunzipSync(fs.readFileSync(path.join(__dirname,'hotel-data/cities.json.gz'))));
+ for(const it of items)it[1]=it[1].replaceAll("'",'%27');
+ for(const [city,c] of cities){
+  const url='/hotels/'+region.get(c)+'/'+c.toLowerCase()+'/'+encodeURIComponent(city).replaceAll("'",'%27')+'.html';
+  if(!existing.has(url)&&!(c==='NZ'&&city==='Hamilton, Illinois'))items.push([city+' · '+c+' · Directory',url]);
+ }
  return catalog=items.sort((a,b)=>a[0].localeCompare(b[0]));
 }
 function initStudio(store){
  store.exec(`
+ CREATE TABLE IF NOT EXISTS story_images(id TEXT PRIMARY KEY,bytes BLOB,added INTEGER);
  CREATE TABLE IF NOT EXISTS staff(name TEXT PRIMARY KEY,role TEXT,salt TEXT,digest TEXT,enabled INTEGER);
  CREATE TABLE IF NOT EXISTS sessions(id TEXT PRIMARY KEY,name TEXT,expires INTEGER);
  CREATE TABLE IF NOT EXISTS posts(id INTEGER PRIMARY KEY,slug TEXT UNIQUE,author TEXT,title TEXT,summary TEXT,body TEXT,rev INTEGER,updated INTEGER,published TEXT);
@@ -238,7 +247,7 @@ async function studio(req,res,o){
    const r=read("SELECT * FROM edits WHERE id=? AND status='pending'",o.id);
    const b=o.source;
    if(!r||hash(r.proposed)!==o.version||!b||r.block!==b.block||r.original!==b.text||r.base!==b.base)fail(409,'Refresh pending requests.');
-   const proposed=submit({...b,page:r.page,proposed:o.proposed},true);
+   const proposed=r.block==='new'?newStory(o,r):submit({...b,page:r.page,proposed:o.proposed},true);
    run('INSERT OR IGNORE INTO first_submission VALUES(?,?)',r.id,r.proposed);
    run('UPDATE edits SET proposed=? WHERE id=?',proposed,r.id);
    run('DELETE FROM flags WHERE id=?',r.id);
@@ -248,6 +257,75 @@ async function studio(req,res,o){
  allow(can('approve')&&['approve','reject','undo'].includes(action));
  return send(transaction(()=>{const result=decide(o);audit(name,action,o.id);return result}));
 }
+function safeLink(v){
+ try{
+  if(typeof v!=='string'||v.length>2000||/[\s"'<>\\()]/.test(v)||!/^https?:\/\//i.test(v))return false;
+  const u=new URL(v);return !u.username&&!u.password&&u.href;
+ }catch{return false}
+}
+function media(req,res,u){
+ res.setHeader('X-Content-Type-Options','nosniff');
+ res.setHeader('Content-Security-Policy',"default-src 'none'; sandbox");
+ res.setHeader('X-Robots-Tag','noindex');
+ const id=u.pathname.split('/').pop();
+ const row=db&&/^[a-f0-9]{64}$/.test(id)&&read('SELECT bytes FROM story_images WHERE id=?',id);
+ if(!row){res.writeHead(404);return res.end()}
+ res.writeHead(200,{'Content-Type':'image/jpeg','Cache-Control':'private,max-age=86400'});res.end(row.bytes)
+}
+function storePhoto(o){
+ const bytes=Buffer.from(field(o.photo,1080000),'base64');
+ if(bytes.length<32||bytes.length>800000||bytes.readUIntBE(0,3)!==0xffd8ff||bytes.readUInt16BE(bytes.length-2)!==0xffd9)fail(400,'Use a JPEG image under 800 KB.');
+ const id=random();
+ if(read('SELECT count(*) n FROM story_images WHERE added>?',Date.now()-86400000).n>=500)fail(429,'Photo limit reached.');
+ run('INSERT INTO story_images VALUES(?,?,?)',id,bytes,Date.now());return {id};
+}
+function parsePhoto(v){
+ if(!v.startsWith('!photo:'))return null;
+ try{
+  const [id,align,width,alt,caption]=JSON.parse(decodeURIComponent(v.slice(7)));
+  if(!/^[a-f0-9]{64}$/.test(id)||!['left','center','right'].includes(align)||![35,50,75,100].includes(width)||typeof alt!=='string'||typeof caption!=='string'||alt.length>250||caption.length>500)return null;
+  return {id,align,width,alt,caption};
+ }catch{return null}
+}
+function photoHTML(p){
+ const margin=p.align==='left'?'0 auto 0 0':p.align==='right'?'0 0 0 auto':'auto';
+ return '<span style="display:block;width:'+p.width+'%;margin:'+margin+';text-align:center"><img loading="lazy" src="/story-photo/'+p.id+'" alt="'+escape(p.alt).replaceAll('"','&quot;')+'" style="display:block;width:100%;height:auto;border-radius:10px"><small>'+escape(p.caption)+'</small></span>';
+}
+function styled(v){return escape(v).replace(/\*\*([^*\n]+)\*\*/g,'<strong>$1</strong>').replace(/__([^_\n]+)__/g,'<em>$1</em>')}
+function rich(v){
+ const photo=parsePhoto(v);
+ if(photo)return photoHTML(photo);
+
+ let out='',i=0;
+ for(const m of v.matchAll(/\[([^\[\]\n]{1,200})\]\(([^()\n]{1,2000})\)/g)){
+  const url=safeLink(m[2]);if(!url)continue;
+  out+=styled(v.slice(i,m.index))+'<a href="'+escape(url).replaceAll('"','&quot;')+'" rel="ugc nofollow noopener noreferrer" target="_blank">'+escape(m[1])+'</a>';
+  i=m.index+m[0].length;
+ }
+ return out+styled(v.slice(i));
+}
+const emptyDoc=JSON.stringify({fingerprint:'new',rows:[[0,'h1',''],[1,'p','']]});
+function newStory(o,existing){
+ let b;try{b=JSON.parse(o.proposed)}catch{fail(400,'Check article.')}
+ if(!b||typeof b.slug!=='string'||b.slug.length>90||!/^([a-z0-9]+-)*[a-z0-9]+$/.test(b.slug))fail(400,'Choose a short English URL slug.');
+ const page='/articles/'+b.slug;
+ if(existing&&existing.page!==page)fail(400,'URL cannot change.');
+ if(read('SELECT id FROM posts WHERE slug=?',b.slug)||(!existing&&read("SELECT id FROM edits WHERE page=? AND block='new' AND status='pending'",page)))fail(409,'Choose another URL.');
+ if(!Array.isArray(b.rows)||!b.rows.some(r=>Array.isArray(r)&&r[1]==='p')||b.rows.some(r=>!Array.isArray(r)||typeof r[2]!=='string'||/[\r\n]/.test(r[2]))||!b.summary?.trim?.()||b.summary.length>350||b.rows[0]?.[2]?.length>180||b.rows.map(r=>r[2]).join('').length>95000)fail(400,'Add title, summary and paragraphs. Use a separate block for each paragraph.');
+ const proposed=JSON.stringify({fingerprint:'new',slug:b.slug,summary:b.summary,rows:b.rows,backlinks:b.backlinks||[]});
+ const note=String(o.note||'').trim();
+ submit({page,block:'new',base:0,text:emptyDoc,label:'document',proof:sign('article98',page,'new',0,emptyDoc,'document'),proposed,note},true);
+ if(existing)return proposed;
+ if(read("SELECT count(*) n FROM edits WHERE status='pending'").n>=3000)fail(429,'Queue full.');
+ run("INSERT INTO edits(page,block,base,original,proposed,note,status,created) VALUES(?,'new',0,?,?,?,'pending',?)",page,emptyDoc,proposed,note,Date.now());
+ return {ok:true};
+}
+function launchStory(r){
+ const {slug,summary,rows}=JSON.parse(r.proposed);
+ if(read('SELECT id FROM posts WHERE slug=?',slug))fail(409,'URL in use.');
+ const title=rows[0][2],body=rows.slice(1).map(([,t,v])=>t==='p'?v.replace(/^##/,' ##'):'#'.repeat(Number(t[1]))+' '+v).join('\n');
+ run('INSERT INTO posts(slug,author,title,summary,body,rev,updated,published) VALUES(?,?,?,?,?,1,?,?)',slug,'visitor #'+r.id,title,summary,body,Date.now(),JSON.stringify({title,summary,body,rev:1}));
+}
 function journal(req,res,u){
  if(!db){res.writeHead(503);return res.end('Temporarily unavailable')}
  const slug=u.pathname.slice('/articles/'.length);
@@ -255,7 +333,7 @@ function journal(req,res,u){
  if(slug&&!p){res.writeHead(404);return res.end('Article unavailable')}
  const article=p?JSON.parse(p.published):null;
  const title=escape(article?.title||'Travel articles'),desc=escape(article?.summary||'Travel stories from Tourflight').replaceAll('"','&quot;');
- const body=article?article.body.split(/\n+/).filter(Boolean).map(line=>line.startsWith('## ')?'<h2>'+escape(line.slice(3))+'</h2>':'<p>'+escape(line)+'</p>').join(''):all('SELECT slug,published FROM posts WHERE published IS NOT NULL ORDER BY id DESC').map(row=>{
+ const body=article?article.body.split(/\n+/).filter(Boolean).map(line=>(()=>{const h=line.match(/^(#{2,6}) /),tag=h?'h'+h[1].length:'p';return '<'+tag+'>'+escape(h?line.slice(h[0].length):line)+'</'+tag+'>'})()).join(''):all('SELECT slug,published FROM posts WHERE published IS NOT NULL ORDER BY id DESC').map(row=>{
  const a=JSON.parse(row.published);return '<h2><a href="/articles/'+row.slug+'">'+escape(a.title)+'</a></h2><p>'+escape(a.summary)+'</p>'}).join('')||'No articles yet.';
  const result=render(req,res,u,`<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title} | Tourflight</title><meta name="description" content="${desc}"><link rel="canonical" href="https://tourflight.fly/articles/${slug}"><style>body{max-width:720px;margin:auto;padding:6vw;font:18px/1.75 system-ui;color:#142f40;overflow-wrap:anywhere}a{color:#08665e}h1,h2{line-height:1.2}</style></head><body><nav><a href="/">Tourflight</a> / <a href="/articles/">Articles</a></nav><main><h1>${title}</h1>${body}</main></body></html>`);
  if(result!==null){res.writeHead(200,{'Content-Type':'text/html;charset=utf-8','Cache-Control':'no-store'});res.end(result)}
@@ -263,10 +341,10 @@ function journal(req,res,u){
 
 try{
  setup();
- console.log('TF_REVIEW READY v98',process.version);
+ console.log('TF_REVIEW READY v100',process.version);
 }catch(err){
  try{opening?.close()}catch{}
- console.error('TF_REVIEW DISABLED v98 stage='+stage+' code='+(err.code||'CHECK_CONFIG')+' sqlite='+(err.errcode??'-')+' node='+process.version);
+ console.error('TF_REVIEW DISABLED v100 stage='+stage+' code='+(err.code||'CHECK_CONFIG')+' sqlite='+(err.errcode??'-')+' node='+process.version);
 }
 const read=(sql,...args)=>db.prepare(sql).get(...args);
 const run=(sql,...args)=>db.prepare(sql).run(...args);
@@ -287,6 +365,10 @@ function render(req,res,u,body){
  if(!db)return source;
  if(u.pathname==='/'&&read('SELECT 1 FROM posts WHERE published IS NOT NULL LIMIT 1'))source=source.replace(/<\/body>/i,'<nav style="padding:20px;text-align:center"><a href="/articles/">Tourflight travel articles</a></nav></body>');
  const page=u.pathname+(/^([2-9]|[1-9]\d+)$/.test(u.searchParams.get('page')||'')?'?page='+u.searchParams.get('page'):'');
+ const slot=/^\/hotels\/[^/]+\/[a-z]{2}\/[^/]+\.html$/.test(page)&&source.includes('<section id="places-to-stay">')&&!source.includes('<article class="heritage">');
+ if(slot&&(req.headers['x-tourflight-editor']==='1'||current(page,'document'))){
+  source=source.replace('<section id="places-to-stay">','<article class="heritage"><p>Write your article here</p></article><section id="places-to-stay">');
+ }
  const article=(!page.includes('?')&&(
   (u.pathname.startsWith('/hotels/')&&source.includes('<article class="heritage">'))||
   /^\/articles\/[a-z0-9]+(?:-[a-z0-9]+)*$/.test(u.pathname)||
@@ -303,7 +385,7 @@ function render(req,res,u,body){
  const blocks=[],counts=new Map();
  if(editor||live.size){
   // Never replace markup or text controlled by a script, form, or translation key.
-  output=source.replace(/<!--[\s\S]*?-->|<(script|style|textarea|template|noscript|form|svg|select)\b[^>]*>[\s\S]*?<\/\1\s*>|<(h[1-4]|p)(\s[^<>]*?)?>([^<>]+)<\/\2\s*>/gi,(full,skip,tag,attrs='',raw)=>{
+  output=source.replace(/<!--[\s\S]*?-->|<(script|style|textarea|template|noscript|form|svg|select)\b[^>]*>[\s\S]*?<\/\1\s*>|<(h[1-6]|p)(\s[^<>]*?)?>([^<>]+)<\/\2\s*>/gi,(full,skip,tag,attrs='',raw)=>{
    if(!tag||/data-i18n|contenteditable|aria-live|\bhidden\b/i.test(attrs))return full;
    const original=decode(raw.trim());
    if(!original||original.length>6000||original.includes('\u0000'))return full;
@@ -314,10 +396,12 @@ function render(req,res,u,body){
   });
  }
  const doc=live.get('document');
- const start=output.indexOf('<article class="heritage">');
- const end=start<0?-1:output.indexOf('</article>',start);
- if((editor||doc)&&start>=0&&end>start){
-  const matches=[],tags=/<(h[1-4]|p)(\s[^<>]*?)?>([^<>]+)<\/\1\s*>/gi;
+ const journalPage=u.pathname.startsWith('/articles/');
+ const flight=u.pathname.startsWith('/flights/');
+ const start=journalPage?output.indexOf('<main>'):flight?output.indexOf('<article>'):output.indexOf('<article class="heritage">');
+ const end=start<0?-1:output.indexOf(journalPage?'</main>':'</article>',start);
+ if((journalPage||editor||doc)&&start>=0&&end>start){
+  const matches=[],tags=/<(h[1-6]|p)(\s[^<>]*?)?>([^<>]+)<\/\1\s*>/gi;
   const titleAt=output.indexOf('<h1>');
   for(const m of output.matchAll(tags)){
    if(m.index>=end)break;
@@ -325,30 +409,35 @@ function render(req,res,u,body){
    if(/data-i18n|aria-live|hidden|context-link/.test(m[2]||'')||!m[3].trim())continue;
    matches.push(m);
   }
-  const fingerprint=hash(JSON.stringify(matches.map(m=>m[0])));
+  const fingerprint=hash(slot?'slot:'+page:JSON.stringify(matches.map(m=>m[0])));
   const saved=doc?JSON.parse(doc.proposed):null;
   const rows=saved?.fingerprint===fingerprint?saved.rows:matches.map((m,i)=>[i,m[1].toLowerCase(),decode(m[3].trim())]);
   if(editor){
    const text=JSON.stringify({fingerprint,rows}),base=doc?.id||0;
-   json(res,200,{page,blocks,document:{block:'document',label:'document',base,text,proof:sign("article98",page,'document',base,text,'document')}});return null;
+   json(res,200,{page,blocks,slot:slot&&!saved,hotel:u.pathname.startsWith('/hotels/'),document:{block:'document',label:'document',base,text,proof:sign("article98",page,'document',base,text,'document')}});return null;
   }
-  if(saved?.fingerprint===fingerprint){
+  if(journalPage||saved?.fingerprint===fingerprint){
    const groups=matches.map(()=>[]);
    for(const [i,tag,value] of rows)groups[i].push([tag,value]);
    let pos=0,html='';
    matches.forEach((m,i)=>{
     html+=output.slice(pos,m.index);
-    html+=groups[i].map(([tag,value],j)=>'<'+tag+(j?'':m[2]||'')+'>'+escape(value)+'</'+tag+'>').join('');
+    html+=groups[i].map(([tag,value],j)=>'<'+tag+(j?'':m[2]||'')+'>'+rich(value)+'</'+tag+'>').join('');
     pos=m.index+m[0].length;
    });
    output=html+output.slice(pos);
+   if(saved&&u.pathname.startsWith('/hotels/')){
+    const title=escape(rows[0][2]),summary=rows.find(r=>r[0]===1&&r[1]==='p'&&!parsePhoto(r[2]));
+    output=output.replace(/<title>[^<]*<\/title>/,()=>'<title>'+title+' | Tourflight</title>');
+    if(summary)output=output.replace(/<meta name="description" content="[^"]*">/,()=>'<meta name="description" content="'+escape(summary[2]).replaceAll('"','&quot;')+'">');
+   }
   }
  }
  if(editor){json(res,200,{page,blocks});return null;}
- const widget='<div id="tf-contribute" style="display:block;clear:both;text-align:center;padding:12px"><button type="button" style="font:600 15px system-ui;background:#075c59;color:white;border:0;border-radius:24px;padding:11px 20px;cursor:pointer">✎ Suggest an edit</button></div>';
+ const widget='<div id="tf-contribute" style="display:block;clear:both;text-align:center;padding:12px"><button type="button" style="font:600 15px system-ui;background:#075c59;color:white;border:0;border-radius:24px;padding:11px 20px;cursor:pointer">✎ Suggest an edit</button> <button type="button" id="tf-new-story" style="border:1px solid #075c59;border-radius:24px;padding:11px 20px;background:white;color:#075c59;cursor:pointer">+ Write an article</button></div>';
  const insert=/<main\b[^>]*>/i;
  output=output.includes('<main id="res">')?output.replace('<footer>',widget+'<footer>'):insert.test(output)?output.replace(insert,m=>m+widget):output.replace(/<\/body>/i,widget+'</body>');
- return output.replace(/<\/body>/i,'<script src="/tf-feedback.js?v=98" defer></script></body>');
+ return output.replace(/<\/body>/i,'<script src="/tf-feedback.js?v=100" defer></script></body>');
 }
 const hits=new Map();
 function limit(req,type,max){
@@ -371,15 +460,22 @@ function submit(o,validateOnly=false){
  const proposed=typeof o.proposed==='string'?o.proposed.trim():'',note=typeof o.note==='string'?o.note.trim():'';
  if(label==='document'){
   let a,b;try{a=JSON.parse(text);b=JSON.parse(proposed)}catch{fail(400,'Invalid article.')}
-  if(!b||a.fingerprint!==b.fingerprint||!Array.isArray(b.rows)||b.rows.length>1200||!b.rows.length||b.rows.length>a.rows.length+200||JSON.stringify(b.rows)===JSON.stringify(a.rows))fail(400,'Change the article before submitting.');
+  if(!b||a.fingerprint!==b.fingerprint||!Array.isArray(b.rows)||b.rows.length>1200||!b.rows.length||b.rows.length>a.rows.length+200||((!b.backlinks||!b.backlinks.length)&&JSON.stringify(b.rows)===JSON.stringify(a.rows)))fail(400,'Change the article before submitting.');
+  if(b.backlinks!==undefined&&(!Array.isArray(b.backlinks)||b.backlinks.length>15||b.backlinks.some(l=>!l||!safeLink(l.from)||!safeLink(l.to)||new URL(l.to).hostname!=='tourflight.fly'||typeof l.anchor!=='string'||!l.anchor.trim()||l.anchor.length>200)))fail(400,'Check backlink source, target and link text.');
   let last=-1;
   const max=a.rows.at(-1)[0];
   for(const row of b.rows){
    if(!Array.isArray(row)||row.length!==3)fail(400,'Invalid paragraph.');
    const [i,tag,v]=row;
-   if(!Number.isInteger(i)||i<last||i>max||i<0||!['p','h1','h2','h3','h4'].includes(tag)||typeof v!=='string'||!v.trim()||v.length>(tag==='p'?12000:500)||/[\x00-\x08\x0b\x0c\x0e-\x1f\u202a-\u202e]/.test(v))fail(400,'Invalid paragraph or heading.');
+   if(!Number.isInteger(i)||i<last||i>max||i<0||!['p','h1','h2','h3','h4','h5','h6'].includes(tag)||typeof v!=='string'||!v.trim()||v.length>(tag==='p'?12000:500)||/[\x00-\x08\x0b\x0c\x0e-\x1f\u202a-\u202e]/.test(v))fail(400,'Invalid paragraph or heading.');
+   for(const m of v.matchAll(/\[([^\[\]\n]{1,200})\]\(([^)\n]*)\)/g))if(!safeLink(m[2]))fail(400,'Links must use http or https.');
+   if(v.startsWith('!photo:')){
+    const p=parsePhoto(v);
+    if(tag!=='p'||!p||!read('SELECT 1 FROM story_images WHERE id=?',p.id))fail(400,'Invalid photo');
+   }
    last=i;
   }
+  if(a.fingerprint===hash('slot:'+page)&&(!b.rows.some(r=>r[0]===2&&r[1]==='p'&&!parsePhoto(r[2])&&r[2]!=='Write your article here')||!b.rows.some(r=>r[0]===1&&r[1]==='p'&&!parsePhoto(r[2]))))fail(400,'Write a description and article before submitting.');
   if(b.rows[0][0]!==0||b.rows[0][1]!=='h1'||b.rows.slice(1).some(r=>r[1]==='h1'))fail(400,'Keep one main title.');
  }
  if(!proposed||proposed===text.trim()||proposed.length>(label==='document'?450000:label==='p'?6000:300)||note.length>700||/[\x00-\x08\x0b\x0c\x0e-\x1f\u202a-\u202e]/.test(proposed+note))fail(400,'Please enter a different, valid text.');
@@ -397,6 +493,12 @@ function decide(o){
  if(o.action==='approve'&&o.version!==hash(r.proposed))fail(409,'Suggestion changed. Refresh before approving.');
  const {id,page,block,base}=r;
  const active=current(page,block);
+ if(block==='new'&&o.action==='approve'&&r.status==='pending'&&!active)launchStory(r);
+ if(block==='new'&&o.action==='undo'&&active===id){
+  const post=read('SELECT * FROM posts WHERE slug=?',page.slice(10));
+  if(!post||post.rev!==1)fail(409,'Use Unpublish in Articles for a modified post.');
+  run('UPDATE posts SET published=NULL WHERE id=?',post.id);
+ }
  let status;
  if(o.action==='undo'&&r.status==='approved'&&active===id){
   run('DELETE FROM live WHERE page=? AND block=?',page,block);
@@ -415,17 +517,17 @@ async function handle(req,res,u){
  try{
   res.setHeader('Cache-Control','private, no-store');res.setHeader('X-Robots-Tag','noindex, nofollow');
   res.setHeader('Content-Security-Policy',"default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'");
-  if(!db)fail(503,'Tourflight v98: Please check TF_REVIEW in Hostinger Runtime Logs.');
+  if(!db)fail(503,'Tourflight v100: Please check TF_REVIEW in Hostinger Runtime Logs.');
   if(u.pathname==='/admin'&&req.method==='GET'){
    res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});
-   return res.end('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tourflight | Admin</title></head><body style="margin:0;background:#f4f7f7"><main id="tf-review"></main><script src="/tf-studio.js?v=98"></script></body></html>');
+   return res.end('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tourflight | Admin</title></head><body style="margin:0;background:#f4f7f7"><main id="tf-review"></main><script src="/tf-studio.js?v=100"></script></body></html>');
   }
   if(req.method!=='POST')fail(405,'POST required.');
   if(req.headers['sec-fetch-site']&&req.headers['sec-fetch-site']!=='same-origin')fail(403,'Same origin required.');
   if(u.pathname==='/api/suggest-edit'){
-   limit(req,'write',20);const o=await payload(req,1200000);return json(res,201,transaction(()=>submit(o)));
+   const o=await payload(req,1200000);if(o.photo){limit(req,'photos',40);return json(res,201,transaction(()=>storePhoto(o)))}limit(req,'write',20);return json(res,201,transaction(()=>o.newStory===true?newStory(o):submit(o)));
   }
   return await studio(req,res,await payload(req,3000000));
  }catch(e){if(!res.headersSent)json(res,e.status||500,{error:e.status?e.message:'Storage unavailable.'});}
 }
-module.exports={journal,handle,render,serveAds:(req,res,u)=>sponsors.serve(db,req,res,u)};
+module.exports={media,journal,handle,render,serveAds:(req,res,u)=>sponsors.serve(db,req,res,u)};
