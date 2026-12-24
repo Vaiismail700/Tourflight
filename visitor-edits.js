@@ -243,9 +243,30 @@ async function studio(req,res,o){
   return send({resetCount:isOwner?read('SELECT count(*) n FROM reset_requests').n:0,posts:!can('write')&&!can('publish')?[]:all('SELECT id,title,slug,author,rev,updated,published IS NOT NULL AS online, json_extract(published,\'$.rev\') AS liveRev FROM posts WHERE author=? OR ? ORDER BY updated DESC',name,+(can('allPosts')||can('publish'))),
   pending:!can('review')&&!can('approve')?0:read("SELECT count(*) n FROM edits WHERE status='pending'").n});
  }
+ // Bind confirmation to the owner session and the exact account shown.
+ const deletionKey=u=>sign('delete-staff-109',sid,u.name,u.salt,u.display,u.email,u.role,u.enabled,u.rights);
+ if(action==='deleteStaff'){
+  allow(isOwner);
+  const target=field(o.name,32,3);
+  allow(target!==owner);
+  if(o.confirm!==target)fail(400,'Confirm the exact user ID.');
+  return send(transaction(()=>{
+   const row=read('SELECT * FROM staff WHERE name=?',target);
+   if(!row||typeof o.key!=='string'||!eq(deletionKey(row),o.key))fail(409,'Refresh team.');
+   // The prefix cannot be registered as a login. Reusing an ID cannot claim old drafts.
+   const archived='[deleted] @'+target;
+   run('UPDATE posts SET author=? WHERE author=?',archived,target);
+   run('UPDATE flags SET name=? WHERE name=?',archived,target);
+   for(const table of ['sessions','reset_requests','mail_tokens','otp_codes','staff']){
+    run('DELETE FROM '+table+' WHERE name=?',target);
+   }
+   audit(name,'deleted employee',target);
+   return {ok:true};
+  }));
+ }
  if(action==='team'){
   allow(can('users')||can('activity'));
-  return send({requests:isOwner?all('SELECT id,name,created FROM reset_requests ORDER BY created'):[],users:can('users')?all('SELECT name,role,enabled,rights,display,email FROM staff ORDER BY name').map(u=>({...u,rights:u.rights?JSON.parse(u.rights):defaultsFor(u.role)})):[],events:can('activity')?all('SELECT * FROM events ORDER BY id DESC LIMIT 100'):[]});
+  return send({requests:isOwner?all('SELECT id,name,created FROM reset_requests ORDER BY created'):[],users:can('users')?all('SELECT name,role,enabled,rights,display,email,salt FROM staff ORDER BY name').map(({salt,...u})=>({...u,deleteKey:isOwner?deletionKey({...u,salt}):undefined,rights:u.rights?JSON.parse(u.rights):defaultsFor(u.role)})):[],events:can('activity')?all('SELECT * FROM events ORDER BY id DESC LIMIT 100'):[]});
  }
  if(action==='resolveReset'){
   allow(isOwner);
@@ -472,10 +493,10 @@ function journal(req,res,u){
 
 try{
  setup();
- console.log('TF_REVIEW READY v108',process.version);
+ console.log('TF_REVIEW READY v109',process.version);
 }catch(err){
  try{opening?.close()}catch{}
- console.error('TF_REVIEW DISABLED v108 stage='+stage+' code='+(err.code||'CHECK_CONFIG')+' sqlite='+(err.errcode??'-')+' node='+process.version);
+ console.error('TF_REVIEW DISABLED v109 stage='+stage+' code='+(err.code||'CHECK_CONFIG')+' sqlite='+(err.errcode??'-')+' node='+process.version);
 }
 const read=(sql,...args)=>db.prepare(sql).get(...args);
 const run=(sql,...args)=>db.prepare(sql).run(...args);
@@ -648,10 +669,10 @@ async function handle(req,res,u){
  try{
   res.setHeader('Cache-Control','private, no-store');res.setHeader('X-Robots-Tag','noindex, nofollow');
   res.setHeader('Content-Security-Policy',"default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'");
-  if(!db)fail(503,'Tourflight v108: Please check TF_REVIEW in Hostinger Runtime Logs.');
+  if(!db)fail(503,'Tourflight v109: Please check TF_REVIEW in Hostinger Runtime Logs.');
   if(u.pathname==='/admin'&&req.method==='GET'){
    res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});
-   return res.end('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tourflight | Admin</title></head><body style="margin:0;background:#f4f7f7"><main id="tf-review"></main><script src="/tf-studio.js?v=108"></script></body></html>');
+   return res.end('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tourflight | Admin</title></head><body style="margin:0;background:#f4f7f7"><main id="tf-review"></main><script src="/tf-studio.js?v=109"></script></body></html>');
   }
   if(req.method!=='POST')fail(405,'POST required.');
   if(req.headers['sec-fetch-site']&&req.headers['sec-fetch-site']!=='same-origin')fail(403,'Same origin required.');
