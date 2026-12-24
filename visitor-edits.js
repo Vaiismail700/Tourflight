@@ -107,6 +107,7 @@ function initStudio(store){
  CREATE TABLE IF NOT EXISTS sessions(id TEXT PRIMARY KEY,name TEXT,expires INTEGER);
  CREATE TABLE IF NOT EXISTS posts(id INTEGER PRIMARY KEY,slug TEXT UNIQUE,author TEXT,title TEXT,summary TEXT,body TEXT,rev INTEGER,updated INTEGER,published TEXT);
  CREATE TABLE IF NOT EXISTS events(id INTEGER PRIMARY KEY,name TEXT,event TEXT,target TEXT,at INTEGER);
+ CREATE TABLE IF NOT EXISTS first_submission(id INTEGER PRIMARY KEY,submitted TEXT);
  CREATE TABLE IF NOT EXISTS flags(id INTEGER PRIMARY KEY,name TEXT,flag TEXT);
  `);
  if(!store.prepare('PRAGMA table_info(staff)').all().some(x=>x.name==='rights'))store.exec('ALTER TABLE staff ADD COLUMN rights TEXT');
@@ -224,9 +225,25 @@ async function studio(req,res,o){
  if(action==='list'){
   const tab=o.tab==='active'?'l.id=e.id':o.tab==='history'?"e.status!='pending'":"e.status='pending'";
   const before=Number.isSafeInteger(o.before)?o.before:Number.MAX_SAFE_INTEGER;
-  const items=all('SELECT e.*,f.name reviewer,f.flag FROM edits e LEFT JOIN flags f ON e.id=f.id LEFT JOIN live l ON e.id=l.id WHERE '+tab+' AND e.id<? ORDER BY e.id DESC LIMIT 21',before);
-  if(!isOwner)for(const item of items)delete item.note;
+  const items=all('SELECT e.*,s.submitted,f.name reviewer,f.flag FROM edits e LEFT JOIN first_submission s ON e.id=s.id LEFT JOIN flags f ON e.id=f.id LEFT JOIN live l ON e.id=l.id WHERE '+tab+' AND e.id<? ORDER BY e.id DESC LIMIT 21',before);
+  for(const item of items){
+    item.version=hash(item.proposed);
+    if(!isOwner){delete item.note;delete item.submitted}
+   }
   return send({items:items.slice(0,20),more:items.length>20,pending:read("SELECT count(*) AS n FROM edits WHERE status='pending'").n});
+ }
+ if(action==='revise'){
+  allow(isOwner);
+  return send(transaction(()=>{
+   const r=read("SELECT * FROM edits WHERE id=? AND status='pending'",o.id);
+   const b=o.source;
+   if(!r||hash(r.proposed)!==o.version||!b||r.block!==b.block||r.original!==b.text||r.base!==b.base)fail(409,'Refresh pending requests.');
+   const proposed=submit({...b,page:r.page,proposed:o.proposed},true);
+   run('INSERT OR IGNORE INTO first_submission VALUES(?,?)',r.id,r.proposed);
+   run('UPDATE edits SET proposed=? WHERE id=?',proposed,r.id);
+   run('DELETE FROM flags WHERE id=?',r.id);
+   audit(name,'revised suggestion',r.id);return {ok:true};
+  }));
  }
  allow(can('approve')&&['approve','reject','undo'].includes(action));
  return send(transaction(()=>{const result=decide(o);audit(name,action,o.id);return result}));
@@ -246,10 +263,10 @@ function journal(req,res,u){
 
 try{
  setup();
- console.log('TF_REVIEW READY v97',process.version);
+ console.log('TF_REVIEW READY v98',process.version);
 }catch(err){
  try{opening?.close()}catch{}
- console.error('TF_REVIEW DISABLED v97 stage='+stage+' code='+(err.code||'CHECK_CONFIG')+' sqlite='+(err.errcode??'-')+' node='+process.version);
+ console.error('TF_REVIEW DISABLED v98 stage='+stage+' code='+(err.code||'CHECK_CONFIG')+' sqlite='+(err.errcode??'-')+' node='+process.version);
 }
 const read=(sql,...args)=>db.prepare(sql).get(...args);
 const run=(sql,...args)=>db.prepare(sql).run(...args);
@@ -270,6 +287,15 @@ function render(req,res,u,body){
  if(!db)return source;
  if(u.pathname==='/'&&read('SELECT 1 FROM posts WHERE published IS NOT NULL LIMIT 1'))source=source.replace(/<\/body>/i,'<nav style="padding:20px;text-align:center"><a href="/articles/">Tourflight travel articles</a></nav></body>');
  const page=u.pathname+(/^([2-9]|[1-9]\d+)$/.test(u.searchParams.get('page')||'')?'?page='+u.searchParams.get('page'):'');
+ const article=(!page.includes('?')&&(
+  (u.pathname.startsWith('/hotels/')&&source.includes('<article class="heritage">'))||
+  /^\/articles\/[a-z0-9]+(?:-[a-z0-9]+)*$/.test(u.pathname)||
+  /^\/flights\/[a-z0-9-]+-flights\.html$/.test(u.pathname)
+ ));
+ if(!article){
+  if(req.headers['x-tourflight-editor']==='1'){json(res,403,{error:'Only individual articles accept suggestions.'});return null}
+  return source;
+ }
  const editor=req.headers['x-tourflight-editor']==='1';
  res.setHeader('Vary',[res.getHeader('Vary'),'X-Tourflight-Editor'].filter(Boolean).join(', '));
  const live=new Map(db.prepare('SELECT l.block,l.id,e.proposed FROM live l JOIN edits e ON e.id=l.id WHERE l.page=?').all(page).map(r=>[r.block,r]));
@@ -283,7 +309,7 @@ function render(req,res,u,body){
    if(!original||original.length>6000||original.includes('\u0000'))return full;
    const key=hash(tag+'|'+original),n=counts.get(key)||0;counts.set(key,n+1);
    const block=key+'.'+n,entry=live.get(block),base=entry?.id||0,text=entry?.proposed||original;
-   if(editor){const label=tag.toLowerCase();blocks.push({block,base,text,label,proof:sign(page,block,base,text,label)});}
+   if(editor){const label=tag.toLowerCase();blocks.push({block,base,text,label,proof:sign("article98",page,block,base,text,label)});}
    return entry?'<'+tag+attrs+'>'+escape(text)+'</'+tag+'>':full;
   });
  }
@@ -304,7 +330,7 @@ function render(req,res,u,body){
   const rows=saved?.fingerprint===fingerprint?saved.rows:matches.map((m,i)=>[i,m[1].toLowerCase(),decode(m[3].trim())]);
   if(editor){
    const text=JSON.stringify({fingerprint,rows}),base=doc?.id||0;
-   json(res,200,{page,blocks,document:{block:'document',label:'document',base,text,proof:sign(page,'document',base,text,'document')}});return null;
+   json(res,200,{page,blocks,document:{block:'document',label:'document',base,text,proof:sign("article98",page,'document',base,text,'document')}});return null;
   }
   if(saved?.fingerprint===fingerprint){
    const groups=matches.map(()=>[]);
@@ -322,7 +348,7 @@ function render(req,res,u,body){
  const widget='<div id="tf-contribute" style="display:block;clear:both;text-align:center;padding:12px"><button type="button" style="font:600 15px system-ui;background:#075c59;color:white;border:0;border-radius:24px;padding:11px 20px;cursor:pointer">✎ Suggest an edit</button></div>';
  const insert=/<main\b[^>]*>/i;
  output=output.includes('<main id="res">')?output.replace('<footer>',widget+'<footer>'):insert.test(output)?output.replace(insert,m=>m+widget):output.replace(/<\/body>/i,widget+'</body>');
- return output.replace(/<\/body>/i,'<script src="/tf-feedback.js?v=97" defer></script></body>');
+ return output.replace(/<\/body>/i,'<script src="/tf-feedback.js?v=98" defer></script></body>');
 }
 const hits=new Map();
 function limit(req,type,max){
@@ -339,9 +365,9 @@ async function payload(req,max=60000){
  try{const o=JSON.parse(Buffer.concat(parts));if(o&&typeof o==='object')return o;}catch{}
  fail(400,'Invalid request.');
 }
-function submit(o){
+function submit(o,validateOnly=false){
  const {page,block,base,text,label,proof}=o;
- if(typeof page!=='string'||page.length>2000||!/^\/(?!\/)/.test(page)||typeof text!=='string'||typeof block!=='string'||!Number.isSafeInteger(base)||typeof proof!=='string'||!eq(sign(page,block,base,text,label),proof))fail(400,'Reload the page before editing.');
+ if(typeof page!=='string'||page.length>2000||!/^\/(?!\/)/.test(page)||typeof text!=='string'||typeof block!=='string'||!Number.isSafeInteger(base)||typeof proof!=='string'||!eq(sign("article98",page,block,base,text,label),proof))fail(400,'Reload the page before editing.');
  const proposed=typeof o.proposed==='string'?o.proposed.trim():'',note=typeof o.note==='string'?o.note.trim():'';
  if(label==='document'){
   let a,b;try{a=JSON.parse(text);b=JSON.parse(proposed)}catch{fail(400,'Invalid article.')}
@@ -358,6 +384,7 @@ function submit(o){
  }
  if(!proposed||proposed===text.trim()||proposed.length>(label==='document'?450000:label==='p'?6000:300)||note.length>700||/[\x00-\x08\x0b\x0c\x0e-\x1f\u202a-\u202e]/.test(proposed+note))fail(400,'Please enter a different, valid text.');
  if(current(page,block)!==base)fail(409,'This text changed. Refresh and try again.');
+ if(validateOnly)return proposed;
  if(read("SELECT id FROM edits WHERE page=? AND block=? AND proposed=? AND status='pending'",page,block,proposed))fail(409,'Already awaiting review.');
  if(read("SELECT count(*) AS n FROM edits WHERE status='pending'").n>=3000)fail(429,'Review queue full.');
  run("INSERT INTO edits(page,block,base,original,proposed,note,status,created) VALUES(?,?,?,?,?,?,'pending',?)",page,block,base,text,proposed,note,Date.now());
@@ -367,6 +394,7 @@ function decide(o){
  if(!Number.isSafeInteger(o.id))fail(400,'Select a request.');
  const r=read('SELECT * FROM edits WHERE id=?',o.id);
  if(!r)fail(404,'Not found.');
+ if(o.action==='approve'&&o.version!==hash(r.proposed))fail(409,'Suggestion changed. Refresh before approving.');
  const {id,page,block,base}=r;
  const active=current(page,block);
  let status;
@@ -387,10 +415,10 @@ async function handle(req,res,u){
  try{
   res.setHeader('Cache-Control','private, no-store');res.setHeader('X-Robots-Tag','noindex, nofollow');
   res.setHeader('Content-Security-Policy',"default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'");
-  if(!db)fail(503,'Tourflight v97: Please check TF_REVIEW in Hostinger Runtime Logs.');
+  if(!db)fail(503,'Tourflight v98: Please check TF_REVIEW in Hostinger Runtime Logs.');
   if(u.pathname==='/admin'&&req.method==='GET'){
    res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});
-   return res.end('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tourflight | Admin</title></head><body style="margin:0;background:#f4f7f7"><main id="tf-review"></main><script src="/tf-studio.js?v=97"></script></body></html>');
+   return res.end('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tourflight | Admin</title></head><body style="margin:0;background:#f4f7f7"><main id="tf-review"></main><script src="/tf-studio.js?v=98"></script></body></html>');
   }
   if(req.method!=='POST')fail(405,'POST required.');
   if(req.headers['sec-fetch-site']&&req.headers['sec-fetch-site']!=='same-origin')fail(403,'Same origin required.');

@@ -42,12 +42,12 @@ async function request(url,obj){
  return data;
 }
 const close=()=>button(t('Close','বন্ধ করুন'),()=>frame.close());
-function fullGuide(data){
+function fullGuide(data,pending){
  const doc=data.document;
  if(!doc)throw Error('Full guide not available.');
  header('পুরো গাইড সম্পাদনা',admin?null:close());
  const sheet=el('div'),note=el('textarea'),bar=el('div','','row'),preview=el('div');
- const source=JSON.parse(doc.text);
+ const source=JSON.parse(pending?pending.proposed:doc.text);
  const link=el('a','মূল পেজ ↗');link.href=data.page;link.target='_blank';link.rel='noopener';
  css.textContent+=' .paper{border-bottom:1px solid #deebe8;padding:12px 0}.paper textarea{border:1px solid transparent;background:#f6faf9;line-height:1.55;overflow:hidden}.paper select{width:auto;margin:0}.paper .row{margin:0;gap:5px}.paper button,.paper select{font-size:13px;padding:5px 9px;min-height:35px}';
  if(!admin)frame.style.width='min(900px,96vw)';
@@ -68,16 +68,18 @@ function fullGuide(data){
   sheet.hidden=!sheet.hidden;preview.hidden=!sheet.hidden;toggle.textContent=sheet.hidden?'Edit':'Preview';
   preview.replaceChildren(...readRows().map(([,t,v])=>el(t,v)));
  });
- const send=button('Submit for review · জমা দিন',async()=>{
+ const send=button(pending?'সংশোধন সংরক্ষণ করুন':'Submit for review · জমা দিন',async()=>{
   const rows=readRows();
   if(rows.some(r=>!r[2]))throw Error('খালি অংশ পূরণ করুন অথবা Remove চাপুন।');
   const proposal={page:data.page,...doc,proposed:JSON.stringify({fingerprint:source.fingerprint,rows}),note:note.value};
+  if(pending)return saveRevision(pending,doc,proposal.proposed);
   if(admin)await review({...proposal,action:'guide'});else await request('/api/suggest-edit',proposal);
   header('অনুমোদনের জন্য জমা হয়েছে',admin?null:close());view.append(el('p','অনুমোদন হলে পরিবর্তনগুলো একসঙ্গে প্রকাশিত হবে।'));
   frame.scrollTop=0;window.scrollTo(0,0)
  },'primary');
  bar.append(toggle,link);
  view.append(el('p','একসঙ্গে পুরো লেখা সম্পাদনা করুন। ছবি, টেবিল ও লিংক তাদের জায়গায় থাকবে।'),bar,sheet,preview,label('Note · ঐচ্ছিক',note),send);
+ if(pending){note.parentElement.remove();bar.append(button('Cancel',()=>load()));window.scrollTo(0,0)}
  note.maxLength=700;
  for(const r of source.rows)add(...r);
 }
@@ -315,6 +317,20 @@ async function team(){
  if(can('activity'))view.append(el('h2','সাম্প্রতিক ১০০টি কাজ'));
  for(const e of data.events)view.append(el('p',new Date(e.at).toLocaleString()+' · '+e.name+' · '+e.event+' '+e.target))
 }
+async function saveRevision(item,source,proposed){
+ await review({action:'revise',id:item.id,version:item.version,source,proposed});
+ tab='pending';await load();status.textContent='সংশোধন সংরক্ষিত। প্রকাশ করতে Approve চাপুন।';
+}
+async function revise(item){
+ const now=await request(item.page);
+ const source=[...now.blocks,now.document].find(b=>b&&b.block===item.block&&b.text===item.original&&b.base===item.base);
+ if(!source)throw Error('Original changed. Refresh the page.');
+ if(source.label==='document')return fullGuide(now,item);
+ header('প্রস্তাব সম্পাদনা');
+ const text=el('textarea');text.rows=12;text.value=item.proposed;
+ view.append(el('p',item.original),label('প্রস্তাবিত লেখা',text),row(button('সংশোধন সংরক্ষণ করুন',()=>saveRevision(item,source,text.value),'primary'),button('Cancel',()=>load())));
+ window.scrollTo(0,0);
+}
 async function load(before){
  const version=++sequence,data=await review({action:'list',tab,before});if(version!==sequence)return;
  header('Edit requests · '+data.pending+' pending',button('Sign out',login));
@@ -338,8 +354,14 @@ async function load(before){
     if(![...now.blocks,...(now.document?[now.document]:[])].some(b=>b.block===item.block&&b.base===item.base&&b.text===item.original))throw Error('The original has changed. Reject this suggestion and review the page.');
    }
    if(!confirm(({approve:'Publish this revision?',reject:'Reject this suggestion?',undo:'Restore the previous text?'})[action]))return;
-   await review({action,id:item.id});await load();
+   await review({action,id:item.id,version:item.version});await load();
   };
+  if(item.submitted){
+   const old=el('details');old.append(el('summary','প্রথমে জমা দেওয়া প্রস্তাব'));
+   if(item.block==='document')for(const [,tag,value] of JSON.parse(item.submitted).rows)old.append(el(tag,value));
+   else old.append(el('p',item.submitted));card.append(old);
+  }
+  if(ownerMode()&&tab==='pending')actions.append(button('Edit suggestion · সম্পাদনা',()=>revise(item)));
   if(item.flag)card.append(el('p',item.reviewer+' · '+item.flag));
   if(!can('approve')&&tab==='pending')for(const flag of ['Recommend','Needs work'])actions.append(button(flag,async()=>{await review({action:'flag',id:item.id,flag});await load()}));
   if(can('approve')&&tab==='pending')actions.append(button('Approve · অনুমোদন',()=>decide('approve'),'primary'),button('Reject · বাতিল',()=>decide('reject'),'danger'));
