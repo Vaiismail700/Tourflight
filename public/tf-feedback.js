@@ -6,7 +6,7 @@ const bn=document.documentElement.lang==='bn'||navigator.language.startsWith('bn
 const t=(en,bd)=>bn?bd:en;
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text)n.textContent=text;if(cls)n.className=cls;return n};
 const frame=admin||el('dialog');if(!admin){
- frame.style.cssText='width:min(650px,94vw);max-height:89dvh;padding:0;border:0;border-radius:20px;margin:auto;overflow:auto;box-shadow:0 20px 100px #001d3680';
+ frame.style.cssText='width:min(650px,94vw);max-height:89vh;max-height:89dvh;overscroll-behavior:contain;scroll-padding-top:76px;padding:0;border:0;border-radius:20px;margin:auto;overflow:auto;box-shadow:0 20px 100px #001d3680';
  document.body.append(frame);
 }
 const root=el('div');
@@ -24,12 +24,21 @@ label{display:block;font-weight:600;margin:14px 0}label>*{font-weight:400}articl
 a{color:#075965}header{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:16px}header b{letter-spacing:.13em;font-size:13px}
 [role=status]{color:#9b351e;font-weight:600;margin:8px 0}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #299f99;outline-offset:2px}`);
 css.textContent+=' .switch input{display:inline;width:20px;height:20px;vertical-align:middle;accent-color:#06665f}.adgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr));gap:16px}.group{grid-column:1/-1;font-size:19px;margin:14px 0 0}.adcard{border:1px solid #d0dfdf;border-radius:14px;padding:15px;min-width:0}.adcard img:not([hidden]){width:100%;height:175px;border-radius:8px;background:#f1f5f7;object-fit:contain;display:block;margin-bottom:12px}.adcard .row{margin-bottom:0}.adcard b{font-size:13px}.adcard h2{margin:4px 0}.box input[type=number]{max-width:130px}';
+css.textContent+=`
+section{--edge:clamp(16px,4vw,32px);padding-top:0}
+header{position:sticky;top:0;z-index:100;background:#fff;margin-inline:calc(-1 * var(--edge));padding:9px var(--edge);border-bottom:1px solid #d7e6e4;box-shadow:0 4px 10px #10383b0a}
+header b{font-size:clamp(10px,3vw,13px);letter-spacing:.09em}
+button.dismiss{display:grid;place-items:center;width:46px;height:46px;min-width:46px;flex:none;border-radius:50%;border:1px solid #beddd7;color:#075950;background:#e9f7f4;padding:0;box-shadow:0 2px 5px #0c47451a;touch-action:manipulation}
+button.dismiss:hover,button.dismiss:active{background:#086258;color:white}
+button.dismiss:focus-visible{outline:3px solid #107d72;outline-offset:2px}
+.dismiss svg{display:block;pointer-events:none}
+`;
 const view=el('section'),status=el('div');status.setAttribute('role','status');tree.append(css,view);
 const button=(text,fn,cls)=>{let b=el('button',text,cls);b.type='button';b.onclick=async()=>{b.disabled=true;status.textContent='';try{await fn()}catch(e){status.textContent=e.message;status.scrollIntoView({block:'nearest'})}finally{b.disabled=false}};return b};
 const label=(text,n)=>{const l=el('label',text);l.append(n);return l};
 function header(title,action){
  const h=el('header');h.append(el('b','TOURFLIGHT  /  '+(admin?'REVIEW':'COMMUNITY')));if(action)h.append(action);
- status.textContent='';view.replaceChildren(h,el('h1',title),status);
+ status.textContent='';view.replaceChildren(h,el('h1',title),status);frame.scrollTop=0;frame.setAttribute('aria-label',title);
 }
 let key='',tab='pending',sequence=0;
 async function request(url,obj){
@@ -41,7 +50,12 @@ async function request(url,obj){
  if(!res.ok)throw Error(data.error||'Request failed.');
  return data;
 }
-const close=()=>button(t('Close','বন্ধ করুন'),()=>frame.close());
+const close=()=>{
+ const name=t('Close','বন্ধ করুন'),b=button('',()=>frame.close(),'dismiss');
+ b.title=name;b.setAttribute('aria-label',name);
+ b.innerHTML='<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.35" stroke-linecap="round"><path d="M6 6L18 18M18 6L6 18"/></svg>';
+ return b;
+};
 function webURL(s){
  try{const u=new URL(s);return /^https?:$/.test(u.protocol)&&!u.username&&!u.password&&!/[\s"'<>\\()]/.test(s)&&u.href}catch{return null}
 }

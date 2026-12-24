@@ -389,7 +389,13 @@ function login(){
   pw.value='';key=data.token;me={name:data.name,role:data.role,rights:data.rights};await home()
  },'primary');
  pw.onkeydown=e=>{if(e.key==='Enter')enter.click()};
- view.append(label('Username',user),label('Password',pw),enter);
+ const email=input('','email');email.autocomplete='email';
+ const mail=button('ইমেইলে লগইন লিংক পাঠান',async()=>{
+  await review({action:'mail',email:email.value});
+  status.textContent='সক্রিয় অ্যাকাউন্ট থাকলে ইমেইলে লিংক পাবেন। ১০ মিনিটের মধ্যে খুলুন। স্প্যাম ফোল্ডারও দেখুন।'
+ });
+ email.onkeydown=e=>{if(e.key==='Enter')mail.click()};
+ view.append(label('User ID',user),label('Password',pw),enter,el('hr'),el('h2','পাসওয়ার্ড ছাড়া লগইন'),label('Email',email),mail);
 }
 async function logout(){try{await review({action:'logout'})}finally{login()}}
 async function home(){
@@ -461,6 +467,8 @@ async function team(){
  const labels={write:'নিজের আর্টিকেল লিখুন',allPosts:'অন্যের খসড়া সম্পাদনা (Write সহ)',publish:'সব আর্টিকেল প্রকাশ ও প্রত্যাহার',guides:'গাইড সম্পাদনা ও জমা',review:'পর্যালোচনা ও সুপারিশ',approve:'পর্যালোচনা, অনুমোদন, বাতিল ও Undo',ads:'বিজ্ঞাপন পরিচালনা',users:'ইউজার পরিচালনা',activity:'কাজের ইতিহাস'};
  function form(u){
   const user=input(u?.name||''),pw=input('','password'),role=el('select'),card=el('article'),grid=el('div','','adgrid'),boxes={};
+  const display=input(u?.display||u?.name||''),email=input(u?.email||'','email');
+  pw.minLength=8;pw.maxLength=128;
   user.disabled=!!u;pw.autocomplete='new-password';
   for(const r of ['editor','moderator'])role.append(new Option(r,r));
   role.value=u?.role||'editor';
@@ -476,10 +484,12 @@ async function team(){
    if(!u&&data.users.some(x=>x.name===user.value.trim().toLowerCase()))throw Error('Username taken');
    const rights=toggle?u.rights:Object.keys(boxes).filter(k=>boxes[k].checked);
    if(!toggle&&rights.includes('allPosts')&&!rights.includes('write'))throw Error('Select Write as well.');
-   await review({action:'staff',name:user.value,role:toggle?u.role:role.value,enabled,password:toggle?'':pw.value,rights});await team()
+   if(!toggle&&(!display.value.trim()||!email.value.trim()||!email.checkValidity()))throw Error('নাম ও সঠিক ইমেইল দিন।');
+   if(!toggle&&(!u||pw.value)&&(pw.value.length<8||!/[A-Za-z]/.test(pw.value)||!/[0-9]/.test(pw.value)||!/[!-/:-@[-`{-~]/.test(pw.value)))throw Error('কমপক্ষে ৮ অক্ষর, ইংরেজি বর্ণ, সংখ্যা ও চিহ্ন দিন।');
+   await review({action:'staff',name:user.value,display:toggle?u.display:display.value,email:toggle?u.email:email.value,role:toggle?u.role:role.value,enabled,password:toggle?'':pw.value,rights});await team()
   };
-  card.append(el('h2',u?u.name+' · '+(u.enabled?'Active':'Disabled'):'নতুন ইউজার'),label('Username',user),label('Role · বদলালে ডিফল্ট টিক বসবে',role),label(u?'নতুন পাসওয়ার্ড · ঐচ্ছিক':'Password · 12+ characters',pw),grid);
-  if(locked){pw.disabled=role.disabled=true;card.append(el('small','Owner managed'))}
+  card.append(el('h2',u?u.name+' · '+(u.enabled?'Active':'Disabled'):'নতুন ইউজার'),label('পূর্ণ নাম',display),label('User ID',user),label('Email',email),label('Role · বদলালে ডিফল্ট টিক বসবে',role),label(u?'নতুন পাসওয়ার্ড · ঐচ্ছিক':'Password',pw),el('small','কমপক্ষে ৮ অক্ষর। অন্তত একটি ইংরেজি বর্ণ, একটি সংখ্যা ও একটি চিহ্ন (! @ # ইত্যাদি) আবশ্যক। নমুনা Tora#482 — নিজের আলাদা পাসওয়ার্ড দিন।'),grid);
+  if(locked){display.disabled=email.disabled=pw.disabled=role.disabled=true;card.append(el('small','Owner managed'))}
   else{
    const controls=row(button(u?'Save changes':'Create account',()=>save(u?!!u.enabled:true),'primary'));
    if(u)controls.append(button(u.enabled?'Disable':'Enable',()=>save(!u.enabled,true)));
@@ -557,5 +567,9 @@ async function load(before){
  if(data.more)view.append(button('Older requests',()=>load(data.items.at(-1).id)));
  window.scrollTo(0,0);
 }
-login();
+const code=location.hash.match(/^#signin=([a-f0-9]{64})$/)?.[1];
+if(code){
+ history.replaceState(null,'','/admin');header('Signing in…');
+ review({action:'redeem',code}).then(data=>{key=data.token;me={name:data.name,role:data.role,rights:data.rights};return home()}).catch(e=>{login();status.textContent=e.message});
+}else login();
 })();

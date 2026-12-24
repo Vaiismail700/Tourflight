@@ -113,6 +113,7 @@ function initStudio(store){
  store.exec(`
  CREATE TABLE IF NOT EXISTS story_images(id TEXT PRIMARY KEY,bytes BLOB,added INTEGER);
  CREATE TABLE IF NOT EXISTS staff(name TEXT PRIMARY KEY,role TEXT,salt TEXT,digest TEXT,enabled INTEGER);
+ CREATE TABLE IF NOT EXISTS mail_tokens(id TEXT PRIMARY KEY,name TEXT,email TEXT,expires INTEGER);
  CREATE TABLE IF NOT EXISTS sessions(id TEXT PRIMARY KEY,name TEXT,expires INTEGER);
  CREATE TABLE IF NOT EXISTS posts(id INTEGER PRIMARY KEY,slug TEXT UNIQUE,author TEXT,title TEXT,summary TEXT,body TEXT,rev INTEGER,updated INTEGER,published TEXT);
  CREATE TABLE IF NOT EXISTS events(id INTEGER PRIMARY KEY,name TEXT,event TEXT,target TEXT,at INTEGER);
@@ -120,6 +121,9 @@ function initStudio(store){
  CREATE TABLE IF NOT EXISTS flags(id INTEGER PRIMARY KEY,name TEXT,flag TEXT);
  `);
  if(!store.prepare('PRAGMA table_info(staff)').all().some(x=>x.name==='rights'))store.exec('ALTER TABLE staff ADD COLUMN rights TEXT');
+ for(const column of ['display','email'])if(!store.prepare('PRAGMA table_info(staff)').all().some(x=>x.name===column))store.exec('ALTER TABLE staff ADD COLUMN '+column+' TEXT');
+ store.exec('CREATE UNIQUE INDEX IF NOT EXISTS staff_email ON staff(email COLLATE NOCASE) WHERE email IS NOT NULL');
+
 }
 const all=(sql,...a)=>db.prepare(sql).all(...a);
 const audit=(name,event,target='')=>run('INSERT INTO events(name,event,target,at) VALUES(?,?,?,?)',name,event,String(target),Date.now());
@@ -130,9 +134,49 @@ function field(s,n,min=1){
  return s.trim();
 }
 let busy=0;
+const ownerMail=(process.env.TOURFLIGHT_ADMIN_EMAIL||'').trim().toLowerCase();
+const validMail=v=>typeof v==='string'&&v.length<=254&&/^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/i.test(v);
+function lookupMail(email){
+ if(validMail(ownerMail)&&ownerMail===email)return owner;
+ const n=read('SELECT name FROM staff WHERE email=? AND enabled=1',email)?.name;
+ return n===owner?null:n;
+}
+function issueSession(name){
+ const token=random(),now=Date.now();
+ run('DELETE FROM sessions WHERE expires<=?',now);
+ run('INSERT INTO sessions VALUES(?,?,?)',sign(owner,token),name,now+8*3600000);
+ audit(name,'login');
+ return {token,name,rights:rights(name),role:name===owner?'owner':read('SELECT role FROM staff WHERE name=?',name).role};
+}
+function emailLogin(req,email){
+ limit(req,'mail',20);
+ const api=process.env.RESEND_API_KEY,from=process.env.TOURFLIGHT_MAIL_FROM;
+ if(!api||!validMail(from))fail(503,'Email login is not configured. Use your user ID and password.');
+ if(!validMail(email))fail(400,'Enter a valid email address.');
+ const name=lookupMail(email),now=Date.now();
+ run('DELETE FROM mail_tokens WHERE expires<=?',now);
+ if(!name||read('SELECT 1 FROM mail_tokens WHERE name=? AND expires>?',name,now+540000))return;
+ const plain=random(),id=sign('mail',owner,plain);
+ run('INSERT INTO mail_tokens VALUES(?,?,?,?)',id,name,email,now+600000);
+ const link='https://tourflight.fly/admin#signin='+plain;
+ fetch('https://api.resend.com/emails',{method:'POST',redirect:'error',signal:AbortSignal.timeout(12000),headers:{Authorization:'Bearer '+api,'Content-Type':'application/json'},body:JSON.stringify({from,to:[email],subject:'Tourflight sign-in link',text:'Open this link to sign in to Tourflight. It expires in 10 minutes and works once. Do not forward it. If you did not request it, ignore this message.\n\n'+link})}).then(r=>{if(!r.ok)throw Error();return r.text()}).catch(()=>{run('DELETE FROM mail_tokens WHERE id=?',id);console.error('TF_MAIL delivery failed. Check Resend configuration.')});
+}
 async function studio(req,res,o){
  const action=o.action, now=Date.now();
  const send=x=>json(res,200,x);
+ if(action==='mail'){
+  emailLogin(req,field(o.email,254).toLowerCase());return send({ok:true});
+ }
+ if(action==='redeem'){
+  limit(req,'redeem',30);
+  return send(transaction(()=>{
+   const id=sign('mail',owner,field(o.code,64,64));
+   const item=read('SELECT * FROM mail_tokens WHERE id=? AND expires>?',id,Date.now());
+   if(!item||lookupMail(item.email)!==item.name)fail(401,'Link expired or already used. Request a new one.');
+   run('DELETE FROM mail_tokens WHERE name=?',item.name);
+   return issueSession(item.name);
+  }));
+ }
  if(action==='login'){
   limit(req,'login',30);
   const name=field(o.name,48).toLowerCase(),pw=field(o.password,256);
@@ -145,11 +189,7 @@ async function studio(req,res,o){
    ok=name===owner?eq(secret,pw):staff?.enabled&&eq(digest,staff.digest)&&read('SELECT 1 FROM staff WHERE name=? AND enabled=1 AND digest=?',name,digest);
   }finally{busy--}
   if(!ok)fail(401,'Incorrect username or password.');
-  const token=random();
-  run('DELETE FROM sessions WHERE expires<=?',now);
-  run('INSERT INTO sessions VALUES(?,?,?)',sign(owner,token),name,now+8*3600000);
-  audit(name,'login');
-  return send({token,name,rights:rights(name),role:name===owner?'owner':staff.role});
+  return send(issueSession(name));
  }
  const sid=sign(owner,(req.headers.authorization||'').replace(/^Bearer /,''));
  const session=read('SELECT name FROM sessions WHERE id=? AND expires>?',sid,now);
@@ -165,13 +205,18 @@ async function studio(req,res,o){
  }
  if(action==='team'){
   allow(can('users')||can('activity'));
-  return send({users:can('users')?all('SELECT name,role,enabled,rights FROM staff ORDER BY name').map(u=>({...u,rights:u.rights?JSON.parse(u.rights):defaultsFor(u.role)})):[],events:can('activity')?all('SELECT * FROM events ORDER BY id DESC LIMIT 100'):[]});
+  return send({users:can('users')?all('SELECT name,role,enabled,rights,display,email FROM staff ORDER BY name').map(u=>({...u,rights:u.rights?JSON.parse(u.rights):defaultsFor(u.role)})):[],events:can('activity')?all('SELECT * FROM events ORDER BY id DESC LIMIT 100'):[]});
  }
  if(action==='staff'){
   allow(can('users'));
   const user=field(o.name,32,3).toLowerCase();
   if(!/^[a-z0-9._-]+$/.test(user)||user===owner||!roles.includes(o.role)||typeof o.enabled!=='boolean')fail(400,'Choose a valid staff name and role.');
   const prev=read('SELECT * FROM staff WHERE name=?',user);
+  const display=field(o.display??prev?.display??(prev?user:''),100);
+  const email=field(o.email??prev?.email??(prev?'legacy':''),254).toLowerCase();
+  const legacy=prev&&!prev.email&&email==='legacy';
+  if(!legacy&&(!validMail(email)||email===ownerMail))fail(400,'Enter a valid staff email.');
+  if(o.password&&(typeof o.password!=='string'||o.password.trim()!==o.password||o.password.length<8||!/[a-zA-Z]/.test(o.password)||!/[0-9]/.test(o.password)||!/[!-/:-@[-`{-~]/.test(o.password)))fail(400,'Use 8+ characters including a letter, digit and symbol.');
   const grants=o.rights??(prev?.rights?JSON.parse(prev.rights):defaultsFor(o.role));
   if(!Array.isArray(grants)||grants.some(x=>!powers.includes(x)))fail(400,'Invalid access');
   const permitted=()=>{
@@ -182,12 +227,14 @@ async function studio(req,res,o){
   permitted();
   if(!prev&&!o.password)fail(400,'Password required.');
   const salt=o.password?random():prev.salt;
-  const digest=o.password?await derive(field(o.password,128,12),salt):prev.digest;
+  const digest=o.password?await derive(field(o.password,128,8),salt):prev.digest;
   return send(transaction(()=>{
    allow(read('SELECT 1 FROM sessions WHERE id=? AND expires>?',sid,Date.now()));
    if(JSON.stringify(prev)!==JSON.stringify(read('SELECT * FROM staff WHERE name=?',user)))fail(409,'Refresh team.');
    permitted();
-   run('INSERT OR REPLACE INTO staff(name,role,salt,digest,enabled,rights) VALUES(?,?,?,?,?,?)',user,o.role,salt,digest,+o.enabled,JSON.stringify(grants));
+   if(!legacy&&read('SELECT 1 FROM staff WHERE email=? AND name<>?',email,user))fail(409,'Email already assigned.');
+   run('INSERT OR REPLACE INTO staff(name,role,salt,digest,enabled,rights,display,email) VALUES(?,?,?,?,?,?,?,?)',user,o.role,salt,digest,+o.enabled,JSON.stringify(grants),display,legacy?null:email);
+   run('DELETE FROM mail_tokens WHERE name=?',user);
    run('DELETE FROM sessions WHERE name=?',user);
    audit(name,o.enabled?'set '+o.role+' '+grants.join(','):'disabled',user);return {ok:true};
   }));
@@ -341,10 +388,10 @@ function journal(req,res,u){
 
 try{
  setup();
- console.log('TF_REVIEW READY v100',process.version);
+ console.log('TF_REVIEW READY v102',process.version);
 }catch(err){
  try{opening?.close()}catch{}
- console.error('TF_REVIEW DISABLED v100 stage='+stage+' code='+(err.code||'CHECK_CONFIG')+' sqlite='+(err.errcode??'-')+' node='+process.version);
+ console.error('TF_REVIEW DISABLED v102 stage='+stage+' code='+(err.code||'CHECK_CONFIG')+' sqlite='+(err.errcode??'-')+' node='+process.version);
 }
 const read=(sql,...args)=>db.prepare(sql).get(...args);
 const run=(sql,...args)=>db.prepare(sql).run(...args);
@@ -437,7 +484,7 @@ function render(req,res,u,body){
  const widget='<div id="tf-contribute" style="display:block;clear:both;text-align:center;padding:12px"><button type="button" style="font:600 15px system-ui;background:#075c59;color:white;border:0;border-radius:24px;padding:11px 20px;cursor:pointer">✎ Suggest an edit</button> <button type="button" id="tf-new-story" style="border:1px solid #075c59;border-radius:24px;padding:11px 20px;background:white;color:#075c59;cursor:pointer">+ Write an article</button></div>';
  const insert=/<main\b[^>]*>/i;
  output=output.includes('<main id="res">')?output.replace('<footer>',widget+'<footer>'):insert.test(output)?output.replace(insert,m=>m+widget):output.replace(/<\/body>/i,widget+'</body>');
- return output.replace(/<\/body>/i,'<script src="/tf-feedback.js?v=100" defer></script></body>');
+ return output.replace(/<\/body>/i,'<script src="/tf-feedback.js?v=102" defer></script></body>');
 }
 const hits=new Map();
 function limit(req,type,max){
@@ -517,10 +564,10 @@ async function handle(req,res,u){
  try{
   res.setHeader('Cache-Control','private, no-store');res.setHeader('X-Robots-Tag','noindex, nofollow');
   res.setHeader('Content-Security-Policy',"default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'");
-  if(!db)fail(503,'Tourflight v100: Please check TF_REVIEW in Hostinger Runtime Logs.');
+  if(!db)fail(503,'Tourflight v102: Please check TF_REVIEW in Hostinger Runtime Logs.');
   if(u.pathname==='/admin'&&req.method==='GET'){
    res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});
-   return res.end('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tourflight | Admin</title></head><body style="margin:0;background:#f4f7f7"><main id="tf-review"></main><script src="/tf-studio.js?v=100"></script></body></html>');
+   return res.end('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tourflight | Admin</title></head><body style="margin:0;background:#f4f7f7"><main id="tf-review"></main><script src="/tf-studio.js?v=101"></script></body></html>');
   }
   if(req.method!=='POST')fail(405,'POST required.');
   if(req.headers['sec-fetch-site']&&req.headers['sec-fetch-site']!=='same-origin')fail(403,'Same origin required.');
