@@ -2,9 +2,175 @@
 'use strict';
 const admin=document.getElementById('tf-review'),trigger=document.querySelector('#tf-contribute button');
 if(!admin&&!trigger)return;
-const bn=document.documentElement.lang==='bn'||navigator.language.startsWith('bn');
+let bn=false;
+try{bn=localStorage.getItem('tfAdminLanguage')==='bn'}catch{}
+const lex=new Map(),bound=new WeakMap();
+function pair(k,en,bd){lex.set(k,[en,bd])}
+for(const line of `
+Dashboard|ড্যাশবোর্ড
+Sign out|লগআউট
+User ID|ইউজার আইডি
+Email|ইমেইল
+Password|পাসওয়ার্ড
+Employee list|কর্মীদের তালিকা
++ Create employee|+ নতুন কর্মী যোগ করুন
+Manage|পরিচালনা
+Search by name, ID, email or role|নাম, আইডি, ইমেইল বা রোল দিয়ে খুঁজুন
+No matching employees|কোনো কর্মী মেলেনি
+No employees saved yet|এখনও কোনো কর্মী সংরক্ষিত নেই
+Active|সক্রিয়
+Disabled|নিষ্ক্রিয়
+Enable|চালু করুন
+Disable|বন্ধ করুন
+Save changes|পরিবর্তন সংরক্ষণ
+Create account|অ্যাকাউন্ট তৈরি করুন
+Owner managed|মালিকের নিয়ন্ত্রণে
+editor|সম্পাদক
+moderator|মডারেটর
+Open|খুলুন
+Publish|প্রকাশ
+Unpublish|প্রকাশ প্রত্যাহার
+Save draft|খসড়া সংরক্ষণ
+Edit draft|খসড়া সম্পাদনা
+Preview|প্রিভিউ
+Edit|সম্পাদনা
+Cancel|বাতিল
+Add|যোগ করুন
+Remove|সরান
+Bold|গাঢ়
+Italic|বাঁকা
+Title|শিরোনাম
+SEO description|এসইও বিবরণ
+Link text|লিংকের লেখা
+Destination URL|গন্তব্যের লিংক
+Insert link|লিংক যোগ করুন
+Remove request|অনুরোধ সরান
++ Backlink request|+ ব্যাকলিংকের অনুরোধ
+Replace image|ছবি বদলান
+Alt text|ছবির বিকল্প লেখা
+Caption / credit|ক্যাপশন ও কৃতজ্ঞতা
+Pending|অপেক্ষমাণ
+Published|প্রকাশিত
+History|ইতিহাস
+No requests in this view.|এখানে কোনো অনুরোধ নেই।
+Older requests|আগের অনুরোধ
+Recommend|সুপারিশ করুন
+Needs work|সংশোধন প্রয়োজন
+Delete|মুছুন
+Restore original|আগেরটি ফিরিয়ে আনুন
+Pause|বিরতি
+Paused|বন্ধ
+Paused globally|সব বন্ধ
+● Active|● সক্রিয়
+Existing AdSense on guides|গাইডে বিদ্যমান অ্যাডসেন্স
+Publisher ID configured|পাবলিশার আইডি যুক্ত আছে
+← Edit requests|← সংশোধনের অনুরোধ
+Visitor edits|ভিজিটরের প্রস্তাব
+Live ↗|প্রকাশিত পেজ ↗
+Upload text · TXT / MD|লেখা আপলোড · TXT / MD
+Username taken|ইউজার আইডি ইতিমধ্যে ব্যবহৃত
+Incorrect username or password.|ইউজার আইডি বা পাসওয়ার্ড ঠিক নেই।
+Please sign in again.|আবার লগইন করুন।
+Permission denied.|অনুমতি নেই।
+Email already assigned.|ইমেইল ইতিমধ্যে ব্যবহৃত।
+Email login is not configured. Use your user ID and password.|ইমেইল লগইন চালু নেই। আইডি ও পাসওয়ার্ড ব্যবহার করুন।
+`.trim().split('\n')){const [a,b]=line.split('|');pair(a,a,b)}
+for(const line of `
+সাইন ইন · Tourflight|Sign in · Tourflight
+প্রবেশ করুন|Sign in
+OTP যাচাই করে প্রবেশ করুন|Verify OTP and sign in
+৬ সংখ্যার OTP লিখুন।|Enter the six-digit OTP.
+৬ সংখ্যার OTP|Six-digit OTP
+পাসওয়ার্ড ছাড়া লগইন|Passwordless sign-in
+কন্ট্রোল প্যানেল|Control panel
++ নতুন আর্টিকেল|+ New article
+গাইড সম্পাদনা|Edit guides
+বিজ্ঞাপন|Ads
+Team ও Activity|Employees & activity
+প্রকাশিত লেখা দেখুন ↗|View published articles ↗
+লেখা খুঁজুন|Search articles
+নিজের আর্টিকেল লিখুন|Write own articles
+অন্যের খসড়া সম্পাদনা (Write সহ)|Edit other drafts (requires Write)
+সব আর্টিকেল প্রকাশ ও প্রত্যাহার|Publish and unpublish all articles
+গাইড সম্পাদনা ও জমা|Edit and submit guides
+পর্যালোচনা ও সুপারিশ|Review and recommend
+পর্যালোচনা, অনুমোদন, বাতিল ও Undo|Review, approve, reject and undo
+বিজ্ঞাপন পরিচালনা|Manage ads
+ইউজার পরিচালনা|Manage employees
+কাজের ইতিহাস|View activity
+নতুন ইউজার|New employee
+পূর্ণ নাম|Full name
+Role · বদলালে ডিফল্ট টিক বসবে|Role · changing resets permissions
+নতুন পাসওয়ার্ড · ঐচ্ছিক|New password · optional
+যে কাজের অনুমতি দিতে চান শুধু সেটিতে টিক দিন। পরিবর্তন সংরক্ষণ করলে সেই ইউজারকে আবার লগইন করতে হবে।|Select permissions. After saving changes the employee must sign in again.
+সাম্প্রতিক ১০০টি কাজ|Last 100 activities
+নাম ও সঠিক ইমেইল দিন।|Enter a name and valid email.
+কমপক্ষে ৮ অক্ষর, ইংরেজি বর্ণ, সংখ্যা ও চিহ্ন দিন।|Use at least 8 characters with a letter, number and symbol.
+কমপক্ষে ৮ অক্ষর। অন্তত একটি ইংরেজি বর্ণ, একটি সংখ্যা ও একটি চিহ্ন (! @ # ইত্যাদি) আবশ্যক। নমুনা Tora#482 — নিজের আলাদা পাসওয়ার্ড দিন।|At least 8 characters with a letter, number and symbol. Example Tora#482. Choose your own password.
+বিদ্যমান পেজের লিংক পেস্ট করুন|Paste an existing page URL
+লিংক খুলুন|Open link
+আর্টিকেল লিখুন|Write an article
+শহর খুঁজে নিন|Find a city
++ একদম নতুন পেজ|+ Create a new page
+TXT / MD ফাইল থেকে লিখুন|Import TXT or MD
+নতুন আর্টিকেল|New article
+পুরো গাইড সম্পাদনা|Edit full guide
+নতুন URL · ইংরেজি শিরোনাম থেকে তৈরি হবে|URL generated from the English title
+মূল পেজ ↗|Original page ↗
+আগে লেখাটি সিলেক্ট করুন।|Select text first.
++ ছবি|+ Image
+সংশোধন সংরক্ষণ করুন|Save revision
+খালি অংশ পূরণ করুন অথবা Remove চাপুন।|Fill or remove empty blocks.
+অনুমোদনের জন্য জমা হয়েছে|Submitted for approval
+অনুমোদন হলে পরিবর্তনগুলো একসঙ্গে প্রকাশিত হবে।|Changes will be published together after approval.
++ কভার ছবি|+ Cover image
+একসঙ্গে পুরো লেখা সম্পাদনা করুন। ছবি, টেবিল ও লিংক তাদের জায়গায় থাকবে।|Edit the full text. Existing photos, tables and links stay in place.
+শুধু রিভিউয়ের জন্য। অন্য সাইটে স্বয়ংক্রিয়ভাবে লিংক বসবে না।|For review only. Links are not automatically added to other sites.
+URL · /articles/  যেমন dubai-guide|URL under /articles/ e.g. dubai-guide
+Article · সাবহেডিংয়ের আগে ## লিখুন|Article · use ## before a subheading
+Save draft করার পর ড্যাশবোর্ডে মালিক Publish করতে পারবেন।|After saving a draft, the owner can publish it from the dashboard.
+প্রস্তাব সম্পাদনা|Edit submission
+প্রস্তাবিত লেখা|Proposed text
+প্রথমে জমা দেওয়া প্রস্তাব|Original submission
+OTP সঠিক নয় অথবা মেয়াদ শেষ। প্রয়োজনে নতুন কোড নিন।|Invalid or expired OTP. Request another code if needed.
+`.trim().split('\n')){const [a,b]=line.split('|');pair(a,b,a)}
+pair('Save settings','Save settings','সেটিংস সংরক্ষণ');
+pair('Note · ঐচ্ছিক','Note (optional)','নোট (ঐচ্ছিক)');
+pair('SEO description · সারাংশ','SEO description','এসইও সারাংশ');
+pair('Source URL · কোন সাইটের কোন পেজ থেকে','Source URL','উৎস পেজের লিংক');
+pair('Target URL · Tourflight-এর কোন পেজে','Target URL','গন্তব্য পেজের লিংক');
+pair('Banner rotation · সেকেন্ড (2–60)','Banner rotation in seconds (2–60)','ব্যানার পরিবর্তনের সময় (২–৬০ সেকেন্ড)');
+pair('Published + draft','Published + draft','প্রকাশিত ও খসড়া');
+pair('Draft','Draft','খসড়া');
+function translate(s){
+ if(typeof s!=='string')return s;
+ if(bn&&/^Review · /.test(s))return s.replace('Review','পর্যালোচনা');
+ if(bn&&/^Edit requests · /.test(s))return s.replace('Edit requests','সংশোধন').replace('pending','অপেক্ষমাণ');
+ if(bn&&/^\d+ articles · /.test(s))return s.replace('articles','আর্টিকেল').replace('published','প্রকাশিত');
+ if(lex.has(s))return lex.get(s)[+bn];
+ if(s.startsWith('শহরের নাম লিখুন · '))return s.replace('শহরের নাম লিখুন',bn?'শহরের নাম লিখুন':'Find a city');
+ if(s.startsWith('সংযুক্ত পেজ · '))return s.replace('সংযুক্ত পেজ',bn?'সংযুক্ত পেজ':'Linked page');
+ if(s.startsWith('নতুন আর্টিকেল · '))return s.replace('নতুন আর্টিকেল',bn?'নতুন আর্টিকেল':'New article');
+ if(s.includes(' · ')&&/[ঀ-৿]/.test(s)&&/^[A-Za-z+]/.test(s))return s.split(' · ')[+bn];
+ return s
+}
+function localText(s){
+ const node=document.createTextNode(translate(s));bound.set(node,s);return node
+}
+function languageMenu(){
+ const pick=el('select');pick.style.width='auto';pick.setAttribute('aria-label','Language / ভাষা');
+ pick.append(new Option('English','en'),new Option('বাংলা','bn'));pick.value=bn?'bn':'en';
+ document.documentElement.lang=pick.value;
+ pick.onchange=()=>{
+  bn=pick.value==='bn';document.documentElement.lang=pick.value;
+  try{localStorage.setItem('tfAdminLanguage',pick.value)}catch{}
+  const walker=document.createTreeWalker(view,NodeFilter.SHOW_TEXT);
+  while(walker.nextNode()){const n=walker.currentNode;if(bound.has(n))n.data=translate(bound.get(n))}
+ };
+ return pick
+}
 const t=(en,bd)=>bn?bd:en;
-const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text)n.textContent=text;if(cls)n.className=cls;return n};
+const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text)n.append(localText(text));if(cls)n.className=cls;return n};
 const frame=admin||el('dialog');if(!admin){
  frame.style.cssText='width:min(650px,94vw);max-height:89dvh;padding:0;border:0;border-radius:20px;margin:auto;overflow:auto;box-shadow:0 20px 100px #001d3680';
  document.body.append(frame);
@@ -25,10 +191,10 @@ a{color:#075965}header{display:flex;align-items:center;justify-content:space-bet
 [role=status]{color:#9b351e;font-weight:600;margin:8px 0}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #299f99;outline-offset:2px}`);
 css.textContent+=' .switch input{display:inline;width:20px;height:20px;vertical-align:middle;accent-color:#06665f}.adgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr));gap:16px}.group{grid-column:1/-1;font-size:19px;margin:14px 0 0}.adcard{border:1px solid #d0dfdf;border-radius:14px;padding:15px;min-width:0}.adcard img:not([hidden]){width:100%;height:175px;border-radius:8px;background:#f1f5f7;object-fit:contain;display:block;margin-bottom:12px}.adcard .row{margin-bottom:0}.adcard b{font-size:13px}.adcard h2{margin:4px 0}.box input[type=number]{max-width:130px}';
 const view=el('section'),status=el('div');status.setAttribute('role','status');tree.append(css,view);
-const button=(text,fn,cls)=>{let b=el('button',text,cls);b.type='button';b.onclick=async()=>{b.disabled=true;status.textContent='';try{await fn()}catch(e){status.textContent=e.message;status.scrollIntoView({block:'nearest'})}finally{b.disabled=false}};return b};
+const button=(text,fn,cls)=>{let b=el('button',text,cls);b.type='button';b.onclick=async()=>{b.disabled=true;status.textContent='';try{await fn()}catch(e){status.textContent=translate(e.message);status.scrollIntoView({block:'nearest'})}finally{b.disabled=false}};return b};
 const label=(text,n)=>{const l=el('label',text);l.append(n);return l};
 function header(title,action){
- const h=el('header');h.append(el('b','TOURFLIGHT  /  '+(admin?'REVIEW':'COMMUNITY')));if(me)h.append(button('Dashboard',home),button('Sign out',logout));if(action&&!action.textContent.includes('Sign out'))h.append(action);
+ const h=el('header');h.append(el('b','TOURFLIGHT  /  '+(admin?'REVIEW':'COMMUNITY')));h.style.flexWrap='wrap';h.append(languageMenu());if(me)h.append(button('Dashboard',home),button('Sign out',logout));if(action&&!['Sign out','লগআউট'].includes(action.textContent))h.append(action);
  status.textContent='';view.replaceChildren(h,el('h1',title),status);
 }
 let key='',tab='pending',sequence=0;
@@ -60,14 +226,14 @@ function choosePhoto(done){
   try{
    const file=f.files[0];if(!file)return;
    if(file.size>12000000||!['image/png','image/jpeg','image/webp'].includes(file.type))throw Error('Select JPG, PNG or WebP up to 12 MB.');
-   status.textContent='ছবি প্রস্তুত হচ্ছে…';
+   status.textContent=t('Preparing image…','ছবি প্রস্তুত হচ্ছে…');
    const bitmap=await createImageBitmap(file),c=el('canvas'),scale=Math.min(1,1500/Math.max(bitmap.width,bitmap.height));
    c.width=Math.max(1,Math.round(bitmap.width*scale));c.height=Math.max(1,Math.round(bitmap.height*scale));
    const ctx=c.getContext('2d');ctx.fillStyle='white';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(bitmap,0,0,c.width,c.height);bitmap.close();
    let data=c.toDataURL('image/jpeg',.82);if(data.length>1050000)data=c.toDataURL('image/jpeg',.54);
    const result=await request('/api/suggest-edit',{photo:data.split(',')[1]});
    status.textContent='';done('!photo:'+encodeURIComponent(JSON.stringify([result.id,'center',100,'',''])));
-  }catch(e){status.textContent=e.message;status.scrollIntoView()}
+  }catch(e){status.textContent=translate(e.message);status.scrollIntoView()}
  };f.click()
 }
 function attachBox(){
@@ -161,7 +327,7 @@ function fullGuide(data,pending){
   box.dataset.anchor=String(idx);
   for(const k of tag==='h1'?['h1']:['p','h2','h3','h4','h5','h6'])kind.append(new Option(k==='p'?'Paragraph':k.toUpperCase(),k));
   kind.value=tag;area.value=text;area.rows=1;
-  if(data.slot&&idx===2)area.placeholder='এখানে আর্টিকেল লিখুন';
+  if(data.slot&&idx===2)area.placeholder=t('Write your article here','এখানে আর্টিকেল লিখুন');
   const size=()=>{area.style.fontSize=({h1:28,h2:23,h3:20,h4:18,h5:17,h6:16,p:16})[kind.value]+'px';area.style.fontWeight=kind.value==='p'?400:700;area.style.height='auto';area.style.height=area.scrollHeight+6+'px'};
   if(tag==='h1'&&isNew&&!pending){
    slug.oninput=()=>slug.dataset.manual='yes';
@@ -292,14 +458,14 @@ async function suggest(){
 if(!admin){
  trigger.textContent='✎ '+t('Suggest an edit','সংশোধনের প্রস্তাব দিন');
  const fresh=document.getElementById('tf-new-story');if(fresh)fresh.onclick=startStory;
- trigger.onclick=()=>suggest().catch(e=>status.textContent=e.message);
+ trigger.onclick=()=>suggest().catch(e=>status.textContent=translate(e.message));
  frame.addEventListener('close',()=>view.replaceChildren());return;
 }
 const review=o=>request('/api/review-edits',o);
 const slots={top:'Top banner · উপরে',left:'Left banner · বামে',right:'Right banner · ডানে',offer:'Flight offers · অফার'};
 function checks(text,on){
  const input=el('input');input.type='checkbox';input.checked=on;
- const row=el('label','', 'switch');row.append(input,document.createTextNode(' '+text));return {row,input};
+ const row=el('label','', 'switch');row.append(input,localText(text));return {row,input};
 }
 async function showAds(){
  const seq=++sequence;
@@ -329,7 +495,7 @@ function adsPanel(cfg,saved=''){
   for(const ad of ads){
    const card=el('div','','adcard');
    if(ad.image){const img=el('img');img.src=ad.image;img.alt=ad.name;card.append(img)}
-   const name=el('h2',ad.name),state=el('b',!cfg.enabled?'Paused globally':ad.enabled?'● Active':'Paused');
+   const name=Object.assign(el('h2'),{textContent:ad.name}),state=el('b',!cfg.enabled?'Paused globally':ad.enabled?'● Active':'Paused');
    card.append(state,name,el('small',new URL(ad.url).hostname));
    const row=el('div','','row');
    row.append(button('Edit · পরিবর্তন',()=>editor(ad),'primary'),button(ad.enabled?'Pause':'Enable',()=>save('save',{...ad,enabled:!ad.enabled})));
@@ -390,14 +556,50 @@ function login(){
  },'primary');
  pw.onkeydown=e=>{if(e.key==='Enter')enter.click()};
  const email=input('','email');email.autocomplete='email';
- const mail=button('ইমেইলে লগইন লিংক পাঠান',async()=>{
-  await review({action:'mail',email:email.value});
-  status.textContent='সক্রিয় অ্যাকাউন্ট থাকলে ইমেইলে লিংক পাবেন। ১০ মিনিটের মধ্যে খুলুন। স্প্যাম ফোল্ডারও দেখুন।'
+ const otp=input(),box=el('div');box.hidden=true;
+ otp.inputMode='numeric';otp.autocomplete='one-time-code';otp.maxLength=6;otp.placeholder='000000';
+ otp.style.letterSpacing='0.35em';
+ const verify=button('OTP যাচাই করে প্রবেশ করুন',async()=>{
+  const code=otp.value.trim().replace(/[০-৯]/g,c=>String(c.charCodeAt(0)-2534));
+  if(!/^\d{6}$/.test(code))throw Error('৬ সংখ্যার OTP লিখুন।');
+  const data=await review({action:'redeem',email:email.value,code});
+  otp.value='';key=data.token;me={name:data.name,role:data.role,rights:data.rights};await home();
+ },'primary');
+ box.append(label('৬ সংখ্যার OTP',otp),verify);
+ otp.onkeydown=e=>{if(e.key==='Enter')verify.click()};
+ let deadline=0,last='',sending=false;
+ const timer=el('small');timer.style.cssText='display:block;font-weight:600;color:#086258;margin:10px 0';
+ const normalized=()=>email.value.trim().toLowerCase();
+ const mail=button('Send OTP',async()=>{
+  if(sending||Date.now()<deadline&&last===normalized())return;
+  if(!normalized()||!email.checkValidity())throw Error(t('Enter a valid email.','সঠিক ইমেইল দিন।'));
+  const address=normalized();sending=true;email.disabled=true;
+  try{
+   const data=await review({action:'mail',email:address});
+   last=address;deadline=Date.now()+data.retryMs;
+   try{sessionStorage.setItem('tfOTP',JSON.stringify({address,lastUntil:deadline,until:deadline}))}catch{}
+   status.textContent=t('If your account is active, check your inbox. Codes expire after 5 minutes.','সক্রিয় অ্যাকাউন্ট থাকলে ইমেইল দেখুন। কোডের মেয়াদ ৫ মিনিট।');
+   box.hidden=false;otp.value='';otp.focus()
+  }finally{sending=false;email.disabled=false;setTimeout(tick,0)}
  });
+ function tick(){
+  const left=last===normalized()?Math.max(0,Math.ceil((deadline-Date.now())/1000)):0;
+  mail.disabled=sending||left>0;
+  mail.textContent=last&&last===normalized()?t('Resend OTP','আবার OTP পাঠান'):t('Send OTP','OTP পাঠান');
+  const clock=String(Math.floor(left/60)).padStart(2,'0')+':'+String(left%60).padStart(2,'0');
+  timer.textContent=left?t('Resend in '+clock,'আবার পাঠাতে বাকি '+clock):'';
+ }
+ try{
+  const saved=JSON.parse(sessionStorage.getItem('tfOTP'));
+  if(saved&&saved.until>Date.now()){email.value=last=saved.address;deadline=Math.max(saved.lastUntil,saved.until);box.hidden=false}
+ }catch{}
+ email.oninput=()=>{box.hidden=!last||last!==normalized();otp.value='';tick()};
+ const interval=setInterval(()=>{if(!mail.isConnected)clearInterval(interval);else tick()},250);
+ tick();
  email.onkeydown=e=>{if(e.key==='Enter')mail.click()};
- view.append(label('User ID',user),label('Password',pw),enter,el('hr'),el('h2','পাসওয়ার্ড ছাড়া লগইন'),label('Email',email),mail);
+ view.append(label('User ID',user),label('Password',pw),enter,el('hr'),el('h2','পাসওয়ার্ড ছাড়া লগইন'),label('Email',email),mail,timer,box);
 }
-async function logout(){try{await review({action:'logout'})}finally{login()}}
+async function logout(){try{sessionStorage.removeItem('tfOTP')}catch{}try{await review({action:'logout'})}finally{login()}}
 async function home(){
  const data=await review({action:'home'});sequence++;header('কন্ট্রোল প্যানেল');
  const hero=el('div','','dash');hero.append(el('small',me.name+'  /  '+me.role.toUpperCase()),el('h2',!can('write')&&!can('publish')?'Visitor edits':data.posts.length+' articles · '+data.posts.filter(p=>p.online).length+' published'));
@@ -415,7 +617,7 @@ async function home(){
  filter.oninput=()=>{
   list.replaceChildren();
   for(const p of data.posts.filter(x=>(x.title+' '+x.author).toLowerCase().includes(filter.value.toLowerCase()))){
-   const card=el('article');card.append(el('small',p.author+' · #'+p.id+' · '+(p.online?p.liveRev===p.rev?'Published':'Published + draft':'Draft')+' · '+new Date(p.updated).toLocaleString()),el('h2',p.title));
+   const card=el('article');card.append(el('small',p.author+' · #'+p.id+' · '+(p.online?p.liveRev===p.rev?'Published':'Published + draft':'Draft')+' · '+new Date(p.updated).toLocaleString()),Object.assign(el('h2'),{textContent:p.title}));
    const actions=row(button('Open',async()=>writePost(await review({action:'get',id:p.id}))));
    if(can('publish')){
     for(const action of ['publish','unpublish']){
@@ -465,12 +667,12 @@ async function guides(){
 async function team(){
  const data=await review({action:'team'});header('Team ও Activity');
  const labels={write:'নিজের আর্টিকেল লিখুন',allPosts:'অন্যের খসড়া সম্পাদনা (Write সহ)',publish:'সব আর্টিকেল প্রকাশ ও প্রত্যাহার',guides:'গাইড সম্পাদনা ও জমা',review:'পর্যালোচনা ও সুপারিশ',approve:'পর্যালোচনা, অনুমোদন, বাতিল ও Undo',ads:'বিজ্ঞাপন পরিচালনা',users:'ইউজার পরিচালনা',activity:'কাজের ইতিহাস'};
- function form(u){
+ function form(u,parent){
   const user=input(u?.name||''),pw=input('','password'),role=el('select'),card=el('article'),grid=el('div','','adgrid'),boxes={};
   const display=input(u?.display||u?.name||''),email=input(u?.email||'','email');
   pw.minLength=8;pw.maxLength=128;
   user.disabled=!!u;pw.autocomplete='new-password';
-  for(const r of ['editor','moderator'])role.append(new Option(r,r));
+  for(const r of ['editor','moderator'])role.append(new Option(translate(r),r));
   role.value=u?.role||'editor';
   const locked=!ownerMode()&&u&&(u.name===me.name||u.rights.some(k=>!can(k)||k==='users'));
   for(const [k,v] of Object.entries(labels)){
@@ -495,15 +697,34 @@ async function team(){
    if(u)controls.append(button(u.enabled?'Disable':'Enable',()=>save(!u.enabled,true)));
    card.append(controls)
   }
-  view.append(card)
+  parent.append(card)
  }
- if(can('users')){view.append(el('p','যে কাজের অনুমতি দিতে চান শুধু সেটিতে টিক দিন। পরিবর্তন সংরক্ষণ করলে সেই ইউজারকে আবার লগইন করতে হবে।'));form();data.users.forEach(form)}
+ if(can('users')){
+  const search=input('','search'),list=el('div'),count=el('strong'),newForm=el('details');
+  newForm.append(el('summary','+ Create employee'));
+  newForm.style.cssText='padding:14px;border:1px solid #a5ccc6;border-radius:12px;margin:18px 0;cursor:pointer';
+  view.append(el('h2','Employee list'),count,label('Search by name, ID, email or role',search),list,newForm);
+  function draw(){
+   const q=search.value.trim().toLowerCase(),users=data.users.filter(u=>[u.display,u.name,u.email,u.role,u.role==='editor'?'সম্পাদক':'মডারেটর'].join(' ').toLowerCase().includes(q));
+   count.textContent=users.length+' / '+data.users.length;
+   list.replaceChildren();
+   if(!users.length)list.append(el('p',data.users.length?'No matching employees':'No employees saved yet'));
+   for(const u of users){
+    const card=el('details'),top=el('summary');
+    top.style.cssText='padding:14px 0;cursor:pointer;border-bottom:1px solid #dae5e8';
+    top.append(Object.assign(el('strong'),{textContent:u.display||u.name}),document.createTextNode('  @'+u.name),el('br'),el('small',u.email||'—'),el('br'),el('b',u.role),' · ',el('span',u.enabled?'Active':'Disabled'),'  › ',el('small','Manage'));
+    card.append(top);card.ontoggle=()=>{if(card.open&&card.children.length===1)form(u,card)};
+    list.append(card)
+   }
+  }
+  search.oninput=draw;draw();newForm.append(el('p','যে কাজের অনুমতি দিতে চান শুধু সেটিতে টিক দিন। পরিবর্তন সংরক্ষণ করলে সেই ইউজারকে আবার লগইন করতে হবে।'));form(null,newForm);
+ }
  if(can('activity'))view.append(el('h2','সাম্প্রতিক ১০০টি কাজ'));
  for(const e of data.events)view.append(el('p',new Date(e.at).toLocaleString()+' · '+e.name+' · '+e.event+' '+e.target))
 }
 async function saveRevision(item,source,proposed){
  await review({action:'revise',id:item.id,version:item.version,source,proposed});
- tab='pending';await load();status.textContent='সংশোধন সংরক্ষিত। প্রকাশ করতে Approve চাপুন।';
+ tab='pending';await load();status.textContent=t('Changes saved. Select Approve to publish.','সংশোধন সংরক্ষিত। প্রকাশ করতে Approve চাপুন।');
 }
 async function revise(item){
  if(item.block==='new')return fullGuide({page:item.page,document:{block:'new',text:item.original,base:0}},item);
@@ -567,9 +788,5 @@ async function load(before){
  if(data.more)view.append(button('Older requests',()=>load(data.items.at(-1).id)));
  window.scrollTo(0,0);
 }
-const code=location.hash.match(/^#signin=([a-f0-9]{64})$/)?.[1];
-if(code){
- history.replaceState(null,'','/admin');header('Signing in…');
- review({action:'redeem',code}).then(data=>{key=data.token;me={name:data.name,role:data.role,rights:data.rights};return home()}).catch(e=>{login();status.textContent=e.message});
-}else login();
+login();
 })();
