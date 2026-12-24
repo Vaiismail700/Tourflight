@@ -15,7 +15,7 @@ function decode(s){
 }
 let db,opening,stage='KEY';
 function setup(){
- if(secret.length<24)throw Error();
+ if(secret.length<24||!/^[\x21-\x7e]+$/.test(secret))throw Error();
  stage='SQLITE_MODULE';
  const {DatabaseSync}=require('node:sqlite');
  if(typeof DatabaseSync!=='function')throw Error();
@@ -25,7 +25,7 @@ function setup(){
  if(dir==='HOSTINGER_AUTO'){
   stage='HOSTINGER_LAYOUT';
   const app=fs.realpathSync(__dirname);
-  const match=app.match(/^(.*\/domains\/tourflight\.fly)\/nodejs(?:\/|$)/);
+  const match=app.match(/^(.*\/domains\/tourflight\.fly)\/(?:hbuilds\/[^/]+\/)?nodejs(?:\/|$)/);
   if(!match)throw Error();
   expected=path.join(match[1],'tourflight-private');
   dir=expected;
@@ -64,10 +64,10 @@ function setup(){
 }
 try{
  setup();
- console.log('TF_REVIEW READY',process.version);
+ console.log('TF_REVIEW READY v94',process.version);
 }catch(err){
  try{opening?.close()}catch{}
- console.error('TF_REVIEW DISABLED stage='+stage+' code='+(err.code||'CHECK_CONFIG')+' sqlite='+(err.errcode??'-')+' node='+process.version);
+ console.error('TF_REVIEW DISABLED v94 stage='+stage+' code='+(err.code||'CHECK_CONFIG')+' sqlite='+(err.errcode??'-')+' node='+process.version);
 }
 const read=(sql,...args)=>db.prepare(sql).get(...args);
 const run=(sql,...args)=>db.prepare(sql).run(...args);
@@ -160,7 +160,7 @@ async function handle(req,res,u){
  try{
   res.setHeader('Cache-Control','private, no-store');res.setHeader('X-Robots-Tag','noindex, nofollow');
   res.setHeader('Content-Security-Policy',"default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'");
-  if(!db)fail(503,'Review is disabled. Configure a private directory, review key and Node.js with SQLite.');
+  if(!db)fail(503,'Tourflight v94: Please check TF_REVIEW in Hostinger Runtime Logs.');
   if(u.pathname==='/review-edits'&&req.method==='GET'){
    res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});
    return res.end('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tourflight | Review edits</title></head><body style="margin:0;background:#f4f7f7"><main id="tf-review"></main><script src="/tf-feedback.js"></script></body></html>');
