@@ -142,8 +142,21 @@ pair('Target URL · Tourflight-এর কোন পেজে','Target URL','গ�
 pair('Banner rotation · সেকেন্ড (2–60)','Banner rotation in seconds (2–60)','ব্যানার পরিবর্তনের সময় (২–৬০ সেকেন্ড)');
 pair('Published + draft','Published + draft','প্রকাশিত ও খসড়া');
 pair('Draft','Draft','খসড়া');
+pair('8+ characters with a letter, digit and symbol.','8+ characters with a letter, digit and symbol.','কমপক্ষে ৮ অক্ষর, ইংরেজি বর্ণ, সংখ্যা ও চিহ্ন দিন।');pair('কমপক্ষে ৮ অক্ষর, ইংরেজি বর্ণ, সংখ্যা ও চিহ্ন দিন।','8+ characters with a letter, digit and symbol.','কমপক্ষে ৮ অক্ষর, ইংরেজি বর্ণ, সংখ্যা ও চিহ্ন দিন।');
+pair('Approve and set password','Approve and set password','অনুমোদন ও পাসওয়ার্ড সেট করুন');pair('অনুমোদন ও পাসওয়ার্ড সেট করুন','Approve and set password','অনুমোদন ও পাসওয়ার্ড সেট করুন');
+pair('Decline','Decline','বাতিল');pair('বাতিল','Decline','বাতিল');
+pair('Enter a new password.','Enter a new password.','নতুন পাসওয়ার্ড লিখুন।');pair('নতুন পাসওয়ার্ড লিখুন।','Enter a new password.','নতুন পাসওয়ার্ড লিখুন।');
+pair('Enter your user ID first.','Enter your user ID first.','আগে ইউজার আইডি লিখুন।');pair('আগে ইউজার আইডি লিখুন।','Enter your user ID first.','আগে ইউজার আইডি লিখুন।');
+pair('For an active employee ID, a request goes to the owner. Contact the owner privately.','For an active employee ID, a request goes to the owner. Contact the owner privately.','সক্রিয় কর্মীর আইডি হলে অনুরোধটি অ্যাডমিনের কাছে যাবে। সরাসরি তাঁর সঙ্গে যোগাযোগ করুন।');pair('সক্রিয় কর্মীর আইডি হলে অনুরোধটি অ্যাডমিনের কাছে যাবে। সরাসরি তাঁর সঙ্গে যোগাযোগ করুন।','For an active employee ID, a request goes to the owner. Contact the owner privately.','সক্রিয় কর্মীর আইডি হলে অনুরোধটি অ্যাডমিনের কাছে যাবে। সরাসরি তাঁর সঙ্গে যোগাযোগ করুন।');
+pair('Forgot password?','Forgot password?','পাসওয়ার্ড ভুলে গেছেন?');pair('পাসওয়ার্ড ভুলে গেছেন?','Forgot password?','পাসওয়ার্ড ভুলে গেছেন?');
+pair('New password','New password','নতুন পাসওয়ার্ড');pair('নতুন পাসওয়ার্ড','New password','নতুন পাসওয়ার্ড');
+pair('Password requests','Password requests','পাসওয়ার্ডের অনুরোধ');pair('পাসওয়ার্ডের অনুরোধ','Password requests','পাসওয়ার্ডের অনুরোধ');
+pair('Password updated','Password updated','পাসওয়ার্ড পরিবর্তন হয়েছে');pair('পাসওয়ার্ড পরিবর্তন হয়েছে','Password updated','পাসওয়ার্ড পরিবর্তন হয়েছে');
+pair('Request declined','Request declined','অনুরোধ বাতিল হয়েছে');pair('অনুরোধ বাতিল হয়েছে','Request declined','অনুরোধ বাতিল হয়েছে');
+pair('Verify identity directly before approval. Share the new password privately.','Verify identity directly before approval. Share the new password privately.','আগে কর্মীর পরিচয় যাচাই করুন। নতুন পাসওয়ার্ড গোপনে দিন।');pair('আগে কর্মীর পরিচয় যাচাই করুন। নতুন পাসওয়ার্ড গোপনে দিন।','Verify identity directly before approval. Share the new password privately.','আগে কর্মীর পরিচয় যাচাই করুন। নতুন পাসওয়ার্ড গোপনে দিন।');
 function translate(s){
  if(typeof s!=='string')return s;
+ if(/^(Password requests|পাসওয়ার্ডের অনুরোধ) \(\d+\)$/.test(s))return (bn?'পাসওয়ার্ডের অনুরোধ':'Password requests')+s.slice(s.lastIndexOf(' '));
  if(bn&&/^Review · /.test(s))return s.replace('Review','পর্যালোচনা');
  if(bn&&/^Edit requests · /.test(s))return s.replace('Edit requests','সংশোধন').replace('pending','অপেক্ষমাণ');
  if(bn&&/^\d+ articles · /.test(s))return s.replace('articles','আর্টিকেল').replace('published','প্রকাশিত');
@@ -555,49 +568,13 @@ function login(){
   pw.value='';key=data.token;me={name:data.name,role:data.role,rights:data.rights};await home()
  },'primary');
  pw.onkeydown=e=>{if(e.key==='Enter')enter.click()};
- const email=input('','email');email.autocomplete='email';
- const otp=input(),box=el('div');box.hidden=true;
- otp.inputMode='numeric';otp.autocomplete='one-time-code';otp.maxLength=6;otp.placeholder='000000';
- otp.style.letterSpacing='0.35em';
- const verify=button('OTP যাচাই করে প্রবেশ করুন',async()=>{
-  const code=otp.value.trim().replace(/[০-৯]/g,c=>String(c.charCodeAt(0)-2534));
-  if(!/^\d{6}$/.test(code))throw Error('৬ সংখ্যার OTP লিখুন।');
-  const data=await review({action:'redeem',email:email.value,code});
-  otp.value='';key=data.token;me={name:data.name,role:data.role,rights:data.rights};await home();
- },'primary');
- box.append(label('৬ সংখ্যার OTP',otp),verify);
- otp.onkeydown=e=>{if(e.key==='Enter')verify.click()};
- let deadline=0,last='',sending=false;
- const timer=el('small');timer.style.cssText='display:block;font-weight:600;color:#086258;margin:10px 0';
- const normalized=()=>email.value.trim().toLowerCase();
- const mail=button('Send OTP',async()=>{
-  if(sending||Date.now()<deadline&&last===normalized())return;
-  if(!normalized()||!email.checkValidity())throw Error(t('Enter a valid email.','সঠিক ইমেইল দিন।'));
-  const address=normalized();sending=true;email.disabled=true;
-  try{
-   const data=await review({action:'mail',email:address});
-   last=address;deadline=Date.now()+data.retryMs;
-   try{sessionStorage.setItem('tfOTP',JSON.stringify({address,lastUntil:deadline,until:deadline}))}catch{}
-   status.textContent=t('If your account is active, check your inbox. Codes expire after 5 minutes.','সক্রিয় অ্যাকাউন্ট থাকলে ইমেইল দেখুন। কোডের মেয়াদ ৫ মিনিট।');
-   box.hidden=false;otp.value='';otp.focus()
-  }finally{sending=false;email.disabled=false;setTimeout(tick,0)}
+ const forgot=button(t('Forgot password?','পাসওয়ার্ড ভুলে গেছেন?'),async()=>{
+  if(!user.value.trim()){user.focus();throw Error(t('Enter your user ID first.','আগে ইউজার আইডি লিখুন।'))}
+  pw.value='';
+  await review({action:'forgot',name:user.value.trim()});
+  status.textContent=t('For an active employee ID, a request goes to the owner. Contact the owner privately.','সক্রিয় কর্মীর আইডি হলে অনুরোধটি অ্যাডমিনের কাছে যাবে। সরাসরি তাঁর সঙ্গে যোগাযোগ করুন।');
  });
- function tick(){
-  const left=last===normalized()?Math.max(0,Math.ceil((deadline-Date.now())/1000)):0;
-  mail.disabled=sending||left>0;
-  mail.textContent=last&&last===normalized()?t('Resend OTP','আবার OTP পাঠান'):t('Send OTP','OTP পাঠান');
-  const clock=String(Math.floor(left/60)).padStart(2,'0')+':'+String(left%60).padStart(2,'0');
-  timer.textContent=left?t('Resend in '+clock,'আবার পাঠাতে বাকি '+clock):'';
- }
- try{
-  const saved=JSON.parse(sessionStorage.getItem('tfOTP'));
-  if(saved&&saved.until>Date.now()){email.value=last=saved.address;deadline=Math.max(saved.lastUntil,saved.until);box.hidden=false}
- }catch{}
- email.oninput=()=>{box.hidden=!last||last!==normalized();otp.value='';tick()};
- const interval=setInterval(()=>{if(!mail.isConnected)clearInterval(interval);else tick()},250);
- tick();
- email.onkeydown=e=>{if(e.key==='Enter')mail.click()};
- view.append(label('User ID',user),label('Password',pw),enter,el('hr'),el('h2','পাসওয়ার্ড ছাড়া লগইন'),label('Email',email),mail,timer,box);
+ view.append(label('User ID',user),label('Password',pw),row(enter,forgot));
 }
 async function logout(){try{sessionStorage.removeItem('tfOTP')}catch{}try{await review({action:'logout'})}finally{login()}}
 async function home(){
@@ -608,6 +585,7 @@ async function home(){
  if(can('review')||can('approve'))tools.append(button('Review · '+data.pending,()=>{tab='pending';return load()}));
  if(can('guides'))tools.append(button('গাইড সম্পাদনা',guides));
  if(can('ads'))tools.append(button('বিজ্ঞাপন',showAds));
+ if(ownerMode()&&data.resetCount)tools.append(button(t('Password requests','পাসওয়ার্ডের অনুরোধ')+' ('+data.resetCount+')',team,'primary'));
  if(can('users')||can('activity'))tools.append(button('Team ও Activity',team));
  const link=el('a','প্রকাশিত লেখা দেখুন ↗');link.href='/articles/';link.target='_blank';tools.append(link);
  view.append(hero,tools);
@@ -667,11 +645,27 @@ async function guides(){
 async function team(){
  const data=await review({action:'team'});header('Team ও Activity');
  const labels={write:'নিজের আর্টিকেল লিখুন',allPosts:'অন্যের খসড়া সম্পাদনা (Write সহ)',publish:'সব আর্টিকেল প্রকাশ ও প্রত্যাহার',guides:'গাইড সম্পাদনা ও জমা',review:'পর্যালোচনা ও সুপারিশ',approve:'পর্যালোচনা, অনুমোদন, বাতিল ও Undo',ads:'বিজ্ঞাপন পরিচালনা',users:'ইউজার পরিচালনা',activity:'কাজের ইতিহাস'};
+ if(ownerMode()){
+  view.append(el('h2',t('Password requests','পাসওয়ার্ডের অনুরোধ')+' ('+data.requests.length+')'));
+  if(data.requests.length)view.append(el('p',t('Verify identity directly before approval. Share the new password privately.','আগে কর্মীর পরিচয় যাচাই করুন। নতুন পাসওয়ার্ড গোপনে দিন।')));
+  for(const r of data.requests){
+   const card=el('article'),pw=input('','password'),staff=data.users.find(u=>u.name===r.name);
+   pw.autocomplete='new-password';pw.maxLength=128;
+   const decide=async reject=>{
+    if(!reject&&!pw.value)throw Error(t('Enter a new password.','নতুন পাসওয়ার্ড লিখুন।'));
+    await review({action:'resolveReset',id:r.id,reject,password:reject?'':pw.value});
+    pw.value='';await team();
+    status.textContent=reject?t('Request declined','অনুরোধ বাতিল হয়েছে'):t('Password updated','পাসওয়ার্ড পরিবর্তন হয়েছে');
+   };
+   card.append(el('h3',(staff?.display||'')+' @'+r.name),el('small',new Date(r.created).toLocaleString()),label(t('New password','নতুন পাসওয়ার্ড'),pw),el('small',t('8+ characters with a letter, digit and symbol.','কমপক্ষে ৮ অক্ষর, ইংরেজি বর্ণ, সংখ্যা ও চিহ্ন দিন।')),row(button(t('Approve and set password','অনুমোদন ও পাসওয়ার্ড সেট করুন'),()=>decide(false),'primary'),button(t('Decline','বাতিল'),()=>decide(true))));
+   view.append(card);
+  }
+ }
  function form(u,parent){
   const user=input(u?.name||''),pw=input('','password'),role=el('select'),card=el('article'),grid=el('div','','adgrid'),boxes={};
   const display=input(u?.display||u?.name||''),email=input(u?.email||'','email');
   pw.minLength=8;pw.maxLength=128;
-  user.disabled=!!u;pw.autocomplete='new-password';
+  user.disabled=email.disabled=!ownerMode();user.maxLength=32;pw.autocomplete='new-password';
   for(const r of ['editor','moderator'])role.append(new Option(translate(r),r));
   role.value=u?.role||'editor';
   const locked=!ownerMode()&&u&&(u.name===me.name||u.rights.some(k=>!can(k)||k==='users'));
@@ -686,11 +680,13 @@ async function team(){
    if(!u&&data.users.some(x=>x.name===user.value.trim().toLowerCase()))throw Error('Username taken');
    const rights=toggle?u.rights:Object.keys(boxes).filter(k=>boxes[k].checked);
    if(!toggle&&rights.includes('allPosts')&&!rights.includes('write'))throw Error('Select Write as well.');
-   if(!toggle&&(!display.value.trim()||!email.value.trim()||!email.checkValidity()))throw Error('নাম ও সঠিক ইমেইল দিন।');
+   if(!toggle&&(!display.value.trim()||ownerMode()&&(!email.value.trim()||!email.checkValidity())))throw Error('নাম ও সঠিক ইমেইল দিন।');
    if(!toggle&&(!u||pw.value)&&(pw.value.length<8||!/[A-Za-z]/.test(pw.value)||!/[0-9]/.test(pw.value)||!/[!-/:-@[-`{-~]/.test(pw.value)))throw Error('কমপক্ষে ৮ অক্ষর, ইংরেজি বর্ণ, সংখ্যা ও চিহ্ন দিন।');
-   await review({action:'staff',name:user.value,display:toggle?u.display:display.value,email:toggle?u.email:email.value,role:toggle?u.role:role.value,enabled,password:toggle?'':pw.value,rights});await team()
+   await review({action:'staff',original:u?.name,name:toggle?u.name:user.value,display:toggle?u.display:display.value,email:toggle||!ownerMode()?u.email:email.value,role:toggle?u.role:role.value,enabled,password:toggle||!ownerMode()?'':pw.value,rights});await team()
   };
-  card.append(el('h2',u?u.name+' · '+(u.enabled?'Active':'Disabled'):'নতুন ইউজার'),label('পূর্ণ নাম',display),label('User ID',user),label('Email',email),label('Role · বদলালে ডিফল্ট টিক বসবে',role),label(u?'নতুন পাসওয়ার্ড · ঐচ্ছিক':'Password',pw),el('small','কমপক্ষে ৮ অক্ষর। অন্তত একটি ইংরেজি বর্ণ, একটি সংখ্যা ও একটি চিহ্ন (! @ # ইত্যাদি) আবশ্যক। নমুনা Tora#482 — নিজের আলাদা পাসওয়ার্ড দিন।'),grid);
+  card.append(el('h2',u?u.name+' · '+(u.enabled?'Active':'Disabled'):'নতুন ইউজার'),label('পূর্ণ নাম',display),label('User ID',user),label('Email',email),label('Role · বদলালে ডিফল্ট টিক বসবে',role));
+  if(ownerMode())card.append(label(u?'নতুন পাসওয়ার্ড · ঐচ্ছিক':'Password',pw),el('small','কমপক্ষে ৮ অক্ষর। অন্তত একটি ইংরেজি বর্ণ, একটি সংখ্যা ও একটি চিহ্ন (! @ # ইত্যাদি) আবশ্যক। নমুনা Tora#482 — নিজের আলাদা পাসওয়ার্ড দিন।'));
+  card.append(grid);
   if(locked){display.disabled=email.disabled=pw.disabled=role.disabled=true;card.append(el('small','Owner managed'))}
   else{
    const controls=row(button(u?'Save changes':'Create account',()=>save(u?!!u.enabled:true),'primary'));
@@ -703,7 +699,7 @@ async function team(){
   const search=input('','search'),list=el('div'),count=el('strong'),newForm=el('details');
   newForm.append(el('summary','+ Create employee'));
   newForm.style.cssText='padding:14px;border:1px solid #a5ccc6;border-radius:12px;margin:18px 0;cursor:pointer';
-  view.append(el('h2','Employee list'),count,label('Search by name, ID, email or role',search),list,newForm);
+  view.append(el('h2','Employee list'),count,label('Search by name, ID, email or role',search),list);if(ownerMode())view.append(newForm);
   function draw(){
    const q=search.value.trim().toLowerCase(),users=data.users.filter(u=>[u.display,u.name,u.email,u.role,u.role==='editor'?'সম্পাদক':'মডারেটর'].join(' ').toLowerCase().includes(q));
    count.textContent=users.length+' / '+data.users.length;
@@ -717,7 +713,7 @@ async function team(){
     list.append(card)
    }
   }
-  search.oninput=draw;draw();newForm.append(el('p','যে কাজের অনুমতি দিতে চান শুধু সেটিতে টিক দিন। পরিবর্তন সংরক্ষণ করলে সেই ইউজারকে আবার লগইন করতে হবে।'));form(null,newForm);
+  search.oninput=draw;draw();if(ownerMode())newForm.append(el('p','যে কাজের অনুমতি দিতে চান শুধু সেটিতে টিক দিন। পরিবর্তন সংরক্ষণ করলে সেই ইউজারকে আবার লগইন করতে হবে।'));if(ownerMode())form(null,newForm);
  }
  if(can('activity'))view.append(el('h2','সাম্প্রতিক ১০০টি কাজ'));
  for(const e of data.events)view.append(el('p',new Date(e.at).toLocaleString()+' · '+e.name+' · '+e.event+' '+e.target))
