@@ -224,7 +224,27 @@ label{display:block;font-weight:600;margin:14px 0}label>*{font-weight:400}articl
 a{color:#075965}header{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:16px}header b{letter-spacing:.13em;font-size:13px}
 [role=status]{color:#9b351e;font-weight:600;margin:8px 0}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #299f99;outline-offset:2px}`);
 css.textContent+=' .switch input{display:inline;width:20px;height:20px;vertical-align:middle;accent-color:#06665f}.adgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr));gap:16px}.group{grid-column:1/-1;font-size:19px;margin:14px 0 0}.adcard{border:1px solid #d0dfdf;border-radius:14px;padding:15px;min-width:0}.adcard img:not([hidden]){width:100%;height:175px;border-radius:8px;background:#f1f5f7;object-fit:contain;display:block;margin-bottom:12px}.adcard .row{margin-bottom:0}.adcard b{font-size:13px}.adcard h2{margin:4px 0}.box input[type=number]{max-width:130px}';
-const view=el('section'),status=el('div');status.setAttribute('role','status');tree.append(css,view);
+css.textContent+=`
+ .composer{border:1px solid #a2bdbf;border-radius:14px;margin:14px 0;background:white}
+ .storyCanvas{min-height:42vh;outline:none;padding:clamp(14px,3vw,30px);font:17px/1.8 system-ui;overflow-wrap:anywhere;white-space:pre-wrap;caret-color:#168876}
+ .storyCanvas h1{font-size:clamp(24px,4vw,34px)}.storyCanvas h2{font-size:23px}.storyCanvas h3{font-size:20px}
+ .storyCanvas p,.storyCanvas div{margin:0 0 14px}.storyCanvas figure{cursor:pointer}.storyCanvas figure:hover{outline:2px solid teal}
+ .storyCanvas h1:has(>br:only-child):before,.storyCanvas h1:empty:before{content:'Article title';opacity:.48;pointer-events:none}
+ .storyCanvas h1+p:has(>br:only-child):before{content:'Start writing…';opacity:.48;pointer-events:none}
+ .ribbon,.inlineTools{display:flex;align-items:center;flex-wrap:wrap;gap:5px;padding:9px;background:#edf6f5;position:sticky;top:var(--pin,0px);z-index:3;border-radius:13px 13px 0 0}
+ .inlineTools{top:calc(var(--pin,0px) + var(--bar,62px));border-radius:0;max-height:36dvh;overflow:auto;border-bottom:1px solid #88aeaa}
+ .inlineTools label{flex:1 1 150px;margin:0}
+ .ribbon button,.ribbon select,.inlineTools button,.inlineTools select{width:auto;min-height:36px;padding:5px 9px;font-size:14px;margin:0}
+ .ribbon button{min-width:34px}details>summary{cursor:pointer;padding:10px 0;font-weight:600}
+ .row>button.primary:last-child{margin-left:auto}
+ :host(.night) section,:host(.night) header,:host(.night) .composer{background:#111e2d;color:#e6effa}
+ :host(.night) :is(input,select,textarea,button,.box,.new,.ribbon,.inlineTools,.adcard){background:#203449;color:#edf7ff;border-color:#516b82}
+ :host(.night) button.primary{background:#116d64}:host(.night) :is(a,small,b,summary,[role=status],.danger){color:#98e7da}
+ [hidden]{display:none!important}
+ `;
+ const setMode=()=>root.classList.toggle('night',document.documentElement.dataset.theme==='dark');
+ setMode();window.addEventListener('tfcolor',setMode);
+ const view=el('section'),status=el('div');status.setAttribute('role','status');tree.append(css,view);
 const button=(text,fn,cls)=>{let b=el('button',text,cls);b.type='button';b.onclick=async()=>{b.disabled=true;status.textContent='';try{await fn()}catch(e){status.textContent=translate(e.message);status.scrollIntoView({block:'nearest'})}finally{b.disabled=false}};return b};
 const label=(text,n)=>{const l=el('label',text);l.append(n);return l};
 function header(title,action){
@@ -260,7 +280,7 @@ function choosePhoto(done){
   try{
    const file=f.files[0];if(!file)return;
    if(file.size>12000000||!['image/png','image/jpeg','image/webp'].includes(file.type))throw Error('Select JPG, PNG or WebP up to 12 MB.');
-   status.textContent=t('Preparing image…','ছবি প্রস্তুত হচ্ছে…');
+   status.textContent=t('Preparing image…','Preparing image…');
    const bitmap=await createImageBitmap(file),c=el('canvas'),scale=Math.min(1,1500/Math.max(bitmap.width,bitmap.height));
    c.width=Math.max(1,Math.round(bitmap.width*scale));c.height=Math.max(1,Math.round(bitmap.height*scale));
    const ctx=c.getContext('2d');ctx.fillStyle='white';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(bitmap,0,0,c.width,c.height);bitmap.close();
@@ -277,25 +297,26 @@ function attachBox(){
   const n=++serial;if(!url.value.trim())return;
   try{
    const u=new URL(url.value.trim(),location.origin);
-   if(![location.origin,'https://tourflight.fly','https://www.tourflight.fly'].includes(u.origin)||!/^\/(hotels|articles|flights)\//.test(u.pathname)||u.searchParams.has('page'))throw Error('একটি Tourflight আর্টিকেল বা শহরের পেজের লিংক দিন।');
-   out.textContent='পেজ খোলা হচ্ছে…';
+   if(![location.origin,'https://tourflight.fly','https://www.tourflight.fly'].includes(u.origin)||!/^\/(hotels|articles|flights)\//.test(u.pathname)||u.searchParams.has('page'))throw Error('Enter a Tourflight article or city page URL.');
+   out.textContent='Opening page…';
    const result=await request(u.pathname);
    if(n!==serial)return;
-   if(!result.document)throw Error('এই পেজে লেখা সংযুক্ত করা যায়নি।');
+   if(!result.document)throw Error('This page has no editable article.');
    fullGuide(result);
   }catch(e){out.textContent=e.message}
  }
- url.oninput=()=>{serial++;if(url.value.trim().endsWith('.html'))open()};
+ url.oninput=()=>{serial++;out.textContent=''};
  url.onkeydown=e=>{if(e.key==='Enter')open()};
- wrap.append(label('বিদ্যমান পেজের লিংক পেস্ট করুন',url),button('লিংক খুলুন',open),out);return wrap;
+ wrap.append(label('Paste an existing page URL',url),button('Open link',open),out);return wrap;
 }
 function startStory(){
+ if(admin&&can('write'))return blankArticle();
  if(!admin&&!frame.open)frame.showModal();
- header('আর্টিকেল লিখুন',admin?null:close());
+ header('Write an article',admin?null:close());
  if(!admin||can('guides'))view.append(attachBox());
- if(admin&&can('guides'))view.append(button('শহর খুঁজে নিন',guides));
- if(!admin||can('write'))view.append(button('+ একদম নতুন পেজ',blankArticle,'primary'));
- if(admin&&can('write'))view.append(button('TXT / MD ফাইল থেকে লিখুন',()=>writePost({})));
+ if(admin&&can('guides'))view.append(button('Find a city',guides));
+ if(!admin||can('write'))view.append(button('Create a new page',blankArticle,'primary'));
+ if(admin&&can('write'))view.append(button('Import a TXT or MD file',()=>writePost({})));
 }
 function formatted(v){
  const d=document.createDocumentFragment();let pos=0;
@@ -332,20 +353,20 @@ function blankArticle(){
 function fullGuide(data,pending){
  const doc=data.document;
  if(!doc)throw Error('Full guide not available.');
- header(doc.block==='new'?'নতুন আর্টিকেল':'পুরো গাইড সম্পাদনা',admin?null:close());
+ header(data.draft?'Edit draft':doc.block==='new'?'New article':'Edit full page',admin?null:close());
  const sheet=el('div'),note=el('textarea'),bar=el('div','','row'),preview=el('div');
  const source=JSON.parse(pending?pending.proposed:doc.text);
- if(data.slot&&!pending){source.rows[0][2]='';source.rows[1][2]='';source.rows[2][2]=''}
+ if(data.slot&&!pending){for(const r of source.rows.slice(0,3))r[2]=''}
  if(!data.hotel&&pending&&data.page.startsWith('/hotels/'))data.hotel=true;
- if(doc.block!=='new')view.append(el('p','সংযুক্ত পেজ · '+decodeURI(data.page)));
+ if(doc.block!=='new')view.append(el('p','Linked page · '+decodeURI(data.page)));
  const isNew=doc.block==='new';
  const slug=el('input'),summary=el('textarea'),backs=el('div');
- slug.value=source.slug||'';slug.disabled=!!pending;summary.value=source.summary||'';summary.maxLength=350;
+ slug.value=source.slug||'';slug.disabled=!!pending||!!data.draft;summary.value=source.summary||'';summary.maxLength=350;
  slug.placeholder='example-travel-guide';
- if(isNew)view.append(label('SEO description · সারাংশ',summary),label('নতুন URL · ইংরেজি শিরোনাম থেকে তৈরি হবে',slug));
+ if(isNew)view.append(label('SEO description',summary),label('Page URL slug · Generated from the English title',slug));
  const addBack=(v={})=>{
   const box=el('div','','box');
-  for(const [key,name] of [['from','Source URL · কোন সাইটের কোন পেজ থেকে'],['to','Target URL · Tourflight-এর কোন পেজে'],['anchor','Link text']]){
+  for(const [key,name] of [['from','Source URL'],['to','Target URL on Tourflight'],['anchor','Link text']]){
    const f=el('input');f.dataset.key=key;f.value=v[key]||(key==='to'?'https://tourflight.fly'+(isNew?'/articles/'+slug.value:data.page):'');
    box.append(label(name,f))
   }
@@ -353,102 +374,243 @@ function fullGuide(data,pending){
  };
  for(const l of source.backlinks||[])addBack(l);
  const backlinkRows=()=>Array.from(backs.children,b=>Object.fromEntries(Array.from(b.querySelectorAll('input'),f=>[f.dataset.key,f.value.trim()])));
- const link=el('a','মূল পেজ ↗');link.href=data.page;link.target='_blank';link.rel='noopener';
- css.textContent+=' .paper{border-bottom:1px solid #deebe8;padding:12px 0}.paper textarea{border:1px solid transparent;background:#f6faf9;line-height:1.55;overflow:hidden}.paper select{width:auto;margin:0}.paper .row{margin:0;gap:5px}.paper button,.paper select{font-size:13px;padding:5px 9px;min-height:35px}';
- if(!admin)frame.style.width='min(900px,96vw)';
- function add(idx,tag,text,after,before=false){
-  const box=el('div','','paper'),kind=el('select'),area=el('textarea'),tools=el('div','','row');
-  box.dataset.anchor=String(idx);
-  for(const k of tag==='h1'?['h1']:['p','h2','h3','h4','h5','h6'])kind.append(new Option(k==='p'?'Paragraph':k.toUpperCase(),k));
-  kind.value=tag;area.value=text;area.rows=1;
-  if(data.slot&&idx===2)area.placeholder=t('Write your article here','এখানে আর্টিকেল লিখুন');
-  const size=()=>{area.style.fontSize=({h1:28,h2:23,h3:20,h4:18,h5:17,h6:16,p:16})[kind.value]+'px';area.style.fontWeight=kind.value==='p'?400:700;area.style.height='auto';area.style.height=area.scrollHeight+6+'px'};
-  if(tag==='h1'&&isNew&&!pending){
-   slug.oninput=()=>slug.dataset.manual='yes';
-   area.addEventListener('input',()=>{if(!slug.dataset.manual)slug.value=area.value.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,80).replace(/-$/,'')});
-  }
-  area.oninput=size;kind.onchange=size;
-  const placement=el('select'),type=el('select');
-  for(const k of ['p','h2','h3','h4','h5','h6','link'])type.append(new Option(({p:'+ Paragraph',link:'+ Link'})[k]||'+ Heading '+k.toUpperCase(),k));
-  placement.append(new Option('After · পরে','after'));
-  if(tag!=='h1'&&!(data.hotel&&idx===1))placement.append(new Option('Before · আগে','before'));
-  const panel=el('div'),caption=el('input'),href=el('input');panel.hidden=true;
-  href.placeholder='https://…';let left=0,right=0;
-  const openLink=()=>{if(photoData(area.value))return;left=area.selectionStart;right=area.selectionEnd;caption.value=area.value.slice(left,right);panel.hidden=false;caption.focus()};
-  panel.append(label('Link text',caption),label('Destination URL',href),button('Insert link',()=>{
-   const url=webURL(href.value.trim()),txt=caption.value.trim();
-   if(!url||!txt||txt.length>200||/[\[\]\n]/.test(txt))throw Error('Enter link text and an HTTP or HTTPS address.');
-   area.setRangeText('['+txt+']('+url+')',left,right,'end');panel.hidden=true;area.focus();size()
-  }),button('Cancel',()=>panel.hidden=true));
-  tools.append(kind,type,placement,button('Add',()=>{
-   if(type.value==='link')return openLink();
-   add(idx,type.value,'',box,placement.value==='before')
-  }),button('🔗 Link',openLink));
-  const photo=photoData(text),seo=data.hotel&&idx===1&&tag==='p'&&!photo&&!sheet.querySelector('[data-seo]')&&!after;
-  if(seo){box.dataset.seo='1';tools.prepend(el('b','SEO description'));kind.disabled=true}
-  if(tag==='h1')tools.prepend(el('b','Title'));
-  const move=direction=>{
-   const peer=direction<0?box.previousElementSibling:box.nextElementSibling;
-   if(!peer||peer===sheet.firstElementChild||peer.dataset.seo)return;
-   const a=box.dataset.anchor;box.dataset.anchor=peer.dataset.anchor;peer.dataset.anchor=a;
-   if(direction<0)peer.before(box);else peer.after(box);
+ const link=el('a','Original page ↗');link.href=data.page;link.target='_blank';link.rel='noopener';
+ if(!admin)frame.style.width='min(970px,97vw)';
+ const options=el('details'),box=el('div','','composer'),tools=el('div','','ribbon'),panel=el('div','','inlineTools'),counter=el('small');
+ options.append(el('summary','Page settings, links & notes'));
+ if(isNew)options.append(summary.parentElement,slug.parentElement);
+ if(!(admin&&isNew&&!pending))options.append(button('+ Backlink request',()=>addBack()),backs);
+ if(!pending&&!(admin&&isNew))options.append(label('Private note',note));
+ if(admin&&isNew&&!pending){
+  const file=el('input');file.type='file';file.accept='.txt,.md';
+  file.onchange=async()=>{
+   const f=file.files[0];if(!f)return;
+   if(f.size>400000||!/[.](txt|md)$/i.test(f.name)){status.textContent='Choose .txt or .md under 400 KB';return}
+   if(sheet.textContent.trim()&&!confirm('Replace current draft text?'))return;
+   const lines=(await f.text()).split(/\r?\n/).filter(l=>l.trim());
+   const title=lines[0]?.startsWith('# ')?lines.shift().slice(2):f.name.replace(/\.[^.]+$/,'');
+   sheet.replaceChildren(leaf('h1',title,0));
+   for(const line of lines){
+    const m=line.match(/^(#{2,6}) /);sheet.append(leaf(m?'h'+m[1].length:'p',m?line.slice(m[0].length):line,1))
+   }
+   if(!lines.length)sheet.append(leaf('p','',1));sync()
   };
-  if(tag!=='h1'&&!seo)tools.append(button('↑',()=>move(-1)),button('↓',()=>move(1)));
-  if(!photo&&tag!=='h1'&&!seo){
-   for(const [name,mark] of [['Bold','**'],['Italic','__']])tools.append(button(name,()=>{
-    const v=area.value.slice(area.selectionStart,area.selectionEnd);
-    if(!v)throw Error('আগে লেখাটি সিলেক্ট করুন।');
-    area.setRangeText(mark+v+mark,area.selectionStart,area.selectionEnd,'end');area.focus();size()
-   }))
-  }
-  if(photo){
-   area.hidden=true;kind.disabled=true;tools.lastElementChild;
-   const align=el('select'),width=el('select'),alt=el('input'),cap=el('input'),show=el('div');
-   for(const a of ['left','center','right'])align.append(new Option(a,a));
-   for(const w of [35,50,75,100])width.append(new Option(w+'%',w));
-   align.value=photo[1];width.value=photo[2];alt.value=photo[3];cap.value=photo[4];alt.maxLength=250;cap.maxLength=500;
-   const sync=()=>{const a=[photo[0],align.value,Number(width.value),alt.value,cap.value];area.value='!photo:'+encodeURIComponent(JSON.stringify(a));show.replaceChildren(picture(a))};
-   for(const n of [align,width,alt,cap])n.oninput=sync;
-   sync();box.append(show,align,width,label('Alt text',alt),label('Caption / credit',cap),button('Replace image',()=>choosePhoto(v=>{photo[0]=photoData(v)[0];sync()})));
-  }
-  tools.append(button('+ ছবি',()=>choosePhoto(v=>add(idx,'p',v,box,placement.value==='before'))));
-  if(tag!=='h1'&&!seo)tools.append(button('Remove',()=>{if(!area.value||confirm('Remove this block?'))box.remove()}));
-  box.prepend(tools,area,panel);if(after){if(before)after.before(box);else after.after(box);area.focus()}else sheet.append(box);
-  requestAnimationFrame(size)
+  options.append(label('Upload text · TXT / MD',file));
  }
- const readRows=()=>Array.from(sheet.children,b=>[Number(b.dataset.anchor),b.querySelector('select').value,b.querySelector('textarea').value.trim()]);
- const toggle=button('Preview',()=>{
-  sheet.hidden=!sheet.hidden;preview.hidden=!sheet.hidden;toggle.textContent=sheet.hidden?'Edit':'Preview';
-  preview.replaceChildren(reading(readRows()),proposalInfo({rows:readRows(),backlinks:backlinkRows(),summary:summary.value}));
+ note.maxLength=700;summary.rows=2;slug.oninput=()=>slug.dataset.manual='1';
+ sheet.className='storyCanvas';sheet.contentEditable='true';sheet.role='textbox';sheet.setAttribute('aria-multiline','true');sheet.setAttribute('aria-label','Article editor');
+ sheet.spellcheck=true;
+ const clean=(tag,value)=>{const n=document.createElement(tag);n.textContent=value;return n};
+ function leaf(tag,value,i){
+  const ph=photoData(value);
+  const node=ph?picture(ph):clean(tag,'');
+  node.dataset.idx=i;
+  if(ph){node.contentEditable='false';node.dataset.photo=value;node.title='Edit image';return node}
+  if(value){
+   const tmp=reading([[i,tag,value]]).firstChild;
+   node.append(...tmp.childNodes)
+  }else node.append(el('br'));
+  return node;
+ }
+ for(const [i,tag,value] of source.rows)sheet.append(leaf(tag,value,i));
+ let range;
+ const selection=()=>tree.getSelection?.()||window.getSelection();
+ function remember(){
+  const s=selection();
+  if(s.rangeCount&&sheet.contains(s.anchorNode)&&sheet.contains(s.focusNode))range=s.getRangeAt(0).cloneRange()
+ }
+ function restore(){
+  const saved=range?.cloneRange();sheet.focus();range=saved;const s=selection();
+  if(range&&sheet.contains(range.commonAncestorContainer)){s.removeAllRanges();s.addRange(range)}
+ }
+ function block(){
+  let n=range?.startContainer;
+  while(n&&n.parentNode!==sheet)n=n.parentNode;
+  return n||sheet.lastElementChild
+ }
+ function caret(n,end=true){
+  range=document.createRange();range.selectNodeContents(n);range.collapse(!end);restore()
+ }
+ function markup(n){
+  if(n.nodeType===3)return n.data;
+  if(n.nodeName==='BR')return '\n';
+  const str=Array.from(n.childNodes,markup).join('');
+  if(!str.trim())return str;
+  if(n.nodeName==='A'){
+   const href=webURL(n.href);
+   if(!href||n.textContent.length>200||/[\[\]\n]/.test(n.textContent))throw Error('Check link text and URL.');
+   return '['+n.textContent+']('+href+')';
+  }
+  if(/^(B|STRONG)$/.test(n.nodeName))return '**'+str+'**';
+  if(/^(I|EM)$/.test(n.nodeName))return '__'+str+'__';
+  return str;
+ }
+ function readRows(){
+  const rows=[];let last=0;
+  for(const n of sheet.childNodes){
+   const idx=Number(n.dataset?.idx);
+   if(Number.isInteger(idx)&&idx>=last)last=idx;
+   const value=n.dataset?.photo||markup(n);
+   for(const line of value.split(/\r?\n/).map(v=>v.trim()).filter(Boolean)){
+    const tag=rows.length===0?'h1':/^H[2-6]$/.test(n.nodeName)?n.nodeName.toLowerCase():'p';
+    rows.push([isNew?(rows.length?1:0):last,tag,line]);
+   }
+  }
+  if(data.hotel&&(!rows[1]||rows[1][0]!==1||rows[1][1]!=='p'||photoData(rows[1][2])))throw Error('Keep the description below the title.');
+  if(!rows.length||rows[0][0]!==0||rows[0][2].startsWith('!photo:')||!sheet.firstElementChild?.textContent.trim())throw Error('Add an article title.');
+  return rows
+ }
+ function sync(){
+  if(isNew&&!pending&&!data.draft&&!slug.dataset.manual)slug.value=(sheet.firstElementChild?.textContent||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,80).replace(/^-|-$/g,'');
+  counter.textContent=(sheet.innerText.trim().match(/\S+/g)||[]).length+' words';
+ }
+ sheet.oninput=()=>{
+  if(!sheet.firstElementChild){
+   const title=leaf('h1',sheet.textContent,0);
+   sheet.replaceChildren(title,leaf('p','',1));caret(title)
+  }
+  remember();sync()
+ };sheet.onkeyup=sheet.onmouseup=sheet.onfocus=remember;
+ sheet.addEventListener('touchend',()=>setTimeout(remember,30));
+ sheet.onpaste=e=>{e.preventDefault();document.execCommand('insertText',false,e.clipboardData.getData('text/plain'))};
+ sheet.ondrop=e=>e.preventDefault();
+ sheet.onkeydown=e=>{
+  remember();
+  if(e.key==='Enter'&&block()===sheet.firstElementChild){
+   e.preventDefault();let n=sheet.children[1];
+   if(!n||n.dataset.photo){n=leaf('p','',isNew?1:0);sheet.firstElementChild.after(n)}
+   caret(n,false);
+  }
+  if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();linkTool()}
+ };
+ function act(text,fn){
+  const b=button(text,fn);b.onmousedown=e=>{remember();e.preventDefault()};tools.append(b);return b
+ }
+ function command(c,v){
+  restore();document.execCommand(c,false,v);remember();sync()
+ }
+ function hide(){panel.replaceChildren();panel.hidden=true}
+ function show(...nodes){panel.replaceChildren(...nodes,button('×',hide));panel.hidden=false}
+ function movePart(direction){
+  const n=block();if(!n)return;const other=direction<0?n.previousElementSibling:n.nextElementSibling;
+  const fixed=x=>!x||x===sheet.firstElementChild||(data.hotel&&x===sheet.children[1]);
+  if(fixed(n)||fixed(other))return;
+  const index=n.dataset.idx;n.dataset.idx=other.dataset.idx||0;other.dataset.idx=index||0;
+  if(direction<0)other.before(n);else other.after(n);
+  caret(n);sync()
+ }
+ act('• List',()=>{
+  const n=block();
+  if(!n||n===sheet.firstElementChild||n.dataset.photo)return;
+  if(n.firstChild?.nodeType===3&&n.firstChild.data.startsWith('• '))n.firstChild.deleteData(0,2);
+  else n.prepend(document.createTextNode('• '));
+  caret(n);sync()
  });
- const send=button(pending?'সংশোধন সংরক্ষণ করুন':isNew&&admin?'Save draft':'Submit for review · জমা দিন',async()=>{
+ act('↑',()=>movePart(-1)).title='Move up';
+ act('↓',()=>movePart(1)).title='Move down';
+ function linkTool(){
+  remember();
+  if(!sheet.firstElementChild)throw Error('Write a title and paragraph first.');
+  if(!range)caret(sheet.querySelector('p')||sheet.lastElementChild);
+  const selected=range?.toString()||'';
+  const n=range?.startContainer;
+  const old=(n?.nodeType===3?n.parentElement:n)?.closest?.('a');
+  const title=el('input'),url=el('input');title.maxLength=200;
+  title.value=old?.textContent||selected;url.value=old?.href||'';url.placeholder='https://…';
+  const apply=button('Apply link',()=>{
+   const v=title.value.trim(),href=webURL(url.value.trim().replaceAll('(','%28').replaceAll(')','%29'));
+   if(!href||!v||/[\[\]\n]/.test(v)||v.length>200)throw Error('Check link text and URL.');
+   if(old){old.href=href;old.textContent=v;caret(old)}
+   else{
+    restore();remember();
+    if(!range||!sheet.contains(range.commonAncestorContainer)||range.toString().includes('\n'))throw Error('Select text in one paragraph.');
+    const a=clean('a',v);a.href=href;a.target='_blank';a.rel='noopener noreferrer nofollow ugc';
+    range.deleteContents();range.insertNode(a);range.setStartAfter(a);range.collapse(true);restore()
+   }
+   hide();sync()
+  },'primary');
+  show(label('Link text',title),label('URL',url),apply);
+  if(old)panel.append(button('Unlink',()=>{old.replaceWith(document.createTextNode(old.textContent));hide();sync()}));
+  (title.value?url:title).focus()
+ }
+ function editPhoto(node){
+  const a=photoData(node.dataset.photo),align=el('select'),width=el('select'),alt=el('input'),cap=el('input');
+  for(const k of ['left','center','right'])align.append(new Option(k,k));
+  for(const k of [35,50,75,100])width.append(new Option(k+'%',k));
+  align.value=a[1];width.value=a[2];alt.value=a[3];cap.value=a[4];alt.maxLength=250;cap.maxLength=500;
+  function update(){
+   const data=[a[0],align.value,+width.value,alt.value,cap.value];
+   const next=leaf('p','!photo:'+encodeURIComponent(JSON.stringify(data)),node.dataset.idx);
+   node.replaceWith(next);node=next;sync()
+  }
+  for(const f of [align,width,alt,cap])f.oninput=update;
+  show(label('Alt text',alt),label('Caption / credit',cap),align,width,button('Replace image',()=>choosePhoto(v=>{a[0]=photoData(v)[0];update()})),button('Remove',()=>{node.remove();hide();sync()}),button('Done',hide,'primary'))
+ }
+ function photo(cover){
+  remember();let at=cover?sheet.firstElementChild:block();
+  if(!at)throw Error('Write a title first.');
+  if(data.hotel&&at===sheet.firstElementChild&&sheet.children[1])at=sheet.children[1];
+  choosePhoto(v=>{
+   const n=leaf('p',v,isNew?1:at.dataset.idx||0);at.after(n);
+   if(!n.nextSibling)n.after(leaf('p','',n.dataset.idx));
+   editPhoto(n);n.scrollIntoView({block:'center'})
+  })
+ }
+ sheet.onclick=e=>{
+  const fig=e.target.closest('figure');if(fig)return editPhoto(fig);
+  if(e.target.closest('a')){e.preventDefault();const a=e.target.closest('a');caret(a);linkTool()}
+ };
+ const kind=el('select');kind.setAttribute('aria-label','Text style');
+ for(const k of ['p','h2','h3','h4','h5','h6'])kind.append(new Option(k==='p'?'Paragraph':k.toUpperCase(),k));
+ kind.onmousedown=remember;
+ kind.onchange=()=>{
+  const n=block();
+  if(!n||n===sheet.firstElementChild||n.dataset.photo||(data.hotel&&n===sheet.children[1]))return;
+  const changed=el(kind.value);changed.dataset.idx=n.dataset.idx||0;changed.append(...n.childNodes);n.replaceWith(changed);caret(changed);sync()
+ };
+ tools.append(kind);
+ act('B',()=>command('bold')).style.fontWeight='900';act('I',()=>command('italic')).style.fontStyle='italic';
+ act('↗ Link',linkTool);act('+ Photo',()=>photo(false));act('★ Cover',()=>photo(true));
+ act('↶',()=>command('undo')).title='Undo';act('↷',()=>command('redo')).title='Redo';
+ hide();
+ const toggle=button('Preview',()=>{
+  if(!sheet.hidden){preview.replaceChildren(reading(readRows()));if(isNew&&summary.value)preview.prepend(clean('p',summary.value))}
+  sheet.hidden=!sheet.hidden;preview.hidden=!sheet.hidden;tools.hidden=sheet.hidden;hide();
+  toggle.textContent=sheet.hidden?'Edit':'Preview'
+ });
+ preview.hidden=true;box.append(tools,panel,sheet,preview);
+ const send=button(pending?'Save changes':isNew&&admin?'Save draft':'Submit for review',async()=>{
   const rows=isNew?readRows().flatMap(([i,t,v])=>t==='p'&&v?v.split(/\r?\n/).map(x=>x.trim()).filter(Boolean).map(x=>[i,t,x]):[[i,t,v]]):readRows();
+  if(!rows.slice(1).some(r=>r[1]==='p'&&!photoData(r[2])))throw Error('Add a paragraph.');
+  if(isNew&&!summary.value.trim())summary.value=rows.slice(1).find(r=>r[1]==='p'&&!photoData(r[2]))[2].replace(/\[([^\]]+)\]\([^)]+\)/g,'$1').replace(/\*\*|__/g,'').slice(0,350);
   if(isNew&&!slug.value)slug.value='story-'+Date.now();
-  if(rows.some(r=>!r[2]))throw Error('খালি অংশ পূরণ করুন অথবা Remove চাপুন।');
+  if(rows.some(r=>!r[2]))throw Error('Complete the empty sections or remove them.');
   const proposal={page:data.page,...doc,proposed:JSON.stringify({fingerprint:source.fingerprint,rows,backlinks:backlinkRows(),...(isNew?{slug:slug.value.trim(),summary:summary.value.trim()}:{})}),note:note.value};
   if(pending)return saveRevision(pending,doc,proposal.proposed);
   if(isNew&&admin){
    const content=rows.slice(1).map(([,t,v])=>t==='p'?v:'#'.repeat(Number(t[1]))+' '+v).join('\n');
-   await review({action:'save',title:rows[0][2],summary:summary.value,slug:slug.value,body:content});return home()
+   await review({action:'save',id:data.draft?.id,rev:data.draft?.rev,title:rows[0][2],summary:summary.value,slug:slug.value,body:content});return home()
   }
   if(isNew)await request('/api/suggest-edit',{...proposal,newStory:true});else if(admin)await review({...proposal,action:'guide'});else await request('/api/suggest-edit',proposal);
-  header('অনুমোদনের জন্য জমা হয়েছে',admin?null:close());view.append(el('p','অনুমোদন হলে পরিবর্তনগুলো একসঙ্গে প্রকাশিত হবে।'));
+  header('Submitted for review',admin?null:close());view.append(el('p','Your changes will appear after approval.'));
   frame.scrollTop=0;window.scrollTo(0,0)
  },'primary');
- bar.append(toggle,button('+ কভার ছবি',()=>choosePhoto(v=>{
-  const anchor=sheet.querySelector('[data-seo]')||sheet.firstElementChild;
-  add(Number(anchor.dataset.anchor),'p',v,anchor)
- })));if(!isNew)bar.append(link);
- view.append(el('p','একসঙ্গে পুরো লেখা সম্পাদনা করুন। ছবি, টেবিল ও লিংক তাদের জায়গায় থাকবে।'),bar,sheet,preview,button('+ Backlink request',()=>addBack()),el('small','শুধু রিভিউয়ের জন্য। অন্য সাইটে স্বয়ংক্রিয়ভাবে লিংক বসবে না।'),backs,label('Note · ঐচ্ছিক',note),send);
- if(pending){note.parentElement.remove();bar.append(button('Cancel',()=>load()));window.scrollTo(0,0)}
- note.maxLength=700;
- for(const r of source.rows)add(...r);
- const titleBox=sheet.firstElementChild;
- if(isNew){
-  const fields=el('div');fields.append(summary.parentElement,slug.parentElement);titleBox.append(fields)
- }
- if(admin&&isNew&&!pending){note.parentElement.remove();backs.previousElementSibling.previousElementSibling.remove();backs.previousElementSibling.remove();backs.remove()}
- 
+
+ bar.append(toggle,counter);
+ if(!isNew)bar.append(link);
+ if(pending)bar.append(button('Cancel',()=>load()));
+ bar.append(send);
+ view.append(box,bar,options);
+ if(isNew&&!pending&&!data.draft){const attach=el('details');attach.append(el('summary','Open an existing Tourflight page'),attachBox());if(!admin||can('guides'))view.append(attach)}
+ if(admin)window.scrollTo(0,0);else frame.scrollTop=0;
+ if(isNew&&!pending&&!data.draft)caret(sheet.firstElementChild,false);
+ const adjust=()=>{
+  const h=view.querySelector('header');
+  box.style.setProperty('--pin',(!admin&&h?h.offsetHeight:0)+'px');
+  box.style.setProperty('--bar',tools.offsetHeight+'px');
+ };
+ const observer=new ResizeObserver(()=>{if(!box.isConnected)observer.disconnect();else adjust()});
+ observer.observe(tools);adjust();sync();
 }
 async function suggest(){
  header(t('Suggest an edit','সংশোধনের প্রস্তাব দিন'),close());
@@ -491,7 +653,7 @@ async function suggest(){
 }
 if(!admin){
  trigger.textContent='✎ '+t('Suggest an edit','সংশোধনের প্রস্তাব দিন');
- const fresh=document.getElementById('tf-new-story');if(fresh)fresh.onclick=startStory;
+ const fresh=document.getElementById('tf-new-story');if(fresh)fresh.onclick=blankArticle;
  trigger.onclick=()=>suggest().catch(e=>status.textContent=translate(e.message));
  frame.addEventListener('close',()=>view.replaceChildren());return;
 }
@@ -619,7 +781,7 @@ async function home(){
  const data=await review({action:'home'});sequence++;header('কন্ট্রোল প্যানেল');
  const hero=el('div','','dash');hero.append(el('small',me.name+'  /  '+me.role.toUpperCase()),el('h2',!can('write')&&!can('publish')?'Visitor edits':data.posts.length+' articles · '+data.posts.filter(p=>p.online).length+' published'));
  const tools=row();
- hero.append(el('small','Tourflight Admin 109'));
+ hero.append(el('small','Tourflight Admin 111'));
  if(can('users'))tools.append(button('Employee Manager',()=>team(),'primary'));
  if(ownerMode())tools.append(button('My password',myPassword));
  if(can('write')||can('guides'))tools.append(button('+ নতুন আর্টিকেল',startStory,'primary'));
@@ -650,6 +812,12 @@ async function home(){
  };filter.oninput();
 }
 function writePost(p){
+ if(p.id&&can('write')){
+  const rows=[[0,'h1',p.title],...p.body.split(/\n+/).filter(Boolean).map(v=>{
+   const h=v.match(/^(#{2,6}) /);return [1,h?'h'+h[1].length:'p',h?v.slice(h[0].length):v]
+  })];
+  return fullGuide({draft:p,page:'/articles/'+p.slug,document:{block:'new',base:0,text:JSON.stringify({fingerprint:'new',summary:p.summary,slug:p.slug,rows})}})
+ }
  header(p.id?'Edit draft':'নতুন আর্টিকেল');
  const title=input(p.title),slug=input(p.slug),summary=input(p.summary),body=el('textarea'),file=input('','file'),preview=el('article');
  body.rows=14;body.value=p.body||'';slug.disabled=!!p.id;

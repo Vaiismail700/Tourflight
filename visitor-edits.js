@@ -493,10 +493,10 @@ function journal(req,res,u){
 
 try{
  setup();
- console.log('TF_REVIEW READY v109',process.version);
+ console.log('TF_REVIEW READY v111',process.version);
 }catch(err){
  try{opening?.close()}catch{}
- console.error('TF_REVIEW DISABLED v109 stage='+stage+' code='+(err.code||'CHECK_CONFIG')+' sqlite='+(err.errcode??'-')+' node='+process.version);
+ console.error('TF_REVIEW DISABLED v111 stage='+stage+' code='+(err.code||'CHECK_CONFIG')+' sqlite='+(err.errcode??'-')+' node='+process.version);
 }
 const read=(sql,...args)=>db.prepare(sql).get(...args);
 const run=(sql,...args)=>db.prepare(sql).run(...args);
@@ -511,7 +511,7 @@ function json(res,status,data){
  res.end(JSON.stringify(data));
 }
 function render(req,res,u,body){
- let source=String(body);
+ let source=String(body).replace(/<\/body>/i,'<script src="/tf-theme.js?v=110" defer></script></body>');
  if(db && source.includes('pagead2.googlesyndication.com') && !sponsors.allowGoogle(db))
   source=source.replace(/<script async src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=ca-pub-\d+" crossorigin="anonymous"><\/script>/g,'');
  if(!db)return source;
@@ -561,8 +561,17 @@ function render(req,res,u,body){
    if(/data-i18n|aria-live|hidden|context-link/.test(m[2]||'')||!m[3].trim())continue;
    matches.push(m);
   }
-  const fingerprint=hash(slot?'slot:'+page:JSON.stringify(matches.map(m=>m[0])));
   const saved=doc?JSON.parse(doc.proposed):null;
+  const signature=()=>hash(slot?'slot:'+page:JSON.stringify(matches.map(m=>m[0])));
+  // Keep old anchor numbers for previously approved documents.
+  if(!saved||saved.fingerprint!==signature()){
+   const fixed=[...output.matchAll(/<(nav|footer|details|aside|script|style|form)\b[^>]*>[\s\S]*?<\/\1\s*>/gi)].map(m=>[m.index,m.index+m[0].length]);
+   for(let j=matches.length-1;j>=0;j--){
+    const at=matches[j].index;
+    if(at<titleAt||fixed.some(([from,to])=>at>=from&&at<to))matches.splice(j,1);
+   }
+  }
+  const fingerprint=signature();
   const rows=saved?.fingerprint===fingerprint?saved.rows:matches.map((m,i)=>[i,m[1].toLowerCase(),decode(m[3].trim())]);
   if(editor){
    const text=JSON.stringify({fingerprint,rows}),base=doc?.id||0;
@@ -586,10 +595,10 @@ function render(req,res,u,body){
   }
  }
  if(editor){json(res,200,{page,blocks});return null;}
- const widget='<div id="tf-contribute" style="display:block;clear:both;text-align:center;padding:12px"><button type="button" style="font:600 15px system-ui;background:#075c59;color:white;border:0;border-radius:24px;padding:11px 20px;cursor:pointer">✎ Suggest an edit</button> <button type="button" id="tf-new-story" style="border:1px solid #075c59;border-radius:24px;padding:11px 20px;background:white;color:#075c59;cursor:pointer">+ Write an article</button></div>';
+ const widget='<div id="tf-contribute" lang="en" translate="no" class="notranslate" style="display:block;clear:both;text-align:center;padding:12px"><button type="button" style="font:600 15px system-ui;background:#075c59;color:white;border:0;border-radius:24px;padding:11px 20px;cursor:pointer">✎ Suggest an edit</button> <button type="button" id="tf-new-story" style="border:1px solid #075c59;border-radius:24px;padding:11px 20px;background:white;color:#075c59;cursor:pointer">+ Write an article</button></div>';
  const insert=/<main\b[^>]*>/i;
  output=output.includes('<main id="res">')?output.replace('<footer>',widget+'<footer>'):insert.test(output)?output.replace(insert,m=>m+widget):output.replace(/<\/body>/i,widget+'</body>');
- return output.replace(/<\/body>/i,'<script src="/tf-feedback.js?v=102" defer></script></body>');
+ return output.replace(/<\/body>/i,'<script src="/tf-feedback.js?v=111" defer></script></body>');
 }
 const hits=new Map();
 function limit(req,type,max){
@@ -669,10 +678,10 @@ async function handle(req,res,u){
  try{
   res.setHeader('Cache-Control','private, no-store');res.setHeader('X-Robots-Tag','noindex, nofollow');
   res.setHeader('Content-Security-Policy',"default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'");
-  if(!db)fail(503,'Tourflight v109: Please check TF_REVIEW in Hostinger Runtime Logs.');
+  if(!db)fail(503,'Tourflight v111: Please check TF_REVIEW in Hostinger Runtime Logs.');
   if(u.pathname==='/admin'&&req.method==='GET'){
    res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});
-   return res.end('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tourflight | Admin</title></head><body style="margin:0;background:#f4f7f7"><main id="tf-review"></main><script src="/tf-studio.js?v=109"></script></body></html>');
+   return res.end('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tourflight | Admin</title></head><body style="margin:0;background:#f4f7f7"><main id="tf-review"></main><script src="/tf-theme.js?v=110"></script><script src="/tf-studio.js?v=111"></script></body></html>');
   }
   if(req.method!=='POST')fail(405,'POST required.');
   if(req.headers['sec-fetch-site']&&req.headers['sec-fetch-site']!=='same-origin')fail(403,'Same origin required.');
