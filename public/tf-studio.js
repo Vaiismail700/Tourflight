@@ -350,12 +350,27 @@ function blankArticle(){
  if(!admin&&!frame.open)frame.showModal();
  fullGuide({page:location.pathname,document:{block:'new',base:0,text:JSON.stringify({fingerprint:'new',rows:[[0,'h1',''],[1,'p','']]})}})
 }
+function seoFields(initial={}){
+ const box=el('div'),title=el('input'),description=el('textarea');
+ box.style.cssText='padding:16px;margin:12px 0;border:1px solid #749c99;border-radius:14px;background:#1284780a';
+ title.value=initial.title||'';description.value=initial.description||'';
+ title.maxLength=180;description.maxLength=350;description.rows=3;
+ title.placeholder='Use the default page title';description.placeholder='Use the default page description';
+ box.append(el('b','Search appearance · Optional'));
+ for(const [name,field] of [['SEO Title (Title Tag)',title],['Meta Description',description]]){
+  const count=el('small');
+  field.oninput=()=>count.textContent=field.value.length+' / '+field.maxLength;
+  field.oninput();box.append(label(name,field),count);
+ }
+ return {box,read:()=>({title:title.value.trim(),description:description.value.replace(/[\r\n]+/g,' ').trim()})};
+}
 function fullGuide(data,pending){
  const doc=data.document;
  if(!doc)throw Error('Full guide not available.');
  header(data.draft?'Edit draft':doc.block==='new'?'New article':'Edit full page',admin?null:close());
  const sheet=el('div'),note=el('textarea'),bar=el('div','','row'),preview=el('div');
  const source=JSON.parse(pending?pending.proposed:doc.text);
+ const seo=seoFields(source.seo);seo.box.oninput=()=>sheet.dataset.dirty='1';
  if(data.slot&&!pending){for(const r of source.rows.slice(0,3))r[2]=''}
  if(!data.hotel&&pending&&data.page.startsWith('/hotels/'))data.hotel=true;
  if(doc.block!=='new')view.append(el('p','Linked page · '+decodeURI(data.page)));
@@ -364,7 +379,7 @@ function fullGuide(data,pending){
  const slug=el('input'),summary=el('textarea'),backs=el('div');
  slug.value=source.slug||'';slug.disabled=!!pending||!!data.draft;summary.value=source.summary||'';summary.maxLength=350;
  slug.placeholder='example-travel-guide';
- if(isNew)view.append(label('SEO description',summary),label('Page URL slug · Generated from the English title',slug));
+ if(isNew)view.append(label('Article summary',summary),label('Page URL slug · Generated from the English title',slug));
  const addBack=(v={})=>{
   const box=el('div','','box');
   for(const [key,name] of [['from','Source URL'],['to','Target URL on Tourflight'],['anchor','Link text']]){
@@ -601,11 +616,11 @@ function fullGuide(data,pending){
   if(isNew&&!summary.value.trim())summary.value=rows.slice(1).find(r=>r[1]==='p'&&!photoData(r[2]))[2].replace(/\[([^\]]+)\]\([^)]+\)/g,'$1').replace(/\*\*|__/g,'').slice(0,350);
   if(isNew&&!slug.value)slug.value='story-'+Date.now();
   if(rows.some(r=>!r[2]))throw Error('Complete the empty sections or remove them.');
-  const proposal={page:data.page,...doc,proposed:JSON.stringify({fingerprint:source.fingerprint,rows,backlinks:backlinkRows(),...(isNew?{slug:slug.value.trim(),summary:summary.value.trim()}:{})}),note:note.value};
+  const proposal={page:data.page,...doc,proposed:JSON.stringify({fingerprint:source.fingerprint,seo:seo.read(),rows,backlinks:backlinkRows(),...(isNew?{slug:slug.value.trim(),summary:summary.value.trim()}:{})}),note:note.value};
   if(pending)return saveRevision(pending,doc,proposal.proposed);
   if(isNew&&admin){
    const content=rows.slice(1).map(([,t,v])=>t==='p'?v:'#'.repeat(Number(t[1]))+' '+v).join('\n');
-   await review({action:'save',id:data.draft?.id,rev:data.draft?.rev,title:rows[0][2],summary:summary.value,slug:slug.value,body:content});return home()
+   await review({action:'save',id:data.draft?.id,rev:data.draft?.rev,title:rows[0][2],summary:summary.value,slug:slug.value,body:content,seo:seo.read()});return home()
   }
   if(isNew)await request('/api/suggest-edit',{...proposal,newStory:true});else if(admin)await review({...proposal,action:'guide'});else await request('/api/suggest-edit',proposal);
   header('Submitted for review',admin?null:close());view.append(el('p','Your changes will appear after approval.'));
@@ -616,7 +631,7 @@ function fullGuide(data,pending){
  if(!isNew)bar.append(link);
  if(pending)bar.append(button('Cancel',()=>load()));
  bar.append(send);
- view.append(box,bar,options);
+ view.append(box,seo.box,bar,options);
  if(isNew&&!pending&&!data.draft){const attach=el('details');attach.append(el('summary','Open an existing Tourflight page'),attachBox());if(!admin||can('guides'))view.append(attach)}
  if(admin)window.scrollTo(0,0);else frame.scrollTop=0;
  if(isNew&&!pending&&!data.draft)caret(sheet.firstElementChild,false);
@@ -797,7 +812,7 @@ async function home(){
  const data=await review({action:'home'});sequence++;header('কন্ট্রোল প্যানেল');
  const hero=el('div','','dash');hero.append(el('small',me.name+'  /  '+me.role.toUpperCase()),el('h2',!can('write')&&!can('publish')?'Visitor edits':data.posts.length+' articles · '+data.posts.filter(p=>p.online).length+' published'));
  const tools=row();
- hero.append(el('small','Tourflight Admin 113'));
+ hero.append(el('small','Tourflight Admin 114'));
  if(can('users'))tools.append(button('Employee Manager',()=>team(),'primary'));
  if(ownerMode())tools.append(button('My password',myPassword));
  if(can('write')||can('guides'))tools.append(button('+ নতুন আর্টিকেল',startStory,'primary'));
@@ -832,9 +847,10 @@ function writePost(p){
   const rows=[[0,'h1',p.title],...p.body.split(/\n+/).filter(Boolean).map(v=>{
    const h=v.match(/^(#{2,6}) /);return [1,h?'h'+h[1].length:'p',h?v.slice(h[0].length):v]
   })];
-  return fullGuide({draft:p,page:'/articles/'+p.slug,document:{block:'new',base:0,text:JSON.stringify({fingerprint:'new',summary:p.summary,slug:p.slug,rows})}})
+  return fullGuide({draft:p,page:'/articles/'+p.slug,document:{block:'new',base:0,text:JSON.stringify({fingerprint:'new',seo:JSON.parse(p.seo||'{}'),summary:p.summary,slug:p.slug,rows})}})
  }
- header(p.id?'Edit draft':'নতুন আর্টিকেল');
+ const seo=seoFields(JSON.parse(p.seo||'{}'));
+ header(p.id?'Edit draft':'New article');
  const title=input(p.title),slug=input(p.slug),summary=input(p.summary),body=el('textarea'),file=input('','file'),preview=el('article');
  body.rows=14;body.value=p.body||'';slug.disabled=!!p.id;
  file.accept='.txt,.md';file.onchange=async()=>{
@@ -846,7 +862,7 @@ function writePost(p){
   body.value=lines.join('\n')
  };
  const save=button('Save draft',async()=>{
-  await review({action:'save',id:p.id,rev:p.rev,title:title.value,slug:slug.value,summary:summary.value,body:body.value});await home()
+  await review({action:'save',id:p.id,rev:p.rev,title:title.value,slug:slug.value,summary:summary.value,body:body.value,seo:seo.read()});await home()
  },'primary');
  if(!can('write')){save.disabled=true;file.disabled=true;title.disabled=summary.disabled=body.disabled=true}
  const insertText=v=>{body.setRangeText(v,body.selectionStart,body.selectionEnd,'end');body.focus()};
@@ -855,7 +871,7 @@ function writePost(p){
   const url=webURL(prompt('Destination URL','https://')||'');if(!url)throw Error('Enter an HTTP or HTTPS URL.');
   insertText('['+text+']('+url+')')
  })));
- view.append(label('Upload text · TXT / MD',file),label('Title',title),label('URL · /articles/  যেমন dubai-guide',slug),label('SEO description',summary),label('Article · সাবহেডিংয়ের আগে ## লিখুন',body),el('p','Save draft করার পর ড্যাশবোর্ডে মালিক Publish করতে পারবেন।'),row(save,button('Preview',()=>{
+ view.append(label('Upload text · TXT / MD',file),label('Title',title),seo.box,label('URL · /articles/  যেমন dubai-guide',slug),label('Article summary',summary),label('Article · সাবহেডিংয়ের আগে ## লিখুন',body),el('p','Save draft করার পর ড্যাশবোর্ডে মালিক Publish করতে পারবেন।'),row(save,button('Preview',()=>{
   preview.replaceChildren(reading([[0,'h1',title.value],...body.value.split(/\n+/).map(v=>{const h=v.match(/^(#{2,6}) /);return [1,h?'h'+h[1].length:'p',h?v.slice(h[0].length):v]})]));preview.scrollIntoView()
  })),preview)
 }
@@ -1002,13 +1018,20 @@ async function load(before){
   }
   card.append(pair);if(item.note)card.append(el('p','Private note · '+item.note));
   const actions=el('div','','row');
+  let seo;
+  if(['document','new'].includes(item.block)){
+   const initial=JSON.parse(item.proposed).seo||{};
+   if(ownerMode()&&tab==='pending'){
+    seo=seoFields(initial);card.append(seo.box,el('small','Approve to publish these SEO settings with the article.'));
+   }else card.append(el('p','SEO Title · '+(initial.title||'Default')),el('p','Meta Description · '+(initial.description||'Default')));
+  }
   const decide=async action=>{
    if(action==='approve'&&item.block!=='new'){
     const now=await request(item.page);
     if(![...now.blocks,...(now.document?[now.document]:[])].some(b=>b.block===item.block&&b.base===item.base&&b.text===item.original))throw Error('The original has changed. Reject this suggestion and review the page.');
    }
    if(!confirm(({approve:'Publish this revision?',reject:'Reject this suggestion?',undo:'Restore the previous text?'})[action]))return;
-   await review({action,id:item.id,version:item.version});await load();
+   await review({action,id:item.id,version:item.version,...(seo&&action==='approve'?{seo:seo.read()}:{})});await load();
   };
   if(['document','new'].includes(item.block)){
    const proposal=JSON.parse(item.proposed);
@@ -1026,7 +1049,7 @@ async function load(before){
    if(['new','document'].includes(item.block))old.append(reading(JSON.parse(item.submitted).rows));
    else old.append(el('p',item.submitted));card.append(old);
   }
-  if(ownerMode()&&tab==='pending')actions.append(button('Edit suggestion · সম্পাদনা',()=>revise(item)));
+  if(ownerMode()&&tab==='pending')actions.append(button('Edit suggestion · সম্পাদনা',()=>revise(seo?{...item,proposed:JSON.stringify({...JSON.parse(item.proposed),seo:seo.read()})}:item)));
   if(item.flag)card.append(el('p',item.reviewer+' · '+item.flag));
   if(!can('approve')&&tab==='pending')for(const flag of ['Recommend','Needs work'])actions.append(button(flag,async()=>{await review({action:'flag',id:item.id,flag});await load()}));
   if(can('approve')&&tab==='pending')actions.append(button('Approve · অনুমোদন',()=>decide('approve'),'primary'),button('Reject · বাতিল',()=>decide('reject'),'danger'));
