@@ -359,6 +359,7 @@ function fullGuide(data,pending){
  if(data.slot&&!pending){for(const r of source.rows.slice(0,3))r[2]=''}
  if(!data.hotel&&pending&&data.page.startsWith('/hotels/'))data.hotel=true;
  if(doc.block!=='new')view.append(el('p','Linked page · '+decodeURI(data.page)));
+ if(data.hotel)view.append(el('small','Start with the title, then a short introduction on a new line. Add the main text below it.'));
  const isNew=doc.block==='new';
  const slug=el('input'),summary=el('textarea'),backs=el('div');
  slug.value=source.slug||'';slug.disabled=!!pending||!!data.draft;summary.value=source.summary||'';summary.maxLength=350;
@@ -443,6 +444,7 @@ function fullGuide(data,pending){
   }
   if(/^(B|STRONG)$/.test(n.nodeName))return '**'+str+'**';
   if(/^(I|EM)$/.test(n.nodeName))return '__'+str+'__';
+  if(/^(DIV|P|H[1-6]|LI)$/.test(n.nodeName))return '\n'+str+'\n';
   return str;
  }
  function readRows(){
@@ -456,8 +458,22 @@ function fullGuide(data,pending){
     rows.push([isNew?(rows.length?1:0):last,tag,line]);
    }
   }
-  if(data.hotel&&(!rows[1]||rows[1][0]!==1||rows[1][1]!=='p'||photoData(rows[1][2])))throw Error('Keep the description below the title.');
-  if(!rows.length||rows[0][0]!==0||rows[0][2].startsWith('!photo:')||!sheet.firstElementChild?.textContent.trim())throw Error('Add an article title.');
+  if(!rows.length||rows[0][2].startsWith('!photo:')||!(sheet.firstChild?.textContent||'').trim()&& !sheet.firstElementChild?.textContent.trim())throw Error('Add an article title.');
+  if(data.hotel&&!isNew){
+   const max=JSON.parse(doc.text).rows.at(-1)?.[0]??0;
+   const intro=rows.findIndex((r,i)=>i>0&&!photoData(r[2]));
+   if(intro<0||rows[intro][1]!=='p')throw Error('Add an introductory paragraph between the title and the first section heading.');
+   rows[0][0]=0;
+   rows.splice(1,0,rows.splice(intro,1)[0]);
+   rows[1][0]=1;
+   if((data.directorySlot||data.slot)&&!rows.slice(2).some(r=>r[1]==='p'&&!photoData(r[2])))throw Error('Add a body paragraph after the introduction.');
+   let anchor=Math.min(2,max);
+   for(const row of rows.slice(2)){
+    anchor=Math.min(max,Math.max(anchor,row[0]));
+    row[0]=anchor;
+   }
+  }
+  if(rows[0][0]!==0)throw Error('Add an article title.');
   return rows
  }
  function sync(){
@@ -781,7 +797,7 @@ async function home(){
  const data=await review({action:'home'});sequence++;header('কন্ট্রোল প্যানেল');
  const hero=el('div','','dash');hero.append(el('small',me.name+'  /  '+me.role.toUpperCase()),el('h2',!can('write')&&!can('publish')?'Visitor edits':data.posts.length+' articles · '+data.posts.filter(p=>p.online).length+' published'));
  const tools=row();
- hero.append(el('small','Tourflight Admin 112'));
+ hero.append(el('small','Tourflight Admin 113'));
  if(can('users'))tools.append(button('Employee Manager',()=>team(),'primary'));
  if(ownerMode())tools.append(button('My password',myPassword));
  if(can('write')||can('guides'))tools.append(button('+ নতুন আর্টিকেল',startStory,'primary'));
