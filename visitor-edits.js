@@ -134,6 +134,7 @@ function initStudio(store){
  CREATE TABLE IF NOT EXISTS first_submission(id INTEGER PRIMARY KEY,submitted TEXT);
  CREATE TABLE IF NOT EXISTS flags(id INTEGER PRIMARY KEY,name TEXT,flag TEXT);
  `);
+ if(!store.prepare('PRAGMA table_info(posts)').all().some(x=>x.name==='seo'))store.exec('ALTER TABLE posts ADD COLUMN seo TEXT');
  if(!store.prepare('PRAGMA table_info(staff)').all().some(x=>x.name==='rights'))store.exec('ALTER TABLE staff ADD COLUMN rights TEXT');
  for(const column of ['display','email'])if(!store.prepare('PRAGMA table_info(staff)').all().some(x=>x.name===column))store.exec('ALTER TABLE staff ADD COLUMN '+column+' TEXT');
  store.exec('CREATE UNIQUE INDEX IF NOT EXISTS staff_email ON staff(email COLLATE NOCASE) WHERE email IS NOT NULL');
@@ -360,6 +361,7 @@ async function studio(req,res,o){
    if(post&&post.rev!==o.rev)fail(409,'Changed elsewhere. Reopen this article.');
    let id=post?.id;
    if(action==='save'){
+    const seo=JSON.stringify(metadata(o.seo??JSON.parse(post?.seo||'{}')));
     const title=field(o.title,180),summary=field(o.summary,350),body=field(o.body,100000),slug=post?.slug||field(o.slug,100);
     if(!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug))fail(400,'Use lowercase letters, numbers and hyphens for the URL.');
     if(post)run('UPDATE posts SET title=?,summary=?,body=?,updated=?,rev=rev+1 WHERE id=?',title,summary,body,now,id);
@@ -367,10 +369,11 @@ async function studio(req,res,o){
      if(read('SELECT id FROM posts WHERE slug=?',slug))fail(409,'URL already used.');
      id=run('INSERT INTO posts(slug,author,title,summary,body,rev,updated) VALUES(?,?,?,?,?,1,?)',slug,name,title,summary,body,now).lastInsertRowid;
     }
+    run('UPDATE posts SET seo=? WHERE id=?',seo,id);
    }else{
     allow(can('publish')&&post&&['publish','unpublish'].includes(action));
     const {title,summary,body,rev}=post;
-    run('UPDATE posts SET published=? WHERE id=?',action==='publish'?JSON.stringify({title,summary,body,rev}):null,id);
+    run('UPDATE posts SET published=? WHERE id=?',action==='publish'?JSON.stringify({title,summary,body,rev,seo:JSON.parse(post.seo||'{}')}):null,id);
    }
    audit(name,action,id);return {id};
   }));
@@ -407,6 +410,7 @@ async function studio(req,res,o){
   }));
  }
  allow(can('approve')&&['approve','reject','undo'].includes(action));
+ if(o.seo!==undefined)allow(isOwner);
  return send(transaction(()=>{const result=decide(o);audit(name,action,o.id);return result}));
 }
 function safeLink(v){
@@ -464,7 +468,7 @@ function newStory(o,existing){
  if(existing&&existing.page!==page)fail(400,'URL cannot change.');
  if(read('SELECT id FROM posts WHERE slug=?',b.slug)||(!existing&&read("SELECT id FROM edits WHERE page=? AND block='new' AND status='pending'",page)))fail(409,'Choose another URL.');
  if(!Array.isArray(b.rows)||!b.rows.some(r=>Array.isArray(r)&&r[1]==='p')||b.rows.some(r=>!Array.isArray(r)||typeof r[2]!=='string'||/[\r\n]/.test(r[2]))||!b.summary?.trim?.()||b.summary.length>350||b.rows[0]?.[2]?.length>180||b.rows.map(r=>r[2]).join('').length>95000)fail(400,'Add title, summary and paragraphs. Use a separate block for each paragraph.');
- const proposed=JSON.stringify({fingerprint:'new',slug:b.slug,summary:b.summary,rows:b.rows,backlinks:b.backlinks||[]});
+ const proposed=JSON.stringify({fingerprint:'new',slug:b.slug,summary:b.summary,seo:metadata(b.seo),rows:b.rows,backlinks:b.backlinks||[]});
  const note=String(o.note||'').trim();
  submit({page,block:'new',base:0,text:emptyDoc,label:'document',proof:sign('article98',page,'new',0,emptyDoc,'document'),proposed,note},true);
  if(existing)return proposed;
@@ -473,10 +477,10 @@ function newStory(o,existing){
  return {ok:true};
 }
 function launchStory(r){
- const {slug,summary,rows}=JSON.parse(r.proposed);
+ const {slug,summary,rows,seo={}}=JSON.parse(r.proposed);
  if(read('SELECT id FROM posts WHERE slug=?',slug))fail(409,'URL in use.');
  const title=rows[0][2],body=rows.slice(1).map(([,t,v])=>t==='p'?v.replace(/^##/,' ##'):'#'.repeat(Number(t[1]))+' '+v).join('\n');
- run('INSERT INTO posts(slug,author,title,summary,body,rev,updated,published) VALUES(?,?,?,?,?,1,?,?)',slug,'visitor #'+r.id,title,summary,body,Date.now(),JSON.stringify({title,summary,body,rev:1}));
+ run('INSERT INTO posts(slug,author,title,summary,body,rev,updated,published,seo) VALUES(?,?,?,?,?,1,?,?,?)',slug,'visitor #'+r.id,title,summary,body,Date.now(),JSON.stringify({title,summary,body,rev:1,seo}),JSON.stringify(seo));
 }
 function journal(req,res,u){
  if(!db){res.writeHead(503);return res.end('Temporarily unavailable')}
@@ -487,16 +491,16 @@ function journal(req,res,u){
  const title=escape(article?.title||'Travel articles'),desc=escape(article?.summary||'Travel stories from Tourflight').replaceAll('"','&quot;');
  const body=article?article.body.split(/\n+/).filter(Boolean).map(line=>(()=>{const h=line.match(/^(#{2,6}) /),tag=h?'h'+h[1].length:'p';return '<'+tag+'>'+escape(h?line.slice(h[0].length):line)+'</'+tag+'>'})()).join(''):all('SELECT slug,published FROM posts WHERE published IS NOT NULL ORDER BY id DESC').map(row=>{
  const a=JSON.parse(row.published);return '<h2><a href="/articles/'+row.slug+'">'+escape(a.title)+'</a></h2><p>'+escape(a.summary)+'</p>'}).join('')||'No articles yet.';
- const result=render(req,res,u,`<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title} | Tourflight</title><meta name="description" content="${desc}"><link rel="canonical" href="https://tourflight.fly/articles/${slug}"><style>body{max-width:720px;margin:auto;padding:6vw;font:18px/1.75 system-ui;color:#142f40;overflow-wrap:anywhere}a{color:#08665e}h1,h2{line-height:1.2}</style></head><body><nav><a href="/">Tourflight</a> / <a href="/articles/">Articles</a></nav><main><h1>${title}</h1>${body}</main></body></html>`);
+ const result=render(req,res,u,`<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title} | Tourflight</title><meta name="description" content="${desc}"><link rel="canonical" href="https://tourflight.fly/articles/${slug}"><style>body{max-width:720px;margin:auto;padding:6vw;font:18px/1.75 system-ui;color:#142f40;overflow-wrap:anywhere}a{color:#08665e}h1,h2{line-height:1.2}</style></head><body><nav><a href="/">Tourflight</a> / <a href="/articles/">Articles</a></nav><main><h1>${title}</h1>${body}</main></body></html>`,article?.seo);
  if(result!==null){res.writeHead(200,{'Content-Type':'text/html;charset=utf-8','Cache-Control':'no-store'});res.end(result)}
 }
 
 try{
  setup();
- console.log('TF_REVIEW READY v113',process.version);
+ console.log('TF_REVIEW READY v114',process.version);
 }catch(err){
  try{opening?.close()}catch{}
- console.error('TF_REVIEW DISABLED v113 stage='+stage+' code='+(err.code||'CHECK_CONFIG')+' sqlite='+(err.errcode??'-')+' node='+process.version);
+ console.error('TF_REVIEW DISABLED v114 stage='+stage+' code='+(err.code||'CHECK_CONFIG')+' sqlite='+(err.errcode??'-')+' node='+process.version);
 }
 const read=(sql,...args)=>db.prepare(sql).get(...args);
 const run=(sql,...args)=>db.prepare(sql).run(...args);
@@ -510,8 +514,32 @@ function json(res,status,data){
  res.writeHead(status,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'private, no-store','X-Robots-Tag':'noindex'});
  res.end(JSON.stringify(data));
 }
-function render(req,res,u,body){
- let source=String(body).replace(/<\/body>/i,'<script src="/tf-theme.js?v=113" defer></script></body>');
+function metadata(value={}){
+ const result={};
+ for(const [key,limit] of [['title',180],['description',350]]){
+  const v=value?.[key]??'';
+  if(typeof v!=='string'||v.length>limit||/[\x00-\x1f\u202a-\u202e]/.test(v))fail(400,'Check SEO title and meta description.');
+  if(v.trim())result[key]=v.trim();
+ }
+ return result;
+}
+function applyMeta(html,seo){
+ if(!seo)return html;
+ return html.replace(/<head\b[^>]*>[\s\S]*?<\/head>/i,head=>{
+  for(const key of ['title','description']){
+   if(!seo[key])continue;
+   const value=escape(seo[key]).replaceAll('"','&quot;');
+   const tag=key==='title'?'<title>'+value+'</title>':'<meta name="description" content="'+value+'">';
+   const re=key==='title'?/<title\b[^>]*>[\s\S]*?<\/title>/gi:/<meta\s+(?=[^>]*?\bname\s*=\s*(?:"description"|'description'|description(?=[\s/>])))[^>]*>/gi;
+   let found=false;
+   head=head.replace(re,()=>{if(found)return '';found=true;return tag});
+   if(!found)head=head.replace(/<\/head>/i,()=>tag+'</head>');
+  }
+  return head;
+ });
+}
+function render(req,res,u,body,postSEO){
+ let source=String(body).replace(/<\/body>/i,'<script src="/tf-theme.js?v=114" defer></script></body>');
  if(db && source.includes('pagead2.googlesyndication.com') && !sponsors.allowGoogle(db))
   source=source.replace(/<script async src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=ca-pub-\d+" crossorigin="anonymous"><\/script>/g,'');
  if(!db)return source;
@@ -574,7 +602,8 @@ function render(req,res,u,body){
   const fingerprint=signature();
   const rows=saved?.fingerprint===fingerprint?saved.rows:matches.map((m,i)=>[i,m[1].toLowerCase(),decode(m[3].trim())]);
   if(editor){
-   const text=JSON.stringify({fingerprint,rows}),base=doc?.id||0;
+   const seo=metadata(saved?.fingerprint===fingerprint?saved.seo??postSEO:postSEO);
+   const text=JSON.stringify({fingerprint,rows,...(Object.keys(seo).length?{seo}:{})}),base=doc?.id||0;
    json(res,200,{page,blocks,directorySlot:slot,slot:slot&&!saved,hotel:u.pathname.startsWith('/hotels/'),document:{block:'document',label:'document',base,text,proof:sign("article98",page,'document',base,text,'document')}});return null;
   }
   if(journalPage||saved?.fingerprint===fingerprint){
@@ -592,13 +621,14 @@ function render(req,res,u,body){
     output=output.replace(/<title>[^<]*<\/title>/,()=>'<title>'+title+' | Tourflight</title>');
     if(summary)output=output.replace(/<meta name="description" content="[^"]*">/,()=>'<meta name="description" content="'+escape(summary[2]).replaceAll('"','&quot;')+'">');
    }
+   output=applyMeta(output,saved?.fingerprint===fingerprint?saved.seo??postSEO:postSEO);
   }
  }
  if(editor){json(res,200,{page,blocks});return null;}
  const widget='<div id="tf-contribute" lang="en" translate="no" class="notranslate" style="display:block;clear:both;text-align:center;padding:12px"><button type="button" style="font:600 15px system-ui;background:#075c59;color:white;border:0;border-radius:24px;padding:11px 20px;cursor:pointer">✎ Suggest an edit</button> <button type="button" id="tf-new-story" style="border:1px solid #075c59;border-radius:24px;padding:11px 20px;background:white;color:#075c59;cursor:pointer">+ Write an article</button></div>';
  const insert=/<main\b[^>]*>/i;
  output=output.includes('<main id="res">')?output.replace('<footer>',widget+'<footer>'):insert.test(output)?output.replace(insert,m=>m+widget):output.replace(/<\/body>/i,widget+'</body>');
- return output.replace(/<\/body>/i,'<script src="/tf-feedback.js?v=113" defer></script></body>');
+ return output.replace(/<\/body>/i,'<script src="/tf-feedback.js?v=114" defer></script></body>');
 }
 const hits=new Map();
 function limit(req,type,max){
@@ -621,8 +651,9 @@ function submit(o,validateOnly=false){
  const proposed=typeof o.proposed==='string'?o.proposed.trim():'',note=typeof o.note==='string'?o.note.trim():'';
  if(label==='document'){
   let a,b;try{a=JSON.parse(text);b=JSON.parse(proposed)}catch{fail(400,'Invalid article.')}
-  if(!b||a.fingerprint!==b.fingerprint||!Array.isArray(b.rows)||b.rows.length>1200||!b.rows.length||b.rows.length>a.rows.length+200||((!b.backlinks||!b.backlinks.length)&&JSON.stringify(b.rows)===JSON.stringify(a.rows)))fail(400,'Change the article before submitting.');
+  if(!b||a.fingerprint!==b.fingerprint||!Array.isArray(b.rows)||b.rows.length>1200||!b.rows.length||b.rows.length>a.rows.length+200||((!b.backlinks||!b.backlinks.length)&&JSON.stringify(metadata(b.seo))===JSON.stringify(metadata(a.seo))&&JSON.stringify(b.rows)===JSON.stringify(a.rows)))fail(400,'Change the article before submitting.');
   if(b.backlinks!==undefined&&(!Array.isArray(b.backlinks)||b.backlinks.length>15||b.backlinks.some(l=>!l||!safeLink(l.from)||!safeLink(l.to)||new URL(l.to).hostname!=='tourflight.fly'||typeof l.anchor!=='string'||!l.anchor.trim()||l.anchor.length>200)))fail(400,'Check backlink source, target and link text.');
+  metadata(b.seo);
   let last=-1;
   const max=a.rows.at(-1)[0];
   for(const row of b.rows){
@@ -653,6 +684,14 @@ function decide(o){
  if(!r)fail(404,'Not found.');
  if(o.action==='approve'&&o.version!==hash(r.proposed))fail(409,'Suggestion changed. Refresh before approving.');
  const {id,page,block,base}=r;
+ if(o.action==='approve'&&r.status==='pending'&&o.seo!==undefined&&['new','document'].includes(block)){
+  const data=JSON.parse(r.proposed),seo=metadata(o.seo);
+  if(JSON.stringify(metadata(data.seo))!==JSON.stringify(seo)){
+   run('INSERT OR IGNORE INTO first_submission VALUES(?,?)',id,r.proposed);
+   r.proposed=JSON.stringify({...data,seo});
+   run('UPDATE edits SET proposed=? WHERE id=?',r.proposed,id);
+  }
+ }
  const active=current(page,block);
  if(block==='new'&&o.action==='approve'&&r.status==='pending'&&!active)launchStory(r);
  if(block==='new'&&o.action==='undo'&&active===id){
@@ -678,10 +717,10 @@ async function handle(req,res,u){
  try{
   res.setHeader('Cache-Control','private, no-store');res.setHeader('X-Robots-Tag','noindex, nofollow');
   res.setHeader('Content-Security-Policy',"default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'");
-  if(!db)fail(503,'Tourflight v113: Please check TF_REVIEW in Hostinger Runtime Logs.');
+  if(!db)fail(503,'Tourflight v114: Please check TF_REVIEW in Hostinger Runtime Logs.');
   if(u.pathname==='/admin'&&req.method==='GET'){
    res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});
-   return res.end('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tourflight | Admin</title></head><body style="margin:0;background:#f4f7f7"><main id="tf-review"></main><script src="/tf-theme.js?v=113"></script><script src="/tf-studio.js?v=113"></script></body></html>');
+   return res.end('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tourflight | Admin</title></head><body style="margin:0;background:#f4f7f7"><main id="tf-review"></main><script src="/tf-theme.js?v=114"></script><script src="/tf-studio.js?v=114"></script></body></html>');
   }
   if(req.method!=='POST')fail(405,'POST required.');
   if(req.headers['sec-fetch-site']&&req.headers['sec-fetch-site']!=='same-origin')fail(403,'Same origin required.');
