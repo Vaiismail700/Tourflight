@@ -191,12 +191,27 @@ function blankArticle(){
  if(!admin&&!frame.open)frame.showModal();
  fullGuide({page:location.pathname,document:{block:'new',base:0,text:JSON.stringify({fingerprint:'new',rows:[[0,'h1',''],[1,'p','']]})}})
 }
+function seoFields(initial={}){
+ const box=el('div'),title=el('input'),description=el('textarea');
+ box.style.cssText='padding:16px;margin:12px 0;border:1px solid #749c99;border-radius:14px;background:#1284780a';
+ title.value=initial.title||'';description.value=initial.description||'';
+ title.maxLength=180;description.maxLength=350;description.rows=3;
+ title.placeholder='Use the default page title';description.placeholder='Use the default page description';
+ box.append(el('b','Search appearance · Optional'));
+ for(const [name,field] of [['SEO Title (Title Tag)',title],['Meta Description',description]]){
+  const count=el('small');
+  field.oninput=()=>count.textContent=field.value.length+' / '+field.maxLength;
+  field.oninput();box.append(label(name,field),count);
+ }
+ return {box,read:()=>({title:title.value.trim(),description:description.value.replace(/[\r\n]+/g,' ').trim()})};
+}
 function fullGuide(data,pending){
  const doc=data.document;
  if(!doc)throw Error('Full guide not available.');
  header(data.draft?'Edit draft':doc.block==='new'?'New article':'Edit full page',admin?null:close());
  const sheet=el('div'),note=el('textarea'),bar=el('div','','row'),preview=el('div');
  const source=JSON.parse(pending?pending.proposed:doc.text);
+ const seo=seoFields(source.seo);seo.box.oninput=()=>sheet.dataset.dirty='1';
  if(data.slot&&!pending){for(const r of source.rows.slice(0,3))r[2]=''}
  if(!data.hotel&&pending&&data.page.startsWith('/hotels/'))data.hotel=true;
  if(doc.block!=='new')view.append(el('p','Linked page · '+decodeURI(data.page)));
@@ -209,7 +224,7 @@ function fullGuide(data,pending){
  const slug=el('input'),summary=el('textarea'),backs=el('div');
  slug.value=source.slug||'';slug.disabled=!!pending||!!data.draft;summary.value=source.summary||'';summary.maxLength=350;
  slug.placeholder='example-travel-guide';
- if(isNew)view.append(label('SEO description',summary),label('Page URL slug · Generated from the English title',slug));
+ if(isNew)view.append(label('Article summary',summary),label('Page URL slug · Generated from the English title',slug));
  const addBack=(v={})=>{
   const box=el('div','','box');
   for(const [key,name] of [['from','Source URL'],['to','Target URL on Tourflight'],['anchor','Link text']]){
@@ -446,11 +461,11 @@ function fullGuide(data,pending){
   if(isNew&&!summary.value.trim())summary.value=rows.slice(1).find(r=>r[1]==='p'&&!photoData(r[2]))[2].replace(/\[([^\]]+)\]\([^)]+\)/g,'$1').replace(/\*\*|__/g,'').slice(0,350);
   if(isNew&&!slug.value)slug.value='story-'+Date.now();
   if(rows.some(r=>!r[2]))throw Error('Complete the empty sections or remove them.');
-  const proposal={page:data.page,...doc,proposed:JSON.stringify({fingerprint:source.fingerprint,rows,backlinks:backlinkRows(),...(isNew?{slug:slug.value.trim(),summary:summary.value.trim()}:{})}),note:note.value};
+  const proposal={page:data.page,...doc,proposed:JSON.stringify({fingerprint:source.fingerprint,seo:seo.read(),rows,backlinks:backlinkRows(),...(isNew?{slug:slug.value.trim(),summary:summary.value.trim()}:{})}),note:note.value};
   if(pending)return saveRevision(pending,doc,proposal.proposed);
   if(isNew&&admin){
    const content=rows.slice(1).map(([,t,v])=>t==='p'?v:'#'.repeat(Number(t[1]))+' '+v).join('\n');
-   await review({action:'save',id:data.draft?.id,rev:data.draft?.rev,title:rows[0][2],summary:summary.value,slug:slug.value,body:content});return home()
+   await review({action:'save',id:data.draft?.id,rev:data.draft?.rev,title:rows[0][2],summary:summary.value,slug:slug.value,body:content,seo:seo.read()});return home()
   }
   if(isNew)await request('/api/suggest-edit',{...proposal,newStory:true});else if(admin)await review({...proposal,action:'guide'});else await request('/api/suggest-edit',proposal);
   header('Submitted for review',admin?null:close());view.append(el('p','Your changes will appear after approval.'));
@@ -461,7 +476,7 @@ function fullGuide(data,pending){
  if(!isNew)bar.append(link);
  if(pending)bar.append(button('Cancel',()=>load()));
  bar.append(send);
- view.append(box,bar,options);
+ view.append(box,seo.box,bar,options);
  if(isNew&&!pending&&!data.draft){const attach=el('details');attach.append(el('summary','Open an existing Tourflight page'),attachBox());if(!admin||can('guides'))view.append(attach)}
  if(admin)window.scrollTo(0,0);else frame.scrollTop=0;
  if(isNew&&!pending&&!data.draft)caret(sheet.firstElementChild,false);
