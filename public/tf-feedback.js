@@ -62,11 +62,27 @@ css.textContent+=`
  .createPage{margin-top:18px;width:100%}.box:has(input){white-space:normal;max-height:none}
  .passage{white-space:pre-wrap;overflow-wrap:anywhere}select{min-width:0;max-width:100%;text-overflow:ellipsis}
  `;
+css.textContent+=`
+ .tip{border-radius:14px;padding:15px 18px;border-left:5px solid #0c9583;background:#e6f8f4;color:#114843}
+ .tip p{font-size:14px;margin:3px 0 0}.part{padding:15px 18px;border:1px solid #cfdfdf;border-radius:14px;margin:14px 0;scroll-margin:85px}
+ .part:hover,.part:focus-within{border-color:#168b83;box-shadow:0 3px 14px #04564d14}
+ .partHead,.reviewDock{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+ .partHead small{font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:11px}
+ .partHead .editPart,.choose button:first-child span{background:#07695e;color:white;border:0}
+ .editPart{padding:6px 14px;min-height:38px;border-radius:22px;font-size:14px}
+ .copy{cursor:text;line-height:1.8;margin-top:8px}.copy>*{margin:0}
+ .fix textarea{border:2px solid #149586;line-height:1.7}.fix button{font-size:14px;padding:7px 11px}
+ .part.changed{border-left:5px solid #dc8d11}.reviewDock{position:sticky;bottom:0;padding:12px 0;background:white;border-top:1px solid #cededd;z-index:20}
+ .reviewDock strong{font-size:13px}.reviewDock button{font-size:14px;padding:9px}
+ :host(.night) .reviewDock,:host(.night) .tip{background:#153341;color:#ecffff}
+ :host(.night) .partHead .editPart{background:#8aead3;color:#073931}
+ @media(max-width:480px){.reviewDock strong{width:100%;order:-1}.part{padding:12px}}
+ `;
 const view=el('section'),status=el('div');status.setAttribute('role','status');tree.append(css,view);
 const button=(text,fn,cls)=>{let b=el('button',text,cls);b.type='button';b.onclick=async()=>{b.disabled=true;status.textContent='';try{await fn()}catch(e){status.textContent=e.message;status.scrollIntoView({block:'nearest'})}finally{b.disabled=false}};return b};
 const label=(text,n)=>{const l=el('label',text);l.append(n);return l};
 function header(title,action){
- const h=el('header');h.append(el('b','TOURFLIGHT  /  '+(admin?'REVIEW':'COMMUNITY')));if(window.tfChangeColor)h.append(button('☀ / ☾',window.tfChangeColor));if(action)h.append(action);
+ const h=el('header');h.append(el('b','TOURFLIGHT  /  '+(admin?'REVIEW':'COMMUNITY')));if(action)h.append(action);
  status.textContent='';view.replaceChildren(h,el('h1',title),status);frame.scrollTop=0;frame.setAttribute('aria-label',title);
 }
 let key='',tab='pending',sequence=0;
@@ -449,7 +465,7 @@ function suggest(){
  if(!frame.open)frame.showModal();
  const choices=el('div','','choose');
  for(const [mode,icon,title,desc] of [
-  ['passage','✎','Edit a specific passage','Find a heading or paragraph and suggest a correction.'],
+  ['passage','✎','Edit a specific passage','See the whole article and correct individual sections.'],
   ['full','☷','Edit full page','Edit the entire article in one place, including links and photos.']
  ]){
   const item=button('',async()=>{
@@ -467,48 +483,89 @@ function suggest(){
  view.append(choices,el('small','All suggestions are reviewed before publication.'))
 }
 function passageEditor(data){
+ frame.style.width='min(920px,97vw)';
  header('Edit a specific passage',close());
- view.append(button('← Back to options',suggest));
- // Read the latest approved article, including previously edited text.
  const doc=data.document,body=doc&&JSON.parse(doc.text);
- if(body){
-  data.blocks=body.rows.map(([,label,text],index)=>({label,text,index}))
-   .filter(b=>!photoData(b.text)&&b.text.trim()&&!(data.slot&&b.index===2));
- }
- if(!data.blocks.length){status.textContent='No editable text here. Please contact info@tourflight.fly.';return;}
- const choice=el('select'),before=el('div','','box passage'),after=el('textarea'),note=el('textarea'),draft=new Map();
- after.rows=6;note.rows=2;note.maxLength=700;
- const search=el('input');search.type='search';search.placeholder='Find words on this page';
- let current=-1;
- function change(){
-  if(current>=0)draft.set(current,after.value);
-  current=choice.selectedIndex<0?-1:Number(choice.value);
-  const b=data.blocks[current];
-  after.disabled=!b;choice.disabled=!b;
-  if(!b){before.textContent='No matching passage.';after.value='';return;}
-  before.textContent=b.text;after.maxLength=doc?(b.label==='p'?12000:500):(b.label==='p'?6000:300);after.value=draft.get(current)??b.text;
- }
- function filter(){
-  const term=search.value.trim().toLowerCase(),list=document.createDocumentFragment();
-  for(const [i,b] of data.blocks.entries()){
-   const pos=b.text.toLowerCase().indexOf(term);if(pos<0)continue;
-   const start=Math.max(0,pos-24);
-   list.append(new Option((i+1)+' · '+(start?'…':'')+b.text.slice(start,start+95),String(i)));
-  }
-  choice.replaceChildren(list);change();
- }
- choice.onchange=change;search.oninput=filter;filter();
- const submit=button('Send for review',async()=>{
-  if(current<0)throw Error('Select a passage.');
-  const b=data.blocks[current],proposed=after.value.trim();
-  if(!proposed||proposed===b.text.trim())throw Error('Change the text before sending.');
+ const rows=body?body.rows.map(([,label,text],index)=>({label,text,index})):data.blocks;
+ const changes=new Map(),paper=el('div','','passages'),dock=el('div','','reviewDock'),count=el('strong'),note=el('textarea');
+ note.rows=2;note.maxLength=700;
+ const details=el('details');details.append(el('summary','Add a private note or source'),note);
+ const send=button('Send for review',async()=>{
+  if([...changes.values()].some(v=>!v))throw Error('Complete the empty correction first.');
+  if(!changes.size)throw Error('Edit a passage before sending.');
   if(doc){
-   const rows=body.rows.map((r,i)=>i===b.index?[r[0],r[1],proposed]:r);
-   await request('/api/suggest-edit',{page:data.page,...doc,proposed:JSON.stringify({...body,rows}),note:note.value});
-  }else await request('/api/suggest-edit',{page:data.page,...b,proposed,note:note.value});
-  header('Thank you',close());view.append(el('p','Your edit is awaiting the site owner’s review. The page has not changed yet.'));
+   const updated=body.rows.map((r,i)=>changes.has(i)?[r[0],r[1],changes.get(i)]:r);
+   await request('/api/suggest-edit',{page:data.page,...doc,proposed:JSON.stringify({...body,rows:updated}),note:note.value});
+  }else{
+   const [i,proposed]=changes.entries().next().value;
+   await request('/api/suggest-edit',{page:data.page,...rows[i],proposed,note:note.value});
+  }
+  header('Thank you',close());view.append(el('p','Your corrections have been sent for review. The published page will stay unchanged until approval.'));
  },'primary');
- view.append(el('p','Edit one passage at a time. Only the owner can publish changes.'),label('Search text',search),label('Choose a passage',choice),before,label('Your revision',after),label('Reason or source (optional, private)',note),el('p','We store the proposal and note for review. Do not include personal details. Approved text becomes public.'),submit);
+ function refresh(){
+  count.textContent=changes.size+' '+(changes.size===1?'correction':'corrections');
+  send.disabled=!changes.size
+ }
+ const back=button('← Back',()=>{if(!changes.size||confirm('Discard corrections?'))suggest()});
+ const intro=el('div','','tip');
+ intro.append(el('strong','Make a correction'),el('p','Select any heading or paragraph below. '+(doc?'Send all your changes together.':'Send one change at a time.')));
+ view.append(intro,paper,details,dock);dock.append(back,count,send);refresh();
+ let total=0;
+ rows.forEach((r,i)=>{
+  if(photoData(r.text)){paper.append(picture(photoData(r.text)));return}
+  if(!r.text.trim()||(data.slot&&i===2))return;
+  total++;
+  const card=el('div','','part'),content=el('div','','copy'),badge=el('small'),edit=button('✎ Edit',open,'editPart');
+  const kind=r.label==='p'?'Paragraph':r.label==='h1'?'Title':'Heading';
+  const preview=()=>{
+   const changed=changes.has(i);
+   badge.textContent=kind+' '+totalHere+(changed?'   ·   Edited':'');
+   card.classList.toggle('changed',changed);
+   const text=changes.get(i)||r.text;
+   content.replaceChildren(reading([[0,r.label,text]]).firstChild);
+   edit.textContent=changed?'✎ Revise':'✎ Edit'
+  };
+  const totalHere=total;
+  const line=el('div','','partHead');line.append(badge,edit);
+  card.append(line,content);paper.append(card);preview();
+  content.onclick=e=>{if(!e.target.closest('a'))open()};
+  function open(){
+   if(card.querySelector('textarea'))return;
+   if(!doc&&changes.size&&!changes.has(i))throw Error('Send or undo your other correction first.');
+   const pane=el('div','','fix'),area=el('textarea'),original=el('details'),tools=el('div','','row');
+   area.maxLength=r.label==='p'?(doc?12000:6000):(doc?500:300);
+   area.value=changes.get(i)||r.text;area.rows=3;
+   original.append(el('summary','Show original'),el('p',r.text));
+   const error=el('small','','danger');
+   function update(){
+    area.style.height='auto';area.style.height=Math.min(490,area.scrollHeight+6)+'px';
+    const text=area.value.trim();
+    if(text===r.text.trim())changes.delete(i);else changes.set(i,text);
+    error.textContent=text?'':'A correction cannot be empty.';
+    preview();refresh()
+   }
+   function finish(){
+    if(!area.value.trim()){area.focus();return}
+    pane.remove();content.hidden=edit.hidden=false;preview()
+   }
+   const mark=(a,b)=>{const start=area.selectionStart,end=area.selectionEnd;
+    if(start===end){error.textContent='Select some text first.';area.focus();return}
+    const text=area.value.slice(start,end);
+    if(a==='['){
+     const address=prompt('Destination URL','https://');if(!address)return;
+     const v=webURL(address.trim());if(!v){error.textContent='Enter a valid HTTP or HTTPS address.';return}
+     b=']('+v+')'
+    }
+    area.setRangeText(a+text+b,start,end,'end');area.focus();update()
+   };
+   if(doc)tools.append(button('Bold',()=>mark('**','**')),button('Italic',()=>mark('__','__')),button('↗ Link',()=>mark('[','')));
+   pane.append(original,label('Your revision',area),error,tools);
+   tools.append(button('Undo correction',()=>{area.value=r.text;update();finish()}),button('Done',finish,'primary'));
+   card.append(pane);content.hidden=edit.hidden=true;area.oninput=update;update();
+   area.focus();area.setSelectionRange(area.value.length,area.value.length)
+  }
+ });
+ if(!total){dock.remove();intro.textContent='No editable passages are available.';view.append(back)}
 }
 if(!admin){
  trigger.textContent='✎ '+'Suggest an edit';

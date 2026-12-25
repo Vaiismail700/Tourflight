@@ -781,7 +781,7 @@ async function home(){
  const data=await review({action:'home'});sequence++;header('কন্ট্রোল প্যানেল');
  const hero=el('div','','dash');hero.append(el('small',me.name+'  /  '+me.role.toUpperCase()),el('h2',!can('write')&&!can('publish')?'Visitor edits':data.posts.length+' articles · '+data.posts.filter(p=>p.online).length+' published'));
  const tools=row();
- hero.append(el('small','Tourflight Admin 111'));
+ hero.append(el('small','Tourflight Admin 112'));
  if(can('users'))tools.append(button('Employee Manager',()=>team(),'primary'));
  if(ownerMode())tools.append(button('My password',myPassword));
  if(can('write')||can('guides'))tools.append(button('+ নতুন আর্টিকেল',startStory,'primary'));
